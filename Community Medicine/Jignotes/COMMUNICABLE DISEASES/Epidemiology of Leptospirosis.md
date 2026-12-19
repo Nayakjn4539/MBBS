@@ -1,17 +1,15 @@
 ---
 status: pending
-tags: [Leptospirosis, Zoonoses, WeilsDisease, PublicHealth, Microbiology, CommunicableDiseases, Epidemiology]
+tags: []
 subject: Community Medicine
 topic: COMMUNICABLE DISEASES
 up: 122
 ---
 
-# [[COMMUNICABLE DISEASES]] > Epidemiology of Leptospirosis
-
 # Epidemiology of Leptospirosis
 
 ### **Introduction and Definition**
-Leptospirosis is essentially an animal infection (zoonosis) caused by spirochetes of the genus *Leptospira*, which is transmitted to humans under specific environmental conditions. It is considered the most widespread disease transmissible from animals to humans. The disease manifests in various forms, ranging from a mild febrile illness to a severe and fatal condition known as **[[Weil's Disease]]**, which involves liver and kidney failure.
+Leptospirosis is essentially an animal infection (zoonosis) caused by spirochetes of the genus *Leptospira*, which is transmitted to humans under specific environmental conditions. It is considered the most widespread disease transmissible from animals to humans. The disease manifests in various forms, ranging from a mild febrile illness to a severe and fatal condition known as **[[Leptospirosis|Weil's Disease]]**, which involves liver and kidney failure.
 
 ### **Problem Statement**
 *   **Global Burden:** It is estimated that more than 1 million cases occur worldwide annually, with nearly 60,000 deaths.
@@ -24,7 +22,7 @@ Leptospirosis is essentially an animal infection (zoonosis) caused by spirochete
 ### **Epidemiological Determinants**
 
 #### **1. Agent Factors**
-*   **Agent:** The causative agents are thin, motile spirochetes. Only the strains of **[[Leptospira interrogans]]** are pathogenic.
+*   **Agent:** The causative agents are thin, motile spirochetes. Only the strains of **[[Leptospirosis\|Leptospira interrogans]]** are pathogenic.
 *   **Serovars:** There are 23 serogroups and over 200 serovars recognized globally, which show serological cross-reactivity.
 *   **Source of Infection:** The urine of infected animals is the primary source; leptospires are excreted in urine for a long time.
 *   **Animal Reservoirs:**
@@ -35,7 +33,7 @@ Leptospirosis is essentially an animal infection (zoonosis) caused by spirochete
 #### **2. Host Factors**
 *   **Age and Sex:** Males suffer more frequently than females, and the 20–45 age group is most affected due to greater occupational exposure. It is rare in infants and young children.
 *   **Occupation:** It is an occupational hazard for agricultural farmers (rice and sugarcane fields), sewer workers, fishermen, abattoir workers, and veterinarians.
-*   **Immunity:** Infection provides solid **[[Serovar-specific immunity]]**.
+*   **Immunity:** Infection provides solid **Serovar-specific immunity**.
 
 #### **3. Environmental Factors**
 *   **Contamination:** The infection is unique because it is acquired through contact with an environment (soil/water) contaminated by the urine/feces of carrier animals.
@@ -69,12 +67,12 @@ Leptospirosis is **not** usually transmitted directly from person to person.
 The clinical spectrum is wide, often categorized into two types:
 
 **1. Anicteric Leptospirosis (Milder Form)**
-*   **Presentation:** Fever with chills, headache, and **[[Conjunctival Suffusion]]** (redness of eyes).
+*   **Presentation:** Fever with chills, headache, and **Conjunctival Suffusion** (redness of eyes).
 *   **Musculoskeletal:** Myalgia is common, specifically **calf muscle tenderness**.
 *   **Course:** Symptoms may disappear in 2–3 days and then reappear.
 
 **2. Icteric Leptospirosis (Severe Form)**
-*   Also known as **[[Weil's Disease]]**.
+*   Also known as **Weil's Disease**.
 *   **Hepatic:** Jaundice.
 *   **Renal:** Acute renal failure.
 *   **Pulmonary:** Cough, chest pain, and potentially fatal pulmonary hemorrhage.
@@ -88,7 +86,7 @@ The clinical spectrum is wide, often categorized into two types:
 *   **Microscopy:** Dark-field examination of blood (early stage).
 *   **Culture:** Isolation from blood (acute phase) or urine (after the first week).
 *   **Serology:**
-    *   **[[Microscopic Agglutination Test (MAT)]]:** The gold standard; antibodies peak at 3–4 weeks,.
+    *   **Microscopic Agglutination Test (MAT):** The gold standard; antibodies peak at 3–4 weeks.
     *   **ELISA:** IgM ELISA is useful for early diagnosis (positive as early as 2 days).
     *   **PCR:** Polymerase chain reaction is also available.
 
@@ -98,7 +96,7 @@ The clinical spectrum is wide, often categorized into two types:
 
 | Measure | Description |
 | :--- | :--- |
-| **Antibiotics (Treatment)** | **[[Penicillin]]** is the drug of choice (6 million units daily IV). Alternatives include Tetracycline, Doxycycline, and Amoxicillin. |
+| **Antibiotics (Treatment)** | **[[Antibacterials that Inhibit Cell Wall Synthesis\|Penicillin]]** is the drug of choice (6 million units daily IV). Alternatives include Tetracycline, Doxycycline, and Amoxicillin. |
 | **Chemoprophylaxis** | **[[Doxycycline]]** is used for prophylaxis. |
 | **Rodent Control** | Controlling the primary reservoir (rats/mice) is crucial. |
 | **Environmental** | Proper waste disposal, preventing exposure to contaminated water, and soil management. |
@@ -118,4 +116,41 @@ The clinical spectrum is wide, often categorized into two types:
 *   **O** - **O**ccupational hazard (Farmers, Sewer workers)
 
 ---
-**Previous:** [[Case Definition of Acute Encephalitis syndrome. How is it managed in PHC level]]  **Next:** [[Blocked rat flea and it’s control measures]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

@@ -5,12 +5,9 @@ subject: Forensic Medicine
 topic: Mechanical Injuries
 up: 89
 ---
-
-# [[Mechanical Injuries]] > skull Fractures
-
 ### Skull Fractures
 
-A skull fracture is a break in the continuity of the skull bones. It indicates the application of significant force to the head, though severe [[brain injury]] can occur without a fracture, and conversely, a skull fracture can occur without significant brain damage.
+A skull fracture is a break in the continuity of the skull bones. It indicates the application of significant force to the head, though severe brain injury can occur without a fracture, and conversely, a skull fracture can occur without significant brain damage.
 
 The adult human head weighs about 4.5 kg. A linear fracture can be produced by a force of roughly 35 foot-pounds or dropping a weight of 2.25 kg from 1 foot.
 
@@ -51,7 +48,7 @@ Fractures are produced by two main mechanisms:
 
 #### 5. Gutter Fracture
 *   **Definition:** A channel or furrow cut into the thickness of the skull bone.
-*   **Cause:** Glancing or oblique bullet wound ([[Firearm Injuries]]).
+*   **Cause:** Glancing or oblique bullet wound (Firearm Injuries).
 
 #### 6. Sutural (Diastatic) Fracture
 *   **Definition:** Separation of the cranial sutures.
@@ -96,20 +93,55 @@ Used to determine the chronological sequence of multiple blows to the head.
     *   If a fracture is suspected, sawing should be done carefully to avoid extending the crack (artefact).
     *   Stripping the dura mater from the base is necessary to visualize basal fractures (especially hinge fractures).
 4.  **Meningeal Hemorrhage:**
-    *   Fracture of the temporal bone (pterion) often lacerates the [[Middle Meningeal Artery]], leading to **Extradural Hemorrhage (EDH)**.
+    *   Fracture of the temporal bone (pterion) often lacerates the Middle Meningeal Artery, leading to **Extradural Hemorrhage (EDH)**.
 5.  **Skull Tapping:** A "cracked pot sound" may be elicited on percussion if a fracture is present.
 
 ### Medicolegal Aspects
 1.  **Nature of Injury:** Skull fractures are generally considered **Grievous Hurt** (endangers life/bone fracture).
 2.  **Degree of Force:** Depressed fractures indicate specific, focused heavy force. Linear fractures indicate broad force.
 3.  **Weapon Identification:** Signature fractures (depressed) can identify the striking surface of the weapon (e.g., hammer head).
-4.  **Cause of Death:** Usually due to associated intracranial hemorrhage ([[Subdural Hemorrhage]], EDH), cerebral compression, or brainstem injury.
+4.  **Cause of Death:** Usually due to associated intracranial hemorrhage (Subdural Hemorrhage, EDH), cerebral compression, or brainstem injury.
 5.  **Artifacts:**
     *   **Heat Fractures:** In burnt bodies, skull fractures may occur due to heat. They typically radiate from a center, look like a spider's web, and the clot is not adherent (Heat hematoma).
     *   **Chisel Fractures:** Produced by the autopsy surgeon during forcible removal of the skull cap. They lack vital reaction (no blood infiltration).
 
----
-tags: #skull_fractures #mechanical_injuries #forensic_traumatology #head_injury #puppes_rule #ring_fracture #signature_fracture #autopsy
 
 ---
-**Previous:** [[Coup and countrecoup injuries]]  **Next:** [[Classification of Firearms]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

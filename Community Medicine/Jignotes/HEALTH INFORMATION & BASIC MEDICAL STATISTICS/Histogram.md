@@ -1,16 +1,14 @@
 ---
 status: pending
-tags: [Histogram, Biostatistics, DataPresentation, FrequencyDistribution, QuantitativeData]
+tags: []
 subject: Community Medicine
 topic: HEALTH INFORMATION & BASIC MEDICAL STATISTICS
 up: 377
 ---
 
-# [[HEALTH INFORMATION & BASIC MEDICAL STATISTICS]] > Histogram
+# Histogram
 
-### Histogram
-
-A **Histogram** is a graphical presentation of a [[Frequency Distribution]] table. It is specifically used for **continuous [[Quantitative Data]]**. Unlike a bar diagram, which is used for qualitative/discrete data, a histogram displays data where there is no natural demarcation between categories (e.g., height, weight, blood pressure).
+A **Histogram** is a graphical presentation of a Frequency Distribution table. It is specifically used for **continuous [[Presentation of Data|Quantitative Data]]**. Unlike a bar diagram, which is used for qualitative/discrete data, a histogram displays data where there is no natural demarcation between categories (e.g., height, weight, blood pressure).
 
 ### Key Characteristics
 1.  **Structure:** It consists of a series of **blocks or rectangles**.
@@ -28,7 +26,7 @@ A **Histogram** is a graphical presentation of a [[Frequency Distribution]] tabl
 
 ### Comparison: Histogram vs. Bar Diagram
 
-| Feature | [[Histogram]] | [[Bar Diagram]] |
+| Feature | Histogram | Bar Diagram |
 | :--- | :--- | :--- |
 | **Type of Data** | **Continuous Quantitative** (e.g., Weight, BP, Age) | **Qualitative / Discrete** (e.g., Sex, Blood Group) |
 | **Construction** | Bars **touch** each other (No gaps) | Bars are separated by **gaps** |
@@ -37,13 +35,13 @@ A **Histogram** is a graphical presentation of a [[Frequency Distribution]] tabl
 
 ### Related Statistical Graphs derived from Histogram
 
-1.  **[[Frequency Polygon]]:**
+1.  **Frequency Polygon:**
     *   Created by joining the **mid-points** of the top of the histogram blocks with straight lines.
     *   It is useful for comparing two or more frequency distributions on the same graph.
 
-2.  **[[Frequency Curve]]:**
+2.  **Frequency Curve:**
     *   When the number of observations is very large and the class intervals are reduced to be very small, the frequency polygon loses its angulation and becomes a smooth curve.
-    *   Example: The **[[Normal Distribution Curve]]** (Gaussian curve) is essentially a smooth frequency curve derived from a histogram of infinite observations.
+    *   Example: The **[[Normal curve vs normal distribution|Normal Distribution Curve]]** (Gaussian curve) is essentially a smooth frequency curve derived from a histogram of infinite observations.
 
 ### Clinical Relevance
 *   **Epidemiology:** Used to visualize the distribution of a disease or health parameter in a population (e.g., distribution of Hemoglobin levels in pregnant women).
@@ -56,4 +54,41 @@ A **Histogram** is a graphical presentation of a [[Frequency Distribution]] tabl
 *   **H**ow Frequent (Area represents frequency)
 
 ---
-**Previous:** [[Medical record linkage]]  **Next:** [[Statistical averages]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

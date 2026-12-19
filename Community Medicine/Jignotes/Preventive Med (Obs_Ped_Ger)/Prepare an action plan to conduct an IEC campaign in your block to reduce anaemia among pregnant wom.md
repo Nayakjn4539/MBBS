@@ -1,19 +1,19 @@
 ---
 status: pending
-tags: [IEC_campaign, Anaemia_in_pregnancy, IFA_supplementation, Anemia_Mukt_Bharat, Community_Medicine, Antenatal_Care, Maternal_Health]
+tags: []
 subject: Community Medicine
 topic: PREVENTIVE MEDICINE IN OBSTETRICS, PAEDIATRICS AND GERIATRICS
 up: 263
 ---
 
-# [[PREVENTIVE MEDICINE IN OBSTETRICS, PAEDIATRICS AND GERIATRICS]] > Prepare an action plan to conduct an IEC campaign in your block to reduce anaemia among pregnant women.
+# PREVENTIVE MEDICINE IN OBSTETRICS, PAEDIATRICS AND GERIATRICS > Prepare an action plan to conduct an IEC campaign in your block to reduce anaemia among pregnant women.
 
 ### Action Plan for IEC Campaign to Reduce Anaemia Among Pregnant Women in a Block
 
-**Goal:** To significantly reduce the prevalence of [[anaemia]] among pregnant women in the block through sustained behavior change, increased compliance with [[Iron Folic Acid (IFA)]] supplementation, and dietary modification.
+**Goal:** To significantly reduce the prevalence of [[Definition and Classification of Anemia|anaemia]] among pregnant women in the block through sustained behavior change, increased compliance with [[Low Birth Weight and Kangaroo Mother Care\|Iron Folic Acid (IFA)]] supplementation, and dietary modification.
 
 **Target Audience:**
-1.  **Primary:** [[Pregnant women]] and lactating mothers.
+1.  **Primary:** Pregnant women and lactating mothers.
 2.  **Secondary:** Husbands, Mothers-in-law (decision makers for diet).
 3.  **Tertiary:** Community leaders, PRI members, School teachers.
 
@@ -23,15 +23,15 @@ up: 263
 
 **Objective:** To assess the baseline knowledge, attitude, and practices (KAP) regarding anaemia and identify barriers to IFA compliance.
 
-1.  **Baseline Survey:** Conduct a rapid assessment/survey via [[ANM]] and [[ASHA]] workers to determine current anaemia levels and reasons for non-compliance (e.g., fear of side effects like nausea/black stools).
-2.  **Resource Assessment:** Ensure adequate stock of [[IFA tablets]] (Red colored for pregnant women), Albendazole, and testing kits (digital hemoglobinometers) at the PHC and Sub-centres.
-3.  **Stakeholder Meeting:** Convene a meeting with the [[Block Medical Officer]], CDPO (ICDS), and Block Education Officer to ensure inter-sectoral convergence.
+1.  **Baseline Survey:** Conduct a rapid assessment/survey via [[Levels of Health Care|ANM]] and [[Accredited Social Health Activist|ASHA]] workers to determine current anaemia levels and reasons for non-compliance (e.g., fear of side effects like nausea/black stools).
+2.  **Resource Assessment:** Ensure adequate stock of IFA tablets (Red colored for pregnant women), Albendazole, and testing kits (digital hemoglobinometers) at the PHC and Sub-centres.
+3.  **Stakeholder Meeting:** Convene a meeting with the Block Medical Officer, CDPO (ICDS), and Block Education Officer to ensure inter-sectoral convergence.
 
 ---
 
 ### Phase 2: Strategy and Message Development (Week 3)
 
-**Core Communication Strategy:** **"Test, Treat, Talk" (T3)** Strategy under [[Anemia Mukt Bharat]].
+**Core Communication Strategy:** **"Test, Treat, Talk" (T3)** Strategy under Anemia Mukt Bharat.
 
 **Key Messages (The "Talk" Component):**
 *   **Diet:** Consumption of iron-rich foods (Green leafy vegetables, jaggery, pulses).
@@ -56,10 +56,10 @@ This phase utilizes a mix of communication channels for maximum reach.
 
 | Channel | Activity | Responsibility |
 | :--- | :--- | :--- |
-| **Interpersonal Communication (IPC)** | House-to-house visits by **[[ASHA]]** to monitor IFA consumption and counsel on diet. Use of **[[Mother and Child Protection Card (MCP Card)]]** as a tool. | ASHA / ANM |
-| **Group Communication** | Focus Group Discussions (FGDs) with pregnant women and mothers-in-law during **[[Village Health and Nutrition Day (VHND)]]** at Anganwadi centres. Cooking demonstrations for iron-rich recipes. | ANM / AWW |
+| **Interpersonal Communication (IPC)** | House-to-house visits by **ASHA** to monitor IFA consumption and counsel on diet. Use of **[[ICDS Scheme\|Mother and Child Protection Card (MCP Card)]]** as a tool. | ASHA / ANM |
+| **Group Communication** | Focus Group Discussions (FGDs) with pregnant women and mothers-in-law during **Village Health and Nutrition Day (VHND)** at Anganwadi centres. Cooking demonstrations for iron-rich recipes. | ANM / AWW |
 | **Mass Media / Folk Media** | Nukkad Natak (Street Plays) at haats/markets focusing on the "myth vs. reality" of IFA tablets. Wall paintings and posters at Sub-centres/Panchayats. | Block Extension Educator (BEE) |
-| **Digital Media** | Use of **[[Kilkari]]** audio messages sent to registered mobile numbers regarding nutrition and antenatal care. | MO / Data Entry Operator |
+| **Digital Media** | Use of **Kilkari** audio messages sent to registered mobile numbers regarding nutrition and antenatal care. | MO / Data Entry Operator |
 | **Community Events** | **Godh Bharai** (Baby Shower) Diwas at Anganwadis to distribute IFA and counsel expecting mothers. | Anganwadi Worker (AWW) |
 
 > [!warning] Diagram Alert
@@ -69,7 +69,7 @@ This phase utilizes a mix of communication channels for maximum reach.
 
 ### Phase 4: Service Delivery Strengthening (Concurrent)
 
-*   **Screening Camps:** Conduct special screening camps (e.g., **[[Pradhan Mantri Surakshit Matritva Abhiyan - PMSMA]]** on the 9th of every month) to identify high-risk anaemic women (Hb < 7 g/dl).
+*   **Screening Camps:** Conduct special screening camps (e.g., **Pradhan Mantri Surakshit Matritva Abhiyan - PMSMA** on the 9th of every month) to identify high-risk anaemic women (Hb < 7 g/dl).
 *   **Deworming:** Administer Albendazole 400 mg after the first trimester to prevent worm infestation-induced anaemia.
 *   **Supply Chain:** Ensure **no stock-out** of IFA tablets at the village level (ASHA kits).
 
@@ -87,13 +87,49 @@ This phase utilizes a mix of communication channels for maximum reach.
 *   Tracking of severe anaemia cases for institutional delivery to prevent [[Maternal Mortality]].
 
 ### Clinical Relevance
-*   **Maternal Risks:** Untreated anaemia increases the risk of **[[Postpartum Hemorrhage (PPH)]]**, cardiac failure, and maternal death.
-*   **Fetal Risks:** Increases risk of **[[Low Birth Weight (LBW)]]**, preterm birth, and IUGR.
+*   **Maternal Risks:** Untreated anaemia increases the risk of **[[FRUS will reduce MMR|Postpartum Hemorrhage (PPH)]]**, cardiac failure, and maternal death.
+*   **Fetal Risks:** Increases risk of **[[Perinatal Mortality Rate and Causes|Low Birth Weight (LBW)]]**, preterm birth, and IUGR.
 *   **Management:**
     *   *Mild/Moderate Anaemia (7-11 g/dl):* 2 tablets of IFA daily (Therapeutic dose).
     *   *Severe Anaemia (< 7 g/dl):* Referral to FRU for parenteral iron (Iron Sucrose) or blood transfusion.
 
----
 
 ---
-**Previous:** [[Define Maternal mortality ratio and maternal mortality rate. Describe the important cultural and soc]]  **Next:** [[Birth preparedness and complication readiness]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

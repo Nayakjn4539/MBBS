@@ -1,14 +1,12 @@
 ---
 status: pending
-tags: [abortion, criminal_abortion, MTP, air_embolism, vagal_inhibition, forensic_toxicology, autopsy_findings]
+tags: []
 subject: Forensic Medicine
 topic: Pregnancy And Infant Deaths
 up: 166
 ---
 
-# [[Pregnancy And Infant Deaths]] > Abortion (Methods and Complications)
-
-### [[Abortion]] (Methods and Complications)
+# Abortion (Methods and Complications)
 
 **Definition:**
 Medically, abortion is the expulsion or extraction from its mother of an embryo or fetus weighing **500 g or less** (approx. 22 weeks gestation), when it is not capable of independent survival.
@@ -19,7 +17,7 @@ Legally (Sec 312 IPC), it is the premature expulsion of the product of conceptio
 ### Classification
 1.  **Natural (Spontaneous):** Due to pathology in the mother or fetus (e.g., chromosomal defects, infections like TORCH, uterine anomalies).
 2.  **Induced:**
-    *   **Legal:** [[Medical Termination of Pregnancy]] (MTP) under the MTP Act, 1971.
+    *   **Legal:** [[Medical Termination of Pregnancy (MTP)]] (MTP) under the MTP Act, 1971.
     *   **Illegal (Criminal):** [[Criminal Abortion]] performed without legal justification, often by unskilled persons.
 
 ---
@@ -36,13 +34,13 @@ These methods are often crude, dangerous, and performed in unhygienic conditions
 #### 2. Administration of Abortifacient Drugs
 These drugs are used to induce uterine contractions or cause systemic toxicity.
 
-| Category | Examples | Mechanism |
-| :--- | :--- | :--- |
-| **Ecbolics** | [[Ergot]], [[Quinine]], Cotton root bark, Synthetic Oxytocin, Prostaglandins | Directly stimulate uterine contractions. |
-| **Emmenagogues** | Borax, Sanguinarine ([[Argemone mexicana]]), Estrogens | Increase menstrual flow and uterine congestion. |
-| **G.I. Irritants** | [[Castor Oil]], [[Croton Oil]], Aloes, Colocynth | Cause severe purgation; irritation spreads to the uterus reflexly. |
-| **G.U. Irritants** | Cantharides, Turpentine oil | Irritate bladder and kidneys; reflex uterine contraction. |
-| **Systemic Poisons** | [[Lead]], [[Arsenic]], [[Mercury]], Copper | Kill the fetus or cause severe maternal toxemia leading to expulsion. |
+| Category             | Examples                                                                 | Mechanism                                                             |
+| :------------------- | :----------------------------------------------------------------------- | :-------------------------------------------------------------------- |
+| **[[Ecbolics]]**     | Ergot, [[Quinine]], Cotton root bark, Synthetic Oxytocin, Prostaglandins | Directly stimulate uterine contractions.                              |
+| **[[Emmenagogues]]** | Borax, Sanguinarine (Argemone mexicana), Estrogens                       | Increase menstrual flow and uterine congestion.                       |
+| **G.I. Irritants**   | Castor Oil, Croton Oil, Aloes, Colocynth                                 | Cause severe purgation; irritation spreads to the uterus reflexly.    |
+| **G.U. Irritants**   | Cantharides, Turpentine oil                                              | Irritate bladder and kidneys; reflex uterine contraction.             |
+| **Systemic Poisons** | [[Lead]], [[Arsenic]], [[Mercury]], Copper                               | Kill the fetus or cause severe maternal toxemia leading to expulsion. |
 
 *Mnemonic for Abortifacient Drugs:* **"EGGs"**
 *   **E**cbolics
@@ -53,7 +51,7 @@ These drugs are used to induce uterine contractions or cause systemic toxicity.
 #### 3. Local Violence (Instrumentation)
 This is the most dangerous but effective method.
 *   **Syringing:** Injection of fluids (soap water, alum, Lysol, Potassium Permanganate) into the uterus using a Higginson’s syringe.
-    *   *Risk:* [[Air Embolism]], Chemical embolism, [[Vagal inhibition]].
+    *   *Risk:* [[Air Embolism]], Chemical embolism, Vagal inhibition.
 *   **Instrumentation:** Passing sounds, catheters, knitting needles, or hairpins to rupture membranes.
 *   **Abortion Stick:** A thin stick (bamboo/wood) wrapped with cotton soaked in irritant juices like **Calotropis**, **Oleander**, or **Marking nut** juice is inserted into the cervical os and left there.
 *   **Dilatation of Cervix:** Using Laminaria tents or slippery elm bark which swell upon absorbing moisture, dilating the cervix.
@@ -64,7 +62,7 @@ This is the most dangerous but effective method.
 ### Methods of Medical Termination of Pregnancy (Legal)
 
 **First Trimester (upto 12 weeks):**
-*   **Medical:** [[Mifepristone]] (RU-486) followed by [[Misoprostol]].
+*   **Medical:** [[Corticosteroid Antagonists#Mifepristone|Mifepristone]] (RU-486) followed by [[Misoprostol]].
 *   **Surgical:**
     *   Menstrual Regulation (MR).
     *   Manual Vacuum Aspiration (MVA).
@@ -84,9 +82,9 @@ This is the most dangerous but effective method.
 Complications are the usual reason these cases become medicolegal.
 
 #### 1. Immediate Complications
-*   **[[Vagal Inhibition]] (Neurogenic Shock):** Sudden death due to manipulation of the cervix or rapid injection of cold/hot fluids.
+*   **Vagal Inhibition (Neurogenic Shock):** Sudden death due to manipulation of the cervix or rapid injection of cold/hot fluids.
 *   **Hemorrhage:** Severe bleeding from uterine perforation, cervical tears, or retained products.
-*   **[[Air Embolism]]:** Entry of air into opened uterine sinuses (especially during syringing).
+*   **Air Embolism:** Entry of air into opened uterine sinuses (especially during syringing).
 *   **Amniotic Fluid Embolism:** Entry of amniotic fluid into maternal circulation causing DIC and shock.
 *   **Fat Embolism:** If soapy water or oily substances are used.
 
@@ -145,4 +143,41 @@ In suspected criminal abortion deaths, the autopsy must prove pregnancy, interfe
 | **Toxicology** | Negative | May be positive for abortifacients |
 
 ---
-**Previous:** [[Impotence vs Sterility]]  **Next:** [[MTP Act and PCPNDT Act]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

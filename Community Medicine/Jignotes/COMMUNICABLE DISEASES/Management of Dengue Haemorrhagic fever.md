@@ -1,12 +1,11 @@
 ---
 status: pending
-tags: [Dengue, DHF, CommunicableDiseases, FluidManagement, ShockSyndrome, PublicHealth]
+tags: []
 subject: Community Medicine
 topic: COMMUNICABLE DISEASES
 up: 69
 ---
 
-# [[COMMUNICABLE DISEASES]] > Management of Dengue Haemorrhagic fever
 
 # Management of Dengue Haemorrhagic Fever (DHF)
 
@@ -19,14 +18,14 @@ Before initiating treatment, categorize the patient based on the **WHO grading s
 | :--- | :--- | :--- |
 | **Grade I** | Fever + Non-specific constitutional symptoms + **Positive Tourniquet Test** is the only hemorrhagic manifestation. | DHF (Non-Shock) |
 | **Grade II** | Grade I + **Spontaneous bleeding** (skin, gums, GIT, epistaxis). | DHF (Non-Shock) |
-| **Grade III** | Circulatory failure: Weak rapid pulse, narrowing pulse pressure (<20 mmHg), hypotension, cold clammy skin, restlessness. | **[[Dengue Shock Syndrome]] (DSS)** |
+| **Grade III** | Circulatory failure: Weak rapid pulse, narrowing pulse pressure (<20 mmHg), hypotension, cold clammy skin, restlessness. | **[[Dengue\|Dengue Shock Syndrome]] (DSS)** |
 | **Grade IV** | Profound shock: Undetectable blood pressure or pulse. | **Dengue Shock Syndrome (DSS)** |,
 
 ---
 
 ### 2. General Management Principles
 *   **Notification:** Dengue is a notifiable disease; cases must be reported to health authorities.
-*   **Baselines:** Establish baseline **[[Hematocrit]] (Hct)** and platelet count at the first visit.
+*   **Baselines:** Establish baseline **[[Dengue Syndrome|Hematocrit]] (Hct)** and platelet count at the first visit.
 *   **Avoid NSAIDs:** Do **not** give Acetylsalicylic acid (Aspirin) or Ibuprofen as they aggravate gastritis/bleeding and may cause Reye's Syndrome.
 
 #### Mnemonic for General Care: **"FLUIDS"**
@@ -46,11 +45,11 @@ Patients with thrombocytopenia and hemoconcentration but *without* shock.
 
 **1. Febrile Phase & Home Care:**
 *   **Antipyretics:** Give **[[Paracetamol]]** to keep temperature <39°C. Avoid aspirin.
-*   **Oral Fluids:** Encourage copious amounts of **[[Oral Rehydration Solution]] (ORS)**, fruit juices, and electrolytes to replace losses,.
+*   **Oral Fluids:** Encourage copious amounts of **[[Acute Diarrhoeal Diseases|Oral Rehydration Solution]] (ORS)**, fruit juices, and electrolytes to replace losses.
 *   **Monitoring:** Closely monitor for **warning signs** of shock, especially during the transition from febrile to afebrile stage (usually day 3–5).
 
 **2. Fluid Therapy (If vomiting/refusing feed or rising Hct):**
-*   **Initiate IV Therapy:** Start with crystalloid solution (e.g., Ringer's Lactate or Normal Saline) at **6 ml/kg/hour** for 1–2 hours,.
+*   **Initiate IV Therapy:** Start with crystalloid solution (e.g., Ringer's Lactate or Normal Saline) at **6 ml/kg/hour** for 1–2 hours.
 *   **Titration:**
     *   *If Improvement (Hct falls, stable pulse/BP, urine rises):* Reduce flow to **3 ml/kg/hr**. Discontinue after 24–48 hours.
     *   *If No Improvement (Hct rises, pulse rises):* Increase rate to **10 ml/kg/hr**.
@@ -64,8 +63,8 @@ This is a medical emergency requiring immediate hospitalization and oxygen suppo
 *   **Immediate Resuscitation:** Initiate IV therapy with **Crystalloids** at **10–20 ml/kg/hour** for 1 hour.
 *   **Response Assessment:**
     *   *Improvement:* Reduce fluids gradually (20 $\to$ 10 $\to$ 6 $\to$ 3 ml/kg/hr).
-    *   *No Improvement (Hct rises):* Change to **Colloids** (Dextran 40 or Haemaccel) at 10 ml/kg/hr,.
-    *   *No Improvement (Hct falls):* Suspect internal bleeding. Give **Fresh Whole Blood** transfusion (10 ml/kg/hr),.
+    *   *No Improvement (Hct rises):* Change to **Colloids** (Dextran 40 or Haemaccel) at 10 ml/kg/hr.
+    *   *No Improvement (Hct falls):* Suspect internal bleeding. Give **Fresh Whole Blood** transfusion (10 ml/kg/hr).
 
 #### C. Management of DHF Grade IV (Profound Shock)
 Patient has undetectable pulse/BP.
@@ -88,7 +87,7 @@ During the critical phase, monitor the following regularly (every hour in severe
 1.  **Vital Signs:** Pulse, Blood Pressure (specifically pulse pressure).
 2.  **Perfusion:** Capillary refill time, warmth of extremities.
 3.  **Fluid Status:** Urine output (Goal: 0.5 ml/kg/hr).
-4.  **Laboratory:** Serial **[[Haematocrit]]** (Hct) and Platelet counts.
+4.  **Laboratory:** Serial **Haematocrit** (Hct) and Platelet counts.
     *   *Clinical Relevance:* A drop in platelets combined with a rise in Hct is the hallmark of the critical plasma leakage phase.
 
 ### 6. Discharge Criteria
@@ -101,4 +100,41 @@ Patients can be discharged when they meet the following criteria:
 *   No respiratory distress from pleural effusion/ascites.
 
 ---
-**Previous:** [[Classify Arbo Viral diseases. Epidemiology, control of Dengue fever]]  **Next:** [[Epidemiology of malaria. Add a note on Nation Programme on Malaria]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

@@ -1,16 +1,15 @@
 ---
 status: pending
-tags: [SwineFlu, H1N1, CommunicableDiseases, Oseltamivir, Vaccination, PSM]
+tags: []
 subject: Community Medicine
 topic: COMMUNICABLE DISEASES
 up: 89
 ---
 
-# [[COMMUNICABLE DISEASES]] > Diagnosis and prevention of Swine flu
 
 # Diagnosis and Prevention of Swine Flu (Pandemic Influenza A H1N1)
 
-**Swine flu** is an acute respiratory infectious disease caused by the [[Influenza A (H1N1) pdm09]] virus. Unlike seasonal flu, the 2009 pandemic strain showed the capability to infect the lower respiratory tract rapidly, causing severe pneumonia, even in young and healthy adults.
+**Swine flu** is an acute respiratory infectious disease caused by the Influenza A (H1N1) pdm09 virus. Unlike seasonal flu, the 2009 pandemic strain showed the capability to infect the lower respiratory tract rapidly, causing severe pneumonia, even in young and healthy adults.
 
 **Incubation Period:** 1–4 days (can range up to 7 days).
 
@@ -32,7 +31,7 @@ Diagnosis relies on clinical categorization and laboratory confirmation.
 *   **Specimen Collection:**
     *   **Upper Respiratory Tract:** Nasopharyngeal swab and throat swab.
     *   **Lower Respiratory Tract:** Bronchial aspirates (higher yield in patients with severe pneumonia).
-*   **Preferred Test:** **Reverse Transcriptase Polymerase Chain Reaction ([[RT-PCR]])** is the most timely and sensitive method for detection.
+*   **Preferred Test:** **Reverse Transcriptase Polymerase Chain Reaction ([[Dengue|RT-PCR]])** is the most timely and sensitive method for detection.
 *   **Rapid Diagnostic Tests (RDTs):** These detect antigens but have **low sensitivity**. A negative result **does not** rule out the disease and should not stop treatment or infection control measures.
 
 #### **3. Clinical Categorization (Government of India Guidelines)**
@@ -63,7 +62,7 @@ Prevention strategies focus on breaking the chain of transmission through genera
 *   **PPE:** Healthcare workers performing aerosol-generating procedures must use **N95 respirators**.
 
 #### **2. Chemoprophylaxis**
-*   **Drug of Choice:** [[Oseltamivir]] (Tamiflu).
+*   **Drug of Choice:** Oseltamivir (Tamiflu).
 *   **Indication:** Close contacts of suspected/confirmed cases and healthcare personnel at high risk.
 *   **Duration:** Should be given till **10 days** after the last exposure.
 *   **Prophylactic Dosage**:
@@ -106,4 +105,41 @@ Vaccination is the most effective long-term preventive measure.
 Do not wait for lab results to start treatment in severe (Category C) or high-risk (Category B) patients. **Early initiation of Oseltamivir** is associated with better outcomes. **Aspirin** should be avoided in children with flu symptoms to prevent **Reye's Syndrome**.
 
 ---
-**Previous:** [[Influenza vaccines]]  **Next:** [[Cases and carriers of Diphtheria]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

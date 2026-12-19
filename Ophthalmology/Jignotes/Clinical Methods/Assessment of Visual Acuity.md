@@ -1,12 +1,10 @@
 ---
 status: pending
-tags: [Visual_Acuity, Snellen_Chart, LogMAR, Blindness, Pinhole_Test, Contrast_Sensitivity, Paediatric_Ophthalmology, Clinical_Methods]
+tags: []
 subject: Ophthalmology
 topic: Clinical Methods
 up: 15
 ---
-
-# [[Clinical Methods]] > Assessment of Visual Acuity
 
 # Assessment of Visual Acuity
 
@@ -15,7 +13,7 @@ up: 15
 ### Components of Visual Acuity
 The faculty of vision is complex and consists of three distinct components:
 1.  **Minimum Visible:** The ability to determine whether an object is present or not.
-2.  **Minimum Resolvable (Ordinary Visual Acuity):** The ability to discriminate two spatially separated targets. This is determined by the **[[Minimum Angle of Resolution]] (MAR)**.
+2.  **Minimum Resolvable (Ordinary Visual Acuity):** The ability to discriminate two spatially separated targets. This is determined by the **Minimum Angle of Resolution (MAR)**.
 3.  **Minimum Discriminable (Hyperacuity):** The ability to detect differences in the spatial location of two or more objects (e.g., Vernier acuity). This threshold is much lower than ordinary acuity (often measured in seconds of arc).
 
 ---
@@ -24,7 +22,7 @@ The faculty of vision is complex and consists of three distinct components:
 
 #### 1. Snellen's Chart
 This is the most standard method for clinical testing.
-*   **Principle:** The optotypes (letters) are designed such that the whole letter subtends an angle of **5 minutes of arc** and each component limb of the letter subtends **1 minute of arc** at the [[Nodal Point]] of the eye at the respective testing distance.
+*   **Principle:** The optotypes (letters) are designed such that the whole letter subtends an angle of **5 minutes of arc** and each component limb of the letter subtends **1 minute of arc** at the Nodal Point of the eye at the respective testing distance.
 *   **Testing Distance:** **6 meters** (or 20 feet).
     *   **Reason:** At 6 meters, rays of light are considered practically parallel, so the patient exerts minimal [[Accommodation]].
 *   **Chart Design:** Consists of rows of letters of diminishing size. The top letter corresponds to 6/60 (subtends 5 minutes at 60 meters), down to 6/6 or even 6/5.
@@ -47,10 +45,10 @@ If the patient cannot read the top line (6/60) at 6 meters, the following sequen
 4.  **Perception of Light (PL):** If hand movements are not seen, shine a light into the eye.
     *   **PL+:** Patient perceives light.
     *   **PL-:** Total blindness.
-5.  **Projection of Rays (PR):** If PL+, check perception in all four quadrants (Superior, Inferior, Nasal, Temporal). Accurate PR indicates a functioning [[Retina]] and [[Optic Nerve]].
+5.  **Projection of Rays (PR):** If PL+, check perception in all four quadrants (Superior, Inferior, Nasal, Temporal). Accurate PR indicates a functioning [[Retina|retina]] and [[Optic Nerve]].
 
 **Clinical Implication:**
-If visual acuity improves with a **[[Pinhole]]**, the cause is likely a **[[Refractive Error]]**. If vision remains the same or worsens (due to reduced illumination), the cause is likely organic (e.g., [[Corneal Opacity]], [[Cataract]], or [[Macular Disorders]]).
+If visual acuity improves with a **Pinhole**, the cause is likely a **Refractive Error**. If vision remains the same or worsens (due to reduced illumination), the cause is likely organic (e.g., Corneal Opacity, [[Cataract]], or Macular Disorders).
 
 #### 2. Other Distance Charts
 *   **Landolt C-Ring / Snellen’s E-Chart:** Used for illiterate patients. The patient indicates the direction of the gap in the 'C' or the limbs of the 'E'.
@@ -92,17 +90,17 @@ Since infants cannot read charts, objective or behavioral tests are used.
 
 #### 2. Quantitative/Semi-Quantitative Tests
 *   **Preferential Looking Test (PLT):** Based on the principle that infants prefer looking at patterned stimuli over a plain field.
-    *   **[[Teller Acuity Cards]]:** Cards with gratings (stripes) of various widths.
-*   **Optokinetic Nystagmus (OKN):** Using a rotating **[[OKN Drum]]** or Catford drum. If the child sees the stripes, nystagmus is induced.
+    *   **Teller Acuity Cards:** Cards with gratings (stripes) of various widths.
+*   **Optokinetic Nystagmus (OKN):** Using a rotating **OKN Drum** or Catford drum. If the child sees the stripes, nystagmus is induced.
 *   **Cardiff Acuity Test:** Uses "vanishing optotypes" (pictures that disappear when beyond the resolution limit).
-*   **Visual Evoked Potential ([[VEP]]):** Electrophysiological test measuring the integrity of the visual pathway from retina to cortex. Useful in uncooperative patients or to detect malingering.
+*   **Visual Evoked Potential (VEP):** Electrophysiological test measuring the integrity of the visual pathway from retina to cortex. Useful in uncooperative patients or to detect malingering.
 
 ---
 
 ### Assessment of Contrast Sensitivity
 
 Visual acuity tests "quantity" of vision (high contrast), while contrast sensitivity tests "quality".
-*   **Indication:** Useful in detecting early changes in **[[Cataract]]**, **[[Glaucoma]]**, **[[Optic Neuritis]]**, and **[[Diabetic Retinopathy]]** where Snellen acuity might still be 6/6.
+*   **Indication:** Useful in detecting early changes in **Cataract**, **[[Glaucoma]]**, **[[Optic Neuritis]]**, and **[[Diabetic Retinopathy]]** where Snellen acuity might still be 6/6.
 *   **Charts:**
     *   **Pelli-Robson Chart:** Letters of constant size but decreasing contrast.
     *   **Arden Gratings:** Plates with sinusoidal gratings.
@@ -117,11 +115,11 @@ Used when media opacity (e.g., Cataract) prevents direct visualization of the fu
 1.  **Potential Acuity Meter (PAM):** Projects a Snellen chart through clear areas of the lens directly onto the retina.
 2.  **Laser Interferometry:** Projects interference fringes onto the retina; bypasses optical aberrations.
 3.  **Photostress Test:**
-    *   Differentiates **[[Macular Disease]]** from **[[Optic Nerve Disease]]**.
+    *   Differentiates **Macular Disease** from **Optic Nerve Disease**.
     *   The eye is exposed to bright light for 10-15 seconds.
     *   **Recovery time:** Time taken to return to pre-test acuity.
     *   **Result:** Prolonged recovery (>50 seconds) suggests macular pathology (e.g., **[[Cystoid Macular Edema]]**); normal recovery suggests optic nerve pathology.
-4.  **Amsler Grid:** Used to detect **[[Metamorphopsia]]** (distortion) and central scotomas in macular diseases like **[[ARMD]]**.
+4.  **Amsler Grid:** Used to detect **Metamorphopsia** (distortion) and central scotomas in macular diseases like **[[Age-Related Macular Degeneration|ARMD]]**.
 
 ---
 
@@ -140,4 +138,41 @@ Used when media opacity (e.g., Cataract) prevents direct visualization of the fu
 **"S**ix **M**eters **S**aves **A**ccommodation" (Testing at 6 meters minimizes accommodation).
 
 ---
-**Previous:** [[History Taking in Ophthalmology]]  **Next:** [[Assessment of Color Vision]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

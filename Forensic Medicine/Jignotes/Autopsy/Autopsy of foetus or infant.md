@@ -1,17 +1,17 @@
 ---
 status: pending
-tags: [autopsy, forensic_pathology, infanticide, viability, hydrostatic_test, ossification_centers, SIDS, foetus, medicolegal_autopsy]
+tags: []
 subject: Forensic Medicine
 topic: Autopsy
 up: 67
 ---
 
-# [[Autopsy]] > Autopsy of foetus or infant
+# Autopsy of foetus or infant
 
 ### Objectives of Foetal/Infant Autopsy
 The primary medicolegal objectives when examining the body of a foetus or infant are to determine:
 1.  **Viability:** Was the foetus capable of independent existence?
-2.  **Nature of Birth:** Was it [[Live birth]] (born alive) or [[Dead born]] (intrauterine death) or [[Stillborn]] (died during birth)?
+2.  **Nature of Birth:** Was it Live birth (born alive) or Dead born (intrauterine death) or [[Stillbirth vs Live Birth|Stillborn]] (died during birth)?
 3.  **Cause of Death:** Natural (e.g., congenital anomalies), Accidental (e.g., cord around neck), or Homicidal (Infanticide).
 4.  **Identity:** If the body is unknown or abandoned.
 5.  **Time since death** and **Time since birth**.
@@ -45,14 +45,14 @@ Viability usually accepted at **210 days (7 months)** of gestation.
 *   **Mummification:** Drying begins at the tip; falls off by 5–7 days.
 
 **4. Signs of Maceration (Intrauterine Death)**
-If the foetus died in utero and remained there for 3–4 days (sterile autolysis), it shows [[Maceration]]:
+If the foetus died in utero and remained there for 3–4 days (sterile autolysis), it shows Maceration:
 *   **Skin Slippage:** Epidermis peels off easily exposing raw red dermis.
 *   **Overlapping of Skull Bones:** Due to liquefaction of brain (**Spalding’s Sign** on X-ray).
 *   **Discoloration:** Body appears brownish-red; soft and flaccid.
 *   **Odor:** Distinctive sour/rancid smell (not putrid unless infected).
 
 **5. Injuries**
-*   Differentiate birth trauma (e.g., [[Caput succedaneum]], [[Cephalhematoma]]) from inflicted violence.
+*   Differentiate birth trauma (e.g., Caput succedaneum, Cephalhematoma) from inflicted violence.
 *   Look for nail marks around the mouth/nose (suggesting **Smothering**).
 *   Check neck for ligature marks (suggesting **Strangulation** or cord loop).
 
@@ -84,7 +84,7 @@ If the foetus died in utero and remained there for 3–4 days (sterile autolysis
     3.  Separate lungs and place them in water.
     4.  Cut lungs into small lobes/pieces and place in water.
     5.  **Crucial Step:** Squeeze the pieces under water to remove decomposition gases and release. If they still float, it indicates residual air in alveoli (Positive for live birth).
-*   **False Positives:** [[Putrefaction]] (gas bubbles), artificial respiration.
+*   **False Positives:** Putrefaction (gas bubbles), artificial respiration.
 *   **False Negatives:** Atelectasis, pneumonia, pulmonary edema.
 
 > [!warning] Diagram Alert
@@ -163,4 +163,41 @@ Used to estimate the age of the foetus. Slice the bone/cartilage to look for a r
 *   **Placenta:** If available, check for infarcts or abnormalities.
 
 ---
-**Previous:** [[Autopsy Techniques]]  **Next:** [[Model Autopsy Proforma External Examination Findings and interpretation]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

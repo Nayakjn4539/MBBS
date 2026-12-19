@@ -5,16 +5,15 @@ subject: Forensic Medicine
 topic: Cardiac Poisons
 up: 233
 ---
+# Hydrocyanic Acid
 
-# [[Cardiac Poisons]] > Hydrocyanic Acid
-
-### [[Hydrocyanic Acid]] (Cyanide)
+### Hydrocyanic Acid (Cyanide)
 
 Hydrocyanic acid (HCN) is a highly toxic chemical, classified as a chemical asphyxiant, though often grouped with cardiac poisons due to rapid circulatory collapse. It is also known as **Prussic Acid**, **Cyanogen**, or **Scheele's Acid** (4% solution).
 
 #### 1. Physical Properties and Sources
 *   **State:** Can exist as gas (Hydrogen cyanide), liquid (Hydrocyanic acid), or solid salts (Potassium Cyanide - KCN, Sodium Cyanide - NaCN).
-*   **Odor:** Distinct odour of **[[Bitter Almonds]]**.
+*   **Odor:** Distinct odour of **Bitter Almonds**.
     *   *Note:* About **20-40% of the population cannot perceive this smell** due to a sex-linked recessive trait.
 *   **Sources:**
     *   **Plants:** Bitter almonds, cherry laurel, cassava, bamboo shoots, immature linseed (contain cyanogenic glycosides).
@@ -22,8 +21,8 @@ Hydrocyanic acid (HCN) is a highly toxic chemical, classified as a chemical asph
     *   **Combustion:** Burning of plastics, polyurethane foam (household fires).
 
 #### 2. Mechanism of Action
-Cyanide causes **[[Histotoxic Anoxia]]** (Cytotoxic Anoxia).
-1.  **Cytochrome Inhibition:** The Cyanide ion (CN⁻) has a high affinity for the **Ferric iron (Fe³⁺)** in the mitochondrial **[[Cytochrome Oxidase]]** enzyme system.
+Cyanide causes **Histotoxic Anoxia** (Cytotoxic Anoxia).
+1.  **Cytochrome Inhibition:** The Cyanide ion (CN⁻) has a high affinity for the **Ferric iron (Fe³⁺)** in the mitochondrial **Cytochrome Oxidase** enzyme system.
 2.  **Cellular Halt:** It inhibits the enzyme, blocking the final step of oxidative phosphorylation.
 3.  **Result:** Cells cannot utilize oxygen even though the blood is fully oxygenated. Aerobic metabolism stops, anaerobic glycolysis takes over, leading to lactic acidosis and cell death.
 
@@ -53,7 +52,7 @@ The symptoms appear dramatically fast.
 #### 5. Diagnosis
 *   **Smell:** Bitter almond odor in breath.
 *   **Blood Gas:** Narrow arterial-venous oxygen difference (high venous O2).
-*   **Lab Test:** **[[Lee-Jones Test]]** on stomach aspirate (positive result = greenish-blue color).
+*   **Lab Test:** **Lee-Jones Test** on stomach aspirate (positive result = greenish-blue color).
 
 #### 6. Management and Treatment
 Speed is critical. Treatment is based on dissociating cyanide from cytochrome oxidase.
@@ -61,12 +60,12 @@ Speed is critical. Treatment is based on dissociating cyanide from cytochrome ox
 **The Cyanide Antidote Kit (Lilly Kit) Protocol:**
 | Step | Drug | Route | Mechanism of Action |
 | :--- | :--- | :--- | :--- |
-| **1** | **[[Amyl Nitrite]]** | Inhalation | Forms Methemoglobin (Fe³⁺). Cyanide prefers Met-Hb over Cytochrome Oxidase, forming **Cyanmethemoglobin**. |
+| **1** | **Amyl Nitrite** | Inhalation | Forms Methemoglobin (Fe³⁺). Cyanide prefers Met-Hb over Cytochrome Oxidase, forming **Cyanmethemoglobin**. |
 | **2** | **Sodium Nitrite** | IV (0.3g) | Potentiates Methemoglobin formation to trap more cyanide. |
-| **3** | **Sodium Thiosulfate** | IV (25g) | Provides sulfur groups. Enzyme **[[Rhodanase]]** converts Cyanmethemoglobin to **Thiocyanate** (non-toxic and excreted in urine). |
+| **3** | **Sodium Thiosulfate** | IV (25g) | Provides sulfur groups. Enzyme **Rhodanase** converts Cyanmethemoglobin to **Thiocyanate** (non-toxic and excreted in urine). |
 
 **Alternative/Newer Antidotes:**
-*   **[[Hydroxocobalamin]] (Vit B12a):** Combines with cyanide to form **Cyanocobalamin** (Vitamin B12), which is non-toxic. Dose: 4-5g IV. Safe and effective.
+*   **Hydroxocobalamin (Vit B12a):** Combines with cyanide to form **Cyanocobalamin** (Vitamin B12), which is non-toxic. Dose: 4-5g IV. Safe and effective.
 *   **Dicobalt Edetate (Kelocyanor):** Chelates cyanide directly. Effective but toxic.
 *   **4-DMAP (4-Dimethylaminophenol):** Rapid methemoglobin former (used in Europe).
 
@@ -101,8 +100,43 @@ Speed is critical. Treatment is based on dissociating cyanide from cytochrome ox
 *   **Judicial Execution:** Used in gas chambers (generating HCN gas by dropping NaCN pellets into acid).
 *   **Warfare:** Used as **Zyklon B** by Nazis in WWII.
 
----
-tags: #forensic_toxicology #cardiac_poisons #asphyxiants #cyanide #hydrocyanic_acid #bitter_almond_smell #postmortem_staining #lee_jones_test #cyanide_antidote_kit #medicolegal_autopsy #methemoglobin #cytochrome_oxidase
 
 ---
-**Previous:** [[Digitalis]]  **Next:** [[Carbon Monoxide]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

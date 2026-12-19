@@ -1,27 +1,27 @@
 ---
 status: pending
-tags: [Clinical_Examination, Knee_Joint, Orthopedics, Meniscus, Ligaments, ACL, PCL, Sports_Medicine]
+tags: []
 subject: Orthopaedics
 topic: Clinical Examination
 up: 214
 ---
 
-# [[Clinical Examination]] > Examination of Knee
+# Examination of Knee
 
 ### Clinical Assessment of the Knee
 
-The clinical examination of the [[Knee Joint]] follows the standard orthopedic sequence: Look, Feel, Move, and Special Tests. It focuses on identifying pathology in the bones, ligaments, menisci, and extensor mechanism.
+The clinical examination of the [[X-ray findings for lower limb#Knee Joint|Knee Joint]] follows the standard orthopedic sequence: Look, Feel, Move, and Special Tests. It focuses on identifying pathology in the bones, ligaments, menisci, and extensor mechanism.
 
 #### 1. History Taking
 Key symptoms guide the physical examination:
 *   **Pain:** Determine if generalized (inflammatory/degenerative) or localized (mechanical).
-    *   *Anterior pain:* [[Patellofemoral joint]] pathology or [[Patellar tendinopathy]] ("Jumper's knee").
+    *   *Anterior pain:* Patellofemoral joint pathology or Patellar tendinopathy ("Jumper's knee").
     *   *Medial/Lateral pain:* Meniscal or collateral ligament injury.
 *   **Swelling:**
-    *   *Immediate (0-2 hours):* Suggests [[Haemarthrosis]] (blood). Causes: [[Anterior Cruciate Ligament]] (ACL) tear, osteochondral fracture, or peripheral meniscal tear.
+    *   *Immediate (0-2 hours):* Suggests Haemarthrosis (blood). Causes: Anterior Cruciate Ligament (ACL) tear, osteochondral fracture, or peripheral meniscal tear.
     *   *Delayed (6-24 hours):* Suggests synovial effusion (serous fluid). Causes: Meniscal tears or reactive synovitis.
 *   **Locking:**
-    *   **True Locking:** The knee gets stuck in flexion and cannot fully extend due to a mechanical block (e.g., Bucket-handle tear of [[Meniscus]], Loose body). Unlocking may be sudden.
+    *   **True Locking:** The knee gets stuck in flexion and cannot fully extend due to a mechanical block (e.g., Bucket-handle tear of Meniscus, Loose body). Unlocking may be sudden.
     *   **Pseudo-locking:** Restriction due to pain or muscle spasm, often seen in acute injury or [[Chondromalacia patellae]].
 *   **Giving Way:** Suggests instability (ACL deficiency) or reflex inhibition of the quadriceps due to pain (patellofemoral issues).
 
@@ -32,7 +32,7 @@ Examination begins with the patient standing (for alignment) and walking (gait),
 
 *   **Gait:**
     *   **Antalgic Gait:** Short stance phase on the painful leg.
-    *   **Hand-Knee Gait:** Patient pushes the thigh back with a hand to lock the knee in extension (indicates [[Quadriceps]] weakness).
+    *   **Hand-Knee Gait:** Patient pushes the thigh back with a hand to lock the knee in extension (indicates Quadriceps weakness).
 *   **Deformity (Alignment):**
     *   **Genu Valgum:** "Knock-knees" (distal part lateral).
     *   **Genu Varum:** "Bow-legs" (distal part medial).
@@ -53,9 +53,9 @@ Always compare with the normal side.
 
 *   **Temperature:** Assess for warmth using the back of the hand (inflammation/infection).
 *   **Tenderness:** Palpate specific landmarks:
-    *   **Joint Line:** Tenderness here is the most sensitive sign for [[Meniscal Tear]].
+    *   **Joint Line:** Tenderness here is the most sensitive sign for Meniscal Tear.
     *   **Collateral Ligaments:** Tenderness at femoral or tibial attachments suggests sprain.
-    *   **Tibial Tuberosity:** Tenderness suggests [[Osgood-Schlatter Disease]].
+    *   **Tibial Tuberosity:** Tenderness suggests Osgood-Schlatter Disease.
 *   **Synovial Thickening:** Feels "doughy" or boggy. The fingers slip off the patella edges rather than grasping it firmly.
 
 **Tests for Effusion (Fluid in the Joint):**
@@ -101,7 +101,7 @@ The meniscus is fibrocartilage; tears often cause mechanical symptoms.
 *   **Positive Sign:** Joint line pain or locking.
 
 ##### B. Tests for Cruciate Ligaments (Stability)
-[[Anterior Cruciate Ligament]] (ACL) and [[Posterior Cruciate Ligament]] (PCL) prevent anteroposterior translation.
+Anterior Cruciate Ligament (ACL) and Posterior Cruciate Ligament (PCL) prevent anteroposterior translation.
 
 **1. Lachman Test (Gold Standard for ACL)**
 *   **Technique:** Knee flexed 20-30°. Stabilize femur with one hand, pull tibia anteriorly with the other.
@@ -131,7 +131,7 @@ The meniscus is fibrocartilage; tears often cause mechanical symptoms.
 > Drawing comparing Anterior Drawer and Lachman test hand positions
 
 ##### C. Tests for Collateral Ligaments
-[[Medial Collateral Ligament]] (MCL) and [[Lateral Collateral Ligament]] (LCL).
+Medial Collateral Ligament (MCL) and Lateral Collateral Ligament (LCL).
 
 **1. Valgus Stress Test (MCL)**
 *   **Technique:** Knee flexed 30°. Apply force pushing the knee inward (valgus) while stabilizing the ankle.
@@ -148,12 +148,12 @@ The meniscus is fibrocartilage; tears often cause mechanical symptoms.
 **1. Patellar Apprehension Test (Fairbank’s)**
 *   **Technique:** Push the patella laterally while the knee is slightly flexed.
 *   **Positive Sign:** Patient contracts quadriceps and looks apprehensive/anxious (fearing dislocation).
-*   **Clinical Implication:** Recurrent [[Patellar Dislocation]].
+*   **Clinical Implication:** Recurrent Patellar Dislocation.
 
 **2. Patellar Grinding Test (Clarke’s Sign)**
 *   **Technique:** Press patella against the femur and ask patient to contract quadriceps.
 *   **Positive Sign:** Retropatellar pain.
-*   **Clinical Implication:** [[Chondromalacia Patellae]] or Patellofemoral arthritis.
+*   **Clinical Implication:** Chondromalacia Patellae or Patellofemoral arthritis.
 
 ---
 
@@ -174,4 +174,41 @@ The meniscus is fibrocartilage; tears often cause mechanical symptoms.
 | **Patella** | Apprehension Test | Fear of dislocation |
 
 ---
-**Previous:** [[Examination of Hip]]  **Next:** [[Examination of Ankle and Foot]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

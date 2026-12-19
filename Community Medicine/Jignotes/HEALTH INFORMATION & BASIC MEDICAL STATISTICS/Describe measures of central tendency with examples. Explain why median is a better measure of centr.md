@@ -1,16 +1,16 @@
 ---
 status: pending
-tags: [Biostatistics, CentralTendency, MeanMedianMode, DataDispersion, PublicHealth]
+tags: []
 subject: Community Medicine
 topic: HEALTH INFORMATION & BASIC MEDICAL STATISTICS
 up: 405
 ---
 
-# [[HEALTH INFORMATION & BASIC MEDICAL STATISTICS]] > Describe measures of central tendency with examples. Explain why median is a better measure of central tendency in a widely dispersed data.
+# Describe measures of central tendency with examples. Explain why median is a better measure of central tendency in a widely dispersed data.
 
 ### Measures of Central Tendency
 
-An [[Average]] or a measure of central tendency is a value in a distribution around which other values are distributed. It provides a mental picture of the central value of a set of data.
+An Average or a measure of central tendency is a value in a distribution around which other values are distributed. It provides a mental picture of the central value of a set of data.
 
 There are three commonly used measures of central tendency:
 
@@ -25,7 +25,7 @@ This is the most widely used measure in statistical calculations. It is calculat
 
 *   **Characteristics:**
     *   It utilizes **all** the observations in the data.
-    *   It is mathematically operative and essential for calculating [[Standard Deviation]] and tests of significance.
+    *   It is mathematically operative and essential for calculating [[Community Medicine/Jignotes/HEALTH INFORMATION & BASIC MEDICAL STATISTICS/Standard deviation]] and tests of significance.
     *   **Disadvantage:** It is unduly influenced by extreme values (outliers).
 
 *   **Example:**
@@ -69,7 +69,7 @@ The mode is the most frequently occurring value in a series of observations. It 
 
 **Clinical Relevance:**
 *   **Mean:** Used for parameters like height, weight, and blood pressure in normal populations.
-*   **Median:** Used for [[Survival Time]] in cancer studies or incubation periods, which are often skewed.
+*   **Median:** Used for Survival Time in cancer studies or incubation periods, which are often skewed.
 *   **Mode:** Used to describe the most common symptom or the peak of an epidemic curve.
 
 ---
@@ -121,7 +121,43 @@ Data: 5, 5, 5, 7, 10, 20, **102**
 *   **M**edian = **M**iddle Value
 *   **M**ode = **M**ost Popular
 
----
 
 ---
-**Previous:** [[Feasibility of record linkage as a source of Health information]]  **Next:** [[What is sampling What are the different types of sampling Describe them briefly with their advantage]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

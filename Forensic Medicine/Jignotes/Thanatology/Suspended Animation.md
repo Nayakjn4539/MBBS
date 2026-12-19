@@ -1,25 +1,23 @@
 ---
 status: pending
-tags: [SuspendedAnimation, ApparentDeath, Thanatology, ForensicMedicine, Resuscitation, Hypothermia, Yoga]
+tags: []
 subject: Forensic Medicine
 topic: Thanatology
 up: 48
 ---
 
-# [[Thanatology]] > Suspended Animation
-
-### Suspended Animation
+# Suspended Animation
 
 **Definition**
 Suspended animation is a condition in which the vital functions of the body (circulation, respiration, and brain function) are reduced to such a minimum level that they are **consistent with life**, but are **imperceptible** to ordinary clinical examination.
 *   The person appears apparently dead, but life is still present.
 *   This state can last from a few seconds to minutes, or even hours.
-*   **Synonyms:** [[Apparent Death]], Living Cadavers.
+*   **Synonyms:** Apparent Death, Living Cadavers.
 
 **Pathophysiology**
 *   The metabolic rate of the body is drastically reduced.
 *   The oxygen requirement of individual cells is satisfied through the **dissolved oxygen** in body fluids, rather than active circulation and respiration.
-*   The tissues tolerate this state of minimal oxygen consumption for a variable period without undergoing [[Molecular Death]].
+*   The tissues tolerate this state of minimal oxygen consumption for a variable period without undergoing Molecular Death.
 
 ---
 
@@ -36,18 +34,18 @@ Suspended animation can be classified into two types: **Voluntary** and **Involu
 This occurs in various medical conditions where vital functions are depressed.
 
 **Mnemonic: NEW HDTV**
-*   **N** - **N**ewborns ([[Asphyxia neonatorum]]/Stillbirths).
+*   **N** - **N**ewborns (Asphyxia neonatorum/Stillbirths).
 *   **E** - **E**lectrocution.
 *   **W** - **W**asting diseases (e.g., Cholera, Typhoid).
 *   **H** - **H**ypothermia (Cold preserves tissues and reduces metabolic demand).
-*   **D** - **D**rowning ([[Near Drowning]]/Immersion syndrome) & **D**rugs (CNS depressants like [[Barbiturates]], [[Opioids]], [[Alcohol]]).
+*   **D** - **D**rowning (Near Drowning/Immersion syndrome) & **D**rugs (CNS depressants like [[Barbiturates]], Opioids, Alcohol).
 *   **T** - **T**rauma (Severe head injury, [[Concussion]]).
 *   **V** - **V**agal Inhibition (Shock, Sunstroke, Insanity).
 
 ---
 
 ### Diagnosis and Confirmation of Death
-Since the vital signs are imperceptible, standard clinical examination (pulse, heart sounds, breath sounds) may be misleading. Specialized tests or observation is required to distinguish suspended animation from [[Somatic Death]].
+Since the vital signs are imperceptible, standard clinical examination (pulse, heart sounds, breath sounds) may be misleading. Specialized tests or observation is required to distinguish suspended animation from Somatic Death.
 
 | Feature | Suspended Animation | Clinical/Somatic Death |
 | :--- | :--- | :--- |
@@ -72,18 +70,55 @@ Since the vital signs are imperceptible, standard clinical examination (pulse, h
 ### Medicolegal Importance
 
 1.  **Premature Certification of Death:** A doctor may wrongly declare a living person dead, leading to professional negligence suits.
-2.  **Premature Disposal:** Risk of the person being buried or cremated while alive ([[Premature Burial]]).
+2.  **Premature Disposal:** Risk of the person being buried or cremated while alive (Premature Burial).
 3.  **Resuscitation:** In cases of suspended animation (especially electrocution, drowning, and newborns), **resuscitation must be attempted** and continued until positive signs of death (like rigor mortis or hypostasis) appear.
     *   *Guideline:* Do not declare a hypothermic patient dead until they are **warm and dead**.
-4.  **Organ Transplantation:** Crucial to differentiate from [[Brain Death]] to ensure organs are harvested only after legal death criteria are met.
+4.  **Organ Transplantation:** Crucial to differentiate from Brain Death to ensure organs are harvested only after legal death criteria are met.
 
 ---
 
 ### Management
 1.  **Do not hurry** to issue a death certificate if the cause of death is consistent with conditions causing suspended animation.
 2.  Start **active resuscitation** immediately (CPR, warming, oxygenation).
-3.  Observe the body for a sufficient duration until **definitive signs of death** (like [[Rigor Mortis]] or [[Postmortem Lividity]]) appear.
+3.  Observe the body for a sufficient duration until **definitive signs of death** (like Rigor Mortis or Postmortem Lividity) appear.
 4.  Perform ECG and EEG to confirm cessation of cardiac and brain activity.
 
 ---
-**Previous:** [[Organ Transplantation]]  **Next:** [[sudden death]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

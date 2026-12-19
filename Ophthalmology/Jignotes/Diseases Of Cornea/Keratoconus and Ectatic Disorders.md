@@ -1,19 +1,16 @@
 ---
 status: pending
-tags: [Keratoconus, Corneal_Ectasia, Ophthalmology, Cornea, Keratoglobus, Pellucid_Marginal_Degeneration, Hydrops, Corneal_Topography, C3R, Keratoplasty]
+tags: []
 subject: Ophthalmology
 topic: Diseases Of Cornea
 up: 72
 ---
-
-# [[Diseases Of Cornea]] > Keratoconus and Ectatic Disorders
-
 # Keratoconus and Ectatic Disorders
 
 ## 1. Keratoconus (Conical Cornea)
-
+![Keratoconus|364](https://www.aoa.org/AOA/Images/Patients/Keratoconus.jpg)
 ### Definition
-Keratoconus is a non-inflammatory, bilateral (85%), progressive ectatic condition of the [[cornea]] in its axial part. It usually starts at puberty and progresses slowly,,.
+Keratoconus is a non-inflammatory, bilateral (85%), progressive ectatic condition of the [[cornea]] in its axial part. It usually starts at puberty and progresses slowly.
 
 ### Etiology and Pathogenesis
 *   **Etiology:** Multifactorial involving heredity, developmental defects, and endocrine factors.
@@ -23,17 +20,17 @@ Keratoconus is a non-inflammatory, bilateral (85%), progressive ectatic conditio
 ### Associations
 Keratoconus is frequently associated with systemic and ocular conditions:
 *   **Systemic:**
-    *   [[Down syndrome]],.
-    *   [[Marfan syndrome]],.
-    *   [[Ehlers-Danlos syndrome]],.
+    *   [[Down syndrome]].
+    *   [[Marfan syndrome]].
+    *   [[Ehlers-Danlos syndrome]].
     *   [[Osteogenesis imperfecta]].
     *   Atopy (Asthma, Eczema, Hay fever).
 *   **Ocular:**
-    *   [[Vernal Keratoconjunctivitis]] (VKC),.
-    *   [[Blue sclera]].
-    *   [[Retinitis Pigmentosa]].
+    *   [[Vernal Keratoconjunctivitis]] (VKC).
+    *   Blue sclera.
+    *   [[Retinitis Pigmentosa and Night Blindness|Retinitis Pigmentosa]].
     *   [[Ectopia lentis]].
-    *   [[Aniridia]].
+    *   Aniridia.
     *   Leber's congenital amaurosis.
 
 **Mnemonic for Associations:** **DOWN** with **MAR**s **AT** **E**ight
@@ -44,85 +41,97 @@ Keratoconus is frequently associated with systemic and ocular conditions:
 
 ### Clinical Features
 **Symptoms:**
-*   Defective vision due to progressive **myopia** and **irregular astigmatism**,.
+*   Defective vision due to progressive **myopia** and **irregular astigmatism**.
 *   Frequent change of glasses.
-*   Visual distortion, glare, and halos around lights,.
-*   Monocular diplopia or polyopia,.
+*   Visual distortion, glare, and halos around lights.
+*   Monocular diplopia or polyopia.
 
 **Signs:**
 These are critical for diagnosis, often requiring slit-lamp examination and other tools.
 
 1.  **Direct Ophthalmoscopy:**
-    *   **Oil Droplet Reflex:** An annular dark shadow separates the central and peripheral areas (Charleaux sign),.
+    *   **Oil Droplet Reflex:** An annular dark shadow separates the central and peripheral areas (Charleaux sign).
+      ![Charleaux Sign](https://i0.wp.com/entokey.com/wp-content/uploads/2019/10/f004018-003-9780323528191.jpg?w=960&ssl=1)
 2.  **Retinoscopy:**
-    *   **Yawning or Scissoring Reflex:** The red reflex appears to split like a pair of scissors closing,,.
-3.  **Slit-Lamp Examination:**
-    *   **Stromal Thinning:** Central or paracentral (usually inferior to center),.
-    *   **[[Fleischer’s Ring]]:** A brownish ring at the base of the cone due to **iron deposition** in the epithelium (best seen with cobalt blue filter),,,.
-    *   **[[Vogt’s Striae]]:** Fine, vertical, deep stromal stress lines that disappear on digital pressure,,.
-    *   **Prominent Corneal Nerves:** Visible due to corneal thinning,.
-4.  **External/Profile Signs:**
-    *   **[[Munson’s Sign]]:** Localized V-shaped bulging of the lower lid when the patient looks down,,,.
-    *   **[[Rizzuti’s Sign]]:** When light is shone from the temporal side, it focuses as a bright arrowhead pattern on the nasal limbus,.
+    *   **[Yawning or Scissoring Reflex](https://d31g6oeq0bzej7.cloudfront.net/AAO.production/video/6e285ac2-5cd7-4977-b0d8-0352e01fd684/Stetler_KeratoconusRetinoscopy.m3u8):** The red reflex appears to split like a pair of scissors closing.
 
-> [!warning] Diagram Alert
-> Drawing of cornea showing Munson's sign (V-shape lower lid on downgaze) and Fleischer's ring location
+3.  **Slit-Lamp Examination:**
+    *   **Stromal Thinning:** Central or paracentral (usually inferior to center).
+      ![stromal thinning under slit lamp](https://i.pinimg.com/1200x/c7/42/03/c742036d045c48b183ac20970e9785d4.jpg)
+    *   **Fleischer’s Ring:** A brownish ring at the base of the cone due to **iron deposition** in the epithelium (best seen with cobalt blue filter).
+      ![Fliescher's Ring](https://cdn.sanity.io/images/51cpf7jm/production/a12aa8e955068cee5ccfe1a152fb8415777c553c-315x230.png)
+    *   **Vogt’s Striae:** Fine, vertical, deep stromal stress lines that disappear on digital pressure.
+      ![Vogt's Striae](https://cdn.sanity.io/images/51cpf7jm/production/d00b934d5a0e2358e5fd092ffdff34cf98610749-311x329.png)
+    *   **Prominent Corneal Nerves:** Visible due to corneal thinning.
+      ![Prominent corneal nerves|314](https://eyewiki-images.s3.us-east-va.perf.cloud.ovh.us/a/ae/Corneal_Nerves.jpg)
+4.  **External/Profile Signs:**
+    *   **Munson’s Sign:** Localized V-shaped bulging of the lower lid when the patient looks down.
+      ![Munson's Sign](https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Keratoconus-with-Munsons-sign-USA-1965.jpg/250px-Keratoconus-with-Munsons-sign-USA-1965.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail)
+    *   **Rizzuti’s Sign:** When light is shone from the temporal side, it focuses as a bright arrowhead pattern on the nasal limbus.
+      ![Rizutti's Sign|254](https://www.societesmio.ma/eyeimages/6668389897ae2.jpg)
 
 ### Morphological Classification
 Based on the shape and size of the cone,:
-| Type | Characteristics |
-| :--- | :--- |
-| **Nipple Cone** | Small size (<5 mm), steep curvature, central. |
-| **Oval Cone** | Larger (5–6 mm), ellipsoid, displaced inferotemporally. |
-| **Globus Cone** | Very large (>6 mm), involves over 75% of cornea. |
+
+| Type            | Characteristics                                         |
+| :-------------- | :------------------------------------------------------ |
+| **Nipple Cone** | Small size (<5 mm), steep curvature, central.           |
+| **Oval Cone**   | Larger (5–6 mm), ellipsoid, displaced inferotemporally. |
+| **Globus Cone** | Very large (>6 mm), involves over 75% of cornea.        |
 
 ### Complications: Acute Hydrops
-*   **Pathogenesis:** Sudden rupture of [[Descemet’s membrane]] leads to influx of aqueous humor into the stroma,.
+*   **Pathogenesis:** Sudden rupture of Descemet’s membrane leads to influx of aqueous humor into the stroma.
 *   **Presentation:** Sudden onset of corneal edema, marked defective vision, pain, photophobia, and lacrimation.
-*   **Outcome:** Usually heals with scarring (Leucoma), which may flatten the cornea but reduces vision if central,.
+*   **Outcome:** Usually heals with scarring (Leucoma), which may flatten the cornea but reduces vision if central.
 
 ### Investigations
-1.  **[[Corneal Topography]] (Videokeratography):** The most sensitive method for detecting early keratoconus (*Forme Fruste*). It shows steepening of the cornea (usually inferior),,.
-2.  **[[Keratometry]]:** Shows irregular astigmatism and high K values (>48 D is mild, >54 D is severe). Mires appear distorted/pulsating,,.
-3.  **[[Pachymetry]]:** Demonstrates corneal thinning,.
+1.  **Corneal Topography (Videokeratography):** The most sensitive method for detecting early keratoconus (*Forme Fruste*). It shows steepening of the cornea (usually inferior).
+   ![Corneal Topography in keratoconus|571](https://i0.wp.com/entokey.com/wp-content/uploads/2022/10/f14-05-9780323759786.jpg?w=960&ssl=1)
+2.  **[[Keratometry]]:** Shows irregular astigmatism and high K values (>48 D is mild, >54 D is severe). Mires appear distorted/pulsating.
+   ![normal and distorted cornea|408](https://www.drbleonard.com/wp-content/uploads/2021/04/keratometer.jpg)
+   ![Cornea in keratoconus using topographer|411](https://www.drbleonard.com/wp-content/uploads/2021/04/topographer.jpg)
+3.  **Pachymetry:** Demonstrates corneal thinning.
 
 ### Management
 **Optical Management:**
 1.  **Spectacles:** Useful only in very early stages.
 2.  **Contact Lenses:**
-    *   **Rigid Gas Permeable (RGP) Lenses:** Mainstay for visual rehabilitation as they mask irregular astigmatism,.
+    *   **Rigid Gas Permeable (RGP) Lenses:** Mainstay for visual rehabilitation as they mask irregular astigmatism.
     *   **Scleral Lenses (e.g., Rose-K):** For moderate to advanced cases.
+    ![contact lenses|465](https://media.visiondirect.co.uk/cms/caas/v1/media/513330/data/5c18d4957a84bb61dd32911664da2018/landscape_ratio1x1/1376/ch-4565-vd-web-blog-what-are-scleral-contact-lenses-inline-1-uk.jpg)
 
 **Surgical Management:**
-1.  **[[Corneal Collagen Cross-Linking]] (C3R/CXL):**
+1.  **Corneal Collagen Cross-Linking (C3R/CXL):**
     *   **Mechanism:** Uses **Riboflavin (Vitamin B2)** drops and **UV-A radiation** (370 nm) to form covalent bonds between collagen fibrils.
-    *   **Indication:** To **halt the progression** of the disease (Best initial treatment for progressive cases),,,.
-2.  **Intrastromal Corneal Ring Segments ([[INTACS]]):**
-    *   PMMA rings inserted into stroma to flatten the central cornea,.
+    *   **Indication:** To **halt the progression** of the disease (Best initial treatment for progressive cases).
+2.  **Intrastromal Corneal Ring Segments (INTACS):**
+    *   PMMA rings inserted into stroma to flatten the central cornea.
 3.  **[[Keratoplasty]] (Corneal Transplantation):**
     *   Indicated when contact lenses fail or in presence of apical scarring.
-    *   **Deep Anterior Lamellar Keratoplasty ([[DALK]]):** Preferred if endothelium is healthy (reduces rejection risk),.
-    *   **Penetrating Keratoplasty ([[PK]]):** Full-thickness graft,,.
+    *   **Deep Anterior Lamellar Keratoplasty (DALK):** Preferred if endothelium is healthy (reduces rejection risk).
+    *   **Penetrating Keratoplasty (PK):** Full-thickness graft.
 
 ---
 
 ## 2. Keratoglobus
+![Keratoglobus|333](https://eyewiki-images.s3.us-east-va.perf.cloud.ovh.us/1/1e/Keratoglobus.jpg)
 A rare, congenital, non-progressive ectatic disorder.
-
-*   **Features:** Bilateral hemispherical protrusion and thinning of the **entire cornea** (limbus to limbus),.
+*   **Features:** Bilateral hemispherical protrusion and thinning of the **entire cornea** (limbus to limbus).
 *   **Genetics:** Familial, Autosomal Recessive.
-*   **Difference from Buphthalmos:** In Keratoglobus, IOP is normal, angle is normal, and there is no optic disc cupping,.
-*   **Associations:** [[Blue sclera]], Leber's congenital amaurosis, [[Ehlers-Danlos syndrome]],.
+*   **Difference from Buphthalmos:** In Keratoglobus, IOP is normal, angle is normal, and there is no optic disc cupping.
+*   **Associations:** Blue sclera, Leber's congenital amaurosis, Ehlers-Danlos syndrome.
 *   **Risk:** Extremely thin cornea is highly susceptible to rupture with mild trauma.
 
 ---
 
 ## 3. Pellucid Marginal Degeneration (PMD)
 A bilateral, non-inflammatory ectatic condition.
-
-*   **Site:** Painless thinning of the **inferior peripheral cornea** (typically 4 to 8 o'clock position),.
-*   **Presentation:** The cornea *above* the area of thinning protrudes, causing high **against-the-rule astigmatism**,.
-*   **Signs:** No lipid deposition or vascularization (unlike Terrien's marginal degeneration).
+![pellucid marginal degeneration|368](https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/The_eye_%26_I.jpg/250px-The_eye_%26_I.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail)
+![Slit lamp pellucid marginal corneal degeneration|366](https://webeye.ophth.uiowa.edu/eyeforum/atlas/pages/Pellucid-marginal-degeneration/pellucid-OD-LRG.PNG)
+*   **Site:** Painless thinning of the **inferior peripheral cornea** (typically 4 to 8 o'clock position).
+*   **Presentation:** The cornea *above* the area of thinning protrudes, causing high **against-the-rule astigmatism**.
+*   **Signs:** No lipid deposition or vascularization (unlike Terrien's marginal degeneration^[Terrien's marginal degeneration (TMD) is a rare, slowly progressive, non-inflammatory eye disorder characterized by the peripheral thinning of the corneal stroma, typically starting superiorly and leading to high against-the-rule astigmatism]).
+  ![Terrien's Marginal Degeneration|360](https://webeye.ophth.uiowa.edu/eyeforum/atlas/LARGE/Terriens3L.jpg)
 *   **Topography:** Classic "Crab-claw" or "Kissing birds" pattern.
 
 ---
@@ -144,11 +153,46 @@ A bilateral, non-inflammatory ectatic condition.
 | **Astigmatism** | Irregular | Irregular | Against-the-rule | High Astigmatism |
 | **Protrusion** | Cone shaped | Globular | Protrusion *above* thinning | Ectasia in late stages |
 
-*Ref:,,,*
-
 ---
 **Clinical Implication:**
 In a young patient presenting with frequent changes in glasses and high cylinder power, always suspect **Keratoconus**. Perform a **Corneal Topography** early. Avoid LASIK in these patients as it can precipitate corneal ectasia.
 
 ---
-**Previous:** [[Interstitial Keratitis]]  **Next:** [[Corneal Dystrophies]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

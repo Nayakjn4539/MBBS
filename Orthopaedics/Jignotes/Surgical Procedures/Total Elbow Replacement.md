@@ -1,16 +1,16 @@
 ---
 status: pending
-tags: [TotalElbowReplacement, Arthroplasty, RheumatoidArthritis, OrthopedicSurgery, JointReplacement, UlnarNerve]
+tags: []
 subject: Orthopaedics
 topic: Surgical Procedures
 up: 233
 ---
 
-# [[Surgical Procedures]] > Total Elbow Replacement
+# Total Elbow Replacement
 
 ### Total Elbow Replacement (TER)
 
-**Total Elbow Replacement**, also known as [[Total Elbow Arthroplasty]] (TEA), is a surgical procedure utilized to relieve pain and restore function in a damaged elbow joint. While less common than hip or knee replacements, it is a salvage procedure that offers significant functional improvement for patients with severe joint destruction.
+**Total Elbow Replacement**, also known as Total Elbow Arthroplasty (TEA), is a surgical procedure utilized to relieve pain and restore function in a damaged elbow joint. While less common than hip or knee replacements, it is a salvage procedure that offers significant functional improvement for patients with severe joint destruction.
 
 > [!warning] Diagram Alert
 > AP and Lateral X-ray views of a Total Elbow Replacement showing the humeral and ulnar components linked by a hinge
@@ -21,12 +21,12 @@ up: 233
 
 The primary indication for TER is severe pain and limitation of motion that has failed conservative management.
 
-1.  **[[Rheumatoid Arthritis]] (RA):** This is the most common indication. RA causes severe erosive destruction of the joint surface and instability.
+1.  **[[Orthopaedics/Jignotes/Joint Disorders/Rheumatoid Arthritis]] (RA):** This is the most common indication. RA causes severe erosive destruction of the joint surface and instability.
 2.  **[[Osteoarthritis]] (OA):**
     *   **Post-traumatic OA:** Sequelae of distal humerus fractures.
     *   **Primary OA:** Less common in the elbow than weight-bearing joints.
 3.  **Trauma:**
-    *   Comminuted [[Distal Humerus Fractures]] in elderly patients with osteoporotic bone (where internal fixation is difficult or likely to fail).
+    *   Comminuted Distal Humerus Fractures in elderly patients with osteoporotic bone (where internal fixation is difficult or likely to fail).
     *   Distal humeral non-unions.
 4.  **Tumors:** Requiring resection of the elbow joint.
 5.  **Gross Instability:** Due to bone loss.
@@ -38,8 +38,8 @@ The primary indication for TER is severe pain and limitation of motion that has 
 ### Contraindications
 
 *   **Active Infection:** Absolute contraindication (e.g., active sepsis or history of recent septic arthritis).
-*   **Paralysis:** Loss of flexor (biceps/brachialis) or extensor ([[Triceps]]) function. A functioning triceps is crucial for the stability and function of the prosthesis.
-*   **Neuropathic Joint:** [[Charcot joint]].
+*   **Paralysis:** Loss of flexor (biceps/brachialis) or extensor (Triceps) function. A functioning triceps is crucial for the stability and function of the prosthesis.
+*   **Neuropathic Joint:** Charcot joint.
 *   **Young, High-Demand Patients:** Due to the risk of mechanical failure and loosening from heavy use.
 
 ---
@@ -53,7 +53,7 @@ Prostheses are generally classified based on the degree of constraint (stability
 | **Unconstrained (Unlinked)** | Relies on the patient's own soft tissues (ligaments/capsule) for stability. The humeral and ulnar components are not mechanically connected. | Patients with good bone stock and intact collateral ligaments. |
 | **Semiconstrained (Linked)** | The humeral and ulnar components are mechanically linked (often by a locking pin). The prosthesis provides stability ("sloppy hinge"). | Patients with significant bone loss or ligamentous insufficiency (common in RA and trauma). |
 
-*Note: [[Baksi's prosthesis]] is a specific type mentioned in orthopedic literature for elbow replacement.*
+*Note: Baksi's prosthesis is a specific type mentioned in orthopedic literature for elbow replacement.*
 
 ---
 
@@ -63,11 +63,11 @@ The procedure aims to replace the damaged articular surfaces of the distal humer
 
 #### 1. Anesthesia and Positioning
 *   **Anesthesia:** General anesthesia or regional block.
-*   **Positioning:** Lateral decubitus position with the arm over a bolster, or supine with the arm across the chest. A [[Tourniquet]] is applied to the upper arm.
+*   **Positioning:** Lateral decubitus position with the arm over a bolster, or supine with the arm across the chest. A Tourniquet is applied to the upper arm.
 
 #### 2. Approach
 *   **Posterior Approach:** A straight incision is made over the posterior aspect of the elbow, slightly lateral to the olecranon tip to avoid direct pressure on the scar later.
-*   **Ulnar Nerve Handling:** The [[Ulnar Nerve]] is identified, dissected, and carefully protected. It is often transposed anteriorly to prevent impingement or traction injury.
+*   **Ulnar Nerve Handling:** The [[Examination of Peripheral Nerves|Ulnar Nerve]] is identified, dissected, and carefully protected. It is often transposed anteriorly to prevent impingement or traction injury.
 
 #### 3. Deep Dissection
 *   **Triceps Management:** The triceps mechanism must be handled carefully. Techniques include:
@@ -81,7 +81,7 @@ The procedure aims to replace the damaged articular surfaces of the distal humer
 
 #### 5. Implantation
 *   **Trial Reduction:** Trial components are inserted to check for range of motion, stability, and proper tracking.
-*   **Cementing:** The canals are cleaned and dried. [[Polymethylmethacrylate]] (PMMA) bone cement is introduced, and the final components are inserted.
+*   **Cementing:** The canals are cleaned and dried. Polymethylmethacrylate (PMMA) bone cement is introduced, and the final components are inserted.
 *   **Linkage:** If a semiconstrained device is used, the humeral and ulnar components are linked via a pin or snap-fit mechanism.
 
 #### 6. Closure
@@ -121,4 +121,41 @@ The procedure aims to replace the damaged articular surfaces of the distal humer
     *   No impact loading (hammering, golfing).
 
 ---
-**Previous:** [[Shoulder Replacement]]  **Next:** [[Bone Biopsy Techniques]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

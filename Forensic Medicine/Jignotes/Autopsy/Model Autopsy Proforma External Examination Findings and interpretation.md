@@ -1,16 +1,16 @@
 ---
 status: pending
-tags: [autopsy, forensic_pathology, medicolegal_report, identification, postmortem_changes, injuries, mechanical_asphyxia, drowning, thanatology]
+tags: []
 subject: Forensic Medicine
 topic: Autopsy
 up: 68
 ---
 
-# [[Autopsy]] > Model Autopsy Proforma External Examination Findings and interpretation
+# Model Autopsy Proforma External Examination Findings and interpretation
 
 ### Model Autopsy Proforma: External Examination Findings
 
-The external examination is the most vital part of the [[medicolegal autopsy]] as it provides visual evidence of identity, time since death, and cause of death (trauma). It must be conducted systematically from head to toe.
+The external examination is the most vital part of the medicolegal autopsy as it provides visual evidence of identity, time since death, and cause of death (trauma). It must be conducted systematically from head to toe.
 
 #### 1. General Description and Identification
 This section establishes the identity and physical state of the body.
@@ -30,22 +30,22 @@ Clothing must be examined **before** removal.
 
 *   **Condition:** Intact, torn, unbuttoned, or disarrayed.
     *   *Note:* Correlation of tears in clothes with injuries on the body (e.g., stab cuts, bullet holes).
-*   **Stains:** [[Blood stains]] (direction of flow), seminal stains, mud, vomit, grease, or paint.
+*   **Stains:** Blood stains (direction of flow), seminal stains, mud, vomit, grease, or paint.
 *   **Foreign Material:** Trace evidence like glass, paint flakes, or gunpowder residue (blackening/tattooing).
 *   **Pockets:** Search for suicide notes, drugs, ID cards, or receipts.
 
 **Medicolegal Aspect:**
-In [[Firearm Injuries]], the clothing helps determine the range of fire (presence of scorching/blackening). In [[Sexual Offences]], stains and tears indicate struggle or non-consensual acts.
+In Firearm Injuries, the clothing helps determine the range of fire (presence of scorching/blackening). In Sexual Offences, stains and tears indicate struggle or non-consensual acts.
 
 #### 3. Post-Mortem Changes (Estimating Time Since Death)
-These findings help estimate the [[Postmortem Interval (PMI)]].
+These findings help estimate the Postmortem Interval (PMI).
 
 | Change | Observation to Record | Interpretation |
 | :--- | :--- | :--- |
 | **Cooling ([[Algor Mortis]])** | Rectal temperature vs. ambient temperature. Feel skin (warm/cold). | Helps estimate TSD (approx. 0.4°C to 0.7°C drop/hour). |
-| **[[Rigor Mortis]]** | Tested in jaw, neck, upper limbs, and lower limbs. | **Developing:** <12 hrs.<br>**Established:** 12–24 hrs.<br>**Passing off:** >24 hrs (variable by weather). |
-| **[[Postmortem Lividity]]** | **Color:** Bluish-purple (normal), Cherry red (CO), Pink (Cold/Cyanide).<br>**Site:** Dependent parts.<br>**Fixation:** Does it blanch on pressure? | Indicates position of body after death and cause of death (e.g., [[Carbon Monoxide]] poisoning). Fixed lividity suggests death >6–8 hrs. |
-| **[[Decomposition]]** | Greenish discoloration (RIF), marbling, skin slippage, bloating, purging. | Indicates late PMI. Marbling seen in 36–48 hours. |
+| **Rigor Mortis** | Tested in jaw, neck, upper limbs, and lower limbs. | **Developing:** <12 hrs.<br>**Established:** 12–24 hrs.<br>**Passing off:** >24 hrs (variable by weather). |
+| **Postmortem Lividity** | **Color:** Bluish-purple (normal), Cherry red (CO), Pink (Cold/Cyanide).<br>**Site:** Dependent parts.<br>**Fixation:** Does it blanch on pressure? | Indicates position of body after death and cause of death (e.g., [[Carbon Monoxide]] poisoning). Fixed lividity suggests death >6–8 hrs. |
+| **Decomposition** | Greenish discoloration (RIF), marbling, skin slippage, bloating, purging. | Indicates late PMI. Marbling seen in 36–48 hours. |
 
 **Mnemonic for Rigor Mortis order:** **"Nysten's Law"** — Starts from **Head** (eyelids/jaw) and moves **Down** to legs.
 
@@ -60,7 +60,7 @@ These findings help estimate the [[Postmortem Interval (PMI)]].
     *   Foreign bodies (mud, weeds, gag).
     *   Position of tongue (protruded/bitten between teeth).
     *   Smell (alcohol, insecticides like kerosene/garlic).
-*   **Ears:** Bleeding or CSF leak (indicates [[Basal Skull Fracture]]).
+*   **Ears:** Bleeding or CSF leak (indicates Basal Skull Fracture).
 *   **Genitals and Anus:**
     *   Urethral/vaginal discharge, semen, or blood.
     *   Injuries to perineum (rape/sodomy).
@@ -77,7 +77,7 @@ If the deceased was hospitalized, document:
 This is the most critical section for reconstruction of the crime. **All** injuries must be numbered and documented.
 
 **Parameters to Record for Each Injury:**
-1.  **Type:** [[Abrasion]], [[Contusion]], [[Laceration]], [[Incised Wound]], [[Stab Wound]], Firearm wound.
+1.  **Type:** [[Abrasion Collar|Abrasion]], Contusion, Laceration, Incised Wound, Stab Wound, Firearm wound.
 2.  **Site:** Exact anatomical location (distance from fixed landmarks like midline, heel, or nipple).
 3.  **Size:** Length, breadth, and depth (in metric units).
 4.  **Shape:** Linear, crescentic, irregular, circular.
@@ -90,17 +90,17 @@ This is the most critical section for reconstruction of the crime. **All** injur
 *   **Hesitation Cuts:** Multiple superficial parallel cuts on wrists/throat (seen in suicide).
 *   **Patterned Injuries:** Tyre marks (RTA), ligature mark (hanging), muzzle impression (contact gunshot).
 
-**> [!warning] Diagram Alert
-> Body Maps**
+> [!warning] Diagram Alert
+> Body Maps
 *Always indicate that injuries should be drawn on standard front and back body outline diagrams attached to the proforma for visual clarity.*
 
 #### 7. Interpretation of External Findings
 
 | Finding | Interpretation/Cause |
 | :--- | :--- |
-| **Petechial Hemorrhages** | Pinpoint bleeding on conjunctiva/face. Suggests **[[Mechanical Asphyxia]]** (throttling, strangulation) or coagulopathy. |
-| **Washerwoman's Hands** | Wrinkled, sodden skin on hands/feet. Suggests prolonged immersion in liquid (**[[Drowning]]**). |
-| **Cherry Red Lividity** | **[[Carbon Monoxide]]** poisoning or Cyanide poisoning (rarely cold exposure). |
+| **Petechial Hemorrhages** | Pinpoint bleeding on conjunctiva/face. Suggests **Mechanical Asphyxia** (throttling, strangulation) or coagulopathy. |
+| **Washerwoman's Hands** | Wrinkled, sodden skin on hands/feet. Suggests prolonged immersion in liquid (**Drowning**). |
+| **Cherry Red Lividity** | **Carbon Monoxide** poisoning or Cyanide poisoning (rarely cold exposure). |
 | **Frog-like Posture** | Pugilistic attitude due to heat stiffening. Indicates **[[Thermal Burns]]**. |
 | **Ligature Mark** | **Hanging:** Oblique, non-continuous, high up.<br>**Strangulation:** Transverse, continuous, low down. |
 | **Froth at Mouth** | **Fine, white, tenacious:** Drowning.<br>**Coarse:** Pulmonary edema/Opium poisoning. |
@@ -113,4 +113,41 @@ This is the most critical section for reconstruction of the crime. **All** injur
 5.  **Injuries:** Type, Size, Site, Antemortem character.
 
 ---
-**Previous:** [[Autopsy of foetus or infant]]  **Next:** [[Model Autopsy Proforma Internal Examination and Organ dissection]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

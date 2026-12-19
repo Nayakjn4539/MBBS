@@ -1,12 +1,12 @@
 ---
 status: pending
-tags: [FoodFortification, IodisedSalt, IDD, PublicHealthNutrition, PreventiveMedicine, NIDDCP, IronDeficiencyAnemia]
+tags: []
 subject: Community Medicine
 topic: NUTRITION AND HEALTH
 up: 300
 ---
 
-# [[NUTRITION AND HEALTH]] > Iodisation of salt is a good example of food fortification
+# Iodisation of salt is a good example of food fortification
 
 ### Iodisation of Salt: A Classic Example of Food Fortification
 
@@ -39,9 +39,9 @@ To ensure that the consumer receives the recommended daily allowance of iodine (
 | **At Consumer Level** | Not less than **15 ppm** | To ensure adequate physiological intake. |
 
 #### 4. Public Health Goal: Universal Salt Iodisation (USI)
-The primary objective is the prevention and control of [[Iodine Deficiency Disorders (IDD)]].
+The primary objective is the prevention and control of [[Goiter|Iodine Deficiency Disorders (IDD)]].
 *   **Scope:** IDD is not just about **Goiter**; it includes a spectrum of disabilities like **Cretinism**, deaf-mutism, mental retardation, and spontaneous abortions.
-*   **Strategy:** The [[National Iodine Deficiency Disorders Control Programme (NIDDCP)]] aims to replace all edible common salt with iodised salt.
+*   **Strategy:** The National Iodine Deficiency Disorders Control Programme (NIDDCP) aims to replace all edible common salt with iodised salt.
 *   **Success Indicator:** A community is considered to have effectively controlled IDD if >90% of households are consuming adequately iodised salt.
 
 #### 5. Double Fortified Salt (DFS)
@@ -63,4 +63,41 @@ The primary objective is the prevention and control of [[Iodine Deficiency Disor
 > Flowchart showing the supply chain of salt from production (30 ppm) -> Transport -> Retail -> Household consumption (15 ppm) -> Prevention of Goiter/Cretinism
 
 ---
-**Previous:** [[Parboiled rice is nutritionally superior to milled rice]]  **Next:** [[Vitamin A deficiency is related to many ocular & extra ocular manifestations]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

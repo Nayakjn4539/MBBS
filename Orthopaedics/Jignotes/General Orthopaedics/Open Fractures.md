@@ -1,19 +1,18 @@
 ---
 status: pending
-tags: [Open_Fracture, Gustilo_Anderson_Classification, Trauma, Debridement, Orthopaedic_Emergencies, Osteomyelitis, External_Fixation]
+tags: []
 subject: Orthopaedics
 topic: General Orthopaedics
 up: 8
 ---
 
-# [[General Orthopaedics]] > Open Fractures
 
 # Open Fractures (Compound Fractures)
 
 ### Definition
-An [[open fracture]] is a fracture in which there is a break in the overlying skin and soft tissues, establishing a communication between the fracture site (bone and hematoma) and the external environment.
+An open fracture is a fracture in which there is a break in the overlying skin and soft tissues, establishing a communication between the fracture site (bone and hematoma) and the external environment.
 *   **Old Terminology:** Previously called "compound fractures," but "open fracture" is preferred as it describes the pathology more accurately.
-*   **Pathology:** The breach allows bacteria to enter, contaminating the wound. Simultaneously, blood from the fracture site escapes, preventing the formation of a tense [[fracture hematoma]].
+*   **Pathology:** The breach allows bacteria to enter, contaminating the wound. Simultaneously, blood from the fracture site escapes, preventing the formation of a tense fracture hematoma.
 
 ### Mechanism of Injury
 Understanding the mechanism helps predict soft tissue damage and contamination levels.
@@ -23,7 +22,7 @@ Understanding the mechanism helps predict soft tissue damage and contamination l
     *   Usually low energy; less contamination and less soft tissue damage.
 2.  **Direct Violence (Outside-In):**
     *   An external object or crushing force breaks the skin and the bone.
-    *   Usually high energy (e.g., [[Road Traffic Accident]], firearm injury).
+    *   Usually high energy (e.g., Road Traffic Accident, firearm injury).
     *   Associated with extensive soft tissue crushing, periosteal stripping, and high contamination.
 
 ---
@@ -37,7 +36,7 @@ This is the gold standard classification system used to grade open fractures bas
 | **Type II** | Wound **> 1 cm** long. | Moderate soft tissue damage but **no extensive soft tissue flaps or avulsions**. Moderate contamination. Fracture pattern may be simple or comminuted. |
 | **Type III** | Extensive soft tissue damage. | High energy. Includes **segmental fractures**, **gunshot wounds**, **farm injuries**, or fractures in highly contaminated environments (sewage, soil). |
 | **Type IIIA** | Adequate soft tissue coverage. | Despite extensive lacerations/flaps, the bone **can be covered** by existing soft tissue. Periosteal stripping is minimal. |
-| **Type IIIB** | **Bone exposure**. | Extensive soft tissue loss with **periosteal stripping**. The bone cannot be covered by local tissue; requires a [[rotational flap]] or [[free flap]] for coverage. |
+| **Type IIIB** | **Bone exposure**. | Extensive soft tissue loss with **periosteal stripping**. The bone cannot be covered by local tissue; requires a rotational flap or free flap for coverage. |
 | **Type IIIC** | **Vascular Injury**. | Associated with an arterial injury requiring repair for limb salvage, regardless of the degree of soft tissue injury. |
 
 **Clinical Implication:** The prognosis worsens from Type I to Type IIIC. Type IIIC has the highest risk of [[amputation]] and infection.
@@ -58,9 +57,9 @@ The management of open fractures is a surgical emergency. The goals are to preve
 
 #### 2. Antibiotic Prophylaxis
 Antibiotics must be started as soon as possible (ideally within 3 hours). The choice depends on the severity:
-*   **Type I & II:** First-generation Cephalosporin (e.g., [[Cefazolin]]).
+*   **Type I & II:** First-generation Cephalosporin (e.g., Cefazolin).
 *   **Type III:** Add an Aminoglycoside (e.g., [[Gentamicin]]) to cover Gram-negatives.
-*   **Soil/Farm Injuries (Anaerobes):** Add [[Penicillin]] or [[Metronidazole]] to cover *Clostridium*.
+*   **Soil/Farm Injuries (Anaerobes):** Add [[Antibacterials that Inhibit Cell Wall Synthesis|Penicillin]] or [[Metronidazole]] to cover *Clostridium*.
 *   **Duration:** Typically stopped 24–72 hours after wound closure to prevent resistance.
 
 #### 3. Tetanus Prophylaxis
@@ -99,9 +98,9 @@ Stabilizing the bone protects soft tissues and improves circulation.
 ---
 
 ### Complications
-1.  **Infection ([[Osteomyelitis]]):** The most common complication. Can be acute or chronic.
+1.  **Infection (Infections Of Bone):** The most common complication. Can be acute or chronic.
 2.  **Non-union:** Due to bone loss, infection, or periosteal stripping.
-3.  **[[Gas Gangrene]]:** Caused by *Clostridium perfringens* in soil-contaminated wounds. Life-threatening.
+3.  **[[Clostridium Perfringens#Gas Gangrene|Gas Gangrene]]:** Caused by *Clostridium perfringens* in soil-contaminated wounds. Life-threatening.
 4.  **[[Compartment Syndrome]]:** Can occur even in open fractures if the fascia remains intact in other compartments.
 5.  **Secondary Amputation:** May be required if infection is uncontrollable or functional recovery is impossible.
 
@@ -109,4 +108,41 @@ Stabilizing the bone protects soft tissues and improves circulation.
 > Gustilo-Anderson classification diagram showing wound size and soft tissue involvement
 
 ---
-**Previous:** [[Classification of Fractures]]  **Next:** [[Complications of Fractures]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

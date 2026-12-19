@@ -1,12 +1,11 @@
 ---
 status: pending
-tags: [Exotropia, Strabismus, Squint, Ophthalmology, EyeMuscleSurgery, BinocularVision, Orthoptics]
+tags: []
 subject: Ophthalmology
 topic: Strabismus (Squint)
 up: 198
 ---
 
-# [[Strabismus (Squint)]] > Exotropia
 
 # Exotropia (Divergent Squint)
 
@@ -14,8 +13,8 @@ up: 198
 **Exotropia** is a form of [[Strabismus]] (squint) characterized by the **outward deviation** of one eye while the other eye fixates on an object. The visual axes diverge and do not meet at the point of fixation.
 
 ### Etiology and Risk Factors
-*   **Refractive Error:** Most common in **myopes**. Uncorrected myopia results in less need for accommodation and subsequently less [[Accommodative Convergence]], predisposing to divergence.
-*   **Sensory Deprivation:** Occurs when one eye loses vision (e.g., due to [[Cataract]], [[Corneal Opacity]], or [[Optic Atrophy]]). The eye drifts into the "position of rest," which is usually divergence in adults.
+*   **Refractive Error:** Most common in **myopes**. Uncorrected myopia results in less need for accommodation and subsequently less Accommodative Convergence, predisposing to divergence.
+*   **Sensory Deprivation:** Occurs when one eye loses vision (e.g., due to [[Cataract]], Corneal Opacity, or [[Optic Atrophy]]). The eye drifts into the "position of rest," which is usually divergence in adults.
 *   **Anatomical Factors:** Abnormalities in orbital shape or muscle insertion.
 *   **Central Factors:** Deficient development of the fusion faculty.
 
@@ -59,7 +58,7 @@ This is the **most common** type of exodeviation.
     *   Ill health
     *   Daydreaming / Inattention
     *   Exposure to **bright light**.
-*   **Sensory Status:** usually reveals good fusion, [[Stereopsis]], and no [[Amblyopia]] because the eyes are straight part of the time.
+*   **Sensory Status:** usually reveals good fusion, Stereopsis, and no [[Amblyopia]] because the eyes are straight part of the time.
 *   **Key Symptom:** **Closure of one eye in bright sunlight** is a classic sign. The mechanism is thought to be the avoidance of dazzling light which disrupts fusion.
 
 **Clinical Implication:**
@@ -93,7 +92,7 @@ This is the **most common** type of exodeviation.
     *   **Hirschberg Test:** Corneal light reflex is displaced **nasally** (medial to the pupil center).
         *   Reflex at pupil margin $\approx$ 15° (30 PD).
         *   Reflex at limbus $\approx$ 45° (90 PD).
-*   **Sensory Testing:** Worth 4-Dot test or [[Synoptophore]] to assess fusion and suppression.
+*   **Sensory Testing:** Worth 4-Dot test or Synoptophore to assess fusion and suppression.
 
 > [!warning] Diagram Alert
 > Hirschberg Test showing reflex nasal to pupil center indicating Exotropia
@@ -112,7 +111,7 @@ The goals are to improve cosmesis, restore/maintain binocular single vision, and
 *   **Indications:** Primarily for **Convergence Insufficiency** type or small deviations.
 *   **Anti-suppression exercises:** To restore binocular awareness.
 *   **Convergence exercises:** Pencil push-ups or Synoptophore exercises to improve fusional reserve.
-*   **Occlusion Therapy:** Indicated if [[Amblyopia]] is present.
+*   **Occlusion Therapy:** Indicated if Amblyopia is present.
 
 #### 3. Surgical Management
 Surgery is the treatment of choice for most significant deviations (> 20-25 Prism Diopters).
@@ -132,4 +131,41 @@ Surgery is the treatment of choice for most significant deviations (> 20-25 Pris
 *   **MALE**: For A/V patterns without oblique overaction, transpose **M**edial recti to **A**pex and **L**ateral recti to **E**mpty space.
 
 ---
-**Previous:** [[Esotropia]]  **Next:** [[Paralytic Squint vs Comitant Squint]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

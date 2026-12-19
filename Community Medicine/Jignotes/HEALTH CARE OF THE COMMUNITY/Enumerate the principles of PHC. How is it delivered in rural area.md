@@ -1,16 +1,16 @@
 ---
 status: pending
-tags: [Primary_Health_Care, Rural_Health_Infrastructure, ASHA, Sub_Centre, PHC, CHC, First_Referral_Unit, Community_Medicine]
+tags: []
 subject: Community Medicine
 topic: HEALTH CARE OF THE COMMUNITY
 up: 440
 ---
 
-# [[HEALTH CARE OF THE COMMUNITY]] > Enumerate the principles of PHC. How is it delivered in rural area
+# Enumerate the principles of PHC. How is it delivered in rural area
 
 ### Principles of Primary Health Care (PHC)
 
-The concept of [[Primary Health Care]] was defined in the **Alma-Ata Declaration (1978)**. It is based on four main pillars or principles:
+The concept of [[Primary Health Care#Primary Health Care|Primary Health Care]] was defined in the **Alma-Ata Declaration (1978)**. It is based on four main pillars or principles:
 
 **1. Equitable Distribution (Equity)**
 *   This is the **first key principle**. Health services must be shared equally by all people irrespective of their ability to pay, caste, color, or creed.
@@ -20,7 +20,7 @@ The concept of [[Primary Health Care]] was defined in the **Alma-Ata Declaration
 **2. Community Participation**
 *   Health cannot be achieved by the government alone; the involvement of individuals, families, and communities is essential.
 *   Communities must participate in planning, implementation, and maintenance of health services.
-*   **Example:** The use of [[ASHA]] (Accredited Social Health Activist) and Village Health Guides is a prime example of involving the community to bridge the cultural gap.
+*   **Example:** The use of [[Accredited Social Health Activist|ASHA]] (Accredited Social Health Activist) and Village Health Guides is a prime example of involving the community to bridge the cultural gap.
 
 **3. Intersectoral Coordination**
 *   Health is not an isolated sector. The components of PHC cannot be provided by the health sector alone.
@@ -36,7 +36,7 @@ The concept of [[Primary Health Care]] was defined in the **Alma-Ata Declaration
     *   **Adaptable to local needs**
     *   **Culturally acceptable** to the community
     *   **Affordable** by the community and country.
-*   *Clinical Relevance:* The use of [[Oral Rehydration Solution]] (ORS) for diarrhea instead of expensive IV fluids, or using a stand-alone vaccine carrier instead of large refrigerators in remote areas.
+*   *Clinical Relevance:* The use of [[Acute Diarrhoeal Diseases|Oral Rehydration Solution]] (ORS) for diarrhea instead of expensive IV fluids, or using a stand-alone vaccine carrier instead of large refrigerators in remote areas.
 
 > **Mnemonic for Principles: "ICE-A"**
 > *   **I** - **I**ntersectoral Coordination
@@ -55,8 +55,8 @@ The delivery of health care in rural India is based on a **3-Tier System** recom
 
 #### 1. Village Level (Grassroots Level)
 Before the official 3-tier system, health care is provided at the doorstep by:
-*   **[[ASHA]] (Accredited Social Health Activist):** One ASHA per **1,000 population**. She acts as a bridge between the community and the health system.
-*   **Anganwadi Worker (AWW):** Under the [[ICDS]] scheme, covering **400-800 population**.
+*   **ASHA (Accredited Social Health Activist):** One ASHA per **1,000 population**. She acts as a bridge between the community and the health system.
+*   **Anganwadi Worker (AWW):** Under the [[ICDS Scheme|ICDS]] scheme, covering **400-800 population**.
 *   **Village Health Guide (VHG) / Trained Dai:** One per 1,000 population.
 
 #### 2. Sub-Centre (SC) level / Health & Wellness Centre (HWC)
@@ -85,7 +85,7 @@ Before the official 3-tier system, health care is provided at the doorstep by:
     *   **Plain areas:** 1,20,000
 *   **Staff:** Total **30-31** personnel. Must have **4 Medical Specialists** (Surgeon, Physician, Gynecologist, Pediatrician).
 *   **Bed Strength:** 30 beds.
-*   **Function:** It serves as the **[[First Referral Unit]] (FRU)** for 4 PHCs. It provides facilities for obstetric care, X-ray, and Laboratory.
+*   **Function:** It serves as the **[[Levels of Health Care\|First Referral Unit]] (FRU)** for 4 PHCs. It provides facilities for obstetric care, X-ray, and Laboratory.
 
 ### Summary Table of Rural Health Infrastructure
 
@@ -97,4 +97,41 @@ Before the official 3-tier system, health care is provided at the doorstep by:
 | **Secondary** | CHC | 1,20,000 | 80,000 | First Referral Unit |
 
 ---
-**Previous:** [[Discuss the three-tier system of Health Care Delivery of your state. What are the reforms made to gi]]  **Next:** [[Principles of Primary Health Care]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

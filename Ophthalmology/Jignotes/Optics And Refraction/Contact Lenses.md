@@ -5,12 +5,9 @@ subject: Ophthalmology
 topic: Optics And Refraction
 up: 35
 ---
-
-# [[Optics And Refraction]] > Contact Lenses
-
 # Contact Lenses
 
-[[Contact lens]] is a thin, optical corrective device consisting of a polymer wafer designed to rest directly on the surface of the [[cornea]] or [[sclera]]. It serves as an alternative to [[spectacles]] for correcting [[refractive errors]] and treating ocular surface diseases.
+Contact lens is a thin, optical corrective device consisting of a polymer wafer designed to rest directly on the surface of the [[cornea]] or [[Sclera]]. It serves as an alternative to spectacles for correcting [[refractive errors]] and treating ocular surface diseases.
 
 ### Optical Principles and Nomenclature
 
@@ -18,17 +15,17 @@ Contact lenses function by altering the vergence of light rays before they reach
 
 **Key Parameters:**
 1.  **Overall Diameter (OD):** The linear measurement of the greatest distance across the physical boundaries.
-2.  **Optic Zone Diameter (OZ):** The central zone responsible for focusing rays on the [[retina]].
+2.  **Optic Zone Diameter (OZ):** The central zone responsible for focusing rays on the [[Retina|retina]].
 3.  **Base Curve (BC):** The curvature of the posterior surface of the lens, designed to fit the anterior corneal curvature.
-4.  **Power:** Measured in [[diopters]] (D).
+4.  **Power:** Measured in diopters (D).
 5.  **Oxygen Permeability ($Dk$):**
     *   $D$: Diffusion coefficient.
     *   $k$: Solubility coefficient.
     *   **$Dk/t$ (Oxygen Transmissibility):** $t$ is the thickness of the lens. This determines how much oxygen reaches the cornea.
 
 **Physiological Impact:**
-*   **Glucose Supply:** The cornea derives glucose from the [[aqueous humor]] and limbal vessels. Contact lens wear **does not** significantly affect glucose supply.
-*   **Oxygen Supply:** The cornea derives oxygen primarily from the atmosphere through the [[tear film]]. Contact lenses act as a barrier to atmospheric oxygen.
+*   **Glucose Supply:** The cornea derives glucose from the [[Ophthalmology/Jignotes/Anatomy And Physiology/Aqueous Humor|Aqueous Humor]] and limbal vessels. Contact lens wear **does not** significantly affect glucose supply.
+*   **Oxygen Supply:** The cornea derives oxygen primarily from the atmosphere through the tear film. Contact lenses act as a barrier to atmospheric oxygen.
 *   **Metabolic Shift:** Hypoxia caused by low $Dk/t$ lenses shifts corneal metabolism from aerobic to anaerobic, leading to lactate accumulation and [[corneal edema]].
 
 ---
@@ -39,12 +36,12 @@ Contact lenses are broadly classified based on their material properties into Ha
 
 | Feature | Hard Lenses | Rigid Gas Permeable (RGP) | Soft Lenses |
 | :--- | :--- | :--- | :--- |
-| **Material** | [[Polymethylmethacrylate]] (PMMA) | Copolymer of PMMA + Silicone + Cellulose Acetate Butyrate (CAB) | [[Hydroxyethyl methacrylate]] (HEMA) / Hydrogel / Silicone Hydrogel |
+| **Material** | Polymethylmethacrylate (PMMA) | Copolymer of PMMA + Silicone + Cellulose Acetate Butyrate (CAB) | Hydroxyethyl methacrylate (HEMA) / Hydrogel / Silicone Hydrogel |
 | **Oxygen Permeability** | Impermeable to gas ($Dk = 0$) | Good oxygen permeability | High oxygen permeability (especially Silicone Hydrogel) |
 | **Durability** | Very durable | Durable | Fragile, can tear or crack |
 | **Comfort** | Poor initially (requires adaptation) | Moderate (better than PMMA) | Excellent initial comfort |
 | **Visual Quality** | Excellent, crisp vision | Excellent, sharper than soft lenses | Good, but may fluctuate with blink/hydration |
-| **Astigmatism** | Corrects up to 4D (tear film fills irregularities) | Corrects corneal astigmatism effectively | Spherical lenses correct minimal astigmatism; [[Toric contact lens]] needed for >1D |
+| **Astigmatism** | Corrects up to 4D (tear film fills irregularities) | Corrects corneal astigmatism effectively | Spherical lenses correct minimal astigmatism; Toric contact lens needed for >1D |
 | **Deposits** | Resistant | Resistant | Prone to protein/lipid deposits |
 | **Infection Risk** | Low | Low | Higher (due to porosity and handling) |
 
@@ -60,25 +57,25 @@ Contact lenses are broadly classified based on their material properties into Ha
 **1. Optical Indications**
 *   **[[Anisometropia]]:** Reduces aniseikonia (image size difference) caused by spectacles.
 *   **Unilateral [[Aphakia]]:** Reduces magnification difference (Spectacles cause ~30% magnification, CL causes ~5%). Eliminates diplopia.
-*   **High [[Myopia]]:** Provides larger field of vision and avoids minification of the image caused by strong concave spectacle lenses.
-*   **[[Keratoconus]]:** RGP lenses mask irregular astigmatism by creating a new, smooth refractive surface (tear lens effect).
-*   **Irregular [[Astigmatism]]:** Due to corneal scars or trauma.
+*   **High Myopia:** Provides larger field of vision and avoids minification of the image caused by strong concave spectacle lenses.
+*   **[[Corneal Diseases|Keratoconus]]:** RGP lenses mask irregular astigmatism by creating a new, smooth refractive surface (tear lens effect).
+*   **Irregular Astigmatism:** Due to corneal scars or trauma.
 
 **2. Therapeutic (Bandage Contact Lenses)**
 *   **Bullous Keratopathy:** Relieves pain by covering exposed nerve endings.
 *   **Non-healing [[Corneal ulcer]]:** Promotes re-epithelialization.
 *   **Recurrent Corneal Erosion Syndrome.**
 *   **Small corneal perforations:** Acts as a splint (often with cyanoacrylate glue).
-*   **[[Entropion]] / [[Trichiasis]]:** Protects cornea from rubbing lashes.
+*   **Entropion / Trichiasis:** Protects cornea from rubbing lashes.
 
 **3. Cosmetic & Prosthetic**
 *   To mask corneal scars (colored lenses).
-*   [[Aniridia]] (lenses with artificial iris).
+*   Aniridia (lenses with artificial iris).
 *   Albinism (to reduce glare).
 
 **4. Diagnostic**
-*   Used in [[Gonioscopy]] (e.g., Goldmann lens).
-*   [[Electroretinography]] (ERG).
+*   Used in Gonioscopy (e.g., Goldmann lens).
+*   Electroretinography (ERG).
 *   Fundus photography.
 
 **5. Occupational**
@@ -92,7 +89,7 @@ Contact lenses are broadly classified based on their material properties into Ha
 1.  **Slit-lamp Examination:** To rule out active inflammation, dry eye, or blepharitis.
 2.  **[[Keratometry]]:** Measures anterior corneal curvature (K1 and K2) to determine the Base Curve.
 3.  **Refraction:** To determine power.
-4.  **Tear Film Assessment:** [[Schirmer's test]] and Tear Break-up Time (TBUT).
+4.  **Tear Film Assessment:** Schirmer's test and Tear Break-up Time (TBUT).
 
 **Fitting Assessment (Fluorescein Pattern):**
 Used primarily for RGP/Hard lenses. High molecular weight fluorescein (Fluorexon) is used for soft lenses to avoid permanent staining.
@@ -124,7 +121,7 @@ Used primarily for RGP/Hard lenses. High molecular weight fluorescein (Fluorexon
 **3. Allergic / Toxic / Inflammatory**
 *   **[[Giant Papillary Conjunctivitis]] (GPC):** Type I and IV hypersensitivity to protein deposits on the lens. Features large papillae (>0.3mm) on upper tarsal conjunctiva, itching, and mucus discharge.
 *   **Contact Lens Induced Acute Red Eye (CLARE):** Inflammatory reaction to endotoxins from gram-negative bacteria (while sleeping in lenses).
-*   **Solution Toxicity:** Reaction to preservatives (e.g., thimerosal, benzalkonium chloride) causing [[Superficial Punctate Keratitis]] (SPK).
+*   **Solution Toxicity:** Reaction to preservatives (e.g., thimerosal, benzalkonium chloride) causing Superficial Punctate Keratitis (SPK).
 
 **4. Mechanical**
 *   **Corneal Abrasions.**
@@ -157,8 +154,43 @@ Used primarily for RGP/Hard lenses. High molecular weight fluorescein (Fluorexon
 *   Severe allergies.
 *   Dusty working environment.
 
----
-tags: #ContactLens #Optics #Refraction #Cornea #Ophthalmology #Keratitis #Acanthamoeba #RGP #SoftLens
 
 ---
-**Previous:** [[Accommodation Anomalies]]  **Next:** [[Low Vision Aids]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

@@ -5,16 +5,13 @@ subject: ENT
 topic: Esophagus
 up: 147
 ---
-
-# [[Esophagus]] > Foreign Bodies in Esophagus
-
-### Foreign Bodies in Esophagus
+# Foreign Bodies in Esophagus
 
 **Introduction and Epidemiology**
-Ingestion of foreign bodies is a common otolaryngological emergency. While many objects pass spontaneously through the gastrointestinal tract, impaction in the [[esophagus]] requires urgent medical intervention.
+Ingestion of foreign bodies is a common otolaryngological emergency. While many objects pass spontaneously through the gastrointestinal tract, impaction in the esophagus requires urgent medical intervention.
 *   **Children:** Most common group (peaks at 1–4 years). usually accidental ingestion of coins (most common), toys, or batteries.
 *   **Adults:** Usually accidental during eating (bones) or due to carelessness (holding nails/pins in mouth).
-*   **Elderly:** Associated with [[dentures]] (lack of tactile sensation), strictures, or malignancy.
+*   **Elderly:** Associated with dentures (lack of tactile sensation), strictures, or malignancy.
 *   **Psychiatric Patients/Prisoners:** Deliberate ingestion.
 
 ### Etiology and Predisposing Factors
@@ -22,7 +19,7 @@ Ingestion of foreign bodies is a common otolaryngological emergency. While many 
 | :--- | :--- |
 | **Age** | Children (curiosity), Elderly (poor dentition, dentures). |
 | **Dietary Habits** | Rapid eating, talking while eating, inadequate mastication. |
-| **Anatomical/Pathological** | [[Esophageal stricture]], [[malignancy]], [[web]], or [[pouch]] can arrest a food bolus. |
+| **Anatomical/Pathological** | Esophageal stricture, malignancy, web, or pouch can arrest a food bolus. |
 | **Altered Sensorium** | Alcohol intoxication, deep sleep, coma, general anesthesia. |
 | **Decreased Sensation** | Upper dentures cover the palate, reducing tactile sensation, leading to accidental swallowing of bones. |
 
@@ -30,7 +27,7 @@ Ingestion of foreign bodies is a common otolaryngological emergency. While many 
 *   **Non-irritating:** Coins (most common in children), plastic toys, glass, metallic objects.
 *   **Irritating/Sharp:** Fish bones (often tonsil/vallecula but can be esophageal), chicken bones, dentures (wire hooks), safety pins.
 *   **Vegetable/Organic:** Meat bolus (common in adults with underlying pathology), beans (may swell).
-*   **Corrosive:** [[Disc battery]] (Button battery) - **Medical Emergency**.
+*   **Corrosive:** Disc battery (Button battery) - **Medical Emergency**.
 
 ### Sites of Impaction
 Foreign bodies typically lodge at sites of physiological narrowing (constrictions) of the esophagus.
@@ -38,15 +35,15 @@ Foreign bodies typically lodge at sites of physiological narrowing (constriction
 1.  **Cricopharyngeal Sphincter (C6):**
     *   **Most common site** of impaction.
     *   Located ~15 cm from upper incisor teeth.
-    *   The [[cricopharyngeus muscle]] has strong tone; once an object passes this, it usually traverses the rest of the esophagus unless there is a pathological stricture.
+    *   The cricopharyngeus muscle has strong tone; once an object passes this, it usually traverses the rest of the esophagus unless there is a pathological stricture.
 2.  **Broncho-Aortic Constriction (T4):**
-    *   Where the [[arch of aorta]] and [[left main bronchus]] cross the esophagus.
+    *   Where the arch of aorta and left main bronchus cross the esophagus.
     *   Located ~25 cm from incisors.
 3.  **Diaphragmatic Hiatus (T10):**
     *   Where esophagus pierces the diaphragm ([[Lower Esophageal Sphincter]]).
     *   Located ~40 cm from incisors.
 
-> **Clinical Insight:** A foreign body lodged lower down in the esophagus (distal to cricopharynx) in an adult should raise suspicion of an underlying pathology like a [[stricture]] or [[carcinoma of esophagus]].
+> **Clinical Insight:** A foreign body lodged lower down in the esophagus (distal to cricopharynx) in an adult should raise suspicion of an underlying pathology like a stricture or [[carcinoma of esophagus]].
 
 ### Clinical Features
 **Symptoms**
@@ -60,7 +57,7 @@ Foreign bodies typically lodge at sites of physiological narrowing (constriction
 
 **Signs**
 *   **Tenderness:** Lower neck tenderness (on the left or right of trachea).
-*   **Pooling of Saliva:** Seen in the [[pyriform fossa]] on indirect laryngoscopy (Chevalier Jackson's sign).
+*   **Pooling of Saliva:** Seen in the pyriform fossa on indirect laryngoscopy (Chevalier Jackson's sign).
 *   **Visible FB:** Occasionally seen protruding from the post-cricoid region.
 
 ### Diagnostic Evaluation
@@ -69,7 +66,7 @@ Foreign bodies typically lodge at sites of physiological narrowing (constriction
 *   **Views:** Soft tissue neck (Lateral) and Chest (PA).
 *   **Findings:**
     *   **Radio-opaque objects:** Coins, metal toys, batteries are easily visualized.
-    *   **Radiolucent objects:** Indirect signs include widening of the [[prevertebral space]], loss of cervical lordosis (straightening of spine), or air bubbles in the cervical esophagus.
+    *   **Radiolucent objects:** Indirect signs include widening of the prevertebral space, loss of cervical lordosis (straightening of spine), or air bubbles in the cervical esophagus.
     *   **Coin Orientation:**
         *   **Esophagus:** Appears circular (face-on) in PA view and linear (edge-on) in Lateral view. (Because the esophagus is flattened anteroposteriorly).
         *   **Trachea:** Appears linear (edge-on) in PA view and circular in Lateral view. (Because cartilaginous rings keep trachea open).
@@ -84,7 +81,7 @@ Foreign bodies typically lodge at sites of physiological narrowing (constriction
 *   **Technique:** Cotton wool soaked in barium (barium swallow wisp) may catch on a sharp object.
 
 **3. Computed Tomography (CT)**
-*   High sensitivity for identifying fish bones and assessing complications like [[mediastinitis]] or [[abscess]].
+*   High sensitivity for identifying fish bones and assessing complications like mediastinitis or abscess.
 
 **4. Endoscopy**
 *   Both diagnostic and therapeutic.
@@ -120,7 +117,7 @@ If left untreated or removed unskillfully, foreign bodies can cause severe morbi
 
 | **Complication** | **Mechanism** |
 | :--- | :--- |
-| **Perforation** | Sharp objects or pressure necrosis. Leads to [[surgical emphysema]], [[mediastinitis]], [[pneumothorax]]. |
+| **Perforation** | Sharp objects or pressure necrosis. Leads to surgical emphysema, mediastinitis, [[pneumothorax]]. |
 | **Para-esophageal Abscess** | Infection spreading to retropharyngeal or parapharyngeal spaces. |
 | **Tracheo-esophageal Fistula** | Pressure necrosis between anterior esophageal wall and posterior tracheal wall. |
 | **Vascular Erosion** | **Aorto-esophageal fistula** (fatal hemorrhage), typically sentinel bleed followed by exsanguination. |
@@ -136,8 +133,43 @@ If left untreated or removed unskillfully, foreign bodies can cause severe morbi
 > [!warning] Diagram Alert
 > X-ray showing Double Ring Sign of button battery vs Coin
 
----
-tags: #Esophagus #ForeignBody #Dysphagia #Otolaryngology #MedicalEmergencies #Endoscopy #Radiology #Pediatrics #ButtonBattery #Cricopharyngeus
 
 ---
-**Previous:** [[Dysphagia and Motility Disorders]]  **Next:** [[Corrosive Burns and Strictures]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

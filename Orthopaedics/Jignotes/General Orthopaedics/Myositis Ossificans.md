@@ -1,29 +1,28 @@
 ---
 status: pending
-tags: [MyositisOssificans, HeterotopicOssification, Trauma, ElbowInjuries, OrthopaedicOncology, GeneralOrthopaedics, BonePathology]
+tags: []
 subject: Orthopaedics
 topic: General Orthopaedics
 up: 15
 ---
 
-# [[General Orthopaedics]] > Myositis Ossificans
 
 # Myositis Ossificans (Traumatic)
 
 ### Definition
-**Myositis Ossificans** is a reactive lesion characterized by the formation of [[heterotopic bone]] (bone tissue in an abnormal location) within the muscle or other soft tissues.
+**Myositis Ossificans** is a reactive lesion characterized by the formation of heterotopic bone (bone tissue in an abnormal location) within the muscle or other soft tissues.
 *   **Terminology:** The term is a misnomer because the skeletal muscle is often not primarily involved (it occurs in the connective tissue), and true inflammation ("-itis") is rarely seen.
 *   It is most commonly a complication of trauma, known as **Myositis Ossificans Traumatica**.
 
 ### Etiopathogenesis
-The condition is usually triggered by a single severe blow or repetitive minor trauma to a muscle, causing a [[subperiosteal hematoma]].
+The condition is usually triggered by a single severe blow or repetitive minor trauma to a muscle, causing a subperiosteal hematoma.
 1.  **Trauma:** Injury leads to bleeding within the soft tissues/muscle.
 2.  **Hematoma Formation:** A collection of blood forms between the muscle and the bone.
 3.  **Metaplasia:** Pluripotent mesenchymal cells within the hematoma differentiate into osteoblasts (bone-forming cells).
 4.  **Ossification:** The hematoma gradually calcifies and ossifies, usually maturing from the periphery towards the center.
 
 **Risk Factors:**
-*   Severe trauma (e.g., [[supracondylar fracture]] of the humerus, [[posterior dislocation]] of the hip).
+*   Severe trauma (e.g., supracondylar fracture of the humerus, posterior dislocation of the hip).
 *   **Iatrogenic:** Vigorous massage or forceful passive stretching of a stiff joint after injury.
 *   Delayed treatment of fractures.
 *   Head injuries (associated with higher rates of heterotopic ossification).
@@ -33,10 +32,10 @@ It typically affects large muscle groups adjacent to the bone.
 
 | Region | Muscle Involved | Eponym/Association |
 | :--- | :--- | :--- |
-| **Elbow** (Most Common) | [[Brachialis]] | Associated with elbow dislocation or supracondylar fractures. |
-| **Thigh** (Anterior) | [[Quadriceps]] | Common in contact sports (e.g., football). |
-| **Thigh** (Medial) | [[Adductor muscles]] | **Prussian's Disease** (Historically seen in horse riders). |
-| **Hip** | [[Gluteal muscles]] | Associated with hip dislocations or surgeries. |
+| **Elbow** (Most Common) | Brachialis | Associated with elbow dislocation or supracondylar fractures. |
+| **Thigh** (Anterior) | Quadriceps | Common in contact sports (e.g., football). |
+| **Thigh** (Medial) | Adductor muscles | **Prussian's Disease** (Historically seen in horse riders). |
+| **Hip** | Gluteal muscles | Associated with hip dislocations or surgeries. |
 
 > [!warning] Diagram Alert
 > anatomical diagram showing the brachialis muscle ossification blocking the elbow joint
@@ -48,7 +47,7 @@ The histological and radiological appearance varies by zones, which is crucial f
 *   **Intermediate Zone:** Immature osteoid and cartilage.
 *   **Central Zone:** Highly cellular area with fibroblasts and hemorrhage (immature tissue).
 
-**Clinical Implication:** In [[Osteosarcoma]], the pattern is reversed (the center is more mature/calcified, and the periphery is immature/aggressive).
+**Clinical Implication:** In Osteosarcoma, the pattern is reversed (the center is more mature/calcified, and the periphery is immature/aggressive).
 
 ### Clinical Features
 The clinical presentation evolves over time:
@@ -82,7 +81,7 @@ Findings evolve with the maturation of the lesion:
 *   Activity decreases as the lesion matures.
 
 ### Differential Diagnosis
-The most critical differential diagnosis is **[[Osteosarcoma]]** (malignant bone tumor).
+The most critical differential diagnosis is **Osteosarcoma** (malignant bone tumor).
 
 | Feature | Myositis Ossificans | Osteosarcoma |
 | :--- | :--- | :--- |
@@ -112,13 +111,50 @@ Surgery is **contraindicated** in the active/immature phase because it invariabl
     *   Mature mass causing a mechanical block to joint motion.
     *   Nerve entrapment/compression.
 *   **Timing:** Surgery is performed only after the mass is fully mature (usually **6–12 months** post-injury).
-    *   **Maturity Indicators:** Normal [[Alkaline Phosphatase]], reduced activity on [[Bone scan]], and dense trabecular pattern on X-ray.
+    *   **Maturity Indicators:** Normal Alkaline Phosphatase, reduced activity on Bone scan, and dense trabecular pattern on X-ray.
 *   **Procedure:** Excision of the bony mass (Excision arthroplasty or soft tissue release).
 
 ### Complications
 1.  **Joint Stiffness:** Permanent limitation of range of motion (e.g., stiff elbow).
-2.  **Nerve Compression:** e.g., [[Ulnar nerve]] compression at the elbow.
+2.  **Nerve Compression:** e.g., Ulnar nerve compression at the elbow.
 3.  **Recurrence:** If excised too early.
 
 ---
-**Previous:** [[Shock in Trauma]]  **Next:** [[Sudeck's Osteodystrophy]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

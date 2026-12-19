@@ -1,57 +1,74 @@
 ---
 status: pending
-tags: [Achondroplasia, PediatricOrthopaedics, SkeletalDysplasia, FGFR3, RhizomelicShortening, TridentHand, SpinalStenosis, ChampagneGlassPelvis]
+tags: []
 subject: Orthopaedics
 topic: Pediatric Orthopaedics
 up: 153
 ---
 
-# [[Pediatric Orthopaedics]] > Achondroplasia
-
-### Achondroplasia
+# Achondroplasia
 
 **Definition**
 Achondroplasia is the most common form of **disproportionate dwarfism**. It is a disorder of bone growth that prevents the changing of cartilage to bone (chondrodystrophy).
 
-**Etiology and Genetics**
-*   **Inheritance:** [[Autosomal Dominant]] inheritance pattern,.
-*   **Mutation:** Caused by a mutation in the **[[FGFR3 gene]]** (Fibroblast Growth Factor Receptor 3) located on **Chromosome 4**.
-*   **Sporadic Cases:** more than 80% of cases arise from a fresh gene mutation (sporadic) in children born to parents of average height,. 
-*   **Pathophysiology:**
-    *   There is a defect in **[[endochondral ossification]]** (bone formation from a cartilage model), which affects the longitudinal growth of long bones.
-    *   **[[Intramembranous ossification]]** is normal; therefore, bones formed by this method (e.g., skull vault, clavicle) develop normally or may even be enlarged.
+### Etiology and Genetics
+*   **Inheritance:** [[Autosomal Dominant]] inheritance pattern.
+     **Mnemonic for Autosomal Dominant Disorders:**
+     To easily remember that Achondroplasia follows this inheritance pattern, you can use the mnemonic: **He Has A very DOMINANT Father**:
+    *  **H**untington's disease
+    *  **H**ereditary spherocytosis
+    *  **A**chondroplasia
+    *  **D**OMINANT (Autosomal Dominant Polycystic Kidney Disease, Dystrophia myotonica)
+    *  **F**amilial adenomatous polyposis / Familial hypercholesterolemia
+*   **Mutation:** Caused by a mutation in the **FGFR3 gene** (Fibroblast Growth Factor Receptor 3) located on **Chromosome 4**.
+*   **Sporadic Cases:** more than 80% of cases arise from a fresh gene mutation (sporadic) in children born to parents of average height. 
 
-**Clinical Features**
+### Pathophysiology:
+The root cause of Achondroplasia is a genetic defect that disrupts normal bone formation. 
+1. **Gene Mutation:** It is caused by an activating point mutation in the FGFR3 gene (Fibroblast Growth Factor Receptor 3).
+2. **Receptor Activation:** Normally, the FGFR3 receptor acts as a negative regulator of bone growth. The mutation causes the receptor to become constitutively active (always "turned on").
+3. **Cartilage Impact:** The hyperactive receptor severely suppresses chondrocyte proliferation and hypertrophy in the growth plate of long bones.
+4. **Bone Formation Defect:** This specifically impairs endochondral ossification (the process where a cartilage mold is replaced by bone, primarily responsible for the lengthening of long bones). 
+5. **Unaffected Pathways:** Intramembranous ossification (the direct laying down of bone without a cartilage intermediate, seen in flat bones like the skull and pelvis) remains completely unaffected.
+
+
+### Clinical Features
 The clinical presentation is classic and often diagnosed at birth. 
-
 **1. General Appearance**
 *   **Stature:** Disproportionate short stature. The trunk is of relatively normal length, but the limbs are disproportionately short. Adult height is usually around 125 cm (approx 4 feet).
-*   **Intelligence:** Typically normal,.
+*   **Intelligence:** Typically normal.
 *   **Sexual Development:** Normal.
 
 **2. Head and Face**
-*   **Macrocephaly:** Large skull with a bulging vault and [[frontal bossing]],.
+*   **Macrocephaly:** Large skull with a bulging vault and frontal bossing.
 *   **Face:** Saddle-shaped nose (depressed nasal bridge). Small maxilla with a prominent mandible (prognathism).
 
 **3. Limbs**
-*   **[[Rhizomelic shortening]]:** Shortening affects the proximal segments (humerus and femur) more than the distal segments,.
+*   **Rhizomelic shortening:** Shortening affects the proximal segments (humerus and femur) more than the distal segments.
 *   **Hands:**
-    *   **Trident Hand:** The fingers are stubby. There is an inability to approximate the middle and ring fingers, creating a gap ("V" shape) between them,.
-    *   **Starfish Hand:** Short, stubby fingers where all fingers appear to be of the same length,.
+    *   **Trident Hand:** The fingers are stubby. There is an inability to approximate the middle and ring fingers, creating a gap ("V" shape) between them.
+    *   **Starfish Hand:** Short, stubby fingers where all fingers appear to be of the same length.
 *   **Elbows:** Inability to fully extend the elbows.
 
 **4. Spine and Posture**
-*   **Postural changes:** When standing, the patient exhibits increased **[[lumbar lordosis]]**.
+*   **Postural changes:** When standing, the patient exhibits increased **lumbar lordosis**.
 *   **Buttocks:** Prominent buttocks due to pelvic tilt.
 *   **Gibbus:** In infancy, a **thoracolumbar gibbus** may be present, which usually disappears as the child starts walking.
 
-**Radiological Features**
+| Feature Category | Clinical Manifestation | Underlying Mechanism |
+| :--- | :--- | :--- |
+| **Limbs** | Short, thick extremities (rhizomelic shortening) | Failure of endochondral ossification in the long bones (femur, humerus). |
+| **Torso** | Normal-sized trunk and chest | Spine and rib cage grow relatively normally compared to limbs. |
+| **Head and Face** | Enlarged head (macrocephaly), prominent forehead (frontal bossing), and depressed nasal bridge | Normal intramembranous ossification of the cranial vault outpaces the growth of the skull base. |
+| **General** | Normal intelligence and lifespan | The mutation strictly affects bone morphogenesis without impacting neurologic development. |
+
+### Radiological Features
 Imaging is diagnostic and reveals characteristic skeletal dysplasia.
 
 | Region | Radiological Findings |
 | :--- | :--- |
 | **Spine** | • **Bullet-nosed vertebrae** (anterior beaking).<br>• Narrowing of the **interpedicular distance** in the lumbar spine (normally widens caudally) leading to a narrow spinal canal.<br>• Shortened vertebral pedicles. |
-| **Pelvis** | • **Champagne glass pelvis**: The pelvic cavity is small and broad,.<br>• **Squared iliac wings** ("Elephant ear" appearance) with horizontal acetabular roofs. |
+| **Pelvis** | • **Champagne glass pelvis**: The pelvic cavity is small and broad.<br>• **Squared iliac wings** ("Elephant ear" appearance) with horizontal acetabular roofs. |
 | **Long Bones** | • Bones are short but thick.<br>• Metaphyses are wide and flared (trumpet-shaped).<br>• Fibula may be longer than the tibia. |
 | **Skull** | • Large calvarium with a small skull base. |
 
@@ -60,13 +77,13 @@ Imaging is diagnostic and reveals characteristic skeletal dysplasia.
 
 **Differential Diagnosis**
 It is important to distinguish Achondroplasia from other forms of dwarfism:
-1.  **[[Morquio’s disease]] (Mucopolysaccharidosis IV):** Shortening affects the distal segments more than the proximal; associated with corneal clouding and specific urinary mucopolysaccharides.
+1.  **Morquio’s disease (Mucopolysaccharidosis IV):** Shortening affects the distal segments more than the proximal; associated with corneal clouding and specific urinary mucopolysaccharides.
 2.  **Epiphyseal dysplasias:** The head and face are usually normal; radiological changes are concentrated in the epiphyses.
-3.  **[[Hypochondroplasia]]:** A milder form of achondroplasia with less obvious features.
+3.  **Hypochondroplasia:** A milder form of achondroplasia with less obvious features.
 
 **Complications**
 *   **Neurological:**
-    *   **[[Spinal Stenosis]]:** Due to short pedicles and narrow spinal canal, leading to nerve root compression or claudication in adulthood,.
+    *   **Spinal Stenosis:** Due to short pedicles and narrow spinal canal, leading to nerve root compression or claudication in adulthood.
     *   **Hydrocephalus:** Occasionally seen due to skull base abnormalities.
 *   **Orthopaedic:**
     *   Genu varum (Bow legs).
@@ -79,7 +96,7 @@ There is no cure for the genetic defect. Management is multidisciplinary.
     *   Psychological support and genetic counselling.
     *   Monitoring for spinal stenosis and neurological deficits.
 *   **Operative:**
-    *   **[[Limb Lengthening]]:** Ilizarov technique or rail fixators can be used to increase height, though this is a lengthy and complex process requiring multiple surgeries.
+    *   **Limb Lengthening:** Ilizarov technique or rail fixators can be used to increase height, though this is a lengthy and complex process requiring multiple surgeries.
     *   **Decompression:** Laminectomy may be required for severe lumbar spinal stenosis causing neurological symptoms.
     *   **Osteotomy:** To correct severe bow-leg deformities.
 
@@ -99,4 +116,41 @@ There is no cure for the genetic defect. Management is multidisciplinary.
 *   **O**uch! (Spinal stenosis)
 
 ---
-**Previous:** [[Klippel-Feil Syndrome]]  **Next:** [[Osteogenesis Imperfecta]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

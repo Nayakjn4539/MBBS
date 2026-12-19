@@ -1,15 +1,12 @@
 ---
 status: pending
-tags: [sulphuric_acid, corrosive_poisons, vitriolage, forensic_toxicology, autopsy_findings, acid_burns]
+tags: []
 subject: Forensic Medicine
 topic: Corrosive Poisons
 up: 193
 ---
 
-# [[Corrosive Poisons]] > Sulphuric Acid
-
-### Sulphuric Acid (H₂SO₄)
-
+# Sulphuric Acid
 **Synonyms:** Oil of Vitriol, Battery Acid, Spirit of Vitriol.
 
 #### Physical Properties
@@ -20,8 +17,8 @@ up: 193
 #### Mechanism of Action
 1.  **Dehydration:** Extracts water from cells causing cell death.
 2.  **Heat Production:** The exothermic reaction causes thermal burns superimposed on chemical burns.
-3.  **Chemical Reaction:** Forms acid albumins (coagulation of proteins) and converts haemoglobin into acid [[haematin]].
-4.  **Necrosis:** Produces **[[coagulation necrosis]]** of the tissues.
+3.  **Chemical Reaction:** Forms acid albumins (coagulation of proteins) and converts haemoglobin into acid haematin.
+4.  **Necrosis:** Produces **coagulation necrosis** of the tissues.
 
 #### Clinical Features (Signs and Symptoms)
 **1. Local Effects (Mouth and Throat)**
@@ -37,7 +34,7 @@ up: 193
 *   **Vomitus:** Contains altered blood (coffee ground appearance), mucus, and shreds of charred mucous membrane of the stomach. It is strongly acidic.
 *   **Thirst:** Intense thirst is a prominent feature.
 *   **Abdomen:** Distended and tender.
-*   **Perforation:** Can occur in the stomach, leading to [[chemical peritonitis]].
+*   **Perforation:** Can occur in the stomach, leading to chemical peritonitis.
 
 **3. Respiratory System**
 *   Inhalation of fumes or laryngeal involvement causes cough, dyspnoea, stridor, and laryngeal oedema, which may lead to asphyxia.
@@ -58,7 +55,7 @@ up: 193
 5.  **General Measures:**
     *   IV fluids to combat shock and dehydration.
     *   Morphine for pain relief.
-    *   Corticosteroids (Prednisolone) to prevent [[oesophageal strictures]].
+    *   Corticosteroids (Prednisolone) to prevent oesophageal strictures.
     *   Tracheostomy if laryngeal oedema causes obstruction.
     *   **External Burns:** Wash immediately with copious amounts of water and soap; apply magnesium oxide paste.
 
@@ -77,7 +74,7 @@ up: 193
     *   **Consistency:** Resembles **"Wet Blotting Paper"**.
     *   **Colour:** Mucosa is blackened/charred due to acid haematin.
     *   **Perforation:** Common; usually on the greater curvature. If perforated, the acid spills into the peritoneal cavity causing black discolouration of adjacent organs (liver, spleen).
-    *   **[[Magenstrasse]]**: The lesser curvature may show specific damage due to the pathway of the liquid.
+    *   **Magenstrasse**: The lesser curvature may show specific damage due to the pathway of the liquid.
 
 ---
 
@@ -115,4 +112,41 @@ up: 193
 > stomach showing corrosion and perforation along greater curvature
 
 ---
-**Previous:** [[Chemcial Warfare]]  **Next:** [[Nitric Acid and Hydrochloric Acid]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

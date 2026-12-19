@@ -1,12 +1,11 @@
 ---
 status: pending
-tags: [typhoid, paratyphoid, enteric_fever, salmonella_typhi, communicable_diseases, widal_test, vaccination, community_medicine]
+tags: []
 subject: Community medicine - kpark
 topic: Communicable Diseases - Intestinal Infections
 up: 58
 ---
 
-# [[Communicable Diseases - Intestinal Infections]] > Typhoid and Paratyphoid Fever
 
 # Typhoid and Paratyphoid Fever (Enteric Fever)
 
@@ -22,16 +21,16 @@ up: 58
 *   **Antigens:**
     *   **O Antigen:** Somatic (Body) antigen.
     *   **H Antigen:** Flagellar antigen.
-    *   **Vi Antigen:** Virulence antigen (associated with [[capsular polysaccharide]]).
+    *   **Vi Antigen:** Virulence antigen (associated with capsular polysaccharide).
 *   **Resistance:** The bacilli can survive in ice and ice cream for over a month and in sewage/water for weeks. It is killed by boiling or chlorination.
 
 **Reservoir of Infection**
-*   **Natural Host:** [[Man]] is the only known reservoir. There is **no animal reservoir** for *S. typhi*.
+*   **Natural Host:** Man is the only known reservoir. There is **no animal reservoir** for *S. typhi*.
 *   **Source:** Feces and urine of cases and carriers.
 *   **Carriers:** More dangerous than cases for spreading infection.
     1.  **Incubatory Carriers:** Shed bacilli during the incubation period.
     2.  **Convalescent Carriers:** Shed bacilli for 2–8 weeks after recovery.
-    3.  **Chronic Carriers:** Excrete bacilli for **>1 year** after the attack. The organism hides in the [[gallbladder]] (fecal carriers) or urinary tract (urinary carriers).
+    3.  **Chronic Carriers:** Excrete bacilli for **>1 year** after the attack. The organism hides in the gallbladder (fecal carriers) or urinary tract (urinary carriers).
     *   *Clinical Relevance:* "Typhoid Mary" (Mary Mallon) was a famous cook and chronic carrier responsible for multiple outbreaks.
 
 ### 2. Transmission
@@ -61,11 +60,11 @@ The disease typically follows a 4-week course if untreated. Paratyphoid is clini
 *   **Second Week:**
     *   Fever reaches a plateau (continuous high fever).
     *   Abdominal distension and tenderness.
-    *   **[[Splenomegaly]]**.
+    *   **[[Spleenomegaly and Hypersplenism#Splenomegaly|Splenomegaly]]**.
     *   **Rose Spots:** Pink papules on the trunk (fade on pressure).
     *   "Pea-soup" diarrhea (greenish liquid stool) may occur.
 *   **Third Week (Complications):**
-    *   **[[Intestinal hemorrhage]]** (Sudden drop in BP).
+    *   **Intestinal hemorrhage** (Sudden drop in BP).
     *   **Intestinal perforation** (Severe abdominal pain, peritonitis).
 *   **Fourth Week:** Convalescence or progression to coma/death if untreated.
 
@@ -79,7 +78,7 @@ The choice of investigation depends on the duration of fever.
 *   **U**rine Culture: **4th Week**.
 
 *   *Note on Widal Test:* A rising titre (four-fold increase) in paired sera is more significant than a single test. False positives are common (e.g., in Malaria).
-*   **Newer Tests:** **[[TyphiDot]]** (Detects IgM/IgG), IDL Tubex.
+*   **Newer Tests:** **TyphiDot** (Detects IgM/IgG), IDL Tubex.
 
 > [!warning] Diagram Alert
 > Flowchart showing the timeline of positivity for Blood Culture vs Widal Test vs Stool Culture over 4 weeks
@@ -120,4 +119,41 @@ Currently, three types of vaccines are relevant:
 *   Food handlers must be screened; carriers should **not** engage in food preparation until cured.
 
 ---
-**Previous:** [[Cholera]]  **Next:** [[Food Poisoning]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

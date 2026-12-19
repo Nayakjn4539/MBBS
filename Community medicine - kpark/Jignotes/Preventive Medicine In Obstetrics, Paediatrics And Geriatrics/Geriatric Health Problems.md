@@ -1,14 +1,12 @@
 ---
 status: pending
-tags: [Geriatrics, NPHCE, Non_communicable_diseases, Preventive_medicine, Ageing]
+tags: []
 subject: Community medicine - kpark
 topic: Preventive Medicine In Obstetrics, Paediatrics And Geriatrics
 up: 121
 ---
 
-# [[Preventive Medicine In Obstetrics, Paediatrics And Geriatrics]] > Geriatric Health Problems
-
-### **Geriatric Health Problems**
+# Geriatric Health Problems
 
 **Geriatrics** is the branch of medicine concerned with the health and care of the elderly. In India, people aged **60 years and above** are considered elderly/geriatric population. **Gerontology** is the scientific study of the ageing process.
 
@@ -23,7 +21,7 @@ These are disabilities incident to the biological process of ageing (Senescence)
 *   **Hearing:** Nerve deafness ([[Presbycusis]]).
 *   **Respiratory:** [[Emphysema]] (loss of lung elasticity).
 *   **Musculoskeletal:** Osteoporosis causing limited mobility and fragility.
-*   **Genitourinary:** Enlargement of the prostate ([[BPH]]) in males leading to dysuria/frequency; urinary incontinence.
+*   **Genitourinary:** Enlargement of the prostate ([[Geriatric Health Problems|BPH]]) in males leading to dysuria/frequency; urinary incontinence.
 *   **Neurological:** Slowing of reflexes, failure of special senses.
 
 ### **2. Pathological Problems (Chronic Diseases)**
@@ -31,7 +29,7 @@ The elderly are prone to "degenerative diseases" and often suffer from **multipl
 
 | System | Common Conditions |
 | :--- | :--- |
-| **Cardiovascular** | [[Hypertension]], Ischemic Heart Disease (IHD), Atherosclerosis, Heart Failure. |
+| **Cardiovascular** | [[Cardiovascular Diseases\|Hypertension]], Ischemic Heart Disease (IHD), Atherosclerosis, Heart Failure. |
 | **Locomotor** | [[Osteoarthritis]], Rheumatoid arthritis, Gout, Spondylitis, Fibrositis. |
 | **Metabolic/Endocrine** | [[Diabetes Mellitus]] (Type 2), Obesity. |
 | **Respiratory** | Chronic Bronchitis, Asthma. |
@@ -42,7 +40,7 @@ The elderly are prone to "degenerative diseases" and often suffer from **multipl
 
 ### **3. Psychological Problems**
 Mental changes are often an inevitable accompaniment of old age, exacerbated by social factors.
-*   **Cognitive Decline:** Impaired memory, [[Senile Dementia]], [[Alzheimer's Disease]].
+*   **Cognitive Decline:** Impaired memory, Senile Dementia, [[Alzheimer's Disease]].
 *   **Emotional Disorders:** Depression is very common due to loss of spouse, isolation, or chronic illness.
 *   **Sexual Adjustment:**
     *   **Men:** Diminished sexual activity/impotence.
@@ -52,7 +50,7 @@ Mental changes are often an inevitable accompaniment of old age, exacerbated by 
 ### **4. Social Problems**
 In developing countries like India, social problems are often as debilitating as medical ones.
 *   **Economic Dependence:** Loss of income after retirement; poverty.
-*   **Social Isolation:** Breakdown of the [[Joint Family System]], rise of nuclear families, loss of spouse/peers leads to loneliness.
+*   **Social Isolation:** Breakdown of the Joint Family System, rise of nuclear families, loss of spouse/peers leads to loneliness.
 *   **Status:** Loss of social status and decision-making power in the family.
 *   **Generation Gap:** Maladjustment with the younger generation.
 
@@ -63,7 +61,7 @@ In developing countries like India, social problems are often as debilitating as
 #### **A. Primary Prevention (Health Promotion)**
 *   **Healthy Lifestyle:** Encouraging physical activity to prevent muscle atrophy and osteoporosis.
 *   **Nutrition:** Balanced diet rich in Calcium and Iron; reducing salt and saturated fats to control HTN and CVD.
-*   **Addiction Control:** Cessation of [[Smoking]] and Alcohol.
+*   **Addiction Control:** Cessation of Smoking and Alcohol.
 *   **Injury Prevention:** Safe home environment (e.g., grab bars in toilets) to prevent falls.
 *   **Preparation for Retirement:** Financial and psychological planning before actual retirement.
 
@@ -96,11 +94,48 @@ In developing countries like India, social problems are often as debilitating as
 
 ### **National Initiatives in India**
 1.  **National Policy on Older Persons (1999):** Focuses on financial security, health care, and shelter.
-2.  **[[NPHCE]] (National Programme for Health Care of the Elderly):**
+2.  **NPHCE (National Programme for Health Care of the Elderly):**
     *   Launched in 2010.
     *   Aims to provide separate, specialized, and comprehensive healthcare to senior citizens.
     *   Includes geriatric OPDs and wards at District Hospitals and Regional Geriatric Centres.
 3.  **Maintenance and Welfare of Parents and Senior Citizens Act (2007):** Legal framework to ensure children provide maintenance to parents.
 
 ---
-**Previous:** [[Adverse Events Following Immunization]]  **Next:** [[Classification of Foods and Nutrients]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

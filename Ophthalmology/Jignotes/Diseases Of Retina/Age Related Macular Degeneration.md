@@ -1,16 +1,16 @@
 ---
 status: pending
-tags: [ARMD, Macula, Retina, Ophthalmology, Drusen, CNVM, Anti-VEGF, FFA, OCT]
+tags: []
 subject: Ophthalmology
 topic: Diseases Of Retina
 up: 153
 ---
 
-# [[Diseases Of Retina]] > Age Related Macular Degeneration
+# Age Related Macular Degeneration
 
 # Age-Related Macular Degeneration (ARMD)
 
-**Definition**: [[Age-Related Macular Degeneration]] (ARMD/AMD) is a progressive, non-hereditary degenerative disorder affecting the macula (central retina) in individuals usually older than 50 years. It typically involves the [[choriocapillaris]], [[Bruch's membrane]], and the [[retinal pigment epithelium]] (RPE).
+**Definition**: [[Age-Related Macular Degeneration]] (ARMD/AMD) is a progressive, non-hereditary degenerative disorder affecting the macula (central retina) in individuals usually older than 50 years. It typically involves the choriocapillaris, Bruch's membrane, and the retinal pigment epithelium (RPE).
 
 **Epidemiology**:
 *   It is the **leading cause of irreversible blindness** in the elderly (developed countries).
@@ -34,15 +34,15 @@ ARMD is broadly classified into two clinical types:
 
 ### 1. Dry (Non-Exudative) ARMD
 
-**Pathology**: Characterized by the accumulation of extracellular metabolic debris called **[[Drusen]]** between the [[RPE]] and [[Bruch's membrane]], leading to gradual atrophy of RPE and photoreceptors.
+**Pathology**: Characterized by the accumulation of extracellular metabolic debris called **Drusen** between the RPE and Bruch's membrane, leading to gradual atrophy of RPE and photoreceptors.
 
 **Clinical Features**:
 *   **Symptoms**: 
     *   Gradual, painless diminution of vision (months to years).
-    *   Mild [[metamorphopsia]] (distortion of images).
+    *   Mild metamorphopsia (distortion of images).
     *   Difficulty reading or seeing fine details.
 *   **Signs**:
-    1.  **[[Drusen]]**: Small, yellowish-white elevations at the posterior pole.
+    1.  **Drusen**: Small, yellowish-white elevations at the posterior pole.
         *   *Hard Drusen*: Small (<63 $\mu$m), discrete, well-defined edges (harmless).
         *   *Soft Drusen*: Large (>125 $\mu$m), fluffy, ill-defined edges, tend to coalesce (High risk for progression).
     2.  **RPE Abnormalities**: Focal hyperpigmentation or hypopigmentation.
@@ -55,14 +55,14 @@ ARMD is broadly classified into two clinical types:
 
 ### 2. Wet (Exudative) ARMD
 
-**Pathology**: Characterized by the development of **[[Choroidal Neovascularization]] (CNV)**.
-*   New vessels grow from the choriocapillaris through breaks in [[Bruch's membrane]] into the sub-RPE or sub-retinal space.
+**Pathology**: Characterized by the development of **Choroidal Neovascularization (CNV)**.
+*   New vessels grow from the choriocapillaris through breaks in Bruch's membrane into the sub-RPE or sub-retinal space.
 *   These vessels are fragile and leak fluid, lipid, or blood.
 
 **Clinical Features**:
 *   **Symptoms**: 
     *   **Sudden**, painless loss of central vision.
-    *   Marked [[metamorphopsia]] (straight lines appear wavy).
+    *   Marked metamorphopsia (straight lines appear wavy).
     *   Central [[scotoma]] (positive scotoma—patient sees a black spot).
 *   **Signs**:
     1.  **Subretinal Hemorrhage/Fluid**: Elevation of the retina.
@@ -79,8 +79,8 @@ ARMD is broadly classified into two clinical types:
 | **Incidence** | Common (90% of cases) | Less Common (10% of cases) |
 | **Onset of Vision Loss** | Gradual (Years) | Sudden/Rapid (Days to Weeks) |
 | **Severity of Vision Loss**| Mild to Moderate (usually) | Severe |
-| **Pathology** | Atrophy of RPE/Photoreceptors | [[Choroidal Neovascularization]] (CNV) |
-| **Key Fundus Finding** | **[[Drusen]]** (Yellow spots), Geographic Atrophy | Hemorrhage, Subretinal fluid, Exudates |
+| **Pathology** | Atrophy of RPE/Photoreceptors | Choroidal Neovascularization (CNV) |
+| **Key Fundus Finding** | **Drusen** (Yellow spots), Geographic Atrophy | Hemorrhage, Subretinal fluid, Exudates |
 | **FFA Appearance** | Window defect (Hyperfluorescence due to atrophy) | Leakage of dye (Hyperfluorescence due to new vessels) |
 | **Prognosis** | Better | Poor if untreated |
 
@@ -90,20 +90,20 @@ ARMD is broadly classified into two clinical types:
 
 **1. Amsler Grid Test**: 
 *   Simple screening test for home monitoring.
-*   Detects **[[metamorphopsia]]** and central scotomas.
+*   Detects **metamorphopsia** and central scotomas.
 *   **Dry ARMD**: May show missing areas.
 *   **Wet ARMD**: Shows wavy/distorted lines.
 
-**2. Fundus Fluorescein Angiography ([[FFA]]):**
+**2. Fundus Fluorescein Angiography ([[Retinal Imaging|FFA]]):**
 *   **Dry ARMD**: Shows **Window defect** (Transmission hyperfluorescence) where RPE is atrophied, allowing choroidal fluorescence to shine through without increasing in size.
 *   **Wet ARMD**: Used to classify CNV:
     *   **Classic CNV**: Well-defined, lacy hyperfluorescence in early phase with progressive leakage in late phase (Type 2 CNV - subretinal).
     *   **Occult CNV**: Ill-defined leakage or stippled hyperfluorescence (Type 1 CNV - sub-RPE).
 
-**3. Indocyanine Green Angiography ([[ICGA]]):**
+**3. Indocyanine Green Angiography (ICGA):**
 *   Better than FFA for visualizing choroidal circulation and **Occult CNV** because ICG dye is protein-bound and does not leak as much as fluorescein.
 
-**4. Optical Coherence Tomography ([[OCT]]):**
+**4. Optical Coherence Tomography (OCT):**
 *   **Gold Standard** for diagnosis and monitoring response to treatment.
 *   **Dry ARMD**: Shows bumps on RPE (Drusen) or thinning of retinal layers.
 *   **Wet ARMD**: Shows subretinal fluid (hyporeflective space), intraretinal edema (cysts), and RPE detachment.
@@ -123,7 +123,7 @@ Currently, no curative treatment exists to restore vision lost to atrophy. Manag
         *   [[Vitamin C]] (500 mg)
         *   [[Vitamin E]] (400 IU)
         *   [[Zinc]] (80 mg) + [[Copper]] (2 mg - to prevent anemia from zinc)
-        *   [[Lutein]] (10 mg) + [[Zeaxanthin]] (2 mg)
+        *   Lutein (10 mg) + Zeaxanthin (2 mg)
     *   *Note*: **Beta-carotene** (used in AREDS 1) is removed in AREDS 2 because it increases the risk of lung cancer in smokers.
 *   **Low Vision Aids**: Magnifiers, telescopes for reading.
 
@@ -134,13 +134,13 @@ The goal is to stop leakage and destroy new vessels.
 *   Administered via **Intravitreal Injection** (into the vitreous cavity).
 *   **Drugs**:
     *   **[[Bevacizumab]]** (Avastin): Off-label, cost-effective.
-    *   **[[Ranibizumab]]** (Lucentis): FDA approved monoclonal antibody fragment.
-    *   **[[Aflibercept]]** (Eylea): VEGF Trap, longer duration of action.
+    *   **Ranibizumab** (Lucentis): FDA approved monoclonal antibody fragment.
+    *   **Aflibercept** (Eylea): VEGF Trap, longer duration of action.
     *   **Brolucizumab**.
 *   *Regimen*: Usually monthly injections initially, followed by "Treat and Extend" or "PRN" (pro re nata) based on OCT findings.
 
-**2. Photodynamic Therapy ([[PDT]]):**
-*   Uses a photosensitive dye **[[Verteporfin]]** injected IV, which accumulates in the CNV.
+**2. Photodynamic Therapy (PDT):**
+*   Uses a photosensitive dye **Verteporfin** injected IV, which accumulates in the CNV.
 *   Activated by a non-thermal laser (689 nm) to cause thrombosis of the abnormal vessels while sparing normal retina.
 *   *Indication*: Mainly for specific subtypes like Polypoidal Choroidal Vasculopathy (PCV) or when Anti-VEGF is contraindicated/ineffective.
 
@@ -149,4 +149,41 @@ The goal is to stop leakage and destroy new vessels.
 *   *Limitation*: Causes a permanent blind spot (scotoma). Only used for **extra-foveal** CNV (away from central vision). Rarely used now.
 
 ---
-**Previous:** [[Retinopathy of Prematurity]]  **Next:** [[Central Serous Chorioretinopathy]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

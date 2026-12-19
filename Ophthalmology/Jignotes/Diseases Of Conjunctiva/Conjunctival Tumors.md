@@ -1,26 +1,24 @@
 ---
 status: pending
-tags: [Conjunctival_Tumors, OSSN, Malignant_Melanoma, Limbal_Dermoid, Kaposi_Sarcoma, Ophthalmology, Eye_Pathology]
+tags: []
 subject: Ophthalmology
 topic: Diseases Of Conjunctiva
 up: 59
 ---
 
-# [[Diseases Of Conjunctiva]] > Conjunctival Tumors
-
 # Conjunctival Tumors
 
 ## Classification of Conjunctival Tumors
 
-The tumors of the [[conjunctiva]] can be broadly classified based on pigmentation and malignant potential.
+The tumors of the conjunctiva can be broadly classified based on pigmentation and malignant potential.
 
 | Category | Type | Examples |
 | :--- | :--- | :--- |
-| **Non-Pigmented** | **Congenital** | [[Limbal Dermoid]], [[Lipodermoid]] (Choristomas) |
-| | **Benign** | [[Papilloma]], Simple [[Granuloma]], Fibroma, Angioma |
+| **Non-Pigmented** | **Congenital** | Limbal Dermoid, Lipodermoid (Choristomas) |
+| | **Benign** | Papilloma, Simple Granuloma, Fibroma, Angioma |
 | | **Pre-Malignant** | Intraepithelial epithelioma (Bowen's disease/CIN) |
 | | **Malignant** | [[Squamous Cell Carcinoma]] (SCC), [[Basal Cell Carcinoma]] |
-| **Pigmented** | **Benign** | [[Conjunctival Naevus]] (Congenital moles) |
+| **Pigmented** | **Benign** | Conjunctival Naevus (Congenital moles) |
 | | **Pre-Cancerous** | Primary Acquired Melanosis (PAM) / Precancerous Melanosis |
 | | **Malignant** | [[Malignant Melanoma]] |
 
@@ -33,12 +31,12 @@ Choristomas are congenital overgrowths of normal tissue in an abnormal location.
 
 #### A. Epibulbar Dermoid (Limbal Dermoid)
 *   **Appearance:** Solid, smooth, yellowish-white, round/oval mass.
-*   **Location:** Usually at the [[limbus]], most commonly in the **inferotemporal quadrant**.
+*   **Location:** Usually at the [[Limbus]], most commonly in the **inferotemporal quadrant**.
 *   **Histology:** Covered by epidermoid epithelium; contains collagenous connective tissue, sebaceous glands, and hair follicles.
 *   **Clinical Significance:**
     *   Can encroach onto the [[cornea]] affecting vision (astigmatism or visual axis blockage).
-    *   **Association:** [[Goldenhar Syndrome]] (Oculo-auriculo-vertebral dysplasia).
-        *   **Triad:** [[Epibulbar dermoids]] + Preauricular appendages/fistulas + Vertebral anomalies.
+    *   **Association:** Goldenhar Syndrome (Oculo-auriculo-vertebral dysplasia).
+        *   **Triad:** Epibulbar dermoids + Preauricular appendages/fistulas + Vertebral anomalies.
 *   **Treatment:** Surgical excision (lamellar keratectomy) if causing cosmetic deformity or visual impairment.
 
 > [!warning] Diagram Alert
@@ -61,7 +59,7 @@ Choristomas are congenital overgrowths of normal tissue in an abnormal location.
 
 #### B. Simple Granuloma
 *   **Appearance:** Polypoid, cauliflower-like fungating mass of granulation tissue.
-*   **Etiology:** Post-surgical (e.g., after [[squint surgery]] or [[pterygium surgery]]), retained foreign body, or inadequately scraped [[chalazion]].
+*   **Etiology:** Post-surgical (e.g., after squint surgery or pterygium surgery), retained foreign body, or inadequately scraped [[chalazion]].
 *   **Treatment:** Surgical removal.
 
 ### 3. Ocular Surface Squamous Neoplasia (OSSN)
@@ -69,12 +67,12 @@ OSSN is a spectrum of dysplastic changes involving the epithelium of the conjunc
 
 #### Spectrum of OSSN
 1.  **Conjunctival Intraepithelial Neoplasia (CIN):** Dysplasia confined to the epithelium with an **intact basement membrane**. (Previously called Carcinoma-in-situ or Bowen’s disease).
-2.  **Squamous Cell Carcinoma (SCC):** Neoplastic cells breach the basement membrane and invade the underlying [[substantia propria]].
+2.  **Squamous Cell Carcinoma (SCC):** Neoplastic cells breach the basement membrane and invade the underlying substantia propria.
 
 #### Risk Factors
 *   Ultraviolet (UV) radiation exposure (Sunlight).
-*   [[Human Papilloma Virus]] (HPV) type 16 and 18.
-*   [[HIV]]/AIDS.
+*   Human Papilloma Virus (HPV) type 16 and 18.
+*   [[HIV  AIDS|HIV]]/AIDS.
 *   Xeroderma pigmentosum.
 *   Heavy smoking.
 
@@ -94,7 +92,7 @@ OSSN usually arises at the **limbus** (transitional zone) particularly in the in
 *   **Adjuvant Therapy:** To prevent recurrence:
     *   **Cryotherapy:** Applied to the cut edges of the conjunctiva (double freeze-thaw cycle).
     *   **Topical Chemotherapy:** [[Mitomycin C]] (0.02%–0.04%), 5-Fluorouracil (5-FU), or Interferon alpha-2b.
-*   **Advanced Cases:** Enucleation or [[exenteration]] if the globe or orbit is extensively invaded.
+*   **Advanced Cases:** Enucleation or exenteration if the globe or orbit is extensively invaded.
 
 ---
 
@@ -120,8 +118,8 @@ OSSN usually arises at the **limbus** (transitional zone) particularly in the in
 ### 3. Malignant Melanoma
 *   **Origin:**
     *   De-novo (Most common).
-    *   From pre-existing [[naevus]].
-    *   From [[Primary Acquired Melanosis]] (PAM).
+    *   From pre-existing naevus.
+    *   From Primary Acquired Melanosis (PAM).
 *   **Location:** Limbus (commonest), caruncle, or forniceal conjunctiva.
 *   **Features:**
     *   Elevated, nodular, or polypoid mass.
@@ -162,4 +160,41 @@ OSSN usually arises at the **limbus** (transitional zone) particularly in the in
 > **Clinical Implication:** Any conjunctival lesion that grows rapidly, changes color, bleeds, or has prominent feeder vessels should be biopsied to rule out malignancy.
 
 ---
-**Previous:** [[Conjuctival Degeneration]]  **Next:** [[Xerophthalmia]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

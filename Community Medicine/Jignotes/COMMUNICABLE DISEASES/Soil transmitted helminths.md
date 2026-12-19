@@ -1,12 +1,12 @@
 ---
 status: pending
-tags: [SoilTransmittedHelminths, Hookworm, Ascariasis, NationalDewormingDay, Albendazole, PublicHealth, CommunicableDiseases]
+tags: []
 subject: Community Medicine
 topic: COMMUNICABLE DISEASES
 up: 107
 ---
 
-# [[COMMUNICABLE DISEASES]] > Soil transmitted helminths
+# Soil transmitted helminths
 
 # Soil-Transmitted Helminths (STH)
 
@@ -15,7 +15,7 @@ up: 107
 The main species infecting humans are:
 1.  **Roundworm** (*[[Ascaris lumbricoides]]*)
 2.  **Whipworm** (*[[Trichuris trichiura]]*)
-3.  **Hookworms** (*[[Ancylostoma duodenale]]* and *[[Necator americanus]]*)
+3.  **Hookworms** (*[[Ancylostoma duodenale]]* and *[[Hookworm Infection\|Necator americanus]]*)
 4.  **Strongyloides** (*[[Strongyloides stercoralis]]*)
 
 ---
@@ -29,7 +29,7 @@ These parasites share a common characteristic: **No direct person-to-person tran
 
 #### 2. Host Factors
 *   **Age:** Children (preschool and school-age) are the most vulnerable due to habits like playing in mud and putting dirty fingers in mouths.
-*   **Impact:** They rob the host of nutrients, leading to [[Protein Energy Malnutrition (PEM)]], growth retardation, and [[Iron Deficiency Anemia]].
+*   **Impact:** They rob the host of nutrients, leading to Protein Energy Malnutrition (PEM), growth retardation, and [[Iron Deficiency Anemia]].
 
 #### 3. Environmental Factors
 *   **Soil:** Clay soil favors Ascaris; Sandy/loamy soil favors Hookworm.
@@ -39,12 +39,12 @@ These parasites share a common characteristic: **No direct person-to-person tran
 
 ### The "Big Three" STHs: Comparative Table
 
-| Feature | [[Ascariasis]] (Roundworm) | [[Ancylostomiasis]] (Hookworm) | [[Trichuriasis]] (Whipworm) |
+| Feature | [[Ascariasis]] (Roundworm) | Ancylostomiasis (Hookworm) | [[Trichuriasis]] (Whipworm) |
 | :--- | :--- | :--- | :--- |
 | **Causative Agent** | *Ascaris lumbricoides* | *Ancylostoma duodenale* / *Necator americanus* | *Trichuris trichiura* |
 | **Habitat** | Small Intestine (Lumen) | Small Intestine (Attached to villi) | Large Intestine (Cecum) |
 | **Mode of Transmission** | **Fecal-Oral** (Ingestion of embryonated eggs via food/fingers) | **Skin Penetration** (Walking barefoot) by filariform larvae | **Fecal-Oral** (Ingestion of embryonated eggs) |
-| **Key Clinical Feature** | [[Loffler's Syndrome]] (pneumonitis), Intestinal Obstruction, Malnutrition | **[[Iron Deficiency Anemia]]**, Hypoalbuminemia, Ground Itch | Dysentery, **Rectal Prolapse**, Growth retardation |
+| **Key Clinical Feature** | Loffler's Syndrome (pneumonitis), Intestinal Obstruction, Malnutrition | **Iron Deficiency Anemia**, Hypoalbuminemia, Ground Itch | Dysentery, **Rectal Prolapse**, Growth retardation |
 | **Blood Loss** | Nutrients stolen | **0.03 – 0.2 ml/worm/day** | Minimal blood loss |
 | **Diagnosis** | Stool Microscopy (Eggs) | Stool Microscopy | Stool Microscopy |
 
@@ -56,7 +56,7 @@ These parasites share a common characteristic: **No direct person-to-person tran
 ### Diagnosis and Assessment
 
 **1. Stool Examination:** Direct microscopy to identify eggs.
-**2. [[Chandler's Index]]:**
+**2. [[Hookworm Infection|Chandler's Index]]:**
 This is an epidemiological index used to assess the worm burden in a community (specifically for Hookworm) based on the **average number of eggs per gram of feces** for the entire community.
 
 | Average eggs/gm stool | Interpretation |
@@ -96,7 +96,7 @@ A flagship initiative under the Ministry of Health & Family Welfare, Government 
 *   **Dosage Strategy:**
     *   **1 – 2 years:** Half tablet of Albendazole (200 mg) – crushed and given.
     *   **2 – 19 years:** One full tablet of Albendazole (400 mg) – chewed.
-*   **Implementation:** Conducted through Schools and [[Anganwadi Centers]].
+*   **Implementation:** Conducted through Schools and Anganwadi Centers.
 
 ---
 
@@ -110,4 +110,41 @@ A flagship initiative under the Ministry of Health & Family Welfare, Government 
 *   **Cutaneous Larva Migrans:** A skin disease caused by the larvae of animal hookworms (*Ancylostoma braziliense*) wandering in human skin.
 
 ---
-**Previous:** [[Food poisoning – Investigations]]  **Next:** [[Dengue fever]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

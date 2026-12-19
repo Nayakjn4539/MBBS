@@ -1,12 +1,12 @@
 ---
 status: pending
-tags: [InvertedPapilloma, BenignNasalTumors, Osteoma, FibrousDysplasia, RingertzTumor, ENTNotes, ExamReady]
+tags: []
 subject: ENT
 topic: Nose
 up: 72
 ---
 
-# [[Nose]] > Benign Tumors and Inverted Papilloma
+# Benign Tumors and Inverted Papilloma
 
 # Benign Tumors of the Nose and Paranasal Sinuses
 
@@ -16,21 +16,21 @@ Benign tumors of the nose and paranasal sinuses are uncommon but diverse. They a
 
 | Tissue Origin | Tumor Type |
 | :--- | :--- |
-| **Epithelial** | • [[Squamous papilloma]]<br>• [[Inverted papilloma]] ([[Ringertz tumor]])<br>• [[Pleomorphic adenoma]] |
-| **Mesenchymal** | • [[Hemangioma]] (Capillary/Cavernous)<br>• [[Osteoma]]<br>• [[Fibrous dysplasia]]<br>• [[Chondroma]]<br>• [[Ossifying fibroma]]<br>• [[Neurofibroma]] / [[Schwannoma]]<br>• [[Angiofibroma]] (Juvenile) |
-| **Congenital** | • [[Dermoid cyst]]<br>• [[Encephalocele]]<br>• [[Glioma]] |
-| **Odontogenic** | • [[Ameloblastoma]]<br>• [[Dentigerous cyst]] |
+| **Epithelial** | • Squamous papilloma<br>• Inverted papilloma (Ringertz tumor)<br>• [[Pleomorphic adenoma]] |
+| **Mesenchymal** | • [[Hemangioma]] (Capillary/Cavernous)<br>• Osteoma<br>• [[Fibrous dysplasia]]<br>• [[Chondroma]]<br>• Ossifying fibroma<br>• Neurofibroma / Schwannoma<br>• Angiofibroma (Juvenile) |
+| **Congenital** | • [[Dermoid cyst]]<br>• Encephalocele<br>• Glioma |
+| **Odontogenic** | • Ameloblastoma<br>• Dentigerous cyst |
 
 ---
 
 ## Inverted Papilloma (Ringertz Tumor)
 
-[[Inverted papilloma]] is the most common benign tumor of the nasal cavity. It is a distinct clinical entity known for its local aggressiveness, high recurrence rate, and potential for malignant transformation.
+Inverted papilloma is the most common benign tumor of the nasal cavity. It is a distinct clinical entity known for its local aggressiveness, high recurrence rate, and potential for malignant transformation.
 
 ### 1. Synonyms
-*   [[Schneiderian papilloma]]
-*   [[Ringertz tumor]]
-*   [[Transitional cell papilloma]]
+*   Schneiderian papilloma
+*   Ringertz tumor
+*   Transitional cell papilloma
 
 ### 2. Etiology and Epidemiology
 *   **Origin:** Arises from the Schneiderian membrane (ectodermally derived respiratory mucosa lining the nose and paranasal sinuses).
@@ -46,7 +46,7 @@ Benign tumors of the nose and paranasal sinuses are uncommon but diverse. They a
 
 ### 4. Site of Origin
 *   **Primary Site:** Lateral wall of the nose (specifically the middle meatus).
-*   **Extension:** Commonly extends into the [[maxillary sinus]] and [[ethmoid sinus]].
+*   **Extension:** Commonly extends into the maxillary sinus and ethmoid sinus.
 *   **Rare Sites:** Vestibule, septum, frontal or sphenoid sinuses.
 
 ### 5. Clinical Features
@@ -58,11 +58,11 @@ Benign tumors of the nose and paranasal sinuses are uncommon but diverse. They a
 ### 6. Diagnosis and Investigations
 *   **Nasal Endoscopy:** Reveals a unilateral, pale, polypoidal mass arising from the lateral wall (middle meatus).
 *   **Biopsy:** Essential for definitive diagnosis but must be interpreted carefully to rule out malignancy.
-*   **Computed Tomography ([[CT Scan]]):**
+*   **Computed Tomography ([[Computed Tomographyscan|CT Scan]]):**
     *   Shows a soft tissue mass in the nasal cavity extending into sinuses.
     *   May show bone erosion or remodeling (pressure atrophy).
     *   **Calcification:** Occasionally seen within the tumor.
-*   **Magnetic Resonance Imaging ([[MRI]]):**
+*   **Magnetic Resonance Imaging ([[Magnetic Resonance Imaging#Magnetic Resonance Imaging|Magnetic Resonance Imaging]]):**
     *   **Cerebriform Pattern:** Characteristic appearance on T2-weighted images.
     *   Differentiates tumor from retained secretions (secretions are bright on T2, tumor is intermediate).
 
@@ -80,9 +80,9 @@ Benign tumors of the nose and paranasal sinuses are uncommon but diverse. They a
 *   **Endoscopic Approaches (Gold Standard):**
     *   **Endoscopic Medial Maxillectomy:** Removal of the lateral nasal wall, uncinate, and ethmoids to completely clear the tumor origin.
 *   **External Approaches (For extensive disease):**
-    *   [[Lateral rhinotomy]].
-    *   [[Midfacial degloving]].
-*   **Contraindication:** Simple polypectomy is inadequate and leads to recurrence. [[Radiotherapy]] is avoided as it may induce malignancy.
+    *   Lateral rhinotomy.
+    *   Midfacial degloving.
+*   **Contraindication:** Simple polypectomy is inadequate and leads to recurrence. [[Breast - Radiotherapy|Radiotherapy]] is avoided as it may induce malignancy.
 
 ### 9. Clinical Implications
 *   **Recurrence:** High rate of local recurrence if not completely excised. Requires long-term follow-up.
@@ -101,7 +101,7 @@ Benign tumors of the nose and paranasal sinuses are uncommon but diverse. They a
 *   **Clinical Features:** Often asymptomatic (incidental finding). Can cause headache, facial deformity, or mucocele if it obstructs the sinus ostium.
 *   **Imaging:** Dense, well-circumscribed radiopaque mass on X-ray/CT.
 *   **Treatment:** Surgical removal if symptomatic (fronto-ethmoidectomy/Lynch-Howarth approach).
-*   **Association:** [[Gardner's syndrome]] (Multiple osteomas + intestinal polyps + soft tissue tumors).
+*   **Association:** Gardner's syndrome (Multiple osteomas + intestinal polyps + soft tissue tumors).
 
 ### 2. Fibrous Dysplasia
 *   **Definition:** Normal medullary bone replaced by poorly organized fibro-osseous tissue.
@@ -118,7 +118,7 @@ Benign tumors of the nose and paranasal sinuses are uncommon but diverse. They a
 
 ### 4. Hemangioma
 *   **Capillary Hemangioma:** Also called **"Bleeding polypus of septum"**.
-    *   Site: Nasal septum ([[Little's area]]).
+    *   Site: Nasal septum (Little's area).
     *   Features: Soft, dark red, pedunculated mass causing recurrent epistaxis.
     *   Treatment: Local excision with a cuff of mucoperichondrium.
 *   **Cavernous Hemangioma:** Usually arises from turbinates.
@@ -141,4 +141,41 @@ Benign tumors of the nose and paranasal sinuses are uncommon but diverse. They a
 *   **Z** - **Z**ero tolerance (Needs Wide Excision/Medial Maxillectomy)
 
 ---
-**Previous:** [[Etiology and Management of Epistaxis]]  **Next:** [[Tumors of Nasal Cavity]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

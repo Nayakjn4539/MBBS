@@ -1,16 +1,15 @@
 ---
 status: pending
-tags: [Glaucoma, Cataract, Phacomorphic, Phacolytic, Phacoantigenic, Ophthalmology, Lens_Induced_Glaucoma]
+tags: []
 subject: Ophthalmology
 topic: Glaucoma
 up: 128
 ---
 
-# [[Glaucoma]] > Lens Induced Glaucomas
 
 # Lens Induced Glaucomas (Phacogenic Glaucomas)
 
-Lens induced glaucomas are a group of [[secondary glaucomas]] where the intraocular pressure (IOP) rises secondary to disorders of the [[crystalline lens]]. These are classified based on the mechanism of IOP elevation into Secondary Angle Closure and Secondary Open Angle types.
+Lens induced glaucomas are a group of secondary glaucomas where the intraocular pressure (IOP) rises secondary to disorders of the crystalline lens. These are classified based on the mechanism of IOP elevation into Secondary Angle Closure and Secondary Open Angle types.
 
 ### Classification
 
@@ -51,8 +50,8 @@ This is an ocular emergency.
     *   **IV Mannitol** (Hyperosmotic agent).
     *   Systemic [[Acetazolamide]].
     *   Topical Beta-blockers (e.g., Timolol).
-2.  **Laser:** [[Laser iridotomy]] may be effective in breaking the angle-closure attack.
-3.  **Surgical (Definitive):** **Cataract extraction** with [[Posterior Chamber Intraocular Lens]] (PCIOL) implantation once the eye becomes quiet.
+2.  **Laser:** Laser iridotomy may be effective in breaking the angle-closure attack.
+3.  **Surgical (Definitive):** **Cataract extraction** with Posterior Chamber Intraocular Lens (PCIOL) implantation once the eye becomes quiet.
 
 > **Clinical Implication:** Always examine the fellow eye. If the fellow eye has a deep anterior chamber, the diagnosis is likely Phacomorphic glaucoma rather than Primary Angle Closure Glaucoma (PACG).
 
@@ -65,10 +64,10 @@ This is a **secondary open-angle glaucoma** caused by the leakage of lens protei
 *   **Cause:** **Hypermature Morgagnian Cataract**.
 *   **Mechanism:**
     1.  Liquefaction of lens cortex occurs in hypermature cataracts.
-    2.  High molecular weight lens proteins leak through a microscopically **intact** lens capsule into the [[anterior chamber]].
+    2.  High molecular weight lens proteins leak through a microscopically **intact** lens capsule into the anterior chamber.
     3.  These proteins incite a macrophage response.
     4.  **Macrophages** engulf the lens proteins and become swollen.
-    5.  These swollen macrophages, along with heavy molecular weight proteins, clog the [[trabecular meshwork]], obstructing aqueous outflow.
+    5.  These swollen macrophages, along with heavy molecular weight proteins, clog the trabecular meshwork, obstructing aqueous outflow.
 
 #### Clinical Features
 *   **Symptoms:** Sudden onset of pain and redness (acute congestive symptoms) in an eye with longstanding poor vision.
@@ -105,7 +104,7 @@ This is a form of **secondary open-angle glaucoma** caused by an immunologic res
 *   **History:** Prior cataract surgery or trauma (can be days to weeks later).
 *   **Signs:**
     *   Severe pain and congestion.
-    *   **Granulomatous Anterior Uveitis:** [[Mutton fat keratic precipitates]] (KPs) on the corneal endothelium.
+    *   **Granulomatous Anterior Uveitis:** Mutton fat keratic precipitates (KPs) on the corneal endothelium.
     *   Presence of lens matter in the anterior chamber.
     *   Synechiae formation.
 
@@ -127,4 +126,41 @@ This is a form of **secondary open-angle glaucoma** caused by an immunologic res
 | **Treatment** | PI + Cataract Surgery | Cataract Surgery | Steroids + Lens Removal |
 
 ---
-**Previous:** [[Neovascular Glaucoma]]  **Next:** [[Buphthalmos]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

@@ -1,35 +1,33 @@
 ---
 status: pending
-tags: [VentilationStandards, EnvironmentalHealth, HousingStandards, PublicHealth, FactoryAct1948]
+tags: []
 subject: Community medicine - kpark
 topic: Environment And Health
 up: 148
 ---
 
-# [[Environment And Health]] > Ventilation Standards
-
-### Ventilation Standards
+# Ventilation Standards
 
 **Ventilation** implies not only the replacement of vitiated air by a supply of fresh outdoor air but also the control of the quality of incoming air (temperature, humidity, and purity). Fixing standards is complex, but they are generally based on the efficiency of removing body heat and odors.
 
 The standards of ventilation are established based on three main criteria:
 
 #### 1. Cubic Space
-*   **De Chaumont's Theory (Historical):** Advocated a fresh air supply of [[3000 cubic feet]] (approx. 85 cubic meters) per person per hour.
+*   **De Chaumont's Theory (Historical):** Advocated a fresh air supply of 3000 cubic feet (approx. 85 cubic meters) per person per hour.
     *   *Basis:* Ideally, the $CO_2$ due to respiration should not exceed **2 parts in 10,000** (0.02%) above the atmospheric $CO_2$ (0.04%).
     *   *Current Status:* This standard is **no longer followed** rigidly because mere chemical changes ($CO_2$) are not the primary cause of discomfort; physical changes (heat/humidity) are more significant.
-*   **Factory Act 1948:** Prescribes a minimum of [[500 cubic feet]] (14.2 cubic meters) of space per worker.
+*   **Factory Act 1948:** Prescribes a minimum of 500 cubic feet (14.2 cubic meters) of space per worker.
     *   *Note:* Height in excess of **14 feet** (4.2 meters) is not taken into consideration for this calculation, as products of respiration accumulate at lower levels.
 
 #### 2. Air Change
 This is considered more important than cubic space. It is defined as the number of times the air in a room is completely replaced by fresh air in one hour.
-*   **Living Rooms:** [[2 to 3 air changes]] per hour.
-*   **Work Rooms/Assemblies:** [[4 to 6 air changes]] per hour.
+*   **Living Rooms:** 2 to 3 air changes per hour.
+*   **Work Rooms/Assemblies:** 4 to 6 air changes per hour.
 *   **Draught Limit:** If air changes exceed **6 times per hour**, it is likely to produce a draught (unpleasant current of air), which should be avoided.
 
 #### 3. Floor Space
 This is the **most reliable and practical criterion** because air movement mainly occurs up to 3–4 meters (10–12 feet) above the floor.
-*   **Optimum Requirement:** [[50 to 100 sq. ft]] (approx. 5 to 10 sq. meters) per person.
+*   **Optimum Requirement:** 50 to 100 sq. ft (approx. 5 to 10 sq. meters) per person.
 
 ---
 
@@ -80,4 +78,41 @@ Ventilation standards are closely linked to the definition of overcrowding.
 *   **Thermal Discomfort:** Insufficient air changes lead to heat stagnation (rise in temperature and humidity), causing discomfort and reduced efficiency.
 
 ---
-**Previous:** [[Air Pollution and Prevention]]  **Next:** [[Lighting and Noise Pollution]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

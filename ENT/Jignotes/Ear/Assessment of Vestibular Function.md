@@ -1,16 +1,14 @@
 ---
-status: pending
-tags: [Vestibular_System, Vertigo, Nystagmus, Caloric_Test, Dix_Hallpike, VEMP, ENT_Examination, Meniere_Disease, BPPV]
+status: Done
+tags: []
 subject: ENT
 topic: Ear
 up: 16
 ---
 
-# [[Ear]] > Assessment of Vestibular Function
+# Assessment of Vestibular Function
 
-### Assessment of Vestibular Function
-
-The assessment of the [[Vestibular System]] relies on a combination of detailed history, bedside clinical examination, and specialized laboratory investigations to differentiate between peripheral (inner ear/nerve) and central (brainstem/cerebellum) pathologies.
+The assessment of the Vestibular System relies on a combination of detailed history, bedside clinical examination, and specialized laboratory investigations to differentiate between peripheral (inner ear/nerve) and central (brainstem/cerebellum) pathologies.
 
 ---
 
@@ -18,13 +16,13 @@ The assessment of the [[Vestibular System]] relies on a combination of detailed 
 A focused history helps differentiate **Vertigo** (hallucination of movement) from **Disequilibrium** (imbalance) or **Presyncope**.
 
 *   **Duration of Vertigo:**
-    *   **Seconds:** [[Benign Paroxysmal Positional Vertigo]] (BPPV).
+    *   **Seconds:** [[Vertigo|Benign Paroxysmal Positional Vertigo]] (BPPV).
     *   **Minutes to Hours:** [[Meniere's Disease]], Transient Ischemic Attack (TIA).
-    *   **Days:** [[Vestibular Neuritis]], [[Labyrinthitis]], Stroke.
+    *   **Days:** Vestibular Neuritis, Labyrinthitis, Stroke.
 *   **Triggers:**
     *   **Positional changes:** BPPV.
-    *   **Loud Noise ([[Tullio Phenomenon]]):** Superior Semicircular Canal Dehiscence (SSCD), Perilymph fistula.
-    *   **Pressure changes ([[Hennebert's Sign]]):** Fistula, Syphilis, Meniere's.
+    *   **Loud Noise (Tullio Phenomenon):** Superior Semicircular Canal Dehiscence (SSCD), Perilymph fistula.
+    *   **Pressure changes (Hennebert's Sign):** Fistula, Syphilis, Meniere's.
 *   **Associated Symptoms:**
     *   **Hearing Loss/Tinnitus:** Suggests peripheral lesion (Meniere's, Labyrinthitis, Acoustic Neuroma).
     *   **Neurological Signs (Diplopia, Dysarthria, Ataxia):** Suggests central lesion.
@@ -53,12 +51,12 @@ A focused history helps differentiate **Vertigo** (hallucination of movement) fr
 
 #### A. Fistula Test
 *   **Principle:** Inducing nystagmus/vertigo by pressure changes in the external auditory canal (EAC).
-*   **Method:** Apply intermittent pressure on the tragus or use a [[Siegel’s Speculum]].
+*   **Method:** Apply intermittent pressure on the tragus or use a Siegel’s Speculum.
 *   **Interpretation:**
     *   **Normal:** Negative (no reaction).
     *   **Positive:** Nystagmus/vertigo occurs. Seen in erosion of Horizontal SCC ([[Cholesteatoma]]), surgical fenestration, or round/oval window fistula.
     *   **False Negative:** Fistula present but covered by cholesteatoma matrix or dead labyrinth.
-    *   **False Positive ([[Hennebert’s Sign]]):** Positive test *without* a fistula. Seen in **Congenital Syphilis** (hypermobile stapes) or **Meniere's Disease** (adhesions between utricle and stapes).
+    *   **False Positive (Hennebert’s Sign):** Positive test *without* a fistula. Seen in **Congenital Syphilis** (hypermobile stapes) or **Meniere's Disease** (adhesions between utricle and stapes).
 
 #### B. Romberg’s Test
 *   **Method:** Patient stands feet together, arms crossed. Compare stability with eyes open vs. eyes closed.
@@ -72,14 +70,14 @@ A focused history helps differentiate **Vertigo** (hallucination of movement) fr
     *   **Positive:** Rotation > 45° towards the side of the lesion (hypoactive labyrinth).
 
 #### D. Head Impulse Test (Halmagyi-Curthoys)
-*   **Principle:** Tests the high-frequency [[Vestibulo-Ocular Reflex]] (VOR).
+*   **Principle:** Tests the high-frequency Vestibulo-Ocular Reflex (VOR).
 *   **Method:** Patient fixes gaze on examiner's nose. Examiner rapidly turns patient's head (10–15°) to one side.
 *   **Normal:** Eyes stay fixed on target.
 *   **Abnormal (Peripheral Lesion):** Eyes move with the head, followed by a corrective "catch-up" **saccade** to refixate on the target.
-*   **Clinical Implication:** A positive HIT usually indicates a peripheral lesion (e.g., [[Vestibular Neuritis]]). A negative HIT in acute vertigo suggests a central cause (Stroke).
+*   **Clinical Implication:** A positive HIT usually indicates a peripheral lesion (e.g., Vestibular Neuritis). A negative HIT in acute vertigo suggests a central cause (Stroke).
 
 #### E. Positional Testing (Dix-Hallpike Manoeuvre)
-*   **Indication:** Gold standard for diagnosing **Posterior Canal BPPV**.
+*   **Indication:** <font color="#ff0000">Gold standard for diagnosing Posterior Canal BPPV</font>.
 *   **Method:**
     1.  Patient seated, head turned 45° to test ear.
     2.  Rapidly laid supine, head hanging 30° below table edge.
@@ -91,13 +89,13 @@ A focused history helps differentiate **Vertigo** (hallucination of movement) fr
     *   **Fatigability:** Disappears on repetition.
 *   **Central Lesion Signs:** No latency, non-fatiguable, pure vertical nystagmus, direction changing.
 
-> **Note:** For **Lateral Canal BPPV**, the **Supine Roll Test** (Pagnini-McClure) is used. Nystagmus is usually horizontal and geotropic.
+> **Note:** For **Lateral Canal BPPV**, the **Supine Roll Test** (<font color="#ff0000">Pagnini-McClure</font>) is used. Nystagmus is usually horizontal and geotropic.
 
 ---
 
 ### 4. Laboratory Investigations
 
-#### A. Caloric Test (Fitzgerald-Hallpike)
+#### A1. Bithermal Caloric Test (Fitzgerald-Hallpike)
 *   **Principle:** Thermal stimulation of the **Lateral Semicircular Canal** by creating convection currents in the endolymph.
 *   **Position:** Patient supine, head elevated 30° (brings lateral canal vertical).
 *   **Stimulus:** Water irrigation at **30°C** (7° below body temp) and **44°C** (7° above body temp) for 40 seconds.
@@ -109,6 +107,13 @@ A focused history helps differentiate **Vertigo** (hallucination of movement) fr
     2.  **Directional Preponderance (DP):** Nystagmus beats stronger in one direction (>25-30% difference). Non-localizing but indicates asymmetry.
     3.  **Dead Labyrinth:** No response to 30°C/44°C. Confirm with Ice Cold Water (Modified Kobrak).
 
+#### A2. Modified Kobrak Test
+*  **Procedure:** Patient seats with head tilted at 60° backwards --> horizontal canal in vertical position --> irriagte ear with ice water for 60 seconds(5ml, 10ml,20ml,40ml,60ml)
+*  **Normal:** Nystagmus towards opposite ear with 5ml of ice water. 
+*  **Interpretation:** 
+    -  hypoactive labyrinth shows response at higher than 5ml but below 40 ml.
+    -  dead labyrinth shows no reponse to 40ml. 
+
 #### B. Electronystagmography (ENG) / Videonystagmography (VNG)
 *   **ENG:** Uses corneal-retinal potential (cornea positive, retina negative) to record eye movements via electrodes.
 *   **VNG:** Uses infrared cameras in goggles (more accurate, records torsional nystagmus).
@@ -119,7 +124,7 @@ Tests the **Otolith organs** (Utricle/Saccule) using loud sounds to evoke muscle
 1.  **Cervical VEMP (cVEMP):**
     *   Pathway: [[Saccule]] → **Inferior Vestibular Nerve** → Vestibulospinal tract → Sternocleidomastoid (SCM).
     *   Result: Inhibitory potential in ipsilateral SCM.
-    *   **Clinical Use:** Tests Saccule/Inf. Vestibular nerve. **Threshold is lowered** (hypersensitive) in [[Superior Semicircular Canal Dehiscence]] (SSCD) and Tullio phenomenon.
+    *   **Clinical Use:** Tests Saccule/Inf. Vestibular nerve. **Threshold is lowered** (hypersensitive) in Superior Semicircular Canal Dehiscence (SSCD) and Tullio phenomenon.
 2.  **Ocular VEMP (oVEMP):**
     *   Pathway: [[Utricle]] → **Superior Vestibular Nerve** → VOR → Contralateral Inferior Oblique muscle.
     *   **Clinical Use:** Tests Utricle/Sup. Vestibular nerve.
@@ -136,6 +141,13 @@ Tests the **Otolith organs** (Utricle/Saccule) using loud sounds to evoke muscle
 #### F. Rotatory Chair Test
 *   Stimulates both labyrinths simultaneously. Useful for bilateral vestibular weakness (where calorics might be inconclusive) and testing children.
 
+#### G. Optokinetic Test
+* Patient has to follow vertical stripes on a moving drum 
+    - right to left
+    - left to right
+* **Normal:** produces nystagmus with slow component in direction of moving stripes and fast components in opposite direction.
+* **Inference:** presence of central lesion
+
 ---
 
 ### Mnemonics for Exam
@@ -147,4 +159,41 @@ Tests the **Otolith organs** (Utricle/Saccule) using loud sounds to evoke muscle
     *   **T**est of **S**kew: Vertical ocular misalignment (skew deviation) in stroke.
 
 ---
-**Previous:** [[Cochleography]]  **Next:** [[Furunculosis]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

@@ -1,12 +1,10 @@
 ---
 status: pending
-tags: [Oral_Cavity, Tonsillectomy, Adenoidectomy, Surgical_Instruments, ENT, Oropharynx]
+tags: []
 subject: ENT
 topic: Oral Cavity
 up: 98
 ---
-
-# [[Oral Cavity]] > Surgical Equipments for Oral cavity and their Uses
 
 ### Surgical Equipments for Oral Cavity and their Uses
 
@@ -15,7 +13,7 @@ up: 98
 **1. Lack’s Tongue Depressor**
 *   **Description:** L-shaped instrument with a flat end and a curved end.
 *   **Uses:**
-    *   Examination of [[Oral Cavity]] and [[Oropharynx]] (depresses tongue, retracts cheek).
+    *   Examination of Oral Cavity and [[Oropharynx]] (depresses tongue, retracts cheek).
     *   **Posterior Rhinoscopy:** Used as an adjunct to depress the tongue.
     *   **Cold Spatula Test:** To check nasal patency (mist formation).
     *   Assessment of **Gag Reflex**.
@@ -26,19 +24,19 @@ up: 98
 *   **Mechanism:** Opens the mouth and retracts the tongue anteriorly and inferiorly. It is self-retaining via a ratchet.
 *   **Uses:**
     *   [[Tonsillectomy]] and [[Adenoidectomy]].
-    *   Palatal surgeries (e.g., [[Cleft Palate]] repair, [[Uvulopalatopharyngoplasty]]).
-    *   Excision of [[Angiofibroma]].
+    *   Palatal surgeries (e.g., Cleft Palate repair, Uvulopalatopharyngoplasty).
+    *   Excision of Angiofibroma.
 *   **Associated Instrument:** **Draffin’s Bipod Stand**. Used to support the mouth gag and suspend it, keeping the surgeon's hands free. The bipod rings rest on a Magauran plate.
 *   **Clinical Implication:**
     *   Must be used with the patient in **Rose’s Position** (neck extended).
     *   **Caution:** Can cause injury to lips, teeth (incisors), or temporomandibular joint if opened excessively or if lips are caught.
-    *   **Russell-Davis blades** have a central groove to accommodate the [[Endotracheal Tube]].
+    *   **Russell-Davis blades** have a central groove to accommodate the Endotracheal Tube.
 
 **3. Doyen’s Mouth Gag**
 *   **Description:** Self-retaining gag applied on the side of the mouth (molar teeth).
 *   **Uses:**
-    *   Intraoral surgeries where tongue retraction is **not** required or when operating on the tongue itself (e.g., [[Glossectomy]], hemiglossectomy).
-    *   Surgeries on the floor of the mouth (e.g., [[Ranula]], calculi).
+    *   Intraoral surgeries where tongue retraction is **not** required or when operating on the tongue itself (e.g., Glossectomy, hemiglossectomy).
+    *   Surgeries on the floor of the mouth (e.g., [[Surgery and complications of salivary gland disorders#Ranula|Ranula]], calculi).
     *   Dental surgeries.
 *   **Contraindication:** Edentulous patients (requires teeth for grip).
 
@@ -58,7 +56,7 @@ up: 98
 
 **1. Denis Browne Tonsil Holding Forceps**
 *   **Description:** A box-joint, angular instrument. The upper jaw fits *inside* the lower jaw (unlike Luc's forceps where jaws meet).
-*   **Use:** To grasp the [[Tonsil]] and pull it medially to define the plane of cleavage between the capsule and the superior constrictor muscle.
+*   **Use:** To grasp the Tonsil and pull it medially to define the plane of cleavage between the capsule and the superior constrictor muscle.
 *   **Feature:** Designed to hold tissue firmly without cutting.
 
 **2. Waugh’s Tonsil Dissection Forceps**
@@ -121,7 +119,7 @@ up: 98
 *   **Uses:**
     *   Removing adenoid tags.
     *   Grasping tonsils (alternative to Denis Browne).
-    *   **Nasal Surgery:** Removing polyps, ethmoidal air cells, or the medial wall of the maxilla in [[Caldwell-Luc Operation]].
+    *   **Nasal Surgery:** Removing polyps, ethmoidal air cells, or the medial wall of the maxilla in [[Caldwell-Luc and Antral Washout|Caldwell-Luc Operation]].
     *   Biopsy from oral cavity/pharynx.
 
 **2. Peritonsillar Abscess Forceps (Lister's / St. Clair Thomson)**
@@ -131,7 +129,7 @@ up: 98
 
 **3. Microdebrider (Shaver)**
 *   **Mechanism:** Powered rotary shaving device with continuous suction.
-*   **Uses:** Intracapsular tonsillectomy (tonsillotomy), Adenoidectomy, [[FESS]], Laryngeal papilloma.
+*   **Uses:** Intracapsular tonsillectomy (tonsillotomy), Adenoidectomy, [[Functional Endoscopic Sinus Surgery|FESS]], Laryngeal papilloma.
 *   **Advantage:** Precise removal, less thermal damage compared to cautery.
 
 **4. Coblation Wand**
@@ -157,4 +155,41 @@ up: 98
 *   **L**igate: **L**igature (Burkitt/Negus artery forceps)
 
 ---
-**Previous:** [[Non neoplastic disorders of salivary glands]]  **Next:** [[Pharynx]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

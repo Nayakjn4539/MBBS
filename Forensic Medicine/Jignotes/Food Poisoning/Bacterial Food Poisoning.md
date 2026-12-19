@@ -1,18 +1,18 @@
 ---
 status: pending
-tags: [botulism, foodpoisoning, toxicology, clostridiumbotulinum, neurotoxin, forensicmedicine, publichealth]
+tags: []
 subject: Forensic Medicine
 topic: Food Poisoning
 up: 242
 ---
 
-# [[Food Poisoning]] > Bacterial Food Poisoning
+# Bacterial Food Poisoning
 
 ### Bacterial Food Poisoning (Botulism)
 
 Food poisoning is generally defined as an acute gastroenteritis caused by the ingestion of food or drink contaminated with bacteria, viruses, parasites, or chemicals. It is broadly classified into two types:
 1.  **Infectious Type:** Caused by the multiplication of organisms (e.g., *Salmonella*, *Vibrio*, *E. coli*) within the body. Features include fever and purulent diarrhea.
-2.  **Toxin Type:** Caused by the ingestion of preformed [[exotoxin]] produced by bacteria in the food before consumption (e.g., *Staphylococcus*, *Clostridium botulinum*).
+2.  **Toxin Type:** Caused by the ingestion of preformed exotoxin produced by bacteria in the food before consumption (e.g., *Staphylococcus*, *Clostridium botulinum*).
 
 **Botulism** (Allantiasis) is a severe form of **toxic** food poisoning caused by the neurotoxin produced by [[Clostridium botulinum]]. It is an intoxication, not an infection.
 
@@ -33,7 +33,7 @@ Food poisoning is generally defined as an acute gastroenteritis caused by the in
 *   **Meat products:** Sausages (Botulus = Sausage), tinned meat.
 *   **Fish:** Preserved or fermented fish.
 *   **Vegetables:** Home-canned green beans, peppers, etc.
-*   **Honey:** Specifically associated with [[Infant Botulism]].
+*   **Honey:** Specifically associated with Infant Botulism.
 
 #### Mechanism of Action
 The toxin acts selectively on the **cholinergic fibers** of the autonomic nervous system and the neuromuscular junction.
@@ -69,7 +69,7 @@ The toxin acts selectively on the **cholinergic fibers** of the autonomic nervou
 1.  **Food-borne Botulism:** Ingestion of preformed toxin (as described above).
 2.  **Wound Botulism:** Infection of a wound with *C. botulinum* spores which then germinate and produce toxin.
 3.  **Infant Botulism:** Occurs in infants <1 year (often due to ingestion of **honey** containing spores). The spores germinate in the gut and release toxin. Causes **"Floppy Baby Syndrome"**.
-4.  **Inhalational Botulism:** Rare; potential [[bioterrorism]] agent.
+4.  **Inhalational Botulism:** Rare; potential bioterrorism agent.
 5.  **Iatrogenic:** Overdose of therapeutic botulinum toxin (Botox).
 
 #### Diagnosis
@@ -88,7 +88,7 @@ The toxin acts selectively on the **cholinergic fibers** of the autonomic nervou
     *   Dose: One vial IV and one vial IM (after sensitivity testing).
     *   Neutralizes circulating toxin but cannot reverse already bound toxin.
 4.  **Pharmacotherapy:**
-    *   **[[Guanidine Hydrochloride]]** (15–40 mg/kg/day): May reverse neuromuscular block by enhancing acetylcholine release.
+    *   **Guanidine Hydrochloride** (15–40 mg/kg/day): May reverse neuromuscular block by enhancing acetylcholine release.
     *   **Antibiotics:** Penicillin is used only for wound botulism (not effective for the toxin itself).
 5.  **Alcohol:** Frequent small doses of **brandy** may be beneficial as alcohol precipitates the toxin.
 
@@ -107,8 +107,40 @@ Findings are generally non-specific (negative autopsy) but may include:
 > [!warning] Diagram Alert
 > flowchart showing the mechanism of action of botulinum toxin blocking acetylcholine release at the neuromuscular junction
 
+```dataviewjs
+const current = dv.current();
 
-the question is:,,,,,,,,,
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
 
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
 ---
-**Previous:** [[Aluminium Phosphide]]  **Next:** [[Mushroom Poisoning]]

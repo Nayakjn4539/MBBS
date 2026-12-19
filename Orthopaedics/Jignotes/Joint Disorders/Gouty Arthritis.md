@@ -1,17 +1,16 @@
 ---
 status: pending
-tags: [Gout, Podagra, Tophi, Monosodium_urate, Crystal_arthropathy, Metabolic_bone_disease, Indomethacin, Allopurinol]
+tags: []
 subject: Orthopaedics
 topic: Joint Disorders
 up: 163
 ---
 
-# [[Joint Disorders]] > Gouty Arthritis
 
 # Gouty Arthritis (Podagra and Tophi)
 
 ### Definition and Overview
-[[Gout]] is a metabolic disorder of **purine metabolism** characterized by **hyperuricemia** and the deposition of **[[monosodium urate]] (MSU) crystals** in joints and soft tissues. It typically presents as a recurrent, acute inflammatory arthritis, which may progress to a chronic deforming condition with the formation of [[tophi]].
+[[Gout and Hyperuricemia|Gout]] is a metabolic disorder of **purine metabolism** characterized by **hyperuricemia** and the deposition of **monosodium urate (MSU) crystals** in joints and soft tissues. It typically presents as a recurrent, acute inflammatory arthritis, which may progress to a chronic deforming condition with the formation of tophi.
 
 ### Epidemiology and Risk Factors
 Gout is primarily a disease of adult males (middle-aged) and post-menopausal women.
@@ -30,7 +29,7 @@ Gout is primarily a disease of adult males (middle-aged) and post-menopausal wom
 
 #### 1. Acute Gouty Arthritis (Podagra)
 *   **Onset:** Sudden, rapid onset, often waking the patient at night or early morning.
-*   **Site:** The **1st Metatarsophalangeal (MTP) joint** of the great toe is the most common site (known as **[[Podagra]]**). Other sites include the ankle, knee, wrist, and elbow.
+*   **Site:** The **1st Metatarsophalangeal (MTP) joint** of the great toe is the most common site (known as **Podagra**). Other sites include the ankle, knee, wrist, and elbow.
 *   **Signs:**
     *   The joint becomes **Red, Hot, Swollen, and Tender** (resembling a [[septic arthritis]] or [[cellulitis]]).
     *   Exquisite tenderness (even the weight of a bedsheet is intolerable).
@@ -46,11 +45,11 @@ Gout is primarily a disease of adult males (middle-aged) and post-menopausal wom
 
 #### 2. Chronic Tophaceous Gout
 Occurs after years of recurrent acute attacks.
-*   **[[Tophi]]:** Large clumps/nodules of chalky urate deposits in soft tissues.
+*   **Tophi:** Large clumps/nodules of chalky urate deposits in soft tissues.
 *   **Common Sites for Tophi:**
     *   Around the 1st MTP joint (Big toe).
-    *   [[Achilles tendon]].
-    *   [[Olecranon bursa]].
+    *   Achilles tendon.
+    *   Olecranon bursa.
     *   Pinna of the ear (helix/antihelix).
     *   Finger pulps.
 *   **Complications:** Tophi may ulcerate through the skin discharging chalky white material (urates), leading to secondary infection. Joint erosion causes stiffness and deformity.
@@ -61,7 +60,7 @@ Occurs after years of recurrent acute attacks.
 
 #### 1. Synovial Fluid Analysis (Gold Standard)
 *   Aspiration of the joint is the definitive diagnostic test.
-*   **Findings:** Presence of **needle-shaped**, **negatively birefringent** [[monosodium urate crystals]] viewed under polarized light microscopy. The crystals are typically intracellular (within neutrophils).
+*   **Findings:** Presence of **needle-shaped**, **negatively birefringent** monosodium urate crystals viewed under polarized light microscopy. The crystals are typically intracellular (within neutrophils).
 
 #### 2. Serum Uric Acid
 *    usually elevated (**Hyperuricemia**).
@@ -72,7 +71,7 @@ Occurs after years of recurrent acute attacks.
 *   **Chronic Stage:**
     *   **Punched-out lesions:** Lytic lesions in the periarticular bone (para-articular erosions).
     *   **Martel’s Sign (Overhanging Margins):** A thin shell of cortical bone hanging over the tophus/erosion.
-    *   Joint space is generally preserved until late stages (unlike [[Osteoarthritis]] or [[Rheumatoid Arthritis]]).
+    *   Joint space is generally preserved until late stages (unlike [[Osteoarthritis]] or [[Orthopaedics/Jignotes/Joint Disorders/Rheumatoid Arthritis]]).
     *   No periarticular osteopenia (unlike RA).
 
 > [!warning] Diagram Alert
@@ -82,11 +81,11 @@ Occurs after years of recurrent acute attacks.
 *   To assess for urate nephropathy or renal calculi.
 
 ### Differential Diagnosis
-1.  **[[Septic Arthritis]]:** Must be ruled out in any acute hot, red joint. Aspiration is key.
+1.  **Septic Arthritis:** Must be ruled out in any acute hot, red joint. Aspiration is key.
 2.  **[[Pseudogout]] (CPPD):** Caused by Calcium Pyrophosphate Dihydrate crystals. Crystals are rhomboid and positively birefringent. Commonly affects the knee.
-3.  **[[Cellulitis]]:** Superficial skin infection.
-4.  **[[Rheumatoid Arthritis]]:** Polyarticular gout may mimic RA, but RA typically involves the hands/wrists symmetrically and causes morning stiffness.
-5.  **[[Hallux Valgus]] (Bunion):** Deformity of the big toe.
+3.  **Cellulitis:** Superficial skin infection.
+4.  **Rheumatoid Arthritis:** Polyarticular gout may mimic RA, but RA typically involves the hands/wrists symmetrically and causes morning stiffness.
+5.  **Hallux Valgus (Bunion):** Deformity of the big toe.
 
 ### Management
 
@@ -94,7 +93,7 @@ Occurs after years of recurrent acute attacks.
 **Goal:** Relieve pain and inflammation immediately.
 *   **Rest & Elevation:** Rest the joint; apply ice packs.
 *   **NSAIDs:** **[[Indomethacin]]** is the drug of choice. Full doses are given until pain subsides. (Avoid Aspirin as it inhibits uric acid excretion).
-*   **[[Colchicine]]:** Effective for acute pain but has significant gastrointestinal side effects (nausea, diarrhea).
+*   **Colchicine:** Effective for acute pain but has significant gastrointestinal side effects (nausea, diarrhea).
 *   **Corticosteroids:** Intra-articular injection (if septic arthritis is excluded) or systemic steroids if NSAIDs/Colchicine are contraindicated.
 
 **Clinical Implication:** **DO NOT** start urate-lowering drugs (like Allopurinol) during an acute attack. Sudden lowering of serum uric acid can mobilize more crystals and worsen/prolong the attack. If the patient is *already* on them, continue at the same dose.
@@ -107,12 +106,49 @@ Occurs after years of recurrent acute attacks.
     *   Avoid alcohol (especially beer).
     *   High fluid intake (to prevent renal stones).
 *   **Pharmacotherapy (Urate-Lowering Therapy):**
-    *   **Xanthine Oxidase Inhibitors:** **[[Allopurinol]]** (Standard therapy) or **[[Febuxostat]]**. They inhibit uric acid production.
-    *   **Uricosuric Agents:** **[[Probenecid]]** or Sulfinpyrazone. Increase renal excretion of uric acid. (Contraindicated in patients with renal stones).
+    *   **Xanthine Oxidase Inhibitors:** **Allopurinol** (Standard therapy) or **Febuxostat**. They inhibit uric acid production.
+    *   **Uricosuric Agents:** **Probenecid** or Sulfinpyrazone. Increase renal excretion of uric acid. (Contraindicated in patients with renal stones).
 
 #### 3. Surgical Management
 *   **Excision of Tophi:** If they are cosmetically unsightly, causing mechanical block, or ulcerating/infected.
 *   **Arthrodesis/Arthroplasty:** For severely destroyed joints (rarely needed).
 
 ---
-**Previous:** [[Seronegative Spondyloarthropathies]]  **Next:** [[Pseudogout]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

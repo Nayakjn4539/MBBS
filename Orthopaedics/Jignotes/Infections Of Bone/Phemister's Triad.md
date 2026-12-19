@@ -1,32 +1,31 @@
 ---
 status: pending
-tags: [Tuberculosis, Orthopedics, Knee_Joint, Radiology, Infectious_Disease, Phemister_Triad, Osteoporosis]
+tags: []
 subject: Orthopaedics
 topic: Infections Of Bone
 up: 118
 ---
 
-# [[Infections Of Bone]] > Phemister's Triad
 
 # Phemister's Triad (Tuberculosis of the Knee)
 
-[[Phemister's triad]] refers to a characteristic cluster of **radiological findings** seen in [[Tuberculous Arthritis]]. While applicable to various joints, it is classically described in the context of [[Tuberculosis of the Knee]] and the [[Hip]]. These signs help differentiate tubercular infection from pyogenic (septic) arthritis.
+Phemister's triad refers to a characteristic cluster of **radiological findings** seen in Tuberculous Arthritis. While applicable to various joints, it is classically described in the context of Tuberculosis of the Knee and the Hip. These signs help differentiate tubercular infection from pyogenic (septic) arthritis.
 
 ### The Triad Components
 
 The classical radiological triad described by Phemister includes:
 
-1.  **Severe [[Juxta-articular Osteoporosis]]**:
+1.  **Severe Juxta-articular Osteoporosis**:
     *   There is diffuse rarefaction of the bones surrounding the joint.
-    *   **Pathophysiology:** This occurs due to local **hyperemia** (increased blood flow caused by inflammation) and **disuse atrophy** (muscle wasting and reduced weight-bearing due to pain),.
-    *   In the knee, this manifests as decreased bone density in the distal [[Femur]] and proximal [[Tibia]].
+    *   **Pathophysiology:** This occurs due to local **hyperemia** (increased blood flow caused by inflammation) and **disuse atrophy** (muscle wasting and reduced weight-bearing due to pain).
+    *   In the knee, this manifests as decreased bone density in the distal Femur and proximal Tibia.
 
 2.  **Marginal Bony Erosions**:
     *   Also known as **osseous erosions**.
     *   The erosions typically begin at the **periphery** of the articular surface (non-weight bearing areas).
-    *   **Pathophysiology:** The tubercular **pannus** (hypertrophied synovium) starts at the synovial reflections and creeps over the articular cartilage, eroding the underlying bone from the margins inward,.
+    *   **Pathophysiology:** The tubercular **pannus** (hypertrophied synovium) starts at the synovial reflections and creeps over the articular cartilage, eroding the underlying bone from the margins inward.
 
-3.  **Gradual Narrowing of the [[Joint Space]]**:
+3.  **Gradual Narrowing of the Joint Space**:
     *   Unlike [[Septic Arthritis]], where joint space is lost rapidly, in TB, the joint space is **preserved** for a relatively long duration.
     *   **Pathophysiology:** Tuberculous exudate lacks the proteolytic enzymes (specifically collagenases) found in pyogenic infections. Therefore, the **articular cartilage** is resistant to destruction for a longer period.
     *   *Note:* In very early stages, the joint space may actually appear **widened** due to joint effusion. Narrowing happens in the stage of advanced arthritis.
@@ -40,7 +39,7 @@ The classical radiological triad described by Phemister includes:
 
 This triad is essential for differential diagnosis.
 
-| Feature | [[Tuberculous Arthritis]] (Phemister's Triad) | [[Pyogenic Arthritis]] (Septic) |
+| Feature | Tuberculous Arthritis (Phemister's Triad) | Pyogenic Arthritis (Septic) |
 | :--- | :--- | :--- |
 | **Osteoporosis** | **Severe** and regional (Juxta-articular). | Mild or absent initially; sclerotic later. |
 | **Joint Space** | **Preserved** until late stages (Cartilage resists destruction). | **Rapid loss** (Proteolytic enzymes destroy cartilage early). |
@@ -55,7 +54,7 @@ This triad is essential for differential diagnosis.
 *   **Stage of Disease:** These signs usually appear in the **Stage of Early Arthritis**.
     *   *Stage of Synovitis:* Soft tissue swelling, widening of joint space, osteoporosis.
     *   *Stage of Early Arthritis:* Marginal erosions, gradual narrowing.
-    *   *Stage of Advanced Arthritis:* Complete loss of joint space, subluxation, triple deformity,.
+    *   *Stage of Advanced Arthritis:* Complete loss of joint space, subluxation, triple deformity.
 
 ### Associated Deformities (The Clinical Triad)
 
@@ -79,4 +78,41 @@ To remember **Triple Deformity** (Clinical): **"FLEx-P"**
 *   **P** - **P**osterior subluxation
 
 ---
-**Previous:** [[Tuberculosis of Knee]]  **Next:** [[Mycetoma]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

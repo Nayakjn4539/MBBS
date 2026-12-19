@@ -1,19 +1,14 @@
 ---
 status: pending
-tags: [medicolegal_aspects_of_pregnancy, sexual_jurisprudence, pseudocyesis, superfecundation, superfetation, legitimacy, Sec_416_CrPC]
+tags: []
 subject: Forensic Medicine
 topic: Sexual Jurisprudence
 up: 149
 ---
-
-# [[Sexual Jurisprudence]] > medicolegal aspects of Pregnancy
-
-### **Pregnancy: Medicolegal Aspects**
-
+# Medicolegal aspects of Pregnancy
 **Pregnancy** is a physiological state occurring in a woman due to fertilization of the ovum by a spermatozoon and subsequent embedding of the fertilized ovum into the uterine cavity. From a medicolegal perspective, the determination of pregnancy is crucial in civil and criminal cases involving status, responsibility, and rights.
 
 ### **Medicolegal Importance of Pregnancy**
-
 The determination of pregnancy is required in the following situations:
 
 **1. Civil Cases:**
@@ -33,7 +28,6 @@ The determination of pregnancy is required in the following situations:
 ---
 
 ### **Diagnosis of Pregnancy**
-
 For legal purposes, signs of pregnancy are classified into three categories. Only **Positive Signs** are accepted as conclusive proof in a court of law.
 
 | Sign Category | Nature | Features | Medicolegal Value |
@@ -60,7 +54,7 @@ For legal purposes, signs of pregnancy are classified into three categories. Onl
 #### **2. Superfecundation**
 *   **Definition:** The fertilization of **two separate ova** released during the **same menstrual cycle** by two separate acts of coitus within a short interval (hours to days).
 *   **Result:** Twins of different paternity (e.g., one white and one black twin if partners are of different races).
-*   **Medicolegal Aspect:** Disputed [[Paternity]] and inheritance.
+*   **Medicolegal Aspect:** Disputed Paternity and inheritance.
 
 #### **3. Superfetation**
 *   **Definition:** Fertilization of a second ovum in an **already pregnant woman** (during a different menstrual cycle). This implies ovulation during pregnancy.
@@ -83,7 +77,7 @@ For legal purposes, signs of pregnancy are classified into three categories. Onl
 
 ### **Examination of a Pregnant Woman**
 
-**Consent:** [[Informed Consent]] is mandatory. Examining a woman against her will constitutes assault.
+**Consent:** Informed Consent is mandatory. Examining a woman against her will constitutes assault.
 
 **Physical Examination:**
 *   **Breasts:** Pigmentation of areola, Montgomery's tubercles, colostrum.
@@ -105,4 +99,41 @@ If a woman dies while pregnant or due to criminal abortion:
 5.  **Age of Fetus:** Determined by length (Haase’s Rule) and ossification centers to estimate time of conception.
 
 ---
-**Previous:** [[Assisted reproductive technologies]]  **Next:** [[Legitimacy and it medicolegal aspects]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

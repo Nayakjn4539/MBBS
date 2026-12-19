@@ -1,16 +1,14 @@
 ---
 status: pending
-tags: [demography, population_dynamics, demographic_cycle, public_health, community_medicine]
+tags: []
 subject: Community Medicine
 topic: DEMOGRAPHY AND FAMILY PLANNING
 up: 237
 ---
 
-# [[DEMOGRAPHY AND FAMILY PLANNING]] > Stages of demographic cycle
-
 # STAGES OF DEMOGRAPHIC CYCLE
 
-The demographic cycle represents the journey of a nation's population growth history, typically divided into 5 stages based on the trends of [[Birth Rate]] and [[Death Rate]].
+The demographic cycle represents the journey of a nation's population growth history, typically divided into 5 stages based on the trends of Birth Rate and Death Rate.
 
 ### 1. First Stage: High Stationary
 *   **Characteristics:** Characterized by a **High Birth Rate** and a **High Death Rate**.
@@ -30,8 +28,8 @@ The demographic cycle represents the journey of a nation's population growth his
 *   **Characteristics:**
     *   The **Death Rate declines still further**.
     *   The **Birth Rate begins to fall** (tends to decline).
-*   **Result:** The population **continues to grow** because births still exceed deaths. The gap between birth and death rates is known as the [[Demographic Gap]].
-*   **Current Status:** **[[India]]** has entered this phase.
+*   **Result:** The population **continues to grow** because births still exceed deaths. The gap between birth and death rates is known as the Demographic Gap.
+*   **Current Status:** **India** has entered this phase.
 *   **Trend:** In developing countries like China and Singapore, birth rates have declined rapidly in this phase.
 
 ### 4. Fourth Stage: Low Stationary
@@ -88,4 +86,41 @@ To remember the sequence of the 5 stages:
 *   **D**eclining
 
 ---
-**Previous:** [[Merits of a joint family]]  **Next:** [[Prioritisation in health planning]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

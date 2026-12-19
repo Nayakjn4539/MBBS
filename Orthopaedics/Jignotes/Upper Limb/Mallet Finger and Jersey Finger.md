@@ -1,22 +1,21 @@
 ---
 status: pending
-tags: [Mallet_finger, Jersey_finger, Extensor_tendon_injury, Flexor_tendon_injury, Hand_trauma, Sports_injuries, Orthopedics]
+tags: []
 subject: Orthopaedics
 topic: Upper Limb
 up: 56
 ---
 
-# [[Upper Limb]] > Mallet Finger and Jersey Finger
+# Mallet Finger and Jersey Finger
 
-# Mallet Finger
 
 ### Definition and Synonyms
-**Mallet Finger** is a flexion deformity of the [[distal interphalangeal joint]] (DIP) caused by the disruption of the [[extensor mechanism]] at its insertion into the base of the distal phalanx.
+**Mallet Finger** is a flexion deformity of the distal interphalangeal joint (DIP) caused by the disruption of the extensor mechanism at its insertion into the base of the distal phalanx.
 *   **Synonyms:** Baseball finger, Cricket finger, Drop finger [].
 
 ### Mechanism of Injury
 *   **Hyperflexion Injury:** It results from sudden **passive flexion** of the distal phalanx while the extensor tendons are actively trying to extend the finger (e.g., a ball striking the tip of the extended finger or "stubbing" the finger while tucking in bedsheets) [], [].
-*   **Anatomy Involved:** The thin [[extensor tendon]] is either torn in its substance or avulses a small flake of bone from the base of the [[distal phalanx]] [].
+*   **Anatomy Involved:** The thin extensor tendon is either torn in its substance or avulses a small flake of bone from the base of the distal phalanx [].
 
 ### Classification
 1.  **Tendinous Mallet Finger:** Rupture of the tendon substance.
@@ -47,7 +46,7 @@ up: 56
 *   **Method:** **Splinting** the DIP joint in **hyperextension** or neutral position continuously.
 *   **Types of Splints:** Stax Mallet splint, Frog splint, or Aluminum foam splint [].
 *   **Duration:** Continuous immobilization for **6 to 8 weeks**.
-*   **Crucial Rule:** The [[proximal interphalangeal joint]] (PIP) must remain **free** to move to prevent stiffness [], [].
+*   **Crucial Rule:** The proximal interphalangeal joint (PIP) must remain **free** to move to prevent stiffness [], [].
 
 **2. Operative**
 *   **Indications:**
@@ -63,10 +62,9 @@ up: 56
 
 ---
 
-# Jersey Finger
 
 ### Definition
-**Jersey Finger** is the avulsion of the [[flexor digitorum profundus]] (FDP) tendon from its insertion at the volar base of the distal phalanx []. It is essentially the opposite of a mallet finger.
+**Jersey Finger** is the avulsion of the flexor digitorum profundus (FDP) tendon from its insertion at the volar base of the distal phalanx []. It is essentially the opposite of a mallet finger.
 
 ### Mechanism of Injury
 *   **Hyperextension Injury:** Occurs when the fingertip is forcibly extended while the FDP muscle is actively contracting (e.g., a rugby or football player grabbing an opponent's jersey as they pull away) [].
@@ -84,7 +82,7 @@ up: 56
     *   Grip strength is reduced.
 
 ### Clinical Test
-*   **FDP Test:** Stabilize the [[proximal interphalangeal joint]] (PIP) in extension and ask the patient to flex the fingertip. In Jersey finger, the patient cannot perform this action [].
+*   **FDP Test:** Stabilize the proximal interphalangeal joint (PIP) in extension and ask the patient to flex the fingertip. In Jersey finger, the patient cannot perform this action [].
 
 > [!warning] Diagram Alert
 > Diagram showing the FDP tendon avulsed from the distal phalanx and retracted proximally into the palm
@@ -110,7 +108,7 @@ Failure to diagnose Jersey finger often leads to permanent loss of flexion at th
 
 | Feature | Mallet Finger | Jersey Finger |
 | :--- | :--- | :--- |
-| **Structure Involved** | [[Extensor Tendon]] (Terminal slip) | [[Flexor Digitorum Profundus]] (FDP) |
+| **Structure Involved** | Extensor Tendon (Terminal slip) | Flexor Digitorum Profundus (FDP) |
 | **Location of Injury** | Dorsal base of distal phalanx | Volar base of distal phalanx |
 | **Mechanism** | Forced **Hyperflexion** [] | Forced **Hyperextension** [] |
 | **Deformity** | DIP Joint in **Flexion** (cannot extend) | DIP Joint in **Extension** (cannot flex) |
@@ -125,4 +123,41 @@ Failure to diagnose Jersey finger often leads to permanent loss of flexion at th
 *   **Jer**sey affects the **Flex**or (**JerFlex**).
 
 ---
-**Previous:** [[Boxer's Fracture]]  **Next:** [[X-ray findings for upper Limb]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

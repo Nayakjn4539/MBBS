@@ -1,12 +1,11 @@
 ---
 status: pending
-tags: [Leprosy, HansensDisease, MycobacteriumLeprae, MDT, NLEP, LepraReaction, LeprominTest, PublicHealth, CommunicableDiseases]
+tags: []
 subject: Community medicine - kpark
 topic: Communicable Diseases - Surface Infections
 up: 83
 ---
 
-# [[Communicable Diseases - Surface Infections]] > Leprosy
 
 # Leprosy (Hansen's Disease)
 
@@ -15,22 +14,24 @@ Leprosy is a chronic infectious disease caused by [[Mycobacterium leprae]]. It p
 ### Epidemiological Determinants
 
 **1. Agent Factors**
-*   **Agent:** [[Mycobacterium leprae]] (acid-fast bacillus).
+*   **Agent:** Mycobacterium leprae (acid-fast bacillus).
 *   **Characteristics:**
-    *   Occurs in clumps called [[globi]].
+    *   Occurs in clumps called globi.
     *   Has an affinity for **Schwann cells** and the Reticulo-endothelial system.
     *   **Cannot** be grown in artificial media. Can be grown in 9-banded armadillo and mouse footpads.
 *   **Generation Time:** Exceptionally long, **12–14 days**.
 *   **Viability:** Can survive in dried nasal secretions for 9 days and moist soil for 46 days.
 *   **Nature:** High **Infectivity**, Low **Pathogenicity**.
+*   **Infectivity vs. Pathogenicity:** Leprosy is a disease of *high infectivity but low pathogenicity*. Most infected individuals do not develop the clinical disease.
 
 **2. Host Factors**
 *   **Reservoir:** Humans are the only known reservoir (multibacillary cases are the most important source).
 *   **Age:** All ages; incidence peaks between 20–30 years.
 *   **Sex:** Males > Females (2:1).
-*   **Immunity:** [[Cell-Mediated Immunity]] (CMI) is crucial.
+*   **Immunity:** [[Cell Mediated Immunity]] (CMI) is crucial.
     *   **Strong CMI:** Localized disease (Tuberculoid).
     *   **Absent CMI:** Generalized disease (Lepromatous).
+*   **Risk of Human-to-Human Transmission:** The attack rate among household contacts is approximately **4.4% to 12%**. The risk drops dramatically with treatment; an infectious patient can be rendered non-infectious within 90 days of Dapsone or just 3 weeks (or a single dose) of Rifampicin.
 
 **3. Environmental Factors**
 *   Overcrowding and lack of ventilation favor transmission.
@@ -62,7 +63,6 @@ There are multiple classifications, but the **Operational Classification** is us
 | **Skin Smear** | Negative at all sites | Positive at any site |
 | **Indian Classification Types** | Indeterminate, Tuberculoid, Borderline Tuberculoid | Borderline, Borderline Lepromatous, Lepromatous |
 
-*Source:*
 
 **Ridley-Jopling Classification (Immuno-histological scale):**
 *   **TT:** Tuberculoid (High Immunity)
@@ -72,6 +72,16 @@ There are multiple classifications, but the **Operational Classification** is us
 *   **LL:** Lepromatous (Low/Absent Immunity)
 *(Note: Pure Neuritic type is part of Indian classification but NOT Ridley-Jopling)*.
 
+**WHO Disability Grading in Leprosy**
+Used to evaluate nerve damage and the effectiveness of early detection programs:
+
+|Grade|Eye Criteria|Hand & Foot Criteria|
+|:--|:--|:--|
+|**Grade 0**|Normal vision; no lagophthalmos or red eyes.|Sensation present; normal muscle power.|
+|**Grade 1**|Decreased vision (but can count fingers at 6 meters); lagophthalmos.|Sensation absent (hypoesthesia/anesthesia), but **no** visible deformity or weakness.|
+|**Grade 2**|Severe visual impairment (cannot count fingers at 6 meters), corneal ulcer, or opacity.|Visible deformity (claw hand, foot drop, wrist drop), muscle weakness, or trophic ulcers.|
+
+
 ---
 
 ### Clinical Features
@@ -79,7 +89,7 @@ There are multiple classifications, but the **Operational Classification** is us
 **Cardinal Signs of Leprosy** (At least one must be present for diagnosis):
 1.  **Hypopigmented or reddish skin lesion(s)** with definite **loss of sensation** (temperature lost first, then light touch, then pain).
 2.  **Thickening of peripheral nerves** with loss of sensation and weakness of supplied muscles.
-3.  **Demonstration of [[M. leprae]]** in skin slit smears.
+3.  **Demonstration of M. leprae** in skin slit smears.
 
 **Common Deformities:**
 *   **Face:** Facies Leonina (Lion face), loss of eyebrows (madarosis), sagging face, depressed nose.
@@ -97,9 +107,10 @@ There are multiple classifications, but the **Operational Classification** is us
 
 1.  **Clinical:** Identification of cardinal signs.
 2.  **Bacteriological:** **Slit Skin Smear**.
+    *   **Slit-Skin Smear (Bacteriological Examination):** Material is obtained from the active lesion and ear lobes via the "slit and scrape" method. Evaluated using **Ridley’s logarithmic scale** for the **Bacteriological Index (BI)** (density of living and dead bacilli) and **Morphological Index (MI)**(percentage of viable, solid rods).
     *   Calculates the **Bacteriological Index (BI)**: Density of bacilli (living + dead).
-    *   Calculates the **Morphological Index (MI)**: Percentage of living (solid staining) bacilli. MI is the *most sensitive* index to assess treatment efficacy.
-3.  **Immunological (Prognostic):** [[Lepromin Test]].
+    *   Calculates the **Morphological Index (MI)**: Percentage of living (solid staining) bacilli. MI is the *most sensitive* index to assess treatment efficacy. 
+3.  **Immunological (Prognostic):** [[Lepramin test#Lepromin Test|Lepromin Test]].
     *   **Not a diagnostic test**.
     *   Used to classify type of leprosy and assess CMI.
     *   **Fernandez Reaction:** Early (48 hrs) – indicates delayed hypersensitivity.
@@ -110,7 +121,7 @@ There are multiple classifications, but the **Operational Classification** is us
 
 ---
 
-### Treatment: [[Multi-Drug Therapy]] (MDT)
+### Treatment: [[Multidrug Therapy of Leprosy\|Multi-Drug Therapy]] (MDT)
 
 The goal is to render the patient non-infectious. An infectious patient becomes non-infectious within **90 days** of Dapsone or **3 weeks** of Rifampicin.
 
@@ -129,6 +140,11 @@ The goal is to render the patient non-infectious. An infectious patient becomes 
 
 **Treatment of Single Skin Lesion:**
 Currently treated as Paucibacillary Leprosy (6 months regimen).
+
+**Surgical Intervention in leprosy:**
+- to drain access
+- for lifesaving amputations of gangrene
+- refer [[Surgical Intervention in Leprosy]]
 
 **Mnemonic for Side Effects:**
 *   **R**ifampicin: **R**ed urine / **R**espiratory syndrome / **R**ising enzymes (hepatotoxicity).
@@ -159,7 +175,7 @@ Acute inflammatory episodes during the chronic course of the disease.
 
 1.  **Early Case Detection:** Active search by ASHA/Health workers.
 2.  **MDT:** Breaks the chain of transmission rapidly.
-3.  **[[Chemoprophylaxis]]:** Single dose **Rifampicin** for contacts.
+3.  **[[Influenza#Chemoprophylaxis|Chemoprophylaxis]]:** Single dose **Rifampicin** for contacts.
 4.  **Immunoprophylaxis:** [[BCG Vaccine]] provides variable protection (20-80%) against leprosy.
 5.  **Rehabilitation:** Prevention of disabilities (care of anesthetic hands/feet), reconstructive surgery.
 
@@ -173,4 +189,41 @@ Acute inflammatory episodes during the chronic course of the disease.
     *   Zero stigma.
 
 ---
-**Previous:** [[Tetanus (Role of Soil)]]  **Next:** [[National Leprosy Eradication Program]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

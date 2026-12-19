@@ -1,16 +1,16 @@
 ---
 status: pending
-tags: [BalancedDiet, NutritionalProblems, PEM, PrimaryPrevention, CommunityMedicine, PublicHealth, Malnutrition]
+tags: []
 subject: Community Medicine
 topic: NUTRITION AND HEALTH
 up: 284
 ---
 
-# [[NUTRITION AND HEALTH]] > What is a balanced diet? Enumerate different nutritional problems prevalent in India. How primary prevention plays an important role in prevention of protein energy undernutrition?
+# What is a balanced diet? Enumerate different nutritional problems prevalent in India. How primary prevention plays an important role in prevention of protein energy undernutrition?
 
 ### Balanced Diet
 
-A [[Balanced Diet]] is defined as a diet which contains a variety of foods in such quantities and proportions that the need for **energy, amino acids, vitamins, minerals, fats, carbohydrates** and other nutrients is adequately met for maintaining health, vitality, and general well-being.
+A [[Balanced Diet and RDA|Balanced Diet]] is defined as a diet which contains a variety of foods in such quantities and proportions that the need for **energy, amino acids, vitamins, minerals, fats, carbohydrates** and other nutrients is adequately met for maintaining health, vitality, and general well-being.
 
 **Key Features:**
 *   It meets the nutritional requirements based on age, sex, and physical activity.
@@ -33,12 +33,12 @@ A [[Balanced Diet]] is defined as a diet which contains a variety of foods in su
 
 India faces a "dual burden" of malnutrition—undernutrition and overnutrition. The major nutritional problems of public health importance are:
 
-**1. [[Protein Energy Malnutrition]] (PEM):**
+**1. [[Integrated Child Development Services|Protein Energy Malnutrition]] (PEM):**
 *   This is the most widespread form of malnutrition among pre-school children.
 *   It manifests as **Marasmus** (energy deficiency) and **Kwashiorkor** (protein deficiency).
 *   Sub-clinical forms like **stunting** (low height for age), **wasting** (low weight for height), and **underweight** are highly prevalent.
 
-**2. [[Low Birth Weight]] (LBW):**
+**2. [[Perinatal Mortality Rate and Causes\|Low Birth Weight]] (LBW):**
 *   Defined as birth weight less than 2.5 kg.
 *   A major public health problem (approx. 28% incidence) attributed to maternal malnutrition and anemia.
 
@@ -79,11 +79,11 @@ It is achieved through **two main modes of intervention**:
 
 #### A. Health Promotion
 
-1.  **Promotion of [[Breast-feeding]]:**
+1.  **Promotion of Breast-feeding:**
     *   Encouraging exclusive breastfeeding for the first 6 months.
     *   Breast milk is the ideal, sterile, and most nutritious food for infants.
 
-2.  **Appropriate [[Weaning Practices]]:**
+2.  **Appropriate Weaning Practices:**
     *   Introduction of **low-cost weaning foods** (supplementary feeding) starting from 6 months of age.
     *   Child should be fed frequently (5-6 times a day).
 
@@ -107,7 +107,7 @@ It is achieved through **two main modes of intervention**:
     *   Ensuring the child's diet contains protein and energy-rich foods (milk, eggs, fresh fruits).
     *   Fortification of foods where necessary.
 
-2.  **[[Immunization]]:**
+2.  **Immunization:**
     *   Completing the National Immunization Schedule.
     *   Infections like Measles, Diarrhea, and Whooping cough act synergistically with malnutrition; preventing them prevents the vicious cycle of malnutrition-infection.
 
@@ -116,7 +116,43 @@ It is achieved through **two main modes of intervention**:
 **Clinical Relevance:**
 The relationship between **Malnutrition and Infection** is synergistic. An undernourished child is more susceptible to infections (like Diarrhea/Measles), and infections precipitate malnutrition by reducing appetite and increasing metabolic demand. Primary prevention breaks this vicious cycle.
 
----
 
 ---
-**Previous:** [[Enlist the disorders caused by iodine deficiency. What are the strategies to control iodine deficien]]  **Next:** [[Define malnutrition. How will you assess the quality of a protein Name the nutritional programme cur]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

@@ -5,22 +5,19 @@ subject: Ophthalmology
 topic: Optics And Refraction
 up: 31
 ---
-
-# [[Optics And Refraction]] > Aphakia
-
 # Aphakia
 
 ### Definition
-**Aphakia** literally means the absence of the [[crystalline lens]] from the eye. From an optical standpoint, it is defined as a condition where the lens is absent from the pupillary area and does not participate in refraction [], [], [], [].
+**Aphakia** literally means the absence of the crystalline lens from the eye. From an optical standpoint, it is defined as a condition where the lens is absent from the pupillary area and does not participate in refraction [], [], [], [].
 
 ### Etiology
 Aphakia can be classified based on its cause:
 *   **Congenital:** Rare condition; congenital absence of the lens [], [].
-*   **Surgical:** The most common cause, occurring after the removal of the lens (e.g., [[cataract surgery]]) [], [].
+*   **Surgical:** The most common cause, occurring after the removal of the lens (e.g., cataract surgery) [], [].
 *   **Traumatic:**
     *   Extrusion of the lens from the eye due to trauma [].
     *   Absorption of lens matter following trauma (rare, seen in children) [].
-    *   **Posterior dislocation:** Displacement of the lens into the [[vitreous]], causing optical aphakia [], [].
+    *   **Posterior dislocation:** Displacement of the lens into the [[Embryology of Eye#Vitreous|vitreous]], causing optical aphakia [], [].
 
 ### Optics of Aphakia
 Removal of the crystalline lens causes drastic optical changes in the eye:
@@ -46,15 +43,15 @@ Removal of the crystalline lens causes drastic optical changes in the eye:
 *   **Limbus:** A limbal or corneal scar may be visible in surgical aphakia [], [].
 *   **Anterior Chamber:** It is deeper than normal [], [].
 *   **Iris:**
-    *   **[[Iridodonesis]]:** Tremulousness of the iris due to lack of posterior support from the lens [], [].
+    *   **Iridodonesis:** Tremulousness of the iris due to lack of posterior support from the lens [], [].
     *   The iris moves posteriorly [].
 *   **Pupil:** Jet black in color [], [].
-*   **[[Purkinje Images]]:** Only two images (1st and 2nd) are visible. The 3rd and 4th images (formed by the lens) are absent [], [].
-*   **Fundus:** Examination shows a small, hypermetropic [[optic disc]] [], [].
+*   **Purkinje Images:** Only two images (1st and 2nd) are visible. The 3rd and 4th images (formed by the lens) are absent [], [].
+*   **Fundus:** Examination shows a small, hypermetropic [[Optic disc]] [], [].
 *   **Retinoscopy:** Reveals high hypermetropia [], [].
 
 ### Treatment and Optical Correction
-The principle is to correct the high refractive error using convex lenses to focus images onto the [[retina]].
+The principle is to correct the high refractive error using convex lenses to focus images onto the [[Retina|retina]].
 
 #### 1. Spectacles
 Historically the most common method, but usage has decreased.
@@ -73,7 +70,7 @@ Historically the most common method, but usage has decreased.
     *   Less magnification (**approx. 5%**) compared to spectacles [], [].
     *   Elimination of aberrations and prismatic effects [].
     *   Wider and better field of vision [].
-    *   Suitable for unilateral aphakia (better [[binocular vision]]) [].
+    *   Suitable for unilateral aphakia (better binocular vision) [].
     *   Cosmetically acceptable [].
 *   **Disadvantages:**
     *   Costly and cumbersome to wear/handle, especially for the elderly or children [], [], [].
@@ -83,7 +80,7 @@ Historically the most common method, but usage has decreased.
 This is the **treatment of choice** and best method for optical rehabilitation [], [].
 *   **Advantages:**
     *   Produces minimal magnification (**1–2%**) [].
-    *   Minimal [[aniseikonia]] (difference in image size between eyes) [].
+    *   Minimal aniseikonia (difference in image size between eyes) [].
     *   Rapid return of binocularity and normal peripheral vision [].
     *   Eliminates handling problems seen with contact lenses [].
 *   **Types:**
@@ -94,7 +91,7 @@ This is the **treatment of choice** and best method for optical rehabilitation [
 
 #### 4. Refractive Corneal Surgery
 *   Used if secondary IOL cannot be implanted.
-*   Techniques include **Hyperopic [[LASIK]]**, **Keratophakia**, and **Epikeratophakia** (under trial/historical) [], [].
+*   Techniques include **Hyperopic LASIK**, **Keratophakia**, and **Epikeratophakia** (under trial/historical) [], [].
 
 ### Pseudophakia
 **Pseudophakia** is the condition where the natural lens is replaced by an artificial **[[Intraocular Lens]] (IOL)** [], [].
@@ -123,8 +120,43 @@ This is the **treatment of choice** and best method for optical rehabilitation [
     *   **M**inified visual field
     *   **P**in-cushion distortion / **P**rismatic effects
 
----
-tags: #Aphakia #Refractive_Error #Cataract_Surgery #Optics #IOL #Pseudophakia #Hypermetropia
 
 ---
-**Previous:** [[Presbyopia]]  **Next:** [[Pseudophakia]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

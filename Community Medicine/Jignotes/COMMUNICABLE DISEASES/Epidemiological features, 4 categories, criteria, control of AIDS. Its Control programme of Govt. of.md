@@ -1,12 +1,12 @@
 ---
 status: pending
-tags: [AIDS, HIV, NACO, NACP, Epidemiology, Communicable_Diseases, STD, Public_Health, CD4_Count, ART, Community_Medicine]
+tags: []
 subject: Community Medicine
 topic: COMMUNICABLE DISEASES
 up: 81
 ---
 
-# [[COMMUNICABLE DISEASES]] > Epidemiological features, 4 categories, criteria, control of AIDS. Its Control programme of Govt. of INDIA
+# Epidemiological features, 4 categories, criteria, control of AIDS. Its Control programme of Govt. of INDIA
 
 # **Epidemiology and Control of AIDS**
 
@@ -66,8 +66,8 @@ The World Health Organization classifies HIV disease into 4 clinical stages base
 ### **3. Diagnosis and Criteria**
 
 **A. Screening and Confirmation**
-*   **Screening Tests:** [[ELISA]] (Enzyme-Linked Immunosorbent Assay), Rapid tests, Simple tests (E/R/S). ELISA is highly sensitive.
-*   **Confirmatory Test:** [[Western Blot]] (highly specific).
+*   **Screening Tests:** [[Enzyme-Linked Immunosorbent Assay|ELISA]] (Enzyme-Linked Immunosorbent Assay), Rapid tests, Simple tests (E/R/S). ELISA is highly sensitive.
+*   **Confirmatory Test:** [[HIV  AIDS|Western Blot]] (highly specific).
 *   **NACO Testing Strategies:**
     *   **Strategy I:** For blood safety (Transfusion). One test.
     *   **Strategy II:** For symptomatic patients/surveillance. Two tests.
@@ -104,7 +104,7 @@ There is no cure; prevention is the only cure.
 4.  **Prevention of Parent to Child Transmission (PPTCT):** Life-long ART for all pregnant women living with HIV regardless of CD4 count.
 
 **B. Secondary Prevention (Treatment)**
-1.  **Antiretroviral Therapy (ART):** Inhibits viral replication and increases [[CD4 count]].
+1.  **Antiretroviral Therapy (ART):** Inhibits viral replication and increases Antiretroviral Drugs.
     *   **Current Preferred Regimen (Adults):** **TLD** (Tenofovir + Lamivudine + Dolutegravir).
 2.  **Treatment of Opportunistic Infections:** Prophylaxis for PCP (Co-trimoxazole) and TB (Isoniazid).
 3.  **Post-Exposure Prophylaxis (PEP):** For needle stick injuries. Must be started within 72 hours (preferably within 2 hours). Regimen: Tenofovir + Lamivudine + Dolutegravir for 28 days.
@@ -113,7 +113,7 @@ There is no cure; prevention is the only cure.
 
 ### **5. National AIDS Control Programme (NACP) - Govt. of India**
 
-**Nodal Agency:** [[NACO]] (National AIDS Control Organization) under the Ministry of Health & Family Welfare.
+**Nodal Agency:** [[HIV  AIDS\|NACO]] (National AIDS Control Organization) under the Ministry of Health & Family Welfare.
 
 **Key Objectives:**
 1.  Reduce new infections (Zero new infections).
@@ -138,7 +138,43 @@ There is no cure; prevention is the only cure.
 
 **Current Status:** India has adopted the **"Test and Treat"** policy, meaning any person diagnosed HIV positive is started on ART immediately, regardless of CD4 count.
 
----
 
 ---
-**Previous:** [[Vertical transmission of HIV infection. Various modalities of prevention of vertical transmission un]]  **Next:** [[Discuss the occupations that have a higher risk of exposure to COVID disease. Explain the essential]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

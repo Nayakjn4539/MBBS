@@ -1,12 +1,12 @@
 ---
 status: pending
-tags: [Chlorination, EnvironmentAndHealth, WaterPurification, BreakpointChlorination, PublicHealth, PreventiveMedicine]
+tags: []
 subject: Community Medicine
 topic: ENVIRONMENT & HEALTH
 up: 325
 ---
 
-# [[ENVIRONMENT & HEALTH]] > The mere addition of chlorine to water is not chlorination
+# The mere addition of chlorine to water is not chlorination
 
 # The Principles of Chlorination
 
@@ -14,10 +14,10 @@ The statement "The mere addition of chlorine to water is not chlorination" impli
 
 ### 1. The Rules of Chlorination
 
-For chlorine to act as an effective [[germicide]], the following four conditions must be satisfied:
+For chlorine to act as an effective germicide, the following four conditions must be satisfied:
 
 1.  **Water must be Clear:** The water should be free from **turbidity**. Suspended particles impede chlorination by shielding bacteria and absorbing chlorine.
-2.  **Chlorine Demand must be met:** Water contains impurities (organic matter, ammonia, bacteria). Chlorine first reacts with and oxidizes these impurities. The amount of chlorine consumed in this process is called the [[Chlorine Demand]].
+2.  **Chlorine Demand must be met:** Water contains impurities (organic matter, ammonia, bacteria). Chlorine first reacts with and oxidizes these impurities. The amount of chlorine consumed in this process is called the Chlorine Demand.
     *   *Formula:* **Chlorine Demand = Chlorine Added – Residual Chlorine**.
 3.  **Contact Period:** There must be a contact period of at least **60 minutes (1 hour)** for the chlorine to kill bacteria and viruses effectively.
 4.  **Free Residual Chlorine:** After the contact period, there must be a specific amount of free chlorine left in the water (0.5 mg/L) to protect against re-contamination during storage and distribution.
@@ -28,14 +28,14 @@ When chlorine is added to water, it forms **Hydrochloric acid (HCl)** and **Hypo
 
 $$H_2O + Cl_2 \rightarrow HCl + HOCl$$
 
-*   **[[Hypochlorous Acid (HOCl)]]:** This is the **principal disinfecting agent**. It is highly lethal to microbes (bactericidal).
+*   **Hypochlorous Acid (HOCl):** This is the **principal disinfecting agent**. It is highly lethal to microbes (bactericidal).
 *   **Hypochlorite Ion (OCl⁻):** HOCl further dissociates into Hydrogen ions and Hypochlorite ions. OCl⁻ is **70–80 times less effective** than HOCl.
 
 > **Note on pH:** Chlorine acts best when the **pH is around 7**. If pH > 8.5, most HOCl dissociates into the less effective OCl⁻ ions, making disinfection unreliable.
 
 ### 3. Concept of Breakpoint Chlorination
 
-[[Breakpoint Chlorination]] is the point at which the chlorine demand of the water is fully met.
+Breakpoint Chlorination is the point at which the chlorine demand of the water is fully met.
 *   Before this point, added chlorine is consumed by ammonia (forming chloramines) and organic matter.
 *   **At the Breakpoint:** All impurities are oxidized, and chloramines are destroyed.
 *   **Beyond the Breakpoint:** If further chlorine is added, it appears as **Free Residual Chlorine** (HOCl and OCl⁻).
@@ -61,8 +61,8 @@ Different situations require different levels of Free Residual Chlorine (FRC) af
 
 ### 6. Measurement Tools
 
-*   **[[Horrock's Apparatus]]:** Used to estimate the **Chlorine Demand** of water (specifically used for finding the dose of bleaching powder for wells).
-*   **[[Orthotolidine Test (OT Test)]]:** Used to measure **Residual Chlorine** (Free and Combined).
+*   **[[Water Purification on Small Scale|Horrock's Apparatus]]:** Used to estimate the **Chlorine Demand** of water (specifically used for finding the dose of bleaching powder for wells).
+*   **Orthotolidine Test (OT Test):** Used to measure **Residual Chlorine** (Free and Combined).
 *   **Chloroscope:** A device used to measure residual chlorine levels in drinking water.
 
 ### Mnemonics
@@ -80,4 +80,41 @@ Different situations require different levels of Free Residual Chlorine (FRC) af
 *   **Re-contamination:** The presence of *Free Residual Chlorine* is the only safeguard against cross-contamination (e.g., leaky pipes, suction) during the distribution of water.
 
 ---
-**Previous:** [[Sanitation barrier]]  **Next:** [[Integrated vector management is the most effective method of vector control]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

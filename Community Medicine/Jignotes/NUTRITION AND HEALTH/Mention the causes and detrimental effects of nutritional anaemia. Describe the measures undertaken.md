@@ -1,12 +1,12 @@
 ---
 status: pending
-tags: [Nutritional_Anaemia, WIFS, Anemia_Mukt_Bharat, Iron_Deficiency, Adolescent_Health, Public_Health_Nutrition]
+tags: []
 subject: Community Medicine
 topic: NUTRITION AND HEALTH
 up: 281
 ---
 
-# [[NUTRITION AND HEALTH]] > Mention the causes and detrimental effects of nutritional anaemia. Describe the measures undertaken to combat anaemia among adolescents according to national Program.
+# Mention the causes and detrimental effects of nutritional anaemia. Describe the measures undertaken to combat anaemia among adolescents according to national Program.
 
 ### Causes of Nutritional Anaemia
 
@@ -18,11 +18,11 @@ Nutritional anaemia is a condition in which the hemoglobin content of blood is l
 
 **2. Poor Bio-availability**
 *   Even if dietary iron is seemingly adequate, absorption may be poor (often less than 5%).
-*   **Inhibitors:** Presence of [[phytates]], oxalates, carbonates, phosphates, and dietary fiber in cereals and vegetables interfere with iron absorption.
+*   **Inhibitors:** Presence of phytates, oxalates, carbonates, phosphates, and dietary fiber in cereals and vegetables interfere with iron absorption.
 *   **Inhibitors in Beverages:** Tannins in tea can inhibit absorption.
 
 **3. Excessive Iron Loss (Blood Loss)**
-*   **Parasitic Infestations:** Chronic blood loss due to [[Hookworm]] (Ancylostoma duodenale, Necator americanus) and [[Malaria]].
+*   **Parasitic Infestations:** Chronic blood loss due to [[Hookworm Infection|Hookworm]] (Ancylostoma duodenale, Necator americanus) and [[Malaria]].
 *   **Physiological:** Excessive menstrual loss in women of reproductive age.
 *   **Other Pathologies:** Bleeding peptic ulcers, hemorrhoids.
 
@@ -45,7 +45,7 @@ Anaemia is not just a disease entity but a syndrome with widespread consequences
 
 **1. Effects on Pregnancy and Mother**
 *   **Mortality:** Increases the risk of maternal deaths (responsible for approx. 20-40% of maternal deaths in India).
-*   **Morbidity:** Associated with abortions, premature births, [[Low Birth Weight]] (LBW) babies, and postpartum hemorrhage (PPH).
+*   **Morbidity:** Associated with abortions, premature births, [[Perinatal Mortality Rate and Causes\|Low Birth Weight]] (LBW) babies, and postpartum hemorrhage (PPH).
 
 **2. Effects on Work Capacity**
 *   Significant impairment of maximal work capacity and physical endurance.
@@ -63,14 +63,14 @@ Anaemia is not just a disease entity but a syndrome with widespread consequences
 
 ### Measures to Combat Anaemia Among Adolescents (National Program)
 
-The Government of India has implemented specific interventions targeting adolescents (10–19 years) under the **Weekly Iron and Folic Acid Supplementation ([[WIFS]])** programme and the **[[Anemia Mukt Bharat]] (AMB)** strategy.
+The Government of India has implemented specific interventions targeting adolescents (10–19 years) under the **Weekly Iron and Folic Acid Supplementation ([[Nutritional Anaemia|WIFS]])** programme and the **Anemia Mukt Bharat (AMB)** strategy.
 
 #### 1. Weekly Iron and Folic Acid Supplementation (WIFS)
 This programme targets both rural and urban adolescents (10–19 years), including school-going boys and girls and out-of-school girls.
 
 **Key Interventions:**
 
-*   **Supplements:** Administration of supervised weekly [[Iron-Folic Acid]] (IFA) supplements.
+*   **Supplements:** Administration of supervised weekly Iron-Folic Acid (IFA) supplements.
     *   **Dosage:** **100 mg Elemental Iron** and **500 mcg Folic Acid**.
     *   **Regimen:** One tablet per week (Fixed day approach, usually Monday).
     *   **Color of Tablet:** Blue.
@@ -98,7 +98,43 @@ Adolescents often have poor dietary habits. Counseling should emphasize **vitami
 > [!warning] Diagram Alert
 > Flowchart showing the 6x6x6 strategy of Anemia Mukt Bharat highlighting the Adolescent leg
 
----
 
 ---
-**Previous:** [[How do you assess the nutritional status of family Explain Diet survey & its types]]  **Next:** [[Name the important inorganic chemicals of health significance present in ground water of West Bengal]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

@@ -1,16 +1,16 @@
 ---
 status: pending
-tags: [Terminal_Ballistics, Wound_Ballistics, Firearm_Injuries, Entry_vs_Exit_Wound, Abrasion_Collar, Tattooing, Contact_Shot, Shored_Exit_Wound, Kennedy_Phenomenon, Beveling, Medicolegal_Autopsy]
+tags: []
 subject: Forensic Medicine
 topic: Firearms And Ballistics
 up: 99
 ---
 
-# [[Firearms And Ballistics]] > Terminal Ballistics
+# Terminal Ballistics
 
 ### Terminal Ballistics (Wound Ballistics)
 
-**Terminal Ballistics**, also known as **Wound Ballistics**, is the study of the effects of a projectile (bullet or missile) on the target (human body) and the behavior of the projectile within the body. It is the medical aspect of ballistics essential for the [[Forensic Pathologist]] to interpret gunshot injuries.
+**Terminal Ballistics**, also known as **Wound Ballistics**, is the study of the effects of a projectile (bullet or missile) on the target (human body) and the behavior of the projectile within the body. It is the medical aspect of ballistics essential for the Forensic Pathologist to interpret gunshot injuries.
 
 ### Mechanism of Wound Production
 The severity of a firearm injury depends on the energy transferred from the missile to the tissues.
@@ -60,7 +60,7 @@ The appearance of the entrance wound varies significantly based on the distance 
 *   Distance: Beyond the range of powder deposition (usually > 1 yard).
 *   **Feature:** Only the bullet hole and mechanical effects are seen.
 *   **Absent:** No burning, blackening, or tattooing.
-*   **Key Findings:** [[Abrasion Collar]] and [[Grease Collar]].
+*   **Key Findings:** Abrasion Collar and Grease Collar.
 
 > **Mnemonic for Range Effects: "FaST"**
 > *   **F**lame (Burning) - Very Close
@@ -74,7 +74,7 @@ The appearance of the entrance wound varies significantly based on the distance 
 > [!warning] Diagram Alert
 > Schematic drawing comparing Entry Wound (inverted edges, abrasion collar) vs. Exit Wound (everted edges, no collar)
 
-| Feature | [[Entrance Wound]] | [[Exit Wound]] |
+| Feature | Entrance Wound | Exit Wound |
 | :--- | :--- | :--- |
 | **Size** | Generally smaller than the bullet (due to skin elasticity). | Usually larger and more irregular/ragged. |
 | **Edges** | **Inverted** (turned in). | **Everted** (turned out/puckered). |
@@ -133,4 +133,41 @@ The appearance of the entrance wound varies significantly based on the distance 
     *   **Homicide:** Distant range, inaccessible sites (back), defense wounds, multiple shots.
 
 ---
-**Previous:** [[External Ballistics]]  **Next:** [[Characteristics of Firearm Wounds]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

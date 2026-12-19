@@ -1,16 +1,15 @@
 ---
 status: pending
-tags: [hookworm, ancylostomiasis, communicablediseases, parasitology, publichealth, anemia, albendazole, chandlersindex, prevention, soiltransmittedhelminths]
+tags: []
 subject: Community medicine - kpark
 topic: Communicable Diseases - Intestinal Infections
 up: 62
 ---
 
-# [[Communicable Diseases - Intestinal Infections]] > Hookworm Infection
 
 # Hookworm Infection (Ancylostomiasis)
 
-**Hookworm infection** is a major [[Soil-Transmitted Helminth]] (STH) infection caused by nematode parasites. It is a leading cause of [[Iron Deficiency Anemia]] in the developing world, significantly impacting physical growth and cognitive development in children and productivity in adults.
+**Hookworm infection** is a major Soil-Transmitted Helminth (STH) infection caused by nematode parasites. It is a leading cause of [[Iron Deficiency Anemia]] in the developing world, significantly impacting physical growth and cognitive development in children and productivity in adults.
 
 ### 1. Epidemiological Determinants
 
@@ -19,12 +18,12 @@ up: 62
     1.  ***Ancylostoma duodenale*** (Old World Hookworm): More virulent; causes more blood loss.
     2.  ***Necator americanus*** (New World Hookworm): Widespread in tropics/subtropics.
 *   **Morphology:** Adult worms live in the small intestine (mainly jejunum). They attach to the villi using teeth (*A. duodenale*) or cutting plates (*N. americanus*).
-*   **Infective Stage:** [[Filariform Larva]] (3rd stage larva).
+*   **Infective Stage:** Filariform Larva (3rd stage larva).
 *   **Diagnostic Stage:** Eggs in feces (Non-bile stained, segmented, oval).
 *   **Lifespan:** *A. duodenale* (~1 year); *N. americanus* (~4 years).
 
 #### Host Factors
-*   **Natural Host:** [[Man]] is the only important reservoir.
+*   **Natural Host:** Man is the only important reservoir.
 *   **Age/Sex:** Affects all ages, but highest incidence is often in 15–25 years age group. Agricultural workers are at high risk.
 *   **Host-Parasite Balance:** In endemic areas, people may harbor worms without symptoms. Disease occurs when the worm load is high or iron reserves are low.
 *   **Immunity:** No permanent immunity is acquired. Reinfection is common.
@@ -33,13 +32,13 @@ up: 62
 *   **Soil:** Damp, sandy, or friable soil with decaying vegetation is ideal. Clay soil is unfavorable.
 *   **Temperature:** 24°C to 32°C is optimal for larval development.
 *   **Moisture:** Essential for survival of larvae; desiccation kills them.
-*   **Human Habits:** Indiscriminate [[Open Defecation]] and walking **barefoot** are the primary drivers of transmission.
+*   **Human Habits:** Indiscriminate Open Defecation and walking **barefoot** are the primary drivers of transmission.
 
 ---
 
 ### 2. Transmission
 *   **Route:**
-    *   **Percutaneous (Skin Penetration):** Most common. [[Filariform larvae]] in the soil penetrate the soft skin (usually between toes, dorsum of foot) of a barefoot person.
+    *   **Percutaneous (Skin Penetration):** Most common. Filariform larvae in the soil penetrate the soft skin (usually between toes, dorsum of foot) of a barefoot person.
     *   **Oral Route:** *A. duodenale* larvae can also infect via ingestion of contaminated food/water (less common).
 *   **Risk of Person-to-Person Transmission:** **None**. The eggs passed in fresh feces are non-infective. They require a developmental period in the soil (extrinsic incubation) to become infective larvae.
 
@@ -71,10 +70,10 @@ The disease manifests in three phases corresponding to the life cycle:
 
 | Phase | Symptoms/Signs | Clinical Term |
 | :--- | :--- | :--- |
-| **Invasion** | Itching, erythema, papules, vesicular eruption at the site of entry (usually feet/toes). | **[[Ground Itch]]** (Dew itch) |
-| **Migration** | Mild transient pneumonitis, cough, eosinophilia (less severe than Ascariasis). | **[[Loeffler's Syndrome]]** |
+| **Invasion** | Itching, erythema, papules, vesicular eruption at the site of entry (usually feet/toes). | **Ground Itch** (Dew itch) |
+| **Migration** | Mild transient pneumonitis, cough, eosinophilia (less severe than Ascariasis). | **Loeffler's Syndrome** |
 | **Intestinal** | Epigastric pain, nausea, vomiting, diarrhea. | |
-| **Systemic** | **Microcytic Hypochromic Anemia** (Iron Deficiency), hypoproteinemia, edema, fatigue, pica (eating dirt). | **[[Nutritional Anemia]]** |
+| **Systemic** | **Microcytic Hypochromic Anemia** (Iron Deficiency), hypoproteinemia, edema, fatigue, pica (eating dirt). | **Nutritional Anemia** |
 
 **Clinical Relevance: Blood Loss**
 *   Hookworms suck blood and leave bleeding points in the intestine.
@@ -86,7 +85,7 @@ The disease manifests in three phases corresponding to the life cycle:
 ### 6. Diagnosis
 *   **Stool Examination:** Direct microscopy to detect characteristic oval, segmented eggs.
 *   **Blood Picture:** Eosinophilia and Microcytic Hypochromic Anemia.
-*   **Quantitative Assessment:** [[Chandler's Index]] is used for epidemiological studies. It measures the average number of eggs per gram of stool in the *entire community*.
+*   **Quantitative Assessment:** Chandler's Index is used for epidemiological studies. It measures the average number of eggs per gram of stool in the *entire community*.
 
 **Chandler's Index Interpretation:**
 *   **< 200:** Not significant.
@@ -132,4 +131,41 @@ Hookworm control requires a multi-pronged approach:
     *   Educate community about the life cycle and the danger of open defecation.
 
 ---
-**Previous:** [[Ascariasis]]  **Next:** [[Dracunculiasis]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

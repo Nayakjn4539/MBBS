@@ -1,16 +1,14 @@
 ---
 status: pending
-tags: [skull_fracture, forensic_traumatology, head_injury, regional_injuries, autopsy, medicolegal, puppes_rule, base_of_skull_fracture]
+tags: []
 subject: Forensic Medicine
 topic: Regional Injuries
 up: 107
 ---
 
-# [[Regional Injuries]] > Head Injury Skull Fractures
+# Head Injury Skull Fractures
 
-### Head Injury: Skull Fractures
-
-A [[skull fracture]] is a break in the continuity of the skull bones caused by mechanical force. It implies significant violence and is often associated with intracranial damage, though fatal brain injury can occur without a skull fracture, and vice versa.
+A skull fracture is a break in the continuity of the skull bones caused by mechanical force. It implies significant violence and is often associated with intracranial damage, though fatal brain injury can occur without a skull fracture, and vice versa.
 
 ### Mechanisms of Fracture
 Skull fractures are produced by two main mechanisms involving deformation:
@@ -38,7 +36,7 @@ Skull fractures are produced by two main mechanisms involving deformation:
 *   **Definition:** A fracture where the fractured bone segment is driven inwards into the cranial cavity.
 *   **Cause:** Localized impact by a heavy weapon with a small striking surface (e.g., hammer, stone, axe butt, stick).
 *   **Pathology:** The outer table is driven into the diploe, while the inner table is fractured more irregularly and extensively.
-*   **[[Fracture a la signature]] (Signature Fracture):** A type of depressed fracture where the pattern/shape of the depression corresponds to the striking surface of the weapon used (e.g., circular depression from a hammer). It helps in identifying the weapon.
+*   **Fracture a la signature (Signature Fracture):** A type of depressed fracture where the pattern/shape of the depression corresponds to the striking surface of the weapon used (e.g., circular depression from a hammer). It helps in identifying the weapon.
 
 #### 3. Comminuted Fracture
 *   **Definition:** Bone is broken into multiple fragments (three or more) by intersecting fracture lines.
@@ -48,7 +46,7 @@ Skull fractures are produced by two main mechanisms involving deformation:
 #### 4. Pond Fracture (Indented Fracture)
 *   **Definition:** A simple dent or depression of the skull without a fracture of the inner table (fissures may occur on the outer table).
 *   **Occurrence:** Seen in **infants** due to the elasticity of their skull bones.
-*   **Synonym:** [[Ping-pong fracture]].
+*   **Synonym:** Ping-pong fracture.
 *   **Cause:** Obstetric forceps pressure or fall against a protruding object.
 
 #### 5. Sutural (Diastatic) Fracture
@@ -81,9 +79,9 @@ Base fractures are often due to indirect force (transmitted from the vault, chin
 
 | Fracture Site | Clinical Signs/Findings | Mechanism |
 | :--- | :--- | :--- |
-| **[[Anterior Cranial Fossa]]** | 1. **Epistaxis:** Bleeding from nose.<br>2. **CSF Rhinorrhea:** CSF leakage through nose (fracture of cribriform plate).<br>3. **[[Spectacle Hematoma]] (Panda/Raccoon Eyes):** Bilateral periorbital ecchymosis (blood tracking into orbits).<br>4. Subconjunctival hemorrhage (triangular shape). | Direct impact on forehead or heavy blow to chin. |
-| **[[Middle Cranial Fossa]]** | 1. **CSF Otorrhea:** CSF leakage through ear.<br>2. **Bleeding from Ear:** Fracture of petrous temporal bone.<br>3. **[[Battle's Sign]]:** Bruising over the mastoid region (appears 24-48 hours later).<br>4. VII & VIII cranial nerve palsy. | Direct impact behind the ear or crush injury. |
-| **[[Posterior Cranial Fossa]]** | 1. Extravasation of blood in the nape of the neck.<br>2. Pharyngeal bleeding.<br>3. Involvement of Foramen Magnum. | Direct impact on the back of the head. |
+| **Anterior Cranial Fossa** | 1. **Epistaxis:** Bleeding from nose.<br>2. **CSF Rhinorrhea:** CSF leakage through nose (fracture of cribriform plate).<br>3. **Spectacle Hematoma (Panda/Raccoon Eyes):** Bilateral periorbital ecchymosis (blood tracking into orbits).<br>4. Subconjunctival hemorrhage (triangular shape). | Direct impact on forehead or heavy blow to chin. |
+| **Middle Cranial Fossa** | 1. **CSF Otorrhea:** CSF leakage through ear.<br>2. **Bleeding from Ear:** Fracture of petrous temporal bone.<br>3. **Battle's Sign:** Bruising over the mastoid region (appears 24-48 hours later).<br>4. VII & VIII cranial nerve palsy. | Direct impact behind the ear or crush injury. |
+| **Posterior Cranial Fossa** | 1. Extravasation of blood in the nape of the neck.<br>2. Pharyngeal bleeding.<br>3. Involvement of Foramen Magnum. | Direct impact on the back of the head. |
 
 #### Hinge Fracture (Motorcyclist's Fracture)
 *   A transverse fracture extending across the base of the skull (usually middle fossa), effectively splitting the base into two halves.
@@ -94,13 +92,13 @@ Base fractures are often due to indirect force (transmitted from the vault, chin
 
 ### Important Rules and Phenomenon
 
-#### 1. [[Puppe's Rule]]
+#### 1. Puppe's Rule
 *   **Definition:** A later fracture line will **not cross** a pre-existing fracture line; it stops where it meets the earlier fracture.
 *   **Significance:** It helps in determining the **sequence of blows** (chronology) in cases of multiple head injuries.
 
 #### 2. Coup and Contrecoup Injuries
-*   **[[Coup injury]]:** Injury to the skull/brain occurring at the **site of impact**.
-*   **[[Contrecoup injury]]:** Injury occurring on the **opposite side** of the brain/skull from the impact (due to brain movement/deceleration).
+*   **Coup injury:** Injury to the skull/brain occurring at the **site of impact**.
+*   **Contrecoup injury:** Injury occurring on the **opposite side** of the brain/skull from the impact (due to brain movement/deceleration).
     *   *Example:* A fall on the back of the head (occiput) often causes contusions in the frontal and temporal lobes.
 
 ---
@@ -126,4 +124,41 @@ Base fractures are often due to indirect force (transmitted from the vault, chin
     *   **Autopsy Artefacts:** Forceful prying of the skull cap can cause fractures in the middle cranial fossa.
 
 ---
-**Previous:** [[Gunshot Residue Analysis]]  **Next:** [[Head Injury Extradural Hemorrhage]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

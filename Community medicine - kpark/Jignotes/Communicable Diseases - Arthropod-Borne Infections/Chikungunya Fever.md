@@ -1,12 +1,10 @@
 ---
 status: pending
-tags: [Chikungunya, Arbovirus, AedesAegypti, Arthralgia, VectorBorneDiseases, CommunicableDiseases, PublicHealth]
+tags: []
 subject: Community medicine - kpark
 topic: Communicable Diseases - Arthropod-Borne Infections
 up: 68
 ---
-
-# [[Communicable Diseases - Arthropod-Borne Infections]] > Chikungunya Fever
 
 # Chikungunya Fever
 
@@ -15,13 +13,13 @@ up: 68
 ### 1. Epidemiological Determinants
 
 *   **Agent Factor:**
-    *   **Agent:** [[Chikungunya virus]].
+    *   **Agent:** Chikungunya virus.
     *   **Classification:** Group A Arbovirus.
     *   **Genus:** *Alphavirus*.
     *   **Family:** *Togaviridae*.
     *   **Nature:** Single-stranded positive-sense RNA virus.
 *   **Vectors:**
-    *   **Primary Vectors:** [[Aedes aegypti]] and [[Aedes albopictus]].
+    *   **Primary Vectors:** [[Medical Entomology Mosquitoes|Aedes aegypti]] and Aedes albopictus.
     *   Other vectors implicated: *Culex* and *Mansonia* species (rare).
 *   **Reservoir of Infection:**
     *   **Wild Cycle:** Monkeys/Primates (Jungle cycle).
@@ -42,7 +40,7 @@ up: 68
 
 ### 3. Incubation Period
 *   **Range:** 3–12 days.
-*   **Commonly:** [[4–7 days]].
+*   **Commonly:** 4–7 days.
 
 ### 4. Clinical Picture
 The onset is usually sudden/acute. The disease is characterized by the **Triad of Fever, Rash, and Arthralgia**.
@@ -63,7 +61,7 @@ The onset is usually sudden/acute. The disease is characterized by the **Triad o
 
 *   **Viral Isolation:** From blood (intracerebral inoculation in mice or VERO cells).
 *   **RT-PCR:** To detect viral RNA (Best in the first 5 days of fever).
-*   **Serology (ELISA):** To detect **[[IgM antibodies]]**.
+*   **Serology (ELISA):** To detect **IgM antibodies**.
     *   IgM appears after the 5th day of illness and persists for weeks.
     *   Demonstration of a four-fold rise in antibody titre in paired sera.
 
@@ -74,7 +72,7 @@ There is **no specific antiviral drug** for Chikungunya. Management is purely sy
 *   **NSAIDs:** Diclofenac or Naproxen for severe joint pain.
 *   **Fluids:** Adequate hydration.
 *   **Chloroquine:** Sometimes used for refractory chronic arthritis (anti-inflammatory action).
-*   **Avoid:** **[[Aspirin]]** (to prevent Reye's syndrome and bleeding risk) and **Steroids** (in the acute phase).
+*   **Avoid:** **[[Aspirin#Aspirin|Aspirin]]** (to prevent Reye's syndrome and bleeding risk) and **Steroids** (in the acute phase).
 
 ### 7. Prevention and Control
 
@@ -88,7 +86,7 @@ There is **no specific antiviral drug** for Chikungunya. Management is purely sy
 *   Use of repellents (DEET).
 
 **C. Vaccination (Recent Advance):**
-*   Recently, the **[[IXCHIQ vaccine]]** (Live attenuated) has been FDA approved.
+*   Recently, the **IXCHIQ vaccine** (Live attenuated) has been FDA approved.
     *   **Dose:** 0.5 ml IM (Single dose).
     *   **Indication:** Adults $\ge$ 18 years at high risk.
     *   **Contraindication:** Pregnancy, lactation, immunocompromised.
@@ -96,6 +94,7 @@ There is **no specific antiviral drug** for Chikungunya. Management is purely sy
 ---
 ### Clinical Relevance: Dengue vs. Chikungunya
 *Both share the same vector (Aedes), but clinical presentation differs:*
+
 | Feature | **Dengue** | **Chikungunya** |
 | :--- | :--- | :--- |
 | **Joint Pain** | Moderate (Break-bone) | **Severe (Crippling)** |
@@ -113,4 +112,41 @@ There is **no specific antiviral drug** for Chikungunya. Management is purely sy
 *   **K** - **K**ills rarely (Low mortality).
 
 ---
-**Previous:** [[Lymphatic Filariasis]]  **Next:** [[Japanese Encephalitis]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

@@ -1,16 +1,14 @@
 ---
 status: pending
-tags: [amputation, stump_complications, neuroma, phantom_limb, ring_sequestrum, contractures, orthopaedics]
+tags: []
 subject: Orthopaedics
 topic: General Orthopaedics
 up: 28
 ---
 
-# [[General Orthopaedics]] > Stump Complications and Management
-
 # Stump Complications and Management
 
-The success of an [[amputation]] is defined not just by the surgical removal of a limb, but by the creation of a painless, functional [[amputation stump]] capable of bearing the load of a prosthesis. Complications can significantly delay rehabilitation and prosthetic fitting.
+The success of an [[amputation]] is defined not just by the surgical removal of a limb, but by the creation of a painless, functional amputation stump capable of bearing the load of a prosthesis. Complications can significantly delay rehabilitation and prosthetic fitting.
 
 These complications are broadly classified into **Early** (immediate postoperative period) and **Late** (arising after healing or during prosthetic use).
 
@@ -26,7 +24,7 @@ These occur during the immediate postoperative period or within the first few we
 *   **Management:**
     *   **Small:** May absorb spontaneously.
     *   **Large:** Aspiration or surgical evacuation under strict aseptic conditions.
-    *   **Prevention:** Deflate [[tourniquet]] before closure to secure hemostasis; insert a drain during surgery,.
+    *   **Prevention:** Deflate tourniquet before closure to secure hemostasis; insert a drain during surgery.
 
 #### 2. Infection
 *   **Risk Factors:** Peripheral vascular disease (e.g., diabetes), re-amputation for infection/gas gangrene, or formation of a haematoma.
@@ -74,7 +72,7 @@ These usually present during the rehabilitation phase or after prosthetic fittin
 #### 3. Bone Complications
 *   **Ring Sequestrum:**
     *   **Pathology:** A ring of dead bone at the distal end of the stump.
-    *   **Cause:** Excessive periosteal stripping during surgery, depriving the bone end of blood supply,.
+    *   **Cause:** Excessive periosteal stripping during surgery, depriving the bone end of blood supply.
     *   **X-ray:** Shows a ring-like density at the bone end.
     *   **Management:** Removal of the sequestrum.
 *   **Bony Spurs (Exostosis):**
@@ -86,10 +84,10 @@ These usually present during the rehabilitation phase or after prosthetic fittin
 
 | Complication | Features | Management |
 | :--- | :--- | :--- |
-| **[[Neuroma]]** | • A tender nodule formed by a ball of nerve endings at the cut end of a nerve.<br>• **Symptoms:** Electric shock-like pain on local pressure or tapping ([[Tinel's sign]]). | • **Prevention:** During amputation, pull the nerve gently, cut it cleanly, and allow it to retract deep into the soft tissue.<br>• **Treatment:** Injection of phenol/alcohol, surgical excision, or burying the nerve end in bone. |
-| **[[Phantom Sensation]]** | • Feeling that the amputated part is still present.<br>• Very common and usually painless.<br>• Patient may try to "walk" on the missing leg. | • Reassurance (usually disappears with time).<br>• Mental imagery. |
-| **[[Phantom Limb Pain]]** | • Painful sensation in the absent limb (cramping, burning, crushing).<br>• More common if patient had severe pain *before* amputation. | • **Medical:** Gabapentin, Pregabalin, Amitriptyline, NSAIDs.<br>• **Physical:** Massage, percussion, TENS (Transcutaneous Electrical Nerve Stimulation).<br>• **Psychological:** Mirror therapy. |
-| **[[Causalgia]]** | • Severe burning pain, skin sensitivity, and autonomic dysfunction (Complex Regional Pain Syndrome). | • Sympathetic blocks, physiotherapy. |
+| **Neuroma** | • A tender nodule formed by a ball of nerve endings at the cut end of a nerve.<br>• **Symptoms:** Electric shock-like pain on local pressure or tapping (Tinel's sign). | • **Prevention:** During amputation, pull the nerve gently, cut it cleanly, and allow it to retract deep into the soft tissue.<br>• **Treatment:** Injection of phenol/alcohol, surgical excision, or burying the nerve end in bone. |
+| **Phantom Sensation** | • Feeling that the amputated part is still present.<br>• Very common and usually painless.<br>• Patient may try to "walk" on the missing leg. | • Reassurance (usually disappears with time).<br>• Mental imagery. |
+| **Phantom Limb Pain** | • Painful sensation in the absent limb (cramping, burning, crushing).<br>• More common if patient had severe pain *before* amputation. | • **Medical:** Gabapentin, Pregabalin, Amitriptyline, NSAIDs.<br>• **Physical:** Massage, percussion, TENS (Transcutaneous Electrical Nerve Stimulation).<br>• **Psychological:** Mirror therapy. |
+| **Causalgia** | • Severe burning pain, skin sensitivity, and autonomic dysfunction (Complex Regional Pain Syndrome). | • Sympathetic blocks, physiotherapy. |
 
 > [!warning] Diagram Alert
 > Illustration of a neuroma formation at the nerve end and the concept of Ring Sequestrum
@@ -124,4 +122,41 @@ To avoid the complications listed above, strict adherence to management principl
 *   **S**equestrum (Ring sequestrum)
 
 ---
-**Previous:** [[Orthoses in Orthopedics]]  **Next:** [[Tourniquet in Orthopaedics]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

@@ -1,17 +1,17 @@
 ---
 status: pending
-tags: [Strabismus, Squint, Esotropia, Exotropia, Amblyopia, Ophthalmology, EyeMuscleSurgery, BinocularVision, HirschbergTest]
+tags: []
 subject: Ophthalmology
 topic: Strabismus (Squint)
 up: 202
 ---
 
-# [[Strabismus (Squint)]] > Concomitant squint
+# Concomitant squint
 
 ### Concomitant Squint (Strabismus)
 
 **Definition**
-[[Concomitant squint]], also known as **Comitant Strabismus** or **Heterotropia**, is a misalignment of the visual axes where the **angle of deviation remains constant** in all directions of gaze.
+Concomitant squint, also known as **Comitant Strabismus** or **Heterotropia**, is a misalignment of the visual axes where the **angle of deviation remains constant** in all directions of gaze.
 *   There is **no limitation** of ocular movements.
 *   The **primary deviation** (deviation of the squinting eye) is equal to the **secondary deviation** (deviation of the normal eye under cover).
 
@@ -26,7 +26,7 @@ The exact cause is often multifactorial, involving a breakdown in the **binocula
 2.  **Motor Obstacles:**
     *   Congenital abnormalities of orbital shape/size.
     *   Abnormalities of [[Extraocular muscles]] (insertions, length).
-    *   Abnormal [[AC/A ratio]] (Accommodative Convergence/Accommodation ratio).
+    *   Abnormal AC/A ratio (Accommodative Convergence/Accommodation ratio).
 3.  **Central Obstacles:**
     *   Deficient development of the fusion faculty.
     *   Psychic/Emotional stress.
@@ -44,7 +44,7 @@ This is the most common type of squint in children.
 *   **Refraction:** Normal for age (not significantly hypermetropic).
 *   **Signs:**
     *   **Cross-fixation:** The child uses the left eye to look right and the right eye to look left.
-    *   **Associations:** [[Dissociated Vertical Deviation]] (DVD), Inferior Oblique Overaction (IOOA), and Latent Nystagmus.
+    *   **Associations:** Dissociated Vertical Deviation (DVD), Inferior Oblique Overaction (IOOA), and Latent Nystagmus.
 *   **Management:** Surgery is the treatment of choice (usually bimedial rectus recession).
 
 **2. Accommodative Esotropia**
@@ -81,7 +81,7 @@ In concomitant squint, the patient rarely complains of diplopia (unlike paralyti
 1.  **Suppression:** Active cortical inhibition of the image from the squinting eye to avoid confusion and diplopia.
 2.  **[[Amblyopia]] (Lazy Eye):** Reduced visual acuity due to prolonged suppression or sensory deprivation.
     *   **Strabismic Amblyopia:** Caused by constant unilateral squint.
-3.  **Anomalous Retinal Correspondence ([[ARC]]):** The fovea of the normal eye pairs with a non-foveal point in the squinting eye to maintain a crude form of binocular vision.
+3.  **Anomalous Retinal Correspondence (ARC):** The fovea of the normal eye pairs with a non-foveal point in the squinting eye to maintain a crude form of binocular vision.
 4.  **Eccentric Fixation:** In severe amblyopia, the eye loses foveal fixation and fixes with an extra-foveal point.
 
 ***Clinical Implication:*** *Before planning surgery, amblyopia must be treated (e.g., via occlusion therapy) to ensure the eye has the visual potential to maintain alignment post-operatively.*
@@ -99,17 +99,17 @@ In concomitant squint, the patient rarely complains of diplopia (unlike paralyti
 *   **Alternate Cover Test:** Reveals the total deviation (latent + manifest) and dissociates the eyes.
 
 **3. Measurement of Deviation**
-*   **[[Hirschberg Test]] (Corneal Reflex Test):** Rough estimation based on the position of the corneal light reflex.
+*   **Hirschberg Test (Corneal Reflex Test):** Rough estimation based on the position of the corneal light reflex.
     *   **Mnemonic: DOOR** (Deviation Opposite Of Reflex).
     *   Reflex at pupil margin: ~15° deviation.
     *   Reflex at limbus: ~45° deviation.
-*   **[[Prism Bar Cover Test]] (PBCT):** The gold standard for measuring the angle of deviation. Prisms are placed over the eye until neutralizing movement is seen on the cover test.
+*   **Prism Bar Cover Test (PBCT):** The gold standard for measuring the angle of deviation. Prisms are placed over the eye until neutralizing movement is seen on the cover test.
 *   **Krimsky Test:** Used in patients with poor vision in one eye; prisms placed over the *fixing* eye to center the reflex in the squinting eye.
 
 **4. Assessment of Binocular Function**
-*   **[[Worth 4 Dot Test]]:** Assesses fusion, suppression, or diplopia.
-*   **[[Bagolini Striated Glasses]]:** Most physiological test for ARC.
-*   **[[Synoptophore]]:** Measures subjective and objective angles and grades of binocular vision (SMP, Fusion, Stereopsis).
+*   **Worth 4 Dot Test:** Assesses fusion, suppression, or diplopia.
+*   **[[Tests for Binocular Vision#Bagolini Striated Glasses|Bagolini Striated Glasses]]:** Most physiological test for ARC.
+*   **Synoptophore:** Measures subjective and objective angles and grades of binocular vision (SMP, Fusion, Stereopsis).
 
 > [!warning] Diagram Alert
 > Flowchart showing the algorithm for evaluating a patient with strabismus: History -> VA -> Cover Test -> Prism Cover Test -> Cycloplegic Refraction -> Fundus Exam
@@ -125,7 +125,7 @@ The goals are **Cosmetic** alignment, **Visual Acuity** improvement, and restora
 *   **Glasses:** Full hypermetropic correction is given for **accommodative esotropia**. Myopia should be fully corrected in exotropia to stimulate accommodation and convergence.
 
 #### 2. Amblyopia Therapy (Occlusion)
-*   **Occlusion ([[Patching]]):** The sound eye is patched to force the use of the amblyopic/squinting eye.
+*   **Occlusion (Patching):** The sound eye is patched to force the use of the amblyopic/squinting eye.
 *   **Regimen:** Commonly, patch for days equal to age (e.g., 4:1 rhythm for a 4-year-old) to prevent occlusion amblyopia in the sound eye.
 *   **Penalization:** Using Atropine drops in the sound eye to blur near vision (alternative to patching).
 
@@ -137,10 +137,10 @@ Indicated when the deviation is cosmetically unacceptable or to restore BSV, usu
 
 **Principles of Surgery:**
 *   **Weakening Procedures:**
-    *   **[[Recession]]:** Moving the muscle insertion posteriorly (towards the equator).
+    *   **Recession:** Moving the muscle insertion posteriorly (towards the equator).
     *   Example: Medial Rectus Recession for Esotropia.
 *   **Strengthening Procedures:**
-    *   **[[Resection]]:** Shortening the muscle by excising a portion and reattaching it to the original insertion.
+    *   **Resection:** Shortening the muscle by excising a portion and reattaching it to the original insertion.
     *   Example: Lateral Rectus Resection for Esotropia.
 
 **Common Surgeries:**
@@ -154,4 +154,41 @@ Indicated when the deviation is cosmetically unacceptable or to restore BSV, usu
 *   **Adjustable Sutures:** Used in adults or re-surgeries to fine-tune alignment post-operatively.
 
 ---
-**Previous:** [[A and V Patterns]]  **Next:** [[Amblyopia]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

@@ -1,12 +1,11 @@
 ---
 status: pending
-tags: [Metastatic_Bone_Disease, Osteolytic, Osteoblastic, Pathological_Fracture, Winking_Owl_Sign, Bone_Tumors, Mirels_Score]
+tags: []
 subject: Orthopaedics
 topic: Bone Tumors
 up: 128
 ---
 
-# [[Bone Tumors]] > Metastatic Bone Diseases
 
 # Metastatic Bone Diseases (Secondary Bone Tumors)
 
@@ -16,7 +15,7 @@ up: 128
 *   **Incidence:** Common in middle to late life (> 40–50 years).
 *   **Spread:** The most common route is **hematogenous** (blood-borne). Direct extension is rare.
 *   **Predilection:** Metastases favor bones containing **red marrow** due to high vascularity.
-    *   **Common Sites:** [[Vertebrae]] (most common), Pelvis, Ribs, Skull, Proximal Femur, and Proximal Humerus.
+    *   **Common Sites:** Vertebrae (most common), Pelvis, Ribs, Skull, Proximal Femur, and Proximal Humerus.
     *   **Rare Sites:** Bones distal to the elbow and knee (Acral metastasis).
 
 **Common Primary Sources (Mnemonic: Pb KTL "Lead Kettle")**
@@ -37,7 +36,7 @@ The radiographic appearance of bone metastases depends on the interaction betwee
 *   **Radiographic Appearance:** Radiolucent, "punched-out" lesions, moth-eaten appearance, or permeative destruction. No reactive new bone.
 *   **Primary Sources:**
     *   [[Renal Cell Carcinoma]] (Kidney)
-    *   [[Thyroid Carcinoma]] (Follicular type)
+    *   Thyroid Carcinoma (Follicular type)
     *   Lung Cancer (Non-small cell)
     *   Gastrointestinal tract
     *   **Note:** [[Multiple Myeloma]] is a primary bone tumor but presents as purely lytic lesions.
@@ -46,7 +45,7 @@ The radiographic appearance of bone metastases depends on the interaction betwee
 *   **Mechanism:** Tumor cells secrete factors (e.g., Endothelin-1) that stimulate **osteoblasts**, leading to excessive, unregulated new bone formation.
 *   **Radiographic Appearance:** Radiodense, white, sclerotic patches. "Cotton wool" spots or generalized increase in density.
 *   **Primary Sources:**
-    *   [[Prostate Carcinoma]] (Classic example)
+    *   Prostate Carcinoma (Classic example)
     *   Carcinoids
     *   Medulloblastoma
     *   Small cell lung cancer
@@ -63,10 +62,10 @@ The radiographic appearance of bone metastases depends on the interaction betwee
 | Feature | Osteolytic | Osteoblastic (Sclerotic) |
 | :--- | :--- | :--- |
 | **Pathology** | Bone destruction > formation | Bone formation > destruction |
-| **Key Cell** | [[Osteoclast]] stimulation | [[Osteoblast]] stimulation |
+| **Key Cell** | Osteoclast stimulation | Osteoblast stimulation |
 | **X-ray** | Dark/Black (Radiolucent) | White/Bright (Radiodense) |
 | **Classic Source**| **Kidney, Thyroid** | **Prostate** |
-| **Complication**| High risk of [[pathological fracture]] | Stiff bone, pain |
+| **Complication**| High risk of pathological fracture | Stiff bone, pain |
 
 > **Clinical Insight:** A "Bone to Bone" metastasis (metastasis from a primary bone sarcoma to another bone) is most commonly seen in **Ewing's Sarcoma** and **Osteosarcoma**.
 
@@ -93,7 +92,7 @@ The radiographic appearance of bone metastases depends on the interaction betwee
 > [!warning] Diagram Alert
 > AP view of lumbar spine showing the 'Winking Owl Sign' where one pedicle is eroded and absent
 
-#### 2. Bone Scan ([[Bone Scintigraphy]])
+#### 2. Bone Scan (Bone Scintigraphy)
 *   Uses **Technetium-99m (Tc-99)**.
 *   **Sensitivity:** High. Best screening tool for skeletal metastases. Can detect lesions months before X-ray.
 *   **Appearance:** Multiple "Hot spots" (increased uptake) throughout the skeleton.
@@ -109,7 +108,7 @@ The radiographic appearance of bone metastases depends on the interaction betwee
 #### 5. Laboratory Investigation
 *   **Serum Calcium:** Often elevated (Hypercalcemia of malignancy).
 *   **Alkaline Phosphatase (ALP):** Elevated in osteoblastic metastasis; may be normal in pure lytic lesions.
-*   **Acid Phosphatase & PSA:** Elevated in [[Prostate Carcinoma]].
+*   **Acid Phosphatase & PSA:** Elevated in Prostate Carcinoma.
 *   **Biopsy:** **Gold standard** for definitive diagnosis if the primary is unknown.
 
 ---
@@ -149,4 +148,41 @@ Used to predict the risk of fracture and need for prophylactic surgery. Based on
 *   **Spinal Decompression:** Laminectomy + Stabilization.
 
 ---
-**Previous:** [[Multiple Myeloma]]  **Next:** [[Unicameral Bone Cyst]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

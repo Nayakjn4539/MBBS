@@ -5,12 +5,9 @@ subject: Orthopaedics
 topic: Nerve Injuries
 up: 201
 ---
+# Brachial Plexus Injuries
 
-# [[Nerve Injuries]] > Brachial Plexus Injuries
-
-### Brachial Plexus Injuries
-
-The [[brachial plexus]] is a complex network of nerves formed by the anterior rami of nerve roots C5 to T1. Injuries to this structure are devastating, causing significant disability in the upper limb. They range from transient [[neurapraxia]] to complete [[root avulsion]].
+The brachial plexus is a complex network of nerves formed by the anterior rami of nerve roots C5 to T1. Injuries to this structure are devastating, causing significant disability in the upper limb. They range from transient neurapraxia to complete root avulsion.
 
 > [!warning] Diagram Alert
 > Schematic diagram of the Brachial Plexus showing Roots, Trunks, Divisions, Cords, and Branches with their respective nerve root values
@@ -26,7 +23,7 @@ The [[brachial plexus]] is a complex network of nerves formed by the anterior ra
         *   **Lateral Cord:** Anterior divisions of Upper and Middle Trunks.
         *   **Medial Cord:** Anterior division of Lower Trunk.
         *   **Posterior Cord:** Posterior divisions of all three trunks.
-*   **Location:** The plexus is most vulnerable where it runs from the cervical spine, between the neck muscles, and beneath the [[clavicle]].
+*   **Location:** The plexus is most vulnerable where it runs from the cervical spine, between the neck muscles, and beneath the clavicle.
 
 #### Mechanisms of Injury
 1.  **Closed Injuries (Most Common):**
@@ -35,7 +32,7 @@ The [[brachial plexus]] is a complex network of nerves formed by the anterior ra
     *   **Supraclavicular injuries:** Typically high-energy trauma (motorcycle).
     *   **Infraclavicular injuries:** Often associated with [[shoulder dislocation]] or fractures.
 2.  **Open Injuries:** Penetrating wounds (stab or gunshot) or during surgical procedures.
-3.  **Compression:** Tumors (e.g., Pancoast tumor), [[cervical rib]], or backpack palsy.
+3.  **Compression:** Tumors (e.g., Pancoast tumor), cervical rib, or backpack palsy.
 
 ---
 
@@ -52,8 +49,8 @@ Injuries are broadly classified based on the anatomical level and the severity o
 
 | Syndrome | Level of Injury | Deformity/Alias | Clinical Features |
 | :--- | :--- | :--- | :--- |
-| **[[Erb's Palsy]]** | **Upper Trunk (C5, C6)** | **Policeman’s Tip / Waiter's Tip / Porter's Tip** | • Arm hangs by side, adducted and internally rotated.<br>• Forearm extended and pronated.<br>• Loss of abduction (Deltoid, Supraspinatus) and external rotation (Infraspinatus).<br>• Loss of elbow flexion (Biceps, Brachialis). |
-| **[[Klumpke’s Paralysis]]** | **Lower Trunk (C8, T1)** | **Claw Hand** | • Paralysis of intrinsic muscles of the hand (interossei, lumbricals).<br>• Hyperextension at MCP joints and flexion at IP joints.<br>• Sensory loss along the ulnar border of forearm/hand.<br>• Often associated with **[[Horner’s Syndrome]]**. |
+| **Erb's Palsy** | **Upper Trunk (C5, C6)** | **Policeman’s Tip / Waiter's Tip / Porter's Tip** | • Arm hangs by side, adducted and internally rotated.<br>• Forearm extended and pronated.<br>• Loss of abduction (Deltoid, Supraspinatus) and external rotation (Infraspinatus).<br>• Loss of elbow flexion (Biceps, Brachialis). |
+| **Klumpke’s Paralysis** | **Lower Trunk (C8, T1)** | **Claw Hand** | • Paralysis of intrinsic muscles of the hand (interossei, lumbricals).<br>• Hyperextension at MCP joints and flexion at IP joints.<br>• Sensory loss along the ulnar border of forearm/hand.<br>• Often associated with **Horner’s Syndrome**. |
 | **Total Plexus Injury** | **C5–T1** | **Flail Limb** | • Complete paralysis and anesthesia of the entire upper limb.<br>• Limb is useless and hangs flaccidly. |
 
 > [!warning] Diagram Alert
@@ -65,7 +62,7 @@ Injuries are broadly classified based on the anatomical level and the severity o
 
 **1. Clinical Assessment**
 *   **History:** Mode of injury is crucial (high velocity vs. low velocity).
-*   **Inspection:** Look for wasting, posture of the limb (Policeman tip vs. Clawing), and [[Horner's syndrome]] (ptosis, miosis, anhydrosis, enophthalmos).
+*   **Inspection:** Look for wasting, posture of the limb (Policeman tip vs. Clawing), and [[Horner's Syndrome]] (ptosis, miosis, anhydrosis, enophthalmos).
 *   **Neurological Exam:** Test specific dermatomes and myotomes to localize the lesion.
     *   **C5:** Deltoid (Abduction).
     *   **C6:** Biceps (Flexion).
@@ -84,7 +81,7 @@ This distinction is vital for prognosis and surgical planning.
 | **Rhomboids** | Paralyzed (Dorsal scapular n.) | Sparing likely |
 | **Tinel’s Sign** | Absent in neck | Present (implies neuroma formation) |
 | **Histamine Test** | **Positive** (Triple response: wheal & flare intact because axon reflex arc is intact distal to ganglion) | **Negative** (No flare, only wheal) |
-| **Myelography/MRI** | **[[Pseudomeningocele]]** present | Normal meninges |
+| **Myelography/MRI** | **Pseudomeningocele** present | Normal meninges |
 | **Prognosis** | Poor (Irreparable) | Better (Surgically repairable) |
 
 **3. Investigations**
@@ -103,7 +100,7 @@ This distinction is vital for prognosis and surgical planning.
 *   Indicated for closed injuries, low-velocity trauma, or neurapraxia.
 *   **Observation:** Wait for spontaneous recovery (rule of thumb: allow 3 months).
 *   **Splinting:** To prevent contractures.
-    *   **[[Aeroplane Splint]]** or Shoulder Abduction Splint: For Erb’s palsy to prevent adduction contracture.
+    *   **Aeroplane Splint** or Shoulder Abduction Splint: For Erb’s palsy to prevent adduction contracture.
     *   **Cock-up Splint:** For radial nerve component (wrist drop).
 *   **Physiotherapy:** Passive range of motion (ROM) to maintain joint flexibility and muscle tone. Galvanic stimulation may be used.
 
@@ -117,8 +114,8 @@ This distinction is vital for prognosis and surgical planning.
 
 **Surgical Techniques:**
 *   **Nerve Repair (Neurorrhaphy):** Direct end-to-end suture if no tension.
-*   **[[Nerve Grafting]]:** If a gap exists (e.g., using [[sural nerve]] grafts).
-*   **[[Neurolysis]]:** Removal of scar tissue around the nerve to relieve compression.
+*   **Nerve Grafting:** If a gap exists (e.g., using sural nerve grafts).
+*   **Neurolysis:** Removal of scar tissue around the nerve to relieve compression.
 *   **Nerve Transfers (Neurotization):** Used for root avulsions (irreparable). A functioning nerve is transferred to a non-functioning distal target.
     *   *Example:* Spinal accessory nerve $\rightarrow$ Suprascapular nerve.
     *   *Example:* Intercostal nerves $\rightarrow$ Musculocutaneous nerve.
@@ -132,8 +129,43 @@ This distinction is vital for prognosis and surgical planning.
 *   **Obstetric Palsy:** Large babies and breech deliveries are risk factors. While many recover, persistent deficits require early microsurgical intervention.
 *   **Pain:** Avulsion injuries often cause severe, intractable neuropathic pain (deafferentation pain).
 
----
-tags: #BrachialPlexusInjury #ErbsPalsy #KlumpkesPalsy #HornersSyndrome #PeripheralNerveInjury #Orthopedics #Traumatology #NerveRepair
 
 ---
-**Previous:** [[Wallerian Degeneration and Regeneration]]  **Next:** [[Radial Nerve Injury]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

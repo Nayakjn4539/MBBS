@@ -1,12 +1,11 @@
 ---
 status: pending
-tags: [CTEV, Clubfoot, Ponseti, PediatricOrthopaedics, FootDeformities, PiraniScore, Talus, Orthopaedics]
+tags: []
 subject: Orthopaedics
 topic: Lower Limb
 up: 91
 ---
 
-# [[Lower Limb]] > Congenital Talipes Equino Varus
 
 # Congenital Talipes Equino Varus (CTEV)
 
@@ -22,7 +21,7 @@ It is a congenital deformity characterized by a specific pattern of misalignment
 The exact cause is often unknown (idiopathic), but several theories exist:
 *   **Mechanical Theory:** Increased intrauterine pressure or malposition forces the foot into a deformed position.
 *   **Genetic Theory:** Polygenic inheritance pattern.
-*   **Neuromuscular Defect:** Subclinical forms of [[Spina bifida]] or muscular dystrophy.
+*   **Neuromuscular Defect:** Subclinical forms of [[Neural Tube defects|Spina bifida]] or muscular dystrophy.
 *   **Arrest of Development:** Developmental arrest during the fetal stage (around 8-9 weeks) when the foot is normally in equinovarus position.
 *   **Germ Plasm Defect:** Defect in the [[Talus]] and mere persistence of the fetal position.
 
@@ -30,16 +29,16 @@ The exact cause is often unknown (idiopathic), but several theories exist:
 The deformity involves bony malformations and soft tissue contractures, primarily on the **medial** and **posterior** aspects of the foot.
 
 #### Bony Changes
-*   **[[Talus]]:** This is the primary deformed bone. The neck is deviated medially and plantarflexed.
-*   **[[Calcaneum]]:** Rotated medially (varus) and plantarflexed (equinus).
-*   **[[Navicular]]:** Displaced medially and articulates with the medial malleolus (in severe cases).
-*   **[[Cuboid]]:** Displaced medially.
+*   **Talus:** This is the primary deformed bone. The neck is deviated medially and plantarflexed.
+*   **Calcaneum:** Rotated medially (varus) and plantarflexed (equinus).
+*   **Navicular:** Displaced medially and articulates with the medial malleolus (in severe cases).
+*   **Cuboid:** Displaced medially.
 
 #### Soft Tissue Contractures
 The soft tissues on the concave side (medial and posterior) are shortened and underdeveloped.
-*   **Posterior Contractures:** [[Tendo-Achilles]], posterior capsule of the ankle, talocalcaneal ligament.
-*   **Medial Contractures:** [[Tibialis Posterior]], flexor digitorum longus, flexor hallucis longus, deltoid ligament, talonavicular capsule (Spring ligament).
-*   **Plantar Contractures:** [[Plantar fascia]], intrinsic muscles.
+*   **Posterior Contractures:** Tendo-Achilles, posterior capsule of the ankle, talocalcaneal ligament.
+*   **Medial Contractures:** Tibialis Posterior, flexor digitorum longus, flexor hallucis longus, deltoid ligament, talonavicular capsule (Spring ligament).
+*   **Plantar Contractures:** Plantar fascia, intrinsic muscles.
 
 ---
 
@@ -50,32 +49,32 @@ The foot presents with a characteristic "club" shape. The deformities can be rem
 | :--- | :--- | :--- |
 | **C**avus | Midfoot | High medial arch due to pronation of the forefoot in relation to the hindfoot. |
 | **A**dduction | Forefoot | Forefoot deviates medially at the tarsometatarsal joints. |
-| **V**arus | Hindfoot (Heel) | Inversion of the [[Calcaneum]]. |
+| **V**arus | Hindfoot (Heel) | Inversion of the Calcaneum. |
 | **E**quinus | Ankle | Fixed plantarflexion at the ankle joint. |
 
 **Signs on Inspection:**
 *   **Heel:** Small, empty, and raised (can be felt on palpation).
 *   **Creases:** Deep skin creases on the medial border and posterior aspect of the heel.
 *   **Borders:** The outer border of the foot is convex, and the inner border is concave.
-*   **Bony Prominence:** The head of the [[Talus]] can be felt on the dorsolateral aspect of the foot (uncovered due to medial displacement of the navicular).
+*   **Bony Prominence:** The head of the Talus can be felt on the dorsolateral aspect of the foot (uncovered due to medial displacement of the navicular).
 *   **Calf Atrophy:** The calf muscles are often wasted and the leg is thin.
 
 > [!warning] Diagram Alert
 > Illustration of a foot showing Equinus (heel up), Varus (heel in), and Adduction (forefoot in).
 
 ### Clinical Implications
-1.  **Associated Anomalies:** Always examine the hips to rule out [[Developmental Dysplasia of the Hip]] (DDH) and the spine for [[Spina Bifida]] or dimples indicating spinal dysraphism.
-2.  **Syndromic Association:** If the clubfoot is rigid and associated with other contractures, suspect [[Arthrogryposis Multiplex Congenita]] (AMC).
+1.  **Associated Anomalies:** Always examine the hips to rule out [[Developmental Dysplasia of Hip|Developmental Dysplasia of the Hip]] (DDH) and the spine for Spina Bifida or dimples indicating spinal dysraphism.
+2.  **Syndromic Association:** If the clubfoot is rigid and associated with other contractures, suspect Arthrogryposis Multiplex Congenita (AMC).
 3.  **Walking Child:** In neglected cases, the child walks on the dorsolateral aspect of the foot, leading to callosity formation and "false malleolus" (bursa over cuboid).
 
 ---
 
 ### Classification
 1.  **Idiopathic CTEV:** Most common; isolated deformity in an otherwise normal child.
-2.  **Secondary CTEV:** Associated with neurological disorders ([[Meningomyelocele]], [[Polio]]), syndromes ([[Arthrogryposis]]), or bony anomalies (Tibial hemimelia).
+2.  **Secondary CTEV:** Associated with neurological disorders (Meningomyelocele, [[Poliomyelitis|Polio]]), syndromes (Arthrogryposis), or bony anomalies (Tibial hemimelia).
 3.  **Positional/Postural:** Flexible deformity due to intrauterine packing; fully correctable passively.
 
-**Scoring System: [[Pirani Score]]**
+**Scoring System: Pirani Score**
 Used to assess severity and monitor treatment.
 *   **Total Score:** 0 to 6 (Higher score = more severe).
 *   **Hindfoot Score (0-3):** Posterior crease, Empty heel, Rigid equinus.
@@ -87,7 +86,7 @@ Diagnosis is primarily clinical. X-rays are used for assessment and prognosis (K
 **Radiology (X-Ray):**
 *   **Views:** AP and Lateral (stress dorsiflexion).
 *   **Kite’s Angle (Talocalcaneal Angle):**
-    *   Angle between the long axis of the [[Talus]] and [[Calcaneum]].
+    *   Angle between the long axis of the Talus and Calcaneum.
     *   **Normal:** 20°–40°.
     *   **CTEV:** < 20° (The bones appear parallel to each other).
     *   **Lateral View:** The angle is also reduced (< 35° is abnormal).
@@ -104,7 +103,7 @@ This is the standard of care worldwide. It relies on the specific biomechanics o
 *   **Technique:** Serial manipulation and casting (Pop casts changed weekly).
 *   **Sequence of Correction:** (Crucial for exams)
     1.  **Correction of Cavus:** By supination of the forefoot (aligning forefoot with hindfoot).
-    2.  **Correction of Adduction and Varus:** By abducting the foot while applying counter-pressure on the head of the [[Talus]]. **Never** touch the calcaneum.
+    2.  **Correction of Adduction and Varus:** By abducting the foot while applying counter-pressure on the head of the Talus. **Never** touch the calcaneum.
     3.  **Correction of Equinus:** Corrected *last*. Often requires a minor surgical procedure.
 
 **Percutaneous Tendo-Achilles Tenotomy:**
@@ -113,7 +112,7 @@ This is the standard of care worldwide. It relies on the specific biomechanics o
 *   Followed by a final cast for 3 weeks.
 
 **Maintenance (Bracing):**
-*   **Foot Abduction Orthosis (FAO) / [[Denis Browne Splint]]:**
+*   **Foot Abduction Orthosis (FAO) / Denis Browne Splint:**
     *   Used after the final cast is removed to prevent recurrence.
     *   Worn 23 hours/day for 3 months, then at night/naps until 3–4 years of age.
     *   Shoes are set at **70° external rotation** (affected side) and **40°** (normal side).
@@ -127,10 +126,10 @@ Indicated for resistant cases, neglected cases, or recurrences (relapses) despit
     *   Performed usually between 6–12 months of age if Ponseti fails.
 
 **Bony Procedures (Salvage for Late/Neglected Cases):**
-*   **[[Dwyer's Osteotomy]]:** Calcaneal osteotomy for persistent varus.
-*   **[[Dilwyn Evans Procedure]]:** Calcaneo-cuboid fusion.
-*   **[[Triple Arthrodesis]]:** Fusion of subtalar, talonavicular, and calcaneocuboid joints. Indicated only after skeletal maturity (>10-12 years).
-*   **[[Ilizarov]] Fixator / JESS:** For complex, neglected, or rigid deformities in older children.
+*   **Dwyer's Osteotomy:** Calcaneal osteotomy for persistent varus.
+*   **Dilwyn Evans Procedure:** Calcaneo-cuboid fusion.
+*   **Triple Arthrodesis:** Fusion of subtalar, talonavicular, and calcaneocuboid joints. Indicated only after skeletal maturity (>10-12 years).
+*   **Ilizarov Fixator / JESS:** For complex, neglected, or rigid deformities in older children.
 
 ---
 
@@ -143,4 +142,41 @@ Indicated for resistant cases, neglected cases, or recurrences (relapses) despit
 4.  **Skin Ulceration/Necrosis:** Due to tight casting.
 
 ---
-**Previous:** [[March Fracture]]  **Next:** [[X-ray findings for lower limb]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

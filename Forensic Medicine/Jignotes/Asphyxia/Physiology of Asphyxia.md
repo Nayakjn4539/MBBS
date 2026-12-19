@@ -1,17 +1,15 @@
 ---
 status: pending
-tags: [asphyxia, pathophysiology, forensic_pathology, hypoxia, tardieu_spots, forensic_medicine, autopsy_findings]
+tags: []
 subject: Forensic Medicine
 topic: Asphyxia
 up: 128
 ---
 
-# [[Asphyxia]] > Physiology of Asphyxia
-
-### Physiology of Asphyxia
+# Physiology of Asphyxia
 
 **Definition**
-Asphyxia is derived from the Greek word meaning "pulselessness". However, in forensic medicine, it is defined as a condition caused by interference with respiration, or due to lack of oxygen in respired air, resulting in failure of uptake of oxygen by tissues together with failure to eliminate carbon dioxide [[Asphyxia]]. It essentially leads to a state of **hypoxia** and **hypercapnia**.
+Asphyxia is derived from the Greek word meaning "pulselessness". However, in forensic medicine, it is defined as a condition caused by interference with respiration, or due to lack of oxygen in respired air, resulting in failure of uptake of oxygen by tissues together with failure to eliminate carbon dioxide Asphyxia. It essentially leads to a state of **hypoxia** and **hypercapnia**.
 
 #### Pathophysiology (The Vicious Cycle of Asphyxia)
 The physiological changes occur in a cyclical manner leading to death.
@@ -33,11 +31,9 @@ When air entry is completely prevented, the body undergoes three distinct physio
 
 | Stage | Duration | Physiological Changes | Clinical Signs |
 | :--- | :--- | :--- | :--- |
-| **1. Stage of Dyspnea** | ~1 min | Accumulation of [[Carbon dioxide]] stimulates the respiratory center in the medulla. | • Rapid, deep breathing (Air hunger)<br>• Inspiratory effort is more marked<br>• Rise in blood pressure<br>• Slight [[Cyanosis]] |
-| **2. Stage of Convulsions** | ~1 min | Cerebral hypoxia causes irritation of the brain. | • Violent expiratory efforts<br>• **Convulsions** (clonic and tonic)<br>• Petechial hemorrhages ([[Tardieu spots]]) develop due to increased venous pressure<br>• Loss of consciousness<br>• Relaxation of sphincters (voiding of urine/feces) |
+| **1. Stage of Dyspnea** | ~1 min | Accumulation of [[Carbon Dioxide Transport in Blood\|Carbon dioxide]] stimulates the respiratory center in the medulla. | • Rapid, deep breathing (Air hunger)<br>• Inspiratory effort is more marked<br>• Rise in blood pressure<br>• Slight Cyanosis |
+| **2. Stage of Convulsions** | ~1 min | Cerebral hypoxia causes irritation of the brain. | • Violent expiratory efforts<br>• **Convulsions** (clonic and tonic)<br>• Petechial hemorrhages ([[Paltauf's Hemorrhages\|Tardieu spots]]) develop due to increased venous pressure<br>• Loss of consciousness<br>• Relaxation of sphincters (voiding of urine/feces) |
 | **3. Stage of Exhaustion (Apnea)** | ~1-2 mins | Paralysis of the respiratory center due to prolonged hypoxia. | • Breathing becomes shallow, gasping, and infrequent<br>• Complete loss of consciousness<br>• Muscles become flaccid<br>• Heart may continue to beat for 10–15 mins after respiration stops |
-
-**
 
 > **Mnemonic for Stages:** **D**octors **C**ure **E**veryone
 > *   **D** - Dyspnea
@@ -63,7 +59,7 @@ These are non-specific signs but are traditionally associated with the physiolog
     *   Caused by an accumulation of **reduced hemoglobin** (>5 g/100 ml) in the capillary blood due to diminished oxygen tension.
     *   Most prominent in the lips, nail beds, and fingertips.
 
-2.  **Petechial Hemorrhages ([[Tardieu spots]]):**
+2.  **Petechial Hemorrhages (Tardieu spots):**
     *   Pinpoint hemorrhages caused by the acute rise in venous pressure obstructing venous return.
     *   This causes over-distention and rupture of thin-walled venules.
     *   They are **not** caused by hypoxia of the vessel wall itself.
@@ -76,11 +72,11 @@ These are non-specific signs but are traditionally associated with the physiolog
 ---
 
 #### Autopsy Findings (Pathological Physiology)
-The physiological events manifest as specific findings during [[Medicolegal Autopsy]]:
+The physiological events manifest as specific findings during Medicolegal Autopsy:
 
 *   **External:**
     *   **Cyanosis:** Especially on the face and nails.
-    *   **Petechiae:** Seen on the face, forehead, and conjunctiva (especially in [[Throttling]] or [[Strangulation]]).
+    *   **Petechiae:** Seen on the face, forehead, and conjunctiva (especially in Throttling or Strangulation).
     *   **Postmortem Staining:** Usually dark/deep purple and develops early due to fluid blood.
 *   **Internal:**
     *   **Blood:** Dark liquid blood (due to high CO2 and fibrinolysis).
@@ -96,4 +92,41 @@ The physiological events manifest as specific findings during [[Medicolegal Auto
 *   **Time of Death:** Breathing usually stops within **20 seconds** of cardiac arrest, but the heart may continue to beat for up to **20 minutes** after breathing stops. This physiological window is crucial for resuscitation.
 
 ---
-**Previous:** [[Definition and classification of Asphyxia]]  **Next:** [[Hanging]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

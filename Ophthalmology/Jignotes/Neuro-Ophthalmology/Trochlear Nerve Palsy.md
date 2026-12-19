@@ -1,25 +1,25 @@
 ---
 status: pending
-tags: [TrochlearNerve, NeuroOphthalmology, Strabismus, SuperiorOblique, Diplopia, ParksThreeStepTest, CranialNervePalsy]
+tags: []
 subject: Ophthalmology
 topic: Neuro-Ophthalmology
 up: 178
 ---
 
-# [[Neuro-Ophthalmology]] > Trochlear Nerve Palsy
+# Neuro-Ophthalmology > Trochlear Nerve Palsy
 
-# [[Trochlear Nerve Palsy]] (CN IV Palsy)
+# Trochlear Nerve Palsy (CN IV Palsy)
 
 ### Anatomical Basis
-The [[Trochlear Nerve]] (CN IV) has unique anatomical features that make it susceptible to specific types of injury.
+The Trochlear Nerve (CN IV) has unique anatomical features that make it susceptible to specific types of injury.
 
 *   **Nucleus:** Located in the midbrain at the level of the [[Inferior Colliculus]].
 *   **Unique Features:**
     1.  **Dorsal Exit:** It is the *only* cranial nerve to emerge from the dorsal aspect of the brainstem.
-    2.  **Decussation:** It is the *only* cranial nerve to decussate (cross) completely. Thus, the nucleus supplies the **contralateral** [[Superior Oblique Muscle]].
+    2.  **Decussation:** It is the *only* cranial nerve to decussate (cross) completely. Thus, the nucleus supplies the **contralateral** Superior Oblique Muscle.
     3.  **Course:** It has the longest intracranial course and is the most slender cranial nerve.
-*   **Path:** Winds around the cerebral peduncle $\rightarrow$ passes between posterior cerebral and superior cerebellar arteries $\rightarrow$ runs in the lateral wall of the [[Cavernous Sinus]] $\rightarrow$ enters orbit via the **Superior Orbital Fissure** (outside the [[Annulus of Zinn]]).
-*   **Innervation:** Supplies the [[Superior Oblique Muscle]] (SO).
+*   **Path:** Winds around the cerebral peduncle $\rightarrow$ passes between posterior cerebral and superior cerebellar arteries $\rightarrow$ runs in the lateral wall of the Cavernous Sinus $\rightarrow$ enters orbit via the **Superior Orbital Fissure** (outside the Annulus of Zinn).
+*   **Innervation:** Supplies the Superior Oblique Muscle (SO).
 
 > [!warning] Diagram Alert
 > Course of the 4th Cranial Nerve from midbrain to orbit showing dorsal exit and decussation
@@ -62,7 +62,7 @@ The clinical presentation is opposite to the normal action of the muscle.
 
 #### 2. Signs
 *   **Squint (Strabismus):**
-    *   **[[Hypertropia]]:** The affected eye is higher (due to loss of depression).
+    *   **Hypertropia:** The affected eye is higher (due to loss of depression).
     *   **Excyclotorsion:** The eye rotates outward (due to loss of intorsion).
     *   **Esotropia:** Mild convergence (due to loss of abduction function).
 *   **Restriction of Movement:** Limitation of depression in **adduction**.
@@ -108,9 +108,9 @@ This is the gold standard for diagnosing cyclovertical muscle palsies.
 #### 3. Hess Screen/Lees Screen
 *   Used to document the deviation and sequelae.
 *   **Sequelae of Paralysis:**
-    1.  Overaction of ipsilateral [[Inferior Oblique]] (Antagonist).
-    2.  Contracture of ipsilateral [[Superior Rectus]].
-    3.  Secondary inhibitional palsy of contralateral [[Inferior Rectus]].
+    1.  Overaction of ipsilateral Inferior Oblique (Antagonist).
+    2.  Contracture of ipsilateral Superior Rectus.
+    3.  Secondary inhibitional palsy of contralateral Inferior Rectus.
 
 ---
 
@@ -142,4 +142,41 @@ Indicated if no recovery after 6 months or significant congenital deviation.
 | **Contralateral IR Recession** | Large deviation | Weakens the yoke muscle. |,,,,,,,,,,,,,,,,
 
 ---
-**Previous:** [[Oculomotor Nerve Palsy]]  **Next:** [[Abducens Nerve Palsy]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

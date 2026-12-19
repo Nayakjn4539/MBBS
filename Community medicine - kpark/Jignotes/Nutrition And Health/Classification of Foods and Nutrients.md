@@ -1,12 +1,15 @@
 ---
+id: 7fa9a0b9-0a32-4a57-8f1d-2f57daeb3dbf
 status: pending
-tags: [Nutrition, Classification_of_Foods, Proximate_Principles, Macronutrients, Micronutrients, Vitamins, Minerals, Essential_Amino_Acids, Essential_Fatty_Acids]
+tags: []
 subject: Community medicine - kpark
 topic: Nutrition And Health
 up: 122
+Date: 2026-06-12
+Time: 18:19
+video link:
 ---
-
-# [[Nutrition And Health]] > Classification of Foods and Nutrients
+# Classification of Foods and Nutrients
 
 ### Classification of Foods
 
@@ -28,9 +31,9 @@ This classification is highly relevant for public health and community nutrition
 
 | Functional Group | Description | Examples |
 | :--- | :--- | :--- |
-| **[[Body-Building Foods]]** | Rich in proteins; essential for growth and repair of tissues. | Milk, meat, poultry, fish, eggs, pulses, groundnuts, oilseeds. |
-| **[[Energy-Giving Foods]]** | Rich in carbohydrates and fats; provide fuel for the body. | Cereals, sugars, roots and tubers, fats and oils. |
-| **[[Protective Foods]]** | Rich in vitamins and minerals; protect against diseases and regulate body functions. | Vegetables, fruits, milk. |
+| **Body-Building Foods** | Rich in proteins; essential for growth and repair of tissues. | Milk, meat, poultry, fish, eggs, pulses, groundnuts, oilseeds. |
+| **Energy-Giving Foods** | Rich in carbohydrates and fats; provide fuel for the body. | Cereals, sugars, roots and tubers, fats and oils. |
+| **Protective Foods** | Rich in vitamins and minerals; protect against diseases and regulate body functions. | Vegetables, fruits, milk. |
 
 > **Clinical Relevance:** In diet planning for a patient with an infection or recovering from surgery, **Body-Building Foods** are prioritized for tissue repair. For manual laborers, **Energy-Giving Foods** are emphasized.
 
@@ -45,8 +48,7 @@ This is often used for dietary surveys and detailed nutritional analysis.
 7.  **Fats and Oils**
 8.  **Sugar and Jaggery**
 9.  **Condiments and Spices**
-10. **Miscellaneous Foods**.
-
+10. **Miscellaneous Foods**. ^pwhj46
 ---
 
 ### Classification of Nutrients
@@ -61,13 +63,13 @@ These form the main bulk of the food and are required in large amounts. They are
 
 | Nutrient | Energy Yield | Contribution to Total Energy (Indian Diet) | Key Function |
 | :--- | :--- | :--- | :--- |
-| **[[Proteins]]** | 4 kcal/g | 7–15% (10-15%) | Body building, repair, maintenance of osmotic pressure. |
+| **[[Protein\|Proteins]]** | 4 kcal/g | 7–15% (10-15%) | Body building, repair, maintenance of osmotic pressure. |
 | **[[Fats]]** | 9 kcal/g | 10–30% (15-30%) | Concentrated energy source, absorption of fat-soluble vitamins. |
 | **[[Carbohydrates]]** | 4 kcal/g | 65–80% (50-70%) | Main source of energy. |
 
 **Classification of Proteins (Amino Acids):**
 Proteins are made of amino acids.
-*   **[[Essential Amino Acids]] (Indispensable):** Cannot be synthesized by the body; must be obtained from diet.
+*   **Essential Amino Acids (Indispensable):** Cannot be synthesized by the body; must be obtained from diet.
     *   **Mnemonic:** **PVT TIM HALL**
         *   **P**henylalanine
         *   **V**aline
@@ -97,7 +99,7 @@ Organic compounds essential for metabolic processes.
 *   **Fat Soluble:** Vitamins A, D, E, K.
 *   **Water Soluble:** B-Group Vitamins (Thiamine, Riboflavin, Niacin, B6, B12, Folic Acid, Pantothenic acid) and Vitamin C.
 
-**B. [[Minerals]]**
+**B. Minerals**
 Inorganic elements required for growth, repair, and regulation.
 *   **Major Minerals:** Required in larger amounts.
     *   Examples: Calcium, Phosphorus, Sodium, Potassium, Magnesium.
@@ -108,6 +110,56 @@ Inorganic elements required for growth, repair, and regulation.
 
 > **Clinical Relevance: Hidden Hunger**
 > Micronutrient deficiencies (e.g., Iron, Iodine, Vitamin A) are often referred to as "Hidden Hunger" because they may not present with obvious hunger pangs but cause significant health damage like anemia, goiter, and night blindness.
-
 ---
-**Previous:** [[Geriatric Health Problems]]  **Next:** [[Proteins and Amino Acids]]
+```dataviewjs
+const current = dv.current();
+
+// 1. TEMPLATE PROTECTION
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+
+    // 2. CHECK FOR VALID NUMBER
+    if (!isNaN(upValue)) {
+        
+        // 3. GET SUBJECT FOLDER
+        const subjectFolder = current.file.folder.split("/")[0];
+
+        // 4. FETCH AND SORT NOTES
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        // 5. FIND NEIGHBORS
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        // 6. RENDER CLICKABLE LINKS (Pure Markdown)
+        let nav = "---\n**";
+        
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+
+        // Add spacing and a divider between the links
+        nav += "** &emsp; | &emsp; **";
+
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+
+        nav += "**";
+        dv.paragraph(nav);
+
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```

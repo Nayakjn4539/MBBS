@@ -1,23 +1,23 @@
 ---
-status: pending
-tags: [ForensicOdontology, Identification, AgeEstimation, GustafsonMethod, StacksMethod, MedicolegalAutopsy]
+status: Done
+tags: []
 subject: Forensic Medicine
 topic: Identification
 up: 43
 ---
 
-# [[Identification]] > Stack's Identification method and Gustafson's Method
+# Stack's Identification method and Gustafson's Method
 
 ### **Gustafson's Method**
 
-This is the most famous and widely accepted method for **[[Age Estimation]]** in adults (specifically those above 21–25 years of age) using teeth. It is based on physiological and degenerative changes that occur in the dental tissues with advancing age.
+This is the most famous and widely accepted method for **Age Estimation** in adults (specifically those above 21–25 years of age) using teeth. It is based on physiological and degenerative changes that occur in the dental tissues with advancing age.
 
 #### **Principle**
 *   **Target Group:** Adults (over 21 years).
 *   **Sample:** Requires a **longitudinal ground section** of the tooth (preferably a central incisor) of about 1 mm thickness.
 *   **Mechanism:** It evaluates six retrogressive changes in the tooth.
 
-#### **The Six Criteria (Factors)**
+#### **The Six Criteria (Factors)** #university 
 Gustafson identified six changes and formulated a scoring system.
 *(Mnemonic: **A**ll **P**eople **S**eem **C**onfused **R**egarding **T**eeth)*
 
@@ -30,7 +30,7 @@ Gustafson identified six changes and formulated a scoring system.
 | **R** - **Root Resorption** | Eating away of the root surface. | Pathological/Physiological resorption of the root apex. |
 | **T** - **Transparency of Root** | Root dentin becomes transparent. | **Most reliable criteria.** Minerals deposit in dentinal tubules (sclerosis), making them invisible (transparent) starting from the apex upwards. |
 
-**> [!warning] Diagram Alert
+> [!warning] Diagram Alert
 > A diagram of a longitudinal section of a tooth showing the 6 changes: worn top (attrition), receding gum line (periodontosis), shrunken pulp (secondary dentin), thick root layer (cementum), eaten-away tip (resorption) and clear apex (transparency).**
 
 #### **Scoring and Formula**
@@ -55,7 +55,7 @@ $$ \text{Age} = 11.43 + (4.56 \times X) $$
 
 ### **Stack's Method**
 
-This method is distinct from Gustafson's as it is used for the **[[Fetus]]** and **Infants**, not adults. It relies on the physical measurements of developing teeth.
+This method is distinct from Gustafson's as it is used for the **Fetus** and **Infants**, not adults. It relies on the physical measurements of developing teeth.
 
 #### **Principle**
 *   **Target Group:** Fetuses and Infants (up to ~7 months of postnatal age).
@@ -71,7 +71,7 @@ This method is distinct from Gustafson's as it is used for the **[[Fetus]]** and
 
 #### **Medicolegal Significance**
 *   **Infanticide Cases:** Useful in establishing the age of the fetus or newborn found dead, helping to distinguish between a viable fetus and a non-viable abortus.
-*   **[[Live Birth]] vs Dead Birth:** The presence of a **Neonatal Line** (seen microscopically) in the enamel indicates that the child survived birth trauma and lived for at least a few days. While Stack's primarily uses measurements, it is often discussed alongside histological findings like the neonatal line in infant identification.
+*   **Live Birth vs Dead Birth:** The presence of a **Neonatal Line** (seen microscopically) in the enamel indicates that the child survived birth trauma and lived for at least a few days. While Stack's primarily uses measurements, it is often discussed alongside histological findings like the neonatal line in infant identification.
 
 ---
 
@@ -86,4 +86,41 @@ This method is distinct from Gustafson's as it is used for the **[[Fetus]]** and
 | **Key Use** | Identification of unknown adult remains | Investigation of [[Infanticide]]/Fetal Age |
 
 ---
-**Previous:** [[Scars, Tattoos and Occupational Marks]]  **Next:** [[Definition, classification, types and modes of Death]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

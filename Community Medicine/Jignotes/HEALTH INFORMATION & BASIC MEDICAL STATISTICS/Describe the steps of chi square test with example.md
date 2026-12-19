@@ -1,16 +1,16 @@
 ---
 status: pending
-tags: [chi_square_test, biostatistics, hypothesis_testing, medical_research, data_analysis]
+tags: []
 subject: Community Medicine
 topic: HEALTH INFORMATION & BASIC MEDICAL STATISTICS
 up: 390
 ---
 
-# [[HEALTH INFORMATION & BASIC MEDICAL STATISTICS]] > Describe the steps of chi square test with example
+# Describe the steps of chi square test with example
 
-### [[Chi-Square Test]] ($\chi^2$)
+### [[Chi Square test & Uses|Chi-Square Test]] ($\chi^2$)
 
-The [[Chi-Square Test]] is a **non-parametric test** of significance used to compare proportions or to test the association between two categorical (qualitative) variables. It determines whether the **Observed frequencies (O)** in a sample differ significantly from the **Expected frequencies (E)**.
+The Chi-Square Test is a **non-parametric test** of significance used to compare proportions or to test the association between two categorical (qualitative) variables. It determines whether the **Observed frequencies (O)** in a sample differ significantly from the **Expected frequencies (E)**.
 
 ### Prerequisites for Application
 1.  **Random Sample:** The data must be collected randomly.
@@ -46,7 +46,7 @@ The [[Chi-Square Test]] is a **non-parametric test** of significance used to com
     *(For a standard $2 \times 2$ table, $df = 1$)*.
 
 **6. Interpretation (Probability Table)**
-*   Compare the calculated $\chi^2$ value with the critical value in the standard [[Probability Table]] (Appendix IV) at the calculated degrees of freedom and desired probability level (usually $P = 0.05$).
+*   Compare the calculated $\chi^2$ value with the critical value in the standard Probability Table (Appendix IV) at the calculated degrees of freedom and desired probability level (usually $P = 0.05$).
 *   **If Calculated Value > Table Value:** Reject $H_0$ (Difference is Significant).
 *   **If Calculated Value < Table Value:** Accept $H_0$ (Difference is due to chance).
 
@@ -90,7 +90,7 @@ $df = (2 - 1) \times (2 - 1) = 1$
 **Step 6: Interpretation**
 *   Refer to the Chi-square table for $df = 1$ at $P = 0.05$. The critical table value is **3.84**.
 *   **Result:** Our calculated value (**1.80**) is **less than** the table value (**3.84**).
-*   **Conclusion:** We accept the [[Null Hypothesis]]. The difference between the two vaccines is **not statistically significant** and is likely due to chance.
+*   **Conclusion:** We accept the Null Hypothesis. The difference between the two vaccines is **not statistically significant** and is likely due to chance.
 
 > [!warning] Diagram Alert
 > flow chart showing the decision tree for Chi-square: Calculate -> Compare with Table -> Significant/Not Significant
@@ -110,4 +110,41 @@ $df = (2 - 1) \times (2 - 1) = 1$
 *   **Epidemiology:** Checking if there is an association between a risk factor (e.g., smoking) and a disease (e.g., cancer).
 
 ---
-**Previous:** [[Criteria for selection of sampling and methods & registration systems in India]]  **Next:** [[Correlation and regression]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

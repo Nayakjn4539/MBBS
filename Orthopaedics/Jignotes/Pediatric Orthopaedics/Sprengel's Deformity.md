@@ -1,20 +1,18 @@
 ---
 status: pending
-tags: [Sprengels_deformity, Pediatric_Orthopaedics, Congenital_anomalies, Scapula, Klippel_Feil_syndrome, Woodwards_procedure]
+tags: []
 subject: Orthopaedics
 topic: Pediatric Orthopaedics
 up: 150
 ---
 
-# [[Pediatric Orthopaedics]] > Sprengel's Deformity
-
 # Sprengel's Deformity
 
 ### Definition
-Sprengel's deformity is a congenital anomaly characterized by an **undescended** and **hypoplastic** [[scapula]]. It is the most common congenital anomaly of the [[shoulder girdle]].
+Sprengel's deformity is a congenital anomaly characterized by an **undescended** and **hypoplastic** scapula. It is the most common congenital anomaly of the shoulder girdle.
 
 ### Etiopathogenesis
-During embryonic development, the [[scapula]] normally differentiates opposite the cervical vertebrae (C4–C5) and descends to the thoracic level (T2–T7) by the third month of gestation.
+During embryonic development, the scapula normally differentiates opposite the cervical vertebrae (C4–C5) and descends to the thoracic level (T2–T7) by the third month of gestation.
 *   **Mechanism:** Failure of this normal caudal migration (descent) results in the scapula remaining high in the neck.
 *   **Genetic Factors:** Most cases are sporadic, though some may have an autosomal dominant inheritance.
 
@@ -28,7 +26,7 @@ The anatomical alterations involve the bone, muscles, and connections to the spi
     *   The supraspinous portion of the scapula is often hooked anteriorly.
 *   **The Omovertebral Bar:**
     *   A pathological connection often exists between the superior angle of the scapula and the cervical spine (spinous process, lamina, or transverse process of C4–C7).
-    *   This connection may be fibrous, cartilaginous, or bony ([[omovertebral bone]]).
+    *   This connection may be fibrous, cartilaginous, or bony (omovertebral bone).
     *   This bar rigidly anchors the scapula, limiting movement.
 *   **Muscles:** Periscapular muscles (trapezius, rhomboids, levator scapulae) may be hypoplastic, fibrotic, or partially absent.
 
@@ -42,7 +40,7 @@ The condition is usually noted at birth or in early childhood due to asymmetry o
     *   **Asymmetry:** The affected shoulder is higher than the normal side.
     *   **Webbing:** The neck appears short and webbed on the affected side.
     *   **Lump:** A palpable bony mass may be felt in the web of the neck (the superomedial angle of the scapula).
-    *   **Scoliosis:** Associated congenital [[scoliosis]] may be evident.
+    *   **Scoliosis:** Associated congenital [[Marfan Syndrome|scoliosis]] may be evident.
 
 2.  **Movements (Move):**
     *   **Restricted Abduction:** Shoulder abduction is significantly limited because the scapula cannot rotate upwards due to the omovertebral tether.
@@ -53,7 +51,7 @@ Sprengel's deformity is frequently associated with other congenital malformation
 
 | System | Associated Conditions |
 | :--- | :--- |
-| **Spine** | [[Klippel-Feil syndrome]] (most common association), [[Congenital scoliosis]], Hemivertebrae, [[Spina bifida]] |
+| **Spine** | [[Klippel-Feil syndrome]] (most common association), Congenital scoliosis, Hemivertebrae, [[Neural Tube defects\|Spina bifida]] |
 | **Ribs** | Cervical ribs, fused ribs, absent ribs |
 | **Renal** | Renal agenesis or anomalies (requires ultrasound screening) |
 | **Others** | [[Congenital torticollis]] |
@@ -68,7 +66,7 @@ Sprengel's deformity is frequently associated with other congenital malformation
 ### Investigations
 *   **X-rays (AP and Lateral):**
     *   Shows the elevated, small, and rotated scapula.
-    *   May reveal the [[omovertebral bone]] (best seen on lateral or oblique views).
+    *   May reveal the omovertebral bone (best seen on lateral or oblique views).
     *   Evaluates associated spinal anomalies (hemivertebrae, scoliosis).
 *   **CT Scan:** Best for defining the 3D anatomy of the omovertebral bar and planning surgery.
 *   **Renal Ultrasound:** To rule out associated kidney anomalies.
@@ -86,7 +84,7 @@ Treatment depends on the severity of the deformity and the functional limitation
     *   Significant limitation of shoulder abduction.
 *   **Timing:** Best performed between **3 to 8 years** of age. (Surgery in older children carries a higher risk of brachial plexus injury due to stretching).
 *   **Procedures:**
-    *   **[[Woodward's procedure]]:** The most common technique. Involves detaching the origins of the trapezius and rhomboids from the spinous processes, excising the omovertebral bar, displacing the scapula caudally (downwards), and reattaching the muscles at a lower level.
+    *   **Woodward's procedure:** The most common technique. Involves detaching the origins of the trapezius and rhomboids from the spinous processes, excising the omovertebral bar, displacing the scapula caudally (downwards), and reattaching the muscles at a lower level.
     *   **Green's Procedure:** Involves detachment of muscles from their *insertion* on the scapula, lowering the scapula, and reattachment.
     *   **Mears Procedure:** Release of the scapula with partial resection.
 
@@ -97,7 +95,7 @@ Treatment depends on the severity of the deformity and the functional limitation
 
 ---
 ### Clinical Implications
-*   **Examination Tip:** Always examine the cervical spine and check for [[Klippel-Feil syndrome]] (short neck, low hairline, limited neck motion) in any child presenting with a high scapula.
+*   **Examination Tip:** Always examine the cervical spine and check for Klippel-Feil syndrome (short neck, low hairline, limited neck motion) in any child presenting with a high scapula.
 *   **Functional Impact:** The primary functional loss is the inability to fully abduct the arm overhead, which can affect activities of daily living and sports.
 
 ---
@@ -113,4 +111,41 @@ Treatment depends on the severity of the deformity and the functional limitation
 *   **L**inked to **Klippel-Feil**
 
 ---
-**Previous:** [[Congenital Torticollis]]  **Next:** [[Madelung's Deformity]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

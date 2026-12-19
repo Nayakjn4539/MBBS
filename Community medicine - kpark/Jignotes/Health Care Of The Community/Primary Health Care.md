@@ -1,22 +1,22 @@
 ---
 status: pending
-tags: [PrimaryHealthCare, AlmaAtaDeclaration, ElementsOfPHC, PrinciplesOfPHC, CommunityMedicine, PublicHealth, HealthForAll, ASHA, HealthSystem, PreventiveMedicine]
+tags: []
 subject: Community medicine - kpark
 topic: Health Care Of The Community
 up: 184
 ---
 
-# [[Health Care Of The Community]] > Primary Health Care
+# Primary Health Care
 
 ### Primary Health Care (PHC)
 
-**Primary Health Care** is a new approach to health care that came into existence following the international conference at [[Alma-Ata Declaration]] in 1978. It is accepted as the key to attaining the goal of **"Health for All"**.
+**Primary Health Care** is a new approach to health care that came into existence following the international conference at Primary Health Care in 1978. It is accepted as the key to attaining the goal of **"Health for All"**.
 
 #### Definition
 Primary Health Care is defined as:
-> "Essential health care made universally accessible to individuals and acceptable to them, through their full participation and at a cost the community and country can afford",.
+> "Essential health care made universally accessible to individuals and acceptable to them, through their full participation and at a cost the community and country can afford".
 
-It forms an integral part of the country’s health system and is the **first level of contact** of individuals, the family, and the community with the national health system,.
+It forms an integral part of the country’s health system and is the **first level of contact** of individuals, the family, and the community with the national health system.
 
 ---
 
@@ -30,7 +30,7 @@ For PHC to be effective, it must satisfy the following criteria,:
 ---
 
 #### Elements of Primary Health Care
-The Alma-Ata Declaration outlined **8 essential components** of PHC. These are the minimum requirements, though countries can add more based on local needs (e.g., mental health, care of the elderly),.
+The Alma-Ata Declaration outlined **8 essential components** of PHC. These are the minimum requirements, though countries can add more based on local needs (e.g., mental health, care of the elderly).
 
 **Mnemonic: ELEMENTS**,
 
@@ -60,7 +60,7 @@ These are the **four pillars** upon which the strategy of PHC is built.
 *   Involvement of individuals, families, and communities in promoting their own health and welfare.
 *   Moving away from "health care **for** the people" to "health care **by** the people".
 *   Communities participate in planning, implementation, and maintenance of health services.
-*   **Example:** Use of [[Village Health Guides]] and [[ASHA]] workers creates self-reliance.
+*   **Example:** Use of Village Health Guides and ASHA workers creates self-reliance.
 
 **3. Intersectoral Coordination**
 *   Health cannot be provided by the health sector alone. It requires the coordination of related sectors.
@@ -68,9 +68,9 @@ These are the **four pillars** upon which the strategy of PHC is built.
 *   **Goal:** To avoid duplication of activities and ensure comprehensive development.
 
 **4. Appropriate Technology**
-*   Technology that is scientifically sound, adaptable to local needs, and acceptable to those who apply it and those for whom it is used,.
+*   Technology that is scientifically sound, adaptable to local needs, and acceptable to those who apply it and those for whom it is used.
 *   It implies using methods that are affordable and manageable by the local community.
-*   **Examples:** Use of the [[Vaccine Vial Monitor]], Stand-alone BP instruments, and [[Oral Rehydration Solution (ORS)]].
+*   **Examples:** Use of the [[Cold Chain Equipment and Maintenance|Vaccine Vial Monitor]], Stand-alone BP instruments, and Oral Rehydration Solution (ORS).
 
 > [!warning] Diagram Alert
 > Draw a structure resembling a Greek temple. The 'Roof' is labeled "Primary Health Care". The 'Base' is labeled "Health For All". The roof is supported by four pillars labeled: 1. Equitable Distribution, 2. Community Participation, 3. Intersectoral Coordination, 4. Appropriate Technology.
@@ -82,4 +82,41 @@ These are the **four pillars** upon which the strategy of PHC is built.
 *   **Health Care:** A broader concept including medical care plus preventive services, health promotion, and social aspects of health. PHC is a holistic approach.
 
 ---
-**Previous:** [[Levels of Health Care]]  **Next:** [[Health Care Delivery System]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

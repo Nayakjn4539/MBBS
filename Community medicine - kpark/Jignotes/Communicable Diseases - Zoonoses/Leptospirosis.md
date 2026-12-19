@@ -1,27 +1,26 @@
 ---
 status: pending
-tags: [Leptospirosis, WeilsDisease, Zoonoses, CommunicableDiseases, Spirochetes, PublicHealth, RodentControl, Doxycycline, Epidemiology]
+tags: []
 subject: Community medicine - kpark
 topic: Communicable Diseases - Zoonoses
 up: 77
 ---
 
-# [[Communicable Diseases - Zoonoses]] > Leptospirosis
 
 # Leptospirosis (Weil’s Disease)
 
-Leptospirosis is a widespread [[anthropozoonosis]] (disease transmitted from animals to man) caused by spirochetes. It is particularly prevalent in warm, humid tropical countries and is strongly linked to heavy rainfall, flooding, and occupational exposure.
+Leptospirosis is a widespread anthropozoonosis (disease transmitted from animals to man) caused by spirochetes. It is particularly prevalent in warm, humid tropical countries and is strongly linked to heavy rainfall, flooding, and occupational exposure.
 
 ### 1. Epidemiological Determinants
 
 **A. Agent Factors**
-*   **Agent:** **[[Leptospira interrogans]]** (pathogenic species).
+*   **Agent:** **[[Leptospirosis\|Leptospira interrogans]]** (pathogenic species).
     *   These are thin, light, motile **spirochetes** with hooked ends.
     *   There are many serovars; *L. icterohaemorrhagiae* is a common severe serovar.
 *   **Survival:** They can survive for weeks in **alkaline soil**, **fresh water**, and damp environments. They are sensitive to acid, drying, and heat.
 
 **B. Reservoir and Source**
-*   **Natural/Maintenance Hosts:** **[[Rodents]]** (especially rats and mice) are the most important reservoirs. They act as *carriers* for their entire life without getting sick.
+*   **Natural/Maintenance Hosts:** **Rodents** (especially rats and mice) are the most important reservoirs. They act as *carriers* for their entire life without getting sick.
 *   **Other Hosts:** Cattle, dogs, pigs, and sheep can also be infected.
 *   **Source of Infection:** The **urine** of infected animals (carrier hosts). The spirochetes establish themselves in the renal tubules of these animals and are excreted in urine, contaminating the environment.
 
@@ -53,11 +52,11 @@ The disease manifests in two phases (biphasic illness). Many infections are subc
 *   Most common presentation.
 *   **Symptoms:** Sudden onset of fever, chills, headache (severe), and myalgia.
 *   **Cardinal Signs:**
-    *   **[[Calf Muscle Tenderness]]** (Severe pain in legs).
-    *   **[[Conjunctival Suffusion]]** (Redness of eyes without pus/discharge).
+    *   **Calf Muscle Tenderness** (Severe pain in legs).
+    *   **Conjunctival Suffusion** (Redness of eyes without pus/discharge).
 *   Also includes nausea, vomiting, and abdominal pain.
 
-**B. Icteric Leptospirosis ([[Weil's Disease]])**
+**B. Icteric Leptospirosis ([[Leptospirosis|Weil's Disease]])**
 *   Severe form involving multiple organs.
 *   **Liver:** Jaundice (often orange-yellow hue), hepatomegaly.
 *   **Kidney:** Renal failure (oliguria, proteinuria, elevated creatinine). This is a common cause of death.
@@ -78,14 +77,14 @@ The disease manifests in two phases (biphasic illness). Many infections are subc
     *   **First Week:** Isolation of leptospires from **Blood** (Dark-field microscopy or culture).
     *   **Second Week onwards:** Isolation from **Urine**.
     *   **Serology:**
-        *   **[[Microscopic Agglutination Test (MAT)]]:** The **Gold Standard** test.
+        *   **Microscopic Agglutination Test (MAT):** The **Gold Standard** test.
         *   **ELISA (IgM):** Useful for early diagnosis (positive as early as 2 days).
         *   **PCR:** Highly sensitive for early detection.
 
 ### 6. Treatment
 
 *   **Mild Cases:** **[[Doxycycline]]** (100 mg BD for 7 days) or Amoxicillin/Ampicillin.
-*   **Severe Cases:** IV **[[Penicillin G]]** (drug of choice) or IV Ceftriaxone.
+*   **Severe Cases:** IV **[[Antibacterials that Inhibit Cell Wall Synthesis|Penicillin G]]** (drug of choice) or IV Ceftriaxone.
 *   **Supportive Care:** Management of renal failure (dialysis if needed) and fluid/electrolyte balance.
 
 ### 7. Prevention and Control
@@ -106,11 +105,48 @@ The disease manifests in two phases (biphasic illness). Many infections are subc
 
 **D. Chemoprophylaxis**
 *   Recommended for individuals entering high-risk areas (e.g., disaster relief workers during floods).
-*   **Drug:** **[[Doxycycline]]** 200 mg orally once a week.
+*   **Drug:** **Doxycycline** 200 mg orally once a week.
 
 **E. Vaccination**
 *   Human vaccines are not widely available/used in India but exist in some countries for high-risk occupations.
 *   Vaccination of domestic animals (dogs, cattle) prevents them from becoming carriers.
 
 ---
-**Previous:** [[Salmonellosis]]  **Next:** [[Brucellosis]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

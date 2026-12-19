@@ -1,18 +1,16 @@
 ---
 status: pending
-tags: [forensic_ballistics, firearm_injuries, external_ballistics, ricochet, yawing, tumbling, range_of_fire, tattooing, blackening, kennedy_phenomenon]
+tags: []
 subject: Forensic Medicine
 topic: Firearms And Ballistics
 up: 98
 ---
 
-# [[Firearms And Ballistics]] > External Ballistics
+# External Ballistics
 
-### External Ballistics
+External ballistics, also known as **Intermediate Ballistics**, is the branch of science dealing with the motion of the projectile (bullet/pellet) after it leaves the muzzle of the firearm until it hits the target. It involves the study of the trajectory, velocity, air resistance, and gravitational pull affecting the bullet in flight.
 
-[[External ballistics]], also known as **Intermediate Ballistics**, is the branch of science dealing with the motion of the [[projectile]] (bullet/pellet) after it leaves the muzzle of the firearm until it hits the target. It involves the study of the trajectory, velocity, air resistance, and gravitational pull affecting the bullet in flight.
-
-The behavior of the bullet during this phase determines the nature of the [[entry wound]] and is crucial for estimating the range of fire.
+The behavior of the bullet during this phase determines the nature of the entry wound and is crucial for estimating the range of fire.
 
 ### Factors Affecting Projectile Flight
 
@@ -20,7 +18,7 @@ The flight of a bullet is not a straight line but a parabolic curve due to vario
 1.  **Muzzle Velocity:** The speed at which the bullet leaves the barrel.
 2.  **Gravity:** Pulls the bullet downwards, creating a curved trajectory.
 3.  **Air Resistance (Drag):** Slows down the bullet.
-4.  **Drift:** Deviation of the bullet from the line of sight due to the spinning motion (gyroscopic action) imparted by [[rifling]].
+4.  **Drift:** Deviation of the bullet from the line of sight due to the spinning motion (gyroscopic action) imparted by rifling.
 5.  **Yawing and Tumbling:** Instability in flight.
 
 ---
@@ -80,10 +78,10 @@ In external ballistics, the material exiting the muzzle alongside the bullet hel
 *   **Autopsy Finding:** Two bullets may be found in the body with only one entrance wound, or two entrance wounds from a single discharge sound.
 
 #### 2. Kennedy Phenomenon
-*   **Definition:** Surgical alteration or suturing of a gunshot wound that distorts its appearance, making it difficult to distinguish between an entry and exit wound during [[autopsy]].
+*   **Definition:** Surgical alteration or suturing of a gunshot wound that distorts its appearance, making it difficult to distinguish between an entry and exit wound during autopsy.
 
 #### 3. Billiard Ball Ricochet Effect
-*   **Scenario:** In [[shotgun]] injuries, widely dispersed pellets may strike an intermediate object and bunch together again before hitting the victim.
+*   **Scenario:** In shotgun injuries, widely dispersed pellets may strike an intermediate object and bunch together again before hitting the victim.
 *   **Result:** A distant shot may mimic a close-range shot (smaller spread).
 
 ---
@@ -96,4 +94,41 @@ In external ballistics, the material exiting the muzzle alongside the bullet hel
 4.  **Recovery of Projectile:** Careful handling of the recovered bullet is essential to preserve rifling marks (striations) acquired during internal ballistics, which are crucial for linking the bullet to a specific gun.
 
 ---
-**Previous:** [[Internal Ballistics]]  **Next:** [[Terminal Ballistics]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

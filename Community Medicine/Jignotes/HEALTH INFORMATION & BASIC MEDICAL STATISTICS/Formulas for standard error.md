@@ -1,16 +1,16 @@
 ---
 status: pending
-tags: [StandardError, Biostatistics, MedicalStatistics, SamplingError, ZTest, StandardDeviation]
+tags: []
 subject: Community Medicine
 topic: HEALTH INFORMATION & BASIC MEDICAL STATISTICS
 up: 400
 ---
 
-# [[HEALTH INFORMATION & BASIC MEDICAL STATISTICS]] > Formulas for standard error
+# Formulas for standard error
 
 ### **Standard Error (SE): Concept and Formulas**
 
-[[Standard Error]] is a measure of the variability of sample summaries (like means or proportions) derived from a population. It measures the likely **divergence of the sample estimate from the true population parameter due to chance** (sampling error). It is *not* a measure of a mistake, but of biological variation.
+[[Community Medicine/Jignotes/HEALTH INFORMATION & BASIC MEDICAL STATISTICS/Standard error]] is a measure of the variability of sample summaries (like means or proportions) derived from a population. It measures the likely **divergence of the sample estimate from the true population parameter due to chance** (sampling error). It is *not* a measure of a mistake, but of biological variation.
 
 > **Key Concept:** Standard Error is inversely proportional to the square root of the sample size ($n$). To reduce the SE (increase precision), you must increase the sample size.
 
@@ -29,9 +29,9 @@ $$SE_{\bar{x}} = \frac{\sigma}{\sqrt{n}}$$
 *   **$n$** = Sample size
 
 **Applications:**
-*   To estimate [[Confidence Limits]] within which the population mean lies (Mean $\pm$ 1.96 SE).
+*   To estimate Confidence Limits within which the population mean lies (Mean $\pm$ 1.96 SE).
 *   To determine if a sample is drawn from a known population.
-*   To calculate the required [[Sample Size]].
+*   To calculate the required Sample Size.
 
 ---
 
@@ -65,7 +65,7 @@ $$SE_{(d)} = \sqrt{\frac{s_1^2}{n_1} + \frac{s_2^2}{n_2}}$$
 *   **$n_1, n_2$** = Size of the first and second samples respectively
 
 **Applications:**
-*   Used in the [[Z-test]] (for $n > 30$) to accept or reject the Null Hypothesis ($H_0$).
+*   Used in the Z-test (for $n > 30$) to accept or reject the Null Hypothesis ($H_0$).
 
 ---
 
@@ -116,4 +116,41 @@ Where $P = \frac{n_1p_1 + n_2p_2}{n_1 + n_2}$ and $Q = 1 - P$.
 *   **P** $\times$ **Q** divided by **N** (all under the root umbrella).
 
 ---
-**Previous:** [[Pictogram]]  **Next:** [[Describe stratified sampling and its purpose]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

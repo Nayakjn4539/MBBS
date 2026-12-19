@@ -1,0 +1,65 @@
+[
+  {
+    "sessionId": "bba5411d-b260-4af3-86fe-16eeb43eca78",
+    "messageId": 0,
+    "type": "user",
+    "message": "/quit",
+    "timestamp": "2026-04-16T11:46:25.029Z"
+  },
+  {
+    "sessionId": "e8f2c52c-d48e-4558-b04e-f7ca48ec7aa8",
+    "messageId": 0,
+    "type": "user",
+    "message": "/quit",
+    "timestamp": "2026-04-16T12:14:42.191Z"
+  },
+  {
+    "sessionId": "fdf7f77d-a776-41e0-8fff-15c56d871284",
+    "messageId": 0,
+    "type": "user",
+    "message": "Please read the instructions inside @D:\\Anomaly-Website\\MBBS\\prompt.txt and execute them.",
+    "timestamp": "2026-04-16T12:20:40.145Z"
+  },
+  {
+    "sessionId": "039167b5-80de-4827-835b-64c544a610ff",
+    "messageId": 0,
+    "type": "user",
+    "message": "init",
+    "timestamp": "2026-04-16T13:25:50.789Z"
+  },
+  {
+    "sessionId": "fdf7f77d-a776-41e0-8fff-15c56d871284",
+    "messageId": 1,
+    "type": "user",
+    "message": "/quit",
+    "timestamp": "2026-04-16T13:26:37.773Z"
+  },
+  {
+    "sessionId": "582afcd3-2625-4ad6-a6b5-3271f1da457d",
+    "messageId": 0,
+    "type": "user",
+    "message": "init",
+    "timestamp": "2026-04-16T13:29:03.278Z"
+  },
+  {
+    "sessionId": "582afcd3-2625-4ad6-a6b5-3271f1da457d",
+    "messageId": 1,
+    "type": "user",
+    "message": "my older chats are in @\"C:\\Users\\bsail\\.gemini\\tmp\\mbbs\" and i want to move them to the priject root so that i can sync chats across devices. how can i do it? tell me this alone. after this i will setup everything and start doing what the file says",
+    "timestamp": "2026-04-16T13:30:43.377Z"
+  },
+  {
+    "sessionId": "582afcd3-2625-4ad6-a6b5-3271f1da457d",
+    "messageId": 2,
+    "type": "user",
+    "message": "/init",
+    "timestamp": "2026-04-16T13:31:33.790Z"
+  },
+  {
+    "sessionId": "582afcd3-2625-4ad6-a6b5-3271f1da457d",
+    "messageId": 3,
+    "type": "user",
+    "message": "my older chats are in \"C:\\Users\\bsail\\.gemini\\tmp\\mbbs\" and i want to move them to the priject root so that i can sync chats across devices. how can i do it? tell me this alone. after this i will setup everything and start doing what the file says",
+    "timestamp": "2026-04-16T13:33:30.454Z"
+  }
+]

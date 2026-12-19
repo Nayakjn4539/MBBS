@@ -1,14 +1,12 @@
 ---
 status: pending
-tags: [CohortStudy, Epidemiology, RelativeRisk, Incidence, ResearchMethodology, Biostatistics]
+tags: []
 subject: Community medicine - kpark
 topic: Principles Of Epidemiology And Epidemiologic Methods
 up: 25
 ---
 
-# [[Principles Of Epidemiology And Epidemiologic Methods]] > Cohort Study
-
-### **Cohort Study**
+# Cohort Study
 
 **Definition**
 A **Cohort Study** is a type of [[Analytical Epidemiology]] (observational) study in which a group of individuals (cohort) who share a common characteristic or experience within a defined time period are identified and followed up over time to determine the incidence of disease or outcome.
@@ -47,17 +45,26 @@ A **Cohort** is a group of people who share a common characteristic or experienc
 
 ### **Elements (Steps) of a Cohort Study**
 
+A cohort study proceeds from *cause to effect* (forward-looking). 
+> 💡 **Mnemonic for Steps of a Cohort Study:** 
+> **S**tudents **O**ften **S**kip **F**inal **A**nalysis
+> *   **S** – **S**election of study subjects
+> *   **O** – **O**btaining data on exposure
+> *   **S** – **S**election of comparison groups
+> *   **F** – **F**ollow-up
+> *   **A** – **A**nalysis
+
 **1. Selection of Study Subjects**
-*   **General Population:** Whole population in a geographic area (e.g., [[Framingham Heart Study]]).
+*   **General Population:** Whole population in a geographic area (e.g., Framingham Heart Study).
 *   **Special Groups:** Select groups like doctors, lawyers, or insured persons (e.g., **Doll and Hill’s study** on British doctors and smoking).
 *   **Exposure Groups:** Persons exposed to physical, chemical, or biological agents (e.g., Radiologists).
 
 **2. Obtaining Data on Exposure**
 *   Information collected through:
-    *   Personal interviews/questionnaires.
-    *   Review of records (medical/employment).
-    *   Medical examinations (BP, Cholesterol).
-    *   Environmental surveys.
+    *   *Cohort members:* Personal interviews or mailed questionnaires.
+    *   *Review of records:* Medical or employment records (e.g., radiation dose, surgery type).
+    *   *Medical examination/special tests:* Measuring variables like blood pressure or serum cholesterol.
+    *   *Environmental surveys:* Measuring exposure levels in the living or working environment.
 
 **3. Selection of Comparison Groups**
 *   **Internal Comparison:** The cohort is divided into subgroups based on exposure (e.g., Smokers vs. Non-smokers within the same cohort).
@@ -67,7 +74,7 @@ A **Cohort** is a group of people who share a common characteristic or experienc
 **4. Follow-up**
 *   **Most critical step.**
 *   Requires regular monitoring (periodic exams, mail, phone calls) to identify the onset of disease/outcome.
-*   **Major Problem:** [[Attrition]] (Loss to follow-up). Losses >10% can affect validity; >20% makes the study questionable.
+*   **Major Problem:** <font color="#ff0000">Attrition (Loss to follow-up). Losses >10% can affect validity; >20% makes the study questionable.</font> Hence maximizing follow-up is essential.
 
 **5. Analysis**
 *   Calculation of **Incidence Rates**.
@@ -99,6 +106,7 @@ A **Cohort** is a group of people who share a common characteristic or experienc
         *   $RR = 1$: No association.
         *   $RR > 1$: Positive association (Causal). e.g., RR of 10 means smokers are 10 times more likely to get cancer.
         *   $RR < 1$: Negative association (Protective factor).
+    - _Example:_ An RR of 10 means the exposed group is 10 times more likely to develop the disease compared to the unexposed group.
 
 *   **Attributable Risk (AR):**
     *   Formula: $$AR = \frac{I_{exp} - I_{non-exp}}{I_{exp}} \times 100$$
@@ -106,20 +114,22 @@ A **Cohort** is a group of people who share a common characteristic or experienc
 
 *   **Population Attributable Risk (PAR):**
     *   Formula: $$PAR = \frac{I_{total} - I_{non-exp}}{I_{total}} \times 100$$
-    *   **Interpretation:** Suggests the reduction in disease incidence in the *total population* if the risk factor were eliminated. Useful for public health policy.
+    *   **Interpretation:** Suggests the could be reduction in disease incidence in the *total population* if the risk factor were eliminated. Useful for public health policy.
 
 ---
+> 🩺 **Clinical & Public Health Relevance:**
+> While **Relative Risk (RR)** is essential for the clinician and epidemiologist to prove *causation* and identify risk factors (e.g., proving smoking causes lung cancer), **Attributable Risk (AR)** and **Population Attributable Risk (PAR)** are critical for public health administrators to prioritize funding and interventions. AR and PAR indicate the *potential public health impact* of a successful preventive program (e.g., how much lung cancer would vanish if smoking cessation programs were implemented).
 
 ### **Advantages vs. Disadvantages**
 
-| Advantages | Disadvantages |
-| :--- | :--- |
-| Can calculate **Incidence** directly. | **Expensive** and time-consuming. |
-| Can calculate **Relative Risk** (Direct strength of association). | **Attrition** (Loss to follow-up) is a major bias. |
-| Establishes **Temporality** (Cause precedes effect). | Not suitable for **Rare Diseases**. |
-| Can study **Multiple Outcomes** from a single exposure. | Study behavior may alter due to observation ([[Hawthorne Effect]]). |
-| Good for **Rare Exposures** (e.g., atomic bomb survivors). | Ethical problems (cannot expose people to harmful agents deliberately). |
-| Minimizes **Recall Bias**. | Latency period of disease may be very long. |
+| Advantages                                                        | Disadvantages                                                           |
+| :---------------------------------------------------------------- | :---------------------------------------------------------------------- |
+| Can calculate **Incidence** directly.                             | **Expensive** and time-consuming.                                       |
+| Can calculate **Relative Risk** (Direct strength of association). | **Attrition** (Loss to follow-up) is a major bias.                      |
+| Establishes **Temporality** (Cause precedes effect).              | Not suitable for **Rare Diseases**.                                     |
+| Can study **Multiple Outcomes** from a single exposure.           | Study behavior may alter due to observation (Hawthorne Effect).         |
+| Good for **Rare Exposures** (e.g., atomic bomb survivors).        | Ethical problems (cannot expose people to harmful agents deliberately). |
+| Minimizes **Recall Bias**.                                        | Latency period of disease may be very long.                             |
 
 ---
 
@@ -141,4 +151,41 @@ A **Cohort** is a group of people who share a common characteristic or experienc
 *   **O**utcomes (Calculates Incidence and Relative Risk)
 
 ---
-**Previous:** [[Case-Control Study]]  **Next:** [[Randomized Controlled Trials]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

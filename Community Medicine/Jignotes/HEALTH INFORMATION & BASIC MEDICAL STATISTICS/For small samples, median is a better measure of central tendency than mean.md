@@ -1,19 +1,19 @@
 ---
 status: pending
-tags: [Biostatistics, CentralTendency, MedianVsMean, DataAnalysis, MedicalStatistics]
+tags: []
 subject: Community Medicine
 topic: HEALTH INFORMATION & BASIC MEDICAL STATISTICS
 up: 411
 ---
 
-# [[HEALTH INFORMATION & BASIC MEDICAL STATISTICS]] > For small samples, median is a better measure of central tendency than mean
+# For small samples, median is a better measure of central tendency than mean
 
 ### **Why Median is Superior to Mean in Small Samples**
 
-In the field of [[Biostatistics]], choosing the correct measure of **Central Tendency** is crucial for accurate data interpretation. For small samples, the **Median** is often preferred over the **Mean** for the following reasons:
+In the field of Biostatistics, choosing the correct measure of **Central Tendency** is crucial for accurate data interpretation. For small samples, the **Median** is often preferred over the **Mean** for the following reasons:
 
 #### **1. Resistance to Outliers (Extreme Values)**
-*   The **Arithmetic Mean** is highly sensitive to extreme values. In a small sample size, even a single [[Outlier]] (a value unusually high or low compared to others) can drastically pull the mean towards itself, distorting the result.
+*   The **Arithmetic Mean** is highly sensitive to extreme values. In a small sample size, even a single Outlier (a value unusually high or low compared to others) can drastically pull the mean towards itself, distorting the result.
 *   The **Median** is a **positional average**. It depends on the *rank order* of the data, not the magnitude of the extreme values. Therefore, it remains stable even if the extreme values change significantly.
 
 #### **2. Representation of Reality**
@@ -43,14 +43,14 @@ To prove why the mean can be misleading in small samples, consider this example 
 | :--- | :--- | :--- |
 | **Calculation** | Uses **every** value in the data set. | Uses the **position** (middle value). |
 | **Effect of Outliers** | **Highly affected.** | **Not affected** (Robust). |
-| **Suitability** | Best for [[Normal Distribution]] (Symmetrical data). | Best for **Skewed Distribution** or Small Samples. |
+| **Suitability** | Best for [[Presentation of Data\|Normal Distribution]] (Symmetrical data). | Best for **Skewed Distribution** or Small Samples. |
 | **Usefulness** | Essential for further statistical tests (e.g., SD, SE). | Good for descriptive statistics (e.g., survival time). |
 
 ---
 
 ### **Clinical Relevance**
 In medical practice, the Median is the preferred measure for:
-1.  **Incubation Periods:** Because some cases may have very long incubation periods (outliers), the [[Median Incubation Period]] is used to describe the typical time for symptom onset.
+1.  **Incubation Periods:** Because some cases may have very long incubation periods (outliers), the Median Incubation Period is used to describe the typical time for symptom onset.
 2.  **Survival Time:** In cancer studies, "Mean Survival Time" can be skewed by one patient living for 20 years while others live for months. "Median Survival Time" accurately reflects when 50% of the patients are still alive.
 3.  **Length of Hospital Stay:** A few patients with complications may stay for months, skewing the mean. The median gives a better estimate for bed planning.
 
@@ -61,4 +61,41 @@ In medical practice, the Median is the preferred measure for:
 **"The Mean is MEAN (nasty) because it gets pulled around by bullies (outliers). The Median is the MEDIATOR—it stays calm in the middle."**
 
 ---
-**Previous:** [[Graphical representation of statistical data]]  **Next:** [[The census is an important tool of health information]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

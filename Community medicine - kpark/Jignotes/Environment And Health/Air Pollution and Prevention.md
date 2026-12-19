@@ -1,12 +1,10 @@
 ---
 status: pending
-tags: [AirPollution, EnvironmentalHealth, Prevention, SulphurDioxide, GreenHouseEffect, IndoorAirPollution, CommunityMedicine]
+tags: []
 subject: Community medicine - kpark
 topic: Environment And Health
 up: 147
 ---
-
-# [[Environment And Health]] > Air Pollution and Prevention
 
 # Air Pollution and Prevention
 
@@ -19,29 +17,51 @@ Pollutants are broadly classified into two categories based on their origin:
 
 | Category | Description | Examples |
 | :--- | :--- | :--- |
-| **[[Primary Air Pollutants]]** | Emitted directly into the atmosphere from a source. | • Sulphur dioxide ([[SO2]])<br>• Nitrogen oxides (NOx)<br>• Carbon monoxide (CO)<br>• Particulate matter<br>• Lead |
-| **[[Secondary Air Pollutants]]** | Formed within the atmosphere by chemical interaction between primary pollutants. | • [[Ozone]] (Ground level)<br>• Peroxyacetyl Nitrate (PAN)<br>• Sulphuric acid mist |
+| **Primary Air Pollutants** | Emitted directly into the atmosphere from a source. | • Sulphur dioxide (SO2)<br>• Nitrogen oxides (NOx)<br>• Carbon monoxide (CO)<br>• Particulate matter<br>• Lead |
+| **Secondary Air Pollutants** | Formed within the atmosphere by chemical interaction between primary pollutants. | • [[Air Pollution and Prevention\|Ozone]] (Ground level)<br>• Peroxyacetyl Nitrate (PAN)<br>• Sulphuric acid mist |
 
 ---
 
 ### Sources of Air Pollution
 
 **1. Automobiles**
-*   Major source in urban areas.
-*   Emit hydrocarbons, CO, lead, nitrogen oxides, and particulate matter.
-*   Strong sunlight converts these into **photochemical smog**.
+*   They are the major source of air pollution in urban areas.
+*   They emit **hydrocarbons**, [[carbon monoxide]], lead, nitrogen oxides, and particulate matter.
+*   Strong sunlight can convert hydrocarbons and nitrogen oxides into **photochemical pollutants** (oxidizing nature).
+*   Diesel engines emit black smoke and malodorous fumes.
 
 **2. Industries**
-*   Combustion of fuel generates smoke, [[Sulphur dioxide]], and fly ash.
+*   Combustion of fuel generates smoke, [[Air Pollution and Prevention|Sulphur dioxide]], nitrogen and fly ash.
 *   Fertilizer, paper, and steel industries are major contributors.
+*   Petrochemical industries generate hydrogen fluoride, hydrochloric acid, and organic halides.
+*   Discharge from high chimneys at high temperatures adds to atmospheric burden.
 
 **3. Domestic Sources**
-*   Combustion of coal, wood, or oil.
+*   Domestic combustion of coal, wood, or oil is a major source of smoke, dust, sulphur dioxide, and nitrogen oxides.
 *   **Tobacco smoke:** Important source of indoor pollution affecting non-smokers via **passive smoking**.
+*   **Historical:** The London Air Pollution disaster (1952) was largely due to domestic coal burning.
 
-**> [!warning] Diagram Alert
-> Pie chart showing relative contribution of Automobiles, Industries, and Domestic sources to air pollution**
+**4. Tobacco Smoke**
+*   The most direct and important source affecting the health of many people.
+*   Includes **passive smoking** (inhaling smoke produced by others).
 
+**5. Miscellaneous**
+*   Burning refuse and incinerators.
+*   Pesticide spraying.
+*   Natural sources (wind-borne dust, fungi, molds, bacteria).
+*   Nuclear energy programs.
+
+> [!warning] Diagram Alert
+> Pie chart showing relative contribution of Automobiles, Industries, and Domestic sources to air pollution
+
+---
+### **Four Common Air Pollutants**
+More than 100 substances have been identified as air pollutants. Four major ones are:
+1.  **Carbon Monoxide (CO):** A product of incomplete combustion (automobiles, industries). It has a high affinity for hemoglobin (240 times that of oxygen).
+2.  **Sulphur Dioxide (SO2):** Produced by burning coal and oil. It is the principal cause of **acid rain**.
+3.  **Lead (Pb):** Emitted from automobiles using leaded petrol. It affects the nervous system, especially in children.
+4.  **Particulate Matter (PM):** Complex mixture of organic and inorganic substances (soot, dust). PM less than 2.5 $\mu$m (**PM 2.5**) is dangerous as it reaches the alveoli.
+---
 ### Indoor Air Pollution
 This is a major concern as people spend a large part of their time indoors. The sources can be remembered by the mnemonic:
 
@@ -61,10 +81,8 @@ This is a major concern as people spend a large part of their time indoors. The 
 ---
 
 ### Indicators of Air Pollution
-
 To monitor air quality, specific indicators are used:
-
-1.  **[[Sulphur Dioxide]] (SO2):** Considered the **BEST indicator** of air pollution. It is produced by burning fossil fuels.
+1.  **Sulphur Dioxide (SO2):** Considered the **BEST indicator** of air pollution. It is produced by burning fossil fuels.
 2.  **Smoke or Soiling Index:** Measures the stain on a filter paper through a photoelectric meter.
 3.  **Suspended Particulate Matter:** Dust and grit measurement.
 4.  **Coefficient of Haze:** Used in the USA to assess smoke/aerosols.
@@ -75,56 +93,109 @@ To monitor air quality, specific indicators are used:
 
 ### Health Effects
 
-**1. Immediate Effects**
-*   **Acute Bronchitis:** Result of intense pollution.
-*   **Suffocation:** In severe cases (e.g., London Smog epidemic 1952).
+| **Effect Type**       | **Consequences**                                                                                                                                                                                                                                                                    |
+| :-------------------- | :---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **Immediate Effects** | • Acute bronchitis.<br>• Suffocation (can lead to death in severe cases, e.g., London Smog 1952).<br>• Irritation of eyes and throat (SO2).                                                                                                                                         |
+| **Delayed Effects**   | • **Chronic bronchitis**.<br>• **[[Cancer Epidemiology\|Lung Cancer]]**: Due to carcinogens like benzpyrene.<br>• **Bronchial Asthma**.<br>• **Emphysema**.<br>• **Respiratory allergies**.<br>• **Lead Poisoning**: Impairs neuropsychological development in children (lower IQ). |
+| **Global Effects**    | • **Greenhouse Effect:** Caused by CO2, Methane, etc., leading to Global Warming.<br>• **Acid Rain:** Caused by SO2 and Nitrogen oxides.<br>• **Ozone Depletion:** Caused by Chlorofluorocarbons (CFCs).                                                                            |
+**Specific Effects of Major Pollutants**
 
-**2. Delayed Effects**
-*   **Respiratory:** Chronic bronchitis, [[Bronchial Asthma]], Emphysema, Lung Cancer.
-*   **Neurological:** Lead poisoning affects children's developing brains (loss of IQ).
+| Pollutant | Adverse Health Effects |
+| :--- | :--- |
+| **Sulphur Dioxide (SO2)** | Bronchospasm, mucus production, exacerbation of asthma/COPD, eye irritation. |
+| **Carbon Monoxide (CO)** | Asphyxia (Hb affinity is 240x oxygen), reduces O2 carrying capacity. |
+| **Lead** | Neuropsychological impairment in children (loss of IQ), hypertension, kidney damage. |
+| **Ozone** | Cough, substernal discomfort, bronchoconstriction, decreased exercise performance. |
+| **Particulate Matter** | When < 2.5 microns, they penetrate deep into lungs causing cardiovascular and respiratory diseases. |
+### Social and Economic Aspects
+*   **Destruction of plant and animal life:** Fluoride damage to fruit trees; Chlorosis (depigmented patches) in leaves.
+*   **Corrosion of metals** and damage to buildings (e.g., discoloration of the Taj Mahal due to Mathura refinery pollution).
+*   **Reduced visibility** in towns.
+*   **Soiling** and damage to clothing.
 
-**3. Global Effects**
-*   **[[Greenhouse Effect]]:** Caused by CO2, Methane, etc., leading to Global Warming.
-*   **Acid Rain:** Caused by SO2 and Nitrogen oxides.
+### **Global Environmental Effects**
+*   **Greenhouse Effect (Global Warming):** Caused by CO2, methane, and CFCs trapping heat.
+*   **Acid Rain:** Caused by SO2.
 *   **Ozone Depletion:** Caused by Chlorofluorocarbons (CFCs).
-
 ---
-
 ### Prevention and Control of Air Pollution
-
 The WHO recommends five general principles for control:
 
-**1. [[Containment]]**
-*   Preventing escape of toxic substances into ambient air.
-*   Methods: Enclosure, ventilation, and air cleaning (using "arrestors" and filters).
+**1. Containment**
+*   **Prevention of escape** of toxic substances into the ambient air.
+*   Achieved by enclosure, ventilation, and air cleaning.
+*   **Example:** Development of "arrestors" and electrostatic precipitators to remove contaminants before they leave the factory chimney.
 
-**2. [[Replacement]]**
-*   Replacing a polluting process with a non-polluting one.
-*   Examples: Use of electricity/natural gas instead of coal; use of **unleaded petrol**; replacing steam engines with electric engines.
+**2. Replacement**
+*   Replacing a technological process causing pollution with a new process that does not.
+*   **Examples:**
+    *   Using **electricity**, natural gas, or central heating instead of coal.
+    *   Using **CNG** (Compressed Natural Gas) in vehicles instead of diesel/petrol.
+    *   Use of **unleaded petrol** to prevent lead pollution.
 
-**3. [[Dilution]]**
-*   Valid only within the self-cleaning capacity of the environment.
-*   Establishment of **"Green Belts"** (vegetation) between industrial and residential areas.
-*   Using tall chimneys to disperse smoke at higher altitudes.
+**3. Dilution**
+*   Valid only if the environment has the capacity to self-clean.
+*   **Green Belts:** Establishment of vegetation and trees between industrial and residential areas. Vegetation absorbs certain pollutants (like CO2).
+*   **Tall Chimneys:** Dispersing pollutants at higher altitudes to dilute their concentration near the ground.
 
 **4. Legislation**
-*   Enacting laws like the **Air (Prevention and Control of Pollution) Act, 1981** in India.
-*   Enforcement of ambient air quality standards and smokeless zones.
+*   Enacting laws to control air pollution.
+*   **The Air (Prevention and Control of Pollution) Act, 1981** in India.
+*   Measures include:
+    *   Regulating height of chimneys.
+    *   Creation of **smokeless zones**.
+    *   Enforcement of ambient air quality standards.
 
 **5. International Action**
-*   WHO network of laboratories for monitoring air pollution.
-*   Agreements like the **Kyoto Protocol** to reduce greenhouse gas emissions.
+*   Pollution respects no geographical boundaries.
+*   **WHO Network:** Establishment of international laboratories for monitoring and studying air pollution (e.g., in London, Washington, Moscow, Nagpur).
+*   **Kyoto Protocol:** International treaty to reduce greenhouse gas emissions.
 
 ---
 
 ### Disinfection of Air
-
 While difficult, air disinfection is used in specialized settings like operation theatres and wards:
-
 *   **Mechanical Ventilation:** Reduces bacterial density by replacing vitiated air.
-*   **[[Ultraviolet Radiation]]:** Effective for operation theatres and infectious disease wards. Must be shaded to protect eyes/skin.
+*   **Ultraviolet Radiation:** Effective for operation theatres and infectious disease wards. Must be shaded to protect eyes/skin.
 *   **Chemical Mists:** Triethylene glycol vapours are effective against droplet nuclei.
 *   **Dust Control:** Application of oil to floors to reduce airborne dust and bacteria.
 
 ---
-**Previous:** [[Air Indices of Thermal Comfort]]  **Next:** [[Ventilation Standards]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

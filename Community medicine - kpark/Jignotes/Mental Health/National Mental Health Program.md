@@ -1,14 +1,12 @@
 ---
 status: pending
-tags: [NationalMentalHealthProgram, NMHP, MentalHealth, CommunityMedicine, DMHP, MentalHealthcareAct2017, PublicHealth, Psychiatry]
+tags: []
 subject: Community medicine - kpark
 topic: Mental Health
 up: 169
 ---
 
-# [[Mental Health]] > National Mental Health Program
-
-### [[National Mental Health Program (NMHP)]]
+# National Mental Health Program (NMHP)
 
 **Launched:** The Government of India launched the National Mental Health Program (NMHP) in **1982** to ensure the availability of mental health care services for all.
 
@@ -34,7 +32,7 @@ The basic philosophy is that mental health care must be integrated with general 
 3.  Application of mental health principles in total national development to improve **quality of life**.
 
 **Objectives:**
-*   **Accessibility:** Ensure availability and accessibility of minimum mental health care for all, especially the vulnerable and underprivileged,.
+*   **Accessibility:** Ensure availability and accessibility of minimum mental health care for all, especially the vulnerable and underprivileged.
 *   **Application:** Encourage application of mental health knowledge in general health care and social development.
 *   **Community Participation:** Promote community participation in service development and stimulate self-help efforts.
 
@@ -84,9 +82,9 @@ The service component includes three main activities:
 ---
 
 ### **6. Role of Health Personnel**
-Integration into [[Primary Health Care]] means general health staff are trained to handle basic mental health,.
+Integration into [[Primary Health Care#Primary Health Care|Primary Health Care]] means general health staff are trained to handle basic mental health.
 
-*   **Medical Officer (PHC):** Diagnosis and management of severe mental disorders, referral of difficult cases, supervision of MPWs,.
+*   **Medical Officer (PHC):** Diagnosis and management of severe mental disorders, referral of difficult cases, supervision of MPWs.
 *   **Health Assistants:** Early recognition and management of priority psychiatric conditions under supervision.
 *   **Multipurpose Workers (MPWs):** Early recognition of severe disorders/epilepsy, referral to PHC, regular follow-up in the community, and educating family members.
 *   **ASHA/Health Guides:** Case identification, referral, and supervising follow-up/maintenance therapy.
@@ -112,4 +110,41 @@ Integration into [[Primary Health Care]] means general health staff are trained 
 *   **Referral:** General practitioners and PHC doctors must identify "warning signals" of poor mental health (e.g., changes in sleep, excessive worry, inability to concentrate) and refer appropriate cases to the DMHP psychiatrist.
 
 ---
-**Previous:** [[Alcoholism and Drug Dependence]]  **Next:** [[Sources of Health Information]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

@@ -1,12 +1,12 @@
 ---
 status: pending
-tags: [HealthCareDeliverySystem, PrimaryHealthCentre, CommunityHealthCentre, SubCentre, IPHSNorms, CommunityMedicine, NRHM, RuralHealth]
+tags: []
 subject: Community medicine - kpark
 topic: Health Care Of The Community
 up: 185
 ---
 
-# [[Health Care Of The Community]] > Health Care Delivery System
+# Health Care Delivery System
 
 ### **Introduction to Rural Health Care System in India**
 
@@ -21,7 +21,7 @@ The rural health care delivery system in India is structured as a **3-tier syste
 
 *   **Definition:** It is the **most peripheral** and the **first contact point** between the primary health care system and the community.
 *   **Administrative Control:** Established by the Central Government (**100% Central assistance**).
-*   **Current Status:** Under **Ayushman Bharat**, Sub-centres are being upgraded to [[Health and Wellness Centres]] (HWC) to provide Comprehensive Primary Health Care (CPHC).
+*   **Current Status:** Under **Ayushman Bharat**, Sub-centres are being upgraded to Health and Wellness Centres (HWC) to provide Comprehensive Primary Health Care (CPHC).
 
 #### **Population Norms**
 | Terrain Type | Population Covered |
@@ -30,10 +30,10 @@ The rural health care delivery system in India is structured as a **3-tier syste
 | **Plains** | **5,000** |
 
 #### **Staffing Pattern (Total = 3 to 4)**
-According to [[Indian Public Health Standards]] (IPHS):
+According to Indian Public Health Standards (IPHS):
 1.  **Community Health Officer (CHO):** BSc Nursing/Ayurveda practitioner trained in public health (Added in HWC).
-2.  **Health Worker Female:** Also known as [[Auxiliary Nurse Midwife]] (ANM).
-3.  **Health Worker Male:** [[Multi-Purpose Worker]] (MPW-M).
+2.  **Health Worker Female:** Also known as Auxiliary Nurse Midwife (ANM).
+3.  **Health Worker Male:** Multi-Purpose Worker (MPW-M).
 4.  **Voluntary Worker:** For cleaning/assistance.
 
 #### **Key Functions**
@@ -137,4 +137,41 @@ Must have **4 Core Specialists**:
 > Draw a flow chart showing the referral chain: Village (ASHA) -> Sub-centre (ANM) -> PHC (MO) -> CHC (Specialists) -> District Hospital
 
 ---
-**Previous:** [[Primary Health Care]]  **Next:** [[Job Responsibilities of Health Workers]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

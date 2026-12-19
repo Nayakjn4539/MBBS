@@ -1,23 +1,21 @@
 ---
 status: pending
-tags: [spondylolisthesis, spondylolysis, parsinterarticularis, scottishterriersign, spine, orthopedics, lowbackpain, spinalfusion]
+tags: []
 subject: Orthopaedics
 topic: Regional Conditions
 up: 190
 ---
 
-# [[Regional Conditions]] > Spondylolysis and Spondylolisthesis
-
 # Spondylolysis and Spondylolisthesis
 
 ### Definitions
 
-*   **[[Spondylolysis]]:** A defect or stress fracture in the [[pars interarticularis]] (the isthmus of bone connecting the superior and inferior articular facets) of the vertebral arch. It represents a dissolution of the neural arch.
+*   **Spondylolysis:** A defect or stress fracture in the pars interarticularis (the isthmus of bone connecting the superior and inferior articular facets) of the vertebral arch. It represents a dissolution of the neural arch.
 *   **[[Spondylolisthesis]]:** The forward slippage (displacement) of one vertebra over the one immediately below it.
     *   **Retrolisthesis:** Backward displacement of a vertebra (less common).
 
 ### Surgical Anatomy
-*   **Site:** The lesion is typically in the [[pars interarticularis]].
+*   **Site:** The lesion is typically in the pars interarticularis.
 *   **Level:**
     *   **L5 over S1:** Most common site for isthmic/lytic spondylolisthesis.
     *   **L4 over L5:** Most common site for degenerative spondylolisthesis.
@@ -30,8 +28,8 @@ This is the standard classification system used to describe the etiology of the 
 
 | Type | Name | Pathophysiology | Clinical Note |
 | :--- | :--- | :--- | :--- |
-| **Type I** | **Dysplastic (Congenital)** | Congenital deficiency of the superior sacral facet or inferior L5 facet. | Associated with [[Spina bifida]] occulta. The neural arch is intact. |
-| **Type II** | **Isthmic (Lytic)** | Lesion in the [[pars interarticularis]]. | **Most common type** overall. Usually L5-S1. |
+| **Type I** | **Dysplastic (Congenital)** | Congenital deficiency of the superior sacral facet or inferior L5 facet. | Associated with [[Neural Tube defects\|Spina bifida]] occulta. The neural arch is intact. |
+| **Type II** | **Isthmic (Lytic)** | Lesion in the pars interarticularis. | **Most common type** overall. Usually L5-S1. |
 | | *Subtype A* | Lytic: Fatigue fracture of pars. | Due to repetitive stress/extension. |
 | | *Subtype B* | Elongated pars. | Intact but stretched pars. |
 | | *Subtype C* | Acute fracture. | Due to severe trauma. |
@@ -52,7 +50,7 @@ The severity of the slip is graded based on the percentage of the vertebral body
 | **Grade II** | 26 – 50% |
 | **Grade III** | 51 – 75% |
 | **Grade IV** | 76 – 100% |
-| **Grade V** | > 100% (Known as **[[Spondyloptosis]]**) |
+| **Grade V** | > 100% (Known as **Spondyloptosis**) |
 
 > [!warning] Diagram Alert
 > Meyerding grading showing lateral view of lumbar spine divided into 4 quarters to assess slip percentage
@@ -64,12 +62,12 @@ The severity of the slip is graded based on the percentage of the vertebral body
 #### Symptoms
 *   **Asymptomatic:** Many cases of spondylolysis and Grade I slips are incidental findings.
 *   **Low Back Pain:** Mechanical in nature. Aggravated by standing, walking, or extension exercises; relieved by rest.
-*   **[[Sciatica]]:** Radiating pain to buttocks or posterior thigh due to nerve root irritation (L5 root is most commonly affected in L5-S1 isthmic slip).
+*   **Sciatica:** Radiating pain to buttocks or posterior thigh due to nerve root irritation (L5 root is most commonly affected in L5-S1 isthmic slip).
 *   **Neurogenic Claudication:** Pain/heaviness in legs after walking, relieved by sitting/bending forward (typical of **Degenerative Spondylolisthesis**).
 
 #### Physical Signs
-*   **[[Step Sign]]:** A palpable step-off is felt over the spinous processes. In L5-S1 spondylolisthesis, the spinous process of L5 remains with the posterior elements (which may be loose) or moves forward, creating a "step" relative to the sacrum or the vertebra above, depending on the type.
-*   **Increased [[Lumbar Lordosis]]:** The patient may have a swayback appearance.
+*   **Step Sign:** A palpable step-off is felt over the spinous processes. In L5-S1 spondylolisthesis, the spinous process of L5 remains with the posterior elements (which may be loose) or moves forward, creating a "step" relative to the sacrum or the vertebra above, depending on the type.
+*   **Increased Lumbar Lordosis:** The patient may have a swayback appearance.
 *   **Transverse Furrow:** A skin crease/fold may be visible across the back above the iliac crests in severe slips.
 *   **Hamstring Tightness:** Very common; limits straight leg raising.
 *   **Gait:** In severe cases (Grade III-IV), the patient may exhibit a "waddling gait" due to pelvic instability and hamstring tightness.
@@ -80,13 +78,13 @@ The severity of the slip is graded based on the percentage of the vertebral body
 
 #### 1. Plain X-rays
 *   **Lateral View:** Best for assessing the grade of slip (Meyerding grading) and disc height.
-*   **Oblique View:** Diagnostic for **[[Spondylolysis]]**.
-    *   **[[Scottish Terrier Sign]] (Scottie Dog Sign):**
+*   **Oblique View:** Diagnostic for **Spondylolysis**.
+    *   **Scottish Terrier Sign (Scottie Dog Sign):**
         *   Eye: Pedicle
         *   Ear: Superior articular process
         *   Nose: Transverse process
         *   Front leg: Inferior articular process
-        *   **Neck: [[Pars interarticularis]]**
+        *   **Neck: Pars interarticularis**
         *   **Clinical Implication:** If the "dog has a collar" or the "neck is broken," it indicates a defect in the pars interarticularis (spondylolysis).
 *   **AP View:**
     *   **Inverted Napoleon Hat Sign:** Seen in severe spondylolisthesis (Grade V/Spondyloptosis) where L5 slips completely off S1.
@@ -106,7 +104,7 @@ The severity of the slip is graded based on the percentage of the vertebral body
 #### Conservative Management
 Indicated for Grade I/II slips and mild symptoms.
 *   **Rest:** Avoidance of heavy lifting and hyperextension activities.
-*   **Medication:** [[NSAIDs]] and muscle relaxants.
+*   **Medication:** NSAIDs and muscle relaxants.
 *   **Physical Therapy:**
     *   **Flexion exercises:** To reduce lumbar lordosis and open the spinal canal.
     *   Hamstring stretching.
@@ -134,4 +132,41 @@ Indicated for Grade I/II slips and mild symptoms.
 *   **Spondyloptosis** (Grade V) may require complex reconstruction or even vertebrectomy (Gaines procedure).
 
 ---
-**Previous:** [[Lumbar Canal Stenosis]]  **Next:** [[Coccydynia]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

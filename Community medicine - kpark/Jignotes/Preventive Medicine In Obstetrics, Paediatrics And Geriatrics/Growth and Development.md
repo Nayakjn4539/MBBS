@@ -1,12 +1,12 @@
 ---
 status: pending
-tags: [Growth_Chart, Malnutrition, Preventive_Paediatrics, ICDS, WHO_Growth_Standards, Anthropometry, David_Morley]
+tags: []
 subject: Community medicine - kpark
 topic: Preventive Medicine In Obstetrics, Paediatrics And Geriatrics
 up: 114
 ---
 
-# [[Preventive Medicine In Obstetrics, Paediatrics And Geriatrics]] > Growth and Development
+# Growth and Development
 
 ### Growth and Development (Growth Charts)
 
@@ -17,8 +17,8 @@ up: 114
 ### Determinants of Growth
 Growth is influenced by multiple factors, often described as the "Nature vs. Nurture" interaction.
 1.  **Genetic Inheritance:** Determines potential height, weight, and mental development.
-2.  **Nutrition:** The most important postnatal factor. Growth retardation is the first sign of [[malnutrition]].
-3.  **Age:** Fastest growth occurs during fetal life, 1st year of life, and [[puberty]].
+2.  **Nutrition:** The most important postnatal factor. Growth retardation is the first sign of [[Immunization during illness#Malnutrition|malnutrition]].
+3.  **Age:** Fastest growth occurs during fetal life, 1st year of life, and puberty.
 4.  **Sex:** Boys are generally heavier/taller at birth; girls have an earlier pubertal growth spurt (10-11 years) than boys (12-13 years).
 5.  **Infections:** Recurrent infections (diarrhea, measles) slow down growth.
 6.  **Socio-economic factors:** Poverty, family size, and maternal education.
@@ -39,15 +39,15 @@ This is the regular measurement of growth to detect deviation from normal physic
 ### The Growth Chart (Road-to-Health Chart)
 A visible display of a child's physical growth and development designed for longitudinal follow-up.
 
-*   **Designer:** First designed by **[[David Morley]]** and later modified by WHO.
+*   **Designer:** First designed by **David Morley** and later modified by WHO.
 *   **Principle:** It is plotted between **Weight (Y-axis)** and **Age (X-axis)**.
 *   **Passport to Health:** It acts as a comprehensive record of the child's health history.
 
 #### 1. Reference Standards
 *   **NCHS Standards (Old):** Based on US children who were mostly formula-fed.
 *   **WHO Child Growth Standards 2006 (Current):**
-    *   Adopted by the Government of India (Integrated Child Development Services - [[ICDS]]) in 2009.
-    *   **Basis:** [[Multicentre Growth Reference Study]] (MGRS).
+    *   Adopted by the Government of India (Integrated Child Development Services - [[ICDS Scheme|ICDS]]) in 2009.
+    *   **Basis:** Multicentre Growth Reference Study (MGRS).
     *   **Key Feature:** Based on **exclusively breastfed infants** as the normative model for growth and development.
     *   **Usage:** Separate charts for Boys (Blue border) and Girls (Pink border).
 
@@ -79,8 +79,8 @@ Different indices indicate different types of malnutrition:
 | Index | Type of Malnutrition | Clinical Significance |
 | :--- | :--- | :--- |
 | **Weight for Age** | **Underweight** | Composite measure of both acute and chronic malnutrition. Used in growth charts. |
-| **Height for Age** | **[[Stunting]]** | Indicates **Chronic** (past) malnutrition (long-term growth failure). |
-| **Weight for Height**| **[[Wasting]]** | Indicates **Acute** (current) malnutrition/emaciation. |
+| **Height for Age** | **[[Growth Charts and growth criterias used\|Stunting]]** | Indicates **Chronic** (past) malnutrition (long-term growth failure). |
+| **Weight for Height**| **Wasting** | Indicates **Acute** (current) malnutrition/emaciation. |
 
 *Mnemonic:*
 *   **WA**sting = **W**eight for **H**eight (Acute)
@@ -100,7 +100,7 @@ Different indices indicate different types of malnutrition:
 ---
 
 ### Uses of the Growth Chart
-The growth chart is a multipurpose tool, essential for the [[Under-Fives Clinic]].
+The growth chart is a multipurpose tool, essential for the Under-Fives Clinic.
 
 **Mnemonic: G-D-P-E-T**
 1.  **G - Growth Monitoring:** To visualize growth trends.
@@ -112,9 +112,46 @@ The growth chart is a multipurpose tool, essential for the [[Under-Fives Clinic]
 **Other Information Recorded on the Chart:**
 *   Identification/Registration.
 *   Birth weight (Doubles by 5 months, Triples by 1 year).
-*   [[Immunization]] status.
+*   Immunization status.
 *   Significant illnesses (Diarrhea, Measles).
 *   Introduction of supplementary food (Weaning).
 
 ---
-**Previous:** [[Infant Feeding and Breastfeeding]]  **Next:** [[Indicators of MCH]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Data Table</title>
+<script src="https://polyfill.io/v3/polyfill.min.js?features=es6"></script>
+<script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+<script>
+window.MathJax = {
+  tex: {
+    inlineMath: [["$", "$"], ["\\(", "\\)"]]
+  }
+};
+</script>
+<style>
+    body { font-family: Arial, sans-serif; padding: 10px; }
+    table { border-collapse: collapse; width: 100%; display: block; overflow-x: auto; }
+    th, td { border: 1px solid #ccc; padding: 8px; text-align: left; vertical-align: top; min-width: 150px; }
+    th { background-color: #f2f2f2; position: sticky; top: 0; z-index: 10; font-weight: bold; color: #333; }
+
+    /* --- Column Colour Coding (Dark/Readable) --- */
+    td:nth-child(1) { color: #000080; font-weight: bold; } /* Navy */
+    td:nth-child(2) { color: #8B0000; } /* Dark Red */
+    td:nth-child(3) { color: #006400; } /* Dark Green */
+    td:nth-child(4) { color: #4B0082; } /* Indigo */
+    td:nth-child(5) { color: #8B4513; } /* Saddle Brown */
+    td:nth-child(6) { color: #2F4F4F; } /* Dark Slate Gray */
+    td:nth-child(7) { color: #800000; } /* Maroon */
+    td:nth-child(8) { color: #556B2F; } /* Dark Olive Green */
+    td:nth-child(9) { color: #008B8B; } /* Dark Cyan */
+    td:nth-child(10) { color: #00008B; } /* Dark Blue */
+    td:nth-child(11) { color: #A52A2A; } /* Brown */
+    td:nth-child(12) { color: #191970; } /* Midnight Blue */
+    td:nth-child(13) { color: #800080; } /* Purple */
+    td:nth-child(14) { color: #228B22; } /* Forest Green */
+    td:nth-child(15) { color: #B22222; } /* Fire Brick */
+    td:nth-child(16) { color: #483D8B; } /* Dark Slate Blue */
+    td:nth-child(17) { color: #8B008B; } /* Dark Magenta */
+    td:nth-child(18) { color: #000000; } /* Black */
+</style>
+</head>
+<body>
+<table>
+<thead><tr>
+<th>Disease name</th>
+<th>Causative organisms</th>
+<th>Agent/vector</th>
+<th>Agent factors</th>
+<th>Source of infection</th>
+<th>Infectivity</th>
+<th>Secondary attack rate</th>
+<th>Vector control measures</th>
+<th>Age of host</th>
+<th>Type of immunity</th>
+<th>Special Effects during pregnancy if any</th>
+<th>Environmental factors</th>
+<th>Transmission</th>
+<th>Incubation period</th>
+<th>Clinical features</th>
+<th>Complications</th>
+<th>Diagnosis(all methods)</th>
+<th>Prevention</th>
+</tr></thead>
+<tbody>
+<tr>
+<td>Smallpox</td>
+<td>Variola virus</td>
+<td>Not in source</td>
+<td>Poxviridae family; stable virus; absence of animal reservoir, human carriers, or subclinical cases.</td>
+<td>Case of smallpox (variola major, minor, or sine eruption).</td>
+<td>Highly infectious; communicable from 2-3 days before rash until all scabs fall off.</td>
+<td>30-45%</td>
+<td>Not applicable</td>
+<td>All ages; infants and elderly have higher fatality.</td>
+<td>Solid long-term immunity after attack; durable immunity after vaccination.</td>
+<td>High maternal mortality; risk of abortion.</td>
+<td>Cooler seasons; spread by direct airborne currents.</td>
+<td>Direct droplet spread, droplet nuclei, or indirect contact with contaminated dust/fomites.</td>
+<td>7-17 days (average 12 days)</td>
+<td>Sudden onset; severe prodrome (fever, headache, backache); centrifugal maculopapular to pustular rash (palms/soles affected).</td>
+<td>Disfiguration, blindness, limb deformities, death.</td>
+<td>Clinical presentation; tissue culture; electron microscopy; PCR; serology.</td>
+<td>Eradicated; historically via Smallpox vaccine (bifurcated needles); surveillance and containment.</td>
+</tr>
+<tr>
+<td>Chicken pox</td>
+<td>Varicella-zoster virus (VZV) / Human herpes virus 3</td>
+<td>Not in source</td>
+<td>DNA virus; establishes latent infection in sensory ganglia; fragile (dies within 2 days off host); heat labile.</td>
+<td>Cases of chickenpox or herpes zoster (shingles); oropharyngeal secretions and lesion fluid.</td>
+<td>Highly infectious; communicable 1-2 days before rash to 4-5 days after (until scabs form).</td>
+<td>85-90%</td>
+<td>Not applicable</td>
+<td>Primarily children &lt;10 years; can be severe in adults.</td>
+<td>Durable immunity; IgG persists for life; maternal antibody protects for first few months.</td>
+<td>Congenital varicella syndrome (0.4-2.0% risk in first 20 weeks); risk of foetal wastage.</td>
+<td>Winter and spring seasons; high humidity; overcrowding.</td>
+<td>Droplet infection, droplet nuclei (aerosol), direct contact with lesions, or vertical (transplacental).</td>
+<td>14-16 days (range 10-21 days)</td>
+<td>Fever, malaise; Pleomorphic centripetal rash (macule to &quot;dew-drop&quot; vesicle); affects axilla; spares palms/soles.</td>
+<td>Secondary bacterial infections (Staph/Strep), pneumonia, encephalitis, Reye&#x27;s syndrome, cerebellar ataxia.</td>
+<td>Clinical signs; PCR (DNA detection); Tzanck smear; Direct immunofluorescence (DFA); Serology (IgM/IgG).</td>
+<td>Isolation (6 days after rash); Live attenuated vaccine (OKA strain); Varicella-zoster immunoglobulin (VZIG).</td>
+</tr>
+<tr>
+<td>Measles</td>
+<td>Measles virus (RNA paramyxovirus)</td>
+<td>Not in source</td>
+<td>Morbillivirus; one serotype; survives at sub-zero temp; killed by heat/sunlight; short survival outside host.</td>
+<td>Case of measles; respiratory secretions; no known carriers.</td>
+<td>Highly infectious during prodromal stage (4 days before to 5 days after rash).</td>
+<td>80-90%</td>
+<td>Not applicable</td>
+<td>Children 6 months to 3 years in endemic areas; rare in infants &lt;5 months.</td>
+<td>Lifelong immunity after infection; solid immunity after vaccination.</td>
+<td>Risk of spontaneous abortion, premature delivery; no known congenital abnormalities.</td>
+<td>Winter and early spring; high population density; overcrowding.</td>
+<td>Droplet infection, droplet nuclei (aerosols), conjunctiva, or vertical (fetal).</td>
+<td>10-14 days (average 10 days to fever, 14 to rash)</td>
+<td>Fever, coryza, cough, conjunctivitis; Koplik&#x27;s spots (pathognomonic); Dusky-red maculopapular rash (retro-auricular).</td>
+<td>Pneumonia (most common death), otitis media, diarrhea, SSPE, blindness (Vitamin A deficiency).</td>
+<td>Clinical (Koplik&#x27;s spots); IgM ELISA serology; RT-PCR (throat swab/urine); Virus isolation.</td>
+<td>Live attenuated vaccine (Edmonston-Zagreb strain); Vitamin A supplementation; Measles Immunoglobulin (post-exposure).</td>
+</tr>
+<tr>
+<td>Rubella</td>
+<td>Rubella virus (RNA Togavirus)</td>
+<td>Not in source</td>
+<td>One antigenic type; teratogenic potential; photo-degradable; heat sensitive.</td>
+<td>Clinical or subclinical cases; infants with CRS (shed virus for months).</td>
+<td>Highly contagious; communicable 1 week before to 1 week after rash.</td>
+<td>Not in source</td>
+<td>Not applicable</td>
+<td>Children and young adults (3-10 years in developing countries).</td>
+<td>Solid long-term immunity; maternal protection for 4-6 months.</td>
+<td>Congenital Rubella Syndrome (CRS): 90% risk in 1st trimester; MTP advised if infected early.</td>
+<td>Overcrowding; winter and spring climate/epidemics.</td>
+<td>Droplet infection; direct contact; transplacental (vertical) to fetus.</td>
+<td>14-21 days (average 18 days)</td>
+<td>Low-grade fever, lymphadenopathy (post-auricular), 3-day maculopapular rash (starts on face).</td>
+<td>CRS (cataracts, deafness, heart defects), arthritis (adults), encephalitis (rare).</td>
+<td>Clinical; Serology (IgM, 4-fold IgG rise); RT-PCR; Heme-agglutination Inhibition (HI) test.</td>
+<td>Live attenuated vaccine (RA 27/3 strain) as monovalent, MR, or MMR; screening childbearing women.</td>
+</tr>
+<tr>
+<td>Mumps</td>
+<td>Mumps virus (RNA Myxovirus)</td>
+<td>Not in source</td>
+<td>Genus Rubulavirus; one serotype; predilection for glandular and nervous tissues.</td>
+<td>Clinical and subclinical cases; saliva.</td>
+<td>Highly infectious 4-7 days before parotitis to 7 days after.</td>
+<td>Approximately 86%</td>
+<td>Not applicable</td>
+<td>Most frequent in children 5-15 years; rare in infants.</td>
+<td>Lifelong immunity; maternal immunity for first 6 months.</td>
+<td>Possible abortion in first trimester; no known congenital malformations.</td>
+<td>Winter and spring; associated with overcrowding.</td>
+<td>Droplet infection; direct contact; fomites.</td>
+<td>14-21 days (average 18 days)</td>
+<td>Fever, parotid gland swelling/tenderness (obliterates sulcus), pain on swallowing; Cowie&#x27;s sign.</td>
+<td>Orchitis (post-pubertal), oophoritis, meningitis, pancreatitis, sensorineural deafness, B-cell destruction.</td>
+<td>Clinical; IgM ELISA; Virus isolation (saliva, CSF, blood); Rise in IgG.</td>
+<td>Live attenuated vaccine (Jeryl-Lynn or L-Zagreb strains); MMR vaccine; isolation.</td>
+</tr>
+<tr>
+<td>Influenza</td>
+<td>Influenza virus (Types A, B, C)</td>
+<td>Ducks, chickens, pigs (Type A)</td>
+<td>Antigenic drift (minor) and shift (major); RNA Orthomyxoviridae; H and N surface antigens.</td>
+<td>Case or subclinical case; animal reservoirs (birds, pigs, horses).</td>
+<td>Highly contagious; communicable 1-2 days before to 5-7 days after symptoms.</td>
+<td>Variable; high in closed communities (20-30% in children).</td>
+<td>Not applicable</td>
+<td>All ages; high-risk in elderly (&gt;65) and young children.</td>
+<td>Strain-specific; short-lived (6-12 months); no cross-immunity between types.</td>
+<td>Pregnancy is a risk factor for severe disease/complications.</td>
+<td>Winter peaks; rainy season in tropics; overcrowding; poor ventilation.</td>
+<td>Droplet infection, droplet nuclei (aerosols), or direct/indirect contact.</td>
+<td>1-5 days (average 2 days)</td>
+<td>Sudden fever, chills, malaise, myalgia, cough, sore throat, congested conjunctivae.</td>
+<td>Pneumonia (secondary bacterial or viral), bronchitis, Reye syndrome (if aspirin used in children), Guillain-Barré.</td>
+<td>RT-PCR (nasopharyngeal swab); Viral culture; Rapid Diagnostic Tests (RDTs); Serology.</td>
+<td>Inactivated (IIV) or Live attenuated (LAIV) vaccine; Oseltamivir/Zanamivir; Hand hygiene; Respiratory etiquette.</td>
+</tr>
+<tr>
+<td>Diptheria</td>
+<td>Corynebacterium diphtheriae</td>
+<td>Not in source</td>
+<td>Gram-positive bacillus; produces exotoxin (Fragment A and B); sensitive to heat/sunlight; stands cold.</td>
+<td>Patients, mild cases, and carriers (nasal/throat/skin).</td>
+<td>Communicable for 2-4 weeks (terminated by chemotherapy).</td>
+<td>~10% in some contexts</td>
+<td>Not applicable</td>
+<td>Children 1-5 years; shifting to older ages in vaccinated areas.</td>
+<td>Acquired via infection or toxoid; tested by Schick test; maternal IgG (6 months).</td>
+<td>Rare.</td>
+<td>Winter; overcrowding; lack of personal hygiene.</td>
+<td>Direct droplet; contact with skin lesions; fomites; contaminated milk.</td>
+<td>2-6 days (average 3-4 days)</td>
+<td>Sore throat, low fever; Adherent greyish-white pseudomembrane; &#x27;Bull-neck&#x27; appearance.</td>
+<td>Myocarditis, polyneuritis (nerve paralysis), respiratory obstruction/failure.</td>
+<td>Clinical (membrane); Swab culture (Loeffler&#x27;s serum); Toxin production test (Elek&#x27;s); PCR.</td>
+<td>DPT or Pentavalent vaccine; DT/Td boosters; Diphtheria antitoxin (ADS); Chemoprophylaxis (Erythromycin).</td>
+</tr>
+<tr>
+<td>Whooping cough</td>
+<td>Bordetella pertussis</td>
+<td>Not in source</td>
+<td>Gram-negative coccobacillus; produces exotoxin/endotoxin; dies quickly outside host.</td>
+<td>Infected humans (cases); no subclinical or chronic carrier state.</td>
+<td>Highest in catarrhal stage; ends 3 weeks after paroxysms begin.</td>
+<td>80-90%</td>
+<td>Not applicable</td>
+<td>Infants and children &lt;5 years; no passive inherited immunity.</td>
+<td>Prolonged immunity via infection or vaccine (6-12 years).</td>
+<td>None specific.</td>
+<td>Winter season; temperate climate; overcrowding.</td>
+<td>Droplet infection; direct contact; fomites.</td>
+<td>7-14 days (max 21 days)</td>
+<td>Catarrhal stage (insidious cough); Paroxysmal stage (bouts of cough with inspiratory &#x27;whoop&#x27;); vomiting.</td>
+<td>Bronchitis, bronchopneumonia, hernia, subconjunctival hemorrhage, encephalopathy.</td>
+<td>Nasopharyngeal swab culture (Bordet-Gengou); PCR; Direct fluorescent antibody (DFA); Serology.</td>
+<td>DPT (whole cell or acellular) or Pentavalent vaccine; Erythromycin/Azithromycin for contacts.</td>
+</tr>
+<tr>
+<td>Meningococcal meningitis</td>
+<td>Neisseria meningitidis</td>
+<td>Not in source</td>
+<td>Gram-negative diplococci; Serotypes A, B, C, W135, Y; produces endotoxin.</td>
+<td>Nasopharynx of cases and carriers (asymptomatic carriers are crucial).</td>
+<td>Communicable until 24 hours after starting effective therapy.</td>
+<td>High in household contacts; most within 72h of index case.</td>
+<td>Not applicable</td>
+<td>Children and young adults; peak in infants 3-12 months.</td>
+<td>Group-specific immunity via infection or vaccination.</td>
+<td>Vaccines safe during pregnancy; some sources suggest contraindication for specific strains.</td>
+<td>Dry/cold months; overcrowding (schools, barracks, jails).</td>
+<td>Droplet infection via nasopharyngeal route.</td>
+<td>3-4 days (range 2-10 days)</td>
+<td>Sudden onset headache, fever, nausea, vomiting, neck rigidity (Kernig&#x27;s/Brudzinski&#x27;s sign), petechial rash.</td>
+<td>Septicemia, shock (Waterhouse-Friderichsen), deafness, permanent neurological damage.</td>
+<td>Lumbar puncture (purulent CSF); Gram staining; CSF/Blood culture; Latex agglutination; PCR.</td>
+<td>Polysaccharide or Conjugate vaccine; Chemoprophylaxis (Rifampicin/Ciprofloxacin) for contacts.</td>
+</tr>
+<tr>
+<td>Acute respiratory infections</td>
+<td>Viruses (RSV, Influenza) and Bacteria (S. pneumoniae, H. influenzae)</td>
+<td>Not in source</td>
+<td>Multiple pathogens; some vaccine preventable; antimicrobial resistance.</td>
+<td>Infected cases and carriers.</td>
+<td>Highly infectious through respiratory particles.</td>
+<td>Higher in siblings of school-going children.</td>
+<td>Not applicable</td>
+<td>Children &lt;5 years at highest risk; elderly.</td>
+<td>Transient/specific to pathogen; acquired via vaccines (PCV, Hib).</td>
+<td>High risk of severity if infected.</td>
+<td>Cold weather; indoor air pollution (biomass fuel); overcrowding; low birth weight.</td>
+<td>Droplet infection; direct contact with secretions; airborne.</td>
+<td>Variable (usually 1-5 days)</td>
+<td>Cough, runny nose, fever, breathing difficulty (tachypnea), chest indrawing, stridor, wheezing.</td>
+<td>Pneumonia, heart failure, septicemia, meningitis, respiratory failure.</td>
+<td>Clinical signs (WHO IMNCI criteria); Respiratory rate count; Chest X-ray; Sputum culture; Pulse oximetry.</td>
+<td>Vaccination (Measles, Hib, PCV, DPT); breastfeeding; reducing smoke; proper case management (IMCI).</td>
+</tr>
+<tr>
+<td>Severe acute respiratory syndrome</td>
+<td>SARS coronavirus (SARS-CoV)</td>
+<td>Horseshoe bat (reservoir); Civets (amplifier)</td>
+<td>Survives hours on surfaces, days in waste; sensitive to heat.</td>
+<td>Severely ill patients (max shedding on day 10).</td>
+<td>Efficient transmission in 2nd week of illness; moderate communicability.</td>
+<td>~10%</td>
+<td>Not applicable</td>
+<td>Adults primarily; children rarely affected; high mortality in &gt;65 years.</td>
+<td>Widespread susceptibility; immunity not fully understood.</td>
+<td>High risk of miscarriage and maternal death.</td>
+<td>Hospital settings (aerosol-generating procedures); travel hubs.</td>
+<td>Direct/indirect contact with droplets; aerosols; fomites; respiratory route.</td>
+<td>2-7 days (commonly 3-5 days)</td>
+<td>Fever, malaise, chills, headache, myalgia; rapid deterioration to hypoxia and dry cough.</td>
+<td>ARDS, pulmonary decompensation, nosocomial infections, respiratory failure.</td>
+<td>RT-PCR (nasopharyngeal/stool); ELISA; Chest X-ray (patchy shadowing); Virus isolation.</td>
+<td>No vaccine; isolation; PPE; hospital infection control; exit screening for travelers.</td>
+</tr>
+<tr>
+<td>COVID-19</td>
+<td>SARS-CoV-2</td>
+<td>Speculated animal origin (Betacoronavirus)</td>
+<td>ssRNA virus; petal spikes; mutates (Alpha, Delta, Omicron); sensitive to UV/solvents.</td>
+<td>Infected people (symptomatic/asymptomatic).</td>
+<td>Highly infectious; communicable 1-3 days before symptoms up to 3 weeks.</td>
+<td>Variable; estimated 9-13 cases per household contact.</td>
+<td>Not applicable</td>
+<td>All ages; risk increases with age (&gt;60) and comorbidities.</td>
+<td>Vaccine-induced (Active) or infection-acquired.</td>
+<td>Risk of severe disease/preterm birth; vaccination recommended for pregnant/lactating women.</td>
+<td>Indoor settings with poor ventilation; crowded settings.</td>
+<td>Respiratory droplets, aerosols, direct contact, fomites.</td>
+<td>2-14 days (average 5-6 days)</td>
+<td>Fever, cough, fatigue, loss of smell/taste (anosmia/ageusia), dyspnoea.</td>
+<td>ARDS, sepsis, multiorgan failure, Mucormycosis (Black Fungus), Post-COVID conditions.</td>
+<td>NAAT (RT-PCR); Rapid Antigen Test (RAT); Chest CT; HRCT; Serology (IgG/IgM).</td>
+<td>Vaccination (Covishield, Covaxin, etc.); Masking; Physical distancing; Hand hygiene; Quarantine.</td>
+</tr>
+<tr>
+<td>tuberculosis</td>
+<td>Mycobacterium tuberculosis (human); M. bovis (bovine)</td>
+<td>Not in source</td>
+<td>Acid-fast bacillus; facultative intracellular parasite; drug resistance (MDR/XDR/TDR); sensitive to heat/UV.</td>
+<td>Human case (sputum positive); infected milk (Bovine).</td>
+<td>1 infectious case can infect 10-15 people per year; treatment reduces infectivity by 90% in 48h.</td>
+<td>Not in source</td>
+<td>Not applicable</td>
+<td>All ages; peak 15-45 years; high risk in infants.</td>
+<td>Cell-mediated immunity (T-cells); tested by Tuberculin (Mantoux) test.</td>
+<td>Maternal/perinatal morbidity; risk of congenital TB; some drugs (Streptomycin) contraindicated.</td>
+<td>Poverty; overcrowding; poor housing/ventilation; indoor air pollution; tobacco smoke.</td>
+<td>Inhalation (droplet nuclei); ingestion (milk); surface implantation.</td>
+<td>3-6 weeks (infection to TST+); disease may take months/years.</td>
+<td>Persistent cough (&gt;2 weeks), evening pyrexia, night sweats, weight loss, hemoptysis, chest pain.</td>
+<td>Intestinal perforation, skeletal TB, meningitis, miliary TB, pulmonary insufficiency.</td>
+<td>Sputum Smear (ZN/LED-FM); Culture (LJ/MGIT); NAAT (CBNAAT/Truenat); LPA; Chest X-ray; Mantoux test.</td>
+<td>BCG vaccination; DOTS; SCC chemotherapy (daily FDCs); TB preventive treatment (IPT); Cough etiquette.</td>
+</tr>
+</tbody>
+</table>
+</body>
+</html>

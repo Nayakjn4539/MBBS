@@ -1,16 +1,15 @@
 ---
 status: pending
-tags: [Dracunculiasis, GuineaWorm, Eradication, Cyclops, Temephos, CommunicableDiseases, PublicHealth, Nematode, WaterBorneDiseases]
+tags: []
 subject: Community medicine - kpark
 topic: Communicable Diseases - Intestinal Infections
 up: 63
 ---
 
-# [[Communicable Diseases - Intestinal Infections]] > Dracunculiasis
 
 # Dracunculiasis (Guinea Worm Disease)
 
-Dracunculiasis is a vector-borne parasitic disease caused by the nematode *Dracunculus medinensis*. While rarely fatal, it causes significant temporary disability and economic loss. It is one of the few diseases targeted for global [[Eradication]].
+Dracunculiasis is a vector-borne parasitic disease caused by the nematode *Dracunculus medinensis*. While rarely fatal, it causes significant temporary disability and economic loss. It is one of the few diseases targeted for global Eradication.
 
 ### Epidemiological Determinants
 
@@ -18,13 +17,13 @@ Dracunculiasis is a vector-borne parasitic disease caused by the nematode *Dracu
     *   **Nature:** It is a tissue roundworm (Nematode).
     *   **Size:** The female is very long (55–120 cm), while the male is short (2–3 cm) and dies after mating.
 *   **Reservoir:** **Man is the only known reservoir.** (This absence of an animal reservoir is a key factor making eradication possible).
-*   **Vector/Intermediate Host:** [[Cyclops]] (Water flea).
+*   **Vector/Intermediate Host:** Cyclops (Water flea).
 *   **Definitive Host:** Man.
 
 ### Transmission
 *   **Mode:** Strictly water-borne (Ingestion).
 *   **Mechanism:** Drinking water from stagnant sources (ponds, step-wells) contaminated with Cyclops containing infective **L3 larvae**.
-*   **Type of Transmission:** [[Cyclo-developmental transmission]] (The parasite undergoes developmental changes in the vector but does not multiply).
+*   **Type of Transmission:** Cyclo-developmental transmission (The parasite undergoes developmental changes in the vector but does not multiply).
 *   **Human-to-Human:** There is **no** direct human-to-human transmission.
 
 ### Life Cycle
@@ -73,7 +72,7 @@ Since the disease has no vaccine and no animal reservoir, eradication relies ent
 *   Installation of hand pumps and piped water supplies.
 
 #### 2. Vector Control (Cyclops)
-*   **Chemical:** Application of [[Temephos]] (Abate) 50% EC to unsafe water sources. It is highly effective and safe for humans.
+*   **Chemical:** Application of Temephos (Abate) 50% EC to unsafe water sources. It is highly effective and safe for humans.
 *   **Biological:** Use of larvivorous fish like Gambusia and Barbel (less common for Cyclops than mosquitoes).
 *   **Physical:** Sieving water through a **double-fold cotton cloth** filters out Cyclops. Boiling water is also effective.
 
@@ -90,4 +89,41 @@ The World Health Organization (WHO) targets Dracunculiasis for global eradicatio
     *   **Elimination Certification:** WHO certified India as **Guinea Worm Disease Free** in **February 2000**.
 
 ---
-**Previous:** [[Hookworm Infection]]  **Next:** [[Dengue Syndrome]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

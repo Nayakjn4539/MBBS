@@ -1,17 +1,17 @@
 ---
 status: pending
-tags: [OccupationalHealth, FactoriesAct1948, PublicHealth, HealthLegislation, CommunityMedicine]
+tags: []
 subject: Community Medicine
 topic: OCCUPATIONAL HEALTH
 up: 356
 ---
 
-# [[OCCUPATIONAL HEALTH]] > Define "Factory" under Indian Factories Act 1948. Write in brief the provisions recommended in Indian Factories Act 1948 to protect health of the workers.
+# Define "Factory" under Indian Factories Act 1948. Write in brief the provisions recommended in Indian Factories Act 1948 to protect health of the workers.
 
-### [[The Factories Act, 1948]]
+### [[Factories Act#The Factories Act, 1948|The Factories Act, 1948]]
 
 ### 1. Definition of "Factory"
-According to the [[Factories Act, 1948]], a **Factory** is defined as any premises including the precincts thereof:
+According to the [[Factories Act|Factories Act, 1948]], a **Factory** is defined as any premises including the precincts thereof:
 
 *   Wherein **10 or more workers** are working, or were working on any day of the preceding twelve months, and in any part of which a manufacturing process is being carried out **with the aid of power**.
 *   Wherein **20 or more workers** are working, or were working on any day of the preceding twelve months, and in any part of which a manufacturing process is being carried out **without the aid of power**.
@@ -30,7 +30,7 @@ The Act prescribes detailed instructions in **Sections 11 to 20** to ensure the 
 *   Inside walls/partitions/ceilings must be repainted/varnished once in **5 years** (washable water paint once in **3 years**) and white-washed once in **14 months**.
 
 **2. Disposal of Wastes and Effluents (Section 12):**
-*   Effective arrangements must be made for the treatment and disposal of wastes and [[industrial effluents]] generated during the manufacturing process.
+*   Effective arrangements must be made for the treatment and disposal of wastes and industrial effluents generated during the manufacturing process.
 
 **3. Ventilation and Temperature (Section 13):**
 *   Provision for adequate circulation of fresh air.
@@ -44,7 +44,7 @@ The Act prescribes detailed instructions in **Sections 11 to 20** to ensure the 
 *   If humidity is increased artificially, the water used must be from a public supply or purified drinking water source. It must not be injurious to health.
 
 **6. Overcrowding (Section 16):**
-*   To prevent overcrowding, there must be at least **[[14.2 cubic meters]] (500 cubic feet)** of space for every worker employed.
+*   To prevent overcrowding, there must be at least **14.2 cubic meters (500 cubic feet)** of space for every worker employed.
 *   Space more than **4.2 meters (14 feet)** above the floor level is *not* taken into account for this calculation.
 
 **7. Lighting (Section 17):**
@@ -100,14 +100,50 @@ The Act prescribes detailed instructions in **Sections 11 to 20** to ensure the 
 ---
 
 ### Clinical Relevance
-*   **Notifiable Diseases:** Under the [[Factories Act]], distinct occupational diseases (like [[Silicosis]], [[Anthracosis]], [[Byssinosis]], [[Asbestosis]], Lead poisoning) are listed in the **Third Schedule**.
+*   **Notifiable Diseases:** Under the Factories Act, distinct occupational diseases (like [[Silicosis]], Anthracosis, Byssinosis, [[Asbestosis]], Lead poisoning) are listed in the **Third Schedule**.
 *   It is mandatory for the factory medical officer or any practitioner to notify these diseases to the Chief Inspector of Factories.
 *   **Pre-placement & Periodic Examination:** The Act mandates fitness certification for young persons (adolescents 15-18 years) by a **Certifying Surgeon**.
 
 > [!warning] Diagram Alert
 > Flowchart showing the hierarchy of controls in a factory setting: Elimination -> Substitution -> Engineering Controls -> Administrative Controls -> PPE
 
----
 
 ---
-**Previous:** [[What are the eligibility criteria for enrolment in ESI scheme Write in brief the benefits available]]  **Next:** [[Many cases of silicosis were reported from a Pottery and Ceramic industry. As an Industry Health Off]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

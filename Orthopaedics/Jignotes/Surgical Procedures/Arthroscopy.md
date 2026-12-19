@@ -1,17 +1,16 @@
 ---
 status: pending
-tags: [Arthroscopy, Minimally_Invasive_Surgery, Meniscectomy, ACL_Reconstruction, Joint_Lavage, Orthopedic_Surgery, Diagnostic_Imaging]
+tags: []
 subject: Orthopaedics
 topic: Surgical Procedures
 up: 225
 ---
 
-# [[Surgical Procedures]] > Arthroscopy
 
 # Arthroscopy (Diagnostic and Therapeutic)
 
 ### Definition and Overview
-[[Arthroscopy]] is a minimally invasive surgical procedure, often referred to as **"keyhole surgery"**. It involves the use of a specialized instrument called an **arthroscope** (a rigid telescope with fibreoptic illumination) to visualize the interior of a joint.
+Arthroscopy is a minimally invasive surgical procedure, often referred to as **"keyhole surgery"**. It involves the use of a specialized instrument called an **arthroscope** (a rigid telescope with fibreoptic illumination) to visualize the interior of a joint.
 *   It allows for both **diagnostic** assessment and **therapeutic** surgical interventions through small incisions.
 *   It transforms the joint from a "closed box" mystery into a clearly visualized structure.
 
@@ -49,7 +48,7 @@ The basic setup requires specific "hardware" to function effectively:
 Instruments are introduced through small skin incisions called portals.
 *   **Viewing Portal:** Usually **Anterolateral** (for the knee).
 *   **Instrumentation Portal:** Usually **Anteromedial**.
-*   **[[Triangulation]]:** This is the fundamental skill of arthroscopy. It involves bringing the tip of the working instrument into the field of view of the arthroscope so they meet at the target pathology.
+*   **Triangulation:** This is the fundamental skill of arthroscopy. It involves bringing the tip of the working instrument into the field of view of the arthroscope so they meet at the target pathology.
 
 > [!warning] Diagram Alert
 > Cross-section of a knee joint showing the triangulation technique where the arthroscope and the instrument enter from different angles to meet at the meniscus
@@ -59,19 +58,19 @@ Arthroscopy is used for various joints including the **Knee** (most common), **S
 
 #### 1. Diagnostic Indications
 *   **Unexplained Symptoms:** Joint pain, swelling, or locking that persists despite conservative management.
-*   **Equivocal Imaging:** When [[MRI]] is inconclusive or to confirm specific lesions (e.g., extent of chondral damage).
-*   **[[Synovial Biopsy]]:** To diagnose inflammatory or infective conditions.
+*   **Equivocal Imaging:** When [[Magnetic Resonance Imaging#Magnetic Resonance Imaging|Magnetic Resonance Imaging]] is inconclusive or to confirm specific lesions (e.g., extent of chondral damage).
+*   **Synovial Biopsy:** To diagnose inflammatory or infective conditions.
 *   **Dynamic Assessment:** Evaluating joint tracking (e.g., patellar tracking) or stability under movement, which static MRI cannot do.
 
 #### 2. Therapeutic Indications (Surgical)
 | Structure | Procedures |
 | :--- | :--- |
-| **[[Meniscus]]** | • Partial or complete [[Meniscectomy]]<br>• Meniscal Repair (Meniscorrhaphy) |
-| **[[Ligaments]]** | • Reconstruction (e.g., [[Anterior Cruciate Ligament]] reconstruction)<br>• Repair or Reinforcement |
-| **[[Synovium]]** | • Synovectomy (e.g., in [[Rheumatoid Arthritis]])<br>• Excision of pathological plicae |
-| **[[Articular Cartilage]]** | • Chondroplasty/Shaving<br>• Microfracturing<br>• Mosaicplasty |
+| **Meniscus** | • Partial or complete Meniscectomy<br>• Meniscal Repair (Meniscorrhaphy) |
+| **Ligaments** | • Reconstruction (e.g., Anterior Cruciate Ligament reconstruction)<br>• Repair or Reinforcement |
+| **Synovium** | • Synovectomy (e.g., in [[Orthopaedics/Jignotes/Joint Disorders/Rheumatoid Arthritis]])<br>• Excision of pathological plicae |
+| **Articular Cartilage** | • Chondroplasty/Shaving<br>• Microfracturing<br>• Mosaicplasty |
 | **Loose Bodies** | • Removal of loose bodies (chondral or osteochondral) |
-| **Joint Capsule** | • Release of contractures (Arthrolysis)<br>• Capsular repair/stabilization (e.g., [[Bankart Repair]] for shoulder) |
+| **Joint Capsule** | • Release of contractures (Arthrolysis)<br>• Capsular repair/stabilization (e.g., Bankart Repair for shoulder) |
 | **Infection** | • Lavage and drainage of [[Septic Arthritis]] |
 
 ### Advantages of Arthroscopy
@@ -89,13 +88,50 @@ Arthroscopy is used for various joints including the **Knee** (most common), **S
 ### Complications
 Although rare, complications can occur:
 1.  **Infection:** Septic arthritis (rare due to continuous irrigation).
-2.  **[[Hemarthrosis]]:** Bleeding into the joint post-operatively.
+2.  **Hemarthrosis:** Bleeding into the joint post-operatively.
 3.  **Neurovascular Injury:** Damage to nerves or vessels during portal creation.
 4.  **Instrument Breakage:** Tips of small instruments may break inside the joint.
 5.  **[[Compartment Syndrome]]:** Fluid extravasation into surrounding soft tissues during prolonged procedures.
 
 ---
-**Clinical Implication:** In [[Tibial Plateau Fractures]], arthroscopy can aid in assessing the reduction of the articular surface and treating associated meniscal or ligamentous injuries, though care must be taken regarding fluid extravasation.
+**Clinical Implication:** In Tibial Plateau Fractures, arthroscopy can aid in assessing the reduction of the articular surface and treating associated meniscal or ligamentous injuries, though care must be taken regarding fluid extravasation.
 
 ---
-**Previous:** [[PET Scan]]  **Next:** [[Arthroplasty (Total Hip Replacement - THR)]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

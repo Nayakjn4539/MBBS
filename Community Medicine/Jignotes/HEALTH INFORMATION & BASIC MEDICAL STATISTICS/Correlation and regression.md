@@ -1,12 +1,12 @@
 ---
 status: pending
-tags: [Correlation, Regression, Biostatistics, Scatter_Diagram, Pearson_Coefficient, Regression_Equation, Health_Statistics]
+tags: []
 subject: Community Medicine
 topic: HEALTH INFORMATION & BASIC MEDICAL STATISTICS
 up: 391
 ---
 
-# [[HEALTH INFORMATION & BASIC MEDICAL STATISTICS]] > Correlation and regression
+# Correlation and regression
 
 ### **Correlation**
 
@@ -16,7 +16,7 @@ Correlation denotes the relationship or association between two **quantitative**
 *   It does **not** necessarily prove causation (e.g., height and weight are correlated, but height doesn't *cause* weight).
 
 **Visualization**
-The relationship is best depicted visually using a [[Scatter Diagram]] (Dot diagram).
+The relationship is best depicted visually using a [[Presentation of Data|Scatter Diagram]] (Dot diagram).
 *   **X-axis:** Independent variable (e.g., Height).
 *   **Y-axis:** Dependent variable (e.g., Weight).
 *   > [!warning] Diagram Alert
@@ -37,7 +37,7 @@ The extent or degree of relationship is measured by the **Correlation Coefficien
 | **–1 < r < 0** | **Moderate Negative** | One increases, other decreases (e.g., Age and Vital Capacity in elderly). |
 
 **Types of Correlation Coefficients**
-1.  **Pearson’s Correlation Coefficient (r):** Used for **ungrouped series** where variables follow a [[Normal Distribution]].
+1.  **Pearson’s Correlation Coefficient (r):** Used for **ungrouped series** where variables follow a [[Presentation of Data\|Normal Distribution]].
 2.  **Spearman’s Rank Correlation Coefficient (rho/ρ):** Used for **grouped series** or when variables are **not** normally distributed (non-parametric).
 
 **Coefficient of Determination ($r^2$)**
@@ -62,7 +62,7 @@ The relationship is expressed as a straight-line equation (Simple Linear Regress
 *   **Y:** Dependent variable (the outcome we want to predict).
 *   **X:** Independent variable (the predictor).
 *   **a:** Constant (Interception point on Y-axis).
-*   **b:** [[Regression Coefficient]] (Slope of the line).
+*   **b:** [[Correlation and regression|Regression Coefficient]] (Slope of the line).
 
 **Regression Coefficient (b)**
 *   It measures the change in the dependent variable ($Y$) for **one unit change** in the independent variable ($X$).
@@ -110,4 +110,41 @@ Used to measure the variability or scatter of the observed values around the reg
 4.  **Prediction:** Calculating the risk of cardiovascular events ($Y$) based on multiple risk factors like age, cholesterol, and BP ($X_1, X_2, X_3$) using **Multiple Logistic Regression**.
 
 ---
-**Previous:** [[Describe the steps of chi square test with example]]  **Next:** [[Define census]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

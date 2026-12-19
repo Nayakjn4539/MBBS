@@ -1,12 +1,12 @@
 ---
 status: pending
-tags: [natural_history_of_disease, levels_of_prevention, pulmonary_tuberculosis, epidemiological_triad, NTEP, DOTS, BCG, health_promotion, CBNAAT, rehabilitation]
+tags: []
 subject: Community Medicine
 topic: CONCEPT OF HEALTH & DISEASES
 up: 7
 ---
 
-# [[CONCEPT OF HEALTH & DISEASES]] > Describe the natural history of disease, briefly discuss the different levels of prevention and modes of intervention as applied to Pulmonary Tuberculosis.
+# Describe the natural history of disease, briefly discuss the different levels of prevention and modes of intervention as applied to Pulmonary Tuberculosis.
 
 ### **Natural History of Disease**
 
@@ -50,17 +50,17 @@ Prevention is defined in terms of four levels, corresponding to the natural hist
 **Goal:** Action taken *prior* to the onset of disease to remove the possibility that the disease will ever occur. It signifies intervention in the **Pre-pathogenesis phase**.
 **Modes of Intervention:**
 
-**A. [[Health Promotion]]**
+**A. [[Levels of Prevention|Health Promotion]]**
 *   **Health Education:** Educating the community about the mode of spread (droplet infection), cough etiquette, and the danger of spitting indiscriminately.
-*   **Environmental Modifications:** Improving ventilation in housing and industries to dilute the concentration of [[Droplet Nuclei]]. Use of UV lights in high-risk settings (hospitals).
+*   **Environmental Modifications:** Improving ventilation in housing and industries to dilute the concentration of Droplet Nuclei. Use of UV lights in high-risk settings (hospitals).
 *   **Nutritional Interventions:** Improving the nutritional status of the population to enhance host resistance (Cell-mediated immunity) against [[Mycobacterium tuberculosis]].
 *   **Lifestyle Changes:** Avoidance of overcrowding and smoking.
 
-**B. [[Specific Protection]]**
+**B. Specific Protection**
 *   **Immunization:** Administration of [[BCG Vaccine]] (Bacille Calmette-Guerin).
     *   *Clinical Relevance:* BCG provides partial protection (0–80%). Its main role is protecting young children against severe forms of TB like Tubercular Meningitis and Miliary TB.
 *   **Chemoprophylaxis:**
-    *   **Isoniazid Preventive Therapy (IPT):** Giving Isoniazid (INH) to high-risk groups like children <6 years who are contacts of smear-positive cases, and [[PLHIV]] (People Living with HIV) to prevent latent infection from becoming active disease.
+    *   **Isoniazid Preventive Therapy (IPT):** Giving Isoniazid (INH) to high-risk groups like children <6 years who are contacts of smear-positive cases, and [[HIV  AIDS|PLHIV]] (People Living with HIV) to prevent latent infection from becoming active disease.
 *   **Infection Control:** Use of N95 masks by healthcare workers and surgical masks by patients.
 
 #### **III. Secondary Prevention**
@@ -70,13 +70,13 @@ Prevention is defined in terms of four levels, corresponding to the natural hist
 **A. Early Diagnosis**
 *   **Sputum Microscopy:** Sputum smear examination (ZN Staining or Fluorescence Microscopy) is the primary tool for case finding.
     *   *Mnemonic for Diagnosis:* **C-S-C** (Clinical suspicion $\rightarrow$ **S**putum $\rightarrow$ **C**onfirmation).
-*   **Molecular Tests:** Use of [[CBNAAT]] (Cartridge Based Nucleic Acid Amplification Test) or Truenat for rapid diagnosis and detection of Rifampicin resistance.
+*   **Molecular Tests:** Use of [[National Tuberculosis Elimination Program|CBNAAT]] (Cartridge Based Nucleic Acid Amplification Test) or Truenat for rapid diagnosis and detection of Rifampicin resistance.
 *   **Chest X-ray:** Screening tool for pulmonary shadows.
 *   **Active Case Finding (ACF):** Actively searching for cases in vulnerable groups (tribal areas, slums) rather than waiting for patients to come to the clinic.
 
 **B. Treatment**
 *   **Chemotherapy:** Administration of Anti-tubercular drugs (ATT).
-*   **Strategy:** [[DOTS]] (Directly Observed Treatment, Short-course) under the [[NTEP]] (National Tuberculosis Elimination Programme).
+*   **Strategy:** [[DOTS]] (Directly Observed Treatment, Short-course) under the NTEP (National Tuberculosis Elimination Programme).
     *   *Clinical Relevance:* Treatment renders the patient non-infectious rapidly (breaking the chain of transmission).
     *   *Drug Regimen:* Use of **H-R-Z-E** (Isoniazid, Rifampicin, Pyrazinamide, Ethambutol).
 
@@ -86,7 +86,7 @@ Prevention is defined in terms of four levels, corresponding to the natural hist
 
 **A. Disability Limitation**
 *   **Management of Complications:** Treating massive hemoptysis, spontaneous pneumothorax, or respiratory failure.
-*   **MDR-TB Management:** Proper management of [[Multidrug-Resistant TB]] to prevent chronic lung damage and death.
+*   **MDR-TB Management:** Proper management of Multidrug-Resistant TB to prevent chronic lung damage and death.
 
 **B. Rehabilitation**
 *   **Medical Rehabilitation:** Surgical intervention for destroyed lungs (lobectomy/pneumonectomy) or reconstructive surgery.
@@ -101,13 +101,49 @@ Prevention is defined in terms of four levels, corresponding to the natural hist
 | :--- | :--- | :--- | :--- |
 | **Primordial** | Underlying Conditions | Mass/Individual Education | Socio-economic upliftment, housing improvement. |
 | **Primary** | Pre-pathogenesis | Health Promotion | Nutrition, Ventilation, Cough Etiquette. |
-| | | Specific Protection | [[BCG Vaccine]], Isoniazid Prophylaxis. |
-| **Secondary** | Early Pathogenesis | Early Diagnosis | Sputum Smear, [[CBNAAT]], Chest X-ray. |
-| | | Treatment | [[DOTS]] Chemotherapy (ATT). |
+| | | Specific Protection | BCG Vaccine, Isoniazid Prophylaxis. |
+| **Secondary** | Early Pathogenesis | Early Diagnosis | Sputum Smear, CBNAAT, Chest X-ray. |
+| | | Treatment | DOTS Chemotherapy (ATT). |
 | **Tertiary** | Late Pathogenesis | Disability Limitation | Treating complications, Managing MDR-TB. |
 | | | Rehabilitation | Vocational training, Nikshay Poshan Yojana. |
 
----
 
 ---
-**Previous:** [[What do you mean by indicators of health Write down the different disability rates with example. Wha]]  **Next:** [[What do you mean by multifactorial causation of disease Describe with suitable examples]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

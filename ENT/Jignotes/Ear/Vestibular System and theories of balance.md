@@ -1,20 +1,18 @@
 ---
 status: pending
-tags: [VestibularSystem, InnerEar, Equilibrium, Nystagmus, CaloricTest, BPPV, SemicircularCanals, Otoliths, ENT]
+tags: []
 subject: ENT
 topic: Ear
 up: 8
 ---
 
-# [[Ear]] > Vestibular System and theories of balance
-
 # Vestibular System and Theories of Balance
 
-The [[Vestibular System]] is a complex sensory system responsible for maintaining equilibrium, coordinating head and eye movements, and providing a sense of spatial orientation. It consists of a peripheral apparatus located in the inner ear and central connections in the brainstem and cerebellum.
+The Vestibular System is a complex sensory system responsible for maintaining equilibrium, coordinating head and eye movements, and providing a sense of spatial orientation. It consists of a peripheral apparatus located in the inner ear and central connections in the brainstem and cerebellum.
 
 ## 1. Anatomy of the Peripheral Vestibular System
 
-The peripheral system is housed within the [[Petrous Temporal Bone]]. It consists of the **Bony Labyrinth** (filled with [[Perilymph]]) and the **Membranous Labyrinth** (filled with [[Endolymph]]).
+The peripheral system is housed within the Petrous Temporal Bone. It consists of the **Bony Labyrinth** (filled with Perilymph) and the **Membranous Labyrinth** (filled with Endolymph).
 
 ### A. The Labyrinthine Components
 
@@ -42,10 +40,10 @@ There are three canals oriented at right angles (orthogonal) to each other:
 *   **Striola:** A central curved line dividing the macula. Hair cell orientation reverses across this line.
 
 ### D. Innervation
-The [[Vestibular Nerve]] (CN VIII) branches into:
-*   **Superior Vestibular Nerve:** Supplies the [[Utricle]], [[Superior Semicircular Canal]], and [[Lateral Semicircular Canal]].
-*   **Inferior Vestibular Nerve:** Supplies the [[Saccule]] and [[Posterior Semicircular Canal]] (via the Singular Nerve).
-*   **Ganglion:** [[Scarpa's Ganglion]] located in the lateral part of the [[Internal Acoustic Meatus]].
+The Vestibular Nerve (CN VIII) branches into:
+*   **Superior Vestibular Nerve:** Supplies the Utricle, Superior Semicircular Canal, and Lateral Semicircular Canal.
+*   **Inferior Vestibular Nerve:** Supplies the Saccule and Posterior Semicircular Canal (via the Singular Nerve).
+*   **Ganglion:** Scarpa's Ganglion located in the lateral part of the Internal Acoustic Meatus.
 
 ***
 
@@ -86,13 +84,13 @@ The vestibular system works in pairs.
 1.  **Vestibulo-Ocular Reflex (VOR):**
     *   **Purpose:** Stabilizes gaze during head movement (keeps image on the fovea).
     *   **Mechanism:** Head rotation to the *left* causes eyes to move to the *right* with equal velocity.
-    *   **Pathology:** Loss of VOR leads to [[Oscillopsia]] (bouncing vision).
+    *   **Pathology:** Loss of VOR leads to Oscillopsia (bouncing vision).
 2.  **Vestibulospinal Reflex (VSR):**
     *   **Purpose:** Maintains posture and center of gravity against gravity.
     *   **Mechanism:** Input from otoliths/canals travels via vestibulospinal tracts to skeletal muscles (extensors) to prevent falling.
 3.  **Vestibulocollic Reflex (VCR):**
     *   **Purpose:** Stabilizes the head in space.
-    *   **Mechanism:** Acts on neck muscles (tested clinically via [[VEMP]]).
+    *   **Mechanism:** Acts on neck muscles (tested clinically via VEMP).
 
 ***
 
@@ -119,8 +117,8 @@ Involuntary rhythmic oscillation of the eyes.
 *   **Method:** Intermittent pressure applied to tragus or via Siegel’s speculum.
 *   **Positive:** Induces vertigo and nystagmus.
 *   **Indication:** Labyrinthine fistula (e.g., Cholesteatoma erosion of Lateral SCC).
-*   **Hennebert’s Sign:** False positive fistula test (no fistula present). Seen in [[Congenital Syphilis]] or [[Ménière's Disease]] (fibrous bands between stapes and utricle).
-*   **Tullio Phenomenon:** Vertigo/Nystagmus induced by loud sound (seen in [[Superior Canal Dehiscence]]).
+*   **Hennebert’s Sign:** False positive fistula test (no fistula present). Seen in [[Congenital Syphilis]] or Ménière's Disease (fibrous bands between stapes and utricle).
+*   **Tullio Phenomenon:** Vertigo/Nystagmus induced by loud sound (seen in Superior Canal Dehiscence).
 
 **2. Romberg Test**
 *   **Method:** Standing feet together, eyes closed.
@@ -132,7 +130,7 @@ Involuntary rhythmic oscillation of the eyes.
 *   Rotation >45° towards the side of the lesion indicates peripheral vestibular dysfunction.
 
 **4. Dix-Hallpike Maneuver**
-*   **Gold Standard** for diagnosing [[Benign Paroxysmal Positional Vertigo]] (BPPV).
+*   **Gold Standard** for diagnosing [[Vertigo|Benign Paroxysmal Positional Vertigo]] (BPPV).
 *   **Method:** Patient from sitting to supine with head hanging 30° and turned 45°.
 *   **Positive:** Latency (2-20s), Rotatory geotropic nystagmus, fatiguable. Diagnostic of **Posterior Canal BPPV**.
 
@@ -166,4 +164,41 @@ Involuntary rhythmic oscillation of the eyes.
 *   Computerized Dynamic Posturography (CDP) assesses the contribution of Vision, Proprioception, and Vestibular inputs to balance.
 
 ---
-**Previous:** [[Hearing and Theories of hearing]]  **Next:** [[History Taking and Clinical Examination of the ear]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

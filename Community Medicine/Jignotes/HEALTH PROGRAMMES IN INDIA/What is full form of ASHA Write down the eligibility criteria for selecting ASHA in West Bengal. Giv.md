@@ -1,15 +1,15 @@
 ---
 status: pending
-tags: [ASHA, MaternalHealth, NewbornCare, HBNC, NationalHealthMission, JSY]
+tags: []
 subject: Community Medicine
 topic: HEALTH PROGRAMMES IN INDIA
 up: 213
 ---
 
-# [[HEALTH PROGRAMMES IN INDIA]] > What is full form of ASHA? Write down the eligibility criteria for selecting ASHA in West Bengal. Give a brief outline of role of ASHA in maternal and new-born care.
+# What is full form of ASHA? Write down the eligibility criteria for selecting ASHA in West Bengal. Give a brief outline of role of ASHA in maternal and new-born care.
 
 ### Full Form
-**ASHA**: [[Accredited Social Health Activist]]
+**ASHA**: Accredited Social Health Activist
 
 ### Eligibility Criteria for Selection (West Bengal/National Norms)
 The ASHA must be a resident of the village she serves. The general selection norms (applicable to West Bengal under the [[National Health Mission]]) are:
@@ -41,11 +41,11 @@ The ASHA acts as a bridge between the community and the health system. Her roles
     *   Counsel on nutrition, hygiene, and contraception.
     *   Identify danger signs during pregnancy and labor.
 *   **Facilitation of Services:**
-    *   Mobilize pregnant women for [[Antenatal Care (ANC)]] check-ups (minimum 4 visits).
-    *   Ensure Tetanus Toxoid (TT) immunization and Iron Folic Acid ([[IFA]]) supplementation.
+    *   Mobilize pregnant women for Antenatal Care (ANC) check-ups (minimum 4 visits).
+    *   Ensure Tetanus Toxoid (TT) immunization and Iron Folic Acid (IFA) supplementation.
 *   **Institutional Delivery:**
-    *   Motivate and escort pregnant women to the health facility for safe delivery under [[Janani Suraksha Yojana (JSY)]].
-    *   Arrange transport for the mother to the [[First Referral Unit (FRU)]] in case of complications.
+    *   Motivate and escort pregnant women to the health facility for safe delivery under [[National Family Welfare Program|Janani Suraksha Yojana (JSY)]].
+    *   Arrange transport for the mother to the [[Levels of Health Care\|First Referral Unit (FRU)]] in case of complications.
 
 #### 2. Newborn Care (Home-Based Newborn Care - HBNC)
 ASHA provides essential newborn care through a series of home visits.
@@ -58,12 +58,48 @@ ASHA provides essential newborn care through a series of home visits.
     *   **Thermal Care:** Preventing [[hypothermia]] by ensuring warmth (Kangaroo Mother Care).
     *   **Breastfeeding:** Supporting early initiation (within 1 hour) and **exclusive breastfeeding** for 6 months.
     *   **Infection Control:** Care of the cord (keeping it dry/clean), eyes, and skin.
-    *   **Detection & Referral:** Identifying "at-risk" infants (Preterm/[[Low Birth Weight]]) and detecting signs of sepsis/pneumonia for prompt referral to the ANM or PHC.
+    *   **Detection & Referral:** Identifying "at-risk" infants (Preterm/[[Perinatal Mortality Rate and Causes\|Low Birth Weight]]) and detecting signs of sepsis/pneumonia for prompt referral to the ANM or PHC.
 
 > **Mnemonic for HBNC Visits: 3-7-14-21-28-42**
 > *(Add Day 1 for Home Deliveries)*
 
----
 
 ---
-**Previous:** [[A 2-year-old male child presented at the immunisation clinic with weight between 2SD and -3SD for hi]]  **Next:** [[What do you mean Essential Obstetric Care What are the services delivered under Essential Obstetric]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

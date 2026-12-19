@@ -1,16 +1,14 @@
 ---
 status: pending
-tags: [HerpesZosterOticus, RamsayHuntSyndrome, BullousMyringitis, ViralOtitis, FacialNervePalsy, GeniculateGanglion, Otorhinolaryngology]
+tags: []
 subject: ENT
 topic: Ear
 up: 20
 ---
 
-# [[Ear]] > Viral Infections of external ear
-
 ### Viral Infections of the External Ear
 
-Viral infections of the external ear can manifest as distinct clinical entities affecting the [[pinna]], [[external auditory canal]] (EAC), and the [[tympanic membrane]].
+Viral infections of the external ear can manifest as distinct clinical entities affecting the pinna, external auditory canal (EAC), and the [[tympanic membrane]].
 
 ---
 
@@ -19,16 +17,16 @@ Viral infections of the external ear can manifest as distinct clinical entities 
 This is a specific viral infection caused by the reactivation of the **Varicella-Zoster Virus (VZV)**. It is the most significant viral condition affecting the ear due to its neurological complications.
 
 #### Etiopathogenesis
-*   **Cause:** Reactivation of the latent [[Varicella Zoster Virus]] residing in the [[geniculate ganglion]] of the [[facial nerve]].
+*   **Cause:** Reactivation of the latent Varicella Zoster Virus residing in the geniculate ganglion of the [[facial nerve]].
 *   **Triggers:** Immunosuppression, physical/psychological stress, aging.
-*   **Pathology:** The virus replicates in the ganglion and travels down the nerve fibers to affect the skin of the concha, EAC, and soft palate. It may also spread to the [[vestibulocochlear nerve]] (CN VIII).
+*   **Pathology:** The virus replicates in the ganglion and travels down the nerve fibers to affect the skin of the concha, EAC, and soft palate. It may also spread to the vestibulocochlear nerve (CN VIII).
 
 #### Clinical Features
 *   **Prodrome:** Severe, deep-seated **otalgia** (ear pain) usually precedes the rash by 1–2 days.
 *   **Cutaneous Signs:** Vesicular eruption (herpetic vesicles) on an erythematous base.
-    *   **Sites:** [[Concha]], [[external auditory canal]], posteromedial surface of the [[pinna]], and sometimes the soft palate.
+    *   **Sites:** Concha, external auditory canal, posteromedial surface of the pinna, and sometimes the soft palate.
 *   **Neurological Signs:**
-    *   **Facial Palsy:** Lower motor neuron (LMN) type facial paralysis. It is often more severe than [[Bell's palsy]].
+    *   **Facial Palsy:** Lower motor neuron (LMN) type facial paralysis. It is often more severe than Bell's palsy.
     *   **Vestibulocochlear symptoms:** [[Sensorineural hearing loss]] (SNHL), tinnitus, and vertigo occur in approx. 25% of patients.
     *   **Other Nerves:** May involve Cranial Nerves V, IX, and X.
 
@@ -37,7 +35,7 @@ This is a specific viral infection caused by the reactivation of the **Varicella
 
 #### Diagnosis
 *   **Clinical:** Based on the triad of otalgia, vesicles, and facial palsy.
-*   **Imaging:** **Gadolinium-enhanced MRI** of the temporal bone shows enhancement of the [[geniculate ganglion]].
+*   **Imaging:** **Gadolinium-enhanced MRI** of the temporal bone shows enhancement of the geniculate ganglion.
 *   **Labs:** Tzanck smear showing multinucleated giant cells; VZV DNA detection by PCR.
 
 #### Treatment
@@ -66,7 +64,7 @@ An inflammatory condition primarily involving the tympanic membrane and deep mea
 *   **Hearing:** Mild conductive hearing loss or mixed loss (if SNHL element is present).
 
 #### Otoscopic Findings
-*   **Hemorrhagic Bullae:** Purple or red fluid-filled blebs seen on the [[tympanic membrane]] and the deep bony canal skin.
+*   **Hemorrhagic Bullae:** Purple or red fluid-filled blebs seen on the tympanic membrane and the deep bony canal skin.
 *   Bullae may be multiple.
 
 > [!warning] Diagram Alert
@@ -84,7 +82,7 @@ An inflammatory condition primarily involving the tympanic membrane and deep mea
 Infection caused by [[Herpes Simplex Virus]] (HSV).
 
 #### Clinical Features
-*   **Primary Infection:** Can present with vesicles in the [[external auditory canal]] and pinna.
+*   **Primary Infection:** Can present with vesicles in the external auditory canal and pinna.
 *   **Recurrence:** Reactivation can occur, though less common in the ear compared to the lips (herpes labialis).
 *   **Symptoms:** Pain, burning sensation, and vesicles that may rupture to form crusts.
 *   **Association:** HSV reactivation is implicated in the etiology of Bell's Palsy (without the vesicles seen in Ramsay Hunt).
@@ -106,7 +104,7 @@ Infection caused by [[Herpes Simplex Virus]] (HSV).
 
 ### Other Viral Manifestations
 
-*   **Verruca Vulgaris (Warts):** Viral papillomas caused by [[Human Papillomavirus]] (HPV) appearing as tufted growths on the pinna.
+*   **Verruca Vulgaris (Warts):** Viral papillomas caused by [[Human Papilloma Virus|Human Papillomavirus]] (HPV) appearing as tufted growths on the pinna.
 *   **Molluscum Contagiosum:** Poxvirus infection causing umbilicated nodules on the auricular skin.
 
 ---
@@ -125,4 +123,41 @@ Infection caused by [[Herpes Simplex Virus]] (HSV).
 *   **H** - Hunt (Ramsay Hunt) / Herpes Zoster
 
 ---
-**Previous:** [[Otomycosis]]  **Next:** [[Trauma to external ear]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

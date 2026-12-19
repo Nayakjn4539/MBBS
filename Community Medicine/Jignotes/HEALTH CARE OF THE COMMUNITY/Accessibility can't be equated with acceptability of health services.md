@@ -1,14 +1,14 @@
 ---
 status: pending
-tags: [Primary_Health_Care, Health_Care_Delivery, Evaluation_of_Health_Services, Community_Medicine, Health_Management]
+tags: []
 subject: Community Medicine
 topic: HEALTH CARE OF THE COMMUNITY
 up: 448
 ---
 
-# [[HEALTH CARE OF THE COMMUNITY]] > Accessibility can't be equated with acceptability of health services
+# Accessibility can't be equated with acceptability of health services
 
-**Accessibility** and **Acceptability** are two distinct hallmarks of [[Primary Health Care]] and key parameters for the [[Evaluation of Health Services]]. While often used together, they address fundamentally different barriers to health utilization.
+**Accessibility** and **Acceptability** are two distinct hallmarks of [[Primary Health Care#Primary Health Care|Primary Health Care]] and key parameters for the Evaluation of Health Services. While often used together, they address fundamentally different barriers to health utilization.
 
 ### 1. Conceptual Differences
 
@@ -37,7 +37,7 @@ A health service may be perfectly accessible but completely unacceptable to the 
 
 ### 4. Important Mnemonics
 
-To remember the hallmarks of [[Primary Health Care]]: **The 4 A's**
+To remember the hallmarks of Primary Health Care: **The 4 A's**
 *   **A** - **A**ffordability
 *   **A** - **A**cceptability
 *   **A** - **A**ccessibility
@@ -50,4 +50,41 @@ To remember the hallmarks of [[Primary Health Care]]: **The 4 A's**
 > Venn diagram showing Health Service Utilization as the intersection of Availability, Accessibility, and Acceptability
 
 ---
-**Previous:** [[Community participation is essential for Success of public health programme]]  **Next:** [[Networking with voluntary health agencies plays an important role in health care delivery]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

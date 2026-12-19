@@ -5,8 +5,7 @@ subject: ENT
 topic: Facial Nerve Disorders
 up: 48
 ---
-
-# [[Facial Nerve Disorders]] > Disorders, diagnosis and management of facial nerve disorders
+# Disorders, diagnosis and management of facial nerve disorders
 
 # Facial Nerve Disorders: Anatomy, Diagnosis, and Management
 
@@ -16,7 +15,7 @@ The [[Facial Nerve]] (CN VII) is a mixed nerve containing motor, sensory, and se
 ### Functional Components
 *   **Special Visceral Efferent (Branchial Motor):** Supplies muscles of facial expression derived from the 2nd branchial arch (e.g., stapedius, stylohyoid, posterior belly of digastric).
 *   **General Visceral Efferent (Parasympathetic):** Secretomotor fibers to the lacrimal gland, submandibular, and sublingual salivary glands.
-*   **Special Visceral Afferent:** Taste sensation from the anterior 2/3 of the tongue via the [[Chorda Tympani]].
+*   **Special Visceral Afferent:** Taste sensation from the anterior 2/3 of the tongue via the Chorda Tympani.
 *   **General Somatic Afferent:** Cutaneous sensation from the concha and retroauricular skin.
 
 ### Course of the Facial Nerve
@@ -25,7 +24,7 @@ The nerve course is divided into three parts: Intracranial, Intratemporal, and E
 1.  **Intracranial:** Originates in the pons, hooks around the VI nerve nucleus, and enters the Internal Acoustic Meatus (IAM).
 2.  **Intratemporal (within the Fallopian Canal):**
     *   **Meatal Segment:** Within the IAM.
-    *   **Labyrinthine Segment:** Shortest and narrowest segment; extends to the [[Geniculate Ganglion]] (1st Genu). This site is most prone to compression (e.g., Bell's palsy).
+    *   **Labyrinthine Segment:** Shortest and narrowest segment; extends to the Geniculate Ganglion (1st Genu). This site is most prone to compression (e.g., Bell's palsy).
     *   **Tympanic (Horizontal) Segment:** Runs above the oval window. **Clinical Implication:** This is the most common site for congenital bony dehiscence, making the nerve vulnerable during surgery or infection.
     *   **Mastoid (Vertical) Segment:** Runs from the second genu to the stylomastoid foramen.
 3.  **Extracranial:** Exits via the stylomastoid foramen, enters the parotid gland, and divides into terminal branches (Pes Anserinus): Temporal, Zygomatic, Buccal, Mandibular, and Cervical.
@@ -61,10 +60,10 @@ These tests localize the site of injury within the intratemporal course.
 
 | Test | Mechanism | Interpretation (Site of Lesion) |
 | :--- | :--- | :--- |
-| **Schirmer Test** | Measures lacrimation (filter paper in lower fornix) | Reduced lacrimation indicates a lesion proximal to the [[Geniculate Ganglion]] (origin of Greater Superficial Petrosal Nerve). |
+| **Schirmer Test** | Measures lacrimation (filter paper in lower fornix) | Reduced lacrimation indicates a lesion proximal to the Geniculate Ganglion (origin of Greater Superficial Petrosal Nerve). |
 | **Stapedial Reflex** | Tested via tympanometry | Absence indicates a lesion proximal to the nerve to the stapedius. |
-| **Taste Test (Electrogustometry)** | Taste on anterior 2/3 of tongue | Impaired taste indicates a lesion proximal to the origin of the [[Chorda Tympani]]. |
-| **Submandibular Salivary Flow** | Cannulation of Wharton's duct | Reduced salivation indicates a lesion proximal to the [[Chorda Tympani]]. |
+| **Taste Test (Electrogustometry)** | Taste on anterior 2/3 of tongue | Impaired taste indicates a lesion proximal to the origin of the Chorda Tympani. |
+| **Submandibular Salivary Flow** | Cannulation of Wharton's duct | Reduced salivation indicates a lesion proximal to the Chorda Tympani. |
 
 ### 3. Grading of Paralysis
 The **House-Brackmann Grading System** is the standard for reporting severity.
@@ -106,7 +105,7 @@ This is the most common cause of peripheral facial paralysis.
 *   **Prognosis:** 85-90% recover completely.
 
 ### B. Ramsay Hunt Syndrome (Herpes Zoster Oticus)
-Caused by reactivation of Varicella Zoster Virus in the [[Geniculate Ganglion]].
+Caused by reactivation of Varicella Zoster Virus in the Geniculate Ganglion.
 *   **Triad:** Facial paralysis + Vesicular rash (concha/EAC/palate) + Vestibulocochlear dysfunction (hearing loss/vertigo).
 *   **Prognosis:** Worse than Bell's palsy. Fewer than 50% achieve complete recovery.
 *   **Treatment:** Steroids + Antivirals.
@@ -144,9 +143,43 @@ Following nerve injury (3rd degree or higher), regenerating fibers may reach the
 2.  **Crocodile Tears (Gustatory Lacrimation):** Salivary fibers (parasympathetic) aberrantly reinnervate the lacrimal gland. Tearing occurs during eating. **Treatment:** Botulinum toxin injection into the lacrimal gland.
 3.  **Frey’s Syndrome (Gustatory Sweating):** Following parotid surgery, parasympathetic fibers of the auriculotemporal nerve aberrantly reinnervate sweat glands of the skin. Sweating/flushing occurs over the parotid area while eating. **Diagnosis:** Minor's Starch Iodine Test. **Treatment:** Topical antiperspirants, Botulinum toxin, or Tympanic neurectomy.
 
----
-
-tags: #FacialNerve #BellsPalsy #RamsayHuntSyndrome #TemporalBoneFracture #ENT #Neurology #ParotidSurgery
 
 ---
-**Previous:** [[Topodiagnostic tests of Facial Nerve]]  **Next:** [[External Nose]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

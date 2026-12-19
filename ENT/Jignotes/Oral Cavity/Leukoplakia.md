@@ -5,12 +5,9 @@ subject: ENT
 topic: Oral Cavity
 up: 87
 ---
+# Leukoplakia
 
-# [[Oral Cavity]] > Leukoplakia
-
-### **Leukoplakia**
-
-**Leukoplakia** is the most common premalignant lesion of the [[oral cavity]]. It is a clinical term, not a histological diagnosis, and remains a diagnosis of exclusion.
+**Leukoplakia** is the most common premalignant lesion of the oral cavity. It is a clinical term, not a histological diagnosis, and remains a diagnosis of exclusion.
 
 **Definition (WHO)**
 It is defined as a clinical white patch or plaque that cannot be rubbed off and cannot be characterized clinically or pathologically as any other disease.
@@ -29,17 +26,17 @@ The exact etiology is unknown, but several factors are implicated:
 
 1.  **Tobacco:**
     *   **Smoking:** Incidence is 6 times higher in smokers. Pipe smoking is associated with lip leukoplakia.
-    *   **Smokeless Tobacco:** Chewing tobacco, [[betel nut]] (paan), and snuff are major risk factors.
+    *   **Smokeless Tobacco:** Chewing tobacco, betel nut (paan), and snuff are major risk factors.
     *   **Reverse Smoking:** Common in certain parts of India (e.g., Andhra Pradesh), associated with palatal changes.
 2.  **Alcohol:** especially harmful when combined with smoking (synergistic effect).
 3.  **Chronic Irritation (Frictional Keratosis):**
     *   Caused by sharp jagged teeth, ill-fitting dentures, or cheek biting.
     *   *Note:* Purely friction-induced hyperkeratosis is not true leukoplakia and reverses upon removal of the cause.
 4.  **Candidiasis:** Chronic hyperplastic candidiasis (Candidal Leukoplakia).
-5.  **Nutritional Deficiency:** Vitamin A, B12, Iron ([[Plummer-Vinson syndrome]]).
-6.  **Viral:** [[Human Papillomavirus]] (HPV) subtypes 16 and 18.
+5.  **Nutritional Deficiency:** Vitamin A, B12, Iron (Plummer-Vinson syndrome).
+6.  **Viral:** [[Human Papilloma Virus|Human Papillomavirus]] (HPV) subtypes 16 and 18.
 7.  **Sanguinaria:** Herbal extract in some toothpastes/mouthwashes can cause "sanguinaria-associated keratosis" on the maxillary vestibule.
-8.  **Ultraviolet Radiation:** Risk factor for leukoplakia of the lower lip ([[Actinic Cheilitis]]).
+8.  **Ultraviolet Radiation:** Risk factor for leukoplakia of the lower lip (Actinic Cheilitis).
 
 ---
 
@@ -101,7 +98,7 @@ Induration (hardness) on palpation is a ominous sign suggesting malignant infilt
 
 ### **Malignant Transformation**
 
-The potential for leukoplakia to transform into [[Oral Cancer]] ranges from **1% to 17.5%** (average ~5%).
+The potential for leukoplakia to transform into Oral Cancer ranges from **1% to 17.5%** (average ~5%).
 
 **High-Risk Factors for Malignancy:**
 *   **Type:** Erythroleukoplakia (speckled) and Proliferative Verrucous Leukoplakia (PVL).
@@ -119,12 +116,12 @@ Many white lesions mimic leukoplakia. These must be ruled out before making a di
 
 | Condition | Distinguishing Feature |
 | :--- | :--- |
-| **[[Oral Lichen Planus]]** | Bilateral, reticular (Wickham's striae), lace-like pattern. |
+| **Oral Lichen Planus** | Bilateral, reticular (Wickham's striae), lace-like pattern. |
 | **[[Candidiasis]]** (Thrush) | Curdy white patch that **can be wiped off**, leaving a red bleeding surface. |
-| **[[Chemical Burn]]** | History of aspirin or caustic agent placement; painful. |
+| **Chemical Burn** | History of aspirin or caustic agent placement; painful. |
 | **Leukoedema** | Diffuse milky opacification; disappears on stretching the mucosa. |
-| **[[Oral Hairy Leukoplakia]]** | Vertical corrugations on lateral border of tongue; associated with **[[HIV]]** and **[[Epstein-Barr Virus]]**. |
-| **[[Cheek Bite]] (Morsicatio)** | Shaggy, rough surface along the occlusal line; history of habit. |
+| **[[Oral Hairy Leukoplakia]]** | Vertical corrugations on lateral border of tongue; associated with **[[HIV  AIDS\|HIV]]** and **[[Epstein-Barr Virus]]**. |
+| **Cheek Bite (Morsicatio)** | Shaggy, rough surface along the occlusal line; history of habit. |
 | **White Sponge Nevus** | Congenital, bilateral, thick spongy folds; family history. |
 
 [Source: 157, 489, 510, 860, 930]
@@ -160,13 +157,47 @@ Many white lesions mimic leukoplakia. These must be ruled out before making a di
 **3. Surgical Management**
 Indicated for moderate to severe dysplasia, non-homogenous lesions, or lesions that persist despite conservative care.
 *   **Surgical Excision:** Cold knife excision (preferred for histopathologic clearance).
-*   **[[Laser Surgery]]:** [[CO2 Laser]] or KTP laser vaporization. Advantages: Precision, hemostasis, less scarring.
+*   **Laser Surgery:** CO2 Laser or KTP laser vaporization. Advantages: Precision, hemostasis, less scarring.
 *   **Cryosurgery:** Freezing the lesion (Cryoablation).
 *   **Electrocautery**.
 
----
-
-tags: #Leukoplakia #Oral_Pathology #Premalignant_Lesions #Oral_Cancer #ENT #Dentistry
 
 ---
-**Previous:** [[Oral Ulcers]]  **Next:** [[Oral Submucous Fibrosis and Lichen Planus]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

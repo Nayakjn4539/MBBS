@@ -1,16 +1,14 @@
 ---
 status: pending
-tags: [Metabolic_Cataract, Diabetic_Cataract, Galactosemia, Oil_Droplet_Cataract, Snowflake_Cataract, Sorbitol_Pathway, Sunflower_Cataract, Ophthalmology]
+tags: []
 subject: Ophthalmology
 topic: Diseases Of Lens
 up: 107
 ---
 
-# [[Diseases Of Lens]] > Metabolic Cataract
-
 # Metabolic Cataract
 
-Metabolic cataracts occur due to endocrine disorders or biochemical abnormalities where abnormal metabolic products accumulate within the [[crystalline lens]], disrupting its transparency. The two most significant types are Diabetic Cataract and Galactosemic Cataract.
+Metabolic cataracts occur due to endocrine disorders or biochemical abnormalities where abnormal metabolic products accumulate within the crystalline lens, disrupting its transparency. The two most significant types are Diabetic Cataract and Galactosemic Cataract.
 
 ## 1. Pathophysiology of Metabolic Cataracts
 
@@ -23,9 +21,9 @@ Under normal conditions, the enzyme [[Hexokinase]] metabolizes available glucose
 > Flowchart showing Glucose metabolism in the lens. Glucose -> (via Aldose Reductase) -> Sorbitol -> (via Polyol Dehydrogenase) -> Fructose. Indicate that Sorbitol is impermeable and accumulates
 
 1.  **Accumulation:** High levels of Glucose or Galactose enter the lens.
-2.  **Conversion:** The enzyme [[Aldose reductase]] converts sugars into sugar alcohols (Polyols):
-    *   Glucose $\rightarrow$ [[Sorbitol]]
-    *   Galactose $\rightarrow$ [[Galactitol]] (Dulcitol)
+2.  **Conversion:** The enzyme Aldose reductase converts sugars into sugar alcohols (Polyols):
+    *   Glucose $\rightarrow$ Sorbitol
+    *   Galactose $\rightarrow$ Galactitol (Dulcitol)
 3.  **Osmotic Effect:** Polyols (Sorbitol/Galactitol) cannot easily diffuse out of the lens. They create a hypertonic environment.
 4.  **Hydration:** Water is drawn into the lens fibers to equalize osmotic pressure.
 5.  **Opacification:** Lens fibers swell, rupture, and create vacuoles, leading to loss of transparency (Cataract).
@@ -52,7 +50,7 @@ This is the most common presentation in older diabetics.
 *   **Characteristics:**
     *   **Early Onset:** Occurs at a younger age than in non-diabetics.
     *   **Rapid Progression:** matures faster than standard age-related cataract.
-    *   **Type:** Often **Nuclear Sclerosis** or [[Cortical Cataract]].
+    *   **Type:** Often **Nuclear Sclerosis** or Cortical Cataract.
 *   **Mechanism:** In addition to osmotic stress, oxidative stress and non-enzymatic glycation of lens proteins contribute to opacity.
 
 ### Clinical Implications of Diabetes on the Lens
@@ -62,7 +60,7 @@ This is the most common presentation in older diabetics.
 | **Hypoglycemia** | **Hypermetropic Shift** | Rapid reduction of blood sugar causes relative dehydration of the lens. |
 | **Presbyopia** | Early Onset | Premature sclerosis reduces accommodation amplitude. |
 
-> **Clinical Note:** Do not prescribe glasses immediately after a significant change in blood sugar levels. Wait for stabilization (usually 2–3 weeks) to avoid [[Refractive surprise]].
+> **Clinical Note:** Do not prescribe glasses immediately after a significant change in blood sugar levels. Wait for stabilization (usually 2–3 weeks) to avoid Refractive surprise.
 
 ---
 
@@ -74,13 +72,13 @@ This occurs due to an inborn error of galactose metabolism (Autosomal Recessive)
 
 | Enzyme Defect | Condition | Cataract Features | Systemic Features |
 | :--- | :--- | :--- | :--- |
-| **[[Galactose-1-phosphate uridyltransferase]] (GPUT)** | **Classical Galactosemia** | **Oil Droplet Cataract** (Central opacity). More severe. | Failure to thrive, hepatosplenomegaly, mental retardation, vomiting, jaundice. |
-| **[[Galactokinase]]** | **Galactokinase Deficiency** | **Lamellar Cataract**. Less severe. | Usually only cataract; systemic features are mild or absent. |
+| **Galactose-1-phosphate uridyltransferase (GPUT)** | **Classical Galactosemia** | **Oil Droplet Cataract** (Central opacity). More severe. | Failure to thrive, hepatosplenomegaly, mental retardation, vomiting, jaundice. |
+| **Galactokinase** | **Galactokinase Deficiency** | **Lamellar Cataract**. Less severe. | Usually only cataract; systemic features are mild or absent. |
 
 ### Clinical Features
 *   **Morphology:**
     *   **Oil Droplet Cataract:** A central, refractile opacity appearing like a drop of oil in the center of the lens.
-    *   It is essentially a [[Posterior subcapsular cataract]].
+    *   It is essentially a Posterior subcapsular cataract.
 *   **Diagnosis:**
     *   Presence of reducing substances in urine (Benedict's test positive) after milk feeding.
     *   Assay of RBC transferase and galactokinase levels.
@@ -106,8 +104,8 @@ While Diabetes and Galactosemia are the primary metabolic causes, others include
 ### B. Wilson's Disease (Hepatolenticular Degeneration)
 *   **Cause:** Error in [[Copper]] metabolism (Ceruloplasmin deficiency).
 *   **Ocular Signs:**
-    *   **[[Sunflower Cataract]]:** Copper deposition in the anterior capsule and subcapsular cortex arranged in a petal-like pattern. (Also seen in Chalcosis/Intraocular foreign body).
-    *   **[[Kayser-Fleischer Ring]]:** Copper deposition in Descemet's membrane of the cornea.
+    *   **Sunflower Cataract:** Copper deposition in the anterior capsule and subcapsular cortex arranged in a petal-like pattern. (Also seen in Chalcosis/Intraocular foreign body).
+    *   **Kayser-Fleischer Ring:** Copper deposition in Descemet's membrane of the cornea.
 
 ### C. Lowe’s Syndrome (Oculo-Cerebro-Renal Syndrome)
 *   **Features:** [[Congenital cataract]], Glaucoma, posterior lenticonus, mental retardation, and renal tubular dysfunction.
@@ -115,7 +113,7 @@ While Diabetes and Galactosemia are the primary metabolic causes, others include
 
 ### D. Fabry's Disease
 *   **Cause:** Alpha-galactosidase A deficiency.
-*   **Ocular Sign:** Spoke-like cataract (Fabry's cataract) and [[Vortex keratopathy]] (Cornea verticillata).
+*   **Ocular Sign:** Spoke-like cataract (Fabry's cataract) and Vortex keratopathy (Cornea verticillata).
 
 ---
 
@@ -142,4 +140,41 @@ While Diabetes and Galactosemia are the primary metabolic causes, others include
 *   **T**rauma (Blunt)
 
 ---
-**Previous:** [[Maturity of Cataract]]  **Next:** [[Complicated Cataract]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

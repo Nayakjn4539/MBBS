@@ -1,20 +1,18 @@
 ---
 status: pending
-tags: [WarthinsTumor, SalivaryGlandTumors, ParotidGland, HotNodule, ENTPathology, Adenolymphoma]
+tags: []
 subject: ENT
 topic: Oral Cavity
 up: 95
 ---
 
-# [[Oral Cavity]] > Warthin's Tumor
-
 # Warthin's Tumor
 
-**Synonyms:** [[Adenolymphoma]], [[Papillary Cystadenoma Lymphomatosum]].
+**Synonyms:** [[Warthin Tumour|Adenolymphoma]], Papillary Cystadenoma Lymphomatosum.
 
 ### 1. Introduction and Epidemiology
 *   **Prevalence:** It is the **second most common** benign neoplasm of the salivary glands (after [[Pleomorphic Adenoma]]).
-*   **Site:** It occurs almost exclusively in the [[Parotid Gland]], specifically involving the **tail of the parotid**.
+*   **Site:** It occurs almost exclusively in the Parotid Gland, specifically involving the **tail of the parotid**.
 *   **Gender:** Strong male preponderance (Male:Female ratio ranges from 5:1 to as high as 26:1 in different studies).
 *   **Age:** Commonly seen in the 5th to 7th decades of life (elderly males).
 *   **Risk Factors:** Strong association with **Cigarette Smoking**.
@@ -24,7 +22,7 @@ up: 95
 *   **Viral Association:** [[Epstein-Barr virus]] (EBV) has been implicated, but smoking is the most established environmental risk factor.
 
 ### 3. Clinical Features
-*   **Presentation:** Presents as a painless, slow-growing swelling in the lower part (tail) of the [[Parotid Gland]].
+*   **Presentation:** Presents as a painless, slow-growing swelling in the lower part (tail) of the Parotid Gland.
 *   **Consistency:** Usually soft, cystic, or firm. Can be compressible.
 *   **Multiplicity:**
     *   **Bilateral:** Occurs bilaterally in approximately **10%** of cases (a unique feature among salivary tumors).
@@ -52,13 +50,13 @@ The tumor has a characteristic "double-layer" appearance:
 | Investigation | Findings | Clinical Significance |
 | :--- | :--- | :--- |
 | **FNAC** | Cystic fluid, oncocytes, and lymphocytes. | Useful for preoperative diagnosis. |
-| **[[Technetium-99m Pertechnetate Scan]]** | Shows increased uptake ("**Hot Nodule**"). | **Pathognomonic** for Warthin's tumor and [[Oncocytoma]]. |
+| **Technetium-99m Pertechnetate Scan** | Shows increased uptake ("**Hot Nodule**"). | **Pathognomonic** for Warthin's tumor and [[Oncocytoma]]. |
 | **MRI** | Well-defined lesion. Low signal on T1, heterogeneous high signal on T2 (due to microcysts). | Evaluates extent and deep lobe involvement. |
 | **Ultrasound** | Well-defined, hypoechoic, or cystic lesion. | Initial screening. |
 
 ### 6. Treatment
 *   **Surgery:** The treatment of choice is surgical excision.
-    *   **[[Superficial Parotidectomy]]:** The standard procedure to ensure complete removal and preservation of the [[Facial Nerve]].
+    *   **Superficial Parotidectomy:** The standard procedure to ensure complete removal and preservation of the Facial Nerve.
     *   **Enucleation:** Unlike pleomorphic adenoma, Warthin's tumor can sometimes be enucleated (shelled out) without a high risk of recurrence, provided it is distinct and encapsulated.
 *   **Conservative:** In elderly, high-risk patients with small asymptomatic lesions, a "wait and watch" policy may be adopted after confirming diagnosis via FNAC.
 
@@ -68,7 +66,7 @@ The tumor has a characteristic "double-layer" appearance:
 
 ### 8. Comparison: Pleomorphic Adenoma vs. Warthin's Tumor
 
-| Feature | [[Pleomorphic Adenoma]] | [[Warthin's Tumor]] |
+| Feature | Pleomorphic Adenoma | Warthin's Tumor |
 | :--- | :--- | :--- |
 | **Frequency** | Most common (80%) | 2nd Most common |
 | **Gender** | Females > Males | Males > Females (Smokers) |
@@ -94,4 +92,41 @@ The tumor has a characteristic "double-layer" appearance:
 *   **N**icotine (Smoking association)
 
 ---
-**Previous:** [[Pleomorphic Adenoma]]  **Next:** [[Neoplasms of Salivary Glands]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

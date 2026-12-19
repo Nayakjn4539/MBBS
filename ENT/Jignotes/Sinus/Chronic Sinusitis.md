@@ -5,19 +5,18 @@ subject: ENT
 topic: Sinus
 up: 79
 ---
-
-# [[Sinus]] > Chronic Sinusitis
+# Chronic Sinusitis
 
 # Chronic Rhinosinusitis (CRS)
 
 ### Definition
-**Chronic Rhinosinusitis (CRS)** is defined as the inflammation of the nose and [[paranasal sinuses]] characterized by symptoms persisting for at least **12 weeks** without complete resolution,,. 
-*   **Current Terminology:** The term "Rhinosinusitis" is preferred over "Sinusitis" because inflammation of the sinuses rarely occurs without concurrent inflammation of the nasal mucosa,.
+**Chronic Rhinosinusitis (CRS)** is defined as the inflammation of the nose and [[paranasal sinuses]] characterized by symptoms persisting for at least **12 weeks** without complete resolution. 
+*   **Current Terminology:** The term "Rhinosinusitis" is preferred over "Sinusitis" because inflammation of the sinuses rarely occurs without concurrent inflammation of the nasal mucosa.
 
 ### Classification
 CRS is clinically divided based on the presence of polyps:
 1.  **Chronic Rhinosinusitis without Nasal Polyps (CRSsNP):** Usually bacterial in origin or due to progression of acute/subacute rhinosinusitis.
-2.  **Chronic Rhinosinusitis with Nasal Polyps (CRSwNP):** Associated with systemic disorders, aspirin sensitivity, or allergy,.
+2.  **Chronic Rhinosinusitis with Nasal Polyps (CRSwNP):** Associated with systemic disorders, aspirin sensitivity, or allergy.
 
 ### Etiology and Predisposing Factors
 The etiology is multifactorial, involving an interaction between the host, environment, and microbes.
@@ -25,7 +24,7 @@ The etiology is multifactorial, involving an interaction between the host, envir
 **1. Systemic/Host Factors:**
 *   **Allergy:** Causes mucosal edema and ostial obstruction.
 *   **Asthma:** Highly associated; nearly 50% of CRS patients have asthma.
-*   **Ciliary Dysfunction:** [[Primary Ciliary Dyskinesia]], [[Kartagener’s Syndrome]], and [[Cystic Fibrosis]] lead to stasis of secretions,.
+*   **Ciliary Dysfunction:** Primary Ciliary Dyskinesia, Kartagener’s Syndrome, and [[Cystic Fibrosis]] lead to stasis of secretions.
 *   **Immunodeficiency:** IgA or IgG deficiency, HIV.
 *   **Genetic Factors:** Abnormalities in mucus composition (e.g., Cystic Fibrosis).
 *   **Samter’s Triad:** [[Nasal Polyps]] + Asthma + Aspirin Hypersensitivity.
@@ -33,8 +32,8 @@ The etiology is multifactorial, involving an interaction between the host, envir
 **2. Local/Anatomical Factors:**
 *   **Osteomeatal Complex (OMC) Obstruction:** Key factor in pathogenesis.
 *   **Deviated Nasal Septum (DNS):** Causes mechanical obstruction.
-*   **Anatomical Variations:** [[Concha Bullosa]], paradoxical middle turbinate, Haller cells,.
-*   **Dental Infection:** Apical abscess of upper premolars/molars can spread to the [[Maxillary Sinus]].
+*   **Anatomical Variations:** Concha Bullosa, paradoxical middle turbinate, Haller cells.
+*   **Dental Infection:** Apical abscess of upper premolars/molars can spread to the Maxillary Sinus.
 
 **3. Microbiology:**
 *   **Biofilms:** Aggregations of bacteria (e.g., *S. aureus*, *Pseudomonas*) resistant to antibiotics.
@@ -47,7 +46,7 @@ The central mechanism is the obstruction of the **sinus ostia**.
 > [!warning] Diagram Alert
 > Flowchart showing the Cycle of Sinusitis: Ostial Obstruction -> Stasis of Secretions -> Hypoxia/Acidosis -> Ciliary Dysfunction -> Bacterial Proliferation -> Mucosal Inflammation -> Further Obstruction
 
-1.  **Obstruction:** Blockage of the [[Osteomeatal Complex]] (OMC).
+1.  **Obstruction:** Blockage of the Osteomeatal Complex (OMC).
 2.  **Stasis:** Impaired ventilation and drainage lead to secretion retention.
 3.  **Inflammation:** Hypoxia causes ciliary damage and mucosal edema.
 4.  **Infection:** Stasis allows bacterial colonization (Biofilms), perpetuating inflammation.
@@ -82,9 +81,9 @@ Diagnosis requires **two or more symptoms** (one of which must be blockage or di
 
 #### 2. Imaging
 *   **CT Scan (Non-Contrast):** The **Gold Standard** for CRS.
-    *   **Findings:** Mucosal thickening, sinus opacification, air-fluid levels, bony sclerosis, and anatomical blockage of the OMC,.
+    *   **Findings:** Mucosal thickening, sinus opacification, air-fluid levels, bony sclerosis, and anatomical blockage of the OMC.
     *   **Lund-Mackay Score:** Used to quantify the extent of disease.
-*   **X-Ray:** *Plain sinus X-rays are of little value* in CRS due to poor sensitivity,.
+*   **X-Ray:** *Plain sinus X-rays are of little value* in CRS due to poor sensitivity.
 
 #### 3. Microbiology
 *   Endoscopically guided swab from the middle meatus is preferred over nasal swabs.
@@ -103,8 +102,8 @@ The primary goal is to reduce inflammation and restore drainage.
 
 #### B. Surgical Management
 Indicated when medical therapy fails or complications arise.
-*   **Functional Endoscopic Sinus Surgery ([[FESS]]):** The standard surgical approach.
-    *   **Principle:** Restore physiological drainage by clearing disease from the **Osteomeatal Complex** while preserving normal mucosa,.
+*   **Functional Endoscopic Sinus Surgery ([[Functional Endoscopic Sinus Surgery|FESS]]):** The standard surgical approach.
+    *   **Principle:** Restore physiological drainage by clearing disease from the **Osteomeatal Complex** while preserving normal mucosa.
     *   **Basic Steps:**
         1.  **Uncinectomy:** Removal of uncinate process.
         2.  **Middle Meatal Antrostomy:** Widening the maxillary ostium.
@@ -144,9 +143,42 @@ Spread of infection due to bone erosion or thrombophlebitis.
 *   **O** - **O**bstruction (Nasal)
 *   **D** - **D**ischarge (Nasal/Postnasal)
 *   **S** - **S**mell disorder (Hyposmia)
-
 ---
-tags: #Chronic Rhinosinusitis #Sinusitis #FESS #Nasal Polyps #Otorhinolaryngology #Osteomeatal Complex
 
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
 ---
-**Previous:** [[Acute Sinusitis]]  **Next:** [[Fungal Sinusitis]]

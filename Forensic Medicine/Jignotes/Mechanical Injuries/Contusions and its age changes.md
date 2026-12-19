@@ -1,15 +1,15 @@
 ---
 status: pending
-tags: [mechanical_injuries, forensic_traumatology, contusion, bruise, medicolegal_importance, ageing_of_injuries, forensic_pathology]
+tags: []
 subject: Forensic Medicine
 topic: Mechanical Injuries
 up: 73
 ---
 
-# [[Mechanical Injuries]] > Contusions and its age changes
+# Contusions and its age changes
 
 ### Definition
-A **[[Contusion]]** (or bruise) is an effusion of blood into the tissues due to the rupture of blood vessels (venules, arterioles, capillaries) caused by the application of [[blunt force trauma]]. 
+A **Contusion** (or bruise) is an effusion of blood into the tissues due to the rupture of blood vessels (venules, arterioles, capillaries) caused by the application of blunt force trauma. 
 *   The clinical sign is known as **Ecchymosis**.
 *   The surface of the skin usually remains intact.
 
@@ -32,7 +32,7 @@ The size and appearance of a bruise do not always correspond to the force applie
 3.  **Sex:** Females bruise more easily than males (more subcutaneous fat).
 4.  **Color of Skin:** Bruises are more visible in fair-skinned individuals. In dark skin, they may only be felt as tender swellings.
 5.  **Constitution/Disease:** Bleeding diathesis (Haemophilia, Leukemia, Scurvy, Vitamin K deficiency) causes massive bruising with trivial trauma.
-6.  **Gravity:** Blood may trickle downwards through fascial planes to appear at a site distant from the impact (**[[Ectopic Bruise]]**).
+6.  **Gravity:** Blood may trickle downwards through fascial planes to appear at a site distant from the impact (**Ectopic Bruise**).
 
 ---
 
@@ -48,7 +48,7 @@ Located in deep muscles or organs. May take hours or days to appear on the surfa
 The shape of the bruise suggests the weapon used.
 *   **Tram-line / Railway-line Bruise:** Two parallel lines of bruising with a central pale area. Caused by a rod, stick, or cane.
     *   *Mechanism:* The weapon sinks into the skin, pushing blood from the center to the sides, rupturing marginal vessels.
-*   **Six-penny / Discoid Bruise:** Round or oval bruises, typically 1–2 cm. Caused by finger-tip pressure (seen in [[Throttling]]).
+*   **Six-penny / Discoid Bruise:** Round or oval bruises, typically 1–2 cm. Caused by finger-tip pressure (seen in Throttling).
 *   **Doughnut Bruise:** Ring-shaped bruise produced by a spherical object (e.g., cricket ball).
 *   **Imprint Bruise:** Reproduces the pattern of the object (e.g., tire tread marks, radiator grill, shoe sole).
 
@@ -70,8 +70,8 @@ This is the most important medicolegal aspect for dating injuries. The color cha
 | :--- | :--- | :--- |
 | **Fresh** | **Red** | **Oxyhemoglobin** |
 | **Few hours – 3 days** | **Blue / Purple / Black** | **Deoxyhemoglobin** (Reduced Hb) |
-| **4 – 5 days** | **Brown** | **[[Hemosiderin]]** |
-| **5 – 7 days** | **Green** | **[[Hematoidin]]** / Biliverdin |
+| **4 – 5 days** | **Brown** | **Hemosiderin** |
+| **5 – 7 days** | **Green** | **Hematoidin** / Biliverdin |
 | **7 – 10 days** | **Yellow** | **[[Bilirubin]]** |
 | **> 2 weeks** | **Normal Skin** | Complete absorption |
 
@@ -148,4 +148,41 @@ Bruises can be produced after death if severe force is applied within 1-2 hours 
 *   **Concealed Bruises:** Dissection of muscles (e.g., neck strap muscles in strangulation) is necessary to reveal deep bruises not visible externally.
 
 ---
-**Previous:** [[Abrasions and its age changes]]  **Next:** [[Age of woundinjury]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

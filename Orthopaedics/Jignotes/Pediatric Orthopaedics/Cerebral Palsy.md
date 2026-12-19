@@ -1,17 +1,16 @@
 ---
 status: pending
-tags: [CerebralPalsy, PediatricOrthopaedics, Spasticity, GaitAnalysis, OrthopaedicSurgery, Rhizotomy, BotulinumToxin]
+tags: []
 subject: Orthopaedics
 topic: Pediatric Orthopaedics
 up: 155
 ---
 
-# [[Pediatric Orthopaedics]] > Cerebral Palsy
 
 # Cerebral Palsy (Orthopaedic Management)
 
 ### Definition
-[[Cerebral Palsy]] (CP) is defined as a group of permanent disorders of the development of movement and posture, causing activity limitation, that are attributed to a **non-progressive disturbance** that occurred in the developing fetal or infant brain. 
+Cerebral Palsy (CP) is defined as a group of permanent disorders of the development of movement and posture, causing activity limitation, that are attributed to a **non-progressive disturbance** that occurred in the developing fetal or infant brain. 
 
 **Key Characteristics:**
 *   **Non-progressive:** The brain lesion is static, though the musculoskeletal manifestations (deformities) may progress with growth.
@@ -25,9 +24,9 @@ The causes vary depending on the timing of the insult to the brain.
 
 | Time of Insult | Causes |
 | :--- | :--- |
-| **Prenatal** | • [[Rubella]] infection<br>• Fetal [[anoxia]]<br>• Maternal diabetes<br>• Genetic causes |
-| **Natal** | • **Birth trauma** (common)<br>• [[Anoxia]] / Hypoxia<br>• Prematurity (strong association with spastic diplegia) |
-| **Postnatal** (0–7 days) | • Trauma<br>• [[Encephalitis]]<br>• [[Meningitis]]<br>• Kernicterus |
+| **Prenatal** | • [[Rubella]] infection<br>• Fetal anoxia<br>• Maternal diabetes<br>• Genetic causes |
+| **Natal** | • **Birth trauma** (common)<br>• Anoxia / Hypoxia<br>• Prematurity (strong association with spastic diplegia) |
+| **Postnatal** (0–7 days) | • Trauma<br>• [[Arboviral Encephalitis\|Encephalitis]]<br>• [[Acute Bacterial Meningitis\|Meningitis]]<br>• Kernicterus |
 
 ---
 
@@ -37,7 +36,7 @@ CP is classified based on the clinical type (physiological), the topography of l
 #### 1. Physiological Classification (Based on Motor Disorder)
 The lesion location in the brain correlates with the clinical type:
 
-*   **Spastic (65% - Most Common):** Due to lesion in the [[Cerebral Cortex]] / Pyramidal tract. Characterized by increased tone (clasp-knife type), hyperreflexia, and clonus.
+*   **Spastic (65% - Most Common):** Due to lesion in the Cerebral Cortex / Pyramidal tract. Characterized by increased tone (clasp-knife type), hyperreflexia, and clonus.
 *   **Dyskinetic / Athetoid (25%):** Due to lesion in the [[Basal Ganglia]] / Midbrain. Characterized by involuntary, uncontrolled, slow, writhing movements.
 *   **Ataxic:** Due to lesion in the [[Cerebellum]]. Characterized by loss of balance and coordination.
 *   **Mixed:** Widespread brain involvement (e.g., Spastic + Athetoid).
@@ -86,10 +85,10 @@ Muscles are spastic and do not grow as fast as the bone, leading to contractures
 
 | Region | Common Deformity/Problem | Pathomechanics |
 | :--- | :--- | :--- |
-| **Spine** | [[Scoliosis]] / Kyphosis | Muscle imbalance and weakness. |
+| **Spine** | Scoliosis / Kyphosis | Muscle imbalance and weakness. |
 | **Hip** | Adduction, Flexion, Internal Rotation | Spasticity of Adductors and Iliopsoas. "Scissoring gait." Risk of subluxation/dislocation. |
 | **Knee** | Flexion contracture | Spasticity of Hamstrings and Gracilis. "Crouch gait." |
-| **Ankle/Foot** | [[Equinus deformity]] (Walk on toes) | Spasticity of Gastrocnemius-Soleus complex. |
+| **Ankle/Foot** | Equinus deformity (Walk on toes) | Spasticity of Gastrocnemius-Soleus complex. |
 | **Upper Limb** | Pronation of forearm, Flexion of wrist/fingers, Thumb-in-palm | Muscle imbalance (Pronators > Supinators; Flexors > Extensors). |
 
 ---
@@ -139,11 +138,11 @@ Performed for bony torsion or joint instability.
 *   **Triple Arthrodesis:** For severe, rigid foot deformities (e.g., valgus/varus foot) in older children.
 *   **Spine Fusion:** For progressive scoliosis affecting sitting balance.
 
-**C. [[SEMLS]] (Single Event Multi-Level Surgery)**
+**C. SEMLS (Single Event Multi-Level Surgery)**
 *   Performing all necessary soft tissue and bony corrections at one operative setting (e.g., hips, knees, and ankles simultaneously) to reduce the number of hospitalizations and total rehabilitation time.
 
 **D. Neurosurgical Procedures**
-*   **Selective Dorsal [[Rhizotomy]] (SDR):**
+*   **Selective Dorsal Rhizotomy (SDR):**
     *   Selective severing of dorsal (sensory) rootlets of the cauda equina (L1-S1).
     *   **Indication:** Spastic diplegic child (3–8 years), ambulatory, with good intelligence.
     *   **Mechanism:** Interupts the reflex arc to decrease spasticity without impairing sensation or voluntary power.
@@ -158,4 +157,41 @@ Performed for bony torsion or joint instability.
 *   **Sitting:** If a child can sit by age 2, they will likely walk. If not sitting by age 4, walking is unlikely.
 
 ---
-**Previous:** [[Osteogenesis Imperfecta]]  **Next:** [[Poliomyelitis]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

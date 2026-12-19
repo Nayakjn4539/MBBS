@@ -5,12 +5,9 @@ subject: Forensic Medicine
 topic: Asphyxia
 up: 140
 ---
-
-# [[Asphyxia]] > suffocation
-
 ### Suffocation
 
-[[Suffocation]] is a form of [[asphyxia]] caused by the deprivation of oxygen, either due to a lack of oxygen in the environment or due to mechanical obstruction of the air passages at the level of the nose and mouth, *without* compression of the neck.
+Suffocation is a form of asphyxia caused by the deprivation of oxygen, either due to a lack of oxygen in the environment or due to mechanical obstruction of the air passages at the level of the nose and mouth, *without* compression of the neck.
 
 ---
 
@@ -42,7 +39,7 @@ Suffocation is broadly classified based on the mechanism of obstruction:
     *   Often **negative** if soft objects like a pillow are used ("Gentle Homicide").
     *   **Pale/White area** around mouth/nose due to pressure if pressed into a pillow.
     *   **Abrasions/Bruises:** If hands are used, crescentic nail marks or bruises may be seen around the lips and nose.
-    *   [[Asphyxial signs]] (petechiae, cyanosis) may be absent or minimal unless there was a struggle.
+    *   Asphyxial signs (petechiae, cyanosis) may be absent or minimal unless there was a struggle.
 *   **Internal:**
     *   Blood/saliva/tissue cells may be found on the pillow.
     *   Lips/gums may show bruising/laceration (inner aspect) due to pressure against teeth.
@@ -79,7 +76,7 @@ Suffocation is broadly classified based on the mechanism of obstruction:
 *   Sudden collapse of a healthy person while eating.
 *   Often mistaken for myocardial infarction (heart attack).
 *   Caused by a large bolus of food impacting the glottis.
-*   **Mechanism:** [[Reflex vagal inhibition]] or acute laryngeal spasm, not just simple air hunger.
+*   **Mechanism:** Reflex vagal inhibition or acute laryngeal spasm, not just simple air hunger.
 
 **Autopsy Findings:**
 *   **Foreign Body:** Found in the larynx, trachea, or bifurcation of bronchi.
@@ -106,7 +103,7 @@ Suffocation is broadly classified based on the mechanism of obstruction:
 *   Valveless veins of the head and neck allow backflow of blood under high pressure.
 
 **Clinical Features & Autopsy Findings:**
-*   **[[Masque Ecchymotique]] (Ecchymotic Mask):** Intense deep purple/red congestion and cyanosis of the face, neck, and upper chest *above* the level of compression.
+*   **Masque Ecchymotique (Ecchymotic Mask):** Intense deep purple/red congestion and cyanosis of the face, neck, and upper chest *above* the level of compression.
 *   **Demarcation:** Sharp line of color change; skin below the compression is pale.
 *   **Petechiae:** Massive confluent petechiae in conjunctivae (red eyes), face, and scalp.
 *   **Internal:** Congestion of lungs and brain; rib fractures may be present.
@@ -166,9 +163,43 @@ Suffocation is broadly classified based on the mechanism of obstruction:
 | **Key Sign** | Pale face (if pillow used); abrasions around mouth | Foreign body in airway; "Cafe Coronary" | **Masque Ecchymotique** (Purple face) |
 | **Manner** | Homicidal/Accidental | Mostly Accidental | Accidental (Crush) |
 
----
-
-tags: #asphyxia #suffocation #smothering #choking #traumatic_asphyxia #burking #forensic_medicine #autopsy #cafecoronary #positional_asphyxia
 
 ---
-**Previous:** [[test to detect Drowning and inferences]]  **Next:** [[Smothering vs Gagging vs Burking]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

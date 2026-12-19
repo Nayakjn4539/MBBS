@@ -1,25 +1,25 @@
 ---
+id: e3b58929-901b-42b3-96b2-32809997b79c
 status: pending
-tags: [NutritionalAnaemia, IronDeficiency, AnemiaMuktBharat, IFA, FolicAcid, PublicHealth, Nutrition, Pregnancy]
+tags: []
 subject: Community medicine - kpark
 topic: Nutrition And Health
 up: 128
 ---
 
-# [[Nutrition And Health]] > Nutritional Anaemia
 
 # Nutritional Anaemia (Iron and Folic Acid)
 
 ### **Definition**
-[[Nutritional Anaemia]] is a condition in which the hemoglobin content of the blood is lower than normal as a result of a deficiency of one or more essential nutrients, regardless of the cause of such deficiency.
+Nutritional Anaemia is a condition in which the hemoglobin content of the blood is lower than normal as a result of a deficiency of one or more essential nutrients, regardless of the cause of such deficiency.
 *   It is a syndrome caused by malnutrition in its widest sense.
-*   **Most common cause:** [[Iron Deficiency]] (microcytic hypochromic).
-*   **Second most common:** [[Folate Deficiency]] (megaloblastic) or Vitamin B12 deficiency.
+*   **Most common cause:** Iron Deficiency (microcytic hypochromic).
+*   **Second most common:** [[Folic Acid|Folate Deficiency]] (megaloblastic) or Vitamin B12 deficiency.
 
 ---
 
 ### **WHO Criteria for Diagnosis of Anaemia**
-Cut-off points for Hemoglobin (Hb) concentration at sea level:
+Cut-off points for Hemoglobin (Hb) concentration at sea level: ^jfylmg
 
 | Group | Hemoglobin (g/dl) |
 | :--- | :--- |
@@ -46,7 +46,7 @@ Cut-off points for Hemoglobin (Hb) concentration at sea level:
 
 #### **2. Host Factors**
 *   **Increased Demand:** Pregnancy (needs +1000mg iron), lactation, rapid growth in infancy and adolescence.
-*   **Blood Loss:** Menstruation, hookworm infestation ([[Ancylostomiasis]]), malaria, bleeding piles.
+*   **Blood Loss:** Menstruation, hookworm infestation (Ancylostomiasis), malaria, bleeding piles.
 *   **Absorption Defects:** Diarrhea, low gastric acid.
 
 #### **3. Environmental Factors**
@@ -60,8 +60,8 @@ Cut-off points for Hemoglobin (Hb) concentration at sea level:
 *   **General:** Fatigue, lassitude, breathlessness on exertion, palpitations, anorexia.
 *   **Signs:**
     *   **Pallor:** Palpebral conjunctiva, tongue, nail beds, palms.
-    *   **Oral:** [[Glossitis]], angular stomatitis (common in B-vitamin deficiency).
-    *   **Nails:** [[Koilonychia]] (spoon-shaped nails) - specific to Iron deficiency.
+    *   **Oral:** Glossitis, angular stomatitis (common in B-vitamin deficiency).
+    *   **Nails:** Koilonychia (spoon-shaped nails) - specific to Iron deficiency.
     *   **Pica:** History of eating mud/clay/ice (geophagia).
 
 ---
@@ -135,4 +135,41 @@ Cut-off points for Hemoglobin (Hb) concentration at sea level:
 > Flowchart of Anemia Mukt Bharat 6x6x6 strategy showing 6 beneficiaries, 6 interventions, and 6 institutional mechanisms
 
 ---
-**Previous:** [[Vitamins (Water Soluble - B Complex, C)]]  **Next:** [[Iodine Deficiency Disorders]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

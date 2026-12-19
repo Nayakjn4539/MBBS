@@ -1,17 +1,17 @@
 ---
 status: pending
-tags: [Myopia, Refractive_Error, Pathological_Myopia, LASIK, Retinal_Detachment, Optics]
+tags: []
 subject: Ophthalmology
 topic: Optics And Refraction
 up: 26
 ---
 
-# [[Optics And Refraction]] > Myopia
+# Myopia
 
 ### **Myopia (Short-Sightedness)**
 
 **Definition**
-Myopia, also known as [[Short-sightedness]] or Near-sightedness, is a type of refractive error in which parallel rays of light coming from infinity are focused **in front** of the light-sensitive layer of the [[retina]] when accommodation is at rest.
+Myopia, also known as Short-sightedness or Near-sightedness, is a type of refractive error in which parallel rays of light coming from infinity are focused **in front** of the light-sensitive layer of the [[Retina|retina]] when accommodation is at rest.
 *   **Result:** The image formed on the retina is blurred, leading to indistinct distant vision.
 
 > [!warning] Diagram Alert
@@ -24,17 +24,17 @@ Myopia generally results from the eye having excessive refractive power for its 
 
 1.  **Axial Myopia (Most Common):**
     *   Due to an increase in the anteroposterior length of the eyeball.
-    *   **Rule of Thumb:** 1 mm increase in [[axial length]] produces approximately **3 Diopters (3D)** of myopia.
+    *   **Rule of Thumb:** 1 mm increase in axial length produces approximately **3 Diopters (3D)** of myopia.
 2.  **Curvatural Myopia:**
     *   Due to increased curvature of the [[cornea]] or [[lens]].
-    *   **Causes:** [[Keratoconus]], [[Lenticonus]], [[Spherophakia]].
+    *   **Causes:** [[Corneal Diseases|Keratoconus]], Lenticonus, Spherophakia.
     *   **Rule of Thumb:** 1 mm decrease in radius of curvature results in **6 Diopters (6D)** of myopia.
 3.  **Index Myopia:**
     *   Due to an increase in the refractive index of the crystalline lens.
-    *   **Clinical Example:** Nuclear [[sclerosis]] (early senile [[cataract]]).
+    *   **Clinical Example:** Nuclear sclerosis (early senile [[cataract]]).
 4.  **Positional Myopia:**
     *   Due to anterior displacement of the lens.
-    *   **Causes:** Anterior subluxation of the lens, [[Weill-Marchesani syndrome]].
+    *   **Causes:** Anterior subluxation of the lens, Weill-Marchesani syndrome.
 5.  **Excessive Accommodation (Pseudomyopia):**
     *   Due to spasm of the ciliary muscle (spasm of [[accommodation]]).
     *   Common in young individuals doing excessive near work.
@@ -46,7 +46,7 @@ Myopia generally results from the eye having excessive refractive power for its 
 #### **1. Clinical Classification**
 | Type | Characteristics | Refractive Error |
 | :--- | :--- | :--- |
-| **Congenital Myopia** | Present since birth. Often associated with anomalies like [[microphthalmos]] or [[cataract]]. | Usually high (8–10D), remains constant. |
+| **Congenital Myopia** | Present since birth. Often associated with anomalies like microphthalmos or cataract. | Usually high (8–10D), remains constant. |
 | **Simple / Developmental Myopia** | Most common type ("School Myopia"). Physiological variation. Onset 5–10 years, stabilizes by 20 years. | Low to Moderate (< 6D). |
 | **Pathological / Degenerative Myopia** | Rapidly progressive, hereditary. Associated with degenerative changes in the posterior segment. | High (> 6D, often -10 to -40D). |
 | **Acquired / Secondary Myopia** | Secondary to other conditions (Trauma, Keratitis, Diabetes, Nuclear sclerosis, Drugs like Sulphonamides). | Variable. |
@@ -73,7 +73,7 @@ Myopia generally results from the eye having excessive refractive power for its 
 3.  **Anterior Chamber:** Deep.
 4.  **Pupil:** Slightly large and sluggish.
 5.  **Refraction:** Retinoscopy reveals a "myopic" or "against" movement (with plane mirror at 1m if >1D).
-6.  **Ocular Motility:** Tendency for **Divergent Squint** ([[Exophoria]]/[[Exotropia]]) because accommodation is not used, leading to disuse of convergence.
+6.  **Ocular Motility:** Tendency for **Divergent Squint** (Exophoria/[[Exotropia]]) because accommodation is not used, leading to disuse of convergence.
 
 ---
 
@@ -90,13 +90,13 @@ High myopia associated with degenerative changes in the eye, particularly the po
     *   **Foster-Fuchs Spot:** A dark red/pigmented circular spot at the macula due to proliferation of pigment epithelium following subretinal neovascularization and hemorrhage.
     *   **Macular Hole:** Can lead to central vision loss.
 3.  **Choroid and Retina:**
-    *   **Tessellated / Tigroid Fundus:** The fundus appears tessellated (patterned) because the thinning of the retinal pigment epithelium ([[RPE]]) makes large choroidal vessels visible.
-    *   **Lacquer Cracks:** Linear breaks in [[Bruch's membrane]]. They appear as yellowish-white irregular lines and predispose to CNVM.
+    *   **Tessellated / Tigroid Fundus:** The fundus appears tessellated (patterned) because the thinning of the retinal pigment epithelium ([[Age-Related Macular Degeneration|RPE]]) makes large choroidal vessels visible.
+    *   **Lacquer Cracks:** Linear breaks in Bruch's membrane. They appear as yellowish-white irregular lines and predispose to CNVM.
     *   **Lattice Degeneration:** Peripheral retinal thinning and degeneration, predisposes to retinal breaks.
 4.  **Sclera:**
     *   **Posterior Staphyloma:** Ectasia (bulging) of the sclera at the posterior pole. The vessels appear to bend backward over the margin.
 5.  **Vitreous:**
-    *   Liquefaction ([[Synchysis]]), collapse ([[Syneresis]]), and Posterior Vitreous Detachment ([[PVD]]) seen as Weiss ring.
+    *   Liquefaction (Synchysis), collapse (Syneresis), and Posterior Vitreous Detachment (PVD) seen as Weiss ring.
 
 > [!warning] Diagram Alert
 > Draw a fundus view showing the optic disc with a temporal crescent, tessellated background, and a Foster-Fuchs spot at the macula.
@@ -104,7 +104,7 @@ High myopia associated with degenerative changes in the eye, particularly the po
 **Complications of High Myopia:**
 *   **Retinal Detachment (RD):** Rhegmatogenous RD due to peripheral breaks/holes is the most serious complication.
 *   **Cataract:** Complicated cataract (Posterior subcapsular) and early onset nuclear sclerosis.
-*   **Glaucoma:** Primary Open Angle Glaucoma ([[POAG]]) is more common in myopes.
+*   **Glaucoma:** Primary Open Angle Glaucoma ([[Primary Open Angle Glaucoma|POAG]]) is more common in myopes.
 *   **Choroidal Neovascularization (CNV):** Can lead to severe central vision loss.
 
 ---
@@ -124,15 +124,15 @@ High myopia associated with degenerative changes in the eye, particularly the po
 Indicated for cosmetic reasons or intolerance to glasses/contacts. Ideally performed after 18-21 years when refraction is stable.
 
 *   **Corneal Procedures (Laser Ablation):**
-    *   **[[PRK]] (Photorefractive Keratectomy):** Laser ablation of anterior stroma after removing epithelium. Good for low myopia.
-    *   **[[LASIK]] (Laser-Assisted In-Situ Keratomileusis):** A flap is created, and the underlying stroma is ablated to flatten the cornea. Preferred for moderate to high myopia (up to -8D to -10D).
-    *   **[[SMILE]] (Small Incision Lenticule Extraction):** Femtosecond laser creates a lenticule within the stroma which is removed through a small incision.
+    *   **PRK (Photorefractive Keratectomy):** Laser ablation of anterior stroma after removing epithelium. Good for low myopia.
+    *   **LASIK (Laser-Assisted In-Situ Keratomileusis):** A flap is created, and the underlying stroma is ablated to flatten the cornea. Preferred for moderate to high myopia (up to -8D to -10D).
+    *   **SMILE (Small Incision Lenticule Extraction):** Femtosecond laser creates a lenticule within the stroma which is removed through a small incision.
 *   **Intraocular Procedures:**
-    *   **Phakic IOL ([[ICL]]):** Implantable Collamer Lens placed in the posterior chamber (sulcus) in front of the natural lens. Used for very high myopia (> -8D to -20D).
+    *   **Phakic IOL (ICL):** Implantable Collamer Lens placed in the posterior chamber (sulcus) in front of the natural lens. Used for very high myopia (> -8D to -20D).
     *   **Refractive Lens Exchange (Clear Lens Extraction):** Removal of the clear crystalline lens and replacement with an IOL. Risk of RD is high.
 *   **Other Procedures:**
-    *   **[[Radial Keratotomy]] (RK):** (Historical) Deep radial incisions to flatten the cornea.
-    *   **[[INTACS]] (Intrastromal Corneal Ring Segments):** Used for low myopia and keratoconus.
+    *   **Radial Keratotomy (RK):** (Historical) Deep radial incisions to flatten the cornea.
+    *   **INTACS (Intrastromal Corneal Ring Segments):** Used for low myopia and keratoconus.
 
 #### **3. General & Preventive Measures**
 *   **Visual Hygiene:** Proper illumination, distance, and posture during near work.
@@ -146,4 +146,41 @@ Indicated for cosmetic reasons or intolerance to glasses/contacts. Ideally perfo
 In all cases of high myopia, a dilated fundus examination using an **Indirect Ophthalmoscope** is mandatory to look for peripheral retinal degenerations (lattice, holes). Prophylactic laser photocoagulation of these lesions can prevent [[Retinal Detachment]].
 
 ---
-**Previous:** [[Optics of Normal Eye]]  **Next:** [[Hypermetropia]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

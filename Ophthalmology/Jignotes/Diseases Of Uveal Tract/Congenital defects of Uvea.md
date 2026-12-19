@@ -1,12 +1,10 @@
 ---
 status: pending
-tags: [Uvea, Coloboma, Aniridia, Heterochromia, Albinism, Congenital_Anomalies, Ophthalmology]
+tags: []
 subject: Ophthalmology
 topic: Diseases Of Uveal Tract
 up: 85
 ---
-
-# [[Diseases Of Uveal Tract]] > Congenital defects of Uvea
 
 # Congenital Defects of the Uvea
 
@@ -31,7 +29,7 @@ The [[Uveal Tract]] (Iris, Ciliary Body, and Choroid) is developmentally derived
     2.  **AN-2:** Poor vision due to foveal hypoplasia (AD inheritance).
     3.  **WAGR Syndrome (Sporadic):** **W**ilms' tumor (Nephroblastoma), **A**niridia, **G**enitourinary anomalies, **R**etardation.
     4.  **Autosomal Recessive:** Associated with mental retardation.
-*   **Clinical Implication:** High risk of [[Secondary Glaucoma]] due to angle anomalies and [[Cataract]].
+*   **Clinical Implication:** High risk of Secondary Glaucoma due to angle anomalies and [[Cataract]].
 
 ### B. Coloboma of the Iris
 *   **Definition:** A notch-shaped defect or absence of tissue in the iris.
@@ -54,7 +52,7 @@ The [[Uveal Tract]] (Iris, Ciliary Body, and Choroid) is developmentally derived
 *   **Appearance:**
     *   Fine threads or stellate-shaped shreds of pigmented tissue.
     *   Originates from the **Collarette** (Circulus Iridis Minor).
-    *   May float freely in the [[Anterior Chamber]] or attach to the anterior lens capsule.
+    *   May float freely in the Anterior Chamber or attach to the anterior lens capsule.
     *   **Epicapsular Stars:** Minute brown dots on the anterior lens capsule (pigment remnants).
 *   **Clinical Significance:** Usually does not interfere with vision, unlike pathological posterior synechiae which arise from the pupillary margin.
 
@@ -117,7 +115,7 @@ These are developmental disorders affecting the neural crest-derived tissues of 
 | Syndrome | Key Features |
 | :--- | :--- |
 | **Axenfeld-Rieger Anomaly** | **Posterior Embryotoxon** (prominent Schwalbe’s line) + Iris strands attached to it. <br> **Rieger’s:** Above + Iris hypoplasia, corectopia, polycoria. |
-| **Peter’s Anomaly** | Central [[Corneal Opacity]] with iris adhesions to the margins (Iridocorneal adhesions). |
+| **Peter’s Anomaly** | Central Corneal Opacity with iris adhesions to the margins (Iridocorneal adhesions). |
 
 ---
 
@@ -132,7 +130,44 @@ These are developmental disorders affecting the neural crest-derived tissues of 
 ### Mnemonics
 
 *   **WAGR:** **W**ilms Tumor, **A**niridia, **G**enitourinary anomalies, **R**etardation (Mental).
-*   **HIMAPLE:** Features of [[Horner's Syndrome]] (includes **H**eterochromia Iridis - congenital type).
+*   **HIMAPLE:** Features of Horner's Syndrome (includes **H**eterochromia Iridis - congenital type).
 
 ---
-**Previous:** [[Uveal Tract]]  **Next:** [[Anterior Uveitis]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

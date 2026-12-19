@@ -5,10 +5,8 @@ subject: Community Medicine
 topic: PRINCIPLES OF EPIDEMIOLOGY
 up: 26
 ---
+# Give a brief account of different types of human reservoir of infection. Describe in brief the methods of controlling reservoir.
 
-# [[PRINCIPLES OF EPIDEMIOLOGY]] > Give a brief account of different types of human reservoir of infection. Describe in brief the methods of controlling reservoir.
-
-# Human Reservoir of Infection
 
 The **human reservoir** is the most important source of infection for human beings. Man is often described as his own enemy because most communicable diseases are contracted from human sources. The human reservoir can be broadly classified into two main types: **Cases** and **Carriers**.,
 
@@ -19,13 +17,13 @@ The **human reservoir** is the most important source of infection for human bein
 A case is defined as a person in the population identified as having the particular disease, health disorder, or condition under investigation.,
 
 *   **Clinical Cases:** These present with overt signs and symptoms. They may be mild, moderate, severe, or fatal.
-    *   *Epidemiological Importance:* **Mild cases** are often more important sources of infection than severe cases because they remain [[ambulant]] (walking around) and spread infection widely, whereas severe cases are usually confined to bed/isolation.,
+    *   *Epidemiological Importance:* **Mild cases** are often more important sources of infection than severe cases because they remain ambulant (walking around) and spread infection widely, whereas severe cases are usually confined to bed/isolation.,
 *   **Subclinical Cases:** Also known as inapparent, covert, or missed cases. The agent multiplies in the host, but there are no clinical signs.
-    *   *Importance:* They play a dominant role in maintaining the **chain of infection** ([[endemicity]]) in the community. This is famously represented by the "submerged portion" of the [[Iceberg Phenomenon]].,
+    *   *Importance:* They play a dominant role in maintaining the **chain of infection** (endemicity) in the community. This is famously represented by the "submerged portion" of the [[Iceberg Phenomenon]].,
 *   **Latent Infection:** The host does not shed the infectious agent. The agent lies dormant within the host without symptoms (e.g., Herpes simplex, Shingles). This is distinct from subclinical infection where shedding occurs.,
 
 ### 2. Carriers
-A [[carrier]] is an infected person or animal that harbors a specific infectious agent in the absence of discernible clinical disease and serves as a potential source of infection for others.,
+A carrier is an infected person or animal that harbors a specific infectious agent in the absence of discernible clinical disease and serves as a potential source of infection for others.,
 
 **Key Elements of a Carrier State:**
 1.  Presence of disease agent in the body.
@@ -64,7 +62,7 @@ The objective is to break the weakest link in the chain of transmission. Control
 *   **Passive Case Finding:** Patients visit health facilities.,
 
 ### 2. Notification
-*   Once detected, diseases must be reported to the [[Local Health Authority]].
+*   Once detected, diseases must be reported to the Local Health Authority.
 *   This allows for immediate intervention and statistical analysis.
 *   Certain diseases are notifiable internationally (e.g., Cholera, Plague, Yellow Fever) to WHO.,
 
@@ -93,13 +91,47 @@ The objective is to break the weakest link in the chain of transmission. Control
 *   **Concurrent:** Application of disinfectants immediately after the discharge of infectious material (e.g., disinfecting urine/feces of a typhoid patient instantly).
 *   **Terminal:** Disinfection after the patient has died, recovered, or been removed (less common now; terminal *cleaning* is preferred).
 
-### [[Clinical Relevance]]
+### [[A 10-year-old boy, scratch by street cat on left leg with oozing of scanty blood. Wound was washed c#Clinical Relevance|Clinical Relevance]]
 **Typhoid Mary:** The most famous example of a **Chronic Carrier**. Mary Mallon was a cook who carried *Salmonella Typhi* in her gallbladder and infected over 50 people (causing 3 deaths) because she refused to believe she was the source (as she was asymptomatic) and refused to stop cooking. This highlights the danger of chronic carriers in food handling industries.
 
----
-tags: #reservoir_of_infection #carriers #communicable_diseases #disease_control #epidemiology #isolation #quarantine #public_health
+
 
 ---
 
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
 ---
-**Previous:** [[Classify epidemiological studies. Explain the epidemiological feature of cyclic trend & secular tren]]  **Next:** [[Give a step-by-step description of how to conduct a descriptive cross-sectional study to assess the]]

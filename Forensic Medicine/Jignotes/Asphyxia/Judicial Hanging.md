@@ -1,27 +1,25 @@
 ---
 status: pending
-tags: [judicial_hanging, hangmans_fracture, asphyxia, forensic_traumatology, legal_execution]
+tags: []
 subject: Forensic Medicine
 topic: Asphyxia
 up: 130
 ---
 
-# [[Asphyxia]] > Judicial Hanging
-
 ### **JUDICIAL HANGING**
 
-**Judicial Hanging** is a form of [[asphyxia]] (though death is rarely due to asphyxia) used as a method of legal execution (Capital Punishment) where the convict is suspended by the neck using a ligature. Unlike suicidal hanging, this involves a calculated "long drop" to ensure rapid death.
+**Judicial Hanging** is a form of asphyxia (though death is rarely due to asphyxia) used as a method of legal execution (Capital Punishment) where the convict is suspended by the neck using a ligature. Unlike suicidal hanging, this involves a calculated "long drop" to ensure rapid death.
 
 #### **Principles and Mechanism**
 *   **Principle:** The body is dropped from a height (usually 5–7 meters) based on the convict's weight and build. The constricting force is the sudden arrest of the drop by the noose, utilizing the **vis viva** (living force/kinetic energy) of the falling body.
 *   **Position of the Knot:**
-    *   **Ideally:** The knot is placed **sub-mental** (below the chin). This position facilitates forcible [[hyperextension]] of the head.
+    *   **Ideally:** The knot is placed **sub-mental** (below the chin). This position facilitates forcible hyperextension of the head.
     *   **Indian Context:** In practice, the knot is often placed below the ear (sub-aural) or at the angle of the mandible.
 *   **Mechanism of Death:**
     *   The primary mechanism is **not** asphyxia or venous congestion.
     *   The sudden drop causes forceful **distraction and hyperextension** of the neck.
-    *   This results in the fracture-dislocation of the upper cervical vertebrae, leading to crushing or transection of the [[spinal cord]] or brainstem.
-    *   This causes instantaneous and irreversible loss of consciousness (due to reticular formation destruction) and irreversible [[apnoea]] (respiratory center destruction).
+    *   This results in the fracture-dislocation of the upper cervical vertebrae, leading to crushing or transection of the spinal cord or brainstem.
+    *   This causes instantaneous and irreversible loss of consciousness (due to reticular formation destruction) and irreversible apnoea (respiratory center destruction).
 
 ---
 
@@ -55,7 +53,7 @@ This is the hallmark lesion of judicial hanging.
 **2. Internal Findings**
 *   **Cervical Spine:**
     *   **Fracture-dislocation** of C2/C3 or C3/C4 (Hangman's fracture).
-    *   Injury to the [[atlanto-occipital joint]] or odontoid process may occur.
+    *   Injury to the atlanto-occipital joint or odontoid process may occur.
     *   Laceration or crushing of the spinal cord at the upper cervical level.
 *   **Soft Tissues:**
     *   Rupture of the pharyngeal tissues and strap muscles of the neck.
@@ -85,4 +83,41 @@ This is the hallmark lesion of judicial hanging.
 *   **Complications:** If the drop is too long, it may result in **decapitation**. If the drop is too short, the fracture may not occur, and the convict dies a slow, painful death by [[strangulation]].
 
 ---
-**Previous:** [[Hanging]]  **Next:** [[Strangulation]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

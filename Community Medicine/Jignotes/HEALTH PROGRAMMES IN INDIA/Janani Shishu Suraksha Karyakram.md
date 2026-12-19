@@ -1,22 +1,23 @@
 ---
 status: pending
-tags: [JSSK, MaternalHealth, ChildHealth, NationalHealthMission, PublicHealth]
+tags:
+  - shifttomain
 subject: Community Medicine
 topic: HEALTH PROGRAMMES IN INDIA
 up: 221
 ---
 
-# [[HEALTH PROGRAMMES IN INDIA]] > Janani Shishu Suraksha Karyakram
+# Janani Shishu Suraksha Karyakram
 
-### [[Janani Shishu Suraksha Karyakram]] (JSSK)
+### Janani Shishu Suraksha Karyakram (JSSK)
 
 **Launch:** Launched on **1st June 2011** by the Government of India.
-**Objective:** To provide **completely free and cashless services** to pregnant women and sick newborns/infants in public health institutions to eliminate [[Out-of-Pocket Expenditure]] (OOPE).
+**Objective:** To provide **completely free and cashless services** to pregnant women and sick newborns/infants in public health institutions to eliminate Out-of-Pocket Expenditure (OOPE).
 
 ---
 
 ### Core Concept: The Shift in Strategy
-Unlike [[Janani Suraksha Yojana]] (JSY) which is a *Conditional Cash Transfer* scheme, **JSSK** is an **Entitlement-based** initiative. It ensures that no money is spent by the family for delivery or treatment of a sick child in a government facility.
+Unlike [[Institutional deliveries can reduce maternal mortality to a great extent\|Janani Suraksha Yojana]] (JSY) which is a *Conditional Cash Transfer* scheme, **JSSK** is an **Entitlement-based** initiative. It ensures that no money is spent by the family for delivery or treatment of a sick child in a government facility.
 
 ### Target Beneficiaries
 1.  **Pregnant Women:** Delivering in public health institutions (including complications during ANC/PNC).
@@ -41,12 +42,12 @@ The initiative provides the following **Free Entitlements** to beneficiaries:
 ### Important Features
 *   **Zero Expense:** Absolute focus on zero expenses for the family, covering even consumables like cotton, bandages, etc.
 *   **Referral Transport:** A major gap addressed by JSSK is the assurance of free transport not just *to* the hospital, but also for **referrals** and **dropping back home**.
-*   **Diet Provision:** Ensures nutritional support during the hospital stay to aid recovery and initiation of [[breastfeeding]].
+*   **Diet Provision:** Ensures nutritional support during the hospital stay to aid recovery and initiation of breastfeeding.
 
 ---
 
 ### Clinical Relevance
-*   **Reduction in MMR & IMR:** By removing financial barriers (transport cost, drug cost), it encourages **Institutional Deliveries** and timely treatment for sick infants, directly impacting [[Maternal Mortality Rate]] and [[Infant Mortality Rate]].
+*   **Reduction in MMR & IMR:** By removing financial barriers (transport cost, drug cost), it encourages **Institutional Deliveries** and timely treatment for sick infants, directly impacting [[Indicators of Health|Maternal Mortality Rate]] and [[Indicators of Health\|Infant Mortality Rate]].
 *   **Delayed Care Seeking:** It combats the delay in seeking care due to poverty, which is a significant cause of maternal and neonatal deaths.
 
 ---
@@ -67,4 +68,41 @@ The initiative provides the following **Free Entitlements** to beneficiaries:
 > Flowchart showing the transport loop in JSSK: Home -> Facility -> Referral (if needed) -> Drop Back Home
 
 ---
-**Previous:** [[Laboratory network under RNTCP]]  **Next:** [[Village Health & Nutrition Day]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

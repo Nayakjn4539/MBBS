@@ -1,17 +1,15 @@
 ---
 status: pending
-tags: [OralCancer, SquamousCellCarcinoma, TongueCarcinoma, HeadAndNeckOncology, TNMStaging, VerrucousCarcinoma]
+tags: []
 subject: ENT
 topic: Oral Cavity
 up: 89
 ---
 
-# [[Oral Cavity]] > Carcinoma of Oral Cavity and Tongue
-
-# Carcinoma of the Oral Cavity and Tongue
+# Carcinoma of Oral Cavity and Tongue
 
 ## Introduction and Anatomy
-The [[Oral Cavity]] extends from the skin-vermilion junction of the lips to the junction of the hard and soft palate above, and the line of circumvallate papillae below.
+The Oral Cavity extends from the skin-vermilion junction of the lips to the junction of the hard and soft palate above, and the line of circumvallate papillae below.
 
 ### Anatomical Subsites
 The oral cavity is divided into the following subsites:
@@ -47,14 +45,14 @@ The oral cavity is divided into the following subsites:
 
 **Additional Factors:**
 *   **Betel Nut/Quid:** Contains Arecoline (Group 1 carcinogen).
-*   **Reverse Smoking:** Burning end inside the mouth (Chutta); associated with [[Carcinoma Hard Palate]].
+*   **Reverse Smoking:** Burning end inside the mouth (Chutta); associated with Carcinoma Hard Palate.
 *   **HPV:** Human Papillomavirus (16 and 18) implicated in a subset of tumors.
 *   **Plummer-Vinson Syndrome:** Iron deficiency anemia, esophageal webs; associated with post-cricoid and oral carcinoma.
 
 ### Premalignant Conditions
 *   [[Leukoplakia]] (White patch, diagnosis of exclusion)
 *   [[Erythroplakia]] (Red patch, higher malignant potential)
-*   [[Oral Submucous Fibrosis]] (Trismus, blanching, fibrous bands)
+*   Oral Submucous Fibrosis (Trismus, blanching, fibrous bands)
 *   [[Lichen Planus]] (Erosive type)
 
 ---
@@ -116,7 +114,7 @@ The oral cavity is divided into the following subsites:
 | Stage | Description |
 | :--- | :--- |
 | **Tx** | Cannot be assessed |
-| **Tis** | [[Carcinoma in situ]] |
+| **Tis** | Carcinoma in situ |
 | **T1** | Tumor $\le$ 2 cm, DOI $\le$ 5 mm |
 | **T2** | Tumor $\le$ 2 cm, DOI > 5 mm **OR** Tumor > 2 cm but $\le$ 4 cm, DOI $\le$ 10 mm |
 | **T3** | Tumor > 4 cm **OR** any tumor with DOI > 10 mm |
@@ -187,4 +185,41 @@ Since occult metastasis is high (especially in tongue >20% even in N0 neck):
 *   **Treatment:** Wide surgical excision. **Radiotherapy is controversial** (fear of anaplastic transformation).
 
 ---
-**Previous:** [[Oral Submucous Fibrosis and Lichen Planus]]  **Next:** [[Benign lesions of Oral cavity]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

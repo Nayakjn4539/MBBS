@@ -1,40 +1,38 @@
 ---
 status: pending
-tags: [Glaucoma, Pharmacology, Ophthalmology, IOP, Autonomic_Nervous_System, Prostaglandins, Beta_Blockers]
+tags: []
 subject: Ophthalmology
 topic: Glaucoma
 up: 130
 ---
 
-# [[Glaucoma]] > Medical Management of Glaucoma
+# Medical Management of Glaucoma
 
-### Medical Management of Glaucoma
-
-The primary goal of medical management in [[glaucoma]] is to lower the [[intraocular pressure]] (IOP) to a "target pressure" to prevent further damage to the [[retinal ganglion cells]] and optic nerve axons. 
+The primary goal of medical management in glaucoma is to lower the intraocular pressure (IOP) to a "target pressure" to prevent further damage to the retinal ganglion cells and optic nerve axons. 
 
 This is achieved by either **decreasing aqueous production** or **increasing aqueous outflow**.
 
 ---
 
 ### 1. Prostaglandin Analogues (PGAs)
-These are currently the **first-line drugs** of choice for [[primary open-angle glaucoma]] (POAG) due to their efficacy and once-daily dosing compliance.
+These are currently the **first-line drugs** of choice for primary open-angle glaucoma (POAG) due to their efficacy and once-daily dosing compliance.
 
 *   **Mechanism of Action:**
     *   They lower IOP by increasing **uveoscleral outflow**.
-    *   Latanoprostene bunod (Nitric oxide donating PG analog) has a dual mechanism: Latanoprost increases uveoscleral outflow, while Nitric Oxide relaxes the [[trabecular meshwork]] increasing trabecular outflow.
+    *   Latanoprostene bunod (Nitric oxide donating PG analog) has a dual mechanism: Latanoprost increases uveoscleral outflow, while Nitric Oxide relaxes the trabecular meshwork increasing trabecular outflow.
 
 *   **Common Drugs:**
-    *   [[Latanoprost]] (0.005%)
-    *   [[Bimatoprost]] (0.03%)
-    *   [[Travoprost]] (0.004%)
-    *   [[Tafluprost]] (Preservative-free).
+    *   Latanoprost (0.005%)
+    *   Bimatoprost (0.03%)
+    *   Travoprost (0.004%)
+    *   Tafluprost (Preservative-free).
 
 *   **Side Effects:**
-    *   **Ocular:** [[Conjunctival hyperemia]] (redness), stinging, **iris hyperpigmentation** (irreversible), **hypertrichosis** (growth of eyelashes), lengthening of eyelashes, and periorbital fat atrophy (deepening of the upper eyelid sulcus).
-    *   **Significant Complications:** Reactivation of [[herpes keratitis]] and **Cystoid Macular Edema ([[CME]])**, especially in aphakic/pseudophakic eyes.
+    *   **Ocular:** Conjunctival hyperemia (redness), stinging, **iris hyperpigmentation** (irreversible), **hypertrichosis** (growth of eyelashes), lengthening of eyelashes, and periorbital fat atrophy (deepening of the upper eyelid sulcus).
+    *   **Significant Complications:** Reactivation of herpes keratitis and **Cystoid Macular Edema ([[Cystoid Macular Edema|CME]])**, especially in aphakic/pseudophakic eyes.
 
 *   **Clinical Implications:**
-    *   **Contraindicated** in active [[uveitis]] and patients with a history of herpetic keratitis.
+    *   **Contraindicated** in active [[Anterior Uveitis|uveitis]] and patients with a history of herpetic keratitis.
     *   Avoid in unilateral treatment if cosmetic side effects (heterochromia, lash growth) are a concern for the patient.
 
 ---
@@ -46,8 +44,8 @@ Formerly the gold standard, now often used as a second-line or adjunctive therap
     *   Decrease **aqueous humour production** by blocking beta receptors in the non-pigmented epithelium of the [[ciliary body]].
 
 *   **Classification:**
-    1.  **Non-Selective (Block $\beta_1$ and $\beta_2$):** [[Timolol]], [[Levobunolol]], [[Metipranolol]], [[Carteolol]].
-    2.  **Cardioselective (Block $\beta_1$):** [[Betaxolol]].
+    1.  **Non-Selective (Block $\beta_1$ and $\beta_2$):** Timolol, Levobunolol, Metipranolol, Carteolol.
+    2.  **Cardioselective (Block $\beta_1$):** Betaxolol.
 
 *   **Side Effects:**
     *   **Systemic:** **Bronchospasm** (can precipitate status asthmaticus), **bradycardia**, heart block, hypotension, fatigue, depression, lethargy, decreased libido.
@@ -67,8 +65,8 @@ Formerly the gold standard, now often used as a second-line or adjunctive therap
     *   Apraclonidine acts primarily by decreasing production.
 
 *   **Drugs:**
-    *   [[Brimonidine]] (0.2%): Highly selective alpha-2 agonist. Also exhibits **neuroprotective** properties.
-    *   [[Apraclonidine]] (0.5%, 1%): Primarily used to prevent IOP spikes after laser procedures (e.g., [[laser iridotomy]]).
+    *   Brimonidine (0.2%): Highly selective alpha-2 agonist. Also exhibits **neuroprotective** properties.
+    *   Apraclonidine (0.5%, 1%): Primarily used to prevent IOP spikes after laser procedures (e.g., laser iridotomy).
 
 *   **Side Effects:**
     *   **Ocular:** Allergic **follicular conjunctivitis** (delayed type IV hypersensitivity), lid retraction (Apraclonidine), mydriasis.
@@ -82,11 +80,11 @@ Formerly the gold standard, now often used as a second-line or adjunctive therap
 
 ### 4. Carbonic Anhydrase Inhibitors (CAIs)
 *   **Mechanism of Action:**
-    *   Inhibit the enzyme [[carbonic anhydrase]] (isoenzyme II) in the ciliary epithelium, reducing bicarbonate formation and thus **decreasing aqueous secretion**.
+    *   Inhibit the enzyme carbonic anhydrase (isoenzyme II) in the ciliary epithelium, reducing bicarbonate formation and thus **decreasing aqueous secretion**.
 
 *   **Types:**
-    *   **Topical:** [[Dorzolamide]], [[Brinzolamide]].
-    *   **Systemic (Oral/IV):** [[Acetazolamide]], [[Methazolamide]].
+    *   **Topical:** Dorzolamide, Brinzolamide.
+    *   **Systemic (Oral/IV):** [[Acetazolamide]], Methazolamide.
 
 *   **Side Effects:**
     *   **Topical:** Stinging/burning, bitter taste, superficial punctate keratitis (SPK), blurred vision.
@@ -101,10 +99,10 @@ Formerly the gold standard, now often used as a second-line or adjunctive therap
 
 ### 5. Parasympathomimetics (Miotics)
 *   **Mechanism of Action:**
-    *   Stimulate muscarinic receptors causing contraction of the longitudinal muscle of the ciliary body. This pulls on the **scleral spur**, opening the [[trabecular meshwork]] and increasing **trabecular (conventional) outflow**.
-    *   Also causes miosis (pupil constriction), pulling the peripheral iris away from the trabecular meshwork in [[angle-closure glaucoma]].
+    *   Stimulate muscarinic receptors causing contraction of the longitudinal muscle of the ciliary body. This pulls on the **scleral spur**, opening the trabecular meshwork and increasing **trabecular (conventional) outflow**.
+    *   Also causes miosis (pupil constriction), pulling the peripheral iris away from the trabecular meshwork in angle-closure glaucoma.
 
-*   **Drug:** [[Pilocarpine]] (1%, 2%, 4%).
+*   **Drug:** [[Cholinergic Drugs|Pilocarpine]] (1%, 2%, 4%).
 
 *   **Side Effects:**
     *   **Ocular:** **Brow ache** (ciliary muscle spasm), induced myopia (accommodation spasm), dimness of vision (small pupil), **cataract**, **retinal detachment**, iris cysts.
@@ -137,7 +135,7 @@ Formerly the gold standard, now often used as a second-line or adjunctive therap
 ---
 
 ### 7. Rho Kinase Inhibitors (Novel Class)
-*   **Drug:** [[Netarsudil]].
+*   **Drug:** Netarsudil.
 *   **Mechanism of Action:**
     *   Increases **trabecular outflow** by relaxing the trabecular meshwork (actin-myosin contraction inhibition).
     *   Decreases episcleral venous pressure.
@@ -165,4 +163,41 @@ Formerly the gold standard, now often used as a second-line or adjunctive therap
 *   **L**atanoprost side effects: **L**ash growth, **L**ighter becoming darker (Iris pigmentation).
 
 ---
-**Previous:** [[Buphthalmos]]  **Next:** [[Surgical Management]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

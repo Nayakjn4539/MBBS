@@ -5,12 +5,8 @@ subject: Ophthalmology
 topic: Neuro-Ophthalmology
 up: 171
 ---
-
-# [[Neuro-Ophthalmology]] > Anterior Ischemic Optic Neuropathy
-
-# Anterior Ischemic Optic Neuropathy (AION)
-
-[[Anterior Ischemic Optic Neuropathy]] (AION) is a segmental or generalized infarction within the prelaminar or laminar portion of the [[optic nerve]] caused by occlusion of the [[short posterior ciliary arteries]] (SPCAs). It represents a form of [[stroke]] affecting the [[optic nerve head]].
+# Anterior Ischemic Optic Neuropathy
+Anterior Ischemic Optic Neuropathy (AION) is a segmental or generalized infarction within the prelaminar or laminar portion of the [[optic nerve]] caused by occlusion of the short posterior ciliary arteries (SPCAs). It represents a form of [[Stroke and Rheumatic Heart Disease|stroke]] affecting the optic nerve head.
 
 It is broadly classified into two distinct clinical entities based on etiology:
 1.  **Arteritic AION (AAION):** Associated with [[Giant Cell Arteritis]].
@@ -23,16 +19,16 @@ It is broadly classified into two distinct clinical entities based on etiology:
 This is the most common form of ischemic optic neuropathy, typically affecting the middle-aged and elderly population (mean age ~60 years).
 
 #### Etiopathogenesis
-*   **Mechanism:** Infarction of the retrolaminar portion of the optic nerve head due to hypoperfusion of the [[short posterior ciliary arteries]].
-*   **"Disc at Risk":** A crucial anatomical predisposing factor. It refers to a small, crowded [[optic disc]] with a small or absent [[physiological cup]]. This structural crowding compromises blood supply when tissue edema occurs.
+*   **Mechanism:** Infarction of the retrolaminar portion of the optic nerve head due to hypoperfusion of the short posterior ciliary arteries.
+*   **"Disc at Risk":** A crucial anatomical predisposing factor. It refers to a small, crowded [[Optic disc]] with a small or absent physiological cup. This structural crowding compromises blood supply when tissue edema occurs.
 *   **Systemic Risk Factors:**
-    *   [[Hypertension]] (Major risk factor).
+    *   [[Cardiovascular Diseases|Hypertension]] (Major risk factor).
     *   [[Diabetes Mellitus]].
     *   [[Hyperlipidemia]].
-    *   [[Nocturnal hypotension]] (precipitating factor for morning vision loss).
+    *   Nocturnal hypotension (precipitating factor for morning vision loss).
     *   [[Sleep apnea]].
     *   Smoking.
-    *   Use of [[Sildenafil]] (Viagra) due to hypotensive effect.
+    *   Use of Sildenafil (Viagra) due to hypotensive effect.
     *   Post-cataract surgery.
 
 #### Clinical Features
@@ -42,17 +38,17 @@ This is the most common form of ischemic optic neuropathy, typically affecting t
     *   No premonitory symptoms (unlike AAION).
 *   **Signs:**
     *   **Visual Acuity:** Variable, can range from normal to profound loss.
-    *   **Pupils:** [[Relative Afferent Pupillary Defect]] (RAPD) is present.
-    *   **Color Vision:** Diminished in proportion to the level of visual acuity (unlike [[optic neuritis]] where color loss is disproportionately severe).
+    *   **Pupils:** Relative Afferent Pupillary Defect (RAPD) is present.
+    *   **Color Vision:** Diminished in proportion to the level of visual acuity (unlike [[Optic Neuritis]] where color loss is disproportionately severe).
     *   **Visual Fields:** **Altitudinal hemianopia** (usually inferior) is the classic defect.
 
 #### Fundus Findings
 *   **Acute Stage:**
     *   **Disc Edema:** Hyperemic (Pink) or pale swelling. Often sectoral (superior disc swelling leading to inferior field defect).
-    *   **Hemorrhages:** [[Splinter hemorrhages]] at the disc margin.
+    *   **Hemorrhages:** Splinter hemorrhages at the disc margin.
     *   **Crowded Disc:** The fellow eye usually shows a "disc at risk" (small cup).
 *   **Chronic Stage:**
-    *   Disc edema resolves into [[optic atrophy]] (pallor).
+    *   Disc edema resolves into [[Optic Atrophy]] (pallor).
     *   May present as **Pseudo-Foster Kennedy Syndrome**: One eye shows optic atrophy (old AION) and the other eye shows disc edema (fresh AION).
 
 > [!warning] Diagram Alert
@@ -62,10 +58,10 @@ This is the most common form of ischemic optic neuropathy, typically affecting t
 
 ### 2. Arteritic Anterior Ischemic Optic Neuropathy (AAION)
 
-This is an ophthalmic emergency caused by [[Giant Cell Arteritis]] (GCA), also known as [[Temporal Arteritis]]. It typically affects elderly patients (>70 years), with a female preponderance.
+This is an ophthalmic emergency caused by Giant Cell Arteritis (GCA), also known as Temporal Arteritis. It typically affects elderly patients (>70 years), with a female preponderance.
 
 #### Etiopathogenesis
-*   **Pathology:** Granulomatous inflammation of medium and small-sized arteries (vasculitis) leading to thrombotic occlusion of the [[short posterior ciliary arteries]].
+*   **Pathology:** Granulomatous inflammation of medium and small-sized arteries (vasculitis) leading to thrombotic occlusion of the short posterior ciliary arteries.
 *   **Involvement:** Often bilateral if untreated (fellow eye involvement can occur within hours to days).
 
 #### Clinical Features
@@ -74,7 +70,7 @@ This is an ophthalmic emergency caused by [[Giant Cell Arteritis]] (GCA), also k
     *   Scalp tenderness (pain on combing hair).
     *   Temporal artery tenderness or pulselessness.
     *   Malaise, weight loss, fever, night sweats.
-    *   [[Polymyalgia Rheumatica]] (joint and muscle pain).
+    *   Polymyalgia Rheumatica (joint and muscle pain).
 *   **Ocular Symptoms:**
     *   **Amaurosis Fugax:** Transient visual obscurations may precede permanent loss.
     *   **Sudden, profound visual loss:** Usually severe (Counting fingers or worse).
@@ -95,7 +91,7 @@ This is an ophthalmic emergency caused by [[Giant Cell Arteritis]] (GCA), also k
 | Feature | Non-Arteritic AION (NAION) | Arteritic AION (AAION) |
 | :--- | :--- | :--- |
 | **Age** | 40–60 years (Mean 60) | Elderly (>70 years) |
-| **Etiology** | Atherosclerosis, HTN, DM, Crowded disc | [[Giant Cell Arteritis]] |
+| **Etiology** | Atherosclerosis, HTN, DM, Crowded disc | Giant Cell Arteritis |
 | **Systemic Symptoms** | Absent | Present (Jaw claudication, scalp tenderness, weight loss) |
 | **Visual Loss** | Moderate to Severe | Severe/Profound |
 | **Disc Appearance** | **Hyperemic (Pink) edema**, Sectoral | **Chalky White (Pallid) edema**, Diffuse |
@@ -108,7 +104,7 @@ This is an ophthalmic emergency caused by [[Giant Cell Arteritis]] (GCA), also k
 ### Investigations
 
 **1. Blood Tests (Crucial for AAION):**
-*   **[[Erythrocyte Sedimentation Rate]] (ESR):** Markedly raised in AAION (often >80-100 mm/hr).
+*   **ESR (ESR):** Markedly raised in AAION (often >80-100 mm/hr).
 *   **[[C-Reactive Protein]] (CRP):** Raised in AAION. More sensitive than ESR.
 *   **Complete Blood Count:** May show thrombocytosis or anemia in GCA.
 
@@ -119,7 +115,7 @@ This is an ophthalmic emergency caused by [[Giant Cell Arteritis]] (GCA), also k
     *   **NAION:** Shows delayed disc filling but normal choroidal filling.
 
 **3. Biopsy (Gold Standard for AAION):**
-*   **[[Temporal Artery Biopsy]]:** Shows granulomatous inflammation with multinucleated giant cells and disruption of the internal elastic lamina.
+*   **Temporal Artery Biopsy:** Shows granulomatous inflammation with multinucleated giant cells and disruption of the internal elastic lamina.
 *   *Note:* Skip lesions (segmental inflammation) can occur, so a long segment biopsy is recommended.
 
 ---
@@ -146,11 +142,46 @@ This is an ophthalmic emergency caused by [[Giant Cell Arteritis]] (GCA), also k
 ---
 
 ### Clinical Implications
-*   **Differentiating from Optic Neuritis:** AION typically affects older patients ( >50 yrs) and presents with altitudinal defects and a distinct disc appearance (pale or hyperemic swelling with hemorrhages), whereas [[Optic Neuritis]] affects younger patients (20-40 yrs), presents with pain on eye movement, central scotoma, and often a normal disc (retrobulbar).
-*   **Viagra & NAION:** Patients with a "disc at risk" should be cautioned about the potential association between [[sildenafil]] and NAION.
+*   **Differentiating from Optic Neuritis:** AION typically affects older patients ( >50 yrs) and presents with altitudinal defects and a distinct disc appearance (pale or hyperemic swelling with hemorrhages), whereas Optic Neuritis affects younger patients (20-40 yrs), presents with pain on eye movement, central scotoma, and often a normal disc (retrobulbar).
+*   **Viagra & NAION:** Patients with a "disc at risk" should be cautioned about the potential association between sildenafil and NAION.
+
 
 ---
-tags: #Anterior_Ischemic_Optic_Neuropathy #AION #Giant_Cell_Arteritis #Temporal_Arteritis #Non_Arteritic_AION #Optic_Nerve #Altitudinal_Hemianopia #Neuro_Ophthalmology #Blindness
 
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
 ---
-**Previous:** [[Optic Nerve Tumours]]  **Next:** [[Toxic Ambylopias]]

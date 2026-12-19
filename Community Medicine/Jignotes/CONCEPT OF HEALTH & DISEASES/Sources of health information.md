@@ -5,12 +5,9 @@ subject: Community Medicine
 topic: CONCEPT OF HEALTH & DISEASES
 up: 11
 ---
-
-# [[CONCEPT OF HEALTH & DISEASES]] > Sources of health information
-
 # Sources of Health Information
 
-A [[Health Information System]] acts as the nervous system of public health management. It provides the data necessary for planning, implementation, and evaluation of health services.
+A Health Information System acts as the nervous system of public health management. It provides the data necessary for planning, implementation, and evaluation of health services.
 
 The sources of health statistics are varied, depending on the administrative level and the specific data required.
 
@@ -36,12 +33,12 @@ The census is the most important source of health information and provides the *
 *   **Frequency:** In India, it is conducted every **10 years** (First regular census: 1881).
 *   **Data collected:**
     *   Total population size.
-    *   Age and sex distribution (Crucial for [[Population Pyramid]]).
+    *   Age and sex distribution (Crucial for Population Pyramid).
     *   Social/Economic characteristics (Literacy, Occupation).
 *   **Limitation:** Data is available only intermittently (every decade), delaying the analysis of rapid changes.
 
 ### 2. Registration of Vital Events
-*   **Definition:** Legal registration, statistical recording, and reporting of vital events like [[Live Births]], [[Deaths]], marriages, and divorces.
+*   **Definition:** Legal registration, statistical recording, and reporting of vital events like Live Births, Deaths, marriages, and divorces.
 *   **Significance:** It keeps a continuous check on demographic changes. It is considered the foundation of vital statistics.
 *   **Legal Framework in India:** The **Registration of Births and Deaths Act, 1969** makes reporting compulsory.
     *   **Births:** Register within **21 days**.
@@ -54,7 +51,7 @@ Developed to overcome the deficiencies of the Civil Registration System. It is t
     1.  **Continuous Enumeration:** By a part-time enumerator (local resident).
     2.  **Independent Retrospective Survey:** Every 6 months by a supervisor.
 *   **Process:** The results from both methods are matched, and discrepancies are verified in the field to get an accurate count.
-*   **Key Indicators Provided:** [[Infant Mortality Rate (IMR)]], Birth Rate, Death Rate, Maternal Mortality Ratio.
+*   **Key Indicators Provided:** [[Indicators of Health\|Infant Mortality Rate (IMR)]], Birth Rate, Death Rate, Maternal Mortality Ratio.
 
 ### 4. Notification of Diseases
 *   **Purpose:** To control and prevent the spread of infectious diseases.
@@ -70,7 +67,7 @@ Developed to overcome the deficiencies of the Civil Registration System. It is t
 *   **Nature:** Constitutes a basic and primary source of information.
 *   **Data:** Discharge sheets provide info on diagnosis, length of stay, surgical procedures, and cost.
 *   **Limitations:**
-    *   Highly selective (Admission bias/ [[Berksonian Bias]]): Only severe cases reach hospitals.
+    *   Highly selective (Admission bias/ Berksonian Bias): Only severe cases reach hospitals.
     *   Denominator (population at risk) cannot be defined accurately.
     *   Not representative of the general community health status.
 
@@ -87,7 +84,7 @@ Developed to overcome the deficiencies of the Civil Registration System. It is t
 ### 8. Epidemiological Surveillance
 *   **Definition:** Continuous scrutiny of factors that determine the occurrence and distribution of disease.
 *   **Scope:** Includes monitoring mortality/morbidity reports, laboratory investigations, and field reports.
-*   **Programs:** [[Integrated Disease Surveillance Project (IDSP)]] in India integrates data from various levels.
+*   **Programs:** Integrated Disease Surveillance Project (IDSP) in India integrates data from various levels.
 
 ### 9. Population Surveys
 Surveys supplement routine statistics by providing information on health status, morbidity, and factors affecting health.
@@ -95,7 +92,7 @@ Surveys supplement routine statistics by providing information on health status,
     1.  **Health Interview Surveys:** Face-to-face (e.g., National Sample Survey Organization - NSSO).
     2.  **Health Examination Surveys:** Includes clinical/lab exams; more valid but expensive.
 *   **Major Surveys in India:**
-    *   **[[National Family Health Survey (NFHS)]]:** Provides essential data on fertility, family planning, mortality, and maternal/child health.
+    *   **[[Sources of Health Information|National Family Health Survey (NFHS)]]:** Provides essential data on fertility, family planning, mortality, and maternal/child health.
     *   **District Level Household Survey (DLHS):** Reproductive and child health data.
 
 ### 10. Other Sources
@@ -125,8 +122,43 @@ Surveys supplement routine statistics by providing information on health status,
 > [!warning] Diagram Alert
 > Flowchart showing the flow of information from the community level (Sub-center) -> PHC -> District -> State -> National Level
 
----
-tags: #HealthInformationSystem #Census #VitalStatistics #SampleRegistrationSystem #SRS #DiseaseSurveillance #HospitalRecords #NFHS #CommunityMedicine
 
 ---
-**Previous:** [[Iceberg phenomenon of disease]]  **Next:** [[DALY]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

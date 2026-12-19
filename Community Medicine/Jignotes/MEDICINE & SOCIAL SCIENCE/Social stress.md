@@ -1,12 +1,10 @@
 ---
 status: pending
-tags: [SocialStress, MentalHealth, PsychosomaticDisorders, SocialDeterminantsOfHealth, Urbanization, Hypertension]
+tags: []
 subject: Community Medicine
 topic: MEDICINE & SOCIAL SCIENCE
 up: 452
 ---
-
-# [[MEDICINE & SOCIAL SCIENCE]] > Social stress
 
 ### Social Stress
 
@@ -15,11 +13,11 @@ up: 452
 #### 1. Sources and Causes of Social Stress
 Social stress often arises in **transitional societies** (moving from traditional to modern) or when there is a discrepancy between actual and perceived demands. Key contributors include:
 
-*   **Migration and Urbanization:** The wave of migration from rural to urban areas leads to the diminution of the traditional [[family support system]]. People living in densely populated urban areas often feel a sense of isolation leading to neurosis.
+*   **Migration and Urbanization:** The wave of migration from rural to urban areas leads to the diminution of the traditional family support system. People living in densely populated urban areas often feel a sense of isolation leading to neurosis.
 *   **Technological Changes:** Rapid changes in technology require skills different from the previous generation; often the training available is inadequate, causing stress.
-*   **Economic Factors:** Commercial interests often encourage economic aspirations that are unrealistic, leading to frustration. [[Poverty]] and economic insecurity are major stressors.
+*   **Economic Factors:** Commercial interests often encourage economic aspirations that are unrealistic, leading to frustration. Poverty and economic insecurity are major stressors.
 *   **Cultural Clash:** Greater exposure to alien ideas via tourism and mass media creates a conflict between traditional values and modern lifestyles.
-*   **Social Pathological Causes:** Unhappy marriages, [[broken homes]], cruelty, rejection, and neglect are significant sources of stress.
+*   **Social Pathological Causes:** Unhappy marriages, broken homes, cruelty, rejection, and neglect are significant sources of stress.
 *   **Population Explosion:** Rapid population growth leads to greater competition among younger age groups and inadequate resources to meet needs.
 
 #### 2. Mechanism: From Stress to Disease
@@ -35,13 +33,13 @@ The pathway from social stress to physical illness involves a complex interactio
 > Social Stressors (Migration, Poverty) $\rightarrow$ Perception of Threat $\rightarrow$ Emotional Reaction (Anxiety/Fear) $\rightarrow$ Neuro-endocrine Dysregulation $\rightarrow$ Structural/Functional Organ Damage $\rightarrow$ Disease (Hypertension/Ulcer).
 
 #### 3. Health Consequences of Social Stress
-Social stress acts as a risk factor for a wide variety of conditions, often termed [[Psychosomatic disorders]] or "Stress diseases".
+Social stress acts as a risk factor for a wide variety of conditions, often termed Psychosomatic disorders or "Stress diseases".
 
 | Category | Associated Conditions |
 | :--- | :--- |
-| **Non-Communicable Diseases** | • [[Hypertension]] and [[Coronary Heart Disease]] (CHD)<br>• Peptic Ulcer<br>• Bronchial Asthma<br>• Ulcerative Colitis |
+| **Non-Communicable Diseases** | • [[Cardiovascular Diseases\|Hypertension]] and [[Atherosclerosis\|Coronary Heart Disease]] (CHD)<br>• Peptic Ulcer<br>• Bronchial Asthma<br>• Ulcerative Colitis |
 | **Mental Health** | • Neurosis and Depression<br>• Suicide<br>• Sleep disturbances |
-| **Social Deviance** | • [[Alcoholism]] and Drug Abuse<br>• Crime and Violence<br>• Juvenile Delinquency |
+| **Social Deviance** | • Alcoholism and Drug Abuse<br>• Crime and Violence<br>• Juvenile Delinquency |
 | **Accidents** | • Road traffic accidents (related to boredom, anxiety, and frustration impairing attention) |
 
 #### 4. Vulnerable Groups
@@ -56,7 +54,7 @@ Since the causation is multifactorial, the management must be holistic:
 *   **Social Support Systems:** The presence of a strong social support system (family, friends) is crucial to buffer against stress.
 *   **Improving Living Conditions:** Breaking the poverty-disease cycle and improving housing.
 *   **Mental Health Promotion:** Satisfying fundamental needs for love, security, and understanding.
-*   **Lifestyle Modification:** [[Yoga]] and meditation can be profitable in reducing stress.
+*   **Lifestyle Modification:** Medicine And Social Sciences and meditation can be profitable in reducing stress.
 
 ### Mnemonic for Sources of Social Stress: **"CHANGE"**
 *   **C**ultural clash (Tradition vs Modernity)
@@ -67,4 +65,41 @@ Since the causation is multifactorial, the management must be holistic:
 *   **E**conomic insecurity (Poverty/Unemployment)
 
 ---
-**Previous:** [[Social mobilisation]]  **Next:** [[Internship is a way of socialisation]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

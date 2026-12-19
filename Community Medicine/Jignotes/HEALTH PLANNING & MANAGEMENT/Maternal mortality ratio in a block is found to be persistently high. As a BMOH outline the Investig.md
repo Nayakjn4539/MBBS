@@ -1,12 +1,12 @@
 ---
 status: pending
-tags: [MaternalMortalityRatio, MaternalDeathReview, ThreeDelaysModel, EmergencyObstetricCare, JananiSurakshaYojana, HighRiskPregnancy, BMOH, AnemiaMuktBharat, CommunityMedicine]
+tags: []
 subject: Community Medicine
 topic: HEALTH PLANNING & MANAGEMENT
 up: 423
 ---
 
-# [[HEALTH PLANNING & MANAGEMENT]] > Maternal mortality ratio in a block is found to be persistently high. As a BMOH outline the Investigation procedure to find out the causes and Intervention to be adopted to reduce the MMR.
+# Maternal mortality ratio in a block is found to be persistently high. As a BMOH outline the Investigation procedure to find out the causes and Intervention to be adopted to reduce the MMR.
 
 ### Investigation Procedure for High Maternal Mortality Ratio (MMR)
 
@@ -14,7 +14,7 @@ As a Block Medical Officer of Health (BMOH), the investigation must focus on the
 
 **1. Data Collection and Verification**
 *   **Notification:** Ensure every maternal death (home or facility) is notified within 24 hours by the ANM/ASHA.
-*   **Verbal Autopsy:** Conduct a [[Community Based Maternal Death Review]] (CBMDR). Visit the deceased's home to interview family members using a structured format (RHIME - Representative, Re-sampled, Routine Household Interview of Mortality with Medical Evaluation) to identify social and medical causes.
+*   **Verbal Autopsy:** Conduct a Community Based Maternal Death Review (CBMDR). Visit the deceased's home to interview family members using a structured format (RHIME - Representative, Re-sampled, Routine Household Interview of Mortality with Medical Evaluation) to identify social and medical causes.
 *   **Facility Audit:** Conduct a **Facility Based Maternal Death Review (FBMDR)** for deaths occurring in the hospital to identifying gaps in treatment, referral, or supplies.
 
 **2. Identifying the "Three Delays"**
@@ -26,7 +26,7 @@ Analyze the data to pinpoint which delay contributed to the death:
 **3. Medical Cause Analysis**
 Categorize the death into Direct or Indirect obstetric causes:
 *   **Direct:** [[Postpartum Hemorrhage]] (PPH), Sepsis, Hypertensive disorders (Eclampsia), Obstructed Labor, Unsafe Abortion.
-*   **Indirect:** [[Anaemia]], Malaria, Heart disease, Hepatitis.
+*   **Indirect:** [[Definition and Classification of Anemia|Anaemia]], Malaria, Heart disease, Hepatitis.
 
 **4. Social Audit**
 Investigate social determinants like early marriage (teenage pregnancy), high parity, short birth interval, and poverty.
@@ -44,14 +44,14 @@ Interventions must be targeted at the **"3 Es"**: **E**ssential obstetric care, 
 *   **Early Registration:** Ensure 100% pregnancy registration within 12 weeks.
 *   **Quality ANC:** Minimum 4 ANC visits (ideally more). Ensure measurement of BP, Weight, and Urine (Albumin/Sugar) at every visit.
 *   **High Risk Pregnancy (HRP) Tracking:** "Name-based tracking" of HRPs (Severe anemia, Pre-eclampsia, previous CS, malpresentation) via the **Mother and Child Tracking System (MCTS)**.
-*   **PMSMA:** Implement [[Pradhan Mantri Surakshit Matritva Abhiyan]] on the 9th of every month for specialist review of high-risk cases.
+*   **PMSMA:** Implement Pradhan Mantri Surakshit Matritva Abhiyan on the 9th of every month for specialist review of high-risk cases.
 
 #### 2. Nutrition and Anaemia Control
-*   **IFA Supplementation:** Under [[Anemia Mukt Bharat]], ensure consumption of Iron and Folic Acid (IFA) tablets (100 mg elemental iron + 500 mcg folic acid) for at least 180 days.
+*   **IFA Supplementation:** Under Anemia Mukt Bharat, ensure consumption of Iron and Folic Acid (IFA) tablets (100 mg elemental iron + 500 mcg folic acid) for at least 180 days.
 *   **Deworming:** Administer Albendazole in the 2nd trimester.
 
 #### 3. Intranatal Care (Safe Delivery)
-*   **Institutional Delivery:** Promote 100% institutional deliveries using incentives from [[Janani Suraksha Yojana]] (JSY).
+*   **Institutional Delivery:** Promote 100% institutional deliveries using incentives from [[Institutional deliveries can reduce maternal mortality to a great extent\|Janani Suraksha Yojana]] (JSY).
 *   **Skilled Birth Attendance:** Ensure deliveries at home (if any) or sub-centers are conducted by **Skilled Birth Attendants (SBA)** who follow the "5 Cleans" (Clean hands, surface, blade, cord tie, cord stump).
 *   **Partograph:** Enforce the use of a [[Partograph]] to monitor labor progress and detect obstruction early.
 *   **LaQshya:** Implement **LaQshya** guidelines to improve the quality of care in labor rooms and maternity OTs.
@@ -65,7 +65,7 @@ Interventions must be targeted at the **"3 Es"**: **E**ssential obstetric care, 
 
 #### 5. Postnatal Care (PNC)
 *   **48-Hour Stay:** Ensure mother and baby stay in the facility for 48 hours post-delivery for observation.
-*   **Home Visits:** [[ASHA]] workers must conduct home visits (6 for institutional, 7 for home deliveries) under **Home Based Newborn Care (HBNC)** to check for maternal sepsis and bleeding.
+*   **Home Visits:** [[Accredited Social Health Activist|ASHA]] workers must conduct home visits (6 for institutional, 7 for home deliveries) under **Home Based Newborn Care (HBNC)** to check for maternal sepsis and bleeding.
 
 #### 6. Social and Family Planning Measures
 *   **Contraception:** Promote spacing methods (PPIUCD, Antara) to avoid "too early, too frequent, too many" pregnancies.
@@ -78,7 +78,43 @@ Interventions must be targeted at the **"3 Es"**: **E**ssential obstetric care, 
 *   **P**rocedure (Bimanual compression, Balloon tamponade)
 *   **P**roducts (Blood transfusion)
 
----
 
 ---
-**Previous:** [[In a block 40% of eligible couples are protected by modern contraceptive methods. As a BMOH outline]]  **Next:** [[There is sudden rise of infant mortality rate in a block. What are the measures you would like to ad]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

@@ -1,16 +1,16 @@
 ---
 status: pending
-tags: [BiomedicalWaste, WasteManagement, HealthHazards, ColorCoding, Incineration, Autoclaving, UniversalPrecautions, CommunityMedicine]
+tags: []
 subject: Community Medicine
 topic: HOSPITAL WASTE MANAGEMENT
 up: 330
 ---
 
-# [[HOSPITAL WASTE MANAGEMENT]] > What is biomedical waste? What are the health hazards of improper handling of biomedical waste? Briefly describe the process of disposal from generation site to point of disposal of different categories of biomedical wastes.
+# What is biomedical waste? What are the health hazards of improper handling of biomedical waste? Briefly describe the process of disposal from generation site to point of disposal of different categories of biomedical wastes.
 
 ### Definition of Biomedical Waste
 
-According to the **Bio-Medical Waste Management Rules, 2016**, [[Biomedical Waste]] is defined as "any waste, which is generated during the diagnosis, treatment or immunization of human beings or animals or research activities pertaining thereto or in the production or testing of biologicals or in health camps."
+According to the **Bio-Medical Waste Management Rules, 2016**, [[Biomedical Waste Management Rules|Biomedical Waste]] is defined as "any waste, which is generated during the diagnosis, treatment or immunization of human beings or animals or research activities pertaining thereto or in the production or testing of biologicals or in health camps."
 
 It includes categories such as human anatomical waste, animal waste, microbiology/biotechnology waste, waste sharps, discarded medicines, soiled waste, liquid waste, and incineration ash.
 
@@ -20,7 +20,7 @@ Exposure to hazardous healthcare waste can result in disease or injury. The haza
 
 1.  **Infectious Hazards:**
     *   Pathogens can enter through punctures, abrasions, mucous membranes, inhalation, or ingestion.
-    *   **Major Concern:** Transmission of **[[HIV]]**, **[[Hepatitis B]]** (HBV), and **[[Hepatitis C]]** (HCV).
+    *   **Major Concern:** Transmission of **[[HIV  AIDS|HIV]]**, **[[Hepatitis B]]** (HBV), and **[[Hepatitis C]]** (HCV).
     *   **Other infections:** Gastroenteritis (Salmonella, Shigella), Respiratory infections (TB, Strep. pneumoniae), skin infections, and meningitis.
     *   Bacteria resistant to antibiotics may spread from poorly managed waste.
 
@@ -54,10 +54,10 @@ Waste is collected in specific color-coded containers/bags as per the BMW Rules 
 
 | Color Coding | Type of Waste | Treatment and Disposal Options |
 | :--- | :--- | :--- |
-| **[[Yellow Bag]]** (Non-chlorinated plastic bags) | • **Human Anatomical Waste:** Tissues, organs, body parts, fetus.<br>• **Animal Anatomical Waste.**<br>• **Soiled Waste:** Items contaminated with blood/body fluids (cotton, dressings, plaster casts).<br>• **Expired/Discarded Medicines:** Cytotoxic drugs.<br>• **Chemical Waste** & **Chemical Liquid Waste.**<br>• **Microbiology Waste.** | • **[[Incineration]]** (High temp >1200°C)<br>• **Plasma Pyrolysis**<br>• **Deep Burial** (only in rural/remote areas). |
-| **[[Red Bag]]** (Non-chlorinated plastic bags/containers) | • **Contaminated Waste (Recyclable):** Wastes generated from disposable items such as tubing, bottles, intravenous tubes and sets, catheters, urine bags, syringes (without needles), vacutainers, and gloves. | • **[[Autoclaving]]** / Micro-waving / Hydroclaving<br>followed by<br>• **Shredding/Mutilation**<br>• Sold to authorized recyclers (for energy recovery/road making). |
-| **[[White Container]]** (Translucent, Puncture-proof, Leak-proof) | • **Waste Sharps including Metals:** Needles, syringes with fixed needles, needles from needle tip cutter, scalpels, blades.<br>*(Note: Must be tamper-proof)* | • **Autoclaving** / Dry Heat Sterilization<br>followed by<br>• **Shredding/Mutilation** or Encapsulation.<br>• Sent to iron foundries or sanitary landfill/concrete waste sharp pit. |
-| **[[Blue Container]]** (Cardboard boxes with blue marking) | • **Glassware:** Broken or discarded/contaminated glass (medicine vials, ampoules).<br>• **Metallic Body Implants.** | • Disinfection (Sodium Hypochlorite) or Autoclaving/Microwaving<br>• Then sent for **Recycling**. |
+| **Yellow Bag** (Non-chlorinated plastic bags) | • **Human Anatomical Waste:** Tissues, organs, body parts, fetus.<br>• **Animal Anatomical Waste.**<br>• **Soiled Waste:** Items contaminated with blood/body fluids (cotton, dressings, plaster casts).<br>• **Expired/Discarded Medicines:** Cytotoxic drugs.<br>• **Chemical Waste** & **Chemical Liquid Waste.**<br>• **Microbiology Waste.** | • **[[Incineration]]** (High temp >1200°C)<br>• **Plasma Pyrolysis**<br>• **Deep Burial** (only in rural/remote areas). |
+| **Red Bag** (Non-chlorinated plastic bags/containers) | • **Contaminated Waste (Recyclable):** Wastes generated from disposable items such as tubing, bottles, intravenous tubes and sets, catheters, urine bags, syringes (without needles), vacutainers, and gloves. | • **[[Sterilant vs Disinfectants\|Autoclaving]]** / Micro-waving / Hydroclaving<br>followed by<br>• **Shredding/Mutilation**<br>• Sold to authorized recyclers (for energy recovery/road making). |
+| **White Container** (Translucent, Puncture-proof, Leak-proof) | • **Waste Sharps including Metals:** Needles, syringes with fixed needles, needles from needle tip cutter, scalpels, blades.<br>*(Note: Must be tamper-proof)* | • **Autoclaving** / Dry Heat Sterilization<br>followed by<br>• **Shredding/Mutilation** or Encapsulation.<br>• Sent to iron foundries or sanitary landfill/concrete waste sharp pit. |
+| **Blue Container** (Cardboard boxes with blue marking) | • **Glassware:** Broken or discarded/contaminated glass (medicine vials, ampoules).<br>• **Metallic Body Implants.** | • Disinfection (Sodium Hypochlorite) or Autoclaving/Microwaving<br>• Then sent for **Recycling**. |
 
 *(Note: **Black Bags** are no longer used for biomedical waste; they are used for general municipal waste)*
 
@@ -92,7 +92,43 @@ Waste is collected in specific color-coded containers/bags as per the BMW Rules 
 > [!warning] Diagram Alert
 > Flowchart showing the flow of biomedical waste management: Generation -> Segregation (Color Coding) -> Collection -> Transport -> Treatment (Incineration/Autoclave) -> Disposal
 
----
 
 ---
-**Previous:** [[Name the different types of biomedical wastes generated in your hospital. Write the measures for the]]  **Next:** [[A recent public demonstration has occurred about the disposal of biomedical waste contaminating wate]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

@@ -1,16 +1,16 @@
 ---
 status: pending
-tags: [cultural_factors_in_health, social_medicine, customs_and_health, medical_sociology, health_determinants]
+tags: []
 subject: Community Medicine
 topic: MEDICINE & SOCIAL SCIENCE
 up: 454
 ---
 
-# [[MEDICINE & SOCIAL SCIENCE]] > Customs do not always have negative effect on health
+# Customs do not always have negative effect on health
 
 ### **Customs and Health: A Positive Perspective**
 
-[[Culture]] is defined as learned behavior which has been socially acquired. It plays a profound role in human health and disease. While often associated with superstition or ignorance, **not all customs and beliefs are harmful**. Many traditional practices, based on centuries of trial and error, possess positive values that promote health and prevent disease.
+Culture is defined as learned behavior which has been socially acquired. It plays a profound role in human health and disease. While often associated with superstition or ignorance, **not all customs and beliefs are harmful**. Many traditional practices, based on centuries of trial and error, possess positive values that promote health and prevent disease.
 
 ### **Classification of Customs**
 
@@ -28,13 +28,13 @@ Customs regarding health are broadly classified into four categories based on th
 The following are examples of customs that positively influence health status:
 
 #### **1. Maternal and Child Health (MCH)**
-*   **Prolonged Breastfeeding:** In many traditional Indian societies, [[breastfeeding]] is continued for a long duration. This provides essential nutrition, immunity (antibodies), and emotional bonding.
+*   **Prolonged Breastfeeding:** In many traditional Indian societies, breastfeeding is continued for a long duration. This provides essential nutrition, immunity (antibodies), and emotional bonding.
 *   **Oil Bath and Massage:** The traditional practice of giving oil massages and baths to infants improves circulation and skin health.
 *   **Sun Exposure:** The custom of exposing infants to morning sunlight helps in the synthesis of [[Vitamin D]] and prevents rickets.
 *   **Rest During Puerperium:** The custom of women going to their parents' home for delivery ensures adequate rest and reduced household workload during the late pregnancy and postpartum period.
 
 #### **2. Dietary Habits**
-*   **Vegetarianism:** In many communities (e.g., Hindu society), vegetarianism is given a place of honor. A diet rich in fibers and low in animal fat reduces the risk of [[Non-communicable diseases]] like coronary heart disease and bowel cancer.
+*   **Vegetarianism:** In many communities (e.g., Hindu society), vegetarianism is given a place of honor. A diet rich in fibers and low in animal fat reduces the risk of Non-communicable diseases like coronary heart disease and bowel cancer.
 *   **Cereals and Pulses Combination:** The habit of consuming cereals mixed with pulses (e.g., *Dal-Chawal*) improves protein quality by ensuring the presence of all essential amino acids.
 *   **Parboiling of Rice:** This traditional practice preserves water-soluble vitamins (B-complex) that are otherwise lost during the milling of raw rice.
 *   **Traditional Fermented Foods:** Foods like curd (dahi) or idli are probiotics that aid digestion.
@@ -45,8 +45,8 @@ The following are examples of customs that positively influence health status:
 *   **Washing Hands and Feet:** The custom of washing hands and feet before entering a house or eating reduces the transmission of infections.
 
 #### **4. Social and Mental Health**
-*   **Family Support System:** The [[Joint Family]] system acts as a social security net, providing care for the elderly, widows, and the sick, thereby acting as a shock absorber against mental stress.
-*   **Yoga and Meditation:** Traditional practices like [[Yoga]] and meditation are scientifically proven to reduce stress, lower blood pressure, and improve mental well-being.
+*   **Family Support System:** The [[Medicine And Social Sciences/Family\|Joint Family]] system acts as a social security net, providing care for the elderly, widows, and the sick, thereby acting as a shock absorber against mental stress.
+*   **Yoga and Meditation:** Traditional practices like Medicine And Social Sciences and meditation are scientifically proven to reduce stress, lower blood pressure, and improve mental well-being.
 
 ---
 
@@ -85,4 +85,41 @@ To remember the **Beneficial Customs**, use **"B-O-N-E-S"**:
 > Flowchart showing the classification of customs into Good, Bad, Unimportant, and Uncertain with examples for each
 
 ---
-**Previous:** [[Internship is a way of socialisation]]  **Next:** [[Crowd and mob are different]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

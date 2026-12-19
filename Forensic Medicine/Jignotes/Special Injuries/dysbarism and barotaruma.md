@@ -1,12 +1,12 @@
 ---
 status: pending
-tags: [dysbarism, barotrauma, decompression_sickness, blast_injury, air_embolism, forensic_pathology, environmental_medicine]
+tags: []
 subject: Forensic Medicine
 topic: Special Injuries
 up: 124
 ---
 
-# [[Special Injuries]] > dysbarism and barotaruma
+# dysbarism and barotaruma
 
 ### Dysbarism and Barotrauma
 
@@ -39,7 +39,7 @@ Also known as "The Bends" or "Diver's Palsy". It occurs when an individual expos
 *   **S**taggers (Spinal/CNS - Type II)
 
 #### Autopsy Findings in Decompression Sickness
-1.  **General:** [[Rigor Mortis]] appears early.
+1.  **General:** Rigor Mortis appears early.
 2.  **Skin:** Subcutaneous emphysema and patches of lividity.
 3.  **Vessels:** Bubbles of gas (nitrogen) found in veins, right side of the heart, and arteries.
 4.  **Lungs:** Congested, edematous, and may show haemorrhages.
@@ -69,8 +69,8 @@ Explosions generate a high-pressure blast wave causing specific injury patterns.
 | Category | Mechanism | Injuries |
 | :--- | :--- | :--- |
 | **Primary** | **Blast Wave** (High pressure) | **Barotrauma:** Ruptured tympanic membrane (Eardrum), **Blast Lung** (hemorrhage/edema), Bowel perforation. |
-| **Secondary** | **Flying Debris** (Shrapnel) | Penetrating injuries, lacerations, [[Bruise]]. |
-| **Tertiary** | **Wind/Displacement** | Body thrown against objects $\rightarrow$ [[Fractures]], blunt trauma. |
+| **Secondary** | **Flying Debris** (Shrapnel) | Penetrating injuries, lacerations, Bruise. |
+| **Tertiary** | **Wind/Displacement** | Body thrown against objects $\rightarrow$ Fractures, blunt trauma. |
 | **Quaternary** | **Heat/Gas** | [[Burns]], asphyxia, toxic gas inhalation. |
 
 *   **Primary Blast Injury:** Only affects gas-containing organs. The **Ear** is the most common organ injured; the **Lung** is the most common cause of death (critical organ).
@@ -112,4 +112,41 @@ While often a result of barotrauma or DCS, it can also be iatrogenic or traumati
 5.  **Criminal Abortion:** Air embolism due to syringing fluids into the uterus.
 
 ---
-**Previous:** [[Deaths from Heat]]  **Next:** [[Blast Injuries]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

@@ -1,20 +1,18 @@
 ---
 status: pending
-tags: [forensic_anthropology, stature_estimation, identification, osteometric_board, trotter_and_gleser]
+tags: []
 subject: Forensic Medicine
 topic: Identification
 up: 34
 ---
 
-# [[Identification]] > Stature Estimation from bones
-
 ### Stature Estimation from Bones
 
-Stature (Height) is one of the "Big Four" parameters of [[forensic anthropology]] used for establishing the **identity** of an individual from skeletal remains (the others being Age, Sex, and Race). The estimation is based on the principle of biological correlation, where the length of long bones is proportional to the total height of the individual.
+Stature (Height) is one of the "Big Four" parameters of forensic anthropology used for establishing the **identity** of an individual from skeletal remains (the others being Age, Sex, and Race). The estimation is based on the principle of biological correlation, where the length of long bones is proportional to the total height of the individual.
 
 #### 1. General Principles
 *   **Best Bone:** The **Femur** is the most reliable bone for stature estimation, followed by the tibia, humerus, and radius.
-*   **Measurement Tool:** Long bones are measured using an **[[osteometric board]]**.
+*   **Measurement Tool:** Long bones are measured using an **osteometric board**.
 *   **Side:** The bone from the **Right** side is preferred for measurement.
 *   **Condition:** Ideally, bones should be dry. If soft tissues/cartilage are attached, specific values must be subtracted.
 
@@ -48,7 +46,7 @@ The length of the bone (in cm) is multiplied by a specific coefficient to get th
 
 **ii. Regression Formulae**
 These are more accurate as they account for variable factors.
-*   **[[Trotter and Gleser Formulae]]:** The most widely used regression equations. They are specific for **Sex** and **Race** (White, Black, Mongoloid).
+*   **Trotter and Gleser Formulae:** The most widely used regression equations. They are specific for **Sex** and **Race** (White, Black, Mongoloid).
 *   **Karl Pearson’s Formula:** One of the oldest regression methods.
 *   **Dupertuis and Hadden:** Another set of general formulae.
 
@@ -92,4 +90,41 @@ Since dry bones lack articular cartilage and skin pads (heel/scalp):
 *   **Disarticulation:** In mass disasters or mutilated bodies, identifying matching limbs (e.g., left and right femur of same size) helps confirm if remains belong to **one or more individuals**.
 
 ---
-**Previous:** [[x- Ray based Age Estimation from bones of pelvis Ossification]]  **Next:** [[Dactylography]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

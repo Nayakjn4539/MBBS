@@ -1,16 +1,14 @@
 ---
 status: pending
-tags: [forensic_medicine, ballistics, firearm_injuries, shotgun, wound_ballistics, autopsy, medicolegal]
+tags: []
 subject: Forensic Medicine
 topic: Firearms And Ballistics
 up: 103
 ---
 
-# [[Firearms And Ballistics]] > Shotgun Wounds
+# Shotgun Wounds
 
-### **Shotgun Wounds**
-
-A [[shotgun]] is a smooth-bore firearm that discharges a charge of multiple small lead pellets (shots) instead of a single bullet. The wounding pattern produced by a shotgun is fundamentally different from rifled firearms and is entirely dependent on the **range of fire**.
+A shotgun is a smooth-bore firearm that discharges a charge of multiple small lead pellets (shots) instead of a single bullet. The wounding pattern produced by a shotgun is fundamentally different from rifled firearms and is entirely dependent on the **range of fire**.
 
 ---
 
@@ -33,7 +31,7 @@ The appearance of the entrance wound changes drastically as the distance between
 *   **Appearance:** A large, single circular or oval defect.
 *   **Margins:** Irregular, ragged, and possibly serrated ("rat-nibbled").
 *   **Skin Effects:**
-    *   **Muzzle Impression:** In tight contact shots, a [[muzzle impression]] or abrasion may be seen on the skin due to the forceful expansion of gas against the skin.
+    *   **Muzzle Impression:** In tight contact shots, a muzzle impression or abrasion may be seen on the skin due to the forceful expansion of gas against the skin.
     *   **Cherry Red Discoloration:** The tissues in the wound track may be pink/cherry red due to [[carbon monoxide]] absorption from the combustion gases.
     *   **Singeing/Burning:** Hair is burnt; skin is blackened by soot.
 *   **Skull:** If fired against the head, the explosive force of the gas can cause massive destruction, often bursting the skull open (**bursting fractures**).
@@ -42,7 +40,7 @@ The appearance of the entrance wound changes drastically as the distance between
 *   **Wound:** Still a single hole, but the margins become scalloped or crenated.
 *   **"Rat-Hole" Appearance:** At roughly **1 meter (approx. 1 yard)**, the pellets just begin to separate, creating a central hole with irregular, scalloped edges, often described as a "rat-hole".
 *   **Intermediate Targets:**
-    *   **Wad:** The [[wad]] (felt or plastic component separating powder and shot) usually enters the body through the main wound.
+    *   **Wad:** The wad (felt or plastic component separating powder and shot) usually enters the body through the main wound.
     *   **Plastic Wad Pattern:** Modern plastic wads have "petals" that open up in flight. At close range, these petals can cause a characteristic **Maltese Cross** or **cruciate abrasion** around the central hole.
 *   **Powder Marks:**
     *   **Blackening (Soot):** Visible up to 30 cm.
@@ -124,4 +122,41 @@ Unlike rifled firearms, shotgun pellets have low mass and low velocity individua
 *   **Accident:** Common in hunters (crossing fences with loaded guns) or cleaning accidents.
 
 ---
-**Previous:** [[Distance of Fire determination]]  **Next:** [[Rifled Firearm Wounds]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

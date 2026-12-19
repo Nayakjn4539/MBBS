@@ -1,16 +1,14 @@
 ---
 status: pending
-tags: [Forensic_Psychiatry, Mental_Health_Care_Act_2017, Restraint, Medical_Law, Toxicology, Positional_Asphyxia]
+tags: []
 subject: Forensic Medicine
 topic: Forensic Psychiatry
 up: 182
 ---
 
-# [[Forensic Psychiatry]] > Restraint of the Mentally ill
-
 ### **Restraint of the Mentally Ill**
 
-**Restraint** is defined as the restriction of a person's freedom of movement, physical activity, or normal access to their body. In [[Forensic Psychiatry]], this involves both physical/chemical control of a violent patient and the legal detention of a patient in a psychiatric facility.
+**Restraint** is defined as the restriction of a person's freedom of movement, physical activity, or normal access to their body. In Forensic Psychiatry, this involves both physical/chemical control of a violent patient and the legal detention of a patient in a psychiatric facility.
 
 ---
 
@@ -37,7 +35,7 @@ Restraint is a measure of **last resort**. It is justified only under the doctri
 *   **Protocol:**
     1.  **Least Restrictive:** Use the minimum force necessary.
     2.  **Team Approach:** Minimum 4–5 staff members (one for the head, one for each limb).
-    3.  **Position:** Supine is preferred. **Avoid Prone positioning** due to the risk of [[Positional Asphyxia]].
+    3.  **Position:** Supine is preferred. **Avoid Prone positioning** due to the risk of Positional Asphyxia.
     4.  **Monitoring:** Constant observation required. Check circulation/nerves every 15 minutes.
 
 #### **B. Chemical Restraint (Rapid Tranquillization)**
@@ -59,13 +57,13 @@ Restraint is a measure of **last resort**. It is justified only under the doctri
 
 The legal landscape shifted significantly from the **Mental Health Act (MHA) 1987** to the **Mental Healthcare Act (MHCA) 2017**.
 
-#### **A. Under Mental Healthcare Act (MHCA) 2017**
+#### **A. Under [[Mental Healthcare Act]] (MHCA) 2017**
 This act decriminalized suicide and focused on rights.
 *   **Prohibited Procedures:**
     *   **Chaining:** Keeping a patient chained is strictly prohibited.
     *   **Tonsuring:** Compulsory shaving of head.
     *   **Forced Uniforms:** Wearing uniforms is not mandatory.
-    *   **ECT:** Direct [[Electroconvulsive Therapy]] (without anesthesia/muscle relaxant) is banned. ECT is banned for minors.
+    *   **ECT:** Direct Electroconvulsive Therapy (without anesthesia/muscle relaxant) is banned. ECT is banned for minors.
 *   **Guidelines for Restraint (Section 97):**
     *   Used only to prevent **imminent harm** to self or others.
     *   Only when other less restrictive methods fail.
@@ -89,17 +87,17 @@ This act decriminalized suicide and focused on rights.
 ### **4. Medicolegal Aspects**
 
 1.  **Informed Consent:** Generally required. Exceptions involve emergencies (Doctrine of Necessity) or Supported Admissions where capacity is impaired.
-2.  **False Imprisonment:** Unjustified restraint constitutes the tort of false imprisonment (Civil) or wrongful confinement (Criminal - Sec 127 [[Bharatiya Nyaya Sanhita]] / Sec 340 IPC).
+2.  **False Imprisonment:** Unjustified restraint constitutes the tort of false imprisonment (Civil) or wrongful confinement (Criminal - Sec 127 Bharatiya Nyaya Sanhita / Sec 340 IPC).
 3.  **Documentation:** The "Golden Rule". If the reason for restraint and the monitoring log are not documented, the doctor is liable for negligence/assault.
 4.  **Civil Rights:** The insane person retains rights to property management (Court appoints Manager) and personal affairs (Court appoints Guardian) if declared incapable.
-5.  **Testamentary Capacity:** A mentally ill person can make a valid [[Will]] during a **Lucid Interval** (period of sanity).
+5.  **Testamentary Capacity:** A mentally ill person can make a valid Will during a **Lucid Interval** (period of sanity).
 
 ---
 
 ### **5. Complications of Restraint**
 
 *   **Physical:**
-    *   [[Positional Asphyxia]]: Death due to inability to breathe in a specific position (usually prone + pressure on chest).
+    *   Positional Asphyxia: Death due to inability to breathe in a specific position (usually prone + pressure on chest).
     *   **Aspiration Pneumonia:** If restrained flat on back while vomiting.
     *   **Rhabdomyolysis:** Muscle breakdown due to extreme struggling against bonds.
     *   **Fractures/Dislocations:** Especially in elderly or fragile patients.
@@ -146,4 +144,41 @@ Often relevant when a criminal claims insanity to avoid restraint/punishment.
 > *   **R** - **R**ecent/Sudden onset
 
 ---
-**Previous:** [[Testamentary Capacity]]  **Next:** [[Law regarding Poisons]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

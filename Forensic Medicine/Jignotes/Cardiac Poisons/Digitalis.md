@@ -1,16 +1,16 @@
 ---
 status: pending
-tags: [cardiac_poisons, digitalis, toxicology, forensic_medicine, digoxin, hyperkalemia, Fab_fragments, plant_poisons]
+tags: []
 subject: Forensic Medicine
 topic: Cardiac Poisons
 up: 232
 ---
 
-# [[Cardiac Poisons]] > Digitalis
+# Digitalis
 
 ### Digitalis (Foxglove)
 
-**Digitalis** refers to a group of [[cardiac glycosides]] derived from the Foxglove plant. While therapeutically used for congestive heart failure and atrial fibrillation, it has a narrow therapeutic index, making toxicity a significant medical and forensic concern.
+**Digitalis** refers to a group of cardiac glycosides derived from the Foxglove plant. While therapeutically used for congestive heart failure and atrial fibrillation, it has a narrow therapeutic index, making toxicity a significant medical and forensic concern.
 
 #### 1. Source and Active Principles
 *   **Botanical Name:** *Digitalis purpurea* (Purple Foxglove) and *Digitalis lanata* (White Foxglove).
@@ -24,7 +24,7 @@ up: 232
     *   **Digoxin** (mainly from *D. lanata*)
 
 #### 2. Mechanism of Action
-*   **Inhibition of [[Na+-K+ ATPase pump]]:** This leads to an increase in intracellular sodium, which in turn increases intracellular calcium via the Na+/Ca2+ exchanger.
+*   **Inhibition of Na+-K+ ATPase pump:** This leads to an increase in intracellular sodium, which in turn increases intracellular calcium via the Na+/Ca2+ exchanger.
 *   **Result:**
     *   Increased myocardial contractility (positive inotropic).
     *   Increased excitability of cardiac muscle (bathmotropic).
@@ -47,10 +47,10 @@ Toxicity manifests differently in acute vs. chronic poisoning.
 *   **Visual Disturbances:**
     *   **Xanthopsia** (Yellow-green vision).
     *   "Snowy" vision or halos around lights.
-    *   [[Toxic amblyopia]].
+    *   Toxic amblyopia.
 *   **CNS:** Confusion, delirium, drowsiness, headache, fatigue.
 *   **Other:** Gynecomastia (estrogen-like effect with long-term use).
-*   **Ocular:** **[[Hippus]]** (alternate dilation and constriction of pupils) may be observed.
+*   **Ocular:** **Hippus** (alternate dilation and constriction of pupils) may be observed.
 
 #### 4. Fatal Dose and Fatal Period
 | Substance | Fatal Dose |
@@ -73,11 +73,11 @@ Toxicity manifests differently in acute vs. chronic poisoning.
 #### 6. Treatment
 **A. Decontamination**
 *   **Stomach wash:** With water or tannic acid (precipitates alkaloid).
-*   **[[Activated Charcoal]]:** Single dose or multi-dose to interrupt enterohepatic circulation.
+*   **Activated Charcoal:** Single dose or multi-dose to interrupt enterohepatic circulation.
 *   **Cathartics:** To hasten evacuation.
 
 **B. Specific Antidote**
-*   **[[Digoxin-specific antibody fragments]] (Fab) / Digibind:**
+*   **Digoxin-specific antibody fragments (Fab) / Digibind:**
     *   **Mechanism:** Binds free digoxin in blood, creating a concentration gradient that pulls digoxin out of tissues.
     *   **Indications:**
         *   Life-threatening arrhythmias (VT/VF).
@@ -117,4 +117,41 @@ Toxicity manifests differently in acute vs. chronic poisoning.
 *   **N**ausea/Vomiting
 
 ---
-**Previous:** [[Nicotine]]  **Next:** [[Hydrocyanic Acid]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

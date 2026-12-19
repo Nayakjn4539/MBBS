@@ -1,17 +1,17 @@
 ---
 status: pending
-tags: [Food_Hygiene, Milk_Hygiene, Pasteurization, Phosphatase_Test, Milk_Borne_Diseases, Public_Health]
+tags: []
 subject: Community medicine - kpark
 topic: Nutrition And Health
 up: 134
 ---
 
-# [[Nutrition And Health]] > Food Hygiene and Milk Pasteurization
+# Food Hygiene and Milk Pasteurization
 
 ### Food Hygiene
 
 **Definition**
-[[Food hygiene]] is defined as all conditions and measures that are necessary during the production, processing, storage, distribution, and preparation of food to ensure that it is safe, sound, wholesome, and fit for human consumption.
+Food hygiene is defined as all conditions and measures that are necessary during the production, processing, storage, distribution, and preparation of food to ensure that it is safe, sound, wholesome, and fit for human consumption.
 
 **Primary Aim**
 To prevent [[food poisoning]] and other food-borne illnesses.
@@ -37,7 +37,7 @@ A Joint FAO/WHO Expert Committee classified milk-borne diseases as follows:
 | Category | Diseases |
 | :--- | :--- |
 | **1. Infections of Animals transmitted to Man** | **Primary Importance:** <br>• [[Tuberculosis]] (Bovine)<br>• [[Brucellosis]]<br>• Streptococcal infections<br>• Staphylococcal enterotoxin poisoning<br>• [[Salmonellosis]]<br>• [[Q Fever]]<br><br>**Lesser Importance:**<br>• Cowpox<br>• Foot and mouth disease<br>• Anthrax<br>• Leptospirosis |
-| **2. Infections Primary to Man (Transmitted via milk)** | • [[Typhoid]] and Paratyphoid fevers<br>• [[Cholera]]<br>• Shigellosis<br>• Enteropathogenic *E. coli*<br>• Diphtheria<br>• Viral Hepatitis (A & E) |
+| **2. Infections Primary to Man (Transmitted via milk)** | • [[Typhoid\|Typhoid]] and Paratyphoid fevers<br>• [[Cholera]]<br>• Shigellosis<br>• Enteropathogenic *E. coli*<br>• Diphtheria<br>• Viral Hepatitis (A & E) |
 
 > **Mnemonic for Milk-Borne Diseases (Animal to Man):**
 > **T**wo **B**ruised **S**heep **S**tanding **Q**uietly **A**re **C**ute.
@@ -50,14 +50,14 @@ A Joint FAO/WHO Expert Committee classified milk-borne diseases as follows:
 > *   **C**owpox
 
 **Clinical Relevance:**
-In India, boiling milk is a common cultural practice. This effectively kills most pathogens, which is why bovine tuberculosis is rare in humans in India despite high prevalence in cattle. However, consumption of raw milk or products like unpasteurized cheese poses a significant risk for [[Brucellosis]] and Q Fever.
+In India, boiling milk is a common cultural practice. This effectively kills most pathogens, which is why bovine tuberculosis is rare in humans in India despite high prevalence in cattle. However, consumption of raw milk or products like unpasteurized cheese poses a significant risk for Brucellosis and Q Fever.
 
 ---
 
 ### Pasteurization of Milk
 
 **Definition**
-[[Pasteurization]] is the heating of milk to such temperatures and for such periods of time as are required to destroy any pathogens that may be present while causing minimal changes in the composition, flavour, and nutritive value.
+[[Food Hygiene and Milk Pasteurization|Pasteurization]] is the heating of milk to such temperatures and for such periods of time as are required to destroy any pathogens that may be present while causing minimal changes in the composition, flavour, and nutritive value.
 
 **Objectives**
 1.   To destroy pathogenic organisms (It kills nearly 90% of bacteria).
@@ -80,7 +80,7 @@ In India, boiling milk is a common cultural practice. This effectively kills mos
 
 #### Tests for Pasteurized Milk
 
-1.  **[[Phosphatase Test]] (Efficiency Test):**
+1.  **Phosphatase Test (Efficiency Test):**
     *   **Principle:** The enzyme phosphatase (naturally present in raw milk) is destroyed at temperatures slightly higher than those required to kill the most heat-resistant pathogen (*Mycobacterium tuberculosis*).
     *   **Result:** If phosphatase is present (Positive test), it implies the milk was not properly pasteurized or was re-contaminated with raw milk.
     *   **Interpretation:** A negative phosphatase test indicates satisfactory pasteurization.
@@ -109,4 +109,41 @@ In India, boiling milk is a common cultural practice. This effectively kills mos
 | **Proteins** | Lactalbumin/Lactoglobulin not coagulated | Coagulated (form scum) |
 
 ---
-**Previous:** [[Nutritional Assessment of Community]]  **Next:** [[Food Adulteration and FSSAI]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

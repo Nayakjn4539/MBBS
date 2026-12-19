@@ -1,31 +1,30 @@
 ---
 status: pending
-tags: [Poliomyelitis, PostPolioResidualParalysis, PediatricOrthopaedics, LowerMotorNeuron, Deformities, TendonTransfer, TripleArthrodesis, Orthoses]
+tags: []
 subject: Orthopaedics
 topic: Pediatric Orthopaedics
 up: 156
 ---
 
-# [[Pediatric Orthopaedics]] > Poliomyelitis
 
-# [[Poliomyelitis]] and Post-Polio Residual Paralysis ([[PPRP]])
+# Poliomyelitis and Post-Polio Residual Paralysis (PPRP)
 
 ### Definition and Epidemiology
-[[Poliomyelitis]] is an acute infectious viral disease caused by the **Poliovirus** (an Enterovirus of the Picornaviridae family). It specifically targets the **[[Anterior Horn Cells]]** of the spinal cord and the brainstem, leading to flaccid paralysis. While the acute infection is self-limiting, the sequelae causing permanent disability is termed **[[Post-Polio Residual Paralysis]] (PPRP)**.
+Poliomyelitis is an acute infectious viral disease caused by the **Poliovirus** (an Enterovirus of the Picornaviridae family). It specifically targets the **Anterior Horn Cells** of the spinal cord and the brainstem, leading to flaccid paralysis. While the acute infection is self-limiting, the sequelae causing permanent disability is termed **Post-Polio Residual Paralysis (PPRP)**.
 
 *   **Causative Agent:** Poliovirus Types 1 (Brunhilde - most common/severe), 2 (Leon), and 3 (Lansing).
 *   **Transmission:** Feco-oral route or droplet infection.
-*   **Target Tissue:** [[Anterior Horn Cells]] (Motor neurons) in the spinal cord and brainstem. Sensory nerves are **spared**.
+*   **Target Tissue:** Anterior Horn Cells (Motor neurons) in the spinal cord and brainstem. Sensory nerves are **spared**.
 
 ### Pathogenesis
 1.  **Entry:** Virus enters via the alimentary tract.
 2.  **Viremia:** Multiplies in lymphoid tissue (Peyer's patches) $\rightarrow$ Bloodstream.
 3.  **Neural Invasion:** Crosses the blood-brain barrier to reach the CNS.
-4.  **Neuronal Destruction:** Chromatolysis and destruction of [[Anterior Horn Cells]].
+4.  **Neuronal Destruction:** Chromatolysis and destruction of Anterior Horn Cells.
 5.  **Wallerian Degeneration:** Peripheral nerves degenerate, leading to muscle atrophy (flaccid paralysis).
 6.  **Recovery:** Some neurons recover; adjacent neurons may send sprouts (re-innervation), but dead neurons are replaced by gliosis.
 
-**Clinical Implication:** Since the damage is to the Anterior Horn Cell, the paralysis is of the **[[Lower Motor Neuron]] (LMN)** type. It is characteristically **asymmetrical** and **patchy**.
+**Clinical Implication:** Since the damage is to the Anterior Horn Cell, the paralysis is of the **Lower Motor Neuron (LMN)** type. It is characteristically **asymmetrical** and **patchy**.
 
 ---
 
@@ -60,7 +59,7 @@ In the residual stage, the patient presents with the sequelae of the initial inf
 Deformities arise due to **Muscle Imbalance** (strong muscles pulling against weak/paralyzed ones), gravity, and posture.
 
 **A. Hip Deformities**
-*   **Flexion-Abduction-External Rotation (FABER):** Caused by contracture of the [[Iliotibial Band]] (IT Band) and Tensor Fascia Lata (TFL).
+*   **Flexion-Abduction-External Rotation (FABER):** Caused by contracture of the Iliotibial Band (IT Band) and Tensor Fascia Lata (TFL).
 *   **Gluteus Maximus Lurch:** Patient leans the trunk backward at heel strike to lock the hip in extension if extensors are weak.
 *   **Gluteus Medius Lurch (Trendelenburg Gait):** Patient leans laterally over the affected hip.
 
@@ -74,13 +73,13 @@ Deformities arise due to **Muscle Imbalance** (strong muscles pulling against we
     3.  External Rotation of the Tibia (Posterior subluxation of tibia may also occur).
 
 **C. Foot and Ankle Deformities**
-*   **[[Equinovarus]] (Clubfoot):** Most common. Due to weak peroneals and dorsiflexors.
+*   **Equinovarus (Clubfoot):** Most common. Due to weak peroneals and dorsiflexors.
 *   **Equinus:** Tight tendo-achilles.
 *   **Calcaneovalgus:** Weak gastrocnemius/soleus.
 *   **Claw Toes:** Hyperextension at MTP joints and flexion at IP joints.
 
 **D. Spinal Deformities**
-*   **[[Paralytic Scoliosis]]:** Long C-shaped curve due to asymmetrical paralysis of trunk muscles.
+*   **Paralytic Scoliosis:** Long C-shaped curve due to asymmetrical paralysis of trunk muscles.
 
 **E. Limb Length Discrepancy**
 *   The paralyzed limb undergoes trophic changes and grows slower than the normal limb, leading to **shortening**.
@@ -97,7 +96,7 @@ Deformities arise due to **Muscle Imbalance** (strong muscles pulling against we
 
 **Differential Diagnosis Table:**
 
-| Feature | [[Poliomyelitis]] | [[Guillain-Barre Syndrome]] | [[Cerebral Palsy]] | [[Spina Bifida]] |
+| Feature | Poliomyelitis | [[Poliomyelitis\|Guillain-Barre Syndrome]] | [[Cerebral Palsy]] | [[Neural Tube defects\|Spina Bifida]] |
 | :--- | :--- | :--- | :--- | :--- |
 | **Paralysis Type** | Flaccid (LMN) | Flaccid (LMN) | Spastic (UMN) | Flaccid/Spastic |
 | **Symmetry** | **Asymmetrical** | Symmetrical (Ascending) | Often symmetrical | Symmetrical |
@@ -135,13 +134,50 @@ Surgery is indicated for fixed deformities or to improve function. It is usually
 *   **Osteotomy:** To correct bony angulation.
     *   *Example:* Supracondylar extension osteotomy for flexion contracture of the knee.
 *   **Arthrodesis (Joint Fusion):** For stabilizing flail joints (usually performed after skeletal maturity, >10-12 years).
-    *   *Example:* **[[Triple Arthrodesis]]** (Fusion of Subtalar, Talonavicular, and Calcaneocuboid joints) for unstable valgus/varus foot deformities.
+    *   *Example:* **Triple Arthrodesis** (Fusion of Subtalar, Talonavicular, and Calcaneocuboid joints) for unstable valgus/varus foot deformities.
     *   *Example:* Grice-Green Extra-articular arthrodesis (for children <10 years).
-*   **Limb Lengthening:** For significant shortening (>3-4 cm) using [[Ilizarov Fixator]].
+*   **Limb Lengthening:** For significant shortening (>3-4 cm) using Ilizarov Fixator.
 
 ### Mnemonics
 *   **FABER** (Hip Deformity): **F**lexion, **AB**duction, **E**xternal **R**otation.
 *   **Triple Deformity** of Knee: **FVE** (like Five) - **F**lexion, **V**algus, **E**xternal Rotation.
 
 ---
-**Previous:** [[Cerebral Palsy]]  **Next:** [[Genu Valgum and Genu Varum]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

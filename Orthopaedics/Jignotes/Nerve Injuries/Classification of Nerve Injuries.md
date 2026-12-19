@@ -1,12 +1,12 @@
 ---
 status: pending
-tags: [peripheral_nerve_injury, seddon_classification, sunderland_classification, neurapraxia, axonotmesis, neurotmesis, wallerian_degeneration, orthopedics]
+tags: []
 subject: Orthopaedics
 topic: Nerve Injuries
 up: 199
 ---
 
-# [[Nerve Injuries]] > Classification of Nerve Injuries
+# Classification of Nerve Injuries
 
 ### Classification of Peripheral Nerve Injuries
 
@@ -17,36 +17,36 @@ Peripheral nerve injuries are classified to determine the degree of tissue damag
 ### 1. Seddon’s Classification (1943)
 Seddon described three distinct types of nerve injury based on the structural integrity of the nerve fiber.
 
-#### A. [[Neurapraxia]] (First Degree Injury)
+#### A. Neurapraxia (First Degree Injury)
 *   **Definition:** A transient physiological block in the conduction of the nerve impulse without any anatomical discontinuity or structural damage to the axon.
 *   **Pathology:**
-    *   Usually caused by mild compression or contusion (e.g., [[Saturday night palsy]], [[Crutch palsy]]).
+    *   Usually caused by mild compression or contusion (e.g., Saturday night palsy, Crutch palsy).
     *   There is segmental demyelination, but the **axon remains intact**.
     *   **No [[Wallerian degeneration]]** occurs distal to the lesion.
 *   **Clinical Features:**
     *   Motor paralysis is usually more profound than sensory loss.
     *   Autonomic function is usually preserved.
-    *   [[Tinel's sign]] is negative (no advancing regeneration).
+    *   Tinel's sign is negative (no advancing regeneration).
 *   **Prognosis:** Excellent. Spontaneous and complete recovery occurs within days to weeks (usually 6 weeks) once the cause (compression) is removed.
 
-#### B. [[Axonotmesis]] (Second Degree Injury)
-*   **Definition:** Disruption of the axons and their myelin sheaths, but the supporting connective tissue stroma ([[endoneurium]], [[perineurium]], and [[epineurium]]) remains intact.
+#### B. Axonotmesis (Second Degree Injury)
+*   **Definition:** Disruption of the axons and their myelin sheaths, but the supporting connective tissue stroma (endoneurium, perineurium, and epineurium) remains intact.
 *   **Pathology:**
-    *   Typically caused by traction or crush injuries (e.g., [[fracture]] or dislocation).
-    *   **[[Wallerian degeneration]]** occurs in the distal segment of the nerve.
+    *   Typically caused by traction or crush injuries (e.g., fracture or dislocation).
+    *   **Wallerian degeneration** occurs in the distal segment of the nerve.
     *   Because the endoneurial tubes are intact, regenerating axons are guided directly to their target organs.
 *   **Clinical Features:**
     *   Complete motor, sensory, and autonomic paralysis in the distribution of the nerve.
     *   Muscle atrophy occurs.
-    *   [[Tinel's sign]] is positive and advances distally at the rate of regeneration.
+    *   Tinel's sign is positive and advances distally at the rate of regeneration.
 *   **Prognosis:** Good. Spontaneous recovery is possible. Regeneration occurs at a rate of approximately **1 mm/day** (or 1 inch/month). Recovery follows a specific **"Motor March"** (proximal muscles recover before distal muscles).
 
-#### C. [[Neurotmesis]] (Fifth Degree Injury)
+#### C. Neurotmesis (Fifth Degree Injury)
 *   **Definition:** Complete anatomical severance or severe internal disruption of the entire nerve trunk, including axons and all connective tissue layers.
 *   **Pathology:**
     *   Caused by sharp injuries (e.g., knife cut, glass) or severe traction ruptures.
-    *   **[[Wallerian degeneration]]** occurs distally.
-    *   Due to the loss of connective tissue continuity, regenerating axons often form a disorganized mass called a **[[Neuroma]]** at the proximal stump.
+    *   **Wallerian degeneration** occurs distally.
+    *   Due to the loss of connective tissue continuity, regenerating axons often form a disorganized mass called a **Neuroma** at the proximal stump.
 *   **Clinical Features:**
     *   Total loss of motor, sensory, and autonomic function.
     *   No recovery without surgical intervention.
@@ -61,17 +61,17 @@ Seddon described three distinct types of nerve injury based on the structural in
 Sunderland expanded Seddon’s classification into five degrees to describe the involvement of the connective tissue layers more precisely. This is clinically useful for predicting prognosis in mixed injuries.
 
 #### Anatomy Recap for Sunderland's
-*   **[[Endoneurium]]:** Surrounds individual axons.
-*   **[[Perineurium]]:** Surrounds bundles of axons (fascicles).
-*   **[[Epineurium]]:** Surrounds the entire nerve trunk.
+*   **Endoneurium:** Surrounds individual axons.
+*   **Perineurium:** Surrounds bundles of axons (fascicles).
+*   **Epineurium:** Surrounds the entire nerve trunk.
 
 | Degree | Structure Injured | Structure Intact | Seddon’s Equivalent | Pathology/Prognosis |
 | :--- | :--- | :--- | :--- | :--- |
-| **First Degree** | [[Myelin]] (Conduction block) | [[Axon]], Endoneurium, Perineurium, Epineurium | **[[Neurapraxia]]** | Local demyelination. Full recovery within weeks. |
-| **Second Degree** | Axon | [[Endoneurium]], Perineurium, Epineurium | **[[Axonotmesis]]** | Wallerian degeneration occurs. Endoneurial tube guides regeneration. Complete recovery expected. |
-| **Third Degree** | Axon, Endoneurium | [[Perineurium]], Epineurium | Axonotmesis / Neurotmesis hybrid | Endoneurial disruption leads to intrafascicular fibrosis. Axons may misdirect (cross-innervation). Recovery is incomplete/imperfect. |
-| **Fourth Degree** | Axon, Endoneurium, Perineurium | [[Epineurium]] | Neurotmesis (in continuity) | Nerve trunk is physically intact but functionally ruined by severe internal scarring (**[[Neuroma in continuity]]**). No useful recovery without surgery. |
-| **Fifth Degree** | Entire Nerve Trunk | None | **[[Neurotmesis]]** | Complete transection. Requires surgical repair. |
+| **First Degree** | Myelin (Conduction block) | Axon, Endoneurium, Perineurium, Epineurium | **Neurapraxia** | Local demyelination. Full recovery within weeks. |
+| **Second Degree** | Axon | Endoneurium, Perineurium, Epineurium | **Axonotmesis** | Wallerian degeneration occurs. Endoneurial tube guides regeneration. Complete recovery expected. |
+| **Third Degree** | Axon, Endoneurium | Perineurium, Epineurium | Axonotmesis / Neurotmesis hybrid | Endoneurial disruption leads to intrafascicular fibrosis. Axons may misdirect (cross-innervation). Recovery is incomplete/imperfect. |
+| **Fourth Degree** | Axon, Endoneurium, Perineurium | Epineurium | Neurotmesis (in continuity) | Nerve trunk is physically intact but functionally ruined by severe internal scarring (**Neuroma in continuity**). No useful recovery without surgery. |
+| **Fifth Degree** | Entire Nerve Trunk | None | **Neurotmesis** | Complete transection. Requires surgical repair. |
 
 *(Note: Some texts refer to a "Sixth Degree" which represents a mixed injury where some fascicles are normal, some neurapraxic, and others severed).*
 
@@ -82,8 +82,8 @@ Sunderland expanded Seddon’s classification into five degrees to describe the 
 *   **Tinel’s Sign:**
     *   **Non-progressive:** A tingling sensation felt at the site of the lesion but not advancing distally suggests a neuroma (Grade IV or V injury) or lack of regeneration.
     *   **Progressive:** If the point of tingling advances distally over time, it indicates regenerating axons (Grade II or III).
-*   **Motor March:** In [[Axonotmesis]], muscles recover in a predictable anatomical sequence from proximal to distal. Failure of the next muscle in line to recover by the expected time (calculated at 1mm/day) suggests a more severe lesion requiring exploration.
-*   **Electromyography ([[EMG]]):**
+*   **Motor March:** In Axonotmesis, muscles recover in a predictable anatomical sequence from proximal to distal. Failure of the next muscle in line to recover by the expected time (calculated at 1mm/day) suggests a more severe lesion requiring exploration.
+*   **Electromyography (EMG):**
     *   **Neurapraxia:** No fibrillation potentials (denervation) seen after 3 weeks because the axon is intact.
     *   **Axonotmesis/Neurotmesis:** Fibrillation potentials (denervation) appear after 2–3 weeks due to Wallerian degeneration.
 
@@ -102,9 +102,9 @@ Sunderland expanded Seddon’s classification into five degrees to describe the 
 ### Mnemonics
 
 *   **S**eddon's Classification: **N-A-N**
-    *   **N**o structural damage ([[Neurapraxia]])
-    *   **A**xon only damaged ([[Axonotmesis]])
-    *   **N**o nerve continuity ([[Neurotmesis]])
+    *   **N**o structural damage (Neurapraxia)
+    *   **A**xon only damaged (Axonotmesis)
+    *   **N**o nerve continuity (Neurotmesis)
 
 *   **Sunderland's Layers:** (What is broken?)
     *   1: **C**onduction (Myelin)
@@ -114,4 +114,41 @@ Sunderland expanded Seddon’s classification into five degrees to describe the 
     *   5: **E**verything (Transection)
 
 ---
-**Previous:** [[Pes Cavus]]  **Next:** [[Wallerian Degeneration and Regeneration]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

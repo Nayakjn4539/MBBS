@@ -1,12 +1,12 @@
 ---
 status: pending
-tags: [Arsenicosis, GroundwaterContamination, WestBengalHealth, EnvironmentalHealth, PublicHealth, InorganicChemicals]
+tags: []
 subject: Community Medicine
 topic: NUTRITION AND HEALTH
 up: 282
 ---
 
-# [[NUTRITION AND HEALTH]] > Name the important inorganic chemicals of health significance present in ground water of West Bengal. Describe in brief the health effects & control measures of anyone.
+# Name the important inorganic chemicals of health significance present in ground water of West Bengal. Describe in brief the health effects & control measures of anyone.
 
 ### Important Inorganic Chemicals in Groundwater of West Bengal
 
@@ -15,12 +15,12 @@ The groundwater in West Bengal is frequently contaminated with several inorganic
 1.  **[[Arsenic]]**: The most critical public health challenge in the Gangetic delta.
 2.  **[[Fluoride]]**: Prevalent in certain districts (e.g., Bankura, Purulia, Birbhum).
 3.  **[[Iron]]**: Often found in excess, affecting water acceptability.
-4.  **[[Nitrates]]**: Usually from agricultural run-off.
+4.  **Nitrates**: Usually from agricultural run-off.
 5.  **[[Lead]]** and **Cadmium**: Trace contaminants.
 
 ---
 
-### Detailed Description: [[Arsenicosis]] (Arsenic Contamination)
+### Detailed Description: Arsenicosis (Arsenic Contamination)
 
 **Arsenic contamination** of groundwater is a major public health crisis in West Bengal. It is primarily geogenic (natural origin) in nature, where arsenic leaches from minerals/ores into the groundwater.
 
@@ -29,7 +29,7 @@ The groundwater in West Bengal is frequently contaminated with several inorganic
 *   **Permissible Limit (India):** 0.05 mg/litre (in absence of alternate sources).
 
 #### 2. Health Effects
-Chronic exposure to arsenic through drinking water leads to a condition known as **[[Arsenicosis]]**. The toxicity manifests after a long latent period (often years).
+Chronic exposure to arsenic through drinking water leads to a condition known as **Arsenicosis**. The toxicity manifests after a long latent period (often years).
 
 *   **Dermatological (Skin) Changes:**
     *   **Melanosis:** Diffuse or spotted pigmentation, often described as "Raindrop pigmentation" on the neck and chest.
@@ -38,7 +38,7 @@ Chronic exposure to arsenic through drinking water leads to a condition known as
     *   Arsenic is a known carcinogen (Group A).
     *   Long-term exposure is associated with **Skin cancer**, **Lung cancer**, and **Bladder cancer**.
 *   **Vascular Changes:**
-    *   **[[Blackfoot Disease]]**: A peripheral vascular disease leading to gangrene of the lower extremities.
+    *   **Blackfoot Disease**: A peripheral vascular disease leading to gangrene of the lower extremities.
 *   **Systemic Effects:**
     *   Liver damage (hepatomegaly), neuropathy, and cardiovascular issues.
 
@@ -68,7 +68,43 @@ To remember the features of Chronic Arsenic Poisoning: **"RAINS"**
 > [!warning] Diagram Alert
 > Map of West Bengal highlighting Arsenic affected districts
 
----
 
 ---
-**Previous:** [[Mention the causes and detrimental effects of nutritional anaemia. Describe the measures undertaken]]  **Next:** [[Enlist the disorders caused by iodine deficiency. What are the strategies to control iodine deficien]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

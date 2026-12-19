@@ -1,17 +1,17 @@
 ---
 status: pending
-tags: [Osteosarcoma, Bone_Tumors, Orthopedic_Oncology, Sunburst_Appearance, Codmans_Triangle, Neoplastic_Osteoid]
+tags: []
 subject: Orthopaedics
 topic: Bone Tumors
 up: 123
 ---
 
-# [[Bone Tumors]] > Osteosarcoma
+# Osteosarcoma
 
 ### Osteosarcoma (Osteogenic Sarcoma)
 
 #### Definition
-[[Osteosarcoma]] is a primary malignant tumor of the bone derived from primitive [[mesenchymal cells]], characterized by the formation of **neoplastic osteoid** or immature bone by the tumor cells.
+Osteosarcoma is a primary malignant tumor of the bone derived from primitive mesenchymal cells, characterized by the formation of **neoplastic osteoid** or immature bone by the tumor cells.
 
 #### Epidemiology
 *   **Incidence:** It is the **second most common** primary malignant bone tumor (after [[multiple myeloma]]) and the **most common** primary malignant bone tumor in children and adolescents.
@@ -36,14 +36,14 @@ up: 123
 Most cases of primary osteosarcoma are idiopathic, but several risk factors and pre-malignant conditions exist:
 
 1.  **Genetic Factors:**
-    *   [[Li-Fraumeni syndrome]] (p53 mutation).
+    *   [[TP53 gene#Li-Fraumeni Syndrome|Li-Fraumeni syndrome]] (p53 mutation).
     *   Hereditary [[retinoblastoma]] (Rb gene mutation).
     *   Rothmund-Thomson syndrome.
 2.  **Secondary Causes (Pre-existing Bone Pathology):**
     *   **[[Paget's disease of bone]]:** Major cause in the elderly.
     *   **Radiation exposure:** If a dose of >2000 rads is given to osteoprogenitor cells (post-irradiation sarcoma).
     *   [[Fibrous dysplasia]].
-    *   Multiple [[enchondromatosis]].
+    *   Multiple enchondromatosis.
     *   Multiple [[osteochondroma]].
 
 #### Pathology
@@ -69,8 +69,8 @@ This is the most useful initial investigation.
 *   **Location:** Metaphyseal, eccentric or central.
 *   **Bone Destruction:** Irregular areas of osteolysis ("moth-eaten" or permeative) mixed with osteosclerosis (new bone formation).
 *   **Periosteal Reaction:**
-    *   **[[Sunburst appearance]]:** Spicules of reactive bone radiating perpendicularly from the cortex due to rapid tumor growth along Sharpey's fibers.
-    *   **[[Codman's triangle]]:** A triangular area of reactive subperiosteal bone at the margin of the tumor where the periosteum is lifted by the tumor mass.
+    *   **Sunburst appearance:** Spicules of reactive bone radiating perpendicularly from the cortex due to rapid tumor growth along Sharpey's fibers.
+    *   **Codman's triangle:** A triangular area of reactive subperiosteal bone at the margin of the tumor where the periosteum is lifted by the tumor mass.
 *   **Soft Tissue Mass:** Often visible, sometimes with calcification/ossification.
 
 > [!warning] Diagram Alert
@@ -101,7 +101,7 @@ This is the most useful initial investigation.
 | Condition | Key Differentiating Features |
 | :--- | :--- |
 | **[[Ewing's Sarcoma]]** | Diaphyseal, younger age (<10), "Onion-peel" periosteal reaction, systemic symptoms (fever) common. |
-| **[[Osteomyelitis]]** | Fever, systemic toxicity, involucrum/sequestrum on X-ray. Biopsy shows inflammatory cells. |
+| **[[Infections Of Bone\|Osteomyelitis]]** | Fever, systemic toxicity, involucrum/sequestrum on X-ray. Biopsy shows inflammatory cells. |
 | **[[Myositis Ossificans]]** | History of trauma, bone formation matures from periphery to center (zoning phenomenon). |
 | **Giant Cell Tumor** | Epiphyseal location, "Soap-bubble" appearance, eccentric. |
 
@@ -111,7 +111,7 @@ The standard of care is a **multidisciplinary approach** combining chemotherapy 
 **1. Neoadjuvant Chemotherapy (Pre-operative)**
 *   **Goals:** Shrink the tumor, treat micrometastases, and facilitate limb-salvage surgery.
 *   **Duration:** Typically 8–12 weeks.
-*   **Agents:** High-dose [[Methotrexate]], [[Doxorubicin]] (Adriamycin), [[Cisplatin]], [[Ifosfamide]].
+*   **Agents:** High-dose [[Methotrexate]], [[Doxorubicin]] (Adriamycin), [[Cisplatin]], Ifosfamide.
 *   **Evaluation:** Tumor necrosis rate is assessed histologically after surgery; >90% necrosis indicates a good prognosis.
 
 **2. Surgical Resection**
@@ -132,4 +132,41 @@ The standard of care is a **multidisciplinary approach** combining chemotherapy 
     *   Elevated ALP or LDH levels.
 
 ---
-**Previous:** [[Osteoid Osteoma]]  **Next:** [[Chondrosarcoma]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

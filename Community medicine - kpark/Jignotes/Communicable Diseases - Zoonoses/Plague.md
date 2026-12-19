@@ -1,12 +1,10 @@
 ---
 status: pending
-tags: [plague, yersinia_pestis, zoonoses, communicable_diseases, xenopsylla_cheopis, bubonic_plague, pneumonic_plague, community_medicine, epidemiology]
+tags: []
 subject: Community medicine - kpark
 topic: Communicable Diseases - Zoonoses
 up: 75
 ---
-
-# [[Communicable Diseases - Zoonoses]] > Plague
 
 # Plague
 **(Synonyms: Black Death, Mahamari)**
@@ -18,7 +16,7 @@ Plague is a specific zoonosis caused by *Yersinia pestis*, primarily affecting r
 **1. Agent Factors**
 *   **Agent:** [[Yersinia pestis]] (formerly *Pasteurella pestis*).
 *   **Characteristics:** Gram-negative, non-motile coccobacillus.
-*   **Identification:** Shows **Bipolar Staining** (Safety Pin appearance) with [[Wayson's stain]] or Giemsa stain.
+*   **Identification:** Shows **Bipolar Staining** (Safety Pin appearance) with Wayson's stain or Giemsa stain.
 *   **Survival:** Can survive and multiply in the soil of rodent burrows for months.
 
 **2. Host Factors**
@@ -27,7 +25,7 @@ Plague is a specific zoonosis caused by *Yersinia pestis*, primarily affecting r
 *   **Human Host:** Accidental host. All ages/sexes susceptible. No natural immunity.
 
 **3. Vector**
-*   **Vector:** Rat flea ([[Xenopsylla cheopis]]).
+*   **Vector:** Rat flea ([[Plague|Xenopsylla cheopis]]).
 *   **Mechanism:** **Blocked Flea**. The bacilli multiply in the flea's proventriculus, blocking the gut. The starving flea bites ferociously and regurgitates bacteria into the wound.
     *   *Note:* A **partially blocked flea** is more dangerous epidemiologically than a totally blocked flea because it survives longer.
 
@@ -92,12 +90,12 @@ Treatment must begin immediately on clinical suspicion without waiting for lab c
 *   **Method:** Insufflation of rat burrows with **10% DDT dust** or BHC/Malathion (if resistant).
 
 **2. Control of Rodents**
-*   Trapping and rodenticides (e.g., [[Zinc Phosphide]]).
+*   Trapping and rodenticides (e.g., Zinc Phosphide).
 *   Sanitation measures to reduce food/shelter for rats.
 
 **3. Chemoprophylaxis**
 *   Recommended for close contacts (especially of pneumonic plague).
-*   **Drug:** [[Tetracycline]] (500 mg QID) or Doxycycline for 5–7 days.
+*   **Drug:** [[Antibacterials that Cause misreading of m-RNA|Tetracycline]] (500 mg QID) or Doxycycline for 5–7 days.
 
 **4. Vaccination**
 *   **Vaccine:** Killed vaccine (Haffkine's vaccine/Formalin killed).
@@ -110,7 +108,7 @@ Treatment must begin immediately on clinical suspicion without waiting for lab c
 
 These indices measure the density of fleas and risk of transmission.
 
-1.  **Specific Flea Index ([[Cheopis Index]]):**
+1.  **Specific Flea Index (Cheopis Index):**
     *   Average number of *X. cheopis* fleas per rat.
     *   **Significance:** An index **> 1** indicates a potential for an epidemic.
 2.  **Total Flea Index:** Average number of fleas of all species per rat.
@@ -131,4 +129,41 @@ These indices measure the density of fleas and risk of transmission.
 > Life cycle of Yersinia pestis depicting the Wild Plague cycle (wild rodents-fleas), Domestic Plague cycle (commensal rats-fleas), and Human infection routes (bite/droplet)
 
 ---
-**Previous:** [[Japanese Encephalitis (Zoonotic aspect)]]  **Next:** [[Salmonellosis]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

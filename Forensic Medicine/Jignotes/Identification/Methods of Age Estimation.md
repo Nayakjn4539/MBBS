@@ -5,17 +5,16 @@ subject: Forensic Medicine
 topic: Identification
 up: 26
 ---
-
-# [[Identification]] > Methods of Age Estimation
+# Methods of Age Estimation
 
 ### **General Considerations**
 
-Determination of age is a vital part of establishing the **[[Identity]]** of a living person or a dead body. It is required for both civil (marriage, employment, voting) and criminal purposes (rape, kidnapping, juvenile delinquency, criminal responsibility).
+Determination of age is a vital part of establishing the **Identity** of a living person or a dead body. It is required for both civil (marriage, employment, voting) and criminal purposes (rape, kidnapping, juvenile delinquency, criminal responsibility).
 
 The methods of age estimation are broadly classified into:
 1.  **Physical Examination** (Morphological features)
-2.  **Dental Examination** ([[Forensic Odontology]])
-3.  **Radiological/Skeletal Examination** ([[Ossification Centers]])
+2.  **Dental Examination** (Forensic Odontology)
+3.  **Radiological/Skeletal Examination** (Ossification Centers)
 
 ---
 
@@ -64,7 +63,7 @@ There are two sets of dentition: Temporary (Deciduous/Milk) and Permanent.
 > **MAMA Is In Pain, Papa Can Make Medicine**
 > (M1, I1, I2, P1, P2, C, M2, M3) — roughly corresponds to ages 6, 7, 8, 9, 10, 11, 12, 17-25.
 
-#### **B. Age Estimation in Adults (>25 Years): Gustafson’s Method**
+#### **B. Age Estimation in Adults (>25 Years): Gustafson’s Method**  #university
 Used for age estimation from a single tooth (preferably anterior) after 25 years. It evaluates six regressive changes.
 
 **The Six Criteria (Mnemonic: A Public Servant Can Retire Tomorrow):**
@@ -78,8 +77,8 @@ Used for age estimation from a single tooth (preferably anterior) after 25 years
 *   **Scoring:** Each factor is given a score of 0 to 3.
 *   **Formula:** Age = $11.02 + (4.56 \times Total Score) \pm 3.63$ years.
 
-**> [!warning] Diagram Alert
-> A diagram showing the longitudinal section of a tooth marking the 6 changes of Gustafson's method**
+> [!warning] Diagram Alert
+> A diagram showing the longitudinal section of a tooth marking the 6 changes of **Gustafson's method**
 
 #### **C. Other Dental Methods**
 *   **Stack's Method:** Used in infants (measuring weight and height of developing teeth).
@@ -117,8 +116,8 @@ The "Rule of Fusion" generally follows the elbow-wrist-shoulder sequence.
 | **Clavicle** | Sternal (Medial) End | **21–22 years** (ranges up to 25) |
 | **Sacrum** | Fusion of sacral vertebrae | **> 25 years** |
 
-**> [!warning] Diagram Alert
-> X-ray images of Elbow, Wrist, and Pelvis showing stages of fusion**
+> [!warning] Diagram Alert
+> X-ray images of Elbow, Wrist, and Pelvis showing stages of fusion
 
 ---
 
@@ -151,7 +150,7 @@ Examination of the ectocranial (outer) and endocranial (inner) surfaces. Fusion 
 
 Used in cases of abortion, infanticide, or stillbirth.
 
-#### **A. [[Hasse's Rule]]**
+#### **A. Hasse's Rule**
 Used to estimate fetal age from Crown-Heel length (CHL).
 *   **First 5 months:** Length (cm) = $\sqrt{Month}$
     *   *Example:* 16 cm length $\rightarrow$ $\sqrt{16} = 4$ months.
@@ -183,8 +182,43 @@ Used to estimate fetal age from Crown-Heel length (CHL).
     *   **18 years (Females):** Age limit for kidnapping; Age of consent for sex (POCSO/IPC); Age of majority.
     *   **18 years:** Juvenile Justice Act cut-off.
 
----
-tags: #identification #age_estimation #forensic_odontology #ossification_centers #gustafson_method #hasse_rule #medicolegal_age
 
 ---
-**Previous:** [[Disorders of sexual developmentdysgenesis]]  **Next:** [[Dental Age Estimation]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

@@ -1,19 +1,17 @@
 ---
 status: pending
-tags: [Tympanosclerosis, Chronic_Otitis_Media, Conductive_Hearing_Loss, Otolaryngology, Middle_Ear_Pathology]
+tags: []
 subject: ENT
 topic: Ear
 up: 32
 ---
 
-# [[Ear]] > Tympanosclerosis
-
 # Tympanosclerosis
 
 ### Definition
-[[Tympanosclerosis]] is an abnormal condition of the middle ear characterized by **hyalinization** and subsequent **calcification** of the subepithelial connective tissue. It is essentially an irreversible, non-specific end result of a healing process in response to chronic inflammation.
+Tympanosclerosis is an abnormal condition of the middle ear characterized by **hyalinization** and subsequent **calcification** of the subepithelial connective tissue. It is essentially an irreversible, non-specific end result of a healing process in response to chronic inflammation.
 
-*   **Location:** It typically affects the fibrous layer of the [[Tympanic membrane]] (TM) and the submucosa of the [[Middle ear cleft]].
+*   **Location:** It typically affects the fibrous layer of the [[Tympanic membrane]] (TM) and the submucosa of the Middle ear cleft.
 *   **Terminological Distinction:**
     *   **Myringosclerosis:** When the plaque is confined only to the tympanic membrane.
     *   **Intratympanic Tympanosclerosis:** When it involves the ossicles, ligaments, and muscle tendons.
@@ -23,10 +21,10 @@ up: 32
 ### Etiology and Risk Factors
 It is commonly a sequela of chronic inflammation or trauma. Key associations include:
 
-*   **Chronic Otitis Media:** Specifically [[Chronic Suppurative Otitis Media]] (CSOM) or recurrent infections.
-*   **Otitis Media with Effusion (OME):** Long-term [[Glue ear]].
+*   **Chronic Otitis Media:** Specifically Chronic Suppurative Otitis Media (CSOM) or recurrent infections.
+*   **Otitis Media with Effusion (OME):** Long-term Glue ear.
 *   **Surgical Trauma:**
-    *   **Ventilation Tubes ([[Grommet]]):** High correlation; patients with grommets have a 59% chance of developing plaques compared to 13% with myringotomy alone.
+    *   **Ventilation Tubes (Grommet):** High correlation; patients with grommets have a 59% chance of developing plaques compared to 13% with myringotomy alone.
     *   **Myringotomy**.
     *   **Tympanoplasty**.
 
@@ -49,18 +47,18 @@ The formation of tympanosclerosis follows a specific pathological sequence:
 *   **Hearing Loss:**
     *   **Type:** [[Conductive Hearing Loss]] (CHL).
     *   **Cause:** Occurs if the plaques involve the [[Ossicles]], ossicular ligaments, or joints, leading to **fixation** of the ossicular chain.
-    *   It can also affect the [[Oval window]] or [[Round window]].
+    *   It can also affect the Oval window or Round window.
 *   **Mixed Hearing Loss:** Rare; occurs if the inner ear is affected.
 
 #### Signs (Otoscopy)
 *   **Appearance:** Characteristic **chalky white plaques**.
 *   **Shape:** Often crescent-shaped or diffuse.
-*   **Location:** Found on the pars tensa of the [[Tympanic membrane]].
+*   **Location:** Found on the pars tensa of the Tympanic membrane.
 *   **Mobility:** May show restricted mobility on pneumatic otoscopy.
 
 > **Clinical Implication:**
 > A white patch on the eardrum is not always tympanosclerosis. The **Differential Diagnosis** for a white mass/patch includes:
-> *   [[Congenital Cholesteatoma]] (white mass *behind* an intact TM).
+> *   Congenital Cholesteatoma (white mass *behind* an intact TM).
 > *   **Otomycosis** (fungal debris, often looks like wet newspaper or cotton wool).
 > *   **Dried ear drops**.
 
@@ -85,7 +83,7 @@ Based on the aggressiveness and location, it can be classified as:
 *   **Rinne Test:** Negative (BC > AC) if ossicular fixation causes significant air-bone gap.
 *   **Weber Test:** Lateralizes to the ear with greater conductive loss.
 
-#### 2. Pure Tone Audiometry ([[PTA]])
+#### 2. Pure Tone Audiometry (PTA)
 *   Demonstrates **Conductive Hearing Loss**.
 *   Degree depends on ossicular fixation; if only the TM is involved, hearing is usually normal.
 
@@ -111,14 +109,14 @@ Surgery is indicated only if there is significant conductive hearing loss due to
 2.  **Removal of Plaques:**
     *   **Middle Ear:** Carefully removing plaques from ossicular joints or tendons to mobilize the chain.
     *   **Tympanic Membrane:** Removal is generally **avoided** or done with extreme caution, as removing the plaque often results in a large perforation.
-3.  **Ossiculoplasty:** If the ossicular chain cannot be mobilized (e.g., severe fixation of malleus or incus), ossicular reconstruction or [[Stapedectomy]] may be required.
+3.  **Ossiculoplasty:** If the ossicular chain cannot be mobilized (e.g., severe fixation of malleus or incus), ossicular reconstruction or Stapedectomy may be required.
     *   **Contraindication:** Tympanosclerosis at the round window or stapes head is often a contraindication to surgery due to poor results; hearing aids are preferred.
 
 ---
 
 ### Summary Table: Tympanosclerosis vs. Otosclerosis
 
-| Feature | [[Tympanosclerosis]] | [[Otosclerosis]] |
+| Feature | Tympanosclerosis | [[Otosclerosis]] |
 | :--- | :--- | :--- |
 | **Etiology** | Sequel to infection/trauma/grommets | Genetic/Hereditary (AD) |
 | **Site** | TM, Middle ear mucosa | Otic capsule (Fissula ante fenestram) |
@@ -129,4 +127,41 @@ Surgery is indicated only if there is significant conductive hearing loss due to
 | **Treatment** | Observation / Surgery / Hearing Aid | Stapedotomy / Sodium Fluoride |
 
 ---
-**Previous:** [[Otosclerosis]]  **Next:** [[Atelectasis]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

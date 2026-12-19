@@ -1,18 +1,16 @@
 ---
 status: pending
-tags: [asphyxia, forensic_pathology, autopsy, tardieu_spots, cyanosis, medicolegal]
+tags: []
 subject: Forensic Medicine
 topic: Asphyxia
 up: 146
 ---
 
-# [[Asphyxia]] > Autopsy findings in Asphyxia
-
 ### **Autopsy Findings in Asphyxia**
 
 Asphyxia is a condition caused by interference with the exchange of oxygen and carbon dioxide in the body. While specific types of asphyxia (like hanging or strangulation) have unique local findings, there are general pathological changes common to most asphyxial deaths.
 
-These general signs are non-specific and can appear in other modes of death (like cardiac failure), but their collective presence strongly suggests [[Asphyxia]].
+These general signs are non-specific and can appear in other modes of death (like cardiac failure), but their collective presence strongly suggests Asphyxia.
 
 > [!warning] Diagram Alert
 > A diagram showing the "Asphyxial Triad" - Cyanosis, Petechial Hemorrhages, and Visceral Congestion
@@ -23,7 +21,7 @@ These general signs are non-specific and can appear in other modes of death (lik
 
 Classically, the findings are grouped into a triad, sometimes expanded to a quintet:
 1.  **Cyanosis** (Bluish discoloration)
-2.  **Petechial Hemorrhages** ([[Tardieu Spots]])
+2.  **Petechial Hemorrhages** ([[Paltauf's Hemorrhages|Tardieu Spots]])
 3.  **Visceral Congestion**
 4.  **Postmortem Fluidity of Blood** (Dark and fluid)
 5.  **Right Ventricular Enlargement** (Cardiac dilation)
@@ -47,7 +45,7 @@ These are the signs observed on the surface of the body during the preliminary e
 
 *   **Rigor Mortis:**
     *   Generally sets in **early** and passes off early (due to violent convulsions and exhaustion of ATP before death).
-    *   Rarely, [[Cadaveric Spasm]] may be seen (e.g., grass/weeds in hand in drowning cases).
+    *   Rarely, Cadaveric Spasm may be seen (e.g., grass/weeds in hand in drowning cases).
 
 *   **Sphincter Relaxation:**
     *   Involuntary discharge of urine and feces is common due to relaxation of sphincters during the agonal phase.
@@ -63,10 +61,10 @@ Upon dissection, the internal organs reflect the physiological struggle against 
     *   The blood is usually **dark** (due to excess CO2) and **fluid** (due to release of fibrinolysins).
     *   *Note:* While traditional teaching emphasizes fluidity, modern pathology suggests this is due to fibrinolysis and is non-specific to asphyxia.
 
-*   **Respiratory System ([[Lungs]]):**
+*   **Respiratory System (Lungs):**
     *   **Congestion:** The lungs are heavy, voluminous, and deeply congested (dark red/purple).
     *   **Edema:** On cutting, a mix of blood and frothy fluid oozes out.
-    *   **Hemorrhages:** [[Tardieu spots]] (sub-pleural petechiae) are classically seen, especially in the interlobar fissures and at the back of the lungs.
+    *   **Hemorrhages:** Tardieu spots (sub-pleural petechiae) are classically seen, especially in the interlobar fissures and at the back of the lungs.
     *   **Mucosa:** The larynx, trachea, and bronchi are congested and contain bloody froth.
 
 *   **Cardiovascular System ([[Heart]]):**
@@ -116,9 +114,9 @@ Upon dissection, the internal organs reflect the physiological struggle against 
 ### **Medicolegal Aspects**
 
 1.  **Non-Specificity:** The "classic signs" of asphyxia (congestion, cyanosis, petechiae) are **not diagnostic**. They can be seen in deaths due to cardiac failure, status epilepticus, or even natural decomposition.
-2.  **Diagnosis of Exclusion:** Asphyxia is often a diagnosis of exclusion unless specific signs of mechanical interference (e.g., ligature mark in [[Hanging]], fracture of [[Hyoid bone]] in throttling) are found.
+2.  **Diagnosis of Exclusion:** Asphyxia is often a diagnosis of exclusion unless specific signs of mechanical interference (e.g., ligature mark in [[Hanging]], fracture of Hyoid bone in throttling) are found.
 3.  **Role of Alcohol/Drugs:** Always rule out intoxication which may have contributed to positional asphyxia or inability to escape choking.
-4.  **Sexual Asphyxia:** In cases of solitary accidental hanging/strangulation, look for evidence of [[Autoerotic Asphyxia]] (padding on neck, pornography, bondage).
+4.  **Sexual Asphyxia:** In cases of solitary accidental hanging/strangulation, look for evidence of Autoerotic Asphyxia (padding on neck, pornography, bondage).
 
 ---
 
@@ -131,7 +129,60 @@ To remember the findings, think of **"OXYGEN"**:
 *   **Y** - c**Y**anosis (Face/Nails).
 *   **G** - **G**orged Right Heart (Right ventricular distension).
 *   **E** - **E**dema of Lungs.
-*   **N** - **N**umerous Petechiae ([[Tardieu spots]]).
+*   **N** - **N**umerous Petechiae (Tardieu spots).
 
 ---
-**Previous:** [[Hyoid Bone Fracture analysis]]  **Next:** [[Virginity and Defloration]]
+
+```dataviewjs
+const current = dv.current();
+
+// 1. TEMPLATE PROTECTION
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+
+    // 2. CHECK FOR VALID NUMBER
+    if (!isNaN(upValue)) {
+        
+        // 3. GET SUBJECT FOLDER
+        const subjectFolder = current.file.folder.split("/")[0];
+
+        // 4. FETCH AND SORT NOTES
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        // 5. FIND NEIGHBORS
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        // 6. RENDER CLICKABLE LINKS (Pure Markdown)
+        let nav = "---\n**";
+        
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+
+        // Add spacing and a divider between the links
+        nav += "** &emsp; | &emsp; **";
+
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+
+        nav += "**";
+        dv.paragraph(nav);
+
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

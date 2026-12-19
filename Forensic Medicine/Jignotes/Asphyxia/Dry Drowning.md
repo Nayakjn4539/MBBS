@@ -1,16 +1,14 @@
 ---
 status: pending
-tags: [asphyxia, drowning, dry_drowning, forensic_pathology, autopsy_findings, laryngeal_spasm]
+tags: []
 subject: Forensic Medicine
 topic: Asphyxia
 up: 135
 ---
 
-# [[Asphyxia]] > Dry Drowning
+# Dry Drowning
 
-### **Dry Drowning**
-
-**Dry drowning** is a form of [[asphyxia]] resulting from submersion/immersion in liquid where water does not enter the lungs in significant quantities due to immediate and sustained [[laryngeal spasm]].
+**Dry drowning** is a form of asphyxia resulting from submersion/immersion in liquid where water does not enter the lungs in significant quantities due to immediate and sustained laryngeal spasm.
 
 It acts as a diagnosis of exclusion in bodies found in water.
 
@@ -20,7 +18,7 @@ The primary mechanism is **Laryngeal Spasm** (Reflex vocal cord spasm).
 2.  **Reflex:** This triggers a violent, protective laryngeal spasm to prevent water entry.
 3.  **Occlusion:** The airway is completely blocked.
 4.  **Result:** No air enters, and no water enters the lungs.
-5.  **Death:** Occurs due to acute [[asphyxia]] (Hypoxic hypoxia) and cerebral anoxia.
+5.  **Death:** Occurs due to acute asphyxia (Hypoxic hypoxia) and cerebral anoxia.
 
 #### **Causes and Predisposing Factors**
 *   **Sudden Immersion:** Unexpected fall into water (especially cold water).
@@ -39,13 +37,13 @@ Unlike typical [[wet drowning]], the findings in dry drowning are non-specific a
 
 **1. External Findings**
 *   **Froth:** Usually **absent**. If present, it is scanty (unlike the copious, fine, white leathery froth of wet drowning).
-*   **Signs of Asphyxia:** Intense cyanosis, congestion of face, and petechial hemorrhages ([[Tardieu's spots]]) are often prominent.
+*   **Signs of Asphyxia:** Intense cyanosis, congestion of face, and petechial hemorrhages ([[Paltauf's Hemorrhages|Tardieu's spots]]) are often prominent.
 *   **Hands:** May show cadaveric spasm (grasping weeds/mud), indicating the person was alive upon entry, though less common than in wet drowning.
 
 **2. Internal Findings**
 *   **Lungs:**
     *   **Not** heavy, boggy, or water-logged.
-    *   Do not show [[emphysema aquosum]] (ballooning).
+    *   Do not show emphysema aquosum (ballooning).
     *   May show congestion and oedema, but are relatively dry compared to wet drowning.
     *   **Note:** In some cases, "dry lungs" may be seen due to absorption of water into the circulation if the victim survived for a short time or resuscitation was attempted (Dry-lung drowning).
 *   **Air Passages:** Usually clear of fluid, weeds, or silt. Larynx and trachea are congested.
@@ -60,8 +58,8 @@ These tests are generally **negative** or **not useful** in dry drowning because
 
 | Test | Utility in Dry Drowning |
 | :--- | :--- |
-| **[[Diatom Test]]** | **Negative/Not Useful.** Since water does not enter alveolar-capillary barrier, diatoms do not translocate to bone marrow/organs. |
-| **[[Gettler's Test]]** (Chloride Test) | **Not Useful.** No hemodilution (fresh water) or hemoconcentration (salt water) occurs in the left heart. |
+| **Diatom Test** | **Negative/Not Useful.** Since water does not enter alveolar-capillary barrier, diatoms do not translocate to bone marrow/organs. |
+| **Gettler's Test** (Chloride Test) | **Not Useful.** No hemodilution (fresh water) or hemoconcentration (salt water) occurs in the left heart. |
 
 ---
 
@@ -71,7 +69,7 @@ These tests are generally **negative** or **not useful** in dry drowning because
 | :--- | :--- | :--- |
 | **Mechanism** | Aspiration of fluid into lungs | Laryngeal spasm blocks fluid |
 | **Froth** | Copious, fine, white, lathery | Absent or very scanty |
-| **Lungs** | Voluminous, heavy, water-logged, [[emphysema aquosum]] | Congested but not heavy/water-logged |
+| **Lungs** | Voluminous, heavy, water-logged, emphysema aquosum | Congested but not heavy/water-logged |
 | **Diatoms** | Positive in bone marrow/organs | Negative |
 | **Cause of Death** | Asphyxia + Electrolyte changes | Asphyxia (pure) |
 
@@ -90,4 +88,41 @@ These tests are generally **negative** or **not useful** in dry drowning because
 *   **Y**ields negative Diatom/Gettler tests.
 
 ---
-**Previous:** [[Wet Drowning]]  **Next:** [[Secondary Drowning]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

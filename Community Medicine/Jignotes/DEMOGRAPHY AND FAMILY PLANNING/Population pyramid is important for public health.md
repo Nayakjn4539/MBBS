@@ -1,15 +1,15 @@
 ---
 status: pending
-tags: [demography, population_pyramid, public_health, dependency_ratio, fertility_indicators]
+tags: []
 subject: Community Medicine
 topic: DEMOGRAPHY AND FAMILY PLANNING
 up: 250
 ---
 
-# [[DEMOGRAPHY AND FAMILY PLANNING]] > Population pyramid is important for public health
+# Population pyramid is important for public health
 
 ### **Definition**
-A [[Population pyramid]] (also known as an age-sex pyramid) is a graphical illustration that shows the distribution of various age groups in a population, divided by sex. It is essentially a **Double Histogram**.
+A Population pyramid (also known as an age-sex pyramid) is a graphical illustration that shows the distribution of various age groups in a population, divided by sex. It is essentially a **Double Histogram**.
 
 ### **Structure of the Pyramid**
 *   **X-axis (Horizontal):** Represents the population (either in absolute numbers or percentage).
@@ -33,22 +33,22 @@ A [[Population pyramid]] (also known as an age-sex pyramid) is a graphical illus
 The population pyramid is a vital tool for demographers and public health planners for the following reasons:
 
 **1. Interpretation of Fertility and Mortality**
-*   **Base of the Pyramid:** Indicates the [[Birth Rate]] (Fertility). A broad base suggests high fertility and a young population.
-*   **Height/Apex:** Indicates [[Life Expectancy]]. A taller pyramid suggests higher life expectancy and better health services. A rapidly tapering top indicates high mortality rates in older ages.
+*   **Base of the Pyramid:** Indicates the Birth Rate (Fertility). A broad base suggests high fertility and a young population.
+*   **Height/Apex:** Indicates [[Indicators of Health\|Life Expectancy]]. A taller pyramid suggests higher life expectancy and better health services. A rapidly tapering top indicates high mortality rates in older ages.
 
 **2. Assessment of Sex Ratio**
 *   The symmetry of the pyramid indicates the **Sex Ratio**.
 *   Ideally, the pyramid should be symmetrical. Asymmetry suggests an unfavorable sex ratio (e.g., due to female foeticide or sex-selective migration).
 
 **3. Calculation of Dependency Ratio**
-*   It allows the calculation of the [[Dependency Ratio]] (Societal Dependency Ratio).
+*   It allows the calculation of the Dependency Ratio (Societal Dependency Ratio).
 *   It visually separates the **Economically Productive** group (15–64 years) from the **Dependent** groups (0–14 years and >65 years).
 *   *Public Health Implication:* A high dependency ratio strains the health system and economy.
 
 **4. Future Planning and Forecasting**
 *   **Youth Bulge:** A broad base indicates a need for more schools, immunization programs, and pediatric health services.
 *   **Geriatric Load:** A widening apex (bulge at the top) signals a need for geriatric care, management of chronic non-communicable diseases, and pension planning.
-*   **Demographic Dividend:** A bulge in the middle age groups indicates a [[Demographic Bonus]] or dividend, where a large workforce can boost economic growth if healthy and employed.
+*   **Demographic Dividend:** A bulge in the middle age groups indicates a Demographic Bonus or dividend, where a large workforce can boost economic growth if healthy and employed.
 
 **5. Epidemiological Transition**
 *   The shape helps track the **Epidemiological Transition** of a country.
@@ -65,4 +65,41 @@ To remember the interpretation of the pyramid's shape, use **"B-H-S"**:
 Understanding the population pyramid helps in **Community Diagnosis**. For instance, a Medical Officer in a PHC area with a broad-based pyramid must prioritize MCH services (Antenatal care, Immunization). Conversely, a doctor in an area with a constrictive pyramid must focus on screening for hypertension, diabetes, and cancer (Geriatric care).
 
 ---
-**Previous:** [[NRR may be regarded superior method to GRR for measuring population growth]]  **Next:** [[Prevalence of anaemia among pregnant women is high compared to state and national average in the blo]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

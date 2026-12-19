@@ -1,18 +1,16 @@
 ---
 status: pending
-tags: [ExperimentalEpidemiology, RCT, Randomization, ClinicalTrials, Blinding, PublicHealth, CommunityMedicine, Biostatistics]
+tags: []
 subject: Community medicine - kpark
 topic: Principles Of Epidemiology And Epidemiologic Methods
 up: 28
 ---
 
-# [[Principles Of Epidemiology And Epidemiologic Methods]] > Experimental Epidemiology
-
 # Experimental Epidemiology
 
-Experimental epidemiology, often equated with **Intervention Studies**, involves the active manipulation of a variable (disease determinant) by the investigator to observe the effect on a specific outcome. Unlike [[Observational Studies]] where nature takes its course, here the investigator controls the conditions.
+Experimental epidemiology, often equated with **Intervention Studies**, involves the active manipulation of a variable (disease determinant) by the investigator to observe the effect on a specific outcome. Unlike Observational Studies where nature takes its course, here the investigator controls the conditions.
 
-It is considered the **Gold Standard** for establishing cause-and-effect relationships and evaluating the efficacy of therapeutic or preventive measures,.
+It is considered the **Gold Standard** for establishing cause-and-effect relationships and evaluating the efficacy of therapeutic or preventive measures.
 
 ---
 
@@ -33,7 +31,7 @@ It is considered the **Gold Standard** for establishing cause-and-effect relatio
 
 ### **1. Randomized Controlled Trials (RCTs)**
 
-An epidemiological experiment where subjects in a population are **randomly allocated** into groups, usually called "Study" and "Control" groups, to receive or not receive an experimental procedure,.
+An epidemiological experiment where subjects in a population are **randomly allocated** into groups, usually called "Study" and "Control" groups, to receive or not receive an experimental procedure.
 
 #### **Basic Steps of RCT**,
 > [!warning] Diagram Alert
@@ -41,14 +39,14 @@ An epidemiological experiment where subjects in a population are **randomly allo
 
 *Mnemonic: **P**lease **S**elect **R**andom **M**en **F**or **A**ssessment*
 
-1.  **Drawing up a [[Protocol]]:** Specifies aims, sample size, criteria, and procedures. Essential for standardization.
+1.  **Drawing up a Protocol:** Specifies aims, sample size, criteria, and procedures. Essential for standardization.
 2.  **Selecting Reference and Experimental Populations:**
     *   **Reference Population:** The target population to which results will be generalized.
     *   **Experimental Population:** The actual study subjects derived from the reference population. Must give **Informed Consent**.
-3.  **[[Randomization]]:** The **Heart of the Control Trial**,.
+3.  **Randomization:** The **Heart of the Control Trial**. ^f8a81d
     *   Allocates participants to Study or Control groups.
     *   Ensures every individual has an **equal and known chance** of being in either group.
-    *   **Purpose:** Eliminates **[[Selection Bias]]** and ensures **Comparability** (makes groups similar in known and unknown prognostic factors).
+    *   **Purpose:** Eliminates **Selection Bias** and ensures **Comparability** (makes groups similar in known and unknown prognostic factors).
 4.  **Manipulation (Intervention):** Deliberate application, withdrawal, or reduction of the suspected causal factor (drug/vaccine) in the experimental group.
 5.  **Follow-up:** Examination of both groups at defined intervals. Addresses **Attrition** (loss to follow-up).
 6.  **Assessment:** evaluation of the outcome in terms of:
@@ -56,7 +54,7 @@ An epidemiological experiment where subjects in a population are **randomly allo
     *   *Negative results:* e.g., Death, side effects.
 
 #### **Bias and Blinding in RCT**
-To reduce **[[Observer Bias]]** and **Subject Bias**, blinding is used,.
+To reduce **Observer Bias** and **Subject Bias**, blinding is used.
 
 | Type of Blinding | Who is Blinded? | Bias Removed |
 | :--- | :--- | :--- |
@@ -84,7 +82,7 @@ Clinical trials are a type of RCT used to evaluate new drugs.
 ### **3. Field Trials**,
 *   **Subjects:** **Healthy people** (not patients) who are presumably at risk.
 *   **Purpose:** To prevent disease (Primary Prevention).
-*   **Example:** Testing a new **[[Vaccine]]** (e.g., Salk vaccine trial for Polio).
+*   **Example:** Testing a new **Vaccine** (e.g., Salk vaccine trial for Polio).
 *   **Logistics:** Requires a huge number of subjects and is expensive compared to clinical trials.
 
 ---
@@ -108,7 +106,7 @@ Used when randomization is unethical or impossible.
 ### **Study Designs in Experimental Epidemiology**,
 
 1.  **Concurrent Parallel Design:** Comparisons made between two randomly assigned groups (Exposed vs Non-Exposed) running simultaneously.
-2.  **Cross-over Design:** The study group receives treatment, then after a **washout period**, groups are switched (Control becomes Study and vice versa). *Removes ethical concern of denying treatment*,.
+2.  **Cross-over Design:** The study group receives treatment, then after a **washout period**, groups are switched (Control becomes Study and vice versa). *Removes ethical concern of denying treatment*.
 3.  **Factorial Design:** Evaluates two interventions simultaneously.
 
 ---
@@ -116,7 +114,44 @@ Used when randomization is unethical or impossible.
 ### **Clinical Relevance**
 *   **Evidence-Based Medicine (EBM):** RCTs and Meta-analyses of RCTs provide the highest level of evidence for clinical decision-making.
 *   **Drug Approval:** No new drug can be launched in the market without passing Phase III Clinical Trials.
-*   **[[Intention to treat analysis]]:** A method in RCT analysis where subjects are analyzed according to the group they were originally assigned, regardless of whether they completed the treatment. This preserves randomization.
+*   **Intention to treat analysis:** A method in RCT analysis where subjects are analyzed according to the group they were originally assigned, regardless of whether they completed the treatment. This preserves randomization.
 
 ---
-**Previous:** [[Analytical Epidemiology]]  **Next:** [[Bias in epidemiologic Studies]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

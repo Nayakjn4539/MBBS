@@ -1,19 +1,19 @@
 ---
 status: pending
-tags: [asphyxia, strangulation, throttling, forensic_pathology, medicolegal_autopsy, hyoid_fracture, ligature_mark, mechanical_asphyxia]
+tags: []
 subject: Forensic Medicine
 topic: Asphyxia
 up: 131
 ---
 
-# [[Asphyxia]] > Strangulation
+# Strangulation
 
 ### Definition
-[[Strangulation]] is a form of violent asphyxia caused by the constriction of the neck by a ligature or other means without suspending the body. The constricting force is applied by an external agent (hand, ligature, arm, stick) rather than the weight of the victim's body.
+Strangulation is a form of violent asphyxia caused by the constriction of the neck by a ligature or other means without suspending the body. The constricting force is applied by an external agent (hand, ligature, arm, stick) rather than the weight of the victim's body.
 
 ### Classification
 1.  **Ligature Strangulation:** Constriction by a cord-like object (rope, wire, saree, etc.).
-2.  **[[Throttling]] (Manual Strangulation):** Compression of the neck by human hands.
+2.  **Throttling (Manual Strangulation):** Compression of the neck by human hands.
 3.  **Mugging:** Strangulation by holding the neck in the bend of the elbow or knee.
 4.  **Garroting:** A ligature is thrown around the neck and tightened, often with a lever or stick (Spanish Windlass) to tighten the knot.
 5.  **Bansdola:** Compression of the neck between two sticks (bamboos), one across the front and one behind, which are squeezed together.
@@ -23,8 +23,10 @@ The mechanism of death is often a combination of factors:
 1.  **Asphyxia:** Occlusion of the airway (larynx/trachea) or elevation of the tongue blocking the pharynx.
 2.  **Venous Congestion:** Occlusion of jugular veins leading to cerebral stagnation and hypoxia.
 3.  **Cerebral Ischemia/Anoxia:** Occlusion of carotid arteries cutting off blood supply to the brain.
-4.  **Reflex [[Vagal Inhibition]]:** Stimulation of the carotid sinus or vagus nerve causing sudden cardiac arrest. This accounts for about half of the deaths and may lack classic asphyxial signs.
-
+4.  **Reflex Vagal Inhibition:** Stimulation of the carotid sinus or vagus nerve causing sudden cardiac arrest. This accounts for about half of the deaths and may lack classic asphyxial signs.
+5. **Loss of Circulation:** Carotid artery compression has a major role in death by manual strangulation
+#pg
+>[!Note] Asphyxia produced by compression of the neck by human hands is called manual strangulation or Throttling. However, death occurs due to occlusion of carotid arteries. Occlusion of airway plays minor role .
 ### Autopsy Findings
 
 #### A. External Findings
@@ -42,7 +44,8 @@ The mechanism of death is often a combination of factors:
 
 **3. General Asphyxial Signs (marked in strangulation):**
 *   **Face:** Congested, puffy, swollen, and cyanosed (blue/purple).
-*   **Petechiae ([[Tardieu spots]]):** Prominent in the scalp, eyelids, conjunctivae, and face.
+*   **Petechiae ([[Paltauf's Hemorrhages|Tardieu spots]]):** Prominent in the scalp, eyelids, conjunctivae, and face. #pg 
+    >[!Note] Petechiae, Cyanosis, Congestion and edema are a/w Asphyxia, Ref: 37157 
 *   **Tongue:** Often swollen, bruised, dark-colored, and protruded; may be bitten.
 *   **Bleeding:** Bloody froth from mouth/nose and bleeding from ears may be seen.
 *   **Involuntary Discharge:** Urine and feces discharge is common.
@@ -53,7 +56,7 @@ The mechanism of death is often a combination of factors:
 *   **Carotid Arteries:** Intimal damage is rare compared to hanging, but may occur with narrow ligatures.
 
 **2. Skeletal Injuries:**
-*   **[[Hyoid Bone Fracture]]:** Occurs in 10–15% of cases (more common in the elderly due to calcification/ossification).
+*   **Hyoid Bone Fracture:** Occurs in 10–15% of cases (more common in the elderly due to calcification/ossification).
     *   **Mechanism:** Anteroposterior compression causes the greater horns to fracture with **inward displacement** (adduction fracture), unlike the outward (abduction) fracture seen in hanging.
 *   **Thyroid Cartilage:** Fracture is more common than hyoid fracture in strangulation.
 *   **Cricoid Cartilage:** Fracture is almost exclusively seen in throttling (manual strangulation).
@@ -65,7 +68,7 @@ The mechanism of death is often a combination of factors:
 
 ### Difference between Hanging and Ligature Strangulation
 
-| Feature | [[Hanging]] | [[Ligature Strangulation]] |
+| Feature | [[Hanging]] | Ligature Strangulation |
 | :--- | :--- | :--- |
 | **Constricting Force** | Weight of the body | External force (hands/ligature) |
 | **Ligature Mark Direction** | Oblique, non-continuous (gap at knot), rises to a peak | Transverse, continuous, completely encircling |
@@ -77,7 +80,7 @@ The mechanism of death is often a combination of factors:
 | **Face** | Usually pale | Congested, cyanosed, petechiae common |
 | **Involuntary Discharge** | Less common | More common (urine/feces) |
 | **Thyroid Cartilage** | Injury rare | Injury common |
-| **Carotid Intima** | Transverse tears ([[Amussat's Sign]]) common | Rare |
+| **Carotid Intima** | Transverse tears (Amussat's Sign) common | Rare |
 
 ### Medicolegal Aspects
 1.  **Homicide:** Strangulation (especially throttling) is a very common method of homicide. If a ligature is used, the presence of a complex knot (e.g., reef knot) or multiple turns suggests homicide.
@@ -102,4 +105,41 @@ The mechanism of death is often a combination of factors:
 > Comparison of ligature mark direction in hanging (oblique) vs strangulation (transverse)
 
 ---
-**Previous:** [[Judicial Hanging]]  **Next:** [[Hanging vs Strangulation]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

@@ -1,12 +1,12 @@
 ---
 status: pending
-tags: [Rabies, CommunicableDiseases, PostExposureProphylaxis, Vaccination, CommunityMedicine]
+tags: []
 subject: Community Medicine
 topic: COMMUNICABLE DISEASES
 up: 182
 ---
 
-# [[COMMUNICABLE DISEASES]] > A 10-year-old boy, scratch by street cat on left leg with oozing of scanty blood. Wound was washed casually. Write down line of management for the boy in present situation. Describe preventive measures for controlling the disease.
+# A 10-year-old boy, scratch by street cat on left leg with oozing of scanty blood. Wound was washed casually. Write down line of management for the boy in present situation. Describe preventive measures for controlling the disease.
 
 ### Line of Management
 
@@ -15,19 +15,19 @@ The clinical scenario presents a **Category III exposure** (scratch with oozing 
 **1. Local Wound Treatment (First Aid)**
 *   **Immediate Washing:** Thoroughly flush and wash the scratch wound with plenty of soap and running water for at least **15 minutes**. If soap is unavailable, use flush with water alone.,,,
 *   **Chemical Treatment:** After washing, apply a virucidal agent such as **70% alcohol**, **tincture**, or **0.01% aqueous povidone-iodine** to the wound.,,,
-*   **Avoid Suturing:** Do **not** suture the wound immediately. If suturing is unavoidable (e.g., for cosmetic reasons or heavy bleeding), it should be done 24–48 hours later, with loose sutures, *only* after infiltrating [[Rabies Immunoglobulin]] around the wound.,,,
+*   **Avoid Suturing:** Do **not** suture the wound immediately. If suturing is unavoidable (e.g., for cosmetic reasons or heavy bleeding), it should be done 24–48 hours later, with loose sutures, *only* after infiltrating [[Rabies|Rabies Immunoglobulin]] around the wound.,,,
 
 **2. Specific Immunoprophylaxis**
 Since this is a Category III exposure involving a stray animal (street cat), both **passive** (immunoglobulin) and **active** (vaccine) immunization are mandatory.
 
-*   **Passive Immunization ([[Rabies Immunoglobulin]] - RIG):**
+*   **Passive Immunization (Rabies Immunoglobulin - RIG):**
     *   **Purpose:** To neutralize the virus locally at the wound site before it enters the nerve endings.,
     *   **Dosage:** 
         *   **Human Rabies Immunoglobulin (HRIG):** 20 IU per kg body weight.,,
         *   **Equine Rabies Immunoglobulin (ERIG):** 40 IU per kg body weight (Requires prior sensitivity testing).,,
     *   **Administration:** Infiltrate as much of the calculated dose as possible **into and around the wound**. Inject the remainder intramuscularly (IM) at a site distant from the vaccine injection site (e.g., gluteal region).,,,
 
-*   **Active Immunization ([[Anti-Rabies Vaccine]] - ARV):**
+*   **Active Immunization (Anti-Rabies Vaccine - ARV):**
     *   Start immediately (Day 0). Do not wait for the animal observation period as it is a stray cat.,
     *   **Route & Site:** Intramuscular (Deltoid muscle) or Intradermal. **Never** in the gluteal region for vaccine.,,
     *   **Schedule Options:**
@@ -61,7 +61,43 @@ Since this is a Category III exposure involving a stray animal (street cat), bot
 
 **Important Note:** If the street cat can be captured and observed, and it remains healthy for **10 days**, PEP can be discontinued. However, due to the risk, prophylaxis is usually started immediately.,,
 
----
 
 ---
-**Previous:** [[One adult man has attended your hospital with complaints of fever, emaciation, abdominal swelling an]]  **Next:** [[A 25-year-old person presented in OPD of a primary health centre with cough and fever for one-month,]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

@@ -1,23 +1,22 @@
 ---
 status: pending
-tags: [MDT, Leprosy, Tuberculosis, HIV, Malaria, Pharmacology, CommunityMedicine, NTEP, NLEP]
+tags: []
 subject: Community Medicine
 topic: COMMUNICABLE DISEASES
 up: 91
 ---
 
-# [[COMMUNICABLE DISEASES]] > Multidrug therapy
 
 # Multidrug Therapy (MDT)
 
 ### **Definition and Concept**
-**Multidrug Therapy (MDT)** refers to the administration of two or more drugs in combination to treat a disease. It is the fundamental strategy (sheet-anchor) for the prevention and control of communicable diseases like [[Leprosy]], [[Tuberculosis]], and [[HIV]] at both individual and community levels.
+**Multidrug Therapy (MDT)** refers to the administration of two or more drugs in combination to treat a disease. It is the fundamental strategy (sheet-anchor) for the prevention and control of communicable diseases like [[Leprosy]], [[Tuberculosis]], and [[HIV  AIDS|HIV]] at both individual and community levels.
 
 ### **Objectives of MDT**
 The primary goals of using combination therapy are:
-1.  **Interrupt Transmission:** To render infectious patients non-infectious rapidly, breaking the chain of transmission in the community,.
-2.  **Cure the Patient:** To achieve complete bacteriological cure and prevent relapse,.
-3.  **Prevent Resistance:** To prevent the emergence of drug-resistant strains (e.g., secondary resistance) which occurs when single drugs (monotherapy) are used,.
+1.  **Interrupt Transmission:** To render infectious patients non-infectious rapidly, breaking the chain of transmission in the community.
+2.  **Cure the Patient:** To achieve complete bacteriological cure and prevent relapse.
+3.  **Prevent Resistance:** To prevent the emergence of drug-resistant strains (e.g., secondary resistance) which occurs when single drugs (monotherapy) are used.
 
 ---
 
@@ -26,8 +25,8 @@ Historically, dapsone monotherapy led to widespread resistance; thus, WHO recomm
 
 #### **Drugs Used**
 *   **[[Rifampicin]] (R):** Highly bactericidal; kills 99.9% of organisms (600 mg dose).
-*   **[[Clofazimine]] (C):** Bacteriostatic and anti-inflammatory; prevents reactions,.
-*   **[[Dapsone]] (D):** Weak bactericidal/bacteriostatic; safe in doses up to 100 mg,.
+*   **[[Clofazimine]] (C):** Bacteriostatic and anti-inflammatory; prevents reactions.
+*   **[[Dapsone]] (D):** Weak bactericidal/bacteriostatic; safe in doses up to 100 mg.
 
 **Clinical Relevance:**
 *   **Rifampicin:** Causes orange/red discoloration of urine (warn the patient!).
@@ -50,12 +49,12 @@ Treatment is based on the classification into Paucibacillary (PB) or Multibacill
 ---
 
 ### **2. MDT in Tuberculosis (NTEP)**
-Under the [[National Tuberculosis Elimination Programme]], MDT is administered via **[[DOTS]]** (Directly Observed Treatment, Short-course) to kill both rapidly multiplying bacilli and dormant "persisters",.
+Under the [[National Tuberculosis Elimination Program\|National Tuberculosis Elimination Programme]], MDT is administered via **[[DOTS]]** (Directly Observed Treatment, Short-course) to kill both rapidly multiplying bacilli and dormant "persisters".
 
 #### **Standard Regimen for Drug-Sensitive TB (Adults)**
-*   **Intensive Phase (IP):** 2 Months of **HRZE** ([[Isoniazid]], [[Rifampicin]], [[Pyrazinamide]], [[Ethambutol]]).
+*   **Intensive Phase (IP):** 2 Months of **HRZE** ([[Isoniazid]], Rifampicin, [[Pyrazinamide]], [[Ethambutol]]).
 *   **Continuation Phase (CP):** 4 Months of **HRE** (Isoniazid, Rifampicin, Ethambutol).
-*   **Fixed Dose Combinations (FDCs):** Drugs are given daily as per weight bands to improve compliance,.
+*   **Fixed Dose Combinations (FDCs):** Drugs are given daily as per weight bands to improve compliance.
 
 **Mnemonic for TB First-Line Drugs:** **RIPE**
 *   **R**ifampicin
@@ -64,14 +63,14 @@ Under the [[National Tuberculosis Elimination Programme]], MDT is administered v
 *   **E**thambutol
 
 #### **Drug Resistance**
-*   **[[MDR-TB]]:** Resistance to at least Isoniazid and Rifampicin.
-*   **[[XDR-TB]]:** MDR-TB + Resistance to any fluoroquinolone + at least one Group A drug (e.g., Bedaquiline, Linezolid),.
-*   **Treatment:** Requires longer regimens (18-20 months) or shorter oral regimens containing newer drugs like [[Bedaquiline]],.
+*   **MDR-TB:** Resistance to at least Isoniazid and Rifampicin.
+*   **[[National Tuberculosis Elimination Program|XDR-TB]]:** MDR-TB + Resistance to any fluoroquinolone + at least one Group A drug (e.g., Bedaquiline, Linezolid).
+*   **Treatment:** Requires longer regimens (18-20 months) or shorter oral regimens containing newer drugs like Bedaquiline.
 
 ---
 
 ### **3. MDT in HIV/AIDS (NACP)**
-**[[Antiretroviral Therapy]] (ART)** uses a combination of at least three ARV drugs from different classes to inhibit HIV replication and reduce viral load.
+**Antiretroviral Therapy (ART)** uses a combination of at least three ARV drugs from different classes to inhibit HIV replication and reduce viral load.
 
 #### **Preferred First-Line Regimen (Adults & Adolescents)**
 *   **TLD Regimen:** A Fixed Dose Combination (FDC) of:
@@ -83,7 +82,7 @@ Under the [[National Tuberculosis Elimination Programme]], MDT is administered v
 ---
 
 ### **4. MDT in Malaria (NVBDCP)**
-To prevent resistance in *Plasmodium falciparum*, monotherapy (artemisinin alone) is banned. **[[Artemisinin-based Combination Therapy]] (ACT)** is the standard.
+To prevent resistance in *Plasmodium falciparum*, monotherapy (artemisinin alone) is banned. **Artemisinin-based Combination Therapy (ACT)** is the standard.
 
 *   **P. falciparum (General):** Artesunate (3 days) + Sulfadoxine-Pyrimethamine (1 day) + Single dose Primaquine (Day 2).
 *   **P. falciparum (North-East India):** Artemether + Lumefantrine (ACT-AL) + Single dose Primaquine.
@@ -97,4 +96,41 @@ To prevent resistance in *Plasmodium falciparum*, monotherapy (artemisinin alone
 3.  **Reduced Failure Rates:** Combination drugs act on different metabolic pathways of the organism, reducing the chance of survival for resistant mutants.
 
 ---
-**Previous:** [[Cases and carriers of Diphtheria]]  **Next:** [[DOTS]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

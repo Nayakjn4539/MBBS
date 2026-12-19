@@ -1,16 +1,16 @@
 ---
 status: pending
-tags: [Japanese_Encephalitis, Zoonoses, Communicable_Diseases, Arbovirus, Public_Health, Vaccines, Vector_Control, Community_Medicine]
+tags: []
 subject: Community medicine - kpark
 topic: Communicable Diseases - Zoonoses
 up: 74
 ---
 
-# [[Communicable Diseases - Zoonoses]] > Japanese Encephalitis (Zoonotic aspect)
+# Japanese Encephalitis (Zoonotic aspect)
 
 ### **Japanese Encephalitis (JE)**
 
-**Japanese Encephalitis (JE)** is a mosquito-borne [[viral encephalitis]] caused by Group B arbovirus (Flavivirus). It is a classic example of a **zoonotic disease** affecting mainly animals, with humans acting as incidental hosts,.
+**Japanese Encephalitis (JE)** is a mosquito-borne viral encephalitis caused by Group B arbovirus (Flavivirus). It is a classic example of a **zoonotic disease** affecting mainly animals, with humans acting as incidental hosts.
 
 #### **1. Epidemiological Determinants**
 
@@ -23,11 +23,11 @@ up: 74
     *   **Type:** Culicine mosquitoes.
     *   **Primary Vector:** ***Culex tritaeniorhynchus***.
     *   **Other Vectors:** *Culex vishnui*, *Culex gelidus*.
-    *   **Habits:** These are zoophilic (prefer animals), **outdoor resters** (exophilic), and breed in irrigated rice fields (paddy fields),.
+    *   **Habits:** These are zoophilic (prefer animals), **outdoor resters** (exophilic), and breed in irrigated rice fields (paddy fields).
 
 *   **Host Factors (Zoonotic Cycle):**
     *   **Reservoir/Maintenance Hosts:** **Ardeid birds** (e.g., pond herons, cattle egrets) and ducks. They maintain the virus in nature.
-    *   **Amplifier Hosts:** **Pigs**. Pigs do not show overt symptoms but develop high viremia, infecting mosquitoes. They act as "amplifiers" of the virus,.
+    *   **Amplifier Hosts:** **Pigs**. Pigs do not show overt symptoms but develop high viremia, infecting mosquitoes. They act as "amplifiers" of the virus.
     *   **Incidental/Dead-End Hosts:** **Man**. Humans do not develop sufficient viremia to infect mosquitoes.
     *   **Mosquito Attractants:** Cattle and buffaloes act as attractants but are not natural hosts.
 
@@ -44,11 +44,11 @@ up: 74
     1.  **Pig — Mosquito — Pig** (Basic cycle).
     2.  **Bird — Mosquito — Bird**.
     3.  **Mosquito — Man** (Incidental).
-*   **Human-to-Human Transmission:** **No**. Man is a dead-end host. The virus is not transmitted from person to person,.
+*   **Human-to-Human Transmission:** **No**. Man is a dead-end host. The virus is not transmitted from person to person.
 *   **Seasonality:** Transmission intensifies during the rainy season (monsoon).
 
 #### **3. Incubation Period**
-*   **In Man:** **5 to 15 days**,.
+*   **In Man:** **5 to 15 days**.
 *   **Extrinsic Incubation (in mosquito):** 9 to 12 days.
 
 #### **4. Clinical Picture**
@@ -56,7 +56,7 @@ up: 74
 > [!warning] Diagram Alert
 > Iceberg phenomenon showing large base of subclinical cases and small tip of clinical encephalitis
 
-*   **Iceberg Phenomenon:** The ratio of overt disease to inapparent infection is **1:300 to 1:1000**,.
+*   **Iceberg Phenomenon:** The ratio of overt disease to inapparent infection is **1:300 to 1:1000**.
 *   **Prodromal Stage (1–6 days):** Acute onset of fever, headache, malaise, and GI disturbances.
 *   **Acute Encephalitic Stage:**
     *   High fever ($38^{\circ}C - 40.7^{\circ}C$).
@@ -69,7 +69,7 @@ up: 74
 
 #### **5. Diagnosis**
 
-*   **IgM Capture ELISA:** Detects specific IgM in **CSF** or blood within 7 days of onset (Standard diagnostic test),.
+*   **IgM Capture ELISA:** Detects specific IgM in **CSF** or blood within 7 days of onset (Standard diagnostic test).
 *   **Paired Sera:** Demonstration of a significant rise in antibody titre.
 *   **Note:** Isolation of the virus from blood is rare in humans.
 
@@ -86,17 +86,17 @@ up: 74
 
 **A. Vaccination (Primary Prevention)**
 *   **SA 14-14-2 Vaccine:**
-    *   **Type:** **Live attenuated** cell culture-derived vaccine,.
+    *   **Type:** **Live attenuated** cell culture-derived vaccine.
     *   **Dose:** 0.5 ml.
     *   **Route:** Subcutaneous (SC).
     *   **Schedule (NIS):** Two doses.
         *   1st Dose: 9–12 months (with Measles-Rubella).
-        *   2nd Dose: 16–24 months (with DPT booster),.
+        *   2nd Dose: 16–24 months (with DPT booster).
 *   **Other Vaccines:** Inactivated Mouse Brain (Nakayama strain) - largely replaced; Inactivated Cell Culture (Beijing strain).
 
 **B. Vector Control**
 *   **Fogging:** Aerial or ground fogging with **Malathion** (ULV) for immediate outbreak control.
-*   **Personal Protection:** Use of [[Insecticide Treated Bed Nets]] (ITBN), long-sleeved clothes.
+*   **Personal Protection:** Use of [[National Vector Borne Disease Control Program - Malaria\|Insecticide Treated Bed Nets]] (ITBN), long-sleeved clothes.
 *   **Larvicidal:** Use of larvivorous fish or biocides in rice fields.
 *   *Note:* Indoor Residual Spray (IRS) is **not effective** because vectors are exophilic (outdoor resters).
 
@@ -105,7 +105,7 @@ up: 74
 *   Vaccination of pigs (though difficult due to rapid population turnover).
 
 **D. Surveillance**
-*   JE cases are reported under the umbrella of **Acute Encephalitis Syndrome ([[AES]])**.
+*   JE cases are reported under the umbrella of **Acute Encephalitis Syndrome (AES)**.
 
 ---
 ### **Mnemonics**
@@ -117,4 +117,41 @@ up: 74
 *   **Vector:** **C**ulex **T**ritaeniorhynchus causes issues that need a **CT** scan (Brain).
 
 ---
-**Previous:** [[Yellow Fever]]  **Next:** [[Plague]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

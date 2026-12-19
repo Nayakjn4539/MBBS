@@ -1,17 +1,16 @@
 ---
-status: pending
-tags: [CongenitalRubellaSyndrome, CommunicableDiseases, Pediatrics, Obstetrics, Vaccination, PublicHealth]
+status: Done
+tags: []
 subject: Community Medicine
 topic: COMMUNICABLE DISEASES
 up: 87
 ---
 
-# [[COMMUNICABLE DISEASES]] > Congenital Rubella syndrome
 
 # Congenital Rubella Syndrome (CRS)
 
 ### **Definition and Historical Context**
-*   **Definition:** [[Congenital Rubella Syndrome]] refers to a constellation of congenital anomalies in the newborn resulting from maternal infection with the rubella virus (German Measles) during pregnancy, followed by **vertical transmission** across the placenta to the fetus.
+*   **Definition:** Congenital Rubella Syndrome refers to a constellation of congenital anomalies in the newborn resulting from maternal infection with the rubella virus (German Measles) during pregnancy, followed by **vertical transmission** across the placenta to the fetus.
 *   **Discovery:** The teratogenic potential of the virus was first discovered by **Norman Gregg** (an ophthalmologist) in 1941, who noticed an epidemic of congenital cataracts.
 
 ### **Pathogenesis and Transmission**
@@ -30,7 +29,7 @@ up: 87
 
 ### **Clinical Manifestations**
 
-#### **1. The Classic Triad (Gregg’s Triad)**
+#### **1. The Classic Triad (<font color="#ffff00">Gregg’s Triad</font>)**
 The three most common and classic features are:
 1.  **Auditory:** [[Sensorineural Deafness]] (Most common permanent sequela).
 2.  **Cardiac:** [[Patent Ductus Arteriosus]] (PDA) is the most common, followed by Pulmonary Artery Stenosis.
@@ -40,7 +39,7 @@ The three most common and classic features are:
 Apart from the triad, CRS affects multiple systems:
 *   **CNS:** Microcephaly, Mental retardation, Meningoencephalitis.
 *   **Ocular:** **"Salt and pepper"** pigmentary retinopathy.
-*   **Dermatological:** [[Blueberry Muffin Rash]] (due to thrombocytopenic purpura and extramedullary hematopoiesis).
+*   **Dermatological:** Blueberry Muffin Rash (due to thrombocytopenic purpura and extramedullary hematopoiesis).
 *   **Growth:** Intrauterine Growth Retardation (IUGR), Low Birth Weight.
 *   **Skeletal:** Radiolucencies in long bones (celery stalking).
 *   **Abdominal:** Hepatosplenomegaly, Hepatitis.
@@ -68,7 +67,7 @@ Since clinical diagnosis can be difficult, laboratory confirmation is essential.
 
 The goal is to prevent fetal infection by ensuring women of childbearing age are immune.
 
-*   **Vaccination:** The primary strategy is the administration of the [[Live Attenuated Vaccine]] containing the **RA 27/3 strain**.
+*   **Vaccination:** The primary strategy is the administration of the Live Attenuated Vaccine containing the **RA 27/3 strain**.
 *   **Schedule:** Usually given as MR (Measles-Rubella) or MMR (Measles-Mumps-Rubella) at **9 months** and **15 months**.
 *   **Target Group:**
     *   Infants and children (Routine immunization).
@@ -79,14 +78,51 @@ The goal is to prevent fetal infection by ensuring women of childbearing age are
 
 ---
 
-### **Mnemonic: "I <3 RUBY EARRINGS"**
+### **Mnemonic: "I <3 RUBBY EARRINGS"**
 
 To remember the features of CRS:
 *   **I** (Eye) - Cataracts, Retinopathy
-*   **<3** (Heart) - [[Patent Ductus Arteriosus]], Pulmonary Stenosis
-*   **RUBY** (Rubella) - **Blueberry** Muffin Rash
+*   **<3** (Heart) - Patent Ductus Arteriosus, Pulmonary Stenosis
+*   **RUBBY** (Rubella) - **Blueberry** Muffin Rash
 *   **EAR** - Sensorineural Deafness (Most common)
 *   **RINGS** - Growth retardation (Small size/Microcephaly)
 
 ---
-**Previous:** [[Control measures for measles]]  **Next:** [[Influenza vaccines]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

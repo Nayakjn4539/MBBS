@@ -1,19 +1,19 @@
 ---
-status: pending
-tags: [exhumation, forensic_pathology, legal_procedure, autopsy, toxicology, arsenic_poisoning, criminal_procedure_code]
+status: Done
+tags: []
 subject: Forensic Medicine
 topic: Legal Procedures
 up: 8
 ---
 
-# [[Legal Procedures]] > Exhumation procedure
+# Exhumation procedure
 
 ### Definition
 **Exhumation** (Latin: *Ex* = out of, *humus* = ground), also known as **disinterment**, is the lawful digging out of a buried dead body from the grave for the purpose of identification or determination of the cause of death.
 
 ### Legal Provisions (In India)
 *   **Authorization:** Exhumation is conducted **only** under a written order from an **Executive Magistrate** (District Magistrate/Sub-Divisional Magistrate). A police officer (even of high rank) cannot order exhumation.
-*   **Section:** It is usually carried out under **Section 176(3) CrPC** (investigation into cause of death) or Section 176(4) CrPC (inquiry into death).
+*   **Section:** It is usually carried out under **Section 176(3) CrPC** (investigation into cause of death) or **Section 176(4) CrPC** (inquiry into death).
 *   **Time Limit:** There is **no time limit** for exhumation in India. It can be ordered at any time, regardless of how long the body has been buried.
     *   *Comparison:* In France, the limit is 10 years; in Germany, 30 years.
 
@@ -22,7 +22,7 @@ up: 8
 *   Suspicion of **homicide** (especially poisoning) after burial.
 *   Suspected criminal abortion.
 *   Cases of death due to criminal malpractice.
-*   Disputed cause of death requiring a **[[Second Autopsy]]**.
+*   Disputed cause of death requiring a **Second Autopsy**.
 *   Disputed identity of the deceased.
 
 **Civil Causes:**
@@ -60,7 +60,7 @@ This is a critical step, especially in suspected poisoning (Heavy metals like [[
 
 **4. Removal and Transport**
 *   The body is gently lifted. If skeletonized, care is taken to collect all small bones (hand/feet) by sifting the soil.
-*   The body is transferred to the mortuary for the [[Medicolegal Autopsy]].
+*   The body is transferred to the mortuary for the Medicolegal Autopsy.
 
 ### Autopsy Considerations in Exhumed Bodies
 
@@ -95,4 +95,41 @@ This is a critical step, especially in suspected poisoning (Heavy metals like [[
 > A cross-sectional diagram of a grave showing the coffin and the specific locations (above, below, sides, and control distance) from where soil samples must be collected.
 
 ---
-**Previous:** [[Perjury and IPC 193]]  **Next:** [[Medical Council of India and State Councils]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

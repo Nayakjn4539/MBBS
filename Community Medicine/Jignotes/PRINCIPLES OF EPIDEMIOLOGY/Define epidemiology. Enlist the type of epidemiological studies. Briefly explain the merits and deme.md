@@ -1,12 +1,12 @@
 ---
 status: pending
-tags: [epidemiology, study_designs, case_control_study, cohort_study, incidence, relative_risk, odds_ratio, bias]
+tags: []
 subject: Community Medicine
 topic: PRINCIPLES OF EPIDEMIOLOGY
 up: 33
 ---
 
-# [[PRINCIPLES OF EPIDEMIOLOGY]] > Define epidemiology. Enlist the type of epidemiological studies. Briefly explain the merits and demerits of case control and cohort study design.
+# Define epidemiology. Enlist the type of epidemiological studies. Briefly explain the merits and demerits of case control and cohort study design.
 
 ### Definition of Epidemiology
 
@@ -40,7 +40,7 @@ Epidemiological studies are broadly classified into two main categories: **Obser
     *   [[Cohort Study]] (Prospective/Longitudinal)
 
 **II. Experimental / Interventional Studies** (Investigator manipulates conditions)
-*   **Randomized Controlled Trials** ([[RCT]]) (Clinical trials)
+*   **Randomized Controlled Trials** ([[Randomized Controlled Trials|RCT]]) (Clinical trials)
 *   Field Trials
 *   Community Trials
 
@@ -53,7 +53,7 @@ Epidemiological studies are broadly classified into two main categories: **Obser
 
 **Merits (Advantages):**
 *   **Rapid and Inexpensive:** Relatively easy to carry out and requires less time and money compared to cohort studies.
-*   **Rare Diseases:** It is the method of choice for investigating [[rare diseases]] or diseases with a long latency period.
+*   **Rare Diseases:** It is the method of choice for investigating rare diseases or diseases with a long latency period.
 *   **No Attrition:** There are no problems with loss to follow-up as the event has already occurred.
 *   **Multiple Risk Factors:** Allows the study of several etiological factors for a single disease outcome simultaneously.
 *   **Ethical Issues:** Minimal ethical problems compared to experimental studies.
@@ -61,7 +61,7 @@ Epidemiological studies are broadly classified into two main categories: **Obser
 **Demerits (Disadvantages):**
 *   **Bias:** Highly prone to **Recall Bias** (patients remember past events better than controls) and **Selection Bias** (difficulty in selecting appropriate controls).,
 *   **No Incidence:** Cannot measure incidence rates directly.
-*   **Relative Risk:** Can only estimate the [[Odds Ratio]] (an approximation of Relative Risk), not the true Relative Risk.
+*   **Relative Risk:** Can only estimate the Odds Ratio (an approximation of Relative Risk), not the true Relative Risk.
 *   **Rare Exposures:** Not suitable for rare exposures.
 *   **Validation:** Validation of information obtained from history is often difficult or impossible.
 
@@ -69,7 +69,7 @@ Epidemiological studies are broadly classified into two main categories: **Obser
 *Also known as: Prospective study, Incidence study, Forward-looking study, Longitudinal study.*,
 
 **Merits (Advantages):**
-*   **Incidence:** It is the only observational study that provides a direct measure of [[Incidence Rate]].
+*   **Incidence:** It is the only observational study that provides a direct measure of [[Tools of Measurement\|Incidence Rate]].
 *   **Relative Risk:** Provides a direct estimate of **Relative Risk (RR)** and **Attributable Risk (AR)**.
 *   **Rare Exposures:** Suitable for studying rare exposures (e.g., nuclear radiation).
 *   **Multiple Outcomes:** Can study multiple potential effects (diseases) of a single exposure.
@@ -116,7 +116,43 @@ Epidemiological studies are broadly classified into two main categories: **Obser
     *   **E**xposures (Rare)
     *   **R**elative Risk
 
----
 
 ---
-**Previous:** [[What are the different types of epidemics How would you investigate an epidemic of fever in your blo]]  **Next:** [[A 7days old baby is brought to your OPD with excessive cry, refusal of feed & convulsions. Discuss d]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

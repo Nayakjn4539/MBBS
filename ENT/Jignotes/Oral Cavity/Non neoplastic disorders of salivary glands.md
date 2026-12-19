@@ -1,29 +1,29 @@
 ---
 status: pending
-tags: [Sialadenitis, Mumps, Sialolithiasis, Ranula, Sjogrens_Syndrome, Freys_Syndrome, Parotid_gland, Submandibular_gland]
+tags: []
 subject: ENT
 topic: Oral Cavity
 up: 97
 ---
 
-# [[Oral Cavity]] > Non neoplastic disorders of salivary glands
+# Non neoplastic disorders of salivary glands
 
 # Non-Neoplastic Disorders of Salivary Glands
 
-Salivary gland disorders can be broadly classified into inflammatory, obstructive, autoimmune, and cystic lesions. These conditions primarily affect the major salivary glands: [[Parotid gland]], [[Submandibular gland]], and [[Sublingual gland]].
+Salivary gland disorders can be broadly classified into inflammatory, obstructive, autoimmune, and cystic lesions. These conditions primarily affect the major salivary glands: Parotid gland, Submandibular gland, and Sublingual gland.
 
 ---
 
 ## 1. Inflammatory Disorders (Sialadenitis)
 
 ### A. Acute Viral Sialadenitis (Mumps)
-*   **Definition:** An acute, contagious, non-suppurative enlargement of one or both [[Parotid gland]]s caused by the **Paramyxovirus**.
+*   **Definition:** An acute, contagious, non-suppurative enlargement of one or both Parotid glands caused by the **Paramyxovirus**.
 *   **Epidemiology:** Most common in children (5–15 years). Spread via droplet infection and saliva.
 *   **Incubation Period:** 2–3 weeks.
 *   **Clinical Features:**
     *   Fever, malaise, trismus.
     *   Bilateral painful parotid swelling (one side may precede the other).
-    *   Congested duct orifice ([[Stensen's duct]]).
+    *   Congested duct orifice (Stensen's duct).
     *   Earache (referred otalgia).
 *   **Complications:**
     *   **Orchitis** (20–30% in post-pubertal males) causing atrophy/sterility.
@@ -33,7 +33,7 @@ Salivary gland disorders can be broadly classified into inflammatory, obstructiv
     *   **Sensorineural Hearing Loss** (Usually unilateral, sudden, and permanent).
 *   **Treatment:** Symptomatic (analgesics, hydration, rest). It is self-limiting.
 
-> **Clinical Implication:** A child with bilateral parotid swelling should always be isolated to prevent spread. In adults, rule out other causes like [[Sjögren’s syndrome]] or [[Sialadenosis]].
+> **Clinical Implication:** A child with bilateral parotid swelling should always be isolated to prevent spread. In adults, rule out other causes like Sjögren’s syndrome or Sialadenosis.
 
 ### B. Acute Suppurative Sialadenitis
 *   **Etiology:** Bacterial infection, commonly **Staphylococcus aureus**.
@@ -42,7 +42,7 @@ Salivary gland disorders can be broadly classified into inflammatory, obstructiv
     *   Debilitated states.
     *   Poor oral hygiene.
     *   Drugs causing [[Xerostomia]] (antihistamines, diuretics).
-    *   **Route:** Retrograde infection from the oral cavity via [[Stensen's duct]].
+    *   **Route:** Retrograde infection from the oral cavity via Stensen's duct.
 *   **Clinical Features:**
     *   Sudden onset of severe pain and unilateral swelling of the parotid.
     *   Tender, warm, indurated gland.
@@ -58,7 +58,7 @@ Salivary gland disorders can be broadly classified into inflammatory, obstructiv
 *   **Pathology:** Recurrent episodes of inflammation leading to destruction of acini and stricture formation in ducts.
 *   **Etiology:** Stasis of saliva (stones, strictures), recurrent bacterial superinfection.
 *   **Clinical Features:** Recurrent unilateral swelling and pain during meals. Gland becomes firm and fibrous over time.
-*   **Investigation:** [[Sialography]] shows "sausage string" appearance (strictures and dilatation) or [[Sialectasis]].
+*   **Investigation:** Sialography shows "sausage string" appearance (strictures and dilatation) or Sialectasis.
 *   **Treatment:** Conservative (antibiotics during attacks, sialogogues). [[Parotidectomy]] or gland excision for refractory cases.
 
 ---
@@ -74,13 +74,13 @@ Formation of stones (calculi) within the duct or parenchyma of salivary glands.
 
 ### Comparison: Submandibular vs. Parotid Calculi
 
-| Feature | [[Submandibular Gland]] Stone | [[Parotid Gland]] Stone |
+| Feature | Submandibular Gland Stone | Parotid Gland Stone |
 | :--- | :--- | :--- |
 | **Incidence** | Very Common (80–90%) | Less Common |
 | **Saliva Consistency** | Thick, Mucinous | Thin, Serous |
 | **pH** | Alkaline (favors phosphate precipitation) | Acidic |
 | **Calcium Content** | High | Low |
-| **Duct Anatomy** | [[Wharton's duct]] is long, tortuous, and flows **against gravity** | [[Stensen's duct]] is shorter, wider, and flows horizontally |
+| **Duct Anatomy** | Wharton's duct is long, tortuous, and flows **against gravity** | Stensen's duct is shorter, wider, and flows horizontally |
 | **Radiopacity** | Usually **Radio-opaque** (80%) | Usually **Radiolucent** |
 
 *   **Clinical Features:**
@@ -104,10 +104,10 @@ Formation of stones (calculi) within the duct or parenchyma of salivary glands.
 ## 3. Cystic Lesions
 
 ### A. Ranula
-*   **Definition:** A transparent, bluish, cystic swelling in the floor of the mouth caused by mucous extravasation from the [[Sublingual gland]].
+*   **Definition:** A transparent, bluish, cystic swelling in the floor of the mouth caused by mucous extravasation from the Sublingual gland.
 *   **Appearance:** Resembles a frog's belly (Latin *Rana* = Frog).
 *   **Types:**
-    1.  **Simple Ranula:** Confined to the floor of the mouth, above the [[Mylohyoid muscle]].
+    1.  **Simple Ranula:** Confined to the floor of the mouth, above the Mylohyoid muscle.
     2.  **Plunging Ranula:** Extends through the mylohyoid muscle into the neck (submandibular space). Presents as a neck mass.
 *   **Treatment:**
     *   **Marsupialization:** Unroofing the cyst (high recurrence rate).
@@ -126,7 +126,7 @@ Formation of stones (calculi) within the duct or parenchyma of salivary glands.
 ### A. Sjögren’s Syndrome (Sicca Syndrome)
 *   **Definition:** Chronic autoimmune disorder characterized by lymphocytic infiltration of exocrine glands.
 *   **Types:**
-    *   **Primary:** [[Xerostomia]] (Dry mouth) + [[Xerophthalmia]] (Dry eyes).
+    *   **Primary:** Xerostomia (Dry mouth) + [[Xerophthalmia]] (Dry eyes).
     *   **Secondary:** Primary features + Connective tissue disorder (Rheumatoid arthritis, SLE).
 *   **Clinical Features:**
     *   Dry mouth, difficulty swallowing dry food, dental caries.
@@ -159,8 +159,8 @@ Formation of stones (calculi) within the duct or parenchyma of salivary glands.
 ## 5. Frey's Syndrome (Gustatory Sweating)
 
 *   **Definition:** Sweating and flushing of the skin over the parotid area during chewing/eating.
-*   **Etiology:** Complication of [[Parotidectomy]].
-*   **Mechanism:** Aberrant regeneration of nerve fibers. Severed parasympathetic secretomotor fibers (from [[Auriculotemporal nerve]]) misdirect and innervate the sympathetic receptors of the sweat glands in the overlying skin.
+*   **Etiology:** Complication of Parotidectomy.
+*   **Mechanism:** Aberrant regeneration of nerve fibers. Severed parasympathetic secretomotor fibers (from Auriculotemporal nerve) misdirect and innervate the sympathetic receptors of the sweat glands in the overlying skin.
 *   **Diagnosis:** Starch-Iodine test (turns blue on sweating).
 *   **Treatment:**
     *   Usually reassurance.
@@ -179,4 +179,41 @@ Formation of stones (calculi) within the duct or parenchyma of salivary glands.
 *   **E**xtralymphatic involvement (Lymphoma risk)
 
 ---
-**Previous:** [[Neoplasms of Salivary Glands]]  **Next:** [[Surgical Equipments for Oral cavity and their Uses]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

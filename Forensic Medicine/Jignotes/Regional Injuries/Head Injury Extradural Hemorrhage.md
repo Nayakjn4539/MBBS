@@ -1,17 +1,17 @@
 ---
 status: pending
-tags: [forensic_pathology, head_injury, regional_injuries, traumatology, autopsy]
+tags: []
 subject: Forensic Medicine
 topic: Regional Injuries
 up: 108
 ---
 
-# [[Regional Injuries]] > Head Injury Extradural Hemorrhage
+# Head Injury Extradural Hemorrhage
 
 ### Head Injury: Extradural Hemorrhage (EDH)
 
 **Definition**
-Extradural hemorrhage (EDH), also known as **Epidural Hematoma**, is a collection of blood in the potential space between the inner table of the skull and the **[[dura mater]]**.
+Extradural hemorrhage (EDH), also known as **Epidural Hematoma**, is a collection of blood in the potential space between the inner table of the skull and the **dura mater**.
 
 ### **Incidence and Etiology**
 *   **Incidence:** Least common type of meningeal bleeding (1–3% of head injuries).
@@ -24,20 +24,20 @@ Extradural hemorrhage (EDH), also known as **Epidural Hematoma**, is a collectio
 ### **Source of Bleeding**
 | Source | Location/Cause | Frequency |
 | :--- | :--- | :--- |
-| **Arterial** | **[[Middle Meningeal Artery]]** (Anterior or Posterior branch). Usually due to fracture of the temporal bone (Squamous part). | **Most Common** |
+| **Arterial** | **Middle Meningeal Artery** (Anterior or Posterior branch). Usually due to fracture of the temporal bone (Squamous part). | **Most Common** |
 | **Venous** | Dural venous sinuses (Sagittal or Transverse sinus). Due to blows on the vertex or occiput. | Less Common |
 | **Diploic** | Diploic veins from the skull bone marrow. | Rare |
 
 ### **Clinical Features**
 The classic clinical presentation follows a specific timeline:
 1.  **Concussion:** Immediate transient loss of consciousness at the time of impact.
-2.  **[[Lucid Interval]]:**
+2.  **Lucid Interval:**
     *   A period of normal consciousness between the initial concussion and subsequent coma.
     *   Seen in **30–50%** of cases (Not pathognomonic, but classic).
     *   Duration varies from a few hours to days.
     *   *Pathophysiology:* The patient recovers from concussion, but as the hematoma expands, it increases intracranial pressure leading to secondary unconsciousness.
 3.  **Compression (Coma):** As the hematoma enlarges (>30–50 ml), symptoms of raised intracranial pressure (ICP) appear:
-    *   Headache, vomiting, confusion (may mimic **[[drunkenness]]**).
+    *   Headache, vomiting, confusion (may mimic **drunkenness**).
     *   **Hutchinson’s Pupil:** Ipsilateral fixed dilated pupil (due to compression of the Oculomotor nerve/CN III).
     *   Contralateral hemiparesis.
     *   **Kernohan’s Notch Phenomenon:** False localizing sign causing *ipsilateral* hemiparesis due to compression of the contralateral cerebral peduncle against the tentorium.
@@ -75,7 +75,7 @@ The classic clinical presentation follows a specific timeline:
 ### **Difference between Traumatic EDH and Heat Hematoma**
 During autopsies of burn victims, heat hematoma (artifact) must be differentiated from antemortem EDH.
 
-| Feature | Traumatic EDH | [[Heat Hematoma]] |
+| Feature | Traumatic EDH | Heat Hematoma |
 | :--- | :--- | :--- |
 | **Cause** | Blunt force trauma | Intense heat/charring |
 | **Site** | Usually temporal/parietal (Pterion) | Any site (usually vertex/frontal) |
@@ -88,9 +88,46 @@ During autopsies of burn victims, heat hematoma (artifact) must be differentiate
 
 ### **Medicolegal Importance**
 1.  **Traumatic Origin:** EDH is almost always due to trauma; it confirms antemortem injury.
-2.  **Negligence:** Failure to diagnose EDH during the **Lucid Interval** is a common ground for **[[medical negligence]]** suits. If a doctor discharges a head injury patient during this interval without observation or CT scan, and the patient subsequently dies, the doctor may be held liable,.
+2.  **Negligence:** Failure to diagnose EDH during the **Lucid Interval** is a common ground for **[[medical negligence]]** suits. If a doctor discharges a head injury patient during this interval without observation or CT scan, and the patient subsequently dies, the doctor may be held liable.
 3.  **Prognosis:** It has a relatively good prognosis if evacuated surgically in time. It is a neurosurgical emergency.
 4.  **Manner of Death:** Usually accidental (falls, traffic accidents) or homicidal (blow to the head).
 
 ---
-**Previous:** [[Head Injury Skull Fractures]]  **Next:** [[Head Injury Subdural Hemorrhage]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

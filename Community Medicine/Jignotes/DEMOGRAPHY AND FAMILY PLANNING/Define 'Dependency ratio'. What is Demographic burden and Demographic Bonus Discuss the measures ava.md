@@ -1,17 +1,17 @@
 ---
 status: pending
-tags: [Dependency_Ratio, Demographic_Bonus, Demographic_Burden, Sex_Ratio, PCPNDT_Act, Demography, Public_Health]
+tags: []
 subject: Community Medicine
 topic: DEMOGRAPHY AND FAMILY PLANNING
 up: 228
 ---
 
-# [[DEMOGRAPHY AND FAMILY PLANNING]] > Define 'Dependency ratio'. What is "Demographic burden" and "Demographic Bonus"? Discuss the measures available to prevent declining sex ratio.
+# Define 'Dependency ratio'. What is "Demographic burden" and "Demographic Bonus"? Discuss the measures available to prevent declining sex ratio.
 
 ### 1. Dependency Ratio
 
 **Definition**
-The [[Dependency Ratio]] is defined as the ratio of the combined age groups of children (0–14 years) and the aged (65 years and above) to the population of the economically productive age group (15–64 years).
+The Dependency Ratio is defined as the ratio of the combined age groups of children (0–14 years) and the aged (65 years and above) to the population of the economically productive age group (15–64 years).
 
 **Formula**
 $$ \text{Total Dependency Ratio} = \frac{\text{Population } 0\text{-}14 \text{ years} + \text{Population } > 65 \text{ years}}{\text{Population } 15\text{-}64 \text{ years}} \times 100 $$
@@ -33,12 +33,12 @@ $$ \text{Total Dependency Ratio} = \frac{\text{Population } 0\text{-}14 \text{ y
 ### 2. Demographic Concepts
 
 #### A. Demographic Bonus (Demographic Dividend/Gift)
-*   **Definition:** It is the period when the [[Dependency Ratio]] in a population declines significantly because of a rapid decline in fertility.
+*   **Definition:** It is the period when the Dependency Ratio in a population declines significantly because of a rapid decline in fertility.
 *   **Mechanism:** As fertility drops, the proportion of children (young dependents) decreases, while the proportion of the working-age population (15–64 years) increases relative to dependents.
 *   **Significance:** If the switch to small families is fast, this "bonus" can provide a considerable push to economic development, provided investments are made in health, education, and skill development. It is essentially a "window of opportunity".
 
 #### B. Demographic Burden
-*   **Definition:** It connotes the **increase** in the total [[Dependency Ratio]] during any period of time.
+*   **Definition:** It connotes the **increase** in the total Dependency Ratio during any period of time.
 *   **Cause:** It is mostly caused by an increased **old-age dependency ratio**.
 *   **Context:** This occurs in the later stages of the demographic transition. As life expectancy increases and fertility remains low, the proportion of the elderly rises, creating a liability or burden on the economy and healthcare infrastructure.
 
@@ -52,7 +52,7 @@ $$ \text{Total Dependency Ratio} = \frac{\text{Population } 0\text{-}14 \text{ y
 
 ### 3. Measures to Prevent Declining Sex Ratio
 
-The [[Sex Ratio]] in India (defined as number of females per 1000 males) has historically been adverse to women. To correct this, a multi-pronged strategy is required:
+The [[Fertility Indicators|Sex Ratio]] in India (defined as number of females per 1000 males) has historically been adverse to women. To correct this, a multi-pronged strategy is required:
 
 #### A. Legislative Measures
 *   **Strict Enforcement of PC-PNDT Act:** Rigorous implementation of the **Pre-conception and Pre-natal Diagnostic Techniques Act, 1994**. This includes:
@@ -67,7 +67,7 @@ The [[Sex Ratio]] in India (defined as number of females per 1000 males) has his
 *   **Girl Child Education:** Vigorous campaigns for meaningful education of the girl child to reduce gender bias.
 *   **Raising Marriage Age:** Promoting delayed marriage for girls (preferably after 20 years).
 *   **Social Welfare Programs:**
-    *   **[[Beti Bachao Beti Padhao]]** (Save the girl child, educate the girl child) campaign to change mindsets.
+    *   **Beti Bachao Beti Padhao** (Save the girl child, educate the girl child) campaign to change mindsets.
     *   Elimination of adverse socio-cultural practices like dowry and child neglect.
 
 #### C. Health and Surveillance Measures
@@ -81,7 +81,43 @@ The [[Sex Ratio]] in India (defined as number of females per 1000 males) has his
 > *   **V** - **V**alue women (Empowerment & Education).
 > *   **E** - **E**liminate Dowry and Child Marriage.
 
----
 
 ---
-**Previous:** [[A 25-year-old mother with 2 children aged 5 years and 1 year has come to the OPD for family planning]]  **Next:** [[Describe the modern contraceptive methods approved for use in India. What is the 'Cafeteria Choice']]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

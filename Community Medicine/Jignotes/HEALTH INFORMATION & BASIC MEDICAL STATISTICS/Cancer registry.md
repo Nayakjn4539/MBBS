@@ -1,17 +1,15 @@
 ---
 status: pending
-tags: [CancerRegistry, NCRP, HealthInformationSystem, Epidemiology, ICMR]
+tags: []
 subject: Community Medicine
 topic: HEALTH INFORMATION & BASIC MEDICAL STATISTICS
 up: 393
 ---
 
-# [[HEALTH INFORMATION & BASIC MEDICAL STATISTICS]] > Cancer registry
-
 ### **CANCER REGISTRY**
 
 **Definition**
-A [[cancer registry]] is an information system designed for the collection, storage, analysis, and interpretation of data on persons with cancer.
+A cancer registry is an information system designed for the collection, storage, analysis, and interpretation of data on persons with cancer.
 *   The term **"registration"** implies something more than "notification".
 *   A register requires that a **permanent record** be established, that cases be **followed up**, and that basic statistical tabulations be prepared on frequency and survival.
 
@@ -27,7 +25,7 @@ There are two basic types of cancer registries:
 *   **Key Features:**
     *   Includes in-patients and out-patients.
     *   Provides data on the clinical management of patients and the efficacy of different treatment modalities.
-    *   **Limitation:** The population is "selected" (biased), so these registries **cannot** provide a true [[incidence rate]] or epidemiological profile of cancer in the general community.
+    *   **Limitation:** The population is "selected" (biased), so these registries **cannot** provide a true incidence rate or epidemiological profile of cancer in the general community.
 
 #### **2. Population-Based Cancer Registries (PBCR)**
 *   **Definition:** These registries collect data on all new cancer cases occurring in a defined population within a specific geographic area.
@@ -41,7 +39,7 @@ There are two basic types of cancer registries:
 
 | Feature | **Hospital-Based Registry (HBCR)** | **Population-Based Registry (PBCR)** |
 | :--- | :--- | :--- |
-| **Focus** | Clinical care and Hospital admin | Public Health and [[Epidemiology]] |
+| **Focus** | Clinical care and Hospital admin | Public Health and Epidemiology |
 | **Data Source** | Patients within a specific hospital | All cases in a specific geographic area |
 | **Key Metric** | Survival rates, Quality of care | **Incidence Rates**, Time trends |
 | **Denominator** | Not defined (Selected population) | Defined population (Census data) |
@@ -51,7 +49,7 @@ There are two basic types of cancer registries:
 
 ### **National Cancer Registry Programme (NCRP)**
 
-The [[Indian Council of Medical Research (ICMR)]] initiated the NCRP in **1982** to generate authentic data on the cancer burden in India.
+The Indian Council of Medical Research (ICMR) initiated the NCRP in **1982** to generate authentic data on the cancer burden in India.
 
 **Objectives of NCRP:**
 1.  **Generation of authentic data:** To provide incidence data on cancer in defined areas.
@@ -90,4 +88,41 @@ The [[Indian Council of Medical Research (ICMR)]] initiated the NCRP in **1982**
 > Map of India showing locations of major Population-Based Cancer Registries under NCRP
 
 ---
-**Previous:** [[Define census]]  **Next:** [[Mention the uses of hospital records]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

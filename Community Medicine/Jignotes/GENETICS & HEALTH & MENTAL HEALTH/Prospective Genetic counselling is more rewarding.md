@@ -1,19 +1,19 @@
 ---
 status: pending
-tags: [geneticcounselling, preventivemedicine, genetics, publichealth, thalassemia]
+tags: []
 subject: Community Medicine
 topic: GENETICS & HEALTH & MENTAL HEALTH
 up: 475
 ---
 
-# [[GENETICS & HEALTH & MENTAL HEALTH]] > Prospective Genetic counselling is more rewarding
+# Prospective Genetic counselling is more rewarding
 
 ### Prospective Genetic Counselling
 
 **Prospective Genetic Counselling** allows for the true prevention of disease and is considered the most effective approach in genetics. Unlike retrospective counselling, which occurs *after* a genetic disorder has already manifested in the family, prospective counselling takes a proactive stance.
 
 #### 1. Definition and Concept
-It identifies [[heterozygous individuals]] (carriers) for a particular genetic defect through screening procedures **before** they develop symptoms themselves or produce their first affected child,,.
+It identifies heterozygous individuals (carriers) for a particular genetic defect through screening procedures **before** they develop symptoms themselves or produce their first affected child.
 
 *   **Aim:** To explain to carrier individuals the risk of having affected children if they marry another heterozygote for the same gene.
 *   **Outcome:** By preventing or reducing **heterozygous marriages**, the prospects of giving birth to affected children are diminished, thereby reducing the incidence of the disease in the community.
@@ -26,7 +26,7 @@ It is considered more rewarding than retrospective counselling for the following
 
 #### 3. Common Indications and Examples
 This approach is technically possible only when **carriers** can be accurately identified. It is classically applied in:
-1.  **[[Sickle cell anemia]]:** Screening populations to identify carriers and advising against marriage between two carriers,.
+1.  **[[Sickle cell anemia]]:** Screening populations to identify carriers and advising against marriage between two carriers.
 2.  **[[Thalassemia]]:** Screening for thalassemia minor to prevent thalassemia major in offspring.
 3.  **Tay-Sachs disease:** In specific high-risk populations.
 
@@ -50,7 +50,44 @@ To remember the benefits of **PRO**spective counselling: **PRO**
 *   **O** - **O**ptimal for recessive traits (e.g., Sickle cell, Thalassemia).
 
 #### 6. Clinical Relevance
-In clinical practice, prospective counselling is heavily reliant on **mass screening programs**. For instance, in communities with a high prevalence of [[hemoglobinopathies]], pre-marital screening allows couples to know their status. If both partners are carriers (e.g., for Thalassemia minor), they are counselled regarding the 25% risk of having a child with **Thalassemia Major** in each pregnancy, allowing them to make informed reproductive choices such as adoption, gamete donation, or prenatal diagnosis,.
+In clinical practice, prospective counselling is heavily reliant on **mass screening programs**. For instance, in communities with a high prevalence of [[hemoglobinopathies]], pre-marital screening allows couples to know their status. If both partners are carriers (e.g., for Thalassemia minor), they are counselled regarding the 25% risk of having a child with **Thalassemia Major** in each pregnancy, allowing them to make informed reproductive choices such as adoption, gamete donation, or prenatal diagnosis.
 
 ---
-**Previous:** [[Role of UNICEF in child health]]  **Next:** [[Mental Health Services are coming forefront]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

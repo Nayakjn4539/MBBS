@@ -1,12 +1,12 @@
 ---
 status: pending
-tags: [MedicalEntomology, Housefly, Sandfly, TsetseFly, KalaAzar, CommunicableDiseases, VectorControl, EnvironmentalHealth, PSM, PublicHealth]
+tags: []
 subject: Community medicine - kpark
 topic: Environment And Health
 up: 155
 ---
 
-# [[Environment And Health]] > Medical Entomology Flies
+# Medical Entomology Flies
 
 ### 1. Housefly (*Musca domestica*)
 
@@ -14,7 +14,7 @@ The housefly is a non-biting fly and is considered the most important insect fro
 
 **General Characteristics:**
 *   **Habit:** It is a restless insect, constantly moving between filth (excreta) and food.
-*   **Significance:** Its presence is regarded as a reliable [[Index of Insanitation]].
+*   **Significance:** Its presence is regarded as a reliable Index of Insanitation.
 *   **Life Span:** Adult flies live for 15-25 days.
 
 **Life Cycle:**
@@ -30,11 +30,11 @@ It undergoes complete metamorphosis with 4 stages:
 **Modes of Transmission:**
 Houseflies are called **"Porters of Infection"**. They transmit disease via:
 1.  **Mechanical Transmission:** Pathogens stick to their hairy legs and body hairs.
-2.  **[[Vomit Drop]]:** Flies cannot eat solid food; they regurgitate (vomit) stomach contents on solid food to liquefy it before sucking. This vomit is a rich bacterial culture.
+2.  **Vomit Drop:** Flies cannot eat solid food; they regurgitate (vomit) stomach contents on solid food to liquefy it before sucking. This vomit is a rich bacterial culture.
 3.  **Defecation:** Frequent defecation on food deposits cysts and bacteria.
 
 **Diseases Transmitted:**
-*   **Bacterial:** [[Typhoid]] and Paratyphoid fevers, Cholera, Bacillary Dysentery, Gastroenteritis, Anthrax, Yaws.
+*   **Bacterial:** [[Enteric Fever|Typhoid]] and Paratyphoid fevers, Cholera, Bacillary Dysentery, Gastroenteritis, Anthrax, Yaws.
 *   **Viral:** [[Poliomyelitis]], Viral Hepatitis A, Trachoma.
 *   **Parasitic:** Amoebiasis, Giardiasis, Ascariasis (Roundworm), Hookworm.
 
@@ -66,13 +66,13 @@ Complete metamorphosis (Egg $\rightarrow$ Larva $\rightarrow$ Pupa $\rightarrow$
 *   **Adult:** Life span is about 2 weeks.
 
 **Diseases Transmitted:**
-1.  **[[Kala-azar]] (Visceral Leishmaniasis):** Transmitted by *Phlebotomus argentipes*.
-2.  **[[Oriental Sore]] (Cutaneous Leishmaniasis):** Transmitted by *P. papatasii* and *P. sergenti*.
+1.  **[[Leishmaniasis|Kala-azar]] (Visceral Leishmaniasis):** Transmitted by *Phlebotomus argentipes*.
+2.  **Oriental Sore (Cutaneous Leishmaniasis):** Transmitted by *P. papatasii* and *P. sergenti*.
 3.  **Sandfly Fever:** Transmitted by *P. papatasii*.
 4.  **Oroya Fever (Carrion's Disease):** Found in South America.
 
 **Control Measures:**
-*   **Insecticides:** Sandflies are highly susceptible to **[[DDT]]**.
+*   **Insecticides:** Sandflies are highly susceptible to **[[Medical Entomology Insecticides and Control Measures|DDT]]**.
     *   *Technique:* Residual spraying of human dwellings and cattle sheds.
     *   *Height:* Spraying is done up to a height of **6 feet** from the floor (as they hop low and don't fly high).
 *   **Sanitation:** Filling cracks and crevices in walls and floors (eliminating breeding sites). removal of shrubs/vegetation within 50 yards of dwellings.
@@ -98,7 +98,7 @@ Unique life cycle (**Larviparous**).
 *   **Adult:** Emerges after 20-40 days.
 
 **Diseases Transmitted:**
-*   **African Trypanosomiasis ([[Sleeping Sickness]]):**
+*   **African Trypanosomiasis (Sleeping Sickness):**
     *   *Trypanosoma gambiense* (transmitted by *G. palpalis*).
     *   *Trypanosoma rhodesiense* (transmitted by *G. morsitans*).
 
@@ -113,9 +113,9 @@ Unique life cycle (**Larviparous**).
 
 | Vector | Scientific Name | Key Identification | Diseases Transmitted |
 | :--- | :--- | :--- | :--- |
-| **Housefly** | *[[Musca domestica]]* | Non-biting, 4 stripes on thorax | Typhoid, Cholera, Polio, Dysentery, Yaws, Trachoma, Amoebiasis |
-| **Sandfly** | *[[Phlebotomus]]* | Hairy, Lanceolate wings, Hops | Kala-azar, Oriental Sore, Sandfly Fever, Oroya Fever |
-| **Tsetse Fly** | *[[Glossina]]* | Scissor-like wings, Larviparous | African Sleeping Sickness (Trypanosomiasis) |
+| **Housefly** | *Musca domestica* | Non-biting, 4 stripes on thorax | Typhoid, Cholera, Polio, Dysentery, Yaws, Trachoma, Amoebiasis |
+| **Sandfly** | *Phlebotomus* | Hairy, Lanceolate wings, Hops | Kala-azar, Oriental Sore, Sandfly Fever, Oroya Fever |
+| **Tsetse Fly** | *Glossina* | Scissor-like wings, Larviparous | African Sleeping Sickness (Trypanosomiasis) |
 
 ---
 
@@ -138,7 +138,44 @@ Unique life cycle (**Larviparous**).
 *   **S**higellosis (Dysentery)
 
 **Clinical Note for Sandfly:**
-In India, the primary focus is **[[Kala-azar]]**. Remember that DDT spraying is still the insecticide of choice for *Phlebotomus argentipes* in many areas because resistance is less common compared to mosquitoes. The spraying height is restricted (up to 6 feet) because the fly is a "hopper," not a high flyer.
+In India, the primary focus is **Kala-azar**. Remember that DDT spraying is still the insecticide of choice for *Phlebotomus argentipes* in many areas because resistance is less common compared to mosquitoes. The spraying height is restricted (up to 6 feet) because the fly is a "hopper," not a high flyer.
 
 ---
-**Previous:** [[Medical Entomology Mosquitoes]]  **Next:** [[Medical Entomology Lice, Fleas and Ticks]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

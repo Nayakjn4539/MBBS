@@ -1,24 +1,22 @@
 ---
 status: pending
-tags: [Typhoid_Fever, Communicable_Diseases, Carriers, Vi_Antigen, Microbiology, Public_Health]
+tags: []
 subject: Community Medicine
 topic: COMMUNICABLE DISEASES
 up: 105
 ---
 
-# [[COMMUNICABLE DISEASES]] > Detection of typhoid carrier
-
 # Detection of Typhoid Carrier
 
-The detection of a [[Typhoid Carrier]] is a critical public health measure because carriers are the ultimate source of infection and are responsible for maintaining the endemicity of the disease (e.g., the famous case of "Typhoid Mary").
+The detection of a Typhoid Carrier is a critical public health measure because carriers are the ultimate source of infection and are responsible for maintaining the endemicity of the disease (e.g., the famous case of "Typhoid Mary").
 
 ### 1. Classification of Carriers
-Before detection, it is vital to understand *who* we are looking for. Carriers are persons who harbor the specific infectious agent ([[Salmonella typhi]]) without discernible clinical disease and serve as a potential source of infection.
+Before detection, it is vital to understand *who* we are looking for. Carriers are persons who harbor the specific infectious agent ([[Enteric Fever|Salmonella typhi]]) without discernible clinical disease and serve as a potential source of infection.
 
 *   **Incubatory Carriers:** Shed bacilli during the incubation period (transient).
 *   **Convalescent Carriers:** Shed bacilli for **2 to 3 weeks** (up to 3 months) after recovery.
 *   **Chronic Carriers:** Excrete bacilli for **more than one year** after a clinical attack.
-    *   The organisms usually persist in the **[[Gallbladder]]** (biliary tract) or rarely the kidney.
+    *   The organisms usually persist in the **[[Bilirubin Metabolism|Gallbladder]]** (biliary tract) or rarely the kidney.
     *   About **2–5%** of cases become chronic carriers.
     *   More common in **women** (female:male ratio 3:1) and those with **gallstones** or biliary abnormalities.
 
@@ -37,17 +35,17 @@ This is the **definitive method** for diagnosis.
     *   **Protocol:** Repeated stool examinations (e.g., 3 consecutive samples) are required to rule out the carrier state.
     *   Chronic carriers may excrete $10^{11}$ organisms per gram of feces.
 *   **Urine Culture:**
-    *   Used to detect **[[Urinary carriers]]**.
+    *   Used to detect **Urinary carriers**.
     *   While less common than intestinal carriers, urinary carriers are **epidemiologically more dangerous**.
     *   Often associated with urinary tract abnormalities (e.g., Schistosomiasis, calculi).
 *   **Duodenal Drainage/Aspirate:**
     *   Involves culturing bile-stained fluid aspirated from the duodenum.
-    *   This establishes the presence of [[Salmonella]] in the **biliary tract** (the reservoir).
+    *   This establishes the presence of Salmonella in the **biliary tract** (the reservoir).
 
 #### B. Serological Examination
 Used primarily for **screening** purposes in epidemiological surveys (e.g., screening food handlers).
 
-*   **Detection of [[Vi Antibodies]]:**
+*   **Detection of Vi Antibodies:**
     *   The **Vi antigen** is associated with virulence.
     *   While H and O antibodies (detected by Widal test) are found in acute cases or vaccinated individuals, the **persistence of Vi antibodies** strongly suggests a carrier state.
     *   **Significance:** Vi antibodies are present in approximately **80%** of chronic carriers.
@@ -97,4 +95,41 @@ A typhoid patient or carrier is declared non-infective (cured of carrier state) 
 > Flowchart depicting the screening of food handlers: Serum Vi agglutination test -> If Positive -> 3 consecutive stool cultures -> If Positive -> Treat as Carrier -> If Negative -> Repeat check-up
 
 ---
-**Previous:** [[Primary prevention in Diarrheal diseases]]  **Next:** [[Food poisoning – Investigations]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

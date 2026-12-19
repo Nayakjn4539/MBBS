@@ -1,0 +1,170 @@
+{
+  "version": 1,
+  "skills": {
+    "address-github-comments": {
+      "source": "sickn33/antigravity-awesome-skills",
+      "sourceType": "github",
+      "computedHash": "fc2edd48f67f3ed234de682a303a0ac26210b3f79f5b9f4a88a7b5a4f410843f"
+    },
+    "agent-manager-skill": {
+      "source": "sickn33/antigravity-awesome-skills",
+      "sourceType": "github",
+      "computedHash": "81a41a8044ea309ed0da2cfde00587a8eb7432d471ecc74eb434b72577c3c034"
+    },
+    "agent-memory-mcp": {
+      "source": "sickn33/antigravity-awesome-skills",
+      "sourceType": "github",
+      "computedHash": "55242d781c5e4b75058eef8f4ae6c5eefad8bad5651502638052045dfc8411bf"
+    },
+    "agent-memory-systems": {
+      "source": "sickn33/antigravity-awesome-skills",
+      "sourceType": "github",
+      "computedHash": "91f028c661de0ddabc234fcaf365ab0f63e45f3cfbf89c11f751468290676410"
+    },
+    "agentflow": {
+      "source": "sickn33/antigravity-awesome-skills",
+      "sourceType": "github",
+      "computedHash": "0eee9f16990e52fdd4ed5f75666eb9ee565fc13ec42980e92a8bbbe0b19c0eb4"
+    },
+    "andrej-karpathy": {
+      "source": "sickn33/antigravity-awesome-skills",
+      "sourceType": "github",
+      "computedHash": "f7994426fcef8b41f17eb19ddcde0e53419aaa42b1a68ca9702b20d58f3a6e3c"
+    },
+    "concise-planning": {
+      "source": "sickn33/antigravity-awesome-skills",
+      "sourceType": "github",
+      "computedHash": "8e2b771db4700909920af0022b369a350faeaec9dcfbba4a9841d4547ab962d7"
+    },
+    "cross-linker": {
+      "source": "Ar9av/obsidian-wiki",
+      "sourceType": "github",
+      "computedHash": "46998862a4e135cfdf7177dbda63a86e0b4cbe7deff79f31404d680a55ac8904"
+    },
+    "data-ingest": {
+      "source": "Ar9av/obsidian-wiki",
+      "sourceType": "github",
+      "computedHash": "eaa90432bd785f2008c0aa23bc35a9a9b7d56c9d8886ef91f080d3108c13232d"
+    },
+    "git-pushing": {
+      "source": "sickn33/antigravity-awesome-skills",
+      "sourceType": "github",
+      "computedHash": "b3b2805b46cebba81dcb224c14df5596bf1944914e8867261ba606a2030ea11e"
+    },
+    "github": {
+      "source": "sickn33/antigravity-awesome-skills",
+      "sourceType": "github",
+      "computedHash": "36d982390ebc16ed84153f7e9d0e197083a2013aadaf205fb6c01e5b2c289876"
+    },
+    "github-actions-templates": {
+      "source": "sickn33/antigravity-awesome-skills",
+      "sourceType": "github",
+      "computedHash": "0f91576a079a3fff35140eabb51a3d6904fca9ea00f02e8fe4d2d45a392d8d3a"
+    },
+    "github-automation": {
+      "source": "sickn33/antigravity-awesome-skills",
+      "sourceType": "github",
+      "computedHash": "e5117f170415884051026e251e2aff24d2ec4fc35ff3e6bc8c80cfb62d2b50d9"
+    },
+    "github-workflow-automation": {
+      "source": "sickn33/antigravity-awesome-skills",
+      "sourceType": "github",
+      "computedHash": "15bd4fdb81cdb5865dbabc47f4682c59ca3a3e400e347c8913b5433125371127"
+    },
+    "lint-and-validate": {
+      "source": "sickn33/antigravity-awesome-skills",
+      "sourceType": "github",
+      "computedHash": "4b43389bfcac429e028967d0364a26e9e3e197838be1185dfe4804499a9d63fb"
+    },
+    "llm-wiki": {
+      "source": "Ar9av/obsidian-wiki",
+      "sourceType": "github",
+      "computedHash": "7ca9c60013f1f68eabf18ac83e4bb6ec8dad1b8c7e70486138cf06d54c6e4b3e"
+    },
+    "notebooklm": {
+      "source": "sickn33/antigravity-awesome-skills",
+      "sourceType": "github",
+      "computedHash": "6db1779d0bf75ed4fd94aba9b358e0a8fddf25d0abe574e2f9743b34a19172d9"
+    },
+    "obsidian-bases": {
+      "source": "sickn33/antigravity-awesome-skills",
+      "sourceType": "github",
+      "computedHash": "ba0b045dba53545ad31dbe9f5ce957a09407c77007d791f555733c0f013fee10"
+    },
+    "obsidian-cli": {
+      "source": "sickn33/antigravity-awesome-skills",
+      "sourceType": "github",
+      "computedHash": "2ed77a8ca0b2e7f364b47cc763360b2f2eb37984be780d5db2276dd76205860e"
+    },
+    "obsidian-clipper-template-creator": {
+      "source": "sickn33/antigravity-awesome-skills",
+      "sourceType": "github",
+      "computedHash": "c7b32d3406351a885f628c6538a766ded043ea730de014fe482c99617ac3a600"
+    },
+    "obsidian-markdown": {
+      "source": "sickn33/antigravity-awesome-skills",
+      "sourceType": "github",
+      "computedHash": "45bebf5a5d5162dbdc504132b7c3eb9c67f01958f50095c4374f9f3a35bb55a0"
+    },
+    "scientific-writing": {
+      "source": "sickn33/antigravity-awesome-skills",
+      "sourceType": "github",
+      "computedHash": "b15b5b419036f35a421c66a900f487601f332483d6159bfc7677c803dbf56be6"
+    },
+    "skill-creator": {
+      "source": "Ar9av/obsidian-wiki",
+      "sourceType": "github",
+      "computedHash": "57f470f512f45bdac598e302bc72fd62bf2b649fc7fad032efe97720149cde4d"
+    },
+    "stitch-ui-design": {
+      "source": "sickn33/antigravity-awesome-skills",
+      "sourceType": "github",
+      "computedHash": "9385fcd5e3326d71102ee6d93f2d6bbb7b9eb03dbdf79116c69e702664237e90"
+    },
+    "systematic-debugging": {
+      "source": "sickn33/antigravity-awesome-skills",
+      "sourceType": "github",
+      "computedHash": "5b4df52335ab790b6aac1973d4acb6b968b7eda2fb79a5b1192a0ea74c128a13"
+    },
+    "tag-taxonomy": {
+      "source": "Ar9av/obsidian-wiki",
+      "sourceType": "github",
+      "computedHash": "0dc3affc2655dfa20ab7f877c3026f06fbf7f5f336df116d1b8d6b082a64597a"
+    },
+    "wiki-history-ingest": {
+      "source": "Ar9av/obsidian-wiki",
+      "sourceType": "github",
+      "computedHash": "aeb002e143dc44883decd21eb00b6f851da718a86e5ab6ffe16538a1b365c1bb"
+    },
+    "wiki-ingest": {
+      "source": "Ar9av/obsidian-wiki",
+      "sourceType": "github",
+      "computedHash": "45073229252ccb94fac3f7442ebe241db9729b87aad295bb710c452b07a25d5b"
+    },
+    "wiki-lint": {
+      "source": "Ar9av/obsidian-wiki",
+      "sourceType": "github",
+      "computedHash": "7f045a0c2af2798ce2d039b9426bf5f910e5abace1eec29b8a5e7c20573f9759"
+    },
+    "wiki-rebuild": {
+      "source": "Ar9av/obsidian-wiki",
+      "sourceType": "github",
+      "computedHash": "4246cbfe57abd85bee13a71456b62d9b2ddfa8c9a936b79d04cfb98f993036d5"
+    },
+    "wiki-setup": {
+      "source": "Ar9av/obsidian-wiki",
+      "sourceType": "github",
+      "computedHash": "459d60b50c220fb2dd3803b782063ed3f3aa414c82b4b3b5c56a81570637b4e9"
+    },
+    "wiki-status": {
+      "source": "Ar9av/obsidian-wiki",
+      "sourceType": "github",
+      "computedHash": "92c874962081bfc6a0fc1b29c92e5e4abb694969ae991c7f9dfd51719314147a"
+    },
+    "wiki-update": {
+      "source": "Ar9av/obsidian-wiki",
+      "sourceType": "github",
+      "computedHash": "eb3eb07642141b95bfaa6d1b465d2a3fdb3efd4ce1791e68301f81f3dc91ac4a"
+    }
+  }
+}

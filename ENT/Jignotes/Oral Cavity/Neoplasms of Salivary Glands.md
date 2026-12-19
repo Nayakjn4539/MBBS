@@ -1,17 +1,15 @@
 ---
 status: pending
-tags: [SalivaryGlandNeoplasms, PleomorphicAdenoma, WarthinTumor, MucoepidermoidCarcinoma, AdenoidCysticCarcinoma, Parotidectomy, FreysSyndrome]
+tags: []
 subject: ENT
 topic: Oral Cavity
 up: 96
 ---
 
-# [[Oral Cavity]] > Neoplasms of Salivary Glands
-
 # Neoplasms of Salivary Glands
 
 ## Introduction and General Principles
-Salivary gland neoplasms constitute approximately 3-4% of all head and neck tumors. They can arise from the major salivary glands ([[Parotid gland]], [[Submandibular gland]], [[Sublingual gland]]) or the minor salivary glands scattered throughout the upper aerodigestive tract.
+Salivary gland neoplasms constitute approximately 3-4% of all head and neck tumors. They can arise from the major salivary glands (Parotid gland, Submandibular gland, Sublingual gland) or the minor salivary glands scattered throughout the upper aerodigestive tract.
 
 ### The Rule of Thumb (Tumor incidence)
 There is an inverse relationship between the size of the gland and the probability of malignancy.
@@ -43,8 +41,8 @@ This is the **most common benign tumor** of salivary glands.
 *   **Key Feature:** The tumor has a capsule but sends microscopic **pseudopods** into the surrounding normal gland tissue.
 *   **Clinical Implications:**
     *   **Enucleation is contraindicated**: Simple shelling out leaves pseudopods behind, leading to high recurrence rates.
-    *   **Malignant Transformation**: Long-standing cases may turn into [[Carcinoma ex pleomorphic adenoma]]. Risk increases with duration.
-*   **Treatment:** [[Superficial Parotidectomy]] (removal of tumor with a cuff of normal tissue).
+    *   **Malignant Transformation**: Long-standing cases may turn into Carcinoma ex pleomorphic adenoma. Risk increases with duration.
+*   **Treatment:** Superficial Parotidectomy (removal of tumor with a cuff of normal tissue).
 
 ### 2. Warthin’s Tumor (Adenolymphoma)
 *   **Demographics:** Typically men, 5th–7th decade. Strongly associated with **smokers**.
@@ -52,7 +50,7 @@ This is the **most common benign tumor** of salivary glands.
 *   **Pathology:**
     *   **Gross:** Encapsulated, often cystic, containing "motor oil" like fluid (mucoid/brownish).
     *   **Microscopy:** Papillary projections lined by double-layered epithelium (oncocytes) with a lymphoid stroma.
-*   **Imaging Characteristic:** It is the only tumor that shows up as a **"Hot Nodule"** on Technetium-99m ([[Tc99]]) pertechnetate scan.
+*   **Imaging Characteristic:** It is the only tumor that shows up as a **"Hot Nodule"** on Technetium-99m (Tc99) pertechnetate scan.
 *   **Treatment:** Surgical excision/Superficial Parotidectomy.
 
 ### 3. Hemangioma
@@ -96,7 +94,7 @@ This is the **most common benign tumor** of salivary glands.
 
 ### History
 *   **Benign:** Slow-growing, painless mass, mobile, long duration (years).
-*   **Malignant:** Rapid growth, pain, fixity to skin/underlying structures, [[Facial nerve palsy]], cervical lymphadenopathy.
+*   **Malignant:** Rapid growth, pain, fixity to skin/underlying structures, Facial nerve palsy, cervical lymphadenopathy.
 
 ### Physical Examination
 *   **Parotid:** Swelling lifts the ear lobule.
@@ -107,7 +105,7 @@ This is the **most common benign tumor** of salivary glands.
 
 ## Investigations
 
-### 1. Fine Needle Aspiration Cytology ([[FNAC]])
+### 1. Fine Needle Aspiration Cytology (FNAC)
 *   **Gold Standard** for preoperative diagnosis.
 *   Distinguishes benign vs. malignant with high accuracy (~90%).
 *   **Note:** Open biopsy is **CONTRAINDICATED** for parotid masses due to risk of fistula formation and tumor seeding.
@@ -137,7 +135,7 @@ This is the **most common benign tumor** of salivary glands.
 
 ### Complications of Surgery
 1.  **Facial Nerve Palsy:** Temporary (neuropraxia) or permanent.
-2.  **[[Frey's Syndrome]] (Gustatory Sweating):**
+2.  **Frey's Syndrome (Gustatory Sweating):**
     *   *Pathophysiology:* Aberrant regeneration of parasympathetic fibers (secretomotor) of the auriculotemporal nerve growing into the sympathetic fibers supplying sweat glands of the skin.
     *   *Symptoms:* Sweating and flushing over the parotid area while eating.
     *   *Test:* Starch-Iodine test.
@@ -145,4 +143,41 @@ This is the **most common benign tumor** of salivary glands.
 4.  **Hypesthesia:** Of the ear lobule (Great auricular nerve injury).
 
 ---
-**Previous:** [[Warthin's Tumor]]  **Next:** [[Non neoplastic disorders of salivary glands]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

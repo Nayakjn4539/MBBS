@@ -5,24 +5,23 @@ subject: Ophthalmology
 topic: Diseases Of Uveal Tract
 up: 98
 ---
+# Choroidal Detachments
 
-# [[Diseases Of Uveal Tract]] > Choroidal Detachments
-
-# [[Choroidal Detachment]]
+# Choroidal Detachment
 
 ### Definition
-[[Choroidal detachment]] refers to the separation of the [[choroid]] from the [[sclera]] due to the accumulation of fluid (serous or hemorrhagic) in the [[suprachoroidal space]] (the potential space between the choroid and the sclera).
+Choroidal detachment refers to the separation of the choroid from the [[Sclera]] due to the accumulation of fluid (serous or hemorrhagic) in the suprachoroidal space (the potential space between the choroid and the sclera).
 
 ### Etiology
 The condition can arise from various causes, primarily categorized by mechanism:
 
 1.  **Post-operative (Most Common):**
-    *   Occurs frequently after intraocular surgeries, particularly filtration surgeries like [[trabeculectomy]].
-    *   **Mechanism:** Excessive filtration leading to sudden lowering of [[intraocular pressure]] (hypotony). This causes vasodilation and exudation of fluid from the choroidal vessels into the outer lamellae of the choroid.
-    *   Also seen after [[cataract surgery]] due to wound leak.
+    *   Occurs frequently after intraocular surgeries, particularly filtration surgeries like trabeculectomy.
+    *   **Mechanism:** Excessive filtration leading to sudden lowering of intraocular pressure (hypotony). This causes vasodilation and exudation of fluid from the choroidal vessels into the outer lamellae of the choroid.
+    *   Also seen after cataract surgery due to wound leak.
 
 2.  **Inflammatory:**
-    *   Seen in eyes lost to plastic [[iridocyclitis]].
+    *   Seen in eyes lost to plastic iridocyclitis.
     *   Associated with posterior [[scleritis]].
 
 3.  **Traumatic:**
@@ -56,11 +55,11 @@ The condition can arise from various causes, primarily categorized by mechanism:
     *   **Configuration:** These masses may bulge significantly towards the visual axis. In severe cases, the lobes may touch each other ("Kissing choroidals").
 
 ### Differential Diagnosis
-It is crucial to differentiate a serous [[choroidal detachment]] from a solid tumor (like [[malignant melanoma]] of the choroid) and [[retinal detachment]].
+It is crucial to differentiate a serous choroidal detachment from a solid tumor (like [[malignant melanoma]] of the choroid) and [[retinal detachment]].
 
 **Table: Differential Diagnosis of Choroidal Detachment vs. Malignant Melanoma**
 
-| Feature | [[Choroidal Detachment]] | [[Malignant Melanoma]] (Choroid) |
+| Feature | Choroidal Detachment | Malignant Melanoma (Choroid) |
 | :--- | :--- | :--- |
 | **History** | Recent surgery, trauma, or hypotony | Gradual vision loss, often spontaneous |
 | **IOP** | Low (Hypotony) | Normal or Elevated (Secondary Glaucoma) |
@@ -70,7 +69,7 @@ It is crucial to differentiate a serous [[choroidal detachment]] from a solid tu
 
 **Table: Choroidal Detachment vs. Retinal Detachment**
 
-| Feature | [[Choroidal Detachment]] | [[Retinal Detachment]] |
+| Feature | Choroidal Detachment | Retinal Detachment |
 | :--- | :--- | :--- |
 | **Appearance** | Solid-looking, smooth, brown/dark | Greyish, undulating/folded membrane |
 | **Transillumination** | **Opaque** relative to simple RD (Note: Source states simple RD is transparent while choroidal growth is opaque; Choroidal detachment acts similar to a solid mass regarding reflex but transilluminates better than a tumor) | **Transparent** |
@@ -78,20 +77,20 @@ It is crucial to differentiate a serous [[choroidal detachment]] from a solid tu
 | **Vessels** | Normal retinal vessels drape over it | Retinal vessels appear dark and tortuous |
 
 ### Complications
-*   **[[Flat Anterior Chamber]]:** Can lead to corneal decompensation or [[peripheral anterior synechiae]] (PAS) formation.
+*   **Flat Anterior Chamber:** Can lead to corneal decompensation or peripheral anterior synechiae (PAS) formation.
 *   **Secondary Glaucoma:** Chronic angle closure due to PAS.
 *   **Cataract:** Progression of lenticular opacities due to metabolic disturbance.
-*   **[[Phthisis Bulbi]]:** In severe, untreated cases involving disorganized globes.
+*   **Phthisis Bulbi:** In severe, untreated cases involving disorganized globes.
 
 ### Diagnosis
 *   **Slit Lamp Examination:** To assess AC depth and visualize the mass.
-*   **[[Transillumination Test]]:** Essential to rule out solid tumors. A strong light source is placed on the sclera; choroidal detachments (serous) will allow light to pass (glow), whereas solid tumors (melanoma) or hemorrhagic detachments will block light.
+*   **Transillumination Test:** Essential to rule out solid tumors. A strong light source is placed on the sclera; choroidal detachments (serous) will allow light to pass (glow), whereas solid tumors (melanoma) or hemorrhagic detachments will block light.
 *   **[[B-scan Ultrasonography]]:** Useful to confirm the presence of fluid in the suprachoroidal space and exclude masses.
 
 ### Management
 
 **1. Conservative Management**
-Most serous choroidal detachments (especially post-operative) resolve spontaneously as the [[intraocular pressure]] normalizes.
+Most serous choroidal detachments (especially post-operative) resolve spontaneously as the intraocular pressure normalizes.
 *   **Observation:** Frequent follow-up to monitor AC depth.
 *   **Medical Therapy:**
     *   **Topical Steroids & Cycloplegics:** To control inflammation.
@@ -101,14 +100,49 @@ Most serous choroidal detachments (especially post-operative) resolve spontaneou
 **2. Surgical Management**
 Indicated if the condition persists ("Kissing choroidals"), if the anterior chamber is flat causing lenticulo-corneal touch (risk of corneal decompensation), or if there is a non-resolving wound leak.
 *   **Suprachoroidal Drainage:** Surgical drainage of the fluid from the suprachoroidal space via sclerotomy.
-*   **AC Reformation:** Injection of air, viscoelastic, or balanced salt solution into the [[anterior chamber]] to restore depth.
+*   **AC Reformation:** Injection of air, viscoelastic, or balanced salt solution into the anterior chamber to restore depth.
 *   **Repair of Wound Leak:** If the etiology is a leaking surgical wound, it must be sutured.
 
 **Clinical Implication:**
-In any patient presenting with a shallow [[anterior chamber]] and hypotony shortly after [[trabeculectomy]] or cataract surgery, **[[ciliochoroidal detachment]]** should be the primary suspicion. Differentiate immediately from **[[malignant glaucoma]]** (ciliary block), which presents with a flat AC but **high** intraocular pressure.
+In any patient presenting with a shallow anterior chamber and hypotony shortly after trabeculectomy or cataract surgery, **ciliochoroidal detachment** should be the primary suspicion. Differentiate immediately from **malignant glaucoma** (ciliary block), which presents with a flat AC but **high** intraocular pressure.
+
 
 ---
-tags: #choroidal_detachment #uveal_tract_diseases #hypotony #postoperative_complications #malignant_melanoma #suprachoroidal_space #anterior_chamber #transillumination_test #ophthalmology
 
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
 ---
-**Previous:** [[Choroidal Degeneration]]  **Next:** [[Masquerade Syndromes]]

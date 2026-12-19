@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>STI Data Table</title>
+<script src="https://polyfill.io/v3/polyfill.min.js?features=es6"></script>
+<script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+<script>
+window.MathJax = {
+  tex: {
+    inlineMath: [["$", "$"], ["\\(", "\\)"]]
+  }
+};
+</script>
+<style>
+body { font-family: Arial, sans-serif; padding: 10px; }
+table { border-collapse: collapse; width: 100%; display: block; overflow-x: auto; }
+th, td { border: 1px solid #ccc; padding: 8px; text-align: left; vertical-align: top; min-width: 150px; }
+th { background-color: #f2f2f2; position: sticky; top: 0; z-index: 10; font-weight: bold; color: #333; }
+
+/* --- Column Colour Coding (Dark/Readable) --- */
+td:nth-child(1) { color: #000080; font-weight: bold; } /* Navy */
+td:nth-child(2) { color: #8B0000; } /* Dark Red */
+td:nth-child(3) { color: #006400; } /* Dark Green */
+td:nth-child(4) { color: #4B0082; } /* Indigo */
+td:nth-child(5) { color: #8B4513; } /* Saddle Brown */
+td:nth-child(6) { color: #2F4F4F; } /* Dark Slate Gray */
+td:nth-child(7) { color: #800000; } /* Maroon */
+td:nth-child(8) { color: #556B2F; } /* Dark Olive Green */
+td:nth-child(9) { color: #008B8B; } /* Dark Cyan */
+td:nth-child(10) { color: #00008B; } /* Dark Blue */
+td:nth-child(11) { color: #A52A2A; } /* Brown */
+td:nth-child(12) { color: #191970; } /* Midnight Blue */
+td:nth-child(13) { color: #800080; } /* Purple */
+td:nth-child(14) { color: #228B22; } /* Forest Green */
+td:nth-child(15) { color: #B22222; } /* Fire Brick */
+td:nth-child(16) { color: #483D8B; } /* Dark Slate Blue */
+td:nth-child(17) { color: #8B008B; } /* Dark Magenta */
+td:nth-child(18) { color: #000000; } /* Black */
+</style>
+</head>
+<body>
+<table>
+<thead><tr>
+<th>Disease name</th>
+<th>Causative organisms</th>
+<th>Agent/vector</th>
+<th>Agent factors</th>
+<th>Source of infection</th>
+<th>Infectivity</th>
+<th>Secondary attack rate</th>
+<th>Vector control measures</th>
+<th>Age of host</th>
+<th>Type of immunity</th>
+<th>Special Effects during pregnancy if any</th>
+<th>Environmental factors</th>
+<th>Transmission</th>
+<th>Incubation period</th>
+<th>Clinical features</th>
+<th>Complications</th>
+<th>Diagnosis(all methods)</th>
+<th>Prevention</th>
+</tr></thead>
+<tbody>
+<tr>
+<td>Syphilis</td>
+<td>Treponema pallidum (spirochaete)</td>
+<td>Bacterium</td>
+<td>Dies rapidly outside the body; killed by drying/heating. Sensitive to penicillin. Synthetic steroids may be used in treatment.</td>
+<td>Patients with primary chancre, condylomata, or mucous patches; human cases and carriers.</td>
+<td>Highly infectious in primary and secondary stages; ends within 24 hours of penicillin therapy.</td>
+<td>Infection occurs in approximately 10% of cases after exposure.</td>
+<td>Not applicable</td>
+<td>All ages; predominantly sexually active adults (15–29 years). Women in reproductive age (15–49 years).</td>
+<td>No natural immunity; resistance develops gradually after infection; partial immunity from related diseases like yaws.</td>
+<td>Transplacental transmission (congenital syphilis) after 4th month; can cause stillbirth, neonatal death, jaundice, anemia, or abortion.</td>
+<td>Social environment (promiscuity), urbanization, industrialization, and international travel.</td>
+<td>Direct contact (sexual intercourse, kissing), transplacental (vertical), and blood transfusion.</td>
+<td>10 days to 10 weeks (average 3 weeks); range 9–90 days.</td>
+<td>Primary: Hard chancre, painless bubo; Secondary: skin rashes, sore throat; Tertiary: gummata, neuro-syphilis. Genital ulcers.</td>
+<td>Cardiovascular involvement, neuro-syphilis, gummata in internal organs, congenital defects in newborns.</td>
+<td>Dark field microscopy; Serological tests: VDRL, RPR, FTA-ABS, specific antitreponemal antibodies; Syndromic management.</td>
+<td>Health/sex education, safe sex (condoms), screening during pregnancy, treatment of cases/contacts, Penicillin.</td>
+</tr>
+<tr>
+<td>AIDS(HIV)</td>
+<td>Human Immunodeficiency Virus (HIV-1 and HIV-2)</td>
+<td>Viral agent</td>
+<td>Retrovirus; integrates into host genome; destroyed by heat, hypochlorite, and alcohol. Mutates rapidly.</td>
+<td>Infected human blood, semen, vaginal secretions, breast milk, and CSF; cases and carriers.</td>
+<td>High during window period and advanced stage; 0.1 ml infected blood needed for transmission.</td>
+<td>Sexual (0.1–1.0%); Needle stick (0.3%); Blood transfusion (90–95%).</td>
+<td>Not applicable (not vector-borne).</td>
+<td>All ages; predominantly 20–49 years. Youth and women increasingly vulnerable.</td>
+<td>Cellular immunodeficiency; depletion of CD4 count; host remains vulnerable to life-threatening infections.</td>
+<td>Mother-to-child transmission (MTCT) (20–50% risk); maternal smoking enhances transmission; prone to cervical cancer.</td>
+<td>Poverty, gender disparity, low literacy, migration, stigma, and overcrowding (for TB co-infection).</td>
+<td>Sexual contact (anal, vaginal, oral), blood contact (needles, transfusion), and vertical (transplacental/breastfeeding).</td>
+<td>Acute illness at 6 weeks; asymptomatic stage 7–10 years; varies (months to years).</td>
+<td>Weight loss (&gt;10%), chronic diarrhea, fever, persistent cough, lymphadenopathy, opportunistic infections (Candidiasis).</td>
+<td>Kaposi&#x27;s sarcoma, B-cell lymphoma, AIDS dementia complex, wasting syndrome, TB co-infection, death.</td>
+<td>Serology (ELISA, Western Blot); Rapid tests; PCR (DNA/RNA); p24 antigen; CD4 count; Viral load.</td>
+<td>Safe sex (condoms), blood safety, avoiding needle sharing, PPTCT (ART), Pre-exposure prophylaxis (PrEP), PEP.</td>
+</tr>
+<tr>
+<td>Gonorrhea</td>
+<td>Neisseria gonorrhoeae (Diplococci)</td>
+<td>Bacterial agent</td>
+<td>Rapid spread of penicillin-resistant strains (PPNG).</td>
+<td>Untreated cases, especially asymptomatic women; infected genital tract/discharges.</td>
+<td>High infectivity; chemotherapy renders noninfective within hours (except resistant strains).</td>
+<td>20–35% for men after single exposure; approximately double for women.</td>
+<td>Not applicable</td>
+<td>Predominantly sexually active young adults (highest rates in 20–24 year-olds).</td>
+<td>No specific lasting immunity mentioned as protective.</td>
+<td>Ophthalmia neonatorum (neonatal conjunctivitis), sepsis, pneumonia, or neonatal death.</td>
+<td>Unsafe sex practices; social stigma, urbanization, and international travel.</td>
+<td>Sexual intercourse (vaginal, oral, anal); vertical (during childbirth); indirect via infected towels (rare).</td>
+<td>2 to 7 days (usually 3 to 5 days); range up to 8 days.</td>
+<td>Urethritis (pus), cervicitis, vaginal discharge, pelvic pain, pharyngitis, conjunctivitis.</td>
+<td>Pelvic Inflammatory Disease (PID), salpingitis, tubal infertility, urethral stricture, ectopic pregnancy.</td>
+<td>Gram-stain of smears (gram-negative intracellular diplococci); cultures (G.C culture); Syndromic management.</td>
+<td>Health/sex education, condoms, contact treatment, eye hygiene for newborns, Cefixime/Azithromycin.</td>
+</tr>
+<tr>
+<td>Genital herpes</td>
+<td>Herpes simplex virus (HSV-1 or HSV-2)</td>
+<td>Viral agent</td>
+<td>Human alpha herpesvirus; latent infection where virus lies dormant in host.</td>
+<td>Active vesicles, body fluids, or subclinical viral shedding from infected persons.</td>
+<td>Highly infectious during active outbreaks (vesicular eruptions) and subclinical shedding.</td>
+<td>Not in source</td>
+<td>Not applicable</td>
+<td>Primarily sexually active groups (15–44 years).</td>
+<td>No permanent immunity; virus remains latent in the body with recurrent ulcerative episodes.</td>
+<td>Risk of neonatal herpes; active lesions at labor require Caesarean section; transplacental risk.</td>
+<td>Promiscuity and general social factors affecting the spread of STDs.</td>
+<td>Direct contact (skin-to-skin, mucosa-to-mucosa), sexual intercourse, and vertical (during delivery).</td>
+<td>2 to 12 days; initial papule/vesicles appear within 2–3 days.</td>
+<td>Painful multiple blisters (vesicles), ulcers, and papular lesions on genitalia; often recurrent.</td>
+<td>Increased risk of HIV acquisition; neonatal infection; aseptic meningitis.</td>
+<td>Clinical recognition of vesicles; Lab tests for HSV; Syndromic management (Genital ulcer algorithm).</td>
+<td>Antivirals (Acyclovir, Valacyclovir), condoms, health education, Caesarean delivery for active lesions.</td>
+</tr>
+<tr>
+<td>Lymphogranuloma venereum</td>
+<td>Chlamydia trachomatis (serovars L1, L2, L3)</td>
+<td>Bacterial agent</td>
+<td>Obligatory intracellular bacteria (TRIC agents); reproduces only within living cells.</td>
+<td>Infected persons with open lesions or genital discharges.</td>
+<td>Communicable during sexual activity while lesions are present; generally low infectivity.</td>
+<td>Not in source</td>
+<td>Not applicable</td>
+<td>Sexually active adults (commonly 15–49 years).</td>
+<td>Not in source</td>
+<td>Doxycycline is contraindicated; use Erythromycin.</td>
+<td>Endemic in tropics; more prevalent in Southern Indian states (TN, AP, Karnataka).</td>
+<td>Direct sexual contact with lesions or infected mucosa.</td>
+<td>3 to 30 days (average 7 to 12 days).</td>
+<td>Small painless ulcer; swelling of groin lymph nodes (inguinal bubo); anorectal stricture.</td>
+<td>Extensive lymphatic damage, elephantiasis of genitalia, rectal stricture, proctitis.</td>
+<td>Frei&#x27;s test (skin sensitivity); biopsy; inclusion bodies; Syndromic management (Inguinal Bubo algorithm).</td>
+<td>Safe sex, condoms, education, Doxycycline (21 days), Erythromycin, partner treatment.</td>
+</tr>
+<tr>
+<td>Donovanosis</td>
+<td>Calymmatobacterium granulomatis (Klebsiella granulomatis)</td>
+<td>Bacterial agent</td>
+<td>Intracellular gram-negative bacterium; also known as Granuloma inguinale.</td>
+<td>Lesions of infected persons.</td>
+<td>Direct contact with lesions; low to moderate clinical severity but persistent.</td>
+<td>Demonstrated in 40% of spouses of married cases.</td>
+<td>Not applicable</td>
+<td>Sexually active adults in reproductive age.</td>
+<td>Not in source</td>
+<td>Not in source</td>
+<td>Warm, moist skin folds favor lesions; endemic in coastal areas (TN, AP, Odisha).</td>
+<td>Presumably direct contact with lesions during sexual activity.</td>
+<td>Unknown; range probably between 1 and 12 weeks (8–80 days).</td>
+<td>Hard papule that ulcerates; beefy red velvety granulations; painless floor; bleeds on contact.</td>
+<td>Genital disfigurement and extensive tissue destruction.</td>
+<td>Demonstrating &quot;Donovan bodies&quot; in tissue scrapings/smears; biopsy; clinical examination.</td>
+<td>Safe sex, condoms, education, partner treatment, Azithromycin, Doxycycline.</td>
+</tr>
+</tbody>
+</table>
+</body>
+</html>

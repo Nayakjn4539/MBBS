@@ -1,12 +1,12 @@
 ---
 status: pending
-tags: [Vitamins, Nutrition, BComplex, Scurvy, Pellagra, Beriberi, CommunityMedicine, PublicHealth, Micronutrients]
+tags: []
 subject: Community medicine - kpark
 topic: Nutrition And Health
 up: 127
 ---
 
-# [[Nutrition And Health]] > Vitamins (Water Soluble - B Complex, C)
+# Vitamins (Water Soluble - B Complex, C)
 
 ### **Overview of Water-Soluble Vitamins**
 
@@ -19,18 +19,19 @@ Water-soluble vitamins include the **Vitamin B Complex** group and **Vitamin C**
 These function primarily as **co-enzymes** in various metabolic processes.
 
 #### **1. Thiamine (Vitamin B1)**
-*   **Function:** Essential for carbohydrate metabolism. It acts as a co-enzyme ([[Thiamine Pyrophosphate]] - TPP) for the decarboxylation of pyruvate.
+*   **Function:** Essential for carbohydrate metabolism. It acts as a co-enzyme (Thiamine Pyrophosphate - TPP) for the decarboxylation of pyruvate.
 *   **Sources:** Whole grain cereals, wheat germ, yeast, pulses, oilseeds, and nuts (groundnut). The outer layer of rice (pericarp) is rich in thiamine.
     *   *Clinical Note:* Polishing or milling of rice removes thiamine. **Parboiling** of rice conserves it.
-*   **Deficiency Disease:** [[Beriberi]] and [[Wernicke's Encephalopathy]].
+*   **Deficiency Disease:** [[Vitamin B1\|Beriberi]] and [[Vitamin B1|Wernicke's Encephalopathy]].
 
 **Clinical Forms of Thiamine Deficiency:**
-| Type | Clinical Features |
-| :--- | :--- |
-| **Dry Beriberi** | **Nerve involvement.** Peripheral neuritis, muscle wasting, loss of reflexes, difficulty walking. |
-| **Wet Beriberi** | **Cardiac involvement.** Edema, palpitations, breathlessness, heart failure. |
-| **Infantile Beriberi** | Seen in infants (2-4 months) breastfed by thiamine-deficient mothers. Acute onset cardiac failure, aphonia (noiseless cry). |
-| **Wernicke's Encephalopathy** | Often seen in alcoholics. Triad: Ophthalmoplegia, Ataxia, and Confusion. |
+
+| Type                          | Clinical Features                                                                                                           |
+| :---------------------------- | :-------------------------------------------------------------------------------------------------------------------------- |
+| **Dry Beriberi**              | **Nerve involvement.** Peripheral neuritis, muscle wasting, loss of reflexes, difficulty walking.                           |
+| **Wet Beriberi**              | **Cardiac involvement.** Edema, palpitations, breathlessness, heart failure.                                                |
+| **Infantile Beriberi**        | Seen in infants (2-4 months) breastfed by thiamine-deficient mothers. Acute onset cardiac failure, aphonia (noiseless cry). |
+| **Wernicke's Encephalopathy** | Often seen in alcoholics. Triad: Ophthalmoplegia, Ataxia, and Confusion.                                                    |
 
 #### **2. Riboflavin (Vitamin B2)**
 *   **Function:** Cellular oxidation and maintaining the integrity of mucocutaneous structures.
@@ -38,16 +39,16 @@ These function primarily as **co-enzymes** in various metabolic processes.
 *   **Deficiency:**
     *   **Angular Stomatitis:** Fissures at the angles of the mouth.
     *   **Cheilosis:** Fissuring and dry scaling of the lip surface.
-    *   **Glossitis:** Tongue appears red/purple ([[Magenta Tongue]]).
+    *   **Glossitis:** Tongue appears red/purple (Magenta Tongue).
     *   **Corneal Vascularization:** Invasion of cornea by capillaries.
 
 #### **3. Niacin (Vitamin B3)**
 *   **Precursor:** The body can synthesize Niacin from the essential amino acid [[Tryptophan]].
     *   *Conversion Rule:* **60 mg of Tryptophan = 1 mg of Niacin**.
-*   **Deficiency Disease:** [[Pellagra]].
+*   **Deficiency Disease:** [[Vitamin B3|Pellagra]].
 *   **Clinical Features of Pellagra (The 4 D's):**
     1.  **D**iarrhoea
-    2.  **D**ermatitis (Symmetrical, sun-exposed areas). **[[Casal's Necklace]]**: A characteristic rash around the neck.
+    2.  **D**ermatitis (Symmetrical, sun-exposed areas). **Casal's Necklace**: A characteristic rash around the neck.
     3.  **D**ementia (Mental changes, irritability, delirium).
     4.  **D**eath (if untreated).
 *   **Dietary Etiology:** Common in populations consuming **Maize** (low tryptophan) or **Jowar/Sorghum** (high **Leucine** content). Excess Leucine interferes with the conversion of Tryptophan to Niacin.
@@ -57,7 +58,7 @@ These function primarily as **co-enzymes** in various metabolic processes.
 
 #### **4. Pyridoxine (Vitamin B6)**
 *   **Function:** Metabolism of amino acids, fats, and carbohydrates.
-*   **Clinical Relevance:** [[Isoniazid (INH)]], a drug used for **Tuberculosis**, antagonizes Vitamin B6. Patients on INH therapy must be supplemented with Pyridoxine (10-20 mg/day) to prevent **Peripheral Neuropathy**.
+*   **Clinical Relevance:** Isoniazid (INH), a drug used for **Tuberculosis**, antagonizes Vitamin B6. Patients on INH therapy must be supplemented with Pyridoxine (10-20 mg/day) to prevent **Peripheral Neuropathy**.
 
 #### **5. Folic Acid (Vitamin B9)**
 *   **Function:** Synthesis of DNA and normal development of blood cells.
@@ -78,7 +79,7 @@ These function primarily as **co-enzymes** in various metabolic processes.
     *   **Risk Group:** Strict Vegetarians (Vegans).
 
 #### **7. Pantothenic Acid (Vitamin B5)**
-*   **Deficiency:** **[[Burning Feet Syndrome]]** (paresthesia and burning sensation in feet).
+*   **Deficiency:** **Burning Feet Syndrome** (paresthesia and burning sensation in feet).
 
 ---
 
@@ -91,7 +92,7 @@ These function primarily as **co-enzymes** in various metabolic processes.
     *   **Antioxidant**.
     *   Enhances absorption of **Iron** from the intestine (keeps iron in ferrous state).
 *   **Sources:**
-    *   **Richest:** [[Amla]] (Indian Gooseberry) and Guava.
+    *   **Richest:** Amla (Indian Gooseberry) and Guava.
     *   **Good:** Citrus fruits, sprouted pulses, green leafy vegetables.
     *   **Poor:** Milk, Egg, Meat.
 
@@ -133,4 +134,41 @@ These function primarily as **co-enzymes** in various metabolic processes.
 **"SCurvy"** for Vitamin C deficiency causes **S**wollen gums and **C**ollagen defects.
 
 ---
-**Previous:** [[Vitamins (Fat Soluble - A, D, E, K)]]  **Next:** [[Nutritional Anaemia]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

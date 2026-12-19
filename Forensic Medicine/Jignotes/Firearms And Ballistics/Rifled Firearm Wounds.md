@@ -1,16 +1,14 @@
 ---
 status: pending
-tags: [forensic_ballistics, rifled_firearms, gunshot_wounds, entry_exit_wounds, abrasion_collar, tattooing, medicolegal_autopsy]
+tags: []
 subject: Forensic Medicine
 topic: Firearms And Ballistics
 up: 104
 ---
 
-# [[Firearms And Ballistics]] > Rifled Firearm Wounds
+# Rifled Firearm Wounds
 
-### Rifled Firearm Wounds
-
-**Rifled firearms** (pistols, revolvers, and rifles) possess spiral grooves cut into the inner surface of the barrel known as [[rifling]]. These grooves impart a spinning motion to the bullet, ensuring gyroscopic stability and aerodynamic accuracy. The wounds produced differ significantly from smooth-bore (shotgun) wounds and depend heavily on the range of firing.
+**Rifled firearms** (pistols, revolvers, and rifles) possess spiral grooves cut into the inner surface of the barrel known as rifling. These grooves impart a spinning motion to the bullet, ensuring gyroscopic stability and aerodynamic accuracy. The wounds produced differ significantly from smooth-bore (shotgun) wounds and depend heavily on the range of firing.
 
 ---
 
@@ -32,8 +30,8 @@ When the weapon is fired from a distance beyond the range of powder deposition (
 *   **Shape:** Circular (if perpendicular impact) or Oval (if oblique impact).
 *   **Size:** Generally slightly smaller than the bullet diameter due to skin elasticity.
 *   **Margins:** **Inverted** (turned inwards).
-*   **[[Abrasion Collar]] (Abrasion Ring):** A reddish-brown rim of abraded skin surrounding the defect. Created by the friction of the spinning bullet against the skin indentation before perforation.
-*   **[[Grease Collar]] (Dirt Ring/Bullet Wipe):** A dark, blackish ring found on the inner edge of the abrasion collar. It consists of grease, lubricant, or lead wiped off the bullet surface.
+*   **Abrasion Collar (Abrasion Ring):** A reddish-brown rim of abraded skin surrounding the defect. Created by the friction of the spinning bullet against the skin indentation before perforation.
+*   **Grease Collar (Dirt Ring/Bullet Wipe):** A dark, blackish ring found on the inner edge of the abrasion collar. It consists of grease, lubricant, or lead wiped off the bullet surface.
 
 #### 2. Range of Fire Classifications
 The presence of discharge products (Flame, Smoke, Unburnt Powder) alters the wound appearance.
@@ -52,9 +50,9 @@ The presence of discharge products (Flame, Smoke, Unburnt Powder) alters the wou
 > **P**owder **T**attoos (Unburnt Powder $\rightarrow$ Tattooing/Stippling)
 
 #### 3. Specific Terms Defined
-*   **[[Singeing]] (Burning):** Effect of flame. Hair is curled/clubbed. Skin looks burnt.
-*   **[[Blackening]] (Smudging/Fouling):** Deposition of smoke/carbon. **Can be wiped off** with a wet cloth.
-*   **[[Tattooing]] (Stippling/Peppering):** Unburnt/partially burnt powder granules embedded into the dermis. They act like mini-missiles causing punctate abrasions. **Cannot be wiped off**.
+*   **Singeing (Burning):** Effect of flame. Hair is curled/clubbed. Skin looks burnt.
+*   **Blackening (Smudging/Fouling):** Deposition of smoke/carbon. **Can be wiped off** with a wet cloth.
+*   **Tattooing (Stippling/Peppering):** Unburnt/partially burnt powder granules embedded into the dermis. They act like mini-missiles causing punctate abrasions. **Cannot be wiped off**.
 
 > [!warning] Diagram Alert
 > Draw a diagram showing concentric zones of a near-range entry wound: Central defect, Grease collar, Abrasion collar, and Tattooing zone
@@ -66,7 +64,7 @@ Exit wounds occur when the bullet passes through the body.
 *   **Size:** Usually larger and more irregular/ragged than entry wounds (due to bullet deformation or tumbling).
 *   **Margins:** **Everted** (turned outwards).
 *   **Absence of:** Abrasion collar, Grease collar, Singeing, Blackening, or Tattooing.
-*   **[[Shored Exit Wound]]:** An exception where the exit wound has an abrasion collar. This occurs if the skin at the exit site is supported by a hard surface (wall, floor) or tight clothing (belt, bra strap), causing the skin to be crushed between the exiting bullet and the support.
+*   **Shored Exit Wound:** An exception where the exit wound has an abrasion collar. This occurs if the skin at the exit site is supported by a hard surface (wall, floor) or tight clothing (belt, bra strap), causing the skin to be crushed between the exiting bullet and the support.
 
 #### Table: Differences between Entry and Exit Wounds
 | Feature | Entry Wound (Rifled) | Exit Wound (Rifled) |
@@ -89,8 +87,8 @@ The skull reacts like a brittle substance, aiding in direction determination.
 2.  **Exit Wound:**
     *   **Inner Table:** Clean hole.
     *   **Outer Table:** Beveling/crater effect (External Beveling). The hole on the outside is larger.
-3.  **[[Keyhole Defect]]:** Produced when a bullet strikes the skull tangentially. The defect shows characteristics of both entry (clean edge) and exit (beveled edge) in a single keyhole shape.
-4.  **[[Puppe's Rule]]:** Used to determine the sequence of shots. Fracture lines from a second shot will stop when they meet the fracture lines from the first shot.
+3.  **Keyhole Defect:** Produced when a bullet strikes the skull tangentially. The defect shows characteristics of both entry (clean edge) and exit (beveled edge) in a single keyhole shape.
+4.  **Puppe's Rule:** Used to determine the sequence of shots. Fracture lines from a second shot will stop when they meet the fracture lines from the first shot.
 
 ---
 
@@ -116,8 +114,45 @@ The skull reacts like a brittle substance, aiding in direction determination.
     *   **Suicidal:** Usually contact/close range. Common sites: Temple, center of forehead, roof of mouth, left chest. Weapon usually found at scene (cadaveric spasm may hold it).
     *   **Homicidal:** Any range. Multiple shots. Inaccessible sites (back of head). No weapon at scene.
     *   **Accidental:** Cleaning firearms, hunting accidents.
-*   **Identification of Weapon:** By [[Rifling]] marks (lands and grooves) on the recovered bullet (Ballistic Fingerprinting).
+*   **Identification of Weapon:** By Rifling marks (lands and grooves) on the recovered bullet (Ballistic Fingerprinting).
 *   **Range and Direction:** Determined by collars, beveling, and powder residue patterns.
 
 ---
-**Previous:** [[Shotgun Wounds]]  **Next:** [[bullet fingerprinting]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

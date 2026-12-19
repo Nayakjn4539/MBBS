@@ -1,16 +1,16 @@
 ---
 status: pending
-tags: [cardiac_poisons, oleander, nerium, cerbera_thevetia, toxicology, forensic_medicine, cardiac_glycosides, digibind]
+tags: []
 subject: Forensic Medicine
 topic: Cardiac Poisons
 up: 230
 ---
 
-# [[Cardiac Poisons]] > Oleander
+# Oleander
 
 ### **Oleander Poisoning (Nerium and Thevetia)**
 
-Oleander refers to two distinct but related poisonous plants belonging to the family *Apocynaceae*. Both act as powerful [[Cardiac Poisons]] due to the presence of cardiac glycosides.
+Oleander refers to two distinct but related poisonous plants belonging to the family *Apocynaceae*. Both act as powerful Cardiac Poisons due to the presence of cardiac glycosides.
 
 ---
 
@@ -22,18 +22,18 @@ Oleander refers to two distinct but related poisonous plants belonging to the fa
 | **Flowers** | Pink or white; sweet smelling. | Yellow, bell-shaped (trumpet like). |
 | **Leaves** | Dark green, narrow, lanceolate, thick. | Linear, lanceolate, shiny. |
 | **Fruit/Seeds** | Follicle containing seeds with brown hair tufts. | Green globular fruit (resembles **unripe mango** or fig); seed is triangular/hemispherical. |
-| **Active Principles** | **[[Oleandrin]]**, **[[Nerin]]**, Folinerin, Rosagenin. | **[[Thevetin]]**, **[[Cerberin]]**, Thevetoxin, Peruvoside, Ruvoside. |
+| **Active Principles** | **Oleandrin**, **Nerin**, Folinerin, Rosagenin. | **Thevetin**, **Cerberin**, Thevetoxin, Peruvoside, Ruvoside. |
 | **Toxicity** | All parts are poisonous (Root > Seeds > Leaves). | All parts are poisonous (Seeds > Root > Leaves). |
 
-> **Note:** [[Cerbera odollam]] is a related species found in South India (Kerala) with fruits resembling green mangoes; known as a suicide poison.
+> **Note:** Cerbera odollam is a related species found in South India (Kerala) with fruits resembling green mangoes; known as a suicide poison.
 
 ---
 
 ### **2. Mechanism of Action**
 These plants contain **Cardiac Glycosides** (similar to [[Digitalis]]).
-*   **Action:** They inhibit the **[[Na+-K+ ATPase pump]]** in the cardiac muscle fibers.
+*   **Action:** They inhibit the **Na+-K+ ATPase pump** in the cardiac muscle fibers.
 *   **Effect:** This leads to an increase in intracellular Sodium and Calcium.
-*   **Result:** Increased myocardial contractility (positive inotropic) and increased excitability, eventually leading to conduction defects and [[Arrhythmias]].
+*   **Result:** Increased myocardial contractility (positive inotropic) and increased excitability, eventually leading to conduction defects and [[Common pre-operarive problems and management#Arrhythmias|Arrhythmias]].
 
 ---
 
@@ -55,7 +55,7 @@ Symptoms usually appear within **1 to 2 hours** of ingestion.
 **C. Central Nervous System**
 *   Dizziness, drowsiness, and headache.
 *   Dilated pupils (non-reactive to light).
-*   **[[Hippus]]**: Rarely seen (alternating contraction and dilatation of pupils).
+*   **Hippus**: Rarely seen (alternating contraction and dilatation of pupils).
 *   Confusion, delirium, coma, and convulsions (terminal).
 
 **D. Dermal**
@@ -75,7 +75,7 @@ Symptoms usually appear within **1 to 2 hours** of ingestion.
 ### **5. Diagnosis**
 *   **History:** Ingestion of seeds or decoction.
 *   **ECG:** ST-segment depression (scooping), PR prolongation, AV blocks.
-*   **Laboratory:** Radioimmunoassay (RIA) or Fluorescence Polarization Immunoassay (FPIA) can detect glycosides. [[Hyperkalemia]] is a key diagnostic clue.
+*   **Laboratory:** Radioimmunoassay (RIA) or Fluorescence Polarization Immunoassay (FPIA) can detect glycosides. Hyperkalemia is a key diagnostic clue.
 
 ---
 
@@ -85,13 +85,13 @@ Symptoms usually appear within **1 to 2 hours** of ingestion.
 *   **Cathartics**: To hasten elimination.
 
 **B. Specific Antidote**
-*   **[[Digoxin-specific antibody fragments]] (Fab fragments/Digibind):** Highly effective for both Digitalis and Oleander poisoning. It neutralizes the circulating glycosides.
+*   **Digoxin-specific antibody fragments (Fab fragments/Digibind):** Highly effective for both Digitalis and Oleander poisoning. It neutralizes the circulating glycosides.
     *   **Indication:** Life-threatening arrhythmias, severe hyperkalemia (>5 mEq/L).
     *   **Dose:** Empirically 10–20 vials if the dose ingested is unknown.
 
 **C. Symptomatic Management**
 *   **Bradycardia:** [[Atropine]] (0.6 mg IV) or temporary cardiac pacing.
-*   **Ventricular Arrhythmias:** [[Lignocaine]] or Phenytoin.
+*   **Ventricular Arrhythmias:** Lignocaine or Phenytoin.
 *   **Hyperkalemia:** Treat with Glucose + Insulin or Sodium Bicarbonate. **Avoid Calcium Gluconate** (calcium synergizes toxicity causing "stone heart").
 *   **Magnesium:** MgSO4 may be beneficial for arrhythmias.
 
@@ -100,7 +100,7 @@ Symptoms usually appear within **1 to 2 hours** of ingestion.
 ### **7. Postmortem Findings**
 *   **General:** No specific signs; findings of asphyxia may be present.
 *   **GI Tract:** Mucosa of stomach and duodenum shows congestion, inflammation, or ecchymosis. Plant parts (seeds/leaves) may be identified.
-*   **Heart:** **[[Subendocardial hemorrhages]]** (petechiae) especially in the Left Ventricle.
+*   **Heart:** **Subendocardial hemorrhages** (petechiae) especially in the Left Ventricle.
 *   **Viscera:** General congestion of liver, kidneys, and lungs.
 
 ---
@@ -129,4 +129,41 @@ Symptoms usually appear within **1 to 2 hours** of ingestion.
 *   **G**astric Lavage
 
 ---
-**Previous:** [[Aconite]]  **Next:** [[Nicotine]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

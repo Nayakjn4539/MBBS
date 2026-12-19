@@ -1,16 +1,17 @@
 ---
+id: e97242d7-9a89-4627-94a3-be140b4f7506
 status: pending
-tags: [Bias, Epidemiology, SelectionBias, InformationBias, Confounding, ResearchMethodology, PreventiveAndSocialMedicine]
+tags: []
 subject: Community medicine - kpark
 topic: Principles Of Epidemiology And Epidemiologic Methods
 up: 29
 ---
 
-# [[Principles Of Epidemiology And Epidemiologic Methods]] > Bias in epidemiologic Studies
+# Bias in epidemiologic Studies
 
 ### **Definition**
 
-[[Bias]] is defined as any **systematic error** in the determination of the association between the exposure and the disease. It results in an incorrect estimate of the association between exposure and risk of disease.
+Bias is defined as any **systematic error** in the determination of the association between the exposure and the disease. It results in an incorrect estimate of the association between exposure and risk of disease.
 
 *   **Key Concept:** Unlike random errors (which affect precision and can be reduced by increasing sample size), **systematic errors (biases)** affect the **validity** (accuracy) of the study and cannot be eliminated simply by increasing the sample size.
 
@@ -30,7 +31,7 @@ Biases are broadly classified into three main categories:
 This occurs when the individuals or groups selected for the study differ systematically from the population of interest. The groups to be compared are differentially susceptible to the outcome even before the study begins.
 
 *   **Prevalence-Incidence Bias (Neyman Bias):**
-    *   Occurs in [[Case-control studies]] based on prevalent cases.
+    *   Occurs in Case-control studies based on prevalent cases.
     *   It happens because early deaths (fatal cases) or rapid recoveries (mild cases) are excluded, leaving only survivors/chronic cases.
     *   *Clinical Relevance:* A study on MI looking only at survivors will miss the risk factors associated with sudden cardiac death.
 
@@ -40,7 +41,7 @@ This occurs when the individuals or groups selected for the study differ systema
     *   *Example:* If controls are selected from a digestive disease ward to study lung cancer, the association with smoking might be masked because digestive patients also have high smoking rates.
 
 *   **Attrition Bias (Loss to Follow-up):**
-    *   Seen in [[Cohort studies]] and Randomized Controlled Trials ([[RCT]]).
+    *   Seen in [[Cohort Study|Cohort studies]] and Randomized Controlled Trials ([[Randomized Controlled Trials|RCT]]).
     *   Occurs when participants who drop out of the study differ systematically from those who remain.
     *   *Note:* If loss to follow-up is **>10%**, the validity of the study is questionable.
 
@@ -107,13 +108,15 @@ Different strategies are employed at the design and analysis stages to minimize 
 *   **Significance:** It ensures valid statistical tests and comparability.
 
 #### **B. Blinding**
-*   Used primarily to reduce **Information/Observation Bias**.
+*   Used primarily to reduce **Information/Observation Bias**. ^s3floe
 
-| **Type of Blinding** | **Who is Blinded?** | **Bias Eliminated** |
-| :--- | :--- | :--- |
-| **Single Blind** | Subject (Patient) | Subject Bias (e.g., Placebo effect) |
-| **Double Blind** | Subject + Investigator (Doctor) | Subject Bias + **Observer/Interviewer Bias** |
-| **Triple Blind** | Subject + Investigator + Analyst | All of the above + **Analyzer Bias** |
+| **Type of Blinding** | **Who is Blinded?**              | **Bias Eliminated**                          |
+| :------------------- | :------------------------------- | :------------------------------------------- |
+| **Single Blind**     | Subject (Patient)                | Subject Bias (e.g., Placebo effect)          |
+| **Double Blind**     | Subject + Investigator (Doctor)  | Subject Bias + **Observer/Interviewer Bias** |
+| **Triple Blind**     | Subject + Investigator + Analyst | All of the above + **Analyzer Bias**         |
+
+^0hf8am
 
 #### **C. Other Methods**
 *   **Matching:** Primarily used to control **Confounding** (mostly in Case-Control studies). Note: Matching does *not* control selection bias; it forces similarity.
@@ -132,4 +135,41 @@ Different strategies are employed at the design and analysis stages to minimize 
 | **RCT** | Subject variation, Observer bias (minimized by blinding) |
 
 ---
-**Previous:** [[Experimental Epidemiology]]  **Next:** [[Association and Causation]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

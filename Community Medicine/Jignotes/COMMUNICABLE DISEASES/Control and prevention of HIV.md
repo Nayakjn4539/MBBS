@@ -1,16 +1,16 @@
 ---
 status: pending
-tags: [HIV, AIDS, NACP, ART, PEP, PrEP, PPTCT, ICTC, CommunicableDiseases, PublicHealth]
+tags: []
 subject: Community Medicine
 topic: COMMUNICABLE DISEASES
 up: 141
 ---
 
-# [[COMMUNICABLE DISEASES]] > Control and prevention of HIV
+# Control and prevention of HIV
 
 ### **Control and Prevention of HIV/AIDS**
 
-The control of [[HIV/AIDS]] requires a multi-pronged approach combining biomedical, behavioral, and structural interventions. The strategy focuses on interrupting transmission, strengthening host defenses, and managing existing cases to reduce the viral load in the community.
+The control of [[HIV  AIDS|HIV/AIDS]] requires a multi-pronged approach combining biomedical, behavioral, and structural interventions. The strategy focuses on interrupting transmission, strengthening host defenses, and managing existing cases to reduce the viral load in the community.
 
 ---
 
@@ -28,13 +28,13 @@ The control of [[HIV/AIDS]] requires a multi-pronged approach combining biomedic
 *   **Blood Safety:** Mandatory screening of every unit of blood for HIV-1 and HIV-2, Hepatitis B, Hepatitis C, Malaria, and Syphilis before transfusion.
 *   **Rational Use:** Encouraging voluntary blood donation and avoiding professional donors.
 *   **Injection Safety:** Use of **Auto-Disable (AD) syringes** and proper disposal of sharps.
-*   **Harm Reduction:** For [[Injecting Drug Users (IDUs)]]:
+*   **Harm Reduction:** For Injecting Drug Users (IDUs):
     *   **Opioid Substitution Therapy (OST)** (e.g., Methadone, Buprenorphine).
     *   **Needle and Syringe Exchange Programmes (NSEP)**.
 
 #### **C. Vertical Transmission (Parent-to-Child)**
-*   **Prevention of Parent-to-Child Transmission ([[PPTCT]]):**
-    *   **Antiretroviral Therapy (ART):** Life-long ART (Triple drug regimen: Tenofovir + Lamivudine + Efavirenz/Dolutegravir) for all pregnant and breastfeeding women regardless of CD4 count,.
+*   **Prevention of Parent-to-Child Transmission (PPTCT):**
+    *   **Antiretroviral Therapy (ART):** Life-long ART (Triple drug regimen: Tenofovir + Lamivudine + Efavirenz/Dolutegravir) for all pregnant and breastfeeding women regardless of CD4 count.
     *   **Infant Prophylaxis:** Syrup **Nevirapine (NVP)** given to the newborn from birth up to a minimum of 6 weeks.
     *   **Safe Delivery:** Promoting institutional deliveries.
     *   **Feeding:** Counselling on exclusive breastfeeding for 6 months (preferred in developing countries) vs. replacement feeding (only if AFASS criteria—Acceptable, Feasible, Affordable, Sustainable, Safe—are met).
@@ -59,7 +59,7 @@ The concept is **"Treatment as Prevention" (TasP)**. Suppressing the viral load 
 
 ### **3. Specific Prophylaxis**
 
-#### **A. Post-Exposure Prophylaxis ([[PEP]])**
+#### **A. Post-Exposure Prophylaxis (PEP)**
 Used for accidental exposure (e.g., needle stick injury in healthcare workers or sexual assault).
 *   **Timing:** Must be started as soon as possible, ideally within **2 hours**, and **not later than 72 hours**.
 *   **Regimen:**
@@ -67,7 +67,7 @@ Used for accidental exposure (e.g., needle stick injury in healthcare workers or
     *   **Duration:** 28 days.
 *   **Baseline Testing:** HIV testing of the exposed person is done immediately (to rule out pre-existing infection). Follow-up testing at 6 weeks, 3 months, and 6 months.
 
-#### **B. Pre-Exposure Prophylaxis ([[PrEP]])**
+#### **B. Pre-Exposure Prophylaxis (PrEP)**
 *   **Target:** High-risk HIV-negative individuals (e.g., serodiscordant couples, MSM, FSW).
 *   **Regimen:** Daily oral Tenofovir + Emtricitabine (or Lamivudine).
 *   **Efficacy:** >90% effective in preventing sexual transmission if adherence is high.
@@ -78,14 +78,14 @@ Used for accidental exposure (e.g., needle stick injury in healthcare workers or
 
 ---
 
-### **4. National AIDS Control Programme ([[NACP]]) Strategies**
+### **4. National AIDS Control Programme ([[HIV  AIDS\|NACP]]) Strategies**
 
 The NACP (Phase IV and V) in India operates under the Ministry of Health and Family Welfare via **NACO** (National AIDS Control Organization).
 
 | Strategy Component | Key Activities |
 | :--- | :--- |
-| **Integrated Counselling and Testing Centres ([[ICTC]])** | • Hub for diagnosis.<br>• **The 5 C's of Testing:** Consent, Confidentiality, Counselling, Correct Test Results, Connection to care.<br>• Uses **Opt-out** strategy in clinical settings (e.g., ANC clinics). |
-| **Targeted Interventions ([[TI]])** | • Focuses on **High-Risk Groups (HRGs):** Female Sex Workers (FSW), Men who have Sex with Men (MSM), Transgenders, Injecting Drug Users (IDU).<br>• Focuses on **Bridge Populations:** Truckers, Migrants. |
+| **Integrated Counselling and Testing Centres ([[Integrated Counselling and Testing Centre\|ICTC]])** | • Hub for diagnosis.<br>• **The 5 C's of Testing:** Consent, Confidentiality, Counselling, Correct Test Results, Connection to care.<br>• Uses **Opt-out** strategy in clinical settings (e.g., ANC clinics). |
+| **Targeted Interventions (TI)** | • Focuses on **High-Risk Groups (HRGs):** Female Sex Workers (FSW), Men who have Sex with Men (MSM), Transgenders, Injecting Drug Users (IDU).<br>• Focuses on **Bridge Populations:** Truckers, Migrants. |
 | **Link Worker Scheme** | • Community-based outreach to address needs of HRGs and vulnerable populations in rural areas. |
 | **Condom Promotion** | • Social marketing and free distribution.<br>• Addressing "Condom Fatigue". |
 | **IEC/BCC** | • **Information, Education, Communication:** Reducing stigma, promoting safe behavior.<br>• **Red Ribbon Express:** Train traversing India to spread awareness. |
@@ -107,4 +107,41 @@ To end AIDS as a public health threat by 2030, the **95-95-95 Targets** (by 2025
 > *   **E**mpowerment & Education
 
 ---
-**Previous:** [[Opportunistic infections in AIDS]]  **Next:** [[Epidemiology and Prevention of Ebola]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

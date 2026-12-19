@@ -1,14 +1,12 @@
 ---
 status: pending
-tags: [toxicology, irritant_poisons, phosphorus, phossy_jaw, forensic_medicine, autopsy_findings, hepatotoxicity, garlic_odor, luminous_vomit]
+tags: []
 subject: Forensic Medicine
 topic: Irritant Poisons (Inorganic)
 up: 199
 ---
 
-# [[Irritant Poisons (Inorganic)]] > Phosphorus
-
-### Phosphorus
+# Phosphorus
 
 **Phosphorus** is a non-metallic irritant poison belonging to Group V of the periodic table. The name is derived from Greek words meaning *"light-bearing"*. It exists in two main allotropic forms: **White (or Yellow)** and **Red**.
 
@@ -19,7 +17,7 @@ up: 199
 | **Appearance** | Translucent, waxy, crystalline cylinders | Reddish-brown, amorphous powder/solid |
 | **Smell/Taste** | **Garlicky** odor and taste | Odorless and tasteless |
 | **Luminosity** | **Luminous** (glows) in the dark (Phosphorescence) | Non-luminous |
-| **Toxicity** | **Highly Toxic** [[Protoplasmic poison]] | **Non-toxic** (Inert and insoluble) |
+| **Toxicity** | **Highly Toxic** Protoplasmic poison | **Non-toxic** (Inert and insoluble) |
 | **Combustibility** | Catch fire spontaneously in air (kept under water) | Stable in air (ignites only at high temp) |
 | **Solubility** | Soluble in oils, fats, and carbon disulfide | Insoluble |
 | **Use** | Rodenticides, fertilizers, fireworks, military | Safety matchbox striking surface |
@@ -27,7 +25,7 @@ up: 199
 > **Note:** White phosphorus turns yellow on exposure to light, hence the names are used interchangeably. Red phosphorus is generally harmless unless contaminated with white phosphorus.
 
 ### Sources
-1.  **Rodenticides/Insecticides:** Rat pastes (e.g., [[Zinc Phosphide]], Aluminium Phosphide).
+1.  **Rodenticides/Insecticides:** Rat pastes (e.g., Zinc Phosphide, Aluminium Phosphide).
 2.  **Fireworks:** Very common source in India (crackers).
 3.  **Fertilizers.**
 4.  **Military:** Tracer bullets, smoke screens, incendiary bombs.
@@ -35,7 +33,7 @@ up: 199
 
 ### Mechanism of Action
 *   **Local:** Causes severe irritation, corrosion, and deep burns upon contact.
-*   **Systemic:** It is a **[[protoplasmic poison]]**. It disturbs cellular oxidation and metabolism.
+*   **Systemic:** It is a **protoplasmic poison**. It disturbs cellular oxidation and metabolism.
 *   **Target Organs:** It is highly **hepatotoxic** (toxic to the liver), causing fatty degeneration and necrosis. It also damages the heart (fatty changes), kidneys, and blood vessels.
 
 ### Clinical Features (Acute Poisoning)
@@ -66,7 +64,7 @@ Symptoms typically appear in **three distinct stages**:
 ### Fulminating Poisoning
 In massive doses, death may occur within 12–24 hours due to peripheral vascular collapse (shock) and cardiac failure before jaundice appears.
 
-### Chronic Poisoning ([[Phossy Jaw]])
+### Chronic Poisoning (Phossy Jaw)
 Chronic exposure occurs mostly in industrial workers inhaling phosphorus fumes.
 *   **Pathology:** Fumes enter through carious teeth/gums $\rightarrow$ Periostitis $\rightarrow$ Osteomyelitis $\rightarrow$ Necrosis of the jaw.
 *   **Symptoms:**
@@ -77,7 +75,7 @@ Chronic exposure occurs mostly in industrial workers inhaling phosphorus fumes.
     *   This condition is termed **"Phossy Jaw"**, "Glass Jaw", or "Lucifer's Jaw".
 
 > [!warning] Diagram Alert
-> depiction of Phossy Jaw showing necrosis of the mandible
+> ![depiction of Phossy Jaw showing necrosis of the mandible](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQlDEyo3veXqBSBn75rH5OrIgen9nadII0OMyYQtvnqDQ&s=10)
 
 ### Fatal Dose and Fatal Period
 *   **Fatal Dose:** 60 to 120 mg (approx. 1 mg/kg).
@@ -87,7 +85,7 @@ Chronic exposure occurs mostly in industrial workers inhaling phosphorus fumes.
 
 ### Treatment
 1.  **Decontamination:**
-    *   **Gastric Lavage:** Use **1:5000 [[Potassium Permanganate]] (KMnO$_4$)**. It oxidizes phosphorus into harmless phosphoric acid and phosphates.
+    *   **Gastric Lavage:** Use **1:5000 Potassium Permanganate (KMnO$_4$)**. It oxidizes phosphorus into harmless phosphoric acid and phosphates.
     *   **Chemical Antidote:** **Copper Sulfate (CuSO$_4$)** solution (0.2%). It coats phosphorus particles with insoluble **Copper Phosphide**. *Caution: Copper sulfate itself is toxic.*
 2.  **Activated Charcoal:** To adsorb the poison.
 3.  **Contraindication:** **Strictly AVOID OILS and FATS** (milk, ghee, butter, oil). Phosphorus is fat-soluble, and lipids accelerate absorption.
@@ -112,7 +110,6 @@ Chronic exposure occurs mostly in industrial workers inhaling phosphorus fumes.
         *   Histology: Fatty infiltration, necrosis (periportal/focal).
     *   **Heart:** Flabby, pale, fatty degeneration.
     *   **Kidneys:** Fatty changes, tubular necrosis.
-
 ### Medicolegal Aspects
 1.  **Accidental:** Most common. Often involves children eating fireworks or rat paste (bread with paste looks like jam/butter).
 2.  **Suicidal:** Common in developing countries due to availability of rat poisons (Zinc phosphide).
@@ -127,4 +124,41 @@ Chronic exposure occurs mostly in industrial workers inhaling phosphorus fumes.
 *   **S** - **S**moking Stool Syndrome / **S**hines (Luminous).
 
 ---
-**Previous:** [[Organic corrosive acids]]  **Next:** [[Chlorine and Halogens]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

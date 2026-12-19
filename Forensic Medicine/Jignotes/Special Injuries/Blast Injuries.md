@@ -1,16 +1,14 @@
 ---
 status: pending
-tags: [BlastInjuries, ForensicPathology, Trauma, Explosions, BlastLung, MarshallsTriad, MedicolegalAutopsy, ForensicMedicine]
+tags: []
 subject: Forensic Medicine
 topic: Special Injuries
 up: 125
 ---
 
-# [[Special Injuries]] > Blast Injuries
+# Blast Injuries
 
-### Blast Injuries
-
-**Blast injuries** result from the rapid chemical conversion of a solid or liquid explosive into hot gases, producing a high-pressure [[shock wave]] and a blast wind.
+**Blast injuries** result from the rapid chemical conversion of a solid or liquid explosive into hot gases, producing a high-pressure shock wave and a blast wind.
 
 ### Mechanism of Injury
 An explosion generates a shock wave traveling at supersonic speed (approx. 1120 ft/sec).
@@ -23,7 +21,7 @@ Injuries are classified based on the mechanism of trauma:
 
 | Category | Mechanism | Injury Types |
 | :--- | :--- | :--- |
-| **Primary** | Direct effect of the [[blast wave]] (High pressure) on the body. Affects gas-containing organs. | • [[Blast lung]]<br>• Tympanic membrane rupture<br>• Intestinal perforation<br>• Air embolism |
+| **Primary** | Direct effect of the blast wave (High pressure) on the body. Affects gas-containing organs. | • Blast lung<br>• Tympanic membrane rupture<br>• Intestinal perforation<br>• Air embolism |
 | **Secondary** | Caused by **flying missiles** (shrapnel, debris) driven by the blast wind. | • Penetrating trauma<br>• Lacerations<br>• Abrasions<br>• Fractures |
 | **Tertiary** | Victim is **thrown** by the blast wind against a solid object (ground, wall). | • Blunt force trauma<br>• Fractures<br>• Coup/Contrecoup brain injury |
 | **Quaternary** | Miscellaneous effects not covered above. | • Flash burns<br>• Crush injuries (building collapse)<br>• Toxic gas inhalation (CO, Cyanide) |
@@ -36,7 +34,7 @@ Homogeneous tissues (muscle, liver) are relatively resistant to primary blast wa
 *   **Tympanic membrane rupture** with hemorrhage.
 *   Disruption of ossicles and damage to the cochlea.
 
-**2. Lungs ([[Blast lung]])**
+**2. Lungs (Blast lung)**
 *   This is the most fatal primary injury in survivors of the initial explosion.
 *   **Pathology:** Alveolar rupture, thinning of alveolar septae, and intra-alveolar hemorrhage.
 *   **Clinical:** Dyspnea, hemoptysis, cyanosis, and "blood-stained froth" in airways.
@@ -91,8 +89,8 @@ Homogeneous tissues (muscle, liver) are relatively resistant to primary blast wa
 *   **Brain:** Cerebral air embolism; contusions.
 *   **Abdomen:** Perforation of hollow viscera; mesenteric hemorrhage.
 
-**> [!warning] Diagram Alert
-> Sketch showing Marshall's Triad on skin (Mix of bruises, abrasions, and small punctures) and "Blast Lung" with subpleural hemorrhages along rib lines**
+> [!warning] Diagram Alert
+> Sketch showing Marshall's Triad on skin (Mix of bruises, abrasions, and small punctures) and "Blast Lung" with subpleural hemorrhages along rib lines
 
 ### Medicolegal Aspects
 
@@ -102,8 +100,8 @@ Homogeneous tissues (muscle, liver) are relatively resistant to primary blast wa
 
 2.  **Identification of the Dead:**
     *   In mass disasters, bodies may be fragmented.
-    *   Methods: DNA profiling (muscle/bone marrow), dental records, fingerprints,.
-    *   Fragments must be X-rayed to find specific metallic debris for identification or evidence,.
+    *   Methods: DNA profiling (muscle/bone marrow), dental records, fingerprints.
+    *   Fragments must be X-rayed to find specific metallic debris for identification or evidence.
 
 3.  **Suicide Bomber Identification:**
     *   Usually the most severely mutilated body (torso disruption).
@@ -121,4 +119,41 @@ Homogeneous tissues (muscle, liver) are relatively resistant to primary blast wa
     *   **Clothing:** Preserve for chemical analysis of explosive residues.
 
 ---
-**Previous:** [[dysbarism and barotaruma]]  **Next:** [[radiation injuries]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

@@ -1,16 +1,16 @@
 ---
 status: pending
-tags: [road_traffic_accident, regional_injuries, forensic_traumatology, pedestrian_injuries, whiplash_injury, bumper_fracture, medicolegal_autopsy]
+tags: []
 subject: Forensic Medicine
 topic: Regional Injuries
 up: 114
 ---
 
-# [[Regional Injuries]] > Road Traffic Accidents
+# Road Traffic Accidents
 
 ### Road Traffic Accidents (RTA)
 
-Injuries sustained in [[Road Traffic Accidents]] vary depending on the category of the victim (Pedestrian, Driver, or Passenger), the type of vehicle, speed, and nature of the impact.
+Injuries sustained in Road Traffic Accidents vary depending on the category of the victim (Pedestrian, Driver, or Passenger), the type of vehicle, speed, and nature of the impact.
 
 ---
 
@@ -31,19 +31,19 @@ These occur when the pedestrian is thrown onto the vehicle (bonnet/hood or winds
 *   **Injuries:**
     *   **Head:** Impact against the windscreen or A-pillars.
     *   **Chest/Abdomen:** Impact against the bonnet/hood.
-    *   **Glass Injuries:** **[[Sparrow Foot Marks]]** are multiple, small, angular, superficial incised wounds caused by tempered glass fragments from the windscreen.
+    *   **Glass Injuries:** **Sparrow Foot Marks** are multiple, small, angular, superficial incised wounds caused by tempered glass fragments from the windscreen.
 
 #### C. Secondary Injuries (Tertiary Impact)
 These occur when the victim falls off the vehicle and strikes the ground.
 *   **Mechanism:** The victim is "thrown clear" of the vehicle.
 *   **Injuries:**
-    *   **Head:** Severe [[Craniocerebral Injuries]] (fractures, subdural hematoma, coup/contrecoup injuries). This is the most common cause of death.
+    *   **Head:** Severe Craniocerebral Injuries (fractures, subdural hematoma, coup/contrecoup injuries). This is the most common cause of death.
     *   **Skin:** Extensive grazing (brush burns) due to sliding on the road surface.
     *   **Spine:** Fractures due to hyperflexion or hyperextension upon landing.
 
 #### D. Run-Over Injuries
 Occur when the wheels of a vehicle pass over the body.
-*   **Tire Marks:** Patterned [[Intradermal Bruises]] or abrasions reflecting the tire tread.
+*   **Tire Marks:** Patterned Intradermal Bruises or abrasions reflecting the tire tread.
 *   **Degloving/Avulsion:** The rotary movement of the wheel can shear skin and subcutaneous tissue from the underlying muscle (flaying).
 *   **Core Crush:** Rib fractures, flail chest, and rupture of solid organs (liver, spleen) due to massive compression.
 *   **Tare-burns:** Friction burns caused by a spinning tire against stationary skin.
@@ -64,13 +64,13 @@ Drivers sustain injuries from interaction with the interior of the vehicle durin
 
 #### A. Steering Wheel Injuries
 *   **Mechanism:** Direct impact of the chest/abdomen against the steering wheel assembly.
-*   **Chest:** Transverse fracture of the sternum, [[Flail Chest]], cardiac contusion, and traumatic rupture of the **[[Aorta]]** (typically at the isthmus/arch due to shear forces).
+*   **Chest:** Transverse fracture of the sternum, Flail Chest, cardiac contusion, and traumatic rupture of the **Aorta** (typically at the isthmus/arch due to shear forces).
 *   **Abdomen:** Rupture of the liver (right lobe) or spleen.
 *   **Hands:** Fracture of wrists, metacarpals, or forearms if the driver was gripping the wheel tightly at impact (anticipatory bracing).
 
 #### B. Dashboard Injuries
 *   **Mechanism:** Forward movement of the knees against the dashboard.
-*   **Skeletal:** Fracture of the patella, femur, or posterior **[[Dislocation of Hip]]** joint (force transmitted from the knee to the hip).
+*   **Skeletal:** Fracture of the patella, femur, or posterior **Dislocation of Hip** joint (force transmitted from the knee to the hip).
 
 #### C. Windscreen Injuries
 *   **Face/Head:** Lacerations on the forehead and face (often vertical) as the head strikes the glass.
@@ -107,7 +107,7 @@ While seat belts and airbags save lives, they can cause specific injury patterns
 *   **Primary/Secondary Impact:** Similar to pedestrians but at higher velocities.
 *   **Tail-gating:** Abrasions on the inner aspect of the knees/calves from gripping the fuel tank during a crash.
 *   **Head Injuries:**
-    *   **[[Ring Fracture]]:** A fracture around the foramen magnum caused by the spine being forced into the skull base (from landing on feet/buttocks) or the skull being forced down onto the spine (vertex impact).
+    *   **Ring Fracture:** A fracture around the foramen magnum caused by the spine being forced into the skull base (from landing on feet/buttocks) or the skull being forced down onto the spine (vertex impact).
     *   **Hinge Fracture (Motorcyclist's Fracture):** Transverse fracture across the base of the skull (middle cranial fossa), typically separating the anterior and posterior halves of the base.
 *   **Defense Injuries:** Abrasions on the dorsum of hands/forearms from sliding on the road.
 
@@ -127,7 +127,7 @@ While seat belts and airbags save lives, they can cause specific injury patterns
 *   **Legs:** Dissect the calves and back of legs to look for deep bruising not visible on the skin (bumper impact evidence).
 
 **3. Toxicology**
-*   Routine screening for **[[Alcohol]]** (Blood and Urine/Vitreous Humor) and drugs is mandatory for all drivers and pedestrians in fatal accidents.
+*   Routine screening for **Alcohol** (Blood and Urine/Vitreous Humor) and drugs is mandatory for all drivers and pedestrians in fatal accidents.
 
 ---
 
@@ -139,4 +139,41 @@ While seat belts and airbags save lives, they can cause specific injury patterns
 5.  **Driver vs. Passenger:** In fatal cases where occupants are ejected, pattern analysis (e.g., steering wheel imprint on chest = driver) helps identify who was driving.
 
 ---
-**Previous:** [[Chest and Abdominal Trauma]]  **Next:** [[Burns]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

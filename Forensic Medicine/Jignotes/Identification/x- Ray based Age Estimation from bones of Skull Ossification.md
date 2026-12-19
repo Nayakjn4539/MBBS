@@ -1,16 +1,16 @@
 ---
 status: pending
-tags: [forensic_identification, age_estimation, skull_ossification, sutures, fontanelles, forensic_radiology, mandible_changes]
+tags: []
 subject: Forensic Medicine
 topic: Identification
 up: 30
 ---
 
-# [[Identification]] > x- Ray based Age Estimation from bones of Skull Ossification
+# x- Ray based Age Estimation from bones of Skull Ossification
 
 ### **Age Estimation from Skull Ossification**
 
-Estimation of age from the skull relies on the appearance and fusion of [[ossification centers]], closure of [[fontanelles]], and the obliteration of cranial [[sutures]]. This method is generally used when other reliable bones (like the pelvis or long bones) are unavailable or to corroborate findings.
+Estimation of age from the skull relies on the appearance and fusion of ossification centers, closure of fontanelles, and the obliteration of cranial sutures. This method is generally used when other reliable bones (like the pelvis or long bones) are unavailable or to corroborate findings.
 
 #### **1. Closure of Fontanelles**
 Fontanelles are membrane-filled spaces located where the sutures intersect. Their closure provides a reliable estimate for age in infants and toddlers.
@@ -26,14 +26,14 @@ Fontanelles are membrane-filled spaces located where the sutures intersect. Thei
 
 #### **2. Obliteration of Cranial Sutures**
 Suture closure is a continuous process but is subject to high individual variability. It proceeds from **Endocranium** (inner table) to **Ectocranium** (outer table).
-*   **Endocranial fusion:** Starts earlier (5–10 years before ectocranial) and is more reliable. It is examined using a torchlight through the [[foramen magnum]].
+*   **Endocranial fusion:** Starts earlier (5–10 years before ectocranial) and is more reliable. It is examined using a torchlight through the foramen magnum.
 *   **Ectocranial fusion:** Starts later and is erratic; hence, less reliable for precise age estimation.
 
 **General Sequence of Closure:**
 1.  **Metopic Suture:** Starts fusing at 2 years; completed by 6–8 years.
-    *   *Persistence:* In about 2–8% of individuals, it fails to fuse, a condition known as [[Metopism]]. This should not be mistaken for a fracture.
+    *   *Persistence:* In about 2–8% of individuals, it fails to fuse, a condition known as Metopism. This should not be mistaken for a fracture.
 2.  **Basilar Suture (Spheno-Occipital Joint):** This is a synchondrosis between the basi-sphenoid and basi-occiput.
-    *   **Fusion Age:** 18 to 22 years,.
+    *   **Fusion Age:** 18 to 22 years.
     *   **Significance:** It is a key indicator for assessing the age of majority (18–21 years).
 
 **Table: Timeline of Vault Suture Closure (Endocranial)**
@@ -68,7 +68,7 @@ While clinical eruption is used in the living, X-rays are vital for the dead/ske
 *   **Mineralization:** Begins at the cusp tips and proceeds to the roots.
 *   **Neonatal Line:** A hypoplastic line in enamel and dentin seen in histological section (via microscopy, but relevant to identification context) indicates **live birth**.
 *   **Root Resorption:** In deciduous teeth, roots resorb as permanent teeth push upward.
-*   **Secondary Dentin:** Visible as narrowing of the pulp cavity on X-ray in older adults (part of [[Gustafson's method]]).
+*   **Secondary Dentin:** Visible as narrowing of the pulp cavity on X-ray in older adults (part of Gustafson's method).
 
 #### **5. Other Skull Indicators**
 *   **Pituitary Fossa:** Changes in the profile of the pituitary fossa on X-ray can assist in identification.
@@ -77,9 +77,46 @@ While clinical eruption is used in the living, X-rays are vital for the dead/ske
 
 #### **Medicolegal Aspects**
 *   **Variability:** Suture closure is highly variable. A skull may show complete closure at 40 years or remain open at 80 years. Therefore, age should always be given as a **range** (e.g., ± 5 to 10 years) rather than a specific number.
-*   **Premature Closure:** Conditions like [[craniosynostosis]] can cause early closure, leading to skull deformities (e.g., scaphocephaly).
+*   **Premature Closure:** Conditions like craniosynostosis can cause early closure, leading to skull deformities (e.g., scaphocephaly).
 *   **Gender Differences:** Suture closure tends to start earlier in males but is completed earlier in females.
-*   **Reliability:** The **Basilar suture** (18–22 years) is the most reliable skull marker for age. Once the sutures of the vault are involved (after 25 years), reliability drops significantly compared to the pelvis or sternal ends of ribs,.
+*   **Reliability:** The **Basilar suture** (18–22 years) is the most reliable skull marker for age. Once the sutures of the vault are involved (after 25 years), reliability drops significantly compared to the pelvis or sternal ends of ribs.
 
 ---
-**Previous:** [[x- Ray based Age Estimation from Orthopantomogram]]  **Next:** [[x- Ray based Age Estimation from bones of upper limb Ossification]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

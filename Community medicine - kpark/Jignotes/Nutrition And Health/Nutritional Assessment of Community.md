@@ -1,16 +1,14 @@
 ---
 status: pending
-tags: [Nutritional_Assessment, Anthropometry, Malnutrition, Community_Medicine, Dietary_Survey, Public_Health]
+tags: []
 subject: Community medicine - kpark
 topic: Nutrition And Health
 up: 133
 ---
 
-# [[Nutrition And Health]] > Nutritional Assessment of Community
+# Nutritional Assessment of Community
 
-### Nutritional Assessment of Community
-
-Nutritional assessment is the systematic process of collecting and interpreting information to make decisions about the nature and cause of nutrition-related health issues affecting a community. It is the first step in formulating [[community diagnosis]] regarding malnutrition.
+Nutritional assessment is the systematic process of collecting and interpreting information to make decisions about the nature and cause of nutrition-related health issues affecting a community. It is the first step in formulating community diagnosis regarding malnutrition.
 
 The methods of nutritional assessment are broadly classified into two categories: **Direct Methods** and **Indirect Methods**.
 
@@ -33,7 +31,7 @@ This involves the measurement of physical dimensions and gross composition of th
 
 *   **Weight:** The single most sensitive parameter for assessing physical growth. It reflects **current** nutritional status.
     *   **Low Weight for Age:** Known as **Underweight**. It indicates both acute and chronic malnutrition.
-    *   **Growth Charts:** Used to monitor weight over time. Flattening of the weight curve is the earliest sign of [[Protein Energy Malnutrition]] (PEM).
+    *   **Growth Charts:** Used to monitor weight over time. Flattening of the weight curve is the earliest sign of [[Integrated Child Development Services|Protein Energy Malnutrition]] (PEM).
 *   **Height:** A stable measurement of growth. It reflects **past** nutritional events.
     *   **Low Height for Age:** Known as **Stunting** (Chronic Malnutrition).
     *   **Low Weight for Height:** Known as **Wasting** (Acute Malnutrition).
@@ -54,7 +52,7 @@ These provide precise information on nutrient levels in body fluids and can dete
 
 *   **Hemoglobin estimation:** Essential for diagnosing [[Nutritional Anaemia]].
 *   **Serum Ferritin:** Most sensitive indicator of iron stores.
-*   **Serum Retinol:** To assess [[Vitamin A deficiency]].
+*   **Serum Retinol:** To assess [[Vitamin A#Vitamin A Deficiency|Vitamin A deficiency]].
 *   **Urinary Iodine:** Best indicator for recent iodine intake and surveillance of [[Iodine Deficiency Disorders]] (IDD).
 *   **Serum Albumin:** To assess protein status (low levels indicate severe PEM/Kwashiorkor).
 
@@ -87,7 +85,7 @@ These methods use community-level data to infer nutritional status without exami
 
 #### 1. Vital Statistics
 Analysis of morbidity and mortality rates can identify high-risk groups.
-*   **[[Infant Mortality Rate]] (IMR):** High IMR correlates with poor nutrition and socioeconomic status.
+*   **[[Indicators of Health\|Infant Mortality Rate]] (IMR):** High IMR correlates with poor nutrition and socioeconomic status.
 *   **Under-5 Mortality Rate:** Strongly related to malnutrition and infection.
 *   **Low Birth Weight:** Indicates maternal malnutrition.
 *   **Cause-Specific Mortality:** Deaths due to measles or diarrhea often have underlying malnutrition.
@@ -110,4 +108,41 @@ Malnutrition is the result of multiple interacting ecological factors. Assessmen
 | **Weight for Height** | Current/Acute malnutrition | **Wasting** |
 
 ---
-**Previous:** [[Balanced Diet and RDA]]  **Next:** [[Food Hygiene and Milk Pasteurization]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

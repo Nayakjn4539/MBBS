@@ -1,16 +1,15 @@
 ---
 status: pending
-tags: [anterior_uveitis, iridocyclitis, ophthalmology, uvea, red_eye, hypopyon, synechiae, keratic_precipitates, atropine, steroids]
+tags: []
 subject: Ophthalmology
 topic: Diseases Of Uveal Tract
 up: 86
 ---
 
-# [[Diseases Of Uveal Tract]] > Anterior Uveitis
 
 # Anterior Uveitis (Iridocyclitis)
 
-[[Anterior uveitis]] is the inflammation of the anterior portion of the [[uveal tract]], specifically the [[iris]] (iritis) and the pars plicata of the [[ciliary body]] (cyclitis). As these structures are anatomically contiguous, they are often inflamed simultaneously, termed **iridocyclitis**.
+Anterior uveitis is the inflammation of the anterior portion of the [[uveal tract]], specifically the [[iris]] (iritis) and the pars plicata of the [[ciliary body]] (cyclitis). As these structures are anatomically contiguous, they are often inflamed simultaneously, termed **iridocyclitis**.
 
 ### Classification
 
@@ -37,11 +36,11 @@ up: 86
 The etiology is complex and often idiopathic.
 *   **Infectious:**
     *   **Bacterial:** Tuberculosis, Syphilis, Leprosy.
-    *   **Viral:** [[Herpes simplex]], [[Herpes zoster]], CMV.
+    *   **Viral:** [[HSV Infection|Herpes simplex]], Herpes zoster, CMV.
     *   **Parasitic/Fungal:** Rare in anterior uveitis alone.
 *   **Immune-Mediated/Systemic Associations:**
-    *   **HLA-B27 Associated:** [[Ankylosing spondylitis]], [[Reiter’s syndrome]], Psoriatic arthritis.
-    *   **Other Autoimmune:** [[Sarcoidosis]], [[Behcet's disease]], [[Juvenile Idiopathic Arthritis]] (JIA).
+    *   **HLA-B27 Associated:** [[Ankylosing spondylitis]], Reiter’s syndrome, Psoriatic arthritis.
+    *   **Other Autoimmune:** [[Sarcoidosis]], [[Behcets's disease|Behcet's disease]], [[Juvenile Idiopathic Arthritis]] (JIA).
 *   **Traumatic:** Blunt or penetrating trauma.
 *   **Idiopathic:** Approximately 50% of cases.
 
@@ -59,44 +58,44 @@ The etiology is complex and often idiopathic.
 #### Signs (Systematic Examination)
 
 **1. Lid and Adnexa**
-*   Mild [[lid edema]] may be present.
+*   Mild lid edema may be present.
 
 **2. Conjunctiva**
-*   **[[Circumcorneal congestion]] (Ciliary flush):** Deep, violaceous hue around the limbus due to engorgement of anterior ciliary vessels.
+*   **Circumcorneal congestion (Ciliary flush):** Deep, violaceous hue around the limbus due to engorgement of anterior ciliary vessels.
 
 **3. Cornea**
 *   **Corneal Edema:** Due to toxic endothelitis or raised IOP.
-*   **[[Keratic Precipitates]] (KPs):** Proteinaceous cellular deposits on the corneal endothelium. They are usually arranged in **Arlt's Triangle** (inferior triangular area) due to convection currents.
+*   **Keratic Precipitates (KPs):** Proteinaceous cellular deposits on the corneal endothelium. They are usually arranged in **Arlt's Triangle** (inferior triangular area) due to convection currents.
 
 | Type of KP | Appearance | Association |
 | :--- | :--- | :--- |
 | **Mutton Fat KPs** | Large, greasy, yellowish-white | Granulomatous uveitis (TB, Sarcoidosis) |
 | **Small/Medium KPs** | Discrete, dirty white | Non-granulomatous uveitis |
-| **Fine/Stellate KPs** | Diffuse distribution ("Endothelial dusting") | [[Fuchs’ heterochromic iridocyclitis]], Viral uveitis |
+| **Fine/Stellate KPs** | Diffuse distribution ("Endothelial dusting") | Fuchs’ heterochromic iridocyclitis, Viral uveitis |
 | **Pigmented KPs** | Dark spots | Old/Healed uveitis |
 
 > [!warning] Diagram Alert
 > diagram showing Arlt's triangle distribution of KPs on the cornea
 
 **4. Anterior Chamber (AC)**
-*   **[[Aqueous Flare]]:** Leakage of protein due to breakdown of blood-aqueous barrier. Visible as a beam of light (Tyndall effect). Graded 0 to +4.
-*   **[[Aqueous Cells]]:** Lymphocytes/inflammatory cells floating in AC. **Sign of active inflammation.** Graded 0 to +4.
-*   **[[Hypopyon]]:** Sterile pus (leukocytes) in the lower AC. Seen in Behcet’s disease (mobile, cold hypopyon) and HLA-B27 uveitis (fibrinous, fixed hypopyon).
-*   **[[Hyphaema]]:** Blood in AC. Seen in Herpetic uveitis, Gonococcal uveitis, or trauma.
+*   **Aqueous Flare:** Leakage of protein due to breakdown of blood-aqueous barrier. Visible as a beam of light (Tyndall effect). Graded 0 to +4.
+*   **Aqueous Cells:** Lymphocytes/inflammatory cells floating in AC. **Sign of active inflammation.** Graded 0 to +4.
+*   **Hypopyon:** Sterile pus (leukocytes) in the lower AC. Seen in Behcet’s disease (mobile, cold hypopyon) and HLA-B27 uveitis (fibrinous, fixed hypopyon).
+*   **Hyphaema:** Blood in AC. Seen in Herpetic uveitis, Gonococcal uveitis, or trauma.
 
 **5. Iris**
 *   **Muddy Iris:** Loss of normal crypts/pattern due to edema (water-logging).
 *   **Iris Nodules:** (Feature of Granulomatous Uveitis).
-    *   **[[Koeppe nodules]]:** At the pupillary margin (ectodermal).
-    *   **[[Busacca nodules]]:** On the iris surface/stroma (mesodermal).
+    *   **Koeppe nodules:** At the pupillary margin (ectodermal).
+    *   **Busacca nodules:** On the iris surface/stroma (mesodermal).
 *   **Iris Atrophy:** Sectoral (Herpes Zoster), Diffuse (Fuchs').
-*   **Neovascularization:** [[Rubeosis iridis]] in chronic cases (e.g., Fuchs').
+*   **Neovascularization:** Rubeosis iridis in chronic cases (e.g., Fuchs').
 
 **6. Pupil**
 *   **Miosis:** Small, constricted pupil due to sphincter irritation and edema.
-*   **Irregular Pupil:** Due to [[posterior synechiae]] (adhesions between iris and lens). Upon dilation, it forms a **Festooned Pupil**.
+*   **Irregular Pupil:** Due to posterior synechiae (adhesions between iris and lens). Upon dilation, it forms a **Festooned Pupil**.
 *   **Occlusio Pupillae:** Pupil completely covered by exudates/membrane.
-*   **Seclusio Pupillae:** 360° ring synechiae preventing aqueous flow $\rightarrow$ leads to **[[Iris Bombe]]**.
+*   **Seclusio Pupillae:** 360° ring synechiae preventing aqueous flow $\rightarrow$ leads to **Iris Bombe**.
 
 **7. Lens**
 *   Pigment dispersal on the anterior capsule.
@@ -104,7 +103,7 @@ The etiology is complex and often idiopathic.
 
 **8. Intraocular Pressure (IOP)**
 *   **Low:** Usually low due to ciliary shutdown (decreased aqueous secretion).
-*   **High:** [[Hypertensive uveitis]] (Trabeculitis/clogging of meshwork) or Secondary Angle Closure (Pupillary block/Synechiae).
+*   **High:** Hypertensive uveitis (Trabeculitis/clogging of meshwork) or Secondary Angle Closure (Pupillary block/Synechiae).
 
 ---
 
@@ -125,13 +124,13 @@ The etiology is complex and often idiopathic.
 
 ### Complications
 
-1.  **[[Complicated Cataract]]:** Polychromatic lustre, posterior subcapsular.
+1.  **Complicated Cataract:** Polychromatic lustre, posterior subcapsular.
 2.  **Secondary Glaucoma:**
     *   Early: Clogging of trabecular meshwork by inflammatory cells/proteins.
     *   Late: Seclusio pupillae $\rightarrow$ Iris Bombe $\rightarrow$ Angle closure.
-3.  **[[Band Shaped Keratopathy]]:** Calcium deposition in Bowman’s membrane (common in chronic uveitis e.g., JIA).
+3.  **Band Shaped Keratopathy:** Calcium deposition in Bowman’s membrane (common in chronic uveitis e.g., JIA).
 4.  **[[Cystoid Macular Edema]] (CME):** Common cause of visual loss.
-5.  **[[Phthisis Bulbi]]:** Atrophic, shrunken, hypotensive eye due to ciliary body disorganization.
+5.  **Phthisis Bulbi:** Atrophic, shrunken, hypotensive eye due to ciliary body disorganization.
 6.  **Cyclitic Membrane:** Fibrosis behind the lens.
 
 ---
@@ -159,7 +158,7 @@ A targeted approach is preferred over "shotgun" investigations.
 *   **Drugs:** [[Atropine]] 1% ointment/drops (Drug of Choice), Homatropine 2%, Cyclopentolate.
 *   **Mechanism of Action:**
     1.  Relieves ciliary spasm $\rightarrow$ **Relieves Pain**.
-    2.  Dilates pupil $\rightarrow$ Prevents/Breaks **[[Posterior Synechiae]]**.
+    2.  Dilates pupil $\rightarrow$ Prevents/Breaks **Posterior Synechiae**.
     3.  Reduces vascular permeability $\rightarrow$ Decreases exudation.
     4.  Increases blood supply to anterior uvea $\rightarrow$ More antibodies reach the tissue.
 
@@ -180,7 +179,7 @@ A targeted approach is preferred over "shotgun" investigations.
 #### 3. Management of Complications
 *   **Raised IOP:**
     *   Use: Beta-blockers (Timolol), Carbonic Anhydrase Inhibitors (Acetazolamide), Alpha-agonists.
-    *   **Contraindicated:** [[Pilocarpine]] (increases inflammation and synechiae), Prostaglandin analogues (may cause CME/inflammation).
+    *   **Contraindicated:** [[Cholinergic Drugs|Pilocarpine]] (increases inflammation and synechiae), Prostaglandin analogues (may cause CME/inflammation).
 *   **Cataract:** Surgery performed only when the eye is quiet for >3 months.
 
 ---
@@ -190,16 +189,53 @@ A targeted approach is preferred over "shotgun" investigations.
 *   **[[Fuchs' Heterochromic Iridocyclitis]] (FHI):**
     *   *Mnemonic:* **No FUCHS** (No posterior synechiae, Floaters, Unilateral, Cataract, Heterochromia, Stellate KPs).
     *   **Amsler's Sign:** Filiform hemorrhage from angle during surgery.
-*   **[[Posner-Schlossman Syndrome]] (Glaucomatocyclitic Crisis):**
+*   **Posner-Schlossman Syndrome (Glaucomatocyclitic Crisis):**
     *   Recurrent attacks of mild uveitis with **very high IOP** (40-50 mmHg).
     *   Few KPs, open angle, self-limiting.
-*   **[[Juvenile Idiopathic Arthritis]] (JIA):**
+*   **Juvenile Idiopathic Arthritis (JIA):**
     *   Common in young girls (Pauciarticular type).
     *   "White Uveitis" (asymptomatic, white eye).
     *   High risk of band keratopathy and complicated cataract. Requires screening.
-*   **[[Behcet's Disease]]:**
+*   **Behcet's Disease:**
     *   Triad: Oral ulcers + Genital ulcers + Uveitis.
     *   Characteristic **Cold Hypopyon** (mobile, non-fibrinous).
 
 ---
-**Previous:** [[Congenital defects of Uvea]]  **Next:** [[Pars Planitis]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

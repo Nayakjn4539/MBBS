@@ -1,12 +1,12 @@
 ---
 status: pending
-tags: [Thanatology, Somatic_Death, Brain_Death, Suspended_Animation, Modes_of_Death, Bichat_Tripod, Autopsy, Medicolegal_Aspects, Forensic_Medicine]
+tags: []
 subject: Forensic Medicine
 topic: Thanatology
 up: 44
 ---
 
-# [[Thanatology]] > Definition, classification, types and modes of Death
+# Definition, classification, types and modes of Death
 
 ### Thanatology: Definition and Concept
 
@@ -35,7 +35,7 @@ Death is not an instantaneous event but a process. It is broadly classified into
 *   **Definition:** It is the death of individual cells and tissues.
 *   **Timing:** It occurs progressively **1 to 2 hours** after somatic death as the vital supply of oxygen and nutrients is cut off.,
 *   **Significance:** It signifies the point where cells lose their excitability and structural integrity.
-*   **Manifestations:** Early postmortem changes like [[Rigor Mortis]] and [[Algor Mortis]] begin to appear.
+*   **Manifestations:** Early postmortem changes like Rigor Mortis and [[Algor Mortis]] begin to appear.
 
 **Difference between Somatic and Molecular Death:**
 
@@ -45,7 +45,7 @@ Death is not an instantaneous event but a process. It is broadly classified into
 | **Timing** | Immediate | 1–2 hours after somatic death |
 | **Response to Stimuli** | Muscles/pupils may still respond to electrical/chemical stimuli | No response to any stimuli |
 | **Vital Functions** | Stopped | Stopped |
-| **Medico-legal Importance** | Certification of death; Organ transplantation | Estimation of [[Time Since Death]]; Rigor Mortis |
+| **Medico-legal Importance** | Certification of death; Organ transplantation | Estimation of Time Since Death; Rigor Mortis |
 
 ---
 
@@ -95,7 +95,7 @@ Bichat defined three modes of death based on the primary system failure (The Tri
 
 **3. Asphyxia**
 *   **Definition:** Death due to failure of **Lungs** (Respiration).
-*   **Mechanism:** Defective aeration of blood leading to lack of oxygen ([[Anoxia]]) and accumulation of CO2.
+*   **Mechanism:** Defective aeration of blood leading to lack of oxygen ([[Hypoxia|Anoxia]]) and accumulation of CO2.
 *   **Causes:** Hanging, strangulation, drowning, choking, toxic gases.
 *   **Autopsy Findings (Asphyxial Triad):**
     1.  **Cyanosis** (Blue discoloration).
@@ -141,13 +141,13 @@ A state where the vital functions (metabolic rate) of the body are depressed to 
 **Medicolegal Importance:**
 *   Mistaken certification of death.
 *   Premature burial or cremation.
-*   The doctor must wait for clear signs of death (like [[Rigor Mortis]]) before certification in such cases.
+*   The doctor must wait for clear signs of death (like Rigor Mortis) before certification in such cases.
 
 ---
 
 ### Medicolegal Aspects
 
-1.  **Certification of Death:** Only a registered medical practitioner can certify death. In cases of sudden/suspicious death, the doctor must **not** issue a death certificate but inform the police for a [[Medicolegal Autopsy]].
+1.  **Certification of Death:** Only a registered medical practitioner can certify death. In cases of sudden/suspicious death, the doctor must **not** issue a death certificate but inform the police for a Medicolegal Autopsy.
 2.  **Organ Transplantation:** The concept of **Brainstem Death** allows for the harvesting of vital organs (Heart, Liver, Kidneys) while the heart is still beating (Beating Heart Donor). This is regulated by the **Transplantation of Human Organs Act (THOA)**.
 3.  **Presumption of Death:** If a person has not been heard of for **7 years** by those who would naturally have heard of him, the law presumes him to be dead (Section 108 IEA).
 
@@ -155,4 +155,41 @@ A state where the vital functions (metabolic rate) of the body are depressed to 
 > Flowchart showing the progression from Somatic Death -> Molecular Death -> Putrefaction
 
 ---
-**Previous:** [[Stack's Identification method and Gustafson's Method]]  **Next:** [[Declaration of Death]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

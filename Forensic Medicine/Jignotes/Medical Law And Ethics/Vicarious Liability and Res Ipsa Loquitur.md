@@ -1,18 +1,18 @@
 ---
 status: pending
-tags: [Vicarious_Liability, Res_Ipsa_Loquitur, Medical_Negligence, Respondeat_Superior, Forensic_Medicine, Medical_Ethics, Captain_of_the_Ship_Doctrine, Borrowed_Servant_Doctrine]
+tags: []
 subject: Forensic Medicine
 topic: Medical Law And Ethics
 up: 13
 ---
 
-# [[Medical Law And Ethics]] > Vicarious Liability and Res Ipsa Loquitur
+# Vicarious Liability and Res Ipsa Loquitur
 
 ### Vicarious Liability
 
 **Definition**
-Vicarious liability refers to the legal responsibility of an employer for the negligent acts of their employees, provided such acts occur during the course of employment and within its scope,.
-*   **Principle:** It is based on the maxim **_[[Respondeat Superior]]_** which translates to **"Let the Master Answer"**,.
+Vicarious liability refers to the legal responsibility of an employer for the negligent acts of their employees, provided such acts occur during the course of employment and within its scope.
+*   **Principle:** It is based on the maxim **_Respondeat Superior_** which translates to **"Let the Master Answer"**.
 *   **Concept:** The law implies that the employer (Master) is in a better financial position to pay compensation than the employee (Servant), and the employer profits from the employee's work.
 
 **Essential Conditions**
@@ -22,7 +22,7 @@ For vicarious liability to apply, three conditions must be satisfied,:
 3.  **During the Job:** The incident must happen while the employee is on duty.
 
 **Examples in Medical Practice**
-*   **Hospitals:** The hospital management is liable for the negligence of resident doctors, nurses, and paramedical staff,.
+*   **Hospitals:** The hospital management is liable for the negligence of resident doctors, nurses, and paramedical staff.
 *   **Private Practice:** A senior doctor is responsible for the negligence of their assistant or non-medical staff.
 *   **Partnership:** In a partnership firm, each partner is liable for the negligence of the other partner.
 
@@ -32,19 +32,19 @@ For vicarious liability to apply, three conditions must be satisfied,:
     *   During that specific act, the borrowing employer (Surgeon) becomes liable for the negligence of the borrowed servant, not the original employer.
 2.  **Captain of the Ship Doctrine:**
     *   In the operation theater, the Chief Surgeon is considered the "Captain."
-    *   They are held responsible for the negligent acts of all assistants and staff present in the OT during the surgery, regardless of who made the specific error,.
+    *   They are held responsible for the negligent acts of all assistants and staff present in the OT during the surgery, regardless of who made the specific error.
 
 **Medicolegal Aspect:**
-*   Vicarious liability applies **only to [[Civil Negligence]]** (monetary compensation). It cannot be enforced in criminal cases; a senior cannot be imprisoned for a crime committed by a junior.
+*   Vicarious liability applies **only to Civil Negligence** (monetary compensation). It cannot be enforced in criminal cases; a senior cannot be imprisoned for a crime committed by a junior.
 
 ---
 
 ### Res Ipsa Loquitur
 
 **Definition**
-*   **Meaning:** The phrase literally means **"The thing speaks for itself"**,.
-*   **Concept:** In typical medical negligence cases, the burden of proof lies with the patient (plaintiff) to prove the doctor was negligent. However, in *Res Ipsa Loquitur*, the negligence is so obvious that the patient does not need expert evidence to prove it,.
-*   **Burden of Proof:** The **[[Burden of Proof]] shifts to the doctor (defendant)** to prove their innocence,.
+*   **Meaning:** The phrase literally means **"The thing speaks for itself"**.
+*   **Concept:** In typical medical negligence cases, the burden of proof lies with the patient (plaintiff) to prove the doctor was negligent. However, in *Res Ipsa Loquitur*, the negligence is so obvious that the patient does not need expert evidence to prove it.
+*   **Burden of Proof:** The **Burden of Proof shifts to the doctor (defendant)** to prove their innocence.
 
 **Conditions for Application**
 For this doctrine to apply, the following must be satisfied,:
@@ -54,7 +54,7 @@ For this doctrine to apply, the following must be satisfied,:
 
 **Classic Examples**
 The doctrine applies in cases of **gross negligence**:
-*   Leaving a surgical mop, sponge, or instrument (e.g., artery forceps/scissors) inside the body after surgery,.
+*   Leaving a surgical mop, sponge, or instrument (e.g., artery forceps/scissors) inside the body after surgery.
 *   Operating on the **wrong patient** or the **wrong limb**.
 *   Blood transfusion mismatch.
 *   Burns resulting from hot water bottles applied to an insensible patient.
@@ -97,4 +97,41 @@ The doctrine applies in cases of **gross negligence**:
 > Flowchart showing the shift of Burden of Proof in Res Ipsa Loquitur vs. Standard Negligence Case
 
 ---
-**Previous:** [[Medical Negligence]]  **Next:** [[Contributory Negligence]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

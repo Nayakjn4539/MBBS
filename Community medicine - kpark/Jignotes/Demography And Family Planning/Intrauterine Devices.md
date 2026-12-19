@@ -1,22 +1,21 @@
 ---
 status: pending
-tags: [IUD, CuT380A, Contraception, FamilyPlanning, ReproductiveHealth]
+tags: []
 subject: Community medicine - kpark
 topic: Demography And Family Planning
 up: 104
 ---
-
-# [[Demography And Family Planning]] > Intrauterine Devices
+# Intrauterine Devices
 
 ### Intrauterine Devices (Cu-T)
 
-[[Intrauterine Devices]] (IUDs) are widely used spacing methods of contraception. The **Copper-T (Cu-T)** belongs to the **Second Generation** of IUDs (Bio-active/Medicated), which represented a significant improvement over the inert First Generation (Lippes Loop) by adding copper to enhance antifertility effects.
+Intrauterine Devices (IUDs) are widely used spacing methods of contraception. The **Copper-T (Cu-T)** belongs to the **Second Generation** of IUDs (Bio-active/Medicated), which represented a significant improvement over the inert First Generation (Lippes Loop) by adding copper to enhance antifertility effects.
 
 #### Classification of Copper Devices
 The effectiveness is directly related to the surface area of copper (in sq. mm) on the device.
 *   **Older Devices:** Copper-7, Copper T-200.
 *   **Newer Devices:**
-    *   **[[Cu-T 380A]]:** The most commonly used device in the National Family Welfare Programme. The 'A' stands for *Arms* (copper bands on horizontal arms) and '380' represents the surface area of copper.
+    *   **[[Family Planning Methods|Cu-T 380A]]:** The most commonly used device in the National Family Welfare Programme. The 'A' stands for *Arms* (copper bands on horizontal arms) and '380' represents the surface area of copper.
     *   **Nova T:** Has a silver core.
     *   **Multiload Devices:** ML-Cu-250 and ML-Cu-375.
 
@@ -28,17 +27,17 @@ The exact mechanism is complex, but the primary mode of action is the **preventi
 
 #### Effectiveness and Lifespan
 *   **Lifespan:**
-    *   [[Cu-T 380A]]: Approved for use for **10 years**.
+    *   Cu-T 380A: Approved for use for **10 years**.
     *   Cu-T 200: Approved for 4 years.
     *   Nova T: Approved for 5 years.
-*   **Failure Rate:** The [[Pearl Index]] for Cu-T 380A is remarkably low, approximately **0.5 – 0.8 per 100 woman-years**.
+*   **Failure Rate:** The Pearl Index for Cu-T 380A is remarkably low, approximately **0.5 – 0.8 per 100 woman-years**.
 
 #### Advantages
 *   **Long-acting:** A single insertion provides protection for a decade (Cu-T 380A).
 *   **Reversible:** Fertility returns promptly upon removal.
 *   **Non-Hormonal:** Free from systemic metabolic side effects associated with [[Oral Contraceptive Pills]] (e.g., cardiovascular risks).
 *   **Cost-effective:** Inexpensive and requires no daily motivation.
-*   **Emergency Contraception:** Cu-T can be inserted within **5 days** of unprotected intercourse as a highly effective [[post-coital contraceptive]].
+*   **Emergency Contraception:** Cu-T can be inserted within **5 days** of unprotected intercourse as a highly effective post-coital contraceptive.
 
 #### Ideal Candidate
 According to the Planned Parenthood Federation of America (PPFA), the ideal candidate is a woman who:
@@ -88,4 +87,41 @@ According to the Planned Parenthood Federation of America (PPFA), the ideal cand
 > Drawing of a T-shaped device showing Copper wire wound around the vertical stem and copper sleeves on the horizontal arms for Cu-T 380A
 
 ---
-**Previous:** [[Family Planning Methods]]  **Next:** [[Oral Contraceptive Pills]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

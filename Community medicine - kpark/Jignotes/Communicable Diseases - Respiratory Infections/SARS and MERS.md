@@ -1,12 +1,12 @@
 ---
 status: pending
-tags: [SARS, MERS, Coronavirus, RespiratoryInfections, Zoonosis, Epidemiology, CommunicableDiseases]
+tags: []
 subject: Community medicine - kpark
 topic: Communicable Diseases - Respiratory Infections
 up: 51
 ---
 
-# [[Communicable Diseases - Respiratory Infections]] > SARS and MERS
+# SARS and MERS
 
 ### Severe Acute Respiratory Syndrome (SARS)
 
@@ -16,13 +16,13 @@ SARS is a communicable viral disease that emerged in Southern China in 2002. It 
 **2. Epidemiological Determinants**
 
 *   **Agent Factors:**
-    *   **Agent:** [[SARS-associated coronavirus (SARS-CoV)]]. It differs genetically from previously recognized coronaviruses.
+    *   **Agent:** SARS-associated coronavirus (SARS-CoV). It differs genetically from previously recognized coronaviruses.
     *   **Survival:** Can survive for hours on surfaces, up to 4 days in human waste, and at least 24 hours on plastic surfaces at room temperature.
     *   **Disinfectants:** Sensitive to lipid solvents (ether, ethanol 75%), chlorine-containing disinfectants, and formalin.
 
 *   **Host Factors:**
-    *   **Reservoir:** Natural reservoir appears to be the [[Horseshoe bat]].
-    *   **Amplifying Host:** [[Civet cats]] (palm civets) were the presumed reservoir/amplifying host during the 2002 outbreak.
+    *   **Reservoir:** Natural reservoir appears to be the Horseshoe bat.
+    *   **Amplifying Host:** Civet cats (palm civets) were the presumed reservoir/amplifying host during the 2002 outbreak.
     *   **High-Risk Groups:** Healthcare workers (HCWs) accounted for ~21% of cases (especially those involved in aerosol-generating procedures). Children are rarely affected.
     *   **Age:** Mortality is higher in the elderly (over 65 years).
 
@@ -82,9 +82,9 @@ SARS is a communicable viral disease that emerged in Southern China in 2002. It 
 Also known as **MERS-CoV**, this is a viral respiratory illness first reported in Saudi Arabia in 2012. It is caused by a coronavirus distinct from SARS-CoV.
 
 **2. Epidemiological Determinants**
-*   **Agent:** [[Betacoronavirus]] (Lineage C), designated as MERS-CoV.
-*   **Reservoir:** [[Bats]] are the likely ultimate reservoir.
-*   **Intermediate Host:** [[Dromedary Camels]].
+*   **Agent:** Betacoronavirus (Lineage C), designated as MERS-CoV.
+*   **Reservoir:** Bats are the likely ultimate reservoir.
+*   **Intermediate Host:** Dromedary Camels.
 *   **Origin:** Saudi Arabia (2012).
 
 **3. Mode of Transmission**
@@ -127,11 +127,48 @@ Also known as **MERS-CoV**, this is a viral respiratory illness first reported i
 | **First Identified** | 2002 (China) | 2012 (Saudi Arabia) |
 | **Virus Family** | Coronavirus (SARS-CoV) | Coronavirus (Betacoronavirus Lineage C) |
 | **Primary Reservoir** | Horseshoe Bat | Bats |
-| **Intermediate Host**| [[Civet Cats]] | [[Dromedary Camels]] |
+| **Intermediate Host**| Civet Cats | Dromedary Camels |
 | **Transmission** | Droplets, Fomites, Aerosols | Droplets, Camel contact, Camel Milk/Meat |
 | **Case Fatality Rate**| ~10% | ~30–40% |
 | **Incubation Period**| 2–7 days | 2–14 days |
 | **Specific Drug** | None | None |,,,,,,,,,,,,,,
 
 ---
-**Previous:** [[National Tuberculosis Elimination Program - Structure and Guidelines]]  **Next:** [[COVID-19]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

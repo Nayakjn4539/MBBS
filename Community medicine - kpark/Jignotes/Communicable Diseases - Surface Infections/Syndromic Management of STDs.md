@@ -1,17 +1,15 @@
 ---
 status: pending
-tags: [SyndromicManagement STDs SurakshaClinic NACP ColorCodedKits ReproductiveHealth CommunityMedicine 1, 2, 3, 4, 5]
+tags: []
 subject: Community medicine - kpark
 topic: Communicable Diseases - Surface Infections
 up: 86
 ---
 
-# [[Communicable Diseases - Surface Infections]] > Syndromic Management of STDs
-
-### Syndromic Management of STDs
+# Syndromic Management of STDs
 
 **Definition**
-[[Syndromic Management]] is a strategy for identifying and treating **Sexually Transmitted Infections (STIs)** based on the identification of consistent groups of symptoms and easily recognized signs (syndromes), rather than waiting for specific laboratory diagnosis of the causative organism.
+Syndromic Management is a strategy for identifying and treating **Sexually Transmitted Infections (STIs)** based on the identification of consistent groups of symptoms and easily recognized signs (syndromes), rather than waiting for specific laboratory diagnosis of the causative organism.
 
 **Rationale**
 *   **Resource Limited Settings:** In many developing countries, sophisticated laboratory facilities (culture, dark-field microscopy) are unavailable or expensive at the peripheral level (PHC/CHC).
@@ -22,7 +20,7 @@ up: 86
 ---
 
 ### The Seven Major Syndromes and Color-Coded Kits
-Under the National AIDS Control Programme (NACP) in India, pre-packed **color-coded kits** are provided free of cost at [[Suraksha Clinics]] and peripheral health centers.
+Under the National AIDS Control Programme (NACP) in India, pre-packed **color-coded kits** are provided free of cost at [[Sexually Transmitted Diseases|Suraksha Clinics]] and peripheral health centers.
 
 | Kit No. | Color Code | Syndrome Covered | Etiology Covered | Drugs in the Kit |
 | :--- | :--- | :--- | :--- | :--- |
@@ -81,7 +79,7 @@ This is the most difficult syndrome to manage because it can be caused by STIs o
 ### The "4 Cs" of Syndromic Management
 To ensure complete management, the provider must address the 4 Cs:
 1.  **C**ompliance: Ensure the patient takes the full course of medicines (Directly observed if possible).
-2.  **C**ounseling: Using the [[GATHER approach]] (Greet, Ask, Tell, Help, Explain, Return).
+2.  **C**ounseling: Using the GATHER approach (Greet, Ask, Tell, Help, Explain, Return).
 3.  **C**ontact Tracing: Notification and treatment of sexual partners.
 4.  **C**ondoms: Promotion and provision of condoms for prevention.
 
@@ -101,4 +99,41 @@ To ensure complete management, the provider must address the 4 Cs:
 *   **Misdiagnosis:** Does not identify the exact organism for surveillance purposes.
 
 ---
-**Previous:** [[Sexually Transmitted Diseases]]  **Next:** [[HIV  AIDS]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

@@ -1,18 +1,12 @@
 ---
-status: pending
-tags: [BrodiesAbscess, Osteomyelitis, Orthopedics, BoneInfection, StaphylococcusAureus, Radiology, Metaphysis]
+status: Done
+tags: []
 subject: Orthopaedics
 topic: Infections Of Bone
 up: 110
 ---
-
-# [[Infections Of Bone]] > Brodie's Abscess
-
 # Brodie's Abscess (Subacute Osteomyelitis)
-
 **Brodie's Abscess** is a specific localized form of **subacute osteomyelitis** which presents as a chronic bone abscess. It represents a contained infection where the body's defense mechanisms have successfully walled off the infectious focus, creating a stalemate between the organism and the host.
-
-It was first described by **Sir Benjamin Brodie** in 1832.
 
 ### Etiopathogenesis
 The condition occurs due to a delicate balance between the virulence of the organism and the resistance of the host.
@@ -25,9 +19,9 @@ The condition occurs due to a delicate balance between the virulence of the orga
 *   **Sex:** Males are affected more frequently than females (**2:1 ratio**).
 *   **Site:**
     *   Predominantly affects the **Metaphysis** of long bones.
-    *   Most common site: **Proximal or Distal [[Tibia]]**.
-    *   Other sites: Distal [[Femur]], Proximal Humerus, Distal Radius.
-    *   It rarely crosses the [[Physis]] (growth plate).
+    *   Most common site: **Proximal or Distal Tibia**.
+    *   Other sites: Distal Femur, Proximal Humerus, Distal Radius.
+    *   It rarely crosses the Physis (growth plate).
 
 ### Pathology
 The lesion consists of a central cavity filled with:
@@ -59,15 +53,17 @@ The onset is typically insidious.
 
 #### 2. Radiology (X-ray)
 The radiographic appearance is often diagnostic.
+![Brodie's Abscess](https://prod-images-static.radiopaedia.org/images/178/b02b3299430083dcffc8e1578df472_gallery.jpeg)
 *   **Lytic Lesion:** A central circular or oval radiolucent area (cavity) usually < 2 cm.
 *   **Sclerotic Rim:** The cavity is surrounded by a distinct, dense zone of bony sclerosis (white margin).
 *   **Location:** Central or eccentric location within the **metaphysis**.
 *   **Periosteal Reaction:** Minimal or absent (unlike acute osteomyelitis).
 
 #### 3. Advanced Imaging
-*   **[[CT Scan]]:** Excellent for defining the cavity size, cortical integrity, and presence of any small sequestrum.
-*   **[[MRI]]:** Most sensitive.
+*   **[[Computed Tomographyscan|CT Scan]]:** Excellent for defining the cavity size, cortical integrity, and presence of any small sequestrum.
+*   **[[Magnetic Resonance Imaging#Magnetic Resonance Imaging|Magnetic Resonance Imaging]]:** Most sensitive.
     *   **Penumbra Sign:** A characteristic feature on T1-weighted images appearing as a discrete zone of transition (lining granulation tissue) with higher signal intensity than the abscess cavity but lower than the fatty marrow.
+      ![Brodie's Abscess with Penumbra sign](https://prod-images-static.radiopaedia.org/images/58488071/3._gallery.jpeg)
     *   Shows extensive marrow edema surrounding the lesion.
 
 ### Differential Diagnosis
@@ -75,20 +71,18 @@ It is crucial to differentiate Brodie's Abscess from other lytic bone lesions.
 
 | Condition | Differentiating Features |
 | :--- | :--- |
-| **[[Osteoid Osteoma]]** | Pain is dramatic, worse at night, and relieved specifically by **Aspirin**. X-ray shows a small *nidus* (<1cm) rather than a larger cavity. |
-| **[[Eosinophilic Granuloma]]** | "Hole within a hole" appearance; skeletal survey may show punched-out lesions elsewhere. |
-| **[[Chondroblastoma]]** | Typically **epiphyseal** lesion (Brodie's is metaphyseal). Stippled calcification may be seen. |
-| **[[Tubercular Osteomyelitis]]** | Cavity is usually larger, sclerosis is less marked, and systemic signs of TB may be present. |
+| **Osteoid Osteoma** | Pain is dramatic, worse at night, and relieved specifically by **Aspirin**. X-ray shows a small *nidus* (<1cm) rather than a larger cavity. |
+| **Eosinophilic Granuloma** | "Hole within a hole" appearance; skeletal survey may show punched-out lesions elsewhere. |
+| **Chondroblastoma** | Typically **epiphyseal** lesion (Brodie's is metaphyseal). Stippled calcification may be seen. |
+| **Tubercular Osteomyelitis** | Cavity is usually larger, sclerosis is less marked, and systemic signs of TB may be present. |
 | **[[Ewing's Sarcoma]]** | Aggressive periosteal reaction ("onion-peel"), large soft tissue mass, systemic symptoms. |
 | **Cystic Bone Lesions** | [[Unicameral Bone Cyst]] or [[Aneurysmal Bone Cyst]] usually lack the dense sclerotic rim and pain is uncommon unless fractured. |
 
 ### Treatment
-
 #### 1. Conservative Management
 *   **Indications:** If the diagnosis is certain, the lesion is small, and symptoms are mild.
 *   **Regimen:** Rest and appropriate **Antibiotics** (IV followed by oral) for **6 weeks**.
 *   **Antibiotics:** Flucloxacillin and Fusidic acid (targeting Staph. aureus).
-
 #### 2. Surgical Management
 *   **Indications:** Large cavities, failure of conservative therapy, persistent pain, or doubt in diagnosis (requires biopsy).
 *   **Procedure:**
@@ -108,4 +102,40 @@ It is crucial to differentiate Brodie's Abscess from other lytic bone lesions.
 *   **E**vacuation/Curettage (Treatment)
 
 ---
-**Previous:** [[Chronic Osteomyelitis]]  **Next:** [[Garre's Sclerosing Osteomyelitis]]
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

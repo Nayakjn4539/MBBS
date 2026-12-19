@@ -1,16 +1,15 @@
 ---
 status: pending
-tags: [Biostatistics, MeasuresOfCentralTendency, MeanMedianMode, NormalDistribution, PublicHealthStatistics]
+tags: []
 subject: Community Medicine
 topic: HEALTH INFORMATION & BASIC MEDICAL STATISTICS
 up: 378
 ---
 
-# [[HEALTH INFORMATION & BASIC MEDICAL STATISTICS]] > Statistical averages
 
 # STATISTICAL AVERAGES (MEASURES OF CENTRAL TENDENCY)
 
-The term **"Average"** implies a value in the distribution around which the other values are distributed. It provides a mental picture of the central value of a set of data. In [[Biostatistics]], these are known as **Measures of Central Tendency**.
+The term **"Average"** implies a value in the distribution around which the other values are distributed. It provides a mental picture of the central value of a set of data. In Biostatistics, these are known as **Measures of Central Tendency**.
 
 The three commonly used statistical averages are:
 1.  **Mean** (Arithmetic Mean)
@@ -29,7 +28,7 @@ This is the most widely used measure in statistical calculations. It is the "mat
 
 *   **Key Characteristics:**
     *   It utilizes **all** the observations in the data set.
-    *   It is the most suitable measure for further statistical analysis (e.g., calculating [[Standard Deviation]]).
+    *   It is the most suitable measure for further statistical analysis (e.g., calculating [[Community Medicine/Jignotes/HEALTH INFORMATION & BASIC MEDICAL STATISTICS/Standard deviation]]).
 *   **Disadvantage:** It is unduly influenced by **extreme values (outliers)**. A single very high or very low value can distort the mean, making it less representative.
     *   *Example:* If the income of 7 people is 5, 5, 5, 7, 10, 20, and **102**, the mean is 22. This is much higher than the majority, misleading the observer.
 
@@ -75,7 +74,7 @@ The mode is the **most frequent** value.
 
 The relationship between Mean, Median, and Mode determines the shape of the frequency distribution curve:
 
-1.  **[[Normal Distribution]] (Gaussian):**
+1.  **[[Presentation of Data\|Normal Distribution]] (Gaussian):**
     *   **Mean = Median = Mode**
     *   They all coincide at the center of the bell-shaped curve.
 
@@ -102,4 +101,41 @@ The relationship between Mean, Median, and Mode determines the shape of the freq
 *   **Mode**: **Mo**de is **Mo**st Popular (most frequent).
 
 ---
-**Previous:** [[Histogram]]  **Next:** [[Measure of central tendency]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

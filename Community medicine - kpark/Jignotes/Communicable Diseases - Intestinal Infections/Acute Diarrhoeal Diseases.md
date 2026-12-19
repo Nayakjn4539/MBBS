@@ -1,22 +1,20 @@
 ---
 status: pending
-tags: [AcuteDiarrhoealDisease, ORS, Dehydration, Rotavirus, Zinc, PublicHealth, CommunicableDiseases, RMNCH+A, IMNCI]
+tags: []
 subject: Community medicine - kpark
 topic: Communicable Diseases - Intestinal Infections
 up: 56
 ---
 
-# [[Communicable Diseases - Intestinal Infections]] > Acute Diarrhoeal Diseases
-
 # Acute Diarrhoeal Diseases
 
 ### Definition
-[[Acute Diarrhoeal Disease]] is defined as the passage of loose, liquid, or watery stools, usually **more than three times a day**. However, it is the recent change in consistency and character of stools rather than the mere number of stools that is the most important feature.
+[[Acute Diarrhoeal Diseases|Acute Diarrhoeal Disease]] is defined as the passage of loose, liquid, or watery stools, usually **more than three times a day**. However, it is the recent change in consistency and character of stools rather than the mere number of stools that is the most important feature.
 
 ### Clinical Types of Diarrhoeal Disease
 It is practical to base treatment on the clinical type of illness:
-1.  **Acute Watery Diarrhoea:** Lasts several hours to days. The main danger is [[dehydration]]; weight loss also occurs if feeding is not continued. Common pathogens: *Rotavirus, E. coli, V. cholerae*.
-2.  **Acute Bloody Diarrhoea ([[Dysentery]]):** Diarrhoea with visible blood in stools. Main dangers are damage to intestinal mucosa, sepsis, and malnutrition. Common pathogen: *Shigella*.
+1.  **Acute Watery Diarrhoea:** Lasts several hours to days. The main danger is dehydration; weight loss also occurs if feeding is not continued. Common pathogens: *Rotavirus, E. coli, V. cholerae*.
+2.  **Acute Bloody Diarrhoea (Dysentery):** Diarrhoea with visible blood in stools. Main dangers are damage to intestinal mucosa, sepsis, and malnutrition. Common pathogen: *Shigella*.
 3.  **Persistent Diarrhoea:** Begins acutely but lasts **14 days or longer**. Main danger is malnutrition and serious non-intestinal infection.
 4.  **Diarrhoea with Severe Malnutrition:** Associated with marasmus or kwashiorkor. Risks include severe systemic infection, dehydration, and heart failure.
 
@@ -24,8 +22,8 @@ It is practical to base treatment on the clinical type of illness:
 
 #### 1. Agent Factors
 In developing countries, diarrhoea is almost universally infectious in origin.
-*   **Viruses:** [[Rotavirus]] (leading cause of severe dehydrating diarrhoea in children <5 years), Astroviruses, Adenoviruses.
-*   **Bacteria:** *Campylobacter jejuni*, [[Enterotoxigenic Escherichia coli]] (ETEC), *Shigella*, *Salmonella*, *Vibrio cholerae* O1 and O139.
+*   **Viruses:** Rotavirus (leading cause of severe dehydrating diarrhoea in children <5 years), Astroviruses, Adenoviruses.
+*   **Bacteria:** *Campylobacter jejuni*, Enterotoxigenic Escherichia coli (ETEC), *Shigella*, *Salmonella*, *Vibrio cholerae* O1 and O139.
 *   **Protozoa:** *Entamoeba histolytica*, *Giardia intestinalis*.
 *   **Reservoir:** For most enteric pathogens (e.g., *Shigella*, *V. cholerae*, *Giardia*), **man** is the principal reservoir.
 
@@ -65,15 +63,15 @@ Variable depending on the agent:
 ### Clinical Assessment of Dehydration
 Assessment is critical to select the Treatment Plan (A, B, or C). Based on the **"Look, Feel, Decide"** principle.
 
-| Sign | **No Dehydration (Plan A)** | **Some Dehydration (Plan B)** | **Severe Dehydration (Plan C)** |
-| :--- | :--- | :--- | :--- |
-| **Condition** | Well, Alert | Restless, Irritable | Lethargic, Unconscious, Floppy |
-| **Eyes** | Normal | Sunken | Very Sunken and Dry |
-| **Tears** | Present | Absent | Absent |
-| **Mouth/Tongue** | Moist | Dry | Very Dry |
-| **Thirst** | Drinks normally | **Thirsty, drinks eagerly** | **Drinks poorly / unable to drink** |
-| **Skin Pinch** | Goes back quickly | Goes back slowly | Goes back **very slowly** (>2 secs) |
-| **Pulse** | Normal | Rapid | Rapid, weak/feeble |
+| Sign             | **No Dehydration (Plan A)** | **Some Dehydration (Plan B)** | **Severe Dehydration (Plan C)**     |
+| :--------------- | :-------------------------- | :---------------------------- | :---------------------------------- |
+| **Condition**    | Well, Alert                 | Restless, Irritable           | Lethargic, Unconscious, Floppy      |
+| **Eyes**         | Normal                      | Sunken                        | Very Sunken and Dry                 |
+| **Tears**        | Present                     | Absent                        | Absent                              |
+| **Mouth/Tongue** | Moist                       | Dry                           | Very Dry                            |
+| **Thirst**       | Drinks normally             | **Thirsty, drinks eagerly**   | **Drinks poorly / unable to drink** |
+| **Skin Pinch**   | Goes back quickly           | Goes back slowly              | Goes back **very slowly** (>2 secs) |
+| **Pulse**        | Normal                      | Rapid                         | Rapid, weak/feeble                  |
 
 **Mnemonic for Dehydration Signs: "D-R-Y"**
 *   **D**epressed fontanelle/eyes (Sunken)
@@ -84,7 +82,7 @@ Assessment is critical to select the Treatment Plan (A, B, or C). Based on the *
 
 #### 1. [[Oral Rehydration Therapy]] (ORT)
 The cornerstone of management. It prevents dehydration and reduces mortality.
-*   **Composition:** **New Reduced Osmolarity [[ORS]]** (WHO recommended).
+*   **Composition:** **New Reduced Osmolarity ORS** (WHO recommended).
 
 | Component | Grams/Litre | Component (mmol/L) | Concentration |
 | :--- | :--- | :--- | :--- |
@@ -106,11 +104,11 @@ The cornerstone of management. It prevents dehydration and reduces mortality.
 *   **Plan B (Some Dehydration):** Treat at **health facility** with ORS.
     *   Amount: 75 ml/kg over 4 hours.
 *   **Plan C (Severe Dehydration):** Treat quickly with **IV Fluids**.
-    *   Fluid of choice: [[Ringer's Lactate]] (Hartmann's solution).
+    *   Fluid of choice: Ringer's Lactate (Hartmann's solution).
     *   If RL not available, Normal Saline can be used (but doesn't correct acidosis).
     *   Amount: 100 ml/kg (divided into bolus and maintenance).
 
-#### 3. [[Zinc Supplementation]]
+#### 3. Zinc Supplementation
 *   **Importance:** Reduces duration and severity of the episode and prevents subsequent episodes for 2-3 months.
 *   **Dosage:**
     *   **< 6 months:** 10 mg/day for 14 days.
@@ -150,4 +148,41 @@ The cornerstone of management. It prevents dehydration and reduces mortality.
 *   **IDCF:** Intensified Diarrhoea Control Fortnight observed in July-August focusing on ORS/Zinc distribution and hygiene.
 
 ---
-**Previous:** [[Viral Hepatitis B and C]]  **Next:** [[Cholera]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

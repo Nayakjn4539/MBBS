@@ -1,14 +1,12 @@
 ---
 status: pending
-tags: [forensic_toxicology, deliriant_poisons, datura, atropa_belladonna, anticholinergic_toxidrome, physostigmine, stupefying_agent]
+tags: []
 subject: Forensic Medicine
 topic: Neurotoxic Poisons (Deliriants)
 up: 223
 ---
 
-# [[Neurotoxic Poisons (Deliriants)]] > Datura and Atropa Belladonna
-
-### Datura and Atropa Belladonna
+# Datura and Atropa Belladonna
 
 These plants belong to the family *Solanaceae* and are classified as **Neurotoxic Cerebral Deliriant Poisons**. They primarily act on the central nervous system, producing delirium and hallucinations.
 
@@ -20,8 +18,8 @@ Datura grows wildly in wastelands. Two common species are *Datura fastuosa* (pur
 
 #### 1. Active Principles (Alkaloids)
 All parts of the plant are poisonous, but the **seeds** and **fruit** are the most toxic.
-*   [[Hyoscine]] (Scopolamine): Principal active alkaloid.
-*   [[Hyoscyamine]]
+*   Hyoscine (Scopolamine): Principal active alkaloid.
+*   Hyoscyamine
 *   [[Atropine]] (Traces)
 
 #### 2. Mechanism of Action
@@ -59,7 +57,7 @@ The symptoms appear rapidly (within half an hour). They constitute the classic *
 #### 5. Diagnosis: Identification of Seeds
 Datura seeds are often confused with **Chilli (Capsicum)** seeds. Differentiation is a common practical exam question.
 
-| Feature | [[Datura Seeds]] | [[Capsicum Seeds]] |
+| Feature | Datura Seeds | Capsicum Seeds |
 | :--- | :--- | :--- |
 | **Size** | Larger and thicker | Smaller and thinner |
 | **Shape** | Kidney-shaped (Reniform) | Round or Oval |
@@ -74,7 +72,7 @@ Datura seeds are often confused with **Chilli (Capsicum)** seeds. Differentiatio
 
 #### 6. Treatment
 1.  **Gastric Lavage:** With weak **Potassium Permanganate (1:5000)** or 4-5% tannic acid to precipitate alkaloids. This is crucial even if the patient is seen late.
-2.  **Specific Antidote:** [[Physostigmine]] (1-2 mg IV or IM). It crosses the blood-brain barrier and reverses both central and peripheral effects. Repeat every 30-60 mins if needed.
+2.  **Specific Antidote:** Physostigmine (1-2 mg IV or IM). It crosses the blood-brain barrier and reverses both central and peripheral effects. Repeat every 30-60 mins if needed.
     *   *Note:* **Neostigmine** and **Pilocarpine** are *not* true antidotes as they do not cross the blood-brain barrier; they only relieve peripheral symptoms (like dry mouth).
 3.  **Symptomatic:**
     *   **Diazepam** or short-acting barbiturates for delirium/convulsions.
@@ -103,7 +101,7 @@ Datura seeds are often confused with **Chilli (Capsicum)** seeds. Differentiatio
 *   Berries are globular, black/purple, and sweet (attractive to children).
 
 #### 2. Active Principles
-*   [[Atropine]] (Main alkaloid)
+*   Atropine (Main alkaloid)
 *   Hyoscyamine
 *   Hyoscine (Scopolamine)
 
@@ -121,4 +119,41 @@ Datura seeds are often confused with **Chilli (Capsicum)** seeds. Differentiatio
 *   **Historical:** "Belladonna" means beautiful lady; juice was used historically to dilate pupils for cosmetic purposes.
 
 ---
-**Previous:** [[Barbiturates]]  **Next:** [[Cannabis]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

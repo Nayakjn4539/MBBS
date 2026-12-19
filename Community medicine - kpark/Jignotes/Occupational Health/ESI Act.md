@@ -1,18 +1,18 @@
 ---
-status: pending
-tags: [ESI_Act, Social_Security, Occupational_Health, Health_Insurance, Public_Health_Legislation, Community_Medicine, Medical_Benefits, Sickness_Benefit, Maternity_Benefit]
+status: Done
+tags: []
 subject: Community medicine - kpark
 topic: Occupational Health
 up: 163
 ---
 
-# [[Occupational Health]] > ESI Act
+# ESI Act
 
-### **[[Employees' State Insurance (ESI) Act]], 1948**
+### **Employees' State Insurance (ESI) Act, 1948**
 
-The [[ESI Act]] is a pioneering measure of **Social Security** and **Health Insurance** in India. It provides protection to employees against contingencies like sickness, maternity, disablement, and death due to employment injury.
+The ESI Act is a pioneering measure of **Social Security** and **Health Insurance** in India. It provides protection to employees against contingencies like sickness, maternity, disablement, and death due to employment injury.
 
-**Administered by:** [[Employees' State Insurance Corporation]] (ESIC), an autonomous body under the Ministry of Labour.
+**Administered by:** Employees' State Insurance Corporation (ESIC), an autonomous body under the Ministry of Labour.
 
 #### **Scope and Applicability**
 *   **Coverage:** Non-seasonal factories employing **10 or more persons**. Extended to shops, hotels, cinemas, road transport, and educational/medical institutions in certain areas.
@@ -29,7 +29,7 @@ The [[ESI Act]] is a pioneering measure of **Social Security** and **Health Insu
 **Mnemonic to Remember:** **M**edical **S**tudents **M**ust **D**o **D**aily **R**ounds **F**or **U**nemployed.
 *(Medical, Sickness, Maternity, Disablement, Dependants, Rehabilitation, Funeral, Unemployment)*
 
-#### **1. [[Medical Benefit]]**
+#### **1. [[ESI Act\|Medical Benefit]]**
 *   **Nature:** Benefit in **Kind** (Services).
 *   **Eligibility:** From day one of entering insurable employment.
 *   **Coverage:** Full medical care for the **insured person and their family members**.
@@ -41,18 +41,18 @@ The [[ESI Act]] is a pioneering measure of **Social Security** and **Health Insu
     *   **Super-specialty treatment** is available through tie-ups with advanced medical institutions.
 *   **Systems:** Provided through Direct System (ESI Hospitals/Dispensaries) or Indirect System (Panel Clinics/IMPs).
 
-#### **2. [[Sickness Benefit]]**
+#### **2. Sickness Benefit**
 *   **Nature:** Benefit in **Cash**.
 *   **Purpose:** To compensate for loss of wages during certified sickness.
 *   **Eligibility:** Contributed for at least **78 days** in a contribution period (6 months).
 *   **Types:**
     *   **Standard Sickness Benefit:** Paid at **70% of average daily wages** for a maximum of **91 days** in a year.
-    *   **[[Extended Sickness Benefit]]:** For 34 specified long-term diseases (e.g., TB, Leprosy, Cancer, AIDS). Paid at **80% of wages** for up to **2 years**,.
+    *   **Extended Sickness Benefit:** For 34 specified long-term diseases (e.g., TB, Leprosy, Cancer, AIDS). Paid at **80% of wages** for up to **2 years**.
     *   **Enhanced Sickness Benefit:** For sterilization operations.
         *   **Vasectomy:** Full wages for **7 days**.
         *   **Tubectomy:** Full wages for **14 days**.
 
-#### **3. [[Maternity Benefit]]**
+#### **3. Maternity Benefit**
 *   **Nature:** Benefit in **Cash**.
 *   **Eligibility:** Payable to an insured woman for confinement, miscarriage, or sickness arising from pregnancy.
 *   **Duration & Rate:**
@@ -60,7 +60,7 @@ The [[ESI Act]] is a pioneering measure of **Social Security** and **Health Insu
     *   **Miscarriage:** Paid for **6 weeks**.
     *   **Sickness related to pregnancy:** Paid for up to **1 month**.
 
-#### **4. [[Disablement Benefit]]**
+#### **4. Disablement Benefit**
 *   **Nature:** Benefit in **Cash** (plus free medical treatment).
 *   **Cause:** Must be due to **employment injury** or **occupational disease**. No contributory condition applies (available from day one).
 *   **Types:**
@@ -69,17 +69,17 @@ The [[ESI Act]] is a pioneering measure of **Social Security** and **Health Insu
         *   **Total:** Life pension at **90% of wages**.
         *   **Partial:** Proportional to the loss of earning capacity as determined by a Medical Board.
 
-#### **5. [[Dependants' Benefit]]**
+#### **5. Dependants' Benefit**
 *   **Nature:** Benefit in **Cash**.
 *   **Condition:** Paid to dependants of an insured person who **dies** as a result of employment injury or occupational disease.
 *   **Rate:** Pension at the rate of **90% of wages**.
 *   **Beneficiaries:** Widow (for life/remarriage) and children (up to 25 years/marriage).
 
-#### **6. [[Funeral Expenses]]**
+#### **6. Funeral Expenses**
 *   **Nature:** Benefit in **Cash**.
 *   **Amount:** A lump sum amount not exceeding **Rs. 15,000/-** is paid to the eldest surviving member or the person who incurs the funeral expenditure.
 
-#### **7. [[Rehabilitation Allowance]]**
+#### **7. Rehabilitation Allowance**
 *   **Nature:** Benefit in **Cash** and Kind.
 *   **Details:**
     *   Granted to insured persons for **artificial limbs** or appliances.
@@ -108,9 +108,46 @@ The [[ESI Act]] is a pioneering measure of **Social Security** and **Health Insu
 ---
 
 ### **Clinical Relevance**
-*   **[[Certification]]:** Doctors (Insurance Medical Officers) play a crucial role. Sickness, maternity, and disablement benefits are entirely dependent on the **medical certificate** issued by the doctor. Improper certification can lead to legal issues.
-*   **[[Occupational Diseases]]:** Doctors must recognize diseases listed in **Schedule III** of the Act (e.g., Silicosis, Lead poisoning) to enable workers to claim disablement benefits.
-*   **[[Rehabilitation]]:** Physicians should actively refer disabled workers for physical and vocational rehabilitation provided under the scheme.
+*   **Certification:** Doctors (Insurance Medical Officers) play a crucial role. Sickness, maternity, and disablement benefits are entirely dependent on the **medical certificate** issued by the doctor. Improper certification can lead to legal issues.
+*   **Occupational Diseases:** Doctors must recognize diseases listed in **Schedule III** of the Act (e.g., Silicosis, Lead poisoning) to enable workers to claim disablement benefits.
+*   **[[Levels of Prevention|Rehabilitation]]:** Physicians should actively refer disabled workers for physical and vocational rehabilitation provided under the scheme.
 
 ---
-**Previous:** [[Occupational Cancers and Dermatitis]]  **Next:** [[Factories Act]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

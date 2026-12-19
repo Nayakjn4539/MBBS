@@ -1,24 +1,24 @@
 ---
 status: pending
-tags: [HepatitisB, PerinatalTransmission, Immunization, HBIG, CommunicableDiseases, Pediatrics, Obstetrics]
+tags: []
 subject: Community Medicine
 topic: COMMUNICABLE DISEASES
 up: 153
 ---
 
-# [[COMMUNICABLE DISEASES]] > Prevention of perinatal transmission of Hep B
+# Prevention of perinatal transmission of Hep B
 
 # Prevention of Perinatal Transmission of Hepatitis B
 
 Perinatal transmission (Mother-to-Child Transmission) is a major source of chronic liver disease. Without intervention, approximately **90%** of infants infected by their mothers become **chronic carriers** because their immature immunological system is unable to clear the virus.
 
 ### 1. Magnitude of Risk
-The risk of transmission depends heavily on the presence of the **e antigen** ([[HBeAg]]) in the mother, which indicates active viral replication.
+The risk of transmission depends heavily on the presence of the **e antigen** ([[Hepatitis B|HBeAg]]) in the mother, which indicates active viral replication.
 *   **HBsAg positive + HBeAg positive:** Risk of transmission is **~90%**.
 *   **HBsAg positive + HBeAg negative:** Risk of transmission is **~20%**.
 
 ### 2. Screening Strategies
-*   **Universal Screening:** All pregnant women should be screened for [[Hepatitis B surface antigen]] (HBsAg) as part of routine antenatal care.
+*   **Universal Screening:** All pregnant women should be screened for [[Viral Hepatitis B and C\|Hepatitis B surface antigen]] (HBsAg) as part of routine antenatal care.
 *   **Target Group:** If universal screening is not possible, high-risk groups (e.g., history of multiple blood transfusions, spouses of infected persons) must be screened.
 
 ### 3. Immunoprophylaxis (The Gold Standard)
@@ -30,12 +30,12 @@ The most effective strategy is **Passive-Active Immunization**. This combined pr
     *   *Note:* If the birth dose is missed within 24 hours, it should still be given as early as possible, though efficacy decreases.
 *   **Dosage:** 0.5 ml.
 *   **Route:** Intramuscular (IM).
-*   **Site:** **Anterolateral aspect of the mid-thigh** (Vastus Lateralis muscle),.
+*   **Site:** **Anterolateral aspect of the mid-thigh** (Vastus Lateralis muscle).
 
-**B. Passive Immunization ([[Hepatitis B Immunoglobulin]] - HBIG)**
+**B. Passive Immunization (Hepatitis B Immunoglobulin - HBIG)**
 *   **Purpose:** Provides immediate, temporary protection (passive immunity).
 *   **Timing:** Administer as soon as possible after birth, ideally **within 12 hours** (and not later than 48-72 hours).
-*   **Dose:** 0.5 ml intramuscularly,.
+*   **Dose:** 0.5 ml intramuscularly.
 *   **Site:** Different site from the vaccine (usually the opposite thigh) to prevent interference.
 
 **C. The Combined Schedule**
@@ -82,4 +82,41 @@ The birth dose should be followed by the complete primary immunization series:
 *   **B**odyguard (HBIG) for babies of positive moms
 
 ---
-**Previous:** [[Define Acute Flaccid Paralysis]]  **Next:** [[Low Osmolarity ORS]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

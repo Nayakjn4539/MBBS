@@ -1,12 +1,12 @@
 ---
 status: pending
-tags: [Biostatistics, DataPresentation, Histogram, PieChart, BarDiagram, Epidemiology, HealthInformation, JohnSnow]
+tags: []
 subject: Community medicine - kpark
 topic: Health Information And Basic Medical Statistics
 up: 171
 ---
 
-# [[Health Information And Basic Medical Statistics]] > Presentation of Data
+# Presentation of Data
 
 ### **Introduction to Data Presentation**
 
@@ -23,14 +23,14 @@ Tables are devices for presenting data simply from masses of statistical data. I
     *   **Footnotes** should be used if explanatory notes are needed.
     *   Vertical arrangement is generally better for scanning than horizontal.
 
-*   **[[Frequency Distribution Table]]:**
+*   **[[Presentation of Data|Frequency Distribution Table]]:**
     *   Used for large data sets where individual listing is impractical.
-    *   Data is split into convenient groups called **[[Class Intervals]]**.
+    *   Data is split into convenient groups called **Class Intervals**.
     *   The number of observations in each group is the **Frequency**.
     *   *Rules:*
         *   Class intervals should not be too broad or too narrow (ideally 6–16 groups).
         *   Intervals should be equal (e.g., age groups 0-4, 5-9, 10-14).
-        *   Groups should be tabulated in ascending or descending order,.
+        *   Groups should be tabulated in ascending or descending order.
 
 ---
 
@@ -38,7 +38,7 @@ Tables are devices for presenting data simply from masses of statistical data. I
 
 Visual presentations have a powerful impact on imagination and are easier to retain than tables. The choice of diagram depends on the type of data: **Quantitative** (Continuous) or **Qualitative** (Discrete).
 
-#### **A. Presentation of [[Quantitative Data]] (Continuous)**
+#### **A. Presentation of Quantitative Data (Continuous)**
 
 These variables have a continuous range (e.g., Height, Weight, Blood Pressure).
 
@@ -48,34 +48,34 @@ These variables have a continuous range (e.g., Height, Weight, Blood Pressure).
 *   **Key Feature:** It consists of a series of blocks/rectangles. There are **no gaps** between the bars (unlike bar charts).
 *   **Interpretation:** The **area** of the rectangle is proportional to the frequency.
 *   > [!warning] Diagram Alert
-> Histogram with adjacent bars touching each other representing frequency distribution,.
+> Histogram with adjacent bars touching each other representing frequency distribution.
 
-**2. [[Frequency Polygon]]**
+**2. Frequency Polygon**
 *   **Definition:** A linear representation of a frequency distribution.
 *   **Construction:** Created by joining the **mid-points** of the histogram blocks at the height of frequencies with straight lines.
-*   **Use:** Useful when comparing two or more frequency distributions on the same graph,.
+*   **Use:** Useful when comparing two or more frequency distributions on the same graph.
 *   > [!warning] Diagram Alert
 > Frequency polygon showing lines connecting the tops of histogram bars
 
-**3. [[Frequency Curve]]**
+**3. Frequency Curve**
 *   **Definition:** When the number of observations is very large and the class interval is reduced, the frequency polygon loses its angulation and becomes a smooth curve.
-*   **Example:** The **[[Normal Distribution Curve]]** (Gaussian curve) is a bell-shaped frequency curve,.
+*   **Example:** The **[[Normal curve vs normal distribution|Normal Distribution Curve]]** (Gaussian curve) is a bell-shaped frequency curve.
 
-**4. [[Line Chart]] (Line Diagram)**
+**4. Line Chart (Line Diagram)**
 *   **Definition:** A frequency polygon presenting variations by line.
 *   **Use:** Best for showing the **trend of events over time** (Secular trend).
-*   **Example:** Trends of Malaria cases from 2010 to 2020, or IMR trends over decades,.
+*   **Example:** Trends of Malaria cases from 2010 to 2020, or IMR trends over decades.
 *   > [!warning] Diagram Alert
 > Line graph showing an upward or downward trend over years
 
-**5. [[Ogive]] (Cumulative Frequency Diagram)**
+**5. Ogive (Cumulative Frequency Diagram)**
 *   **Definition:** A graph of the **cumulative relative frequency** distribution.
 *   **Key Feature:** It is always an **uprising curve** (never goes down).
-*   **Use:** Used to graphically determine **Percentiles**, **Quartiles**, and the **[[Median]]**,.
+*   **Use:** Used to graphically determine **Percentiles**, **Quartiles**, and the **Median**.
 *   > [!warning] Diagram Alert
 > S-shaped curve rising from left to right
 
-**6. [[Scatter Diagram]] (Dot Diagram)**
+**6. Scatter Diagram (Dot Diagram)**
 *   **Definition:** Used to show the **correlation (relationship)** between two quantitative variables (e.g., Height vs. Weight).
 *   **Structure:** X-axis = Independent variable; Y-axis = Dependent variable.
 *   **Interpretation:**
@@ -83,15 +83,15 @@ These variables have a continuous range (e.g., Height, Weight, Blood Pressure).
     *   *Line falling from left to right:* Negative correlation.
     *   *Scatter/No pattern:* No correlation.
 *   > [!warning] Diagram Alert
-> Graph showing dots scattered to indicate correlation,.
+> Graph showing dots scattered to indicate correlation.
 
 ---
 
-#### **B. Presentation of [[Qualitative Data]] (Discrete)**
+#### **B. Presentation of Qualitative Data (Discrete)**
 
 These variables are discrete counts or categories (e.g., Gender, Religion, Blood Group).
 
-**1. [[Bar Diagram]]**
+**1. Bar Diagram**
 *   **Definition:** Visual comparison of magnitude of different frequencies in discrete data.
 *   **Key Feature:** Bars are separated by **spaces**. The length of the bar is proportional to the frequency.
 *   **Types:**
@@ -101,27 +101,27 @@ These variables are discrete counts or categories (e.g., Gender, Religion, Blood
 *   > [!warning] Diagram Alert
 > Vertical or horizontal bars separated by space
 
-**2. [[Pie Chart]] (Sector Diagram)**
+**2. Pie Chart (Sector Diagram)**
 *   **Definition:** Data presented as segments of a circle.
 *   **Key Feature:** The area of each segment depends on the angle. Total angle is **360°**.
 *   **Formula:** $\text{Angle} = \frac{\text{Class Frequency}}{\text{Total Frequency}} \times 360$.
 *   **Use:** Shows percentage breakdown of a whole (e.g., Budget allocation, Causes of blindness). **Must always equal 100%**.
 *   > [!warning] Diagram Alert
-> Circle divided into slices representing percentages,.
+> Circle divided into slices representing percentages.
 
 **3. [[Pictogram]]**
 *   **Definition:** Use of small pictures or symbols to represent data.
 *   **Use:** Popular for the **common man/layperson** as it is less mathematical. Least accurate but visually impactful.
-*   **Example:** One doctor figure representing 1000 population,.
+*   **Example:** One doctor figure representing 1000 population.
 
-**4. [[Map Diagram]] (Spot Map)**
+**4. [[Presentation of Data\|Map Diagram]] (Spot Map)**
 *   **Definition:** Shows geographical distribution of frequencies.
 *   **Use:**
     *   Shows **clustering** of cases (local variations).
     *   Used to identify the source of infection in epidemics.
-*   **Clinical Relevance:** **[[John Snow]]** used a spot map to identify the Broad Street pump as the source of the Cholera epidemic in London (1854),.
-*   > [!warning] Diagram Alert
-> Map with dots indicating case locations
+*   **Clinical Relevance:** **John Snow** used a spot map to identify the Broad Street pump as the source of the Cholera epidemic in London (1854).
+>[!warning] Diagram Alert
+> Map with dots indicating case locations ^f027f6
 
 ---
 
@@ -157,4 +157,41 @@ These variables are discrete counts or categories (e.g., Gender, Religion, Blood
     *   **Map** Diagram
 
 ---
-**Previous:** [[Sources of Health Information]]  **Next:** [[Measures of Central Tendency]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

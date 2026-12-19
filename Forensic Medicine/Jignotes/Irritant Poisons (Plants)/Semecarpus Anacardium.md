@@ -1,12 +1,12 @@
 ---
 status: pending
-tags: [semecarpus_anacardium, irritant_poisons, artificial_bruise, toxicology, forensic_medicine, plant_poisons]
+tags: []
 subject: Forensic Medicine
 topic: Irritant Poisons (Plants)
 up: 215
 ---
 
-# [[Irritant Poisons (Plants)]] > Semecarpus Anacardium
+# Semecarpus Anacardium
 
 ### **Semecarpus Anacardium (Marking Nut)**
 
@@ -29,8 +29,8 @@ up: 215
 
 #### **3. Active Principles**
 The toxic principles are present in the pericarp fluid:
-1.  **[[Semecarpol]]** (A monohydroxy phenol)
-2.  **[[Bhilawanol]]** (An o-dihydroxy compound)
+1.  **Semecarpol** (A monohydroxy phenol)
+2.  **Bhilawanol** (An o-dihydroxy compound)
 
 #### **4. Signs and Symptoms**
 
@@ -38,7 +38,7 @@ The toxic principles are present in the pericarp fluid:
 *   **Pain:** Burning sensation on contact.
 *   **Skin Lesion:** Formation of painful **blisters** containing acrid serum.
 *   **Surrounding Area:** Eczematous eruptions, itching, and redness.
-*   **Appearance:** The lesion closely resembles a true **[[bruise]]** (contusion) but can be differentiated (see table below).
+*   **Appearance:** The lesion closely resembles a true **bruise** (contusion) but can be differentiated (see table below).
 
 **B. Ingestion**
 *   **Gastrointestinal:**
@@ -84,7 +84,7 @@ The toxic principles are present in the pericarp fluid:
     *   The juice is applied to the skin to simulate a bruise to support a false charge of assault.
     *   This is the most common medicolegal significance of this poison.
 2.  **Criminal Abortion:**
-    *   The juice is applied to an **[[abortion stick]]** and inserted into the cervical os to induce abortion.
+    *   The juice is applied to an **abortion stick** and inserted into the cervical os to induce abortion.
     *   Oral ingestion can also be used as an **abortifacient**.
 3.  **Cattle Poison:**
     *   Used to kill cattle by administering crushed seeds with fodder or inserting a cloth smeared with juice into the rectum.
@@ -98,7 +98,7 @@ The toxic principles are present in the pericarp fluid:
 
 This is a high-yield exam topic.
 
-| Feature | True Bruise ([[Contusion]]) | Artificial Bruise (Semecarpus/Calotropis) |
+| Feature | True Bruise (Contusion) | Artificial Bruise (Semecarpus/Calotropis) |
 | :--- | :--- | :--- |
 | **Cause** | Blunt force trauma | Chemical irritants (Bhilawa, Calotropis) |
 | **Site** | Anywhere (usually exposed or contact sites) | Usually accessible parts (arms, legs) |
@@ -125,4 +125,41 @@ To remember the Medicolegal aspects of **MARKING** Nut:
 *   **G** - **G**et vinegar for skin wash
 
 ---
-**Previous:** [[Croton tiglium]]  **Next:** [[Capsium]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

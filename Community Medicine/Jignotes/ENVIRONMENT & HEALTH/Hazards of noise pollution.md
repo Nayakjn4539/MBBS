@@ -1,15 +1,15 @@
 ---
 status: pending
-tags: [noisepollution, environmentalhealth, occupationalhealth, hearingloss, audiogram]
+tags: []
 subject: Community Medicine
 topic: ENVIRONMENT & HEALTH
 up: 316
 ---
 
-# [[ENVIRONMENT & HEALTH]] > Hazards of noise pollution
+# Hazards of noise pollution
 
 ### Definition
-Noise is often defined as "unwanted sound". A better definition for community health purposes is **"wrong sound, in the wrong place, at the wrong time"**. It has become a significant [[stress factor]] in the modern environment.
+Noise is often defined as "unwanted sound". A better definition for community health purposes is **"wrong sound, in the wrong place, at the wrong time"**. It has become a significant stress factor in the modern environment.
 
 ### Effects of Noise Exposure
 The hazards of noise pollution are broadly classified into two categories: **Auditory** and **Non-auditory** effects.
@@ -44,7 +44,7 @@ These constitute the majority of problems arising from community noise.
 *   **Efficiency:**
     *   Noise affects mental concentration. Reduction in noise has been shown to increase work output.
 *   **Physiological Changes:**
-    *   **Cardiovascular:** Rise in blood pressure ([[Hypertension]]), increase in heart rate.
+    *   **Cardiovascular:** Rise in blood pressure ([[Cardiovascular Diseases|Hypertension]]), increase in heart rate.
     *   **CNS:** Rise in intracranial pressure (ICP).
     *   **Others:** Increase in sweating, breathing rate, giddiness, nausea, and fatigue.
     *   **Visual:** Dilatation of pupils, affected color perception, and reduced night vision.
@@ -72,4 +72,41 @@ To remember the **Non-Auditory Effects** of Noise: **SPEED**
 *   **D** - **D**isturbance of sleep/visual
 
 ---
-**Previous:** [[Principle of chlorination of water]]  **Next:** [[Sanitary landfill]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

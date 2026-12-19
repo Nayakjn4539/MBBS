@@ -1,20 +1,19 @@
 ---
 status: pending
-tags: [AllergicRhinitis, IgE, Hypersensitivity, Ent, Rhinology, Asthma, Pharmacotherapy]
+tags: []
 subject: ENT
 topic: Nose
 up: 63
 ---
-
-# [[Nose]] > Allergic Rhinitis
+# Allergic Rhinitis
 
 ### Definition
-[[Allergic Rhinitis]] is an IgE-mediated immunologic response of the nasal mucosa to airborne allergens. It is a type I hypersensitivity reaction characterized by an inflammatory infiltrate comprising eosinophils, basophils, and T-cells.
+Allergic Rhinitis is an IgE-mediated immunologic response of the nasal mucosa to airborne allergens. It is a type I hypersensitivity reaction characterized by an inflammatory infiltrate comprising eosinophils, basophils, and T-cells.
 
 ### Etiology and Risk Factors
 The condition is multifactorial, involving an interplay between genetic predisposition and environmental exposure.
 
-*   **Genetic Predisposition ([[Atopy]]):** A strong family history is often present. If both parents are atopic, the risk to the child increases significantly.
+*   **Genetic Predisposition (Atopy):** A strong family history is often present. If both parents are atopic, the risk to the child increases significantly.
 *   **Allergens:**
     *   **Seasonal:** Pollens (trees, grasses, weeds). Commonly associated with "Hay Fever".
     *   **Perennial:** House dust mites (*Dermatophagoides pteronyssinus*), animal dander (cats, dogs), molds (Aspergillus), and cockroaches.
@@ -26,7 +25,7 @@ The mechanism involves sensitization and a subsequent biphasic reaction.
 > [!warning] Diagram Alert
 > Flowchart showing the pathophysiology of Type 1 Hypersensitivity reaction in the nose
 
-1.  **Sensitization:** In genetically predisposed individuals, exposure to allergens leads to the production of specific [[IgE]] antibodies which coat the surface of [[Mast Cells]] and basophils.
+1.  **Sensitization:** In genetically predisposed individuals, exposure to allergens leads to the production of specific [[IgE]] antibodies which coat the surface of Mast Cells and basophils.
 2.  **Early Phase (Acute Response):**
     *   Occurs within 5–30 minutes of re-exposure.
     *   Allergen bridges two IgE molecules on the mast cell surface causing degranulation.
@@ -53,7 +52,7 @@ The **Allergic Rhinitis and its Impact on Asthma (ARIA)** workshop classifies th
 ### Clinical Features
 #### Symptoms
 *   **Paroxysmal Sneezing:** Often in bouts (10–20 sneezes).
-*   **Watery [[Rhinorrhea]]:** Profuse, clear, anterior discharge.
+*   **Watery Rhinorrhea:** Profuse, clear, anterior discharge.
 *   **Nasal Obstruction:** Due to mucosal edema and venous stasis; often alternating.
 *   **Pruritus (Itching):** Involving the nose, eyes, palate, or pharynx.
 *   **Anosmia/Hyposmia:** Due to mucosal edema preventing airflow to the olfactory cleft.
@@ -64,9 +63,9 @@ The **Allergic Rhinitis and its Impact on Asthma (ARIA)** workshop classifies th
     *   Turbinates are swollen (hypertrophied).
     *   Thin, watery, or mucoid secretions.
 *   **External Signs (Facial Stigmata):**
-    *   **[[Allergic Salute]]:** Transverse nasal crease above the tip due to constant upward rubbing of the nose.
-    *   **[[Allergic Shiners]]:** Dark circles under the eyes due to venous stasis.
-    *   **[[Dennie-Morgan Lines]]:** Pleats or creases below the lower eyelid.
+    *   **Allergic Salute:** Transverse nasal crease above the tip due to constant upward rubbing of the nose.
+    *   **Allergic Shiners:** Dark circles under the eyes due to venous stasis.
+    *   **Dennie-Morgan Lines:** Pleats or creases below the lower eyelid.
     *   **Adenoid Facies:** In children with chronic obstruction (mouth breathing, high arched palate).
 *   **Pharynx:** Granular pharyngitis or "cobblestone" appearance due to lymphoid hyperplasia.
 
@@ -108,18 +107,18 @@ Management follows a step-care approach based on severity.
 *   House dust mite control: Impermeable mattress covers, washing bedding in hot water, removing carpets.
 
 #### 2. Pharmacotherapy
-*   **Intranasal [[Corticosteroids]] (INCS):**
+*   **Intranasal Corticosteroids (INCS):**
     *   **Mainstay of treatment** for moderate-to-severe and persistent cases.
     *   Most effective for relieving **nasal obstruction** as well as sneezing and rhinorrhea.
     *   Examples: Fluticasone, Mometasone, Budesonide.
-*   **[[Antihistamines]]:**
+*   **Antihistamines:**
     *   *Oral:* Second-generation (non-sedating) preferred (e.g., Cetirizine, Fexofenadine, Loratadine). Effective for sneezing, itching, and rhinorrhea but **less effective for blockage**.
     *   *Intranasal:* Azelastine (rapid onset).
 *   **Leukotriene Receptor Antagonists:**
-    *   E.g., [[Montelukast]]. Useful in patients with co-existing **asthma**.
+    *   E.g., Montelukast. Useful in patients with co-existing **asthma**.
 *   **Decongestants:**
     *   Topical (Oxymetazoline, Xylometazoline).
-    *   *Clinical Implication:* Use for **< 5-7 days** to prevent **[[Rhinitis Medicamentosa]]** (rebound congestion).
+    *   *Clinical Implication:* Use for **< 5-7 days** to prevent **Rhinitis Medicamentosa** (rebound congestion).
 *   **Mast Cell Stabilizers:**
     *   Sodium Cromoglycate. Used prophylactically; less effective than steroids.
 *   **Saline Douching:** Physically removes allergens and mucous.
@@ -134,11 +133,48 @@ Management follows a step-care approach based on severity.
 *   Procedures: Septoplasty (for DNS), Turbinoplasty (for hypertrophied turbinates), or FESS (for chronic sinusitis complications).
 
 ### Complications and Associations
-*   **[[Unified Airway Disease]]:** Allergic rhinitis and **[[Asthma]]** are considered a single entity. Treating rhinitis improves asthma control.
+*   **Unified Airway Disease:** Allergic rhinitis and **[[Asthma]]** are considered a single entity. Treating rhinitis improves asthma control.
 *   **Recurrent Sinusitis:** Due to ostial obstruction.
 *   **Serous Otitis Media (OME):** Due to Eustachian tube dysfunction.
 *   **Nasal Polyps:** Seen in 2% of cases.
 *   **Sleep Disturbance:** Snoring and Obstructive Sleep Apnea (OSA).
 
 ---
-**Previous:** [[Atrophic Rhinitis]]  **Next:** [[Vasomotor Rhinitis]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

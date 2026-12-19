@@ -1,21 +1,21 @@
 ---
 status: pending
-tags: [FESS, Sinusitis, Ostiomeatal_complex, Nasal_Polyps, ENT_Surgery, Maxillary_sinus, Ethmoidectomy, Complications_of_FESS, CT_PNS]
+tags: []
 subject: ENT
 topic: Nose Surgery
 up: 168
 ---
 
-# [[Nose Surgery]] > Functional Endoscopic Sinus Surgery
+# Functional Endoscopic Sinus Surgery
 
 ### **Functional Endoscopic Sinus Surgery (FESS)**
 
-**Functional Endoscopic Sinus Surgery (FESS)** is a minimally invasive surgical technique used to treat chronic sinonasal diseases. It is based on the principle of restoring physiological drainage and ventilation of the paranasal sinuses by removing disease from the key area known as the [[Ostiomeatal complex]] (OMC), while preserving healthy mucosa and normal anatomical structures.
+**Functional Endoscopic Sinus Surgery (FESS)** is a minimally invasive surgical technique used to treat chronic sinonasal diseases. It is based on the principle of restoring physiological drainage and ventilation of the paranasal sinuses by removing disease from the key area known as the Ostiomeatal complex (OMC), while preserving healthy mucosa and normal anatomical structures.
 
 ---
 
 ### **Physiological Principle**
-*   **Mucociliary Clearance:** The mucus from the sinuses drains into the nasal cavity via specific pathways. For the anterior group of sinuses (Maxillary, Frontal, Anterior Ethmoids), drainage occurs through the [[Ostiomeatal complex]] in the middle meatus.
+*   **Mucociliary Clearance:** The mucus from the sinuses drains into the nasal cavity via specific pathways. For the anterior group of sinuses (Maxillary, Frontal, Anterior Ethmoids), drainage occurs through the Ostiomeatal complex in the middle meatus.
 *   **Goal:** By clearing obstructions in the OMC (like polyps or anatomical blocks), normal mucociliary flow is re-established, allowing the sinus mucosa to revert to normal. This reversibility is the basis of the term "Functional".
 
 ---
@@ -24,16 +24,16 @@ up: 168
 FESS is primarily indicated when medical therapy fails.
 
 **1. Inflammatory Conditions:**
-*   [[Chronic Rhinosinusitis]] (CRS) refractory to medical treatment.
+*   Chronic Rhinosinusitis (CRS) refractory to medical treatment.
 *   Recurrent acute rhinosinusitis.
-*   [[Nasal Polyposis]] (e.g., Ethmoidal polyps, Antrochoanal polyp).
-*   [[Allergic Fungal Rhinosinusitis]] (AFRS) and Fungal balls.
+*   Nasal Polyposis (e.g., Ethmoidal polyps, Antrochoanal polyp).
+*   [[Fungal Sinusitis|Allergic Fungal Rhinosinusitis]] (AFRS) and Fungal balls.
 *   Mucocele of frontoethmoid or sphenoid sinus.
 
 **2. Extended Applications (Beyond Sinusitis):**
 *   **Orbital:** Endoscopic Dacryocystorhinostomy (DCR), Orbital decompression (e.g., for Graves' ophthalmopathy), Drainage of orbital abscess.
-*   **Skull Base:** Repair of [[Cerebrospinal Fluid Rhinorrhea]] (CSF leak), Pituitary surgery (Endoscopic trans-sphenoidal hypophysectomy).
-*   **Others:** Control of posterior [[Epistaxis]] (Sphenopalatine artery ligation), Removal of foreign bodies, Excision of benign tumors (e.g., Inverted Papilloma, Angiofibroma).
+*   **Skull Base:** Repair of Cerebrospinal Fluid Rhinorrhea (CSF leak), Pituitary surgery (Endoscopic trans-sphenoidal hypophysectomy).
+*   **Others:** Control of posterior [[Etiology and Management of Epistaxis|Epistaxis]] (Sphenopalatine artery ligation), Removal of foreign bodies, Excision of benign tumors (e.g., Inverted Papilloma, Angiofibroma).
 
 ---
 
@@ -76,24 +76,24 @@ There are two main approaches:
 
 **2. Uncinectomy (Infundibulotomy):**
 *   **First and most important step.**
-*   The [[Uncinate process]] is incised and removed. This exposes the infundibulum and the natural ostium of the maxillary sinus.
+*   The Uncinate process is incised and removed. This exposes the infundibulum and the natural ostium of the maxillary sinus.
 
 **3. Middle Meatal Antrostomy (MMA):**
-*   The natural ostium of the [[Maxillary sinus]] is identified and enlarged (usually posteriorly and inferiorly) to improve drainage.
+*   The natural ostium of the Maxillary sinus is identified and enlarged (usually posteriorly and inferiorly) to improve drainage.
 *   **Note:** Accessory ostia, if present, should be joined with the natural ostium to prevent recirculation of mucus.
 
 **4. Anterior Ethmoidectomy:**
-*   The [[Bulla ethmoidalis]] (largest anterior ethmoid cell) is entered and removed.
+*   The Bulla ethmoidalis (largest anterior ethmoid cell) is entered and removed.
 *   Anterior ethmoid cells are exenterated up to the skull base (fovea ethmoidalis) and laterally to the lamina papyracea.
 
 **5. Frontal Recess Clearance:**
-*   Performed if there is frontal sinus disease. The cells obstructing the frontal recess (e.g., Agger nasi cells) are cleared to ventilate the [[Frontal sinus]].
+*   Performed if there is frontal sinus disease. The cells obstructing the frontal recess (e.g., Agger nasi cells) are cleared to ventilate the Frontal sinus.
 
 **6. Posterior Ethmoidectomy:**
-*   The basal lamella of the [[Middle turbinate]] is perforated to enter the posterior ethmoids. These cells are cleared back to the face of the sphenoid.
+*   The basal lamella of the Middle turbinate is perforated to enter the posterior ethmoids. These cells are cleared back to the face of the sphenoid.
 
 **7. Sphenoidotomy:**
-*   The [[Sphenoid sinus]] is opened by enlarging its natural ostium located in the sphenoethmoidal recess.
+*   The Sphenoid sinus is opened by enlarging its natural ostium located in the sphenoethmoidal recess.
 
 ---
 
@@ -127,4 +127,41 @@ Complications usually result from injury to surrounding vital structures (Orbit 
 *   **Onodi Cells:** Posterior ethmoid cells that extend posteriorly alongside the sphenoid sinus. They are closely related to the **Optic Nerve** and **Internal Carotid Artery**. Failure to recognize them on CT can lead to catastrophic injury to these structures.
 
 ---
-**Previous:** [[Septoplasty]]  **Next:** [[Diagnostic Nasal Endoscopy]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

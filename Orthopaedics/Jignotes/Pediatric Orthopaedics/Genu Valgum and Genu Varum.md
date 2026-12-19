@@ -6,8 +6,6 @@ topic: Pediatric Orthopaedics
 up: 157
 ---
 
-# [[Pediatric Orthopaedics]] > Genu Valgum and Genu Varum
-
 # Genu Valgum and Genu Varum (Knock Knees and Bow Legs)
 
 These are angular deformities of the knee in the coronal plane. Understanding the **physiological evolution** of the lower limb alignment is crucial to distinguish normal development from pathological conditions.
@@ -16,11 +14,11 @@ These are angular deformities of the knee in the coronal plane. Understanding th
 
 ### 1. Terminology and Definitions
 
-*   **[[Genu Varum]] (Bow Legs):**
+*   **Genu Varum (Bow Legs):**
     *   Deformity where the knees are widely separated when the ankles are brought together.
     *   The distal part (leg/tibia) deviates **towards the midline**.
     *   Associated with **Coxa Valga**.
-*   **[[Genu Valgum]] (Knock Knees):**
+*   **Genu Valgum (Knock Knees):**
     *   Deformity where the ankles are widely separated when the knees are brought together.
     *   The distal part (leg/tibia) deviates **away from the midline**.
     *   Associated with **Coxa Vara**.
@@ -57,9 +55,9 @@ The knee alignment changes naturally with age. Knowing this prevents unnecessary
 3.  **Traumatic:** 
     *   Fracture of the proximal tibia (Cozen's phenomenon).
     *   Lateral physeal injury.
-4.  **Skeletal Dysplasias:** [[Morquio's Syndrome]], [[Hereditary Multiple Exostosis]] (exostosis near the joint/diaphyseal aclasis).
+4.  **Skeletal Dysplasias:** Morquio's Syndrome, Hereditary Multiple Exostosis (exostosis near the joint/diaphyseal aclasis).
 5.  **Infection:** Osteomyelitis damaging the lateral physis.
-6.  **Others:** [[Rheumatoid Arthritis]] (Triple deformity), Paralytic (Polio - rare now).
+6.  **Others:** [[Orthopaedics/Jignotes/Joint Disorders/Rheumatoid Arthritis]] (Triple deformity), Paralytic (Polio - rare now).
 
 #### Clinical Features
 *   **Deformity:** Knees touch while ankles are apart.
@@ -71,7 +69,7 @@ The knee alignment changes naturally with age. Knowing this prevents unnecessary
 *   **Inter-malleolar Distance:** Measure the distance between the medial malleoli when the knees are touching.
     *   **< 8 cm:** Mild/Physiological.
     *   **> 10 cm:** Significant/Pathological.
-*   **Q-Angle:** Increased (predisposes to [[Recurrent Patellar Dislocation]]).
+*   **Q-Angle:** Increased (predisposes to Recurrent Patellar Dislocation).
 
 **Malicious Malalignment Syndrome:** Combination of excessive femoral anteversion, external tibial torsion, genu valgum, and increased Q-angle.
 
@@ -90,8 +88,8 @@ The knee alignment changes naturally with age. Knowing this prevents unnecessary
 
 #### Etiology
 1.  **Physiological:** Common in toddlers.
-2.  **Metabolic:** [[Rickets]] (Leading cause of pathological varus).
-3.  **[[Blount's Disease]] (Tibia Vara):** Pathological growth disturbance of the medial aspect of the proximal tibial physis.
+2.  **Metabolic:** Rickets (Leading cause of pathological varus).
+3.  **Blount's Disease (Tibia Vara):** Pathological growth disturbance of the medial aspect of the proximal tibial physis.
 4.  **Skeletal Dysplasia:** [[Achondroplasia]], Metaphyseal dysplasia.
 5.  **Degenerative:** [[Osteoarthritis]] of the knee (common in adults).
 6.  **Trauma:** Malunited fractures.
@@ -139,9 +137,43 @@ The knee alignment changes naturally with age. Knowing this prevents unnecessary
 | **Associated Hip** | Coxa Vara | Coxa Valga |
 | **Surgical Correction** | Supracondylar Femoral Osteotomy | High Tibial Osteotomy |
 
----
-
-tags: #GenuValgum #GenuVarum #PediatricOrthopaedics #Rickets #BlountsDisease #Osteotomy #GrowthModulation #KneeDeformities
 
 ---
-**Previous:** [[Poliomyelitis]]  **Next:** [[Osteoarthritis]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

@@ -1,20 +1,20 @@
 ---
-status: pending
-tags: [Professional_Misconduct, Infamous_Conduct, Medical_Ethics, Penal_Erasure, State_Medical_Council, Dichotomy, Forensic_Medicine]
+status: Done
+tags: []
 subject: Forensic Medicine
 topic: Medical Law And Ethics
 up: 11
 ---
 
-# [[Medical Law And Ethics]] > Professional Misconduct
+# Professional Misconduct
 
 ### Definition
 **Professional Misconduct**, also known as **Infamous Conduct in a Professional Respect**, is defined as any conduct by a medical practitioner which might be reasonably regarded as **disgraceful or dishonourable** by his professional brethren of good repute and competence.
 
-It involves an **abuse of professional position**. It is not merely a violation of law but a violation of the [[Medical Ethics]] code.
+It involves an **abuse of professional position**. It is not merely a violation of law but a violation of the Medical Ethics code.
 
 ### The Warning Notice
-The [[State Medical Council]] (SMC) and the National Medical Commission (NMC/MCI) issue a **Warning Notice** to all registered practitioners. This serves as a guideline for offenses that constitute professional misconduct. However, this list is **not exhaustive**; the council can judge other acts as misconduct based on circumstances.
+The State Medical Council (SMC) and the National Medical Commission (NMC/MCI) issue a **Warning Notice** to all registered practitioners. This serves as a guideline for offenses that constitute professional misconduct. However, this list is **not exhaustive**; the council can judge other acts as misconduct based on circumstances.
 
 ### Common Acts of Professional Misconduct
 The infamous conduct usually falls into the **"6 A's"**:
@@ -56,7 +56,7 @@ The infamous conduct usually falls into the **"6 A's"**:
 *   Issuing false, misleading, or improper medical certificates (e.g., for leave, insurance, passport, court attendance).
 *   **Medicolegal Aspect:** Issuing a false certificate is punishable under **Sec 197 IPC**.
 
-**7. [[Dichotomy]] (Fee Splitting)**
+**7. Dichotomy (Fee Splitting)**
 *   Receiving or giving commissions, rebates, or bonuses for referring patients to other doctors, labs, or chemists.
 *   This is colloquially known as "Cut Practice."
 
@@ -79,13 +79,13 @@ The infamous conduct usually falls into the **"6 A's"**:
 ---
 
 ### Disciplinary Action
-The [[State Medical Council]] acts as a distinct disciplinary body (Medical Court). Upon receiving a complaint or taking *suo moto* cognizance:
+The State Medical Council acts as a distinct disciplinary body (Medical Court). Upon receiving a complaint or taking *suo moto* cognizance:
 
 1.  **Inquiry:** The council holds an inquiry where the doctor is given a chance to be heard.
 2.  **Punishment:** If found guilty, the following actions are taken:
     *   **Warning:** For minor offenses.
     *   **Temporary Erasure:** Suspension of registration for a specific period.
-    *   **[[Penal Erasure]]:** Removal of the name from the medical register permanently. This is known as the **"Professional Death Sentence"** as it deprives the doctor of the right to practice.
+    *   **Penal Erasure:** Removal of the name from the medical register permanently. This is known as the **"Professional Death Sentence"** as it deprives the doctor of the right to practice.
 
 **Appeal:**
 *   A doctor aggrieved by the SMC decision can appeal to the **Central Government** (which consults the National Medical Commission/MCI).
@@ -95,7 +95,7 @@ The [[State Medical Council]] acts as a distinct disciplinary body (Medical Cour
 ### Difference between Professional Misconduct and Negligence
 This table is crucial for exams.
 
-| Feature | [[Professional Misconduct]] | [[Medical Negligence]] |
+| Feature | Professional Misconduct | [[Medical Negligence]] |
 | :--- | :--- | :--- |
 | **Definition** | Violation of Code of Medical Ethics (Disgraceful conduct). | Absence of reasonable care and skill resulting in damage. |
 | **Duty of Care** | Need not be present. | Must be present. |
@@ -119,4 +119,41 @@ To remember the causes of Infamous Conduct: **"6 A's DC"**
 *   **C**ertificates (False)
 
 ---
-**Previous:** [[Duties of a Medical Practitioner]]  **Next:** [[Medical Negligence]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

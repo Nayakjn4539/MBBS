@@ -1,16 +1,16 @@
 ---
-status: pending
+status: Done
 tags: []
 subject: Forensic Medicine
 topic: Sexual Jurisprudence
 up: 163
 ---
 
-# [[Sexual Jurisprudence]] > Sexual Perversions
+# Sexual Perversions
 
 ### **Sexual Perversions (Paraphilias)**
 
-[[Sexual Perversions]], also known as **Paraphilias** or **Sexual Deviations**, are conditions where sexual gratification is obtained without sexual intercourse, or through unusual objects, bizarre acts, or specific body parts. These acts may replace normal sexual activity partially or completely.
+Sexual Perversions, also known as **Paraphilias** or **Sexual Deviations**, are conditions where sexual gratification is obtained without sexual intercourse, or through unusual objects, bizarre acts, or specific body parts. These acts may replace normal sexual activity partially or completely.
 
 The following are the specific perversions requested:
 
@@ -59,4 +59,41 @@ Also known as **"Flashing"**.
     *   Often associated with crimes like **Theft** (stealing undergarments/shoes).
 
 ---
-**Previous:** [[Indecent Assault]]  **Next:** [[Legitimacy vs Paternity]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

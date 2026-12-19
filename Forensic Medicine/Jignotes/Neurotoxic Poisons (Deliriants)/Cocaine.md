@@ -1,14 +1,12 @@
 ---
 status: pending
-tags: [cocaine, neurotoxic_poisons, deliriants, magnan_symptom, body_packer_syndrome, NDPS_act, forensic_toxicology]
+tags: []
 subject: Forensic Medicine
 topic: Neurotoxic Poisons (Deliriants)
 up: 225
 ---
 
-# [[Neurotoxic Poisons (Deliriants)]] > Cocaine
-
-### Cocaine
+# Cocaine
 **Synonyms:** Methyl benzoyl ecgonine, Coke, Snow, Crack, White Lady, Cadillac, Gold dust.
 
 Cocaine is a natural alkaloid obtained from the leaves of the **Coca plant** (*Erythroxylum coca*), extensively grown in South America (Peru, Bolivia). It is a potent **CNS stimulant** and a local anesthetic.
@@ -21,7 +19,7 @@ Cocaine is a natural alkaloid obtained from the leaves of the **Coca plant** (*E
 
 #### 2. Mode of Action
 *   **Local Action:** It is the only local anesthetic that causes **vasoconstriction**. It blocks nerve conduction by stabilizing axonal membranes (blocking sodium channels).
-*   **Systemic Action:** It blocks the reuptake of neurotransmitters **[[Dopamine]]**, **Norepinephrine**, and **Serotonin** at the presynaptic terminal.
+*   **Systemic Action:** It blocks the reuptake of neurotransmitters **[[Dopamine Precursor - Levodopa|Dopamine]]**, **Norepinephrine**, and **Serotonin** at the presynaptic terminal.
     *   Accumulation of Dopamine $\rightarrow$ Euphoria and addiction.
     *   Accumulation of Norepinephrine $\rightarrow$ Sympathetic overdrive (Tachycardia, Hypertension).
 *   **Stimulation Pattern:** It stimulates the CNS from **rostral to caudal** (Cortex $\rightarrow$ Midbrain $\rightarrow$ Medulla $\rightarrow$ Spinal cord).
@@ -36,11 +34,11 @@ The clinical presentation is often described in three stages:
 | **Stage of Depression** | • Respiratory depression (Cheyne-Stokes breathing).<br>• Coma, flaccid paralysis.<br>• Death due to respiratory or cardiac failure. |
 
 **Important Complications:**
-*   **Cardiac:** [[Myocardial Infarction]] (even in young healthy hearts due to coronary vasospasm), Arrhythmias (Ventricular fibrillation).
+*   **Cardiac:** Myocardial Infarction (even in young healthy hearts due to coronary vasospasm), Arrhythmias (Ventricular fibrillation).
 *   **Cerebrovascular:** Subarachnoid hemorrhage, Stroke.
 *   **Hyperthermia & [[Rhabdomyolysis]]:** Can lead to acute renal failure.
 
-#### 4. Chronic Poisoning ([[Cocainism]])
+#### 4. Chronic Poisoning (Cocainism)
 Seen in habitual users. Characterized by:
 1.  **Magnan’s Symptom (Cocaine Bugs):** A tactile hallucination where the addict feels as if grains of sand or insects are crawling under the skin (**Formication**).
 2.  **Jet Black Tongue/Teeth:** Due to necrotic changes or pigment deposition.
@@ -54,7 +52,7 @@ Seen in habitual users. Characterized by:
 *   Smugglers swallow drug-filled packets (condoms/balloons) to transport them across borders.
 *   **Risk:** Rupture of a packet leads to massive absorption and rapid death (Acute Cocaine Toxicity).
 *   **Diagnosis:** Abdominal X-ray or CT scan showing foreign bodies ("Tick-tac-toe" sign or "Double condom" sign).
-*   > [!warning] Diagram Alert
+> [!warning] Diagram Alert
 > Sketch showing multiple oval packets visible in the abdominal X-ray or CT scan of the abdomen
 
 **B. Body Stuffer Syndrome**
@@ -117,4 +115,41 @@ There is no specific antidote. Treatment is symptomatic and supportive.
 *   **E**: Enlarged pupils (Mydriasis)
 
 ---
-**Previous:** [[Cannabis]]  **Next:** [[Strychnine]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

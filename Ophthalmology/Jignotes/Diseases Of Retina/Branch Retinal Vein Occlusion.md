@@ -1,16 +1,15 @@
 ---
 status: pending
-tags: [BranchRetinalVeinOcclusion, BRVO, RetinalVascularDisorders, MacularEdema, Ophthalmology, Retina, HypertensiveRetinopathy, AntiVEGF]
+tags: []
 subject: Ophthalmology
 topic: Diseases Of Retina
 up: 151
 ---
 
-# [[Diseases Of Retina]] > Branch Retinal Vein Occlusion
 
 # Branch Retinal Vein Occlusion (BRVO)
 
-**Branch Retinal Vein Occlusion (BRVO)** is the occlusion of a branch of the [[central retinal vein]], resulting in lobular or sectoral hemorrhages and retinal edema. It is more common than [[Central Retinal Vein Occlusion]] (CRVO).
+**Branch Retinal Vein Occlusion (BRVO)** is the occlusion of a branch of the central retinal vein, resulting in lobular or sectoral hemorrhages and retinal edema. It is more common than [[Central Retinal Vein Occlusion]] (CRVO).
 
 ### Etiopathogenesis
 
@@ -19,7 +18,7 @@ The primary mechanism involves mechanical compression of the vein by a thickened
 1.  **Anatomical Basis:**
     *   Occlusion typically occurs at **Arteriovenous (A-V) crossings**.
     *   At these crossings, the retinal artery and vein share a **common adventitial sheath**.
-    *   In cases of [[arteriosclerosis]] or [[systemic hypertension]], the thickened, rigid artery compresses the underlying vein.
+    *   In cases of arteriosclerosis or [[systemic hypertension]], the thickened, rigid artery compresses the underlying vein.
     *   This compression causes turbulence in blood flow, endothelial damage, and subsequent thrombus formation.
 
 2.  **Risk Factors:**
@@ -60,7 +59,7 @@ The natural history varies, but specific complications can significantly threate
 
 1.  **Chronic Macular Edema:** The most common cause of persistent poor vision. It occurs in about one-third of cases.
 2.  **Neovascularization:**
-    *   **Neovascularization Elsewhere ([[NVE]]):** More common than NVD. Development of abnormal fragile vessels in the retina supplied by the occluded vein.
+    *   **Neovascularization Elsewhere (NVE):** More common than NVD. Development of abnormal fragile vessels in the retina supplied by the occluded vein.
     *   **Vitreous Hemorrhage:** Occurs if the new vessels bleed.
 3.  **Collateral Formation:** Over time, collateral channels may form between the obstructed vein and adjacent patent venules to bypass the blockage.
 4.  **Secondary Glaucoma:** Rare in BRVO compared to CRVO.
@@ -70,15 +69,15 @@ Eyes with **intact perifoveal capillary arcades** on angiography generally have 
 
 ### Investigations
 
-1.  **Fundus Fluorescein Angiography ([[FFA]]):**
+1.  **Fundus Fluorescein Angiography ([[Retinal Imaging|FFA]]):**
     *   **Timing:** Usually performed after the resolution of retinal hemorrhages (which mask details).
     *   **Findings:**
         *   Delayed venous return in the affected sector.
         *   **Capillary Non-Perfusion (CNP):** Areas of ischemia.
-        *   **Leakage:** Identifies [[macular edema]] or neovascularization.
+        *   **Leakage:** Identifies macular edema or neovascularization.
         *   **Broken foveal arcade:** Indicates poor visual prognosis.
 
-2.  **Optical Coherence Tomography ([[OCT]]):**
+2.  **Optical Coherence Tomography (OCT):**
     *   Gold standard for quantifying **Macular Edema** and sub-retinal fluid.
     *   Used to monitor response to treatment.
 
@@ -105,4 +104,41 @@ Treatment is indicated if vision is significantly reduced.
 *   **Vitrectomy:** Required for non-resolving [[vitreous hemorrhage]] or tractional [[retinal detachment]].
 
 ---
-**Previous:** [[Central Retinal Vein Occlusion]]  **Next:** [[Retinopathy of Prematurity]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

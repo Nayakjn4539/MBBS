@@ -1,22 +1,34 @@
 ---
 status: pending
-tags: [ForensicIdentification, AgeEstimation, Pelvis, Ossification, Radiology, ForensicMedicine, IliacCrest, PubicSymphysis]
+tags: []
 subject: Forensic Medicine
 topic: Identification
 up: 33
 ---
 
-# [[Identification]] > x- Ray based Age Estimation from bones of pelvis Ossification
+# x- Ray based Age Estimation from bones of pelvis Ossification
 
 ### **Age Estimation from Pelvis: Radiological Examination**
 
-The [[Pelvis]] is one of the most reliable bones for age estimation, particularly for determining age between puberty and early adulthood (12 to 25 years). It consists of the Hip bone (Innominate bone), Sacrum, and Coccyx. The Hip bone is formed by the fusion of three primary parts: Ilium, Ischium, and Pubis.
+The Pelvis is one of the most reliable bones for age estimation, particularly for determining age between puberty and early adulthood (12 to 25 years). It consists of the Hip bone (Innominate bone), Sacrum, and Coccyx. The Hip bone is formed by the fusion of three primary parts: Ilium, Ischium, and Pubis.
+
+## For Practicals
+
+| **Bones**            | **Appearance** | **Fusion**                    |
+| -------------------- | -------------- | ----------------------------- |
+| Head of femur        | 1 year         | 17-18 years                   |
+| Greater Trochanter   | 4 years        | 17-18 years                   |
+| Lesser Trochanter    | 14 years       | 17-18 years                   |
+| Ischio-pubic ramus   |                | 6 years                       |
+| Triradiate Cartilage |                | Obliterate by 13-15           |
+| Illiac Crest         | 14 years       | 18-20 years                   |
+| Ischial Tuberosity   | 16 years       | Females - 19<br>Males - 20/21 |
 
 ---
 
 ### **1. The Triradiate Cartilage (Acetabulum)**
 
-The Ilium, Ischium, and Pubis meet at the acetabulum to form a "Y" shaped cartilage known as the [[Triradiate cartilage]].
+The Ilium, Ischium, and Pubis meet at the acetabulum to form a "Y" shaped cartilage known as the Triradiate cartilage.
 
 *   **Significance:** Its fusion is a key indicator for the age group of **14–16 years**.
 *   **Radiological Finding:** A radiolucent "Y" line is visible before fusion. Once fused, the acetabulum appears as a continuous bony cup.
@@ -33,7 +45,7 @@ The Ilium, Ischium, and Pubis meet at the acetabulum to form a "Y" shaped cartil
 
 ### **2. The Iliac Crest**
 
-The [[Iliac Crest]] is the most medicolegally significant center in the pelvis because its fusion corresponds with the age of majority (18 years).
+The Iliac Crest is the most medicolegally significant center in the pelvis because its fusion corresponds with the age of majority (18 years).
 
 *   **Ossification:** The epiphysis appears along the rim of the crest.
 *   **Direction of Fusion:** Fusion begins from the **anterior** aspect (Anterior Superior Iliac Spine) and proceeds posteriorly.
@@ -80,7 +92,7 @@ These are less commonly cited but provide corroborative evidence.
 
 ### **5. The Sacrum**
 
-The [[Sacrum]] consists of 5 vertebrae. Fusion occurs from **below upwards** (i.e., S5 fuses with S4 first).
+The Sacrum consists of 5 vertebrae. Fusion occurs from **below upwards** (i.e., S5 fuses with S4 first).
 
 *   **Union of Lateral pieces (Ala) to bodies:** Completed by **18–20 years**.
 *   **Union of Bodies (S1 to S5):**
@@ -103,7 +115,7 @@ The [[Sacrum]] consists of 5 vertebrae. Fusion occurs from **below upwards** (i.
 
 ### **Pubic Symphysis (Adult Ageing)**
 
-While not strictly "ossification" in the sense of epiphyseal fusion, the metamorphic changes of the [[Pubic Symphysis]] face are the **gold standard** for age estimation in adults (20 to 50+ years) after skeletal maturity is reached.
+While not strictly "ossification" in the sense of epiphyseal fusion, the metamorphic changes of the Pubic Symphysis face are the **gold standard** for age estimation in adults (20 to 50+ years) after skeletal maturity is reached.
 
 *   **Todd’s Method (10 Phases):** Describes changes from a billowing (cloud-like) surface in youth to a flat, eroded surface with osteophytic lipping in old age.
 *   **Suchey-Brooks Method (6 Phases):** A simplified and more reliable modification of Todd’s method.
@@ -142,4 +154,41 @@ While not strictly "ossification" in the sense of epiphyseal fusion, the metamor
 *   **Radiology:** X-rays are mandatory for age estimation in the living. In the dead, the bones can be examined directly, which is more accurate.
 
 ---
-**Previous:** [[x- Ray based Age Estimation from bones of lower limb Ossification]]  **Next:** [[Stature Estimation from bones]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

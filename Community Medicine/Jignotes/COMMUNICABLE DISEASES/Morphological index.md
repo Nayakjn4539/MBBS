@@ -1,12 +1,12 @@
 ---
 status: pending
-tags: [Leprosy, MorphologicalIndex, BacteriologicalIndex, CommunicableDiseases, MycobacteriumLeprae, PSM]
+tags: []
 subject: Community Medicine
 topic: COMMUNICABLE DISEASES
 up: 174
 ---
 
-# [[COMMUNICABLE DISEASES]] > Morphological index
+# Morphological index
 
 ### Morphological Index (MI)
 
@@ -17,7 +17,7 @@ The Morphological Index (MI) is the percentage of **solid-staining** (viable) ba
 
 **Procedure:**
 1.  Smears are stained using the **Ziehl-Neelsen** method.
-2.  The observer examines **[[200 pink-stained free-standing]]** bacilli (bacilli not in clumps/globi).
+2.  The observer examines **200 pink-stained free-standing** bacilli (bacilli not in clumps/globi).
 3.  The bacilli are categorized as either **Solid** (Uniformly stained) or **Irregular** (Fragmented/Granular).
 
 **Calculation:**
@@ -48,11 +48,11 @@ For a bacillus to be counted as "Solid" (Viable), it must fulfill **all** of the
 ---
 
 ### Clinical Relevance and Utility
-The MI is biologically more significant than the [[Bacteriological Index]] (BI) for the following reasons:
+The MI is biologically more significant than the Bacteriological Index (BI) for the following reasons:
 
 1.  **Indicator of Viability:** High MI indicates a large proportion of living bacilli, meaning the patient is highly infectious.
 2.  **Response to Treatment:** MI is a valuable indicator of the patient's response to chemotherapy during the **first few months**.
-    *   Under effective [[Multidrug therapy (MDT)]], the MI falls to **zero** (0%) much faster (usually within 3–5 weeks) than the BI (which takes years to become negative).
+    *   Under effective Multidrug therapy (MDT), the MI falls to **zero** (0%) much faster (usually within 3–5 weeks) than the BI (which takes years to become negative).
 3.  **Drug Resistance/Compliance:** If the MI remains high or shows a **rise after an initial decline**, it indicates either:
     *   Inadequate drug intake (Non-compliance).
     *   Development of [[drug resistance]].
@@ -75,4 +75,41 @@ This is a refinement of the MI. Instead of just "Solid" vs "Non-solid," the perc
 > Draw a microscopic field showing 'Solid bacilli' (perfectly rod-shaped, uniformly pink) vs. 'Fragmented bacilli' (broken pink segments) and 'Granular bacilli' (pink dots) on a blue background. Label Solid as 'Viable' and others as 'Non-viable'.
 
 ---
-**Previous:** [[Immunity categories in tetanus]]  **Next:** [[Objectives in multi drug therapy in Leprosy]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

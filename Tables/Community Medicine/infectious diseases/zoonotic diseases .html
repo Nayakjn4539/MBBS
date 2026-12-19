@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Zoonotic Diseases Table</title>
+<script src="https://polyfill.io/v3/polyfill.min.js?features=es6"></script>
+<script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+<script>
+window.MathJax = {
+  tex: {
+    inlineMath: [["$", "$"], ["\\(", "\\)"]]
+  }
+};
+</script>
+<style>
+body { font-family: Arial, sans-serif; padding: 10px; }
+table { border-collapse: collapse; width: 100%; display: block; overflow-x: auto; }
+th, td { border: 1px solid #ccc; padding: 8px; text-align: left; vertical-align: top; min-width: 150px; }
+th { background-color: #f2f2f2; position: sticky; top: 0; z-index: 10; font-weight: bold; color: #333; }
+
+/* --- Column Colour Coding (Dark/Readable) --- */
+td:nth-child(1) { color: #000080; font-weight: bold; } /* Navy */
+td:nth-child(2) { color: #8B0000; } /* Dark Red */
+td:nth-child(3) { color: #006400; } /* Dark Green */
+td:nth-child(4) { color: #4B0082; } /* Indigo */
+td:nth-child(5) { color: #8B4513; } /* Saddle Brown */
+td:nth-child(6) { color: #2F4F4F; } /* Dark Slate Gray */
+td:nth-child(7) { color: #800000; } /* Maroon */
+td:nth-child(8) { color: #556B2F; } /* Dark Olive Green */
+td:nth-child(9) { color: #008B8B; } /* Dark Cyan */
+td:nth-child(10) { color: #00008B; } /* Dark Blue */
+td:nth-child(11) { color: #A52A2A; } /* Brown */
+td:nth-child(12) { color: #191970; } /* Midnight Blue */
+td:nth-child(13) { color: #800080; } /* Purple */
+td:nth-child(14) { color: #228B22; } /* Forest Green */
+td:nth-child(15) { color: #B22222; } /* Fire Brick */
+td:nth-child(16) { color: #483D8B; } /* Dark Slate Blue */
+td:nth-child(17) { color: #8B008B; } /* Dark Magenta */
+td:nth-child(18) { color: #000000; } /* Black */
+</style>
+</head>
+<body>
+<table>
+<thead><tr>
+<th>Disease name</th>
+<th>Causative organisms</th>
+<th>Agent/vector</th>
+<th>Agent factors</th>
+<th>Source of infection</th>
+<th>Infectivity</th>
+<th>Secondary attack rate</th>
+<th>Vector control measures</th>
+<th>Age of host</th>
+<th>Type of immunity</th>
+<th>Special Effects during pregnancy if any</th>
+<th>Environmental factors</th>
+<th>Transmission</th>
+<th>Incubation period</th>
+<th>Clinical features</th>
+<th>Complications</th>
+<th>Diagnosis(all methods)</th>
+<th>Prevention</th>
+</tr></thead>
+<tbody>
+<tr>
+<td>Rabies</td>
+<td>Lyssavirus type 1 (Rhabdoviridae family).</td>
+<td>Dogs, cats, jackals, wolves, foxes, mongooses, monkeys, and bats.</td>
+<td>Bullet-shaped neurotropic RNA virus; Street virus (natural) vs. Fixed virus (lab); presence of Negri bodies in CNS; sensitive to heat and disinfectants.</td>
+<td>Saliva and CNS of rabid animals (dogs, cats, cows, pigs, etc.).</td>
+<td>Infective 3 to 10 days before onset of symptoms and during the entire clinical course.</td>
+<td>Not in source</td>
+<td>Licensing, muzzling, and elimination of stray dogs; mass vaccination of 80% of dog population; observation of animals for 10 days.</td>
+<td>All ages; children more prone due to higher exposure risk.</td>
+<td>No natural immunity; active immunity via CCV/EEV/HDCV/PCECV/PVRV/PDEV; passive via RIG.</td>
+<td>Pregnancy is not a contraindication to post-exposure prophylaxis.</td>
+<td>Geographic barriers (water) act as isolation; observed in caves harboring bats.</td>
+<td>Animal bites/scratches; licks on broken skin/mucosa; corneal or organ transplantation; rarely aerosol inhalation.</td>
+<td>Commonly 2 to 8 weeks (range 4 days to &gt;1 year).</td>
+<td>Prodromal stage (fever, headache); Excitation stage (hydrophobia, aerophobia, spasms of pharynx, frothy saliva); stage of paralysis.</td>
+<td>100% fatality in clinical cases; post-vaccinal paralysis or encephalitis (rare).</td>
+<td>Clinical (hydrophobia); Lab: Antigen detection (Fluorescent antibody, RREID/ELISA), Negri bodies in brain/neurons, virus isolation (mice inoculation), PCR.</td>
+<td>Wound management (washing with soap/iodine); Post-exposure prophylaxis (ARV and RIG); Pre-exposure prophylaxis for high-risk groups.</td>
+</tr>
+<tr>
+<td>Yellow fever</td>
+<td>Flavivirus fibricus (Group B Arbovirus/Togavirus family).</td>
+<td>Aedes aegypti (urban); Aedes africanus, A. simpsoni, Haemagogus species (sylvan).</td>
+<td>Pantropic and neurotropic character; 17 to 28 millimicrons; Group B Togavirus.</td>
+<td>Monkeys and forest rodents (jungle reservoir); Infected humans (urban).</td>
+<td>Humans infective for mosquitoes 3 to 5 days after onset; mosquito infective for life after 8-12 days extrinsic incubation.</td>
+<td>Not in source</td>
+<td>Anti-larval and anti-adult measures; Aedes aegypti/Breteau index &lt;1%; aircraft disinfection; airport perimeter (400m) control.</td>
+<td>All ages; infants under 9 months usually not vaccinated unless in outbreak.</td>
+<td>One attack gives lifelong immunity; 17D live attenuated vaccine (immunity lasts 10 years to life).</td>
+<td>Vaccine safety not confirmed; avoid except in high-risk outbreaks.</td>
+<td>Warm/moist climate (&gt;24°C, &gt;60% humidity); stagnant water in containers; banana plant axils.</td>
+<td>Bite of infected female mosquito; Jungle cycle (monkey-mosquito), Intermediate, and Urban (man-mosquito) cycles; breastfeeding (rare).</td>
+<td>3 to 6 days.</td>
+<td>Fever, headache, backache, black vomitus, jaundice, epistaxis, renal involvement (albuminuria).</td>
+<td>Fatality rate 40 to 80% in malignant cases; hepatic and renal failure; shock; coma.</td>
+<td>Clinical travel history; Serology (IgG/IgM ELISA, paired sera), virus isolation (blood inoculation), histopathology of liver.</td>
+<td>17D live attenuated vaccine; Vector control (source reduction); Port quarantine for 6 days; International Health Regulations.</td>
+</tr>
+<tr>
+<td>Plague</td>
+<td>Yersinia pestis.</td>
+<td>Rat flea (Xenopsylla cheopis, X. astia, X. brasiliensis) and human flea (Pulex irritans).</td>
+<td>Gram-negative bipolar coccobacillus; bacilli block proventriculus of flea (&quot;blocked flea&quot;); survives in burrows up to 11 months.</td>
+<td>Infected rodents (R. rattus, Tatera indica), fleas, and humans with pneumonic plague.</td>
+<td>Highly infectious; fleas remain infective for months; &#x27;blocked&#x27; fleas are highly dangerous transmitters.</td>
+<td>High in pneumonic outbreaks due to droplet spread.</td>
+<td>Indoor residual spray (DDT/BHC/Malathion); insufflating rat burrows with 10% DDT; anti-rodent measures.</td>
+<td>All ages affected; slightly higher in women due to house rat proximity.</td>
+<td>No natural immunity; immunization (Sokhey’s modified Haffkine vaccine) provides temporary immunity (6 months).</td>
+<td>Not in source</td>
+<td>September to May season (Northern India); earthquakes (displacing rodents); grain godowns; damp rat burrows.</td>
+<td>Bite of infected flea; droplet spread (pneumonic); direct contact with bubo pus or animal tissues; mechanical via proboscis.</td>
+<td>Bubonic/Septicemic: 2 to 12 days (usually 3-7); Pneumonic: 1 to 3 days.</td>
+<td>Bubonic: painful bubo (inguinal/femoral), sudden fever. Pneumonic: bloody sputum, cough. Septicemic: toxemia, prostration.</td>
+<td>High fatality if untreated (~100% pneumonic); secondary pneumonia; meningitis; death.</td>
+<td>Bipolar staining (Wayson/Giemsa); Culture (blood/CSF/bubo); Passive hemagglutination (PHA); Antigen-capture ELISA; Animal inoculation.</td>
+<td>Notification; isolation; flea/rodent control; mass vaccination; chemoprophylaxis (Tetracycline/Doxycycline).</td>
+</tr>
+<tr>
+<td>Leishmaniasis</td>
+<td>Leishmania species (L. donovani, L. tropica, L. braziliensis).</td>
+<td>Sandfly (Phlebotomus argentipes, P. papatasii).</td>
+<td>Intracellular flagellate protozoan; Amastigote (LD bodies) in RE system; Promastigote in insect vector/culture.</td>
+<td>Infected humans (Kala-azar in India); Dogs, jackals, and rodents ( Mediterranean/Zoonotic).</td>
+<td>Patient infective as long as parasites persist in blood/skin; requires sandfly vector.</td>
+<td>Not in source</td>
+<td>Residual insecticide spray (DDT/Lindane/Pyrethroids) up to 6 feet; filling cracks in walls/floors; clearing vegetation.</td>
+<td>All ages; VL peak in India is 5 to 9 years.</td>
+<td>Recovery from VL/CL gives lasting immunity; Leishmanin (Montenegro) test monitors status.</td>
+<td>Miltefosine is contraindicated in pregnancy; LAMB (Liposomal Amphotericin B) is safe.</td>
+<td>Rural areas; damp, dark housing; proximity to cattle sheds/poultry; plains (&lt;2000ft).</td>
+<td>Bite of infected female sandfly; blood transfusion; contaminated syringes/needles; crushing the insect.</td>
+<td>1 to 4 months (range 10 days to 2 years).</td>
+<td>Kala-azar: chronic irregular fever (double rise), splenomegaly, anemia, hyperpigmentation. CL: indolent sore/ulcer.</td>
+<td>High mortality (up to 90% untreated); PKDL (Post-Kala-azar Dermal Leishmaniasis); HIV co-infection.</td>
+<td>Demonstration of LD bodies (bone marrow/spleen/lymph node biopsy); rk39 dipstick/RDT; Aldehyde test; ELISA; DAT.</td>
+<td>Early case detection/treatment (MDT); fine-mesh mosquito nets; repellents; sandfly control (DDT); health education.</td>
+</tr>
+<tr>
+<td>Nipah virus</td>
+<td>Nipah virus (Henipavirus).</td>
+<td>Fruit bats (Pteropus genus) and pigs.</td>
+<td>RNA virus (Paramyxoviridae family); CDC Category C Bioterrorism Agent.</td>
+<td>Infected fruit bats, pigs, and humans.</td>
+<td>High; present in bodily fluids and respiratory secretions.</td>
+<td>High in hospital/family (person-to-person) settings.</td>
+<td>Reducing exposure to bats and sick pigs; avoidance of raw date palm sap.</td>
+<td>All ages.</td>
+<td>Not in source</td>
+<td>Not in source</td>
+<td>Presence of fruit trees attracting bats; consumption of contaminated date palm sap; bioterrorism threat.</td>
+<td>Direct contact with infected animals; consumption of contaminated date palm sap; human-to-human (droplets/fomites).</td>
+<td>4 to 14 days.</td>
+<td>Fever, headache, drowsiness, myalgia, respiratory distress, dizziness, fatal encephalitis, coma.</td>
+<td>Acute respiratory failure; coma; seizure disorder; neurological sequelae; death.</td>
+<td>Real-time RT-PCR (bodily fluids); ELISA (antibody detection); Virus isolation (cell culture).</td>
+<td>Avoid raw date palm sap; use PPE for patient care; strict isolation; no vaccine available.</td>
+</tr>
+<tr>
+<td>Brucellosis</td>
+<td>Brucella species (B. melitensis, B. abortus, B. suis, B. canis).</td>
+<td>Cattle, goats, sheep, pigs, dogs, horses, buffaloes, camels.</td>
+<td>Gram-negative, non-motile coccobacilli; sensitive to heat; survives in milk and meat.</td>
+<td>Uterine discharges, placenta, urine, milk, and meat of infected animals.</td>
+<td>High through raw milk/aerosols; no evidence of man-to-man infection.</td>
+<td>Not in source</td>
+<td>Raising brucella-free herds; test and slaughter; animal vaccination (Strain 19).</td>
+<td>Susceptibility higher in 15 to 45 years age group (occupational).</td>
+<td>Immunity follows infection; human live vaccine (19-BA) available in some regions.</td>
+<td>Risk of spontaneous abortion in animals.</td>
+<td>Occupational exposure for farm workers/vets; unhygienic milk production; animal habitations.</td>
+<td>Ingestion of raw milk/meat; contact with animal discharges/placenta; airborne (labs/slaughterhouses).</td>
+<td>5 to 30 days (usually 2 to 3 weeks; range up to 6 months).</td>
+<td>Undulant fever (bouts of 1-2 weeks), profuse sweating (early morning), arthralgia, hepatosplenomegaly.</td>
+<td>High relapse rate; endocarditis; osteomyelitis; meningitis; orchitis.</td>
+<td>Blood/Bone marrow culture (up to 6 weeks); Agglutination reaction (SAT); Brucella IgG ELISA; Intradermal test.</td>
+<td>Pasteurization of milk; vocational training; protective gear (gloves); animal vaccination.</td>
+</tr>
+<tr>
+<td>Leptospirosis</td>
+<td>Leptospira interrogans (several serovars).</td>
+<td>Rodents (rats, mice), cattle, pigs, dogs.</td>
+<td>Thin, motile spirochetes; sensitive to HCl, chlorine, and heat; lives months in water/damp soil.</td>
+<td>Urine of infected animals (especially rodents).</td>
+<td>Organisms remain viable in moist environments; excreted in urine for lifetime of rodents.</td>
+<td>Not in source</td>
+<td>Rodent control (Zinc phosphide); disinfection of workplace.</td>
+<td>Commonly 20 to 45 years (occupational risk); all ages susceptible.</td>
+<td>Solid serovar-specific immunity; vaccine available for high-risk farmers and pets.</td>
+<td>Can cause fetal death or abortion.</td>
+<td>Heavy rainfall/flooding; soil salinity; alkaline pH; damp soil/mines/sewers.</td>
+<td>Direct skin contact (abrasions) or mucous entry with contaminated urine/water/soil; inhalation of droplets.</td>
+<td>Usually 10 days (range 4 to 20 days).</td>
+<td>Fever, chills, myalgia (calf tenderness), conjunctival suffusion, jaundice (Weil&#x27;s disease), albuminuria.</td>
+<td>Acute renal failure; pulmonary hemorrhagic syndrome; circulatory collapse; death (10%).</td>
+<td>Dark-field microscopy; Isolation (blood 1st week, urine after); Serology (IgM ELISA, MAT - Gold Standard); PCR.</td>
+<td>Rodent control; protective footwear/clothing; drainage of wet areas; prophylaxis (Doxycycline).</td>
+</tr>
+<tr>
+<td>Salmonellosis</td>
+<td>Salmonella species (S. typhimurium, S. enteritidis, S. cholerae-suis).</td>
+<td>Animals (cattle, poultry, rodents, swine) and houseflies (mechanical vector).</td>
+<td>Gram-negative bacilli; enterotoxin producer; sensitive to heat (&gt;70°C); multidrug resistant strains.</td>
+<td>Infected animals; eggs/poultry; human patients and temporary carriers.</td>
+<td>Communicable during period of excretion (days to weeks); highly infectious via feco-oral route.</td>
+<td>Not in source</td>
+<td>Fly control; environmental sanitation (garbage/refuse control).</td>
+<td>All ages; common in children (food poisoning) and elderly.</td>
+<td>Temporary; specific to strain; active immunization (TAB vaccine/Typhim Vi) for typhoid types.</td>
+<td>Not in source</td>
+<td>Unsanitary kitchens; room temperature storage; poor food hygiene.</td>
+<td>Ingestion of contaminated food (meat, milk, eggs); fecal-oral; rat droppings; waterborne.</td>
+<td>12 to 24 hours (up to 5 days).</td>
+<td>Salmonella enterocolitis: nausea, headache, vomiting, diarrhea, fever. Septicemia with focal lesions.</td>
+<td>Dehydration; septicemia; focal infections (osteomyelitis, meningitis); death.</td>
+<td>Culture of feces/vomit/suspected food; Phage typing; Serological tests (antibody titer).</td>
+<td>Thorough cooking of meat/eggs; refrigeration; hand washing; food handler screening; pasteurization.</td>
+</tr>
+<tr>
+<td>Scrub typhus</td>
+<td>Orientia tsutsugamushi (formerly Rickettsia tsutsugamushi).</td>
+<td>Trombiculid mite (chigger: Leptotrombidium deliense/akamushi).</td>
+<td>Rickettsial organism; maintained by transovarial passage in mites.</td>
+<td>Infected mite larvae (chiggers); wild rodents.</td>
+<td>Not directly person to person; larvae are the only parasitic stage.</td>
+<td>Not in source</td>
+<td>Insecticide application to ground/vegetation (lindane/chlordane); clearing shrubs.</td>
+<td>All ages; common in adult workers/campers in jungle or scrubby areas.</td>
+<td>No vaccine available.</td>
+<td>Not in source</td>
+<td>Scrubby terrain, forests, secondary vegetation; grass and herbage.</td>
+<td>Bite of infected six-legged mite larva (chigger).</td>
+<td>5 to 14 days (usually 10 to 12 days).</td>
+<td>Eschar (punched-out ulcer with blackened scab), sudden fever, headache, maculopapular rash (5th day), lymphadenopathy.</td>
+<td>Fatality rate 1 to 30%; pneumonitis; meningoencephalitis; multi-organ involvement.</td>
+<td>Clinical (eschar); Lab: Weil-Felix reaction (OXK), IFA, ELISA, PCR, mice inoculation.</td>
+<td>Repellents (DEET/DBP) on skin/clothes; protective clothing; chemoprophylaxis (Tetracycline/Chloramphenicol).</td>
+</tr>
+<tr>
+<td>Murine fever</td>
+<td>Rickettsia typhi (Rickettsia mooseri).</td>
+<td>Rat flea (Xenopsylla cheopis).</td>
+<td>Rickettsial organism; infection in rats is inapparent and non-fatal.</td>
+<td>Infected rats (R. rattus, R. norvegicus), mice, squirrels.</td>
+<td>Communicable via flea throughout its life; no direct man-to-man transmission.</td>
+<td>Not in source</td>
+<td>Insecticides for rat runs/burrows; flea control (DDT/Malathion); rodent control.</td>
+<td>All ages; higher incidence in males.</td>
+<td>Lasting immunity after attack; no vaccine available.</td>
+<td>Not in source</td>
+<td>Grain stores; urban areas/docks with high rat density; poor sanitation.</td>
+<td>Bite of infected rat flea; inoculation of flea feces into skin abrasions; inhalation of dried feces.</td>
+<td>1 to 2 weeks (commonly 12 days).</td>
+<td>Fever (7-14 days), headache, flushed face, maculopapular rash on 4th/5th day.</td>
+<td>Rarely fatal (&lt;1%); pneumonia.</td>
+<td>Weil-Felix reaction (OX-19 positive in 2nd week); Complement fixation; ELISA; IFA.</td>
+<td>Rodent control; flea control; environmental sanitation; rodent-proofing of buildings.</td>
+</tr>
+<tr>
+<td>Q fever</td>
+<td>Coxiella burnetii.</td>
+<td>Ticks (reservoir in animals); no vector required for human transmission (aerosol).</td>
+<td>Rickettsial organism; highly resistant spore-like stage; survives pasteurization.</td>
+<td>Infected livestock (cattle, sheep, goats) and wild animals.</td>
+<td>Highly infectious via inhalation of dust/aerosols (low dose required).</td>
+<td>Not in source</td>
+<td>Tick control (DDT/Acaricides) in animals.</td>
+<td>All ages; predominantly adults (occupational risk).</td>
+<td>Lasting immunity after infection; inactivated vaccine available for high-risk groups.</td>
+<td>Not in source</td>
+<td>Arid regions; livestock farms; slaughterhouses; dusty environments.</td>
+<td>Inhalation of contaminated dust; consumption of raw milk; contact with animal products (placenta); tick bites (rare).</td>
+<td>2 to 3 weeks.</td>
+<td>Acute onset fever, chills, severe headache, malaise, atypical pneumonia; notably no rash.</td>
+<td>Chronic endocarditis; hepatitis; encephalitis.</td>
+<td>Serology (Complement fixation, IFA, ELISA); PCR; isolation of agent.</td>
+<td>Pasteurization of milk; sanitary cattle sheds; hygiene during calving; disinfection of products.</td>
+</tr>
+<tr>
+<td>Taeniasis</td>
+<td>Taenia saginata (Beef), Taenia solium (Pork), Taenia asiatica.</td>
+<td>Cattle and Pigs.</td>
+<td>Flat ribbon-like cestodes; eggs viable in soil for months; requires two vertebrate hosts.</td>
+<td>Infected beef (&#x27;cysticercus bovis&#x27;) or pork (&#x27;cysticercus cellulosae&#x27;).</td>
+<td>Carrier state in man lasts years; T. solium eggs are infective to humans (causing cysticercosis).</td>
+<td>Not in source</td>
+<td>Meat inspection; sanitary disposal of human excreta; pig housing control.</td>
+<td>All ages; T. solium rare in certain religious groups.</td>
+<td>No permanent immunity; second infections possible.</td>
+<td>Not in source</td>
+<td>Open defecation; use of raw sewage for fertilizing grazing lands.</td>
+<td>Ingestion of undercooked infected meat; T. solium also via ingestion of eggs (cysticercosis) in food/water.</td>
+<td>8 to 14 weeks (until adult tapeworm/eggs appear).</td>
+<td>Intestinal: abdominal discomfort, chronic indigestion, passage of segments. Somatic (T. solium): epilepsy, intracranial pressure.</td>
+<td>Neurocysticercosis (seizures, death); intestinal obstruction; appendicitis.</td>
+<td>Stool microscopy (eggs/proglottids); Imaging (CT/MRI) for cysticercosis; Eosinophilia; ELISA.</td>
+<td>Avoiding raw/undercooked meat; meat inspection; sanitary latrines; Albendazole/Praziquantel treatment.</td>
+</tr>
+<tr>
+<td>Hydatid disease</td>
+<td>Echinococcus granulosus (unilocular), E. multilocularis (alveolar).</td>
+<td>Dog (definitive host); Sheep, cattle, and humans (intermediate hosts).</td>
+<td>Small tapeworm (4-7mm); larvae form slow-growing multilocular cysts; eggs resistant in soil.</td>
+<td>Vegetables/food contaminated with dog feces; handling infected dogs.</td>
+<td>Cysts grow slowly in tissues; not directly transmissible person-to-person.</td>
+<td>Not in source</td>
+<td>Deworming pet dogs; stray dog control; preventing dogs from eating raw offal.</td>
+<td>All ages; infection often acquired in childhood.</td>
+<td>No natural immunity.</td>
+<td>Not in source</td>
+<td>Sheep-raising communities; uncontrolled slaughter; close contact with dogs.</td>
+<td>Fecal-oral (ingestion of eggs from dog feces); accidental host (man); inhalation of contaminated dust.</td>
+<td>Varies (months to years).</td>
+<td>Slow-growing cystic tumors (liver 70%, lungs, brain); pressure symptoms (jaundice); allergic reactions.</td>
+<td>Cyst rupture causing fatal anaphylaxis or implantation/metastatic cysts; organ dysfunction.</td>
+<td>Imaging (USG, CT, MRI, X-ray); Serology (ELISA, Casoni’s intradermal skin test).</td>
+<td>Personal hygiene (hand washing); washing vegetables; treating pet dogs; deep burial of infected offal.</td>
+</tr>
+</tbody>
+</table>
+</body>
+</html>

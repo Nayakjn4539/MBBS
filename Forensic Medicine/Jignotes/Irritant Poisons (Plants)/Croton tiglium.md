@@ -1,14 +1,11 @@
 ---
 status: pending
-tags: [Croton_tiglium, Jamalgota, Organic_Irritant_Poisons, Crotin, Artificial_Bruise, Toxicology, Forensic_Medicine]
+tags: []
 subject: Forensic Medicine
 topic: Irritant Poisons (Plants)
 up: 214
 ---
-
-# [[Irritant Poisons (Plants)]] > Croton tiglium
-
-### **Croton tiglium (Jamalgota)**
+# **Croton tiglium (Jamalgota)**
 
 **Synonyms:** Jamalgota, Naepala, Purging nut, Purging croton.  
 **Family:** Euphorbiaceae.
@@ -17,12 +14,12 @@ up: 214
 
 ### **1. Active Principles**
 The toxicity is attributed to several compounds found in the seeds and oil:
-*   **[[Crotin]]**: A [[toxalbumin]] (phytotoxin) similar to Ricin (from Castor) but less toxic. It is found in the seed kernel/embryo.
-*   **[[Crotonoside]]**: A glycoside.
-*   **[[Crotonic acid]]**: Found in the oil.
+*   **Crotin**: A toxalbumin (phytotoxin) similar to Ricin (from Castor) but less toxic. It is found in the seed kernel/embryo.
+*   **Crotonoside**: A glycoside.
+*   **Crotonic acid**: Found in the oil.
 *   **Vesicating Resin**: The oil contains a powerful resin that causes blisters on contact.
 
-> **Note:** The "press cake" (residue left after extracting oil) contains the toxalbumin [[Crotin]] and is highly poisonous. The oil acts as a drastic purgative.
+> **Note:** The "press cake" (residue left after extracting oil) contains the toxalbumin Crotin and is highly poisonous. The oil acts as a drastic purgative.
 
 ---
 
@@ -48,7 +45,7 @@ The seeds are the most commonly encountered toxic part. They are often confused 
 ### **3. Mechanism of Action**
 *   **Local Action:** It acts as a powerful **Vesicant** (blister forming agent) on the skin and mucous membranes.
 *   **Systemic Action:** It is a **Drastic Purgative**. It causes severe gastrointestinal irritation leading to hypermotility and fluid loss.
-*   **Cytotoxic:** [[Crotin]] inhibits protein synthesis (similar to Ricin), causing agglutination and lysis of RBCs.
+*   **Cytotoxic:** Crotin inhibits protein synthesis (similar to Ricin), causing agglutination and lysis of RBCs.
 
 ---
 
@@ -60,7 +57,7 @@ Symptoms appear immediately or within a few hours:
 2.  **Salivation:** Excessive drooling.
 3.  **Vomiting:** Severe and persistent.
 4.  **Diarrhea:** Violent purging, often bloody or watery (resembling **Cholera**).
-5.  **Pain:** Severe colicky abdominal pain and [[tenesmus]].
+5.  **Pain:** Severe colicky abdominal pain and tenesmus.
 6.  **Collapse:** Signs of severe dehydration (sunken eyes, weak pulse, hypotension), electrolyte imbalance, and shock leading to death.
 
 #### **B. On Skin Contact (Dermal)**
@@ -107,7 +104,44 @@ Symptoms appear immediately or within a few hours:
 *   **Arrow Poison:** Extracts used by tribal populations.
 *   **Malingering (Artificial Bruise):**
     *   The juice/oil is applied to the skin to produce lesions that mimic a true bruise to bring a false charge of assault.
-    *   **Differentiation:** An [[artificial bruise]] caused by Croton will show **vesicles/blisters** (due to chemical irritation), intense **itching**, and regular margins, which are absent in a true traumatic bruise.
+    *   **Differentiation:** An artificial bruise caused by Croton will show **vesicles/blisters** (due to chemical irritation), intense **itching**, and regular margins, which are absent in a true traumatic bruise.
 
 ---
-**Previous:** [[Ricinus Communis]]  **Next:** [[Semecarpus Anacardium]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

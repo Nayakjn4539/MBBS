@@ -1,28 +1,28 @@
 ---
 status: pending
-tags: [DemographicTransition, DemographicDividend, DependencyRatio, EconomicGrowth, PopulationDynamics]
+tags: []
 subject: Community Medicine
 topic: DEMOGRAPHY AND FAMILY PLANNING
 up: 242
 ---
 
-# [[DEMOGRAPHY AND FAMILY PLANNING]] > Demographic transition has a role in economic growth of nation
+# Demographic transition has a role in economic growth of nation
 
 ### **Role of Demographic Transition in Economic Growth**
 
-The relationship between population dynamics and economic development is profound. As a nation moves through the stages of the [[Demographic Cycle]], changes in the age structure of the population create opportunities for accelerated economic growth. This phenomenon is primarily driven by the concept of the **Demographic Dividend**.
+The relationship between population dynamics and economic development is profound. As a nation moves through the stages of the [[Demographic Cycle and Trends in India|Demographic Cycle]], changes in the age structure of the population create opportunities for accelerated economic growth. This phenomenon is primarily driven by the concept of the **Demographic Dividend**.
 
 #### **1. The Mechanism of Economic Growth**
 The transition from *High Birth/Death rates* to *Low Birth/Death rates* alters the population structure in a way that boosts the economy through the following mechanisms:
 
 *   **Reduction in Fertility:** The transition begins with a decline in fertility levels. This rapidly reduces the child population (0–14 years).
 *   **Rise in Working Age Population:** As the large cohort of children from the previous high-fertility phase grows up, they enter the productive age group (15–64 years). Simultaneously, the proportion of elderly dependents (>65 years) has not yet risen significantly.
-*   **Decline in [[Dependency Ratio]]:** The combined effect is a "bulge" in the working-age population relative to dependents (children and elderly). This lowers the **Total Dependency Ratio**.
+*   **Decline in Dependency Ratio:** The combined effect is a "bulge" in the working-age population relative to dependents (children and elderly). This lowers the **Total Dependency Ratio**.
 *   **Surplus for Investment:** With fewer dependents to support, households and the government have more resources available for savings and investment in health, education, and skill development, leading to capital accumulation and economic growth.
 
 #### **2. Key Terminologies**
 
-*   **[[Demographic Dividend]] (or Bonus):**
+*   **Demographic Dividend (or Bonus):**
     *   A rise in the rate of economic growth due to a rising share of working-age people in a population.
     *   It occurs when the labor force grows faster than the population dependent on it.
 *   **Demographic Gift:**
@@ -75,4 +75,41 @@ To remember the factors of Demographic Dividend:
 Public health administrators must realize that the **Demographic Dividend** is a time-limited opportunity. Investments in **Reproductive and Child Health (RCH)** to lower fertility, and **Non-Communicable Disease (NCD)** control to keep the workforce healthy, are economic imperatives, not just health goals.
 
 ---
-**Previous:** [[Acculturation has both merits & demerits]]  **Next:** [[Census is an important source of health information]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

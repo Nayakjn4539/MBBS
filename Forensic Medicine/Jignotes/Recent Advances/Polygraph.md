@@ -1,12 +1,12 @@
 ---
 status: pending
-tags: [Polygraph, Lie_Detector, Forensic_Psychiatry, Legal_Procedure, Selvi_vs_Karnataka, Article_20(3), Indian_Evidence_Act, Recent_Advances, Sympathetic_Nervous_System]
+tags: []
 subject: Forensic Medicine
 topic: Recent Advances
 up: 248
 ---
 
-# [[Recent Advances]] > Polygraph
+# Polygraph
 
 ### Polygraph (Lie Detector)
 
@@ -16,7 +16,7 @@ A polygraph is an instrument used for the **Psychophysiological Detection of Dec
 **Principle**
 The technique is based on the **Psychosomatic Theory**:
 1.  When a person tells a lie, there is a fear of detection.
-2.  This fear acts as a stressor, stimulating the **[[Sympathetic Nervous System]]**.
+2.  This fear acts as a stressor, stimulating the **Sympathetic Nervous System**.
 3.  This stimulation triggers the "Fight or Flight" response, causing involuntary physiological changes that can be measured.
 4.  These changes occur because the [[Autonomic Nervous System]] is not under the conscious control of the subject.
 
@@ -28,7 +28,7 @@ The standard polygraph records four main physiological changes using sensors att
 | **Respiration** | Breathing becomes irregular, slowed, or suppressed (erratic) | Pneumograph tubes (Thoracic & Abdominal) |
 | **Blood Pressure** | Relative rise in BP due to vasoconstriction | Blood pressure cuff (Arm) |
 | **Pulse** | Rate increases | Blood pressure cuff / Plethysmograph |
-| **Electrodermal Response (EDR)** | Increased sweat gland activity lowers electrical resistance | Galvanic Skin Response ([[GSR]]) sensors on fingers |
+| **Electrodermal Response (EDR)** | Increased sweat gland activity lowers electrical resistance | Galvanic Skin Response (GSR) sensors on fingers |
 
 *Note: Some modern devices may also record muscular movements to detect countermeasures.*
 
@@ -59,17 +59,17 @@ The questionnaire typically uses the **Control Question Technique (CQT)**, consi
 *   **Deceptive Subject:** Shows significantly higher physiological arousal (spikes in BP, GSR, etc.) to **Relevant Questions** (fear of detection) compared to Control questions.
 
 **Medicolegal Aspects in India**
-The legal standing of Polygraph, [[Narcoanalysis]], and Brain Mapping was settled by the Supreme Court of India in the landmark judgment: **Selvi & Ors vs. State of Karnataka (2010)**.
+The legal standing of Polygraph, Narcoanalysis, and Brain Mapping was settled by the Supreme Court of India in the landmark judgment: **Selvi & Ors vs. State of Karnataka (2010)**.
 
-1.  **Right Against Self-Incrimination:** Compulsory administration of these tests violates **[[Article 20(3)]]** of the Constitution ("No person accused of any offence shall be compelled to be a witness against himself").
+1.  **Right Against Self-Incrimination:** Compulsory administration of these tests violates **Article 20(3)** of the Constitution ("No person accused of any offence shall be compelled to be a witness against himself").
 2.  **Consent:** These tests cannot be conducted without the **voluntary consent** of the accused. The consent must be recorded before a Judicial Magistrate.
 3.  **Admissibility:**
     *   The **test results** (the charts/graphs/opinion of the expert) are **NOT admissible** as substantive evidence in court.
-    *   However, any **discovery of fact** made based on information obtained during the test (e.g., recovering a hidden weapon based on the subject's statement) **IS admissible** under **Section 27 of the [[Indian Evidence Act]]**.
+    *   However, any **discovery of fact** made based on information obtained during the test (e.g., recovering a hidden weapon based on the subject's statement) **IS admissible** under **Section 27 of the Indian Evidence Act**.
 
 **Limitations**
 *   **False Positives:** An innocent person may appear deceptive due to extreme nervousness, fear, or anger.
-*   **False Negatives:** Pathological liars ([[Psychopaths]]), trained agents, or persons under the influence of sedatives/tranquilizers may not show autonomic arousal while lying.
+*   **False Negatives:** Pathological liars (Psychopaths), trained agents, or persons under the influence of sedatives/tranquilizers may not show autonomic arousal while lying.
 *   **Accuracy:** Generally cited between 80–90%, but scientific validity is debated.
 
 **Mnemonic**
@@ -80,4 +80,41 @@ To remember the components and legal status: **"LIES"**
 *   **S** - **S**ympathetic nervous system stimulation is the basis.
 
 ---
-**Previous:** [[Narcoanalysis and Brain Mapping]]  **Next:** [[Virtual Autopsy]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

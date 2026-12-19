@@ -1,12 +1,11 @@
 ---
 status: pending
-tags: [uveitis, ophthalmology, behcets_disease, sarcoidosis, vkh_syndrome, posner_schlossman_syndrome, glaucoma, panuveitis]
+tags: []
 subject: Ophthalmology
 topic: Diseases Of Uveal Tract
 up: 92
 ---
 
-# [[Diseases Of Uveal Tract]] > Specific Uveitis
 
 # Specific Uveitis Entities
 
@@ -14,9 +13,9 @@ up: 92
 A serious, idiopathic, multisystem occlusive [[vasculitis]] characterized by the triad of oral ulcers, genital ulcers, and ocular inflammation.
 
 ### Etiology and Associations
-*   **Mechanism:** Obliterative vasculitis probably caused by circulating [[immune complexes]].
+*   **Mechanism:** Obliterative vasculitis probably caused by circulating immune complexes.
 *   **Demographics:** Typically affects young men (20–30 years). Common in Mediterranean region, Middle East, and Japan.
-*   **Genetic Association:** Strongly associated with **[[HLA-B5]]** and **[[HLA-B51]]**.
+*   **Genetic Association:** Strongly associated with **HLA-B5** and **HLA-B51**.
 
 ### Clinical Features
 *   **Systemic:**
@@ -27,7 +26,7 @@ A serious, idiopathic, multisystem occlusive [[vasculitis]] characterized by the
     *   **Joints:** Non-destructive arthritis.
 
 *   **Ocular (Panuveitis):**
-    *   **Anterior Segment:** Recurrent, bilateral, acute [[iridocyclitis]].
+    *   **Anterior Segment:** Recurrent, bilateral, acute iridocyclitis.
         *   **Hypopyon:** A characteristic **"Cold Hypopyon"** may be seen (shifts with head position, minimal fibrin, relatively white/quiet eye compared to the amount of hypopyon).
     *   **Posterior Segment:**
         *   **Retinitis:** White necrotic infiltrates of inner retina.
@@ -38,7 +37,7 @@ A serious, idiopathic, multisystem occlusive [[vasculitis]] characterized by the
 ### Complications
 *   Complicated [[cataract]].
 *   Secondary [[glaucoma]].
-*   [[Phthisis bulbi]].
+*   Phthisis bulbi.
 *   Poor visual prognosis due to macular ischemia or optic atrophy.
 
 ### Treatment
@@ -51,9 +50,9 @@ A serious, idiopathic, multisystem occlusive [[vasculitis]] characterized by the
 An idiopathic multisystem disorder involving melanocyte-containing tissues (uvea, ear, skin, meninges). It is a granulomatous [[panuveitis]].
 
 ### Etiology and Associations
-*   **Mechanism:** T-cell mediated autoimmune attack against **[[melanocytes]]**.
+*   **Mechanism:** T-cell mediated autoimmune attack against **melanocytes**.
 *   **Demographics:** Common in pigmented races (Asians, Hispanics, African descent). Peak age 20–50 years.
-*   **Genetic Association:** **[[HLA-DR4]]**, [[HLA-DR1]], and [[HLA-DW15]].
+*   **Genetic Association:** **HLA-DR4**, HLA-DR1, and HLA-DW15.
 
 ### Clinical Stages and Features
 **1. Prodromal/Neurological Phase:**
@@ -63,10 +62,10 @@ An idiopathic multisystem disorder involving melanocyte-containing tissues (uvea
 
 **2. Acute Uveitic Phase:**
 *   **Anterior:** Chronic granulomatous [[anterior uveitis]] (Mutton fat KPs, iris nodules).
-*   **Posterior:** Multifocal [[choroiditis]] leading to **[[exudative retinal detachment]]**.
+*   **Posterior:** Multifocal choroiditis leading to **exudative retinal detachment**.
 
 **3. Convalescent/Chronic Phase (Skin & Fundus changes):**
-*   **Cutaneous:** **[[Alopecia]]** (hair loss), **[[Poliosis]]** (whitening of eyelashes/hair), **[[Vitiligo]]** (skin depigmentation).
+*   **Cutaneous:** **[[Alopecia Areata|Alopecia]]** (hair loss), **Poliosis** (whitening of eyelashes/hair), **[[Vitiligo]]** (skin depigmentation).
 *   **Sugiura's Sign:** Perilimbal vitiligo.
 *   **Fundus:** "Sunset Glow Fundus" (orange-red appearance due to RPE and choroidal depigmentation).
 *   **Dalen-Fuchs nodules:** Small yellowish peripheral choroidal granulomas.
@@ -82,7 +81,7 @@ An idiopathic multisystem disorder involving melanocyte-containing tissues (uvea
 ---
 
 ## 3. Sarcoidosis
-A chronic multisystem granulomatous disorder characterized by non-caseating [[granuloma]] formation.
+A chronic multisystem granulomatous disorder characterized by non-caseating granuloma formation.
 
 ### Etiology
 *   **Nature:** Idiopathic, likely immune-mediated.
@@ -91,28 +90,28 @@ A chronic multisystem granulomatous disorder characterized by non-caseating [[gr
 
 ### Ocular Manifestations (20–50% of patients)
 *   **Anterior Uveitis:**
-    *   Granulomatous (Mutton fat [[keratic precipitates]], [[Koeppe nodules]], [[Busacca nodules]]).
-    *   Trabecular nodules leading to [[secondary glaucoma]].
+    *   Granulomatous (Mutton fat keratic precipitates, Koeppe nodules, Busacca nodules).
+    *   Trabecular nodules leading to secondary glaucoma.
 *   **Intermediate Uveitis:**
-    *   **[[Snowballs]]:** Cotton-ball opacities in the vitreous.
+    *   **Snowballs:** Cotton-ball opacities in the vitreous.
     *   **String of pearls:** Linear vitreous opacities.
 *   **Posterior Uveitis:**
     *   **Candle Wax Drippings:** Periphlebitis with intense perivascular exudates.
     *   Choroidal granulomas.
 *   **Adnexa:**
-    *   Lacrimal gland enlargement (dry eye/[[keratoconjunctivitis sicca]]).
+    *   Lacrimal gland enlargement (dry eye/keratoconjunctivitis sicca).
     *   Conjunctival nodules (biopsy site).
 
 ### Specific Syndromes associated with Sarcoidosis
 | Syndrome | Features |
 | :--- | :--- |
-| **[[Heerfordt's Syndrome]]** (Uveoparotid Fever) | Uveitis + Parotid enlargement + Facial nerve palsy + Fever |
+| **Heerfordt's Syndrome** (Uveoparotid Fever) | Uveitis + Parotid enlargement + Facial nerve palsy + Fever |
 | **Lofgren Syndrome** | Erythema nodosum + Bilateral hilar lymphadenopathy + Uveitis + Arthropathy |
 | **Mikulicz's Syndrome** | Bilateral enlargement of lacrimal and salivary glands. |
 
 ### Diagnosis
 *   **Chest X-ray/CT:** Bilateral Hilar Lymphadenopathy (BHL).
-*   **Serum [[Angiotensin Converting Enzyme]] (ACE):** Elevated.
+*   **Serum Angiotensin Converting Enzyme (ACE):** Elevated.
 *   **Serum Calcium:** Hypercalcemia.
 *   **Biopsy:** Non-caseating granuloma (from conjunctiva, lacrimal gland, or lung).
 *   **Anergy:** Negative Mantoux test (commonly).
@@ -128,10 +127,10 @@ A condition characterized by recurrent, unilateral attacks of mild anterior uvei
 *   **IOP:** Markedly elevated (40–50 mm Hg) during the attack.
 *   **Signs:**
     *   **Eye:** Relatively white (minimal congestion).
-    *   **Cornea:** Epithelial edema; Fine, non-pigmented **[[keratic precipitates]]** (KPs) usually inferiorly.
+    *   **Cornea:** Epithelial edema; Fine, non-pigmented **keratic precipitates** (KPs) usually inferiorly.
     *   **Chamber:** Deep anterior chamber; **No posterior synechiae** (key differentiator).
     *   **Pupil:** Dilated and sluggish (Contrast: In typical anterior uveitis, the pupil is constricted). *Note: Marrow suggests pupil constriction in general uveitis, but Khurana specifies dilated in PSS.*
-*   **Genetic Association:** **[[HLA-BW54]]**.
+*   **Genetic Association:** **HLA-BW54**.
 
 ### Management
 *   **Medical:**
@@ -147,7 +146,7 @@ A condition characterized by recurrent, unilateral attacks of mild anterior uvei
 | Feature | Behcet's Disease | Vogt-Koyanagi-Harada | Sarcoidosis | Posner-Schlossman |
 | :--- | :--- | :--- | :--- | :--- |
 | **Type** | Non-granulomatous Panuveitis | Granulomatous Panuveitis | Granulomatous Panuveitis | Non-granulomatous Anterior Uveitis |
-| **Key Sign** | Mobile/Cold **[[Hypopyon]]** | **[[Sunset Glow Fundus]]** | **[[Candle Wax Drippings]]** | High IOP, **Few KPs** |
+| **Key Sign** | Mobile/Cold **Hypopyon** | **Sunset Glow Fundus** | **Candle Wax Drippings** | High IOP, **Few KPs** |
 | **Systemic** | Oral/Genital Ulcers | Vitiligo, Poliosis, Tinnitus | Hilar Lymphadenopathy | None |
 | **HLA** | HLA-B51 | HLA-DR4 | HLA-B8 | HLA-BW54 |
 | **Etiology** | Vasculitis | Autoimmune (Melanocytes) | Non-caseating Granuloma | Idiopathic/Viral? |
@@ -162,4 +161,41 @@ A condition characterized by recurrent, unilateral attacks of mild anterior uvei
 *   **R** - Recurrent attacks
 
 ---
-**Previous:** [[Complications of Uveitis]]  **Next:** [[Sympathetic Ophthalmitis]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

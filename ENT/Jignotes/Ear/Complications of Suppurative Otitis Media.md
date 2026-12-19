@@ -1,16 +1,14 @@
 ---
 status: pending
-tags: [CSOM, Mastoiditis, Meningitis, Facial_Nerve_Palsy, Brain_Abscess, Lateral_Sinus_Thrombosis, Petrositis, Labyrinthitis]
+tags: []
 subject: ENT
 topic: Ear
 up: 30
 ---
 
-# [[Ear]] > Complications of Suppurative Otitis Media
-
 # Complications of Suppurative Otitis Media
 
-Complications of [[suppurative otitis media]] (SOM) arise when the infection spreads beyond the mucoperiosteal lining of the middle ear cleft. While the incidence has declined due to antibiotics, these complications remain significant, particularly in developing countries due to poor socioeconomic status and lack of healthcare access.
+Complications of suppurative otitis media (SOM) arise when the infection spreads beyond the mucoperiosteal lining of the middle ear cleft. While the incidence has declined due to antibiotics, these complications remain significant, particularly in developing countries due to poor socioeconomic status and lack of healthcare access.
 
 ### Pathways of Spread of Infection
 Infection can spread from the middle ear to surrounding structures via three main mechanisms:
@@ -22,7 +20,7 @@ Infection can spread from the middle ear to surrounding structures via three mai
 3.  **Preformed Pathways:**
     *   **Congenital:** Dehiscence of the [[facial nerve]] canal or floor of the middle ear (jugular bulb), patent petrosquamosal suture.
     *   **Traumatic/Iatrogenic:** Skull fractures, surgical defects (stapedectomy, mastoidectomy).
-    *   **Anatomical:** [[Oval window]] and [[round window]].
+    *   **Anatomical:** Oval window and round window.
 
 ---
 
@@ -31,9 +29,9 @@ Complications are broadly classified into Intratemporal (within the temporal bon
 
 | Category | Complications |
 | :--- | :--- |
-| **Intratemporal** | 1. [[Acute Mastoiditis]]<br>2. [[Petrositis]]<br>3. [[Facial Nerve Paralysis]]<br>4. [[Labyrinthitis]] (Circumscribed, Serous, Suppurative) |
+| **Intratemporal** | 1. [[Acute Suppurative Otitis Media\|Acute Mastoiditis]]<br>2. Petrositis<br>3. Facial Nerve Paralysis<br>4. Labyrinthitis (Circumscribed, Serous, Suppurative) |
 | **Extratemporal** (Extracranial) | 1. Subperiosteal abscess (Postauricular, Zygomatic, Bezold's, Citelli's, Luc's)<br>2. Pharyngeal/Retropharyngeal abscess |
-| **Intracranial** | 1. [[Extradural Abscess]]<br>2. [[Subdural Abscess]] (Empyema)<br>3. [[Meningitis]] (Most common)<br>4. [[Brain Abscess]] (Temporal lobe or Cerebellar)<br>5. [[Lateral Sinus Thrombophlebitis]]<br>6. [[Otitic Hydrocephalus]] |
+| **Intracranial** | 1. Extradural Abscess<br>2. Subdural Abscess (Empyema)<br>3. [[Acute Bacterial Meningitis\|Meningitis]] (Most common)<br>4. [[Brain Abscess]] (Temporal lobe or Cerebellar)<br>5. Lateral Sinus Thrombophlebitis<br>6. Otitic Hydrocephalus |
 
 > [!warning] Diagram Alert
 > Schematic diagram showing the middle ear cleft and arrows indicating the direction of spread to the mastoid (posterior), petrous apex (medial), brain (superior), and facial nerve (inferior).
@@ -49,7 +47,7 @@ It is the inflammation of the mucosal lining of the antrum and mastoid air cell 
     *   **Pain:** Persistent or recurrent pain behind the ear.
     *   **Discharge:** Profuse, purulent, and often pulsatile (**Light House Sign**).
     *   **Sagging of Posterosuperior Meatal Wall:** Due to periostitis of the bony wall between the antrum and external auditory canal.
-    *   **Reservoir Sign:** [[External auditory meatus]] refills with pus immediately after suctioning.
+    *   **Reservoir Sign:** External auditory meatus refills with pus immediately after suctioning.
     *   **Ironed-out appearance:** Obliteration of the postauricular sulcus due to periosteal edema.
 *   **Complications of Mastoiditis (Abscesses):**
     *   **Postauricular Abscess:** Most common; pinna displaced forwards, outwards, and downwards.
@@ -59,18 +57,18 @@ It is the inflammation of the mucosal lining of the antrum and mastoid air cell 
     *   **Luc’s Abscess:** Subperiosteal abscess in the deep meandering part of the external auditory canal.
 
 #### 2. Petrositis (Petrous Apicitis)
-Infection extends into a pneumatized [[petrous apex]].
+Infection extends into a pneumatized petrous apex.
 *   **Clinical Features (Gradenigo’s Syndrome Triad):**
     1.  **Otorrhea:** Persistent ear discharge.
     2.  **Retro-orbital pain:** Due to irritation of the [[trigeminal nerve]] (Vth nerve) ganglion.
-    3.  **Diplopia:** Due to [[abducens nerve]] (VIth nerve) palsy affecting the lateral rectus muscle.
+    3.  **Diplopia:** Due to abducens nerve (VIth nerve) palsy affecting the lateral rectus muscle.
 *   **Diagnosis:** CT Temporal bone; MRI to differentiate marrow from pus.
 
 #### 3. Facial Nerve Paralysis
 Can occur in both acute and chronic otitis media.
 *   **In Acute Otitis Media (AOM):** Due to congenital dehiscence of the fallopian canal. It is usually an ischemic neuropraxia due to edema.
-    *   *Treatment:* Systemic antibiotics + [[Myringotomy]] (conservative management).
-*   **In Chronic Otitis Media (CSOM):** Due to bone erosion by [[cholesteatoma]] or granulation tissue.
+    *   *Treatment:* Systemic antibiotics + Myringotomy (conservative management).
+*   **In Chronic Otitis Media (CSOM):** Due to bone erosion by cholesteatoma or granulation tissue.
     *   *Treatment:* Urgent surgical exploration (Mastoidectomy) and decompression.
 
 #### 4. Labyrinthitis
@@ -104,7 +102,7 @@ Usually located in the **Temporal Lobe** (most common) or **Cerebellum**.
 *   **Treatment:** Neurosurgical drainage (aspiration/excision) followed by mastoidectomy.
 
 #### 3. Lateral Sinus Thrombophlebitis (Sigmoid Sinus Thrombosis)
-Inflammation and thrombus formation in the [[sigmoid sinus]].
+Inflammation and thrombus formation in the sigmoid sinus.
 *   **Clinical Features:**
     *   **Hectic Picket-Fence Fever:** Spiking fever with chills and rigors due to septic emboli.
     *   **Griesinger’s Sign:** Edema and tenderness over the mastoid due to thrombosis of the mastoid emissary vein.
@@ -142,4 +140,41 @@ Raised intracranial pressure with normal CSF findings (benign intracranial hyper
     *   **T**hrombosis
 
 ---
-**Previous:** [[Chronic Suppurative Otitis Media Atticoantral]]  **Next:** [[Otosclerosis]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

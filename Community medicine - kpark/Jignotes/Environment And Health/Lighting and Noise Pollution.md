@@ -1,22 +1,21 @@
 ---
 status: pending
-tags: [EnvironmentAndHealth, LightingStandards, NoisePollution, OccupationalHealth, Audiometry, Decibels, DaylightFactor, PublicHealth]
+tags: []
 subject: Community medicine - kpark
 topic: Environment And Health
 up: 149
 ---
 
-# [[Environment And Health]] > Lighting and Noise Pollution
+# Lighting and Noise Pollution
 
-# LIGHTING
 
 Good lighting is essential for efficient vision. Poor lighting causes eye strain, fatigue, and loss of efficiency.
 
 ### Requirements of Good Lighting
 To ensure visual efficiency and comfort, the following factors are essential:
-1.  **Sufficiency:** An illumination of **15 to 20 [[foot candles]]** is the basic minimum for satisfactory vision.
+1.  **Sufficiency:** An illumination of **15 to 20 foot candles** is the basic minimum for satisfactory vision.
 2.  **Distribution:** Uniform distribution without contrast differences to prevent eye strain.
-3.  **Absence of [[Glare]]:** Glare is excessive contrast (e.g., automobile headlights at night). It causes acute discomfort and reduces critical vision.
+3.  **Absence of Glare:** Glare is excessive contrast (e.g., automobile headlights at night). It causes acute discomfort and reduces critical vision.
 4.  **Absence of Sharp Shadows:** Sharp shadows cause confusion to the eye.
 5.  **Steadiness:** The light source must be constant; flickering causes eye strain and accidents.
 6.  **Colour:** Artificial light should approximate daylight colour.
@@ -27,10 +26,10 @@ There are four specific measures of importance in lighting:
 
 | Quantity Measured | Description | Unit |
 | :--- | :--- | :--- |
-| **Luminous Intensity** | Power of a light source (point source) | [[Candela]] |
-| **Luminous Flux** | Flow of light related to a unit of solid angle | [[Lumen]] |
-| **Illumination** | Amount of light reaching a surface | [[Lux]] (Lumens/m²) |
-| **Brightness/Luminance** | Amount of light re-emitted/reflected by a surface | [[Lambert]] |
+| **Luminous Intensity** | Power of a light source (point source) | Candela |
+| **Luminous Flux** | Flow of light related to a unit of solid angle | Lumen |
+| **Illumination** | Amount of light reaching a surface | Lux (Lumens/m²) |
+| **Brightness/Luminance** | Amount of light re-emitted/reflected by a surface | Lambert |
 
 > **Mnemonic for Units:**
 > *   **C**andle power = **C**andela (Intensity)
@@ -42,8 +41,8 @@ There are four specific measures of importance in lighting:
 Since natural light varies, it is measured by the **Daylight Factor**.
 *   **Definition:** Ratio of instantaneous illumination indoors to simultaneously occurring illumination outdoors (excluding direct sunlight).
 *   **Recommendation:**
-    *   Living Rooms: **[[> 8%]]**
-    *   Kitchens: **[[> 10%]]**
+    *   Living Rooms: **> 8%**
+    *   Kitchens: **> 10%**
 
 ### Biological Effects of Light
 Apart from vision, light influences:
@@ -54,13 +53,12 @@ Apart from vision, light influences:
 
 ***
 
-# NOISE POLLUTION
 
 **Definition:** Noise is defined as "wrong sound, in the wrong place, at the wrong time" or simply "unwanted sound".
 
 ### Properties of Noise
-1.  **Loudness (Intensity):** Depends on the amplitude of vibrations. Measured in **[[Decibels (dB)]]**.
-2.  **Frequency (Pitch):** Denoted as **[[Hertz (Hz)]]**. Human ear hears 20-20,000 Hz.
+1.  **Loudness (Intensity):** Depends on the amplitude of vibrations. Measured in **Decibels (dB)**.
+2.  **Frequency (Pitch):** Denoted as **Hertz (Hz)**. Human ear hears 20-20,000 Hz.
 
 ### Acceptable Noise Levels
 *   **Residential (Bedroom):** 25 dB
@@ -82,7 +80,7 @@ Apart from vision, light influences:
 *   **Auditory Fatigue:** Appears in the **90 dB** region, greatest at **4000 Hz**. Associated with whistling/buzzing in ears.
 *   **Deafness (Hearing Loss):**
     *   *Temporary Threshold Shift:* Disability disappears within 24 hours. Occurs in 4000-6000 Hz range.
-    *   *Permanent Threshold Shift:* Repeated exposure to noise around 100 dB. Results in destruction of the **[[Organs of Corti]]**.
+    *   *Permanent Threshold Shift:* Repeated exposure to noise around 100 dB. Results in destruction of the **Organs of Corti**.
     *   **Occupational Hearing Loss:** Characteristically shows a dip in the audiogram at **4000 Hz**.
 
 > [!warning] Diagram Alert
@@ -95,15 +93,52 @@ Apart from vision, light influences:
 *   **Efficiency:** Reduction in work output and mental concentration.
 
 ### Control of Noise
-1.  **Cities Planning:** Separation of industrial/transport zones from residential areas; creation of **[[Green Belts]]** (trees and shrubs absorb noise).
+1.  **Cities Planning:** Separation of industrial/transport zones from residential areas; creation of **Green Belts** (trees and shrubs absorb noise).
 2.  **Control of Vehicles:** Restriction on heavy vehicles in narrow streets; prohibition of pressure horns.
 3.  **Acoustic Insulation:** Detached buildings; sound-proofing.
 4.  **Industries:** Enclosing noise-producing machinery; maintenance.
 5.  **Protection of Exposed Persons:**
-    *   **Hearing Protection:** [[Ear plugs]] or ear muffs for exposure >85 dB.
+    *   **Hearing Protection:** Ear plugs or ear muffs for exposure >85 dB.
     *   **Rotation:** Rotating workers to quiet posts.
     *   **Monitoring:** Periodic **audiograms**.
 6.  **Legislation:** Noise Abatement Acts; Workers' compensation for hearing loss.
 
 ---
-**Previous:** [[Ventilation Standards]]  **Next:** [[Radiation Hazards]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

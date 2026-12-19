@@ -1,16 +1,16 @@
 ---
 status: pending
-tags: [cohort_studies, epidemiology_study_designs, retrospective_cohort, ambispective_cohort, research_methodology]
+tags: []
 subject: Community Medicine
 topic: PRINCIPLES OF EPIDEMIOLOGY
 up: 45
 ---
 
-# [[PRINCIPLES OF EPIDEMIOLOGY]] > Cohort studies are not always prospective
+# Cohort studies are not always prospective
 
 # Cohort Studies: Timing vs. Direction
 
-While [[Cohort Studies]] are frequently associated with following people into the future, the defining characteristic of a cohort study is not the calendar time, but the **Direction of Inquiry**. 
+While [[Cohort Study|Cohort Studies]] are frequently associated with following people into the future, the defining characteristic of a cohort study is not the calendar time, but the **Direction of Inquiry**. 
 
 **The Golden Rule:** A Cohort Study **ALWAYS** proceeds from **Cause $\rightarrow$ Effect** (Exposure $\rightarrow$ Outcome).
 
@@ -21,7 +21,7 @@ Depending on the temporal relationship between the initiation of the study and t
 
 *   **Timeline:** The outcome (disease) has **not yet occurred** when the study begins.
 *   **Process:** The investigator identifies the population, documents exposure in the present, and follows them into the future to see who develops the disease.
-*   **Example:** [[Framingham Heart Study]] (started in 1948 to observe development of CVD).
+*   **Example:** Framingham Heart Study (started in 1948 to observe development of CVD).
 
 ### 2. Retrospective Cohort Study
 *(Also known as: Historical Cohort, Non-concurrent Cohort, Prospective study in retrospect)*
@@ -31,8 +31,8 @@ Depending on the temporal relationship between the initiation of the study and t
 *   **Crucial Distinction:** Even though it looks at the past, it is **NOT** a [[Case-Control Study]]. In Case-Control, you start with the disease (Effect $\rightarrow$ Cause). In Retrospective Cohort, you define the group by their past exposure and trace them forward to the outcome (Cause $\rightarrow$ Effect).
 *   **Advantages:** Economical and produces results quickly (no waiting for years for disease to develop).
 
-**> [!warning] Diagram Alert
-> Timeline of Cohort Studies**
+> [!warning] Diagram Alert
+> Timeline of Cohort Studies
 *(Draw a timeline. Point "A" is Past, "B" is Present, "C" is Future.
 **Retrospective:** Study starts at B, looks at exposure at A, traces to outcome at B.
 **Prospective:** Study starts at B, looks at exposure at B, traces to outcome at C.
@@ -56,7 +56,7 @@ Depending on the temporal relationship between the initiation of the study and t
 | **Data Source** | New data collection | Past records | Interviews/Records |
 | **Time/Cost** | Expensive, Time-consuming | Economical, Quick | Inexpensive, Rapid |
 | **Bias Risk** | Attrition Bias | Selection Bias, Information Bias | Recall Bias |
-| **Synonyms** | Concurrent | Historical, Non-concurrent | **[[TROHOC]]** (Cohort spelled backwards) |
+| **Synonyms** | Concurrent | Historical, Non-concurrent | **TROHOC** (Cohort spelled backwards) |
 
 *Source:*
 
@@ -83,4 +83,41 @@ If you want to study the link between **asbestos exposure** and lung cancer toda
 *In Retrospective Cohort, you hunt through the **Files** (past records define the group)."*
 
 ---
-**Previous:** [[Significance of a false positive screening test]]  **Next:** [[Carriers are more dangerous than cases]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

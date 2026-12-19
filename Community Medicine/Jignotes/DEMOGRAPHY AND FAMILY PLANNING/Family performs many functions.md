@@ -1,12 +1,12 @@
 ---
 status: pending
-tags: [Family, Socialization, PrimaryHealthCare, Demography, SocialMedicine, CommunityHealth]
+tags: []
 subject: Community Medicine
 topic: DEMOGRAPHY AND FAMILY PLANNING
 up: 247
 ---
 
-# [[DEMOGRAPHY AND FAMILY PLANNING]] > Family performs many functions
+# Family performs many functions
 
 The [[Family]] is the basic unit of society and acts as a focal point of health care. It is defined as a group of biologically related individuals living together and eating from a common kitchen. The family functions as a biological, social, cultural, and epidemiological unit.
 
@@ -21,7 +21,7 @@ The family performs several vital functions essential for the survival of the in
 **2. Division of Labour**
 *   Members pool resources and share responsibilities.
 *   Traditionally, men were the earners and women managed the household.
-*   In modern [[Nuclear Family]] units, there is a shift towards shared responsibilities and joint decision-making.
+*   In modern Nuclear Family units, there is a shift towards shared responsibilities and joint decision-making.
 *   **Concept:** "Union is Strength."
 
 **3. Reproduction and Bringing up Children**
@@ -29,7 +29,7 @@ The family performs several vital functions essential for the survival of the in
 *   It provides the necessary environment for the physical care of the infant (mainly mother) and social education (mainly father).
 *   **Medical Importance:** This function is directly linked to [[Family Planning]] and population stabilization.
 
-**4. [[Socialization]]**
+**4. Socialization**
 *   The family acts as a **bridge** between generations (transfer point of civilization).
 *   It transmits cultural patterns, customs, language, beliefs, and codes of conduct from one generation to the next.
 *   It creates a sense of **enculturation** in the child.
@@ -63,7 +63,7 @@ From a medical perspective, the family performs specific functions related to he
 **3. Care of Dependent Adults**
 *   **The Sick and Injured:** The family provides front-line care. Studies show families do more nursing than hospitals.
 *   **Pregnancy:** Care of women during recognized dependency periods (pregnancy and childbirth).
-*   **The Aged:** Essential for the care of the elderly and handicapped, especially in the [[Joint Family]] system.
+*   **The Aged:** Essential for the care of the elderly and handicapped, especially in the [[Medicine And Social Sciences/Family\|Joint Family]] system.
 
 **4. Stabilization of Adult Personality**
 *   The family acts as a **"Shock Absorber"** for the stress and strains of life (injury, death, economic insecurity).
@@ -97,7 +97,7 @@ From a medical perspective, the family performs specific functions related to he
 | **Biological** | Reproduction, rearing of children, sexual satisfaction. |
 | **Physical** | Provision of shelter (Residence), protection from danger. |
 | **Economic** | Income generation, property ownership, division of labour. |
-| **Social** | [[Socialization]], social control, transmitting culture/customs. |
+| **Social** | Socialization, social control, transmitting culture/customs. |
 | **Psychological** | Emotional support, stabilization of personality ("Shock Absorber"). |
 
 > [!warning] Diagram Alert
@@ -109,4 +109,41 @@ From a medical perspective, the family performs specific functions related to he
 *   **Epidemiological Unit:** The family is the unit of study for communicable diseases (e.g., Tuberculosis) and genetic disorders.
 
 ---
-**Previous:** [[Family as a unit of health]]  **Next:** [[India is in the third stage of the demographic cycle]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

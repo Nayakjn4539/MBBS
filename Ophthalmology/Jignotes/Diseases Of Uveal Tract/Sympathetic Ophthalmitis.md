@@ -1,27 +1,25 @@
 ---
 status: pending
-tags: [SympatheticOphthalmitis, Panuveitis, DalenFuchsNodules, GranulomatousUveitis, OcularTrauma, Enucleation, Uveitis, EyeInjury, AutoimmuneDisease]
+tags: []
 subject: Ophthalmology
 topic: Diseases Of Uveal Tract
 up: 93
 ---
 
-# [[Diseases Of Uveal Tract]] > Sympathetic Ophthalmitis
-
-# [[Sympathetic Ophthalmitis]]
+# Sympathetic Ophthalmitis
 
 ### Definition and Overview
-[[Sympathetic Ophthalmitis]] (SO) is a rare, bilateral, granulomatous [[Panuveitis]] that occurs following a penetrating ocular trauma or surgery. It is a sight-threatening condition where injury to one eye leads to inflammation in the uninjured fellow eye.
+Sympathetic Ophthalmitis (SO) is a rare, bilateral, granulomatous [[Panuveitis]] that occurs following a penetrating ocular trauma or surgery. It is a sight-threatening condition where injury to one eye leads to inflammation in the uninjured fellow eye.
 
 *   **Exciting Eye:** The injured eye which incites the inflammation.
 *   **Sympathizing Eye:** The non-injured fellow eye which develops uveitis.
 
 ### Etiology and Predisposing Factors
-The condition is almost always associated with a perforating wound involving the incarceration of [[Uveal Tissue]].
+The condition is almost always associated with a perforating wound involving the incarceration of Uveal Tissue.
 
 *   **Penetrating Trauma:** Most common cause (65% of cases occur between 2 weeks and 3 months after injury).
 *   **Dangerous Zone:** Wounds in the **ciliary region** (2–8 mm from the limbus) are the most prone to causing SO.
-*   **Incarceration:** Wounds with incarceration of the [[Iris]], [[Ciliary Body]], or [[Lens Capsule]] are highly vulnerable.
+*   **Incarceration:** Wounds with incarceration of the [[Iris]], [[Ciliary Body]], or Lens Capsule are highly vulnerable.
 *   **Absence of Suppuration:** SO does **not** occur if actual suppuration (purulent infection) develops in the injured eye.
 *   **Surgical Trauma:** Rarely follows intraocular surgeries like cataract extraction, trabeculectomy, or vitreoretinal procedures.
 *   **Age:** More common in children than in adults.
@@ -29,13 +27,13 @@ The condition is almost always associated with a perforating wound involving the
 ### Pathogenesis
 The exact mechanism is not fully understood, but the accepted theory is **Autoimmune/Allergic**:
 *   It is a **Type IV Hypersensitivity** reaction (Cell-mediated delayed hypersensitivity).
-*   The [[Uveal Pigment]] or retinal antigens (S-antigen) act as an allergen/autoantigen, inciting a plastic uveitis in the sound eye.
+*   The Uveal Pigment or retinal antigens (S-antigen) act as an allergen/autoantigen, inciting a plastic uveitis in the sound eye.
 
 ### Pathology
 The histopathology is characteristic of **Granulomatous Uveitis**.
 
 *   **Diffuse Infiltration:** Nodular aggregation of lymphocytes, plasma cells, epithelioid cells, and giant cells scattered throughout the uveal tract.
-*   **[[Dalen-Fuchs Nodules]]:** These are pathognomonic lesions. They consist of proliferation of the [[Retinal Pigment Epithelium]] (RPE) associated with invasion by lymphocytes and epithelioid cells. They are located between Bruch's membrane and the RPE.
+*   **Dalen-Fuchs Nodules:** These are pathognomonic lesions. They consist of proliferation of the Retinal Pigment Epithelium (RPE) associated with invasion by lymphocytes and epithelioid cells. They are located between Bruch's membrane and the RPE.
 *   **Sympathetic Perivasculitis:** The retina shows perivascular cellular infiltration (cuffing).
 *   **Sparing of Choriocapillaris:** The choriocapillaris is usually spared from the granulomatous infiltration (unlike VKH syndrome).
 
@@ -51,10 +49,10 @@ The onset typically varies from **2 weeks to 1 year** after the injury.
 Displays features of persistent low-grade plastic uveitis:
 *   Ciliary congestion.
 *   Lacrimation and tenderness.
-*   Presence of [[Keratic Precipitates]] (KPs) on the back of the cornea (considered a dangerous sign).
+*   Presence of Keratic Precipitates (KPs) on the back of the cornea (considered a dangerous sign).
 
 #### 2. Sympathizing (Sound) Eye
-Manifests usually as acute plastic [[Iridocyclitis]]. It presents in two stages:
+Manifests usually as acute plastic Iridocyclitis. It presents in two stages:
 
 **A. Prodromal Stage:**
 Recognition of this stage is crucial for saving vision.
@@ -72,7 +70,7 @@ Recognition of this stage is crucial for saving vision.
 If untreated, it progresses to severe granulomatous panuveitis.
 *   **Anterior Segment:**
     *   Mutton-fat KPs.
-    *   [[Koeppe Nodules]] (iris nodules).
+    *   Koeppe Nodules (iris nodules).
     *   Posterior synechiae.
     *   Severe ciliary congestion.
 *   **Posterior Segment:**
@@ -86,7 +84,7 @@ If untreated, it progresses to severe granulomatous panuveitis.
 If the inflammation is not controlled, it leads to:
 1.  **Complicated [[Cataract]].**
 2.  **Secondary [[Glaucoma]].**
-3.  **[[Phthisis Bulbi]]** (Shrinkage and disorganization of the eyeball).
+3.  **Phthisis Bulbi** (Shrinkage and disorganization of the eyeball).
 
 ### Management
 
@@ -114,4 +112,41 @@ Once SO has developed, enucleation of the exciting eye is controversial and usua
 *   [[Atropine]] is used to rest the ciliary body and prevent synechiae.
 
 ---
-**Previous:** [[Specific Uveitis]]  **Next:** [[Acquired immunodeficiency syndrome]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

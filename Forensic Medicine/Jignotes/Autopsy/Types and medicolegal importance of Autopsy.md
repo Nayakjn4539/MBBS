@@ -1,16 +1,16 @@
 ---
-status: pending
-tags: [Autopsy, Medicolegal_Autopsy, Virtual_Autopsy, Psychological_Autopsy, Forensic_Pathology, Cause_of_Death, Time_Since_Death, Negative_Autopsy]
+status: Done
+tags: []
 subject: Forensic Medicine
 topic: Autopsy
 up: 64
 ---
 
-# [[Autopsy]] > Types and medicolegal importance of Autopsy
+# Types and medicolegal importance of Autopsy
 
 ### **Definition**
-**[[Autopsy]]** (Greek *autos* = self, *opis* = view; "to see for oneself") is the scientific and systematic examination of a dead body.
-*   **Synonyms:** [[Necropsy]] (more appropriate term, *necros* = dead), *Sectio cadaveris*, Postmortem examination, Thanatopsy.
+**Autopsy** (Greek *autos* = self, *opis* = view; "to see for oneself") is the scientific and systematic examination of a dead body.
+*   **Synonyms:** Necropsy (more appropriate term, *necros* = dead), *Sectio cadaveris*, Postmortem examination, Thanatopsy.
 
 ---
 
@@ -38,12 +38,12 @@ This is the most common type performed by forensic experts.
 
 #### **4. Psychological Autopsy**
 *   **Definition:** An investigative procedure to reconstruct the deceased's state of mind prior to death.
-*   **Indication:** [[Equivocal deaths]] (where the manner of death—suicide or accident—is unclear).
+*   **Indication:** Equivocal deaths (where the manner of death—suicide or accident—is unclear).
 *   **Method:** Involves systematic collection of data through structured interviews with family, friends, and doctors, and review of personal documents (diaries, medical records). It helps determine if the deceased had suicidal intent.
 
 #### **5. Virtual Autopsy (Virtopsy)**
 *   **Definition:** A non-invasive or minimally invasive technique using imaging technologies.
-*   **Method:** Utilization of **[[CT Scan]]** (for bony injuries, gas embolism, projectiles) and **MRI** (for soft tissues) combined with 3D surface scanning (photogrammetry).
+*   **Method:** Utilization of **CT Scan** (for bony injuries, gas embolism, projectiles) and **MRI** (for soft tissues) combined with 3D surface scanning (photogrammetry).
 *   **Advantages:** "Scalpel-free," creates a permanent digital record that can be reviewed anytime, religious/cultural acceptability.
 *   **Disadvantage:** Cannot distinguish infection, subtle tissue pathology, or obtain toxicology samples directly without needle biopsy.
 
@@ -53,7 +53,7 @@ This is the most common type performed by forensic experts.
 
 #### **7. Negative and Obscure Autopsy**
 *   **[[Negative Autopsy]]:** When gross, microscopic, and toxicological examinations fail to reveal a cause of death. (Seen in 2–5% of cases).
-*   **[[Obscure Autopsy]]:** When the autopsy findings are minimal, indeterminate, or obscure, requiring detailed ancillary investigations (histopathology, toxicology) to arrive at a conclusion.
+*   **Obscure Autopsy:** When the autopsy findings are minimal, indeterminate, or obscure, requiring detailed ancillary investigations (histopathology, toxicology) to arrive at a conclusion.
 
 ---
 
@@ -71,7 +71,7 @@ This is the most common type performed by forensic experts.
 
 ---
 
-### **Medicolegal Importance (Objectives) of Autopsy**
+### **Medicolegal Importance (Objectives) of Autopsy** #university 
 
 The primary aim is to answer the **"6 Ws"**: *Who, When, Where, Why, What, and Which.*
 
@@ -84,7 +84,7 @@ The primary aim is to answer the **"6 Ws"**: *Who, When, Where, Why, What, and W
 
 **3. Time Since Death (Postmortem Interval - PMI):**
    *   Estimating the time of death helps either implicate or clear suspects (alibi verification).
-   *   assessed using [[Rigor Mortis]], [[Algor Mortis]], [[Postmortem Lividity]], and decomposition changes.
+   *   assessed using Rigor Mortis, [[Algor Mortis]], Postmortem Lividity, and decomposition changes.
 
 **4. Manner of Death:**
    *   Opinion on whether the death was **Suicidal, Homicidal, or Accidental**.
@@ -99,14 +99,14 @@ The primary aim is to answer the **"6 Ws"**: *Who, When, Where, Why, What, and W
    *   In cases of [[Infanticide]], determining if the child was **Live-born**, **Dead-born**, or **Stillborn**.
 
 **7. Collection of Evidence:**
-   *   Preservation of **[[Viscera]]** for toxicology in poisoning cases.
+   *   Preservation of **Viscera** for toxicology in poisoning cases.
    *   Recovery of bullets, pellets, or foreign bodies.
    *   Collection of DNA samples (blood, hair, nail clippings) in sexual assault or struggle cases.
 
 **8. Reconstruction of the Crime Scene:**
    *   Correlating autopsy findings (e.g., direction of blood flow, position of hypostasis) with the position of the body at the crime scene.
 
-**> [!warning] Diagram Alert
+> [!warning] Diagram Alert
 > Flowchart showing the objectives of Medicolegal Autopsy branching into Identity, Cause, Time, Manner, and Evidence Collection.**
 
 ---
@@ -125,4 +125,41 @@ The primary aim is to answer the **"6 Ws"**: *Who, When, Where, Why, What, and W
 *   **X** - shaped: Deep dissection (Back of the body/limbs).
 
 ---
-**Previous:** [[post morterm changes in infants]]  **Next:** [[Objectives and Rules of Medico-Legal Autopsy]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

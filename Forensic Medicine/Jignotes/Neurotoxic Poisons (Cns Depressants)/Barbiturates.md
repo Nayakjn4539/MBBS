@@ -5,14 +5,11 @@ subject: Forensic Medicine
 topic: Neurotoxic Poisons (Cns Depressants)
 up: 222
 ---
-
-# [[Neurotoxic Poisons (Cns Depressants)]] > Barbiturates
-
-### [[Barbiturates]]
+# Barbiturates
 
 **Synonyms:** Sleeping pills, goof balls, red devils, downers, yellow jackets.
 
-[[Barbiturates]] are derivatives of barbituric acid (2,4,6-trioxohexahydropyrimidine). Once the most popular sedative-hypnotics, they have largely been replaced by [[Benzodiazepines]] due to safety profiles but remain relevant in forensic practice due to overdose and specific medical uses.
+Barbiturates are derivatives of barbituric acid (2,4,6-trioxohexahydropyrimidine). Once the most popular sedative-hypnotics, they have largely been replaced by [[Benzodiazepines]] due to safety profiles but remain relevant in forensic practice due to overdose and specific medical uses.
 
 ### Classification
 Barbiturates are classified based on their duration of action:
@@ -25,7 +22,7 @@ Barbiturates are classified based on their duration of action:
 | **Ultra-short Acting** | 15–20 mins | Thiopentone (Pentothal), Methohexitone |
 
 ### Mode of Action
-*   **Mechanism:** They act at the [[GABA]] receptor–chloride channel complex.
+*   **Mechanism:** They act at the [[Gamma-Aminobutyric Acid|GABA]] receptor–chloride channel complex.
 *   **Effect:** They potentiate GABAergic inhibition by increasing the **lifetime** (duration) of chloride channel opening. This depresses the activity of all excitable tissues, particularly the CNS.
 *   **Metabolism:** Mostly metabolized in the liver (oxidation). Long-acting variants (Phenobarbitone) are excreted significantly unchanged by the kidney.
 
@@ -45,7 +42,7 @@ The symptoms depend on the dose and tolerance.
     *   **Renal Failure:** Oliguria or suppression of urine (may contain albumin/sugar).
 
 #### Cutaneous Signs
-*   **[[Barbiturate Blisters]] (Fern-leaf pattern):**
+*   **Barbiturate Blisters (Fern-leaf pattern):**
     *   Seen in about 6% of cases.
     *   **Appearance:** Clear, erythematous, or hemorrhagic bullae.
     *   **Location:** Typically over pressure points (buttocks, knees, ankles) but can occur between fingers (interdigital clefts) or on the dorsum of hands.
@@ -68,13 +65,13 @@ There is no specific pharmacological antidote (unlike flumazenil for benzodiazep
 
 1.  **Resuscitation (ABC):** Maintain airway (intubation if comatose), assisted ventilation, and oxygen.
 2.  **Gastric Decontamination:**
-    *   **Gastric Lavage:** Useful if within 6–12 hours. Can use warm water with [[Potassium Permanganate]] (1:5000) or suspension of [[Activated Charcoal]].
+    *   **Gastric Lavage:** Useful if within 6–12 hours. Can use warm water with Potassium Permanganate (1:5000) or suspension of Activated Charcoal.
     *   **Activated Charcoal:** Multiple doses to interrupt enterohepatic circulation.
 3.  **Forced Alkaline Diuresis:**
     *   **Indication:** Effective mainly for **Long-acting Barbiturates** (e.g., Phenobarbitone) because they are weak acids and less protein-bound.
     *   **Method:** IV Sodium Bicarbonate to alkalinize urine (pH 7.5–8.0). This keeps the drug in ionized form, preventing tubular reabsorption and enhancing excretion.
     *   *Note:* Not effective for short-acting barbiturates as they are protein-bound and metabolized by the liver.
-4.  **Extracorporeal Removal:** [[Haemodialysis]] or Charcoal Haemoperfusion is highly effective in severe cases (renal failure, shock).
+4.  **Extracorporeal Removal:** Haemodialysis or Charcoal Haemoperfusion is highly effective in severe cases (renal failure, shock).
 5.  **Hypotension Management:** IV fluids (crystalloids), Dopamine/Noradrenaline if needed.
 6.  **Supportive:** Antibiotics for hypostatic pneumonia, turning the patient to prevent bedsores.
 
@@ -92,12 +89,12 @@ There is no specific pharmacological antidote (unlike flumazenil for benzodiazep
 
 1.  **Suicide:** Most common manner of death. It is a painless way to die ("ideal suicidal poison").
 2.  **Accidental:** Common in addicts or children.
-3.  **[[Barbiturate Automatism]] (Drug Automatism):**
+3.  **Barbiturate Automatism (Drug Automatism):**
     *   A condition where a person, usually suffering from insomnia or anxiety, takes a dose of barbiturate but fails to get sleep immediately.
     *   Due to drug-induced confusion/amnesia (or anterograde amnesia), they forget having taken the dose and ingest more.
     *   This cycle repeats until a fatal overdose occurs. It is **not** a deliberate suicide.
 4.  **Truth Serum:**
-    *   **Thiopentone Sodium** (Pentothal) or **Sodium Amytal** are used for **[[Narcoanalysis]]**.
+    *   **Thiopentone Sodium** (Pentothal) or **Sodium Amytal** are used for **Narcoanalysis**.
     *   They lower inhibitions and make the subject talkative (though not necessarily truthful).
 5.  **Euthanasia/Execution:** High doses of Thiopentone are used for lethal injection (judicial execution) or physician-assisted suicide in permissive jurisdictions.
 6.  **Date Rape Drug:** Due to sedative effects and disinhibition.
@@ -118,8 +115,43 @@ There is no specific pharmacological antidote (unlike flumazenil for benzodiazep
 *   **T** - Temperature drop (Hypothermia)
 *   **S** - Slurred speech
 
----
-tags: #Barbiturates #ForensicToxicology #CNSDepressants #BarbiturateAutomatism #Narcoanalysis #Toxicology #ForensicMedicine
 
 ---
-**Previous:** [[Barbiturates and Benzodiazepines]]  **Next:** [[Datura and Atropa Belladonna]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

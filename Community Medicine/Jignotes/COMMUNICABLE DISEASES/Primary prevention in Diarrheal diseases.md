@@ -1,18 +1,16 @@
 ---
 status: pending
-tags: [primary_prevention, diarrheal_diseases, sanitation_barrier, rotavirus_vaccine, breastfeeding, hand_washing, vitamin_A, communicable_diseases]
+tags: []
 subject: Community Medicine
 topic: COMMUNICABLE DISEASES
 up: 104
 ---
 
-# [[COMMUNICABLE DISEASES]] > Primary prevention in Diarrheal diseases
-
 ### Primary Prevention in Diarrheal Diseases
 
-Primary prevention aims to prevent the onset of disease by removing risk factors or interrupting the chain of transmission before the disease process begins. In the context of [[Diarrheal Diseases]], this involves breaking the **Faecal-Oral transmission route**.
+Primary prevention aims to prevent the onset of disease by removing risk factors or interrupting the chain of transmission before the disease process begins. In the context of Diarrheal Diseases, this involves breaking the **Faecal-Oral transmission route**.
 
-The core concept is the establishment of a **[[Sanitation Barrier]]**. This barrier segregates faeces and prevents the pathogens from reaching a new host through the **5 Fs**: **F**luids, **F**ingers, **F**lies, **F**omites, and **F**ood.
+The core concept is the establishment of a **[[Sanitation barrier]]**. This barrier segregates faeces and prevents the pathogens from reaching a new host through the **5 Fs**: **F**luids, **F**ingers, **F**lies, **F**omites, and **F**ood.
 
 > [!warning] Diagram Alert
 > F-Diagram showing the 5 Fs of transmission and where the Sanitation Barrier blocks them
@@ -38,7 +36,7 @@ These are general measures to improve the overall health and resistance of the c
 *   **Milk Safety:** Pasteurization or boiling of milk.
 
 **D. Personal and Domestic Hygiene**
-*   **[[Hand Washing]]:** The single most important measure. Washing hands with soap and water after defecation, after cleaning a child's bottom, and before eating/feeding.
+*   **Hand Washing:** The single most important measure. Washing hands with soap and water after defecation, after cleaning a child's bottom, and before eating/feeding.
 *   **Fly Control:** Screening of kitchens and latrines.
 
 **E. Nutrition and Child Care Practices**
@@ -54,7 +52,7 @@ These are targeted interventions to prevent specific diseases.
 
 **A. Immunization**
 *   **[[Rotavirus Vaccine]]:** Prevents severe, dehydrating diarrhea caused by Rotavirus. Included in the National Immunization Schedule (oral drops at 6, 10, 14 weeks).
-*   **[[Measles Vaccine]]:** Measles is a major cause of diarrheal morbidity/mortality. Vaccination at 9 months prevents measles-associated diarrhea (can prevent up to 25% of diarrheal deaths).
+*   **[[Management of Complicated SAM in hospital|Measles Vaccine]]:** Measles is a major cause of diarrheal morbidity/mortality. Vaccination at 9 months prevents measles-associated diarrhea (can prevent up to 25% of diarrheal deaths).
 *   **Cholera Vaccine:** Oral Cholera Vaccines (e.g., Dukoral, Shanchol) are used in endemic areas or during outbreaks/disasters but offer shorter protection.
 *   **Typhoid Vaccine:** Vi-polysaccharide or Ty21a vaccines for typhoid fever prevention.
 
@@ -86,4 +84,41 @@ These are targeted interventions to prevent specific diseases.
 *   **S**anitation Barrier
 
 ---
-**Previous:** [[Oral Rehydration Therapy]]  **Next:** [[Detection of typhoid carrier]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

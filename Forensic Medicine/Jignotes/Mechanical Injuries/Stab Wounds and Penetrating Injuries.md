@@ -1,14 +1,12 @@
 ---
 status: pending
-tags: [ForensicTraumatology, MechanicalInjuries, StabWound, Medicolegal, WoundBallistics, DefenseWounds, LangersLines]
+tags: []
 subject: Forensic Medicine
 topic: Mechanical Injuries
 up: 79
 ---
 
-# [[Mechanical Injuries]] > Stab Wounds and Penetrating Injuries
-
-### Stab Wounds and Penetrating Injuries
+# Stab Wounds and Penetrating Injuries
 
 **Stab wounds** (also known as **Puncture wounds**) are mechanical injuries caused by driving a sharp-pointed object into the body. The fundamental characteristic distinguishing them from other wounds is that their **depth is greater than their length and width** on the skin surface.
 
@@ -48,7 +46,7 @@ The shape of the cutaneous entry wound provides clues about the weapon:
 
 | Type of Weapon | Wound Appearance |
 | :--- | :--- |
-| **Single-edged Knife** | **Triangular or Wedge-shaped** or Tear-drop. <br> One angle is sharp (cutting edge), and the other is blunt/squared-off (back of the blade). <br> **[[Fish-tailing]]**: May be seen at the blunt end due to skin splitting. |
+| **Single-edged Knife** | **Triangular or Wedge-shaped** or Tear-drop. <br> One angle is sharp (cutting edge), and the other is blunt/squared-off (back of the blade). <br> **Fish-tailing**: May be seen at the blunt end due to skin splitting. |
 | **Double-edged Knife** | **Elliptical or Spindle-shaped** (Slit-like). <br> Both angles are sharp/pointed. |
 | **Round Object** (Ice pick, Poker) | **Circular** or elliptical. <br> May resemble a bullet wound but lacks abrasion collar/fouling. |
 | **Square Object** | **Cruciate / Cross-shaped** (star-shaped). |
@@ -80,9 +78,9 @@ The shape of the cutaneous entry wound provides clues about the weapon:
     *   The presence of hilt marks suggests excessive force.
 3.  **Direction of Attack:** Helps reconstruct the crime scene and relative positions of assailant and victim.
 4.  **Manner of Death:**
-    *   **Homicidal:** Most common. Often multiple, directed at vital organs (chest, abdomen, neck). **[[Defense wounds]]** may be present on the victim's hands/forearms.
+    *   **Homicidal:** Most common. Often multiple, directed at vital organs (chest, abdomen, neck). **Defense wounds** may be present on the victim's hands/forearms.
     *   **Suicidal:** Accessible sites (precordium, epigastrium, wrist, neck). Often accompanied by **hesitation cuts** (tentative superficial wounds). The clothing is usually removed from the site.
-        *   **[[Harakiri]]** (Seppuku): A ritualistic suicide involving disembowelment using a short sword.
+        *   **Harakiri** (Seppuku): A ritualistic suicide involving disembowelment using a short sword.
     *   **Accidental:** Rare; usually involves falls onto sharp objects or industrial accidents.
 5.  **Age of Injury:** Can be estimated from healing stages (fresh, scabbed, scar).
 
@@ -112,4 +110,41 @@ Medical interventions can mimic stab wounds.
 *   **Differentiation:** Review hospital records; do not remove tubes/drains before autopsy to verify their therapeutic nature.
 
 ---
-**Previous:** [[suicidal vs homicidal injuries]]  **Next:** [[Defense Wounds and Fabricated Wounds]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

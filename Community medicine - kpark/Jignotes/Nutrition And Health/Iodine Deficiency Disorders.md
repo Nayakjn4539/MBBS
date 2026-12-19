@@ -1,21 +1,17 @@
 ---
 status: pending
-tags: [IDD, Goiter, Nutrition, PublicHealth, NIDDCP, PreventiveMedicine, IodizedSalt, Micronutrients]
+tags: []
 subject: Community medicine - kpark
 topic: Nutrition And Health
 up: 129
 ---
-
-# [[Nutrition And Health]] > Iodine Deficiency Disorders
-
-### Iodine Deficiency Disorders (IDD)
-
+# Iodine Deficiency Disorders
 **Iodine Deficiency Disorders (IDD)** refers to a broad spectrum of pathological conditions resulting from a lack of iodine in the diet, ranging from goiter to severe mental retardation. It is currently the world's single most significant cause of **preventable brain damage**.
 
 ### Nutritional Basics
 *   **Role of Iodine:** Essential micronutrient required for the synthesis of Thyroid Hormones: Thyroxine (T4) and Tri-iodothyronine (T3). These are crucial for physical growth and mental development.
 *   **Total Body Content:** An adult body contains about 50 mg of iodine.
-*   **Daily Requirements:** [[Recommended Dietary Allowance]]
+*   **Daily Requirements:** Recommended Dietary Allowance
     *   **Preschool Children (0–59 months):** 90 mcg
     *   **School Children (6–12 years):** 120 mcg
     *   **Adults (>12 years):** 150 mcg
@@ -129,4 +125,41 @@ To monitor progress towards the elimination of IDD, specific indicators are used
 *   **T**hiocyanates (The chemical culprit)
 
 ---
-**Previous:** [[Nutritional Anaemia]]  **Next:** [[Fluorosis]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

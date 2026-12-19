@@ -1,19 +1,19 @@
 ---
 status: pending
-tags: [occupational_health, ESI_Act, medical_benefit, health_laws, community_medicine]
+tags: []
 subject: Community Medicine
 topic: OCCUPATIONAL HEALTH
 up: 349
 ---
 
-# [[OCCUPATIONAL HEALTH]] > Enumerate various laws/ acts protecting health of worker in India. Describe the medical benefits and their modes of provision to the beneficiary under ESI act.
+# Enumerate various laws/ acts protecting health of worker in India. Describe the medical benefits and their modes of provision to the beneficiary under ESI act.
 
 ### Laws Protecting Health of Workers in India
 
 The Indian Constitution and various legislative acts provide a framework to safeguard the health, safety, and welfare of workers. The key acts include:
 
-1.  **[[The Factories Act, 1948]]**: Focuses on health, safety, welfare, working hours, and employment of young persons in factories.
-2.  **[[The Employees State Insurance Act, 1948]] (ESI Act)**: A social security legislation providing cash and medical benefits.
+1.  **[[Factories Act#The Factories Act, 1948|The Factories Act, 1948]]**: Focuses on health, safety, welfare, working hours, and employment of young persons in factories.
+2.  **The Employees State Insurance Act, 1948 (ESI Act)**: A social security legislation providing cash and medical benefits.
 3.  **The Workmen’s Compensation Act, 1923**: Provides compensation for employment-related injuries/death.
 4.  **The Mines Act, 1952**: Regulations for safety and health in mines.
 5.  **The Plantations Labour Act, 1951**: Covers workers in tea, coffee, rubber plantations.
@@ -34,7 +34,7 @@ The Indian Constitution and various legislative acts provide a framework to safe
 
 ### Medical Benefit Under ESI Act
 
-The [[Medical Benefit]] is one of the major benefits provided under the ESI Act. It consists of full medical care, free of cost, to the insured person and their family members from the day the worker enters insurable employment.
+The [[ESI Act\|Medical Benefit]] is one of the major benefits provided under the ESI Act. It consists of full medical care, free of cost, to the insured person and their family members from the day the worker enters insurable employment.
 
 **Key Features of Medical Benefit:**
 *   **Comprehensive Care:** There is **no ceiling on expenditure** on the treatment of an insured person.
@@ -48,7 +48,7 @@ The [[Medical Benefit]] is one of the major benefits provided under the ESI Act.
 4.  **Diagnostic services:** Pathological and radiological investigations.
 5.  **Domiciliary services:** Doctors visiting patients at home if necessary.
 6.  **Maternal Care:** Antenatal, natal, and postnatal services.
-7.  **[[Immunization]]** and Family Planning services.
+7.  **Immunization** and Family Planning services.
 8.  **Emergency services** and Ambulance services.
 9.  **In-patient treatment:** Hospitalization.
 10. **Health Education.**
@@ -71,7 +71,7 @@ In this system, the ESI Corporation or State Government directly sets up hospita
 
 #### 2. Indirect Pattern (Panel System)
 This is adopted in areas where ESI infrastructure (hospitals/dispensaries) is not available.
-*   **[[Insurance Medical Practitioners]] (IMPs):** Private medical practitioners are registered and designated as IMPs to provide medical care.
+*   **[[ESI Act|Insurance Medical Practitioners]] (IMPs):** Private medical practitioners are registered and designated as IMPs to provide medical care.
 *   **Clinics:** Treatment is provided at the clinics of these private practitioners.
 *   **Remuneration:** IMPs are paid remuneration (capitation fee) quarterly based on the number of family units attached to them.
 
@@ -79,7 +79,43 @@ This is adopted in areas where ESI infrastructure (hospitals/dispensaries) is no
 *   **ESI Hospitals:** Dedicated hospitals built for ESI beneficiaries.
 *   **Tie-up Arrangements:** For super-specialty treatment not available in ESI hospitals, patients are referred to advanced government or private empanelled medical institutions. The ESI Corporation bears the cost, even for treatment outside the state if necessary.
 
----
 
 ---
-**Previous:** [[Discuss the different types of occupational hazards with example. As a safety inspector on a visit t]]  **Next:** [[What is pneumoconiosis Enumerate the different type of causative factors responsible for pneumoconio]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

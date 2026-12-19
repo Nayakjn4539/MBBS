@@ -1,19 +1,16 @@
 ---
 status: pending
-tags: [Abrus_precatorius, Irritant_poisons, Cattle_poisoning, Sui_poisoning, Toxalbumin, Forensic_Toxicology, Viperine_mimicry, Rati_seeds]
+tags: []
 subject: Forensic Medicine
 topic: Irritant Poisons (Plants)
 up: 212
 ---
-
-# [[Irritant Poisons (Plants)]] > Abrus Precatorius
-
-### Abrus Precatorius
+# Abrus Precatorius
 
 **Synonyms:** Jequirity, Rosary Pea, Indian Liquorice, Gunchi, **Rati**, Crab’s eye.
 
 #### Physical Appearance
-*   **Family:** [[Leguminosae]].
+*   **Family:** Leguminosae.
 *   **Seeds:** The most medicolegally significant part.
     *   **Shape:** Spherical or egg-shaped (ovoid).
     *   **Size:** Approx 8 x 5 mm.
@@ -25,12 +22,13 @@ up: 212
 > Drawing of Abrus precatorius seed showing the red body and black spot at the hilum
 
 #### Active Principles
-1.  **[[Abrin]]:** A **toxalbumin** (phytotoxin). It is thermodynamically unstable (thermolabile) and loses toxicity upon boiling/cooking. It is a "Super Toxin".
+1.  **Abrin:** A **toxalbumin** (phytotoxin). It is thermodynamically unstable (thermolabile) and loses toxicity upon boiling/cooking. It is a "Super Toxin".
 2.  **Abrine:** An amino acid (glucoside).
 3.  **Haemagglutinin:** Causes clumping of red blood cells.
+4. **Abric Acid**
 
 #### Mechanism of Action
-*   **Cytotoxic:** Inhibits cellular protein synthesis (similar to [[Ricin]] from Castor).
+*   **Cytotoxic:** Inhibits cellular protein synthesis (similar to Ricin from Castor).
 *   **Haemotoxic:** Causes agglutination and hemolysis of RBCs.
 *   **Local Irritant:** Produces severe inflammation, edema, and necrosis at the site of contact/injection.
 
@@ -56,7 +54,7 @@ Symptoms resemble severe gastroenteritis:
 Usually used for cattle poisoning but occasionally in humans.
 *   **Local:** Inflammation, painful swelling, edema, and necrosis at the puncture site. Oozing of hemorrhagic fluid.
 *   **Systemic:** Pyrexia, faintness, vertigo, and fatal cardiac collapse.
-*   **Mimicry:** The lesion strongly resembles a [[Viperine snake bite]].
+*   **Mimicry:** The lesion strongly resembles a Viperine snake bite.
 
 #### 3. Ocular Exposure
 *   Powdered seeds applied to conjunctiva cause severe purulent conjunctivitis, corneal opacity, and potential blindness.
@@ -109,7 +107,7 @@ This is the most common use. Hides of cattle killed this way are valuable as the
 
 ### Distinction: Sui Poisoning vs. Viper Snake Bite
 
-| Feature | Sui Poisoning ([[Abrus precatorius]]) | [[Viperine Snake Bite]] |
+| Feature | Sui Poisoning (Abrus precatorius) | Viperine Snake Bite |
 | :--- | :--- | :--- |
 | **History** | No history of snake bite; suspicion of foul play. | History of snake bite usually present. |
 | **Puncture Marks** | Usually single, large, and irregular. | Two distinct fang marks (deep). |
@@ -128,4 +126,41 @@ This is the most common use. Hides of cattle killed this way are valuable as the
 *   **I**njection (Sui) for cattle poisoning.
 
 ---
-**Previous:** [[Scorpions and Cantharides]]  **Next:** [[Ricinus Communis]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

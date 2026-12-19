@@ -1,16 +1,14 @@
 ---
-status: pending
+status: Done
 tags: []
 subject: Forensic Medicine
 topic: Identification
 up: 40
 ---
 
-# [[Identification]] > Forensic trichology
+# Forensic Trichology
 
-# [[Forensic Trichology]]
-
-Forensic trichology is the scientific study of hair, which is a vital [[trace evidence]] found at crime scenes. It is virtually indestructible (except by burning) and remains identifiable even on decomposed bodies.
+Forensic trichology is the scientific study of hair, which is a vital trace evidence found at crime scenes. It is virtually indestructible (except by burning) and remains identifiable even on decomposed bodies.
 
 ### Anatomy of Hair
 Hair consists of a root (bulb), a shaft, and a tip. The shaft is composed of three concentric layers:
@@ -37,7 +35,7 @@ The primary objective in forensic examination is to determine if the hair is of 
 | **Precipitin Test** | Specific for Human protein. | Specific for the respective Animal. |
 | **Medullary Index (MI)** | **< 0.3** (Less than 1/3rd). | **> 0.5** (More than 1/2). |
 
-#### [[Medullary Index]] (MI)
+#### Medullary Index (MI)
 This is the most critical metric for differentiation. It is the ratio of the diameter of the medulla to the diameter of the hair shaft.
 
 $$ \text{Medullary Index} = \frac{\text{Diameter of Medulla}}{\text{Diameter of Hair Shaft}} $$
@@ -68,11 +66,11 @@ Hair morphology can provide presumptive evidence of race:
 
 ### Determination of Sex
 1.  **Nuclear Sexing:** Examination of the root sheath cells.
-    *   **Females:** Presence of [[Barr bodies]] (Sex chromatin) in 20–80% of nuclei.
+    *   **Females:** Presence of Barr bodies (Sex chromatin) in 20–80% of nuclei.
     *   **Males:** Barr bodies are generally absent (0–4%).
     *   *Note: This is not possible in decomposed bodies.*
 2.  **Y-Chromosome Staining:** Using Quinacrine mustard, Y-chromosomes fluoresce in male hair roots.
-3.  **[[DNA Profiling]]:** Mitochondrial DNA (from shaft) or Nuclear DNA (from root) can determine sex definitively.
+3.  **DNA Profiling:** Mitochondrial DNA (from shaft) or Nuclear DNA (from root) can determine sex definitively.
 
 ### Determination of Age
 *   **Fetus/Newborn:** Fine, non-pigmented, non-medullated (Lanugo).
@@ -91,12 +89,46 @@ Hair morphology can provide presumptive evidence of race:
     *   **Crushed:** The tip is frayed or split (seen in blunt trauma).
     *   **Singed:** Presence of clubbing or vesicle formation at the tip indicates burns/close-range firearm discharge.
 3.  **Sexual Assault:** Pubic hair combing is a standard procedure to recover loose hair from the assailant on the victim.
-4.  **Chronic [[Poisoning]]:** Hair acts as a repository for heavy metals (Arsenic, Thallium, Lead) and drugs. Sectional analysis can provide a timeline of exposure (growth rate approx. **0.4 mm/day** or **1 cm/month**).
+4.  **Chronic Poisoning:** Hair acts as a repository for heavy metals (Arsenic, Thallium, Lead) and drugs. Sectional analysis can provide a timeline of exposure (growth rate approx. **0.4 mm/day** or **1 cm/month**).
 5.  **Identification:** In mass disasters or decomposed bodies where facial features are destroyed, hair color and texture aid in identification.
 6.  **Bestiality:** Animal hair found on the accused's clothes or genitals may prove contact with animals.
 
 ---
-tags: #forensic_medicine #identification #trace_evidence #trichology #medullary_index #DNA_profiling #autopsy
 
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
 ---
-**Previous:** [[Superimposition and Facial Reconstruction]]  **Next:** [[other prints and methods]]

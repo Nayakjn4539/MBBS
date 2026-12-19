@@ -1,22 +1,20 @@
 ---
 status: pending
-tags: [Ganglion_Cyst, Soft_Tissue_Tumors, Hand_Surgery, Orthopedics, Compound_Palmar_Ganglion, Cystic_Degeneration, Transillumination]
+tags: []
 subject: Orthopaedics
 topic: Affections Of Soft Tissues
 up: 99
 ---
 
-# [[Affections Of Soft Tissues]] > Ganglion Cyst
-
-### Ganglion Cyst
+# Ganglion Cyst
 
 **Definition**
-A [[Ganglion cyst]] is the most common benign, cystic swelling that arises from the [[joint capsule]] or a [[tendon sheath]]. It is formed by **cystic degeneration** (myxoid degeneration) of the fibrous tissue.
+A Ganglion cyst is the most common benign, cystic swelling that arises from the joint capsule or a tendon sheath. It is formed by **cystic degeneration** (myxoid degeneration) of the fibrous tissue.
 
 **Etiology and Pathogenesis**
-*   **Origin:** It usually arises from the [[synovial lining]] of a joint or tendon sheath.
+*   **Origin:** It usually arises from the synovial lining of a joint or tendon sheath.
 *   **Mechanism:** The widely accepted theory is **myxoid degeneration** of collagen/fibrous tissue found in the capsule or tendon sheath.
-*   **Nature:** It is a **pseudocyst** because it does not have a true [[epithelial lining]]. It is lined by compressed connective tissue.
+*   **Nature:** It is a **pseudocyst** because it does not have a true epithelial lining. It is lined by compressed connective tissue.
 
 **Pathology**
 *   **Gross Appearance:** A unilocular or multilocular cyst with a smooth, white/translucent wall.
@@ -24,8 +22,8 @@ A [[Ganglion cyst]] is the most common benign, cystic swelling that arises from 
 *   **Connection:** It often has a pedicle or stalk connecting it to the underlying joint capsule or tendon sheath.
 
 **Common Sites**
-1.  **Dorsum of the wrist** (Most common site): Usually originates from the [[scapholunate ligament]].
-2.  **Volar aspect of the wrist**: Between the [[radial artery]] and [[flexor carpi radialis]] tendon.
+1.  **Dorsum of the wrist** (Most common site): Usually originates from the scapholunate ligament.
+2.  **Volar aspect of the wrist**: Between the radial artery and flexor carpi radialis tendon.
 3.  **Flexor tendon sheath** of fingers (Volar retinacular ganglion).
 4.  **Dorsum of the foot**.
 
@@ -52,13 +50,13 @@ A [[Ganglion cyst]] is the most common benign, cystic swelling that arises from 
 
 **Investigations**
 *   **Clinical Diagnosis:** Usually sufficient based on history, location, and transillumination.
-*   **X-rays:** Usually normal; done to rule out underlying bony pathology (e.g., [[osteoarthritis]] or [[carpal bossing]]).
+*   **X-rays:** Usually normal; done to rule out underlying bony pathology (e.g., [[osteoarthritis]] or carpal bossing).
 *   **MRI/Ultrasound:** Useful if the diagnosis is in doubt or to delineate the stalk before surgery.
 
 **Treatment**
 **1. Conservative Management**
 *   **Reassurance:** Many ganglions (up to 50%) disappear spontaneously. If asymptomatic, no treatment is needed.
-*   **Aspiration:** Aspiration of the gelatinous fluid using a wide-bore needle, often followed by injection of a [[corticosteroid]] (e.g., [[triamcinolone]]) and a sclerosant.
+*   **Aspiration:** Aspiration of the gelatinous fluid using a wide-bore needle, often followed by injection of a corticosteroid (e.g., triamcinolone) and a sclerosant.
     *   *Note:* High recurrence rate with aspiration.
 
 **2. Surgical Management**
@@ -71,7 +69,7 @@ A [[Ganglion cyst]] is the most common benign, cystic swelling that arises from 
 **Complications**
 *   **Recurrence:** The most common complication (approx. 30% even after excision).
 *   **Infection:** Post-aspiration or post-surgical.
-*   **Nerve Injury:** Superficial branch of the [[radial nerve]] (dorsal cysts) or palmar cutaneous branch of the [[median nerve]] (volar cysts).
+*   **Nerve Injury:** Superficial branch of the radial nerve (dorsal cysts) or palmar cutaneous branch of the median nerve (volar cysts).
 *   **Stiffness:** Of the wrist joint post-surgery.
 
 ---
@@ -86,7 +84,7 @@ A chronic inflammation of the **ulnar bursa** (common flexor sheath) involving t
 *   **Rheumatoid Arthritis**.
 
 **Clinical Features**
-*   **Swelling:** Hour-glass shaped swelling. It appears above and below the [[flexor retinaculum]].
+*   **Swelling:** Hour-glass shaped swelling. It appears above and below the flexor retinaculum.
 *   **Cross-Fluctuation:** Pressing the swelling in the palm increases the swelling in the forearm and vice versa.
 *   **Melon Seed Bodies:** The fluid inside may contain fibrin bodies resembling boiled sago or melon seeds.
 
@@ -95,4 +93,41 @@ A chronic inflammation of the **ulnar bursa** (common flexor sheath) involving t
 *   **Surgical excision** of the thickened synovial sheath.
 
 ---
-**Previous:** [[Trigger Finger]]  **Next:** [[De Quervain's Tenosynovitis]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

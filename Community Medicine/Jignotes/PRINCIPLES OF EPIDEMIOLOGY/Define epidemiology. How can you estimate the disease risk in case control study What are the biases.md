@@ -1,12 +1,12 @@
 ---
 status: pending
-tags: [epidemiology, case_control_study, odds_ratio, bias, confounding, berkesonian_bias, recall_bias, matching, blinding]
+tags: []
 subject: Community Medicine
 topic: PRINCIPLES OF EPIDEMIOLOGY
 up: 29
 ---
 
-# [[PRINCIPLES OF EPIDEMIOLOGY]] > Define epidemiology. How can you estimate the disease risk in case control study? What are the biases in case control study including the process of elimination as applicable?
+# Define epidemiology. How can you estimate the disease risk in case control study? What are the biases in case control study including the process of elimination as applicable?
 
 ### Definition of Epidemiology
 
@@ -15,7 +15,7 @@ Epidemiology is defined by John M. Last as:
 
 It essentially comprises three main components:
 1.  **Distribution:** Analysis by time, place, and person (Descriptive Epidemiology).
-2.  **Determinants:** Geophysical, biological, behavioral, social, cultural, economic, and political factors that influence health (Analytical Epidemiology),.
+2.  **Determinants:** Geophysical, biological, behavioral, social, cultural, economic, and political factors that influence health (Analytical Epidemiology).
 3.  **Application:** Using this knowledge to promote, protect, and restore health.
 
 > [!warning] Diagram Alert
@@ -25,7 +25,7 @@ It essentially comprises three main components:
 
 ### Estimation of Disease Risk in Case-Control Study
 
-In a [[Case-Control Study]], we cannot calculate the direct incidence rate because we do not work with a population at risk (we start with the disease). Therefore, we cannot calculate Relative Risk (RR) directly. Instead, we calculate an estimate of the relative risk known as the **[[Odds Ratio]]** (also called Cross-Product Ratio),.
+In a [[Case-Control Study]], we cannot calculate the direct incidence rate because we do not work with a population at risk (we start with the disease). Therefore, we cannot calculate Relative Risk (RR) directly. Instead, we calculate an estimate of the relative risk known as the **Odds Ratio** (also called Cross-Product Ratio).
 
 **The 2x2 Contingency Table**
 To calculate risk, data is arranged as follows:,,
@@ -36,7 +36,7 @@ To calculate risk, data is arranged as follows:,,
 | **Not Exposed** | **c** | **d** |
 
 **Calculation of Odds Ratio (OR):**
-The [[Odds Ratio]] is the ratio of the odds of exposure among the cases to the odds of exposure among the controls.
+The Odds Ratio is the ratio of the odds of exposure among the cases to the odds of exposure among the controls.
 
 $$OR = \frac{a \times d}{b \times c}$$
 
@@ -55,16 +55,16 @@ The Odds Ratio provides a valid estimate of the Relative Risk only if:
 
 ### Biases in Case-Control Studies and Process of Elimination
 
-[[Bias]] is any systematic error in an epidemiological study that results in an incorrect estimation of the association between exposure and disease,.
+Bias is any systematic error in an epidemiological study that results in an incorrect estimation of the association between exposure and disease.
 
 #### 1. Common Biases,,,
 
-*   **[[Recall Bias]] (Memory Bias):** Cases (diseased individuals) are more likely to remember/recall past exposure to risk factors more vividly than healthy controls.
+*   **Recall Bias (Memory Bias):** Cases (diseased individuals) are more likely to remember/recall past exposure to risk factors more vividly than healthy controls.
     *   *Example:* Mothers of deformed babies recall drug intake during pregnancy better than mothers of normal babies.
-*   **[[Selection Bias]]:** Systematic differences in characteristics between those selected for the study (cases/controls) and those who are not. The sample is not representative of the target population.
-*   **[[Berkesonian Bias]] (Admission Rate Bias):** A specific type of selection bias seen in hospital-based studies. It arises because admission rates to hospitals differ for different diseases (e.g., controls selected from patients with other diseases might have different exposure patterns),.
-*   **[[Interviewer Bias]]:** If the interviewer knows the hypothesis or the disease status, they may probe cases more thoroughly for exposure history than controls,.
-*   **[[Confounding]]:** A factor associated with both the exposure and the disease, which distributes unequally between groups (e.g., Age, Sex, Social class),.
+*   **Selection Bias:** Systematic differences in characteristics between those selected for the study (cases/controls) and those who are not. The sample is not representative of the target population.
+*   **Berkesonian Bias (Admission Rate Bias):** A specific type of selection bias seen in hospital-based studies. It arises because admission rates to hospitals differ for different diseases (e.g., controls selected from patients with other diseases might have different exposure patterns).
+*   **[[Analytical Epidemiology\|Interviewer Bias]]:** If the interviewer knows the hypothesis or the disease status, they may probe cases more thoroughly for exposure history than controls.
+*   **Confounding:** A factor associated with both the exposure and the disease, which distributes unequally between groups (e.g., Age, Sex, Social class).
 
 #### 2. Process of Elimination (Reduction of Bias),,
 
@@ -72,8 +72,8 @@ The Odds Ratio provides a valid estimate of the Relative Risk only if:
 | :--- | :--- |
 | **Selection / Berkesonian Bias** | • **Randomization:** The ideal method to remove known and unknown bias (though harder in case-control than RCTs).<br>• Select controls from more than one source (e.g., different diseases).<br>• Use population-based controls rather than hospital controls., |
 | **Recall Bias** | • Verify data with objective records (e.g., hospital files, prescriptions) rather than relying solely on memory.<br>• Use biological markers of exposure where possible. |
-| **Interviewer Bias** | • **[[Blinding]]:** Keep the interviewer unaware of who is a "case" and who is a "control" (Blind the interviewer).<br>• Use standardized questionnaires., |
-| **Confounding** | • **[[Matching]]:** Selecting controls that are similar to cases in specific variables (e.g., if the case is a 50-year-old male, select a 50-year-old male control).<br>• **Stratification** or **Multivariate Analysis** during the data analysis phase., |
+| **Interviewer Bias** | • **Blinding:** Keep the interviewer unaware of who is a "case" and who is a "control" (Blind the interviewer).<br>• Use standardized questionnaires., |
+| **Confounding** | • **Matching:** Selecting controls that are similar to cases in specific variables (e.g., if the case is a 50-year-old male, select a 50-year-old male control).<br>• **Stratification** or **Multivariate Analysis** during the data analysis phase., |
 
 **Mnemonic for Biases:**
 **"S.R.I.B."** (Think of a rib cage protecting the heart of the study)
@@ -82,7 +82,43 @@ The Odds Ratio provides a valid estimate of the Relative Risk only if:
 *   **I** - **I**nterviewer Bias
 *   **B** - **B**erkesonian Bias
 
----
 
 ---
-**Previous:** [[Enlist the types of epidemiological studies. Discuss the importance of incubation period in epidemio]]  **Next:** [[Describe the salient features of different types of time trends in disease occurrence with suitable]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

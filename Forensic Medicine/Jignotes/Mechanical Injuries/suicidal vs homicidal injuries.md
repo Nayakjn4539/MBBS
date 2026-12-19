@@ -5,8 +5,7 @@ subject: Forensic Medicine
 topic: Mechanical Injuries
 up: 78
 ---
-
-# [[Mechanical Injuries]] > suicidal vs homicidal injuries
+# Suicidal vs homicidal injuries
 
 ### **General Principles: Suicidal vs Homicidal Injuries**
 
@@ -20,14 +19,14 @@ This is the most common form of sharp force injury requiring differentiation.
 | :--- | :--- | :--- |
 | **Site/Level** | High up in the neck, usually **above the thyroid cartilage** (accessible area). | Lower down in the neck, usually **below the thyroid cartilage** or cricoid. |
 | **Direction** | **Oblique**. Usually from **Left to Right** (in right-handed persons) and above downwards. | **Transverse** or horizontal. Can be from any direction (often from behind). |
-| **Hesitation Cuts** | **Present**. Multiple, small, superficial, parallel cuts at the commencement of the main wound. Aka [[Tentative cuts]] or trial cuts. | **Absent**. The intention is to kill immediately with force. |
+| **Hesitation Cuts** | **Present**. Multiple, small, superficial, parallel cuts at the commencement of the main wound. Aka Tentative cuts or trial cuts. | **Absent**. The intention is to kill immediately with force. |
 | **Severity** | Usually less severe. Carotids often escape as the head is thrown back (sternomastoid protects them). | Very severe. Often deep, cutting through all tissues, neck vessels, and even vertebral column. |
 | **Edges** | Usually clean-cut. | Can be ragged if there was a struggle. |
 | **Tail of Wound** | **Present**. The wound becomes shallower at the end. | **Absent** or less distinct. Wound depth is often uniform. |
 | **Defense Wounds** | **Absent**. | **Present**. Seen on palms, ulnar aspect of forearms/hands. |
 | **Clothing** | Usually removed or pushed aside to expose the skin. | Usually present, often cut through corresponding to the wound. |
 | **Scene** | Usually a closed room (bathroom/bedroom). Mirror may be present. | Disordered scene, signs of struggle, blood splatter. |
-| **Weapon** | Often found firmly grasped in hand ([[Cadaveric spasm]]) or nearby. | Usually absent (taken by the assailant). |
+| **Weapon** | Often found firmly grasped in hand (Cadaveric spasm) or nearby. | Usually absent (taken by the assailant). |
 
 **Mnemonic for Suicidal Cut Throat:** **"SHARP"**
 *   **S** - Superficial cuts (Hesitation marks)
@@ -40,7 +39,7 @@ This is the most common form of sharp force injury requiring differentiation.
 
 #### **2. Stab Wounds**
 
-[[Stab wounds]] are penetrating injuries caused by pointed weapons.
+Stab wounds are penetrating injuries caused by pointed weapons.
 
 | **Feature** | **Suicidal Stab** | **Homicidal Stab** |
 | :--- | :--- | :--- |
@@ -51,7 +50,7 @@ This is the most common form of sharp force injury requiring differentiation.
 | **Clothing** | Usually removed from the target area. | Clothes are penetrated/torn. |
 | **Weapon** | Often present in the wound or hand. | Usually missing. |
 | **Defense Wounds** | Absent. | Present on hands/forearms. |
-| **Special Types** | **[[Hara-kiri]]** (Seppuku): Ritualistic suicide involving disembowelment. | **Overkill**: Massive number of wounds (psychotic/emotional rage). |
+| **Special Types** | **Hara-kiri** (Seppuku): Ritualistic suicide involving disembowelment. | **Overkill**: Massive number of wounds (psychotic/emotional rage). |
 
 ---
 
@@ -81,14 +80,14 @@ Differentiation relies heavily on the range of fire and entry wound location.
 *   **Mechanism:** The victim "tests" the sharpness of the weapon or builds up courage before the final fatal act.
 *   **Common Sites:** Throat, Wrists (flexor aspect).
 
-**B. [[Defense Wounds]]:**
+**B. Defense Wounds:**
 *   **Definition:** Injuries sustained by the victim while trying to protect themselves from the weapon.
 *   **Significance:** Diagnostic of **Homicide**.
 *   **Types:**
     *   **Active:** Grasping the weapon (cuts on palms/flexor aspect of fingers).
     *   **Passive:** Raising arms to shield face/head (cuts/bruises on ulnar aspect of forearm, back of hands).
 
-**C. [[Cadaveric Spasm]]:**
+**C. Cadaveric Spasm:**
 *   **Definition:** Instantaneous rigor mortis occurring at the moment of death.
 *   **Significance:** If the weapon is found firmly grasped in the deceased's hand, it is absolute proof of **Suicide**. It cannot be simulated after death.
 
@@ -111,8 +110,43 @@ Differentiation relies heavily on the range of fire and entry wound location.
 4.  **Psychological Autopsy:**
     *   Investigating the victim's mental state, history of depression, previous attempts, or financial/social crisis supports a finding of suicide.
 
----
-tags: #forensic_medicine #mechanical_injuries #suicide_vs_homicide #cut_throat_wounds #defense_wounds #hesitation_cuts #cadaveric_spasm
 
 ---
-**Previous:** [[Hesitation Cuts]]  **Next:** [[Stab Wounds and Penetrating Injuries]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

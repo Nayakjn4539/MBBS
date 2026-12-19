@@ -1,12 +1,12 @@
 ---
 status: pending
-tags: [Olfaction, Cranial_Nerves, Nose_Physiology, Anosmia, Limbic_System]
+tags: []
 subject: ENT
 topic: Nose
 up: 53
 ---
 
-# [[Nose]] > Physiology of Olfaction
+# Physiology of Olfaction
 
 ### Anatomy of the Olfactory System
 
@@ -14,7 +14,7 @@ up: 53
 
 #### 1. The Olfactory Region
 The [[olfactory epithelium]] is a specialized neuroepithelium located in the high nasal vault.
-*   **Location:** Lining the upper one-third of the nasal cavity. This includes the roof of the nasal cavity, the upper part of the [[nasal septum]], the [[cribriform plate]], and the [[superior turbinate]] (and potentially the upper part of the middle turbinate).
+*   **Location:** Lining the upper one-third of the nasal cavity. This includes the roof of the nasal cavity, the upper part of the nasal septum, the cribriform plate, and the superior turbinate (and potentially the upper part of the middle turbinate).
 *   **Surface Area:** Approximately 2.5 $cm^2$ to 5 $cm^2$ in each nasal cavity.
 *   **Color:** In living subjects, it appears pale or yellowish-brown compared to the pink respiratory mucosa.
 
@@ -65,7 +65,7 @@ The olfactory pathway is unique as it projects directly to the cortex without re
 1.  **First-Order Neurons (Olfactory Nerves):**
     *   Formed by the unmyelinated axons of the olfactory receptor cells.
     *   Gather into 12–20 bundles (fila olfactoria).
-    *   Pass through the foramina of the **[[cribriform plate]]** of the ethmoid bone.
+    *   Pass through the foramina of the **cribriform plate** of the ethmoid bone.
     *   *Clinical Implication:* These nerves carry meningeal sheaths; injury here provides a route for infection (meningitis) or **[[CSF rhinorrhea]]**.
 
 2.  **Second-Order Neurons (Olfactory Bulb):**
@@ -112,9 +112,9 @@ The olfactory pathway is unique as it projects directly to the cortex without re
 | Condition | Definition | Common Causes |
 | :--- | :--- | :--- |
 | **[[Anosmia]]** | Total loss of smell | Head trauma (shearing of nerves), Viral URI, Obstruction (Polyps), [[Kallmann syndrome]] (congenital). |
-| **[[Hyposmia]]** | Decreased sense of smell | Allergic rhinitis, Chronic sinusitis, Age (Presbyosmia), Smoking. |
-| **[[Parosmia]]** (Troposmia) | Distorted smell perception (usually unpleasant) | Recovery phase of viral infection (aberrant regeneration). |
-| **[[Phantosmia]]** | Hallucination of smell (non-existent odor) | Temporal lobe epilepsy (uncinate fits), Schizophrenia, Head injury. |
+| **Hyposmia** | Decreased sense of smell | Allergic rhinitis, Chronic sinusitis, Age (Presbyosmia), Smoking. |
+| **Parosmia** (Troposmia) | Distorted smell perception (usually unpleasant) | Recovery phase of viral infection (aberrant regeneration). |
+| **Phantosmia** | Hallucination of smell (non-existent odor) | Temporal lobe epilepsy (uncinate fits), Schizophrenia, Head injury. |
 | **Cacosmia** | Perception of foul/rotten smell | Chronic sinusitis (anaerobic infection), Foreign body. |
 
 #### Specific Clinical Entities
@@ -137,4 +137,41 @@ The olfactory pathway is unique as it projects directly to the cortex without re
     *   **Evoked Potential Olfactometry:** Measures EEG changes in response to smell.
 
 ---
-**Previous:** [[Physiology of Respiration]]  **Next:** [[history taking and Clinical Examination of Nose. write the entire model case proforma with proper to]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

@@ -1,18 +1,18 @@
 ---
 status: pending
-tags: [Census, Demography, HealthInformationSystem, VitalStatistics, CommunityMedicine, PublicHealth]
+tags: []
 subject: Community Medicine
 topic: DEMOGRAPHY AND FAMILY PLANNING
 up: 243
 ---
 
-# [[DEMOGRAPHY AND FAMILY PLANNING]] > Census is an important source of health information
+# Census is an important source of health information
 
 ### Definition
-The **Census** is defined by the United Nations as "the total process of collecting, compiling and publishing demographic, economic and social data pertaining at a specified time or times, to all persons in a country or delimited territory". It is the primary and most important source of health information and [[Demography]] in most countries.
+The **Census** is defined by the United Nations as "the total process of collecting, compiling and publishing demographic, economic and social data pertaining at a specified time or times, to all persons in a country or delimited territory". It is the primary and most important source of health information and [[Demographic Cycle and Trends in India|Demography]] in most countries.
 
 ### Key Characteristics (Indian Context)
-*   **Authority:** Conducted by the [[Registrar General and Census Commissioner]] of India, under the Ministry of Home Affairs.
+*   **Authority:** Conducted by the Registrar General and Census Commissioner of India, under the Ministry of Home Affairs.
 *   **Legal Basis:** Conducted under the **Census Act, 1948**.
 *   **Frequency:** It is a decennial exercise (conducted every **10 years**).
 *   **History:** The first regular census in India was conducted in **1881**. The last one was in 2011 (15th Census).
@@ -35,9 +35,9 @@ The census provides a mine of information beyond just a head count:
 *   **Fertility:** Age at marriage, number of children born alive.
 
 ### Uses of Census in Health
-*   **Calculating Health Indices:** It provides the **Denominator** for calculating vital rates (e.g., [[Birth Rate]], [[Death Rate]], Morbidity rates). Without census data, these rates cannot be computed accurately.
+*   **Calculating Health Indices:** It provides the **Denominator** for calculating vital rates (e.g., Birth Rate, Death Rate, Morbidity rates). Without census data, these rates cannot be computed accurately.
 *   **Health Planning:** Helps in planning National Health Programs and services based on the population distribution (e.g., how many PHCs or doctors are needed for a specific area).
-*   **Population Dynamics:** Helps in determining the growth rate of the population and trends in [[Sex Ratio]].
+*   **Population Dynamics:** Helps in determining the growth rate of the population and trends in [[Fertility Indicators|Sex Ratio]].
 *   **Socio-economic Research:** Provides baseline data for research into human ecology and social sciences.
 
 ### Census 2011: Key Findings
@@ -50,7 +50,7 @@ The census provides a mine of information beyond just a head count:
 | **Density** | 382 persons/sq. km |
 | **Decadal Growth Rate** | 17.64% |
 
-**Note:** Census 2011 was the first to capture **Biometrics** (fingerprints and iris scans) for the [[National Population Register]] (NPR).
+**Note:** Census 2011 was the first to capture **Biometrics** (fingerprints and iris scans) for the National Population Register (NPR).
 
 ### Limitations
 *   **Frequency:** Since it is done only every 10 years, inter-censal estimates are needed for the years in between.
@@ -70,4 +70,41 @@ The census provides a mine of information beyond just a head count:
 > Population Pyramid showing age-sex distribution derived from Census data
 
 ---
-**Previous:** [[Demographic transition has a role in economic growth of nation]]  **Next:** [[Declining sex ratio had many adverse consequences]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

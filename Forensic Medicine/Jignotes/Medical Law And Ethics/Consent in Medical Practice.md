@@ -1,12 +1,12 @@
 ---
 status: pending
-tags: [consent, medical_ethics, informed_consent, IPC_sections, medicolegal_issues, forensic_medicine]
+tags: []
 subject: Forensic Medicine
 topic: Medical Law And Ethics
 up: 15
 ---
 
-# [[Medical Law And Ethics]] > Consent in Medical Practice
+# Consent in Medical Practice
 
 ### Definition
 **Consent** is defined as voluntary agreement, compliance, or permission. In legal terms, specifically under **Section 13 of the Indian Contract Act**, two or more persons are said to consent when they agree upon the same thing in the same sense (*Consensus ad idem* or meeting of minds) [[Consent]].
@@ -59,7 +59,7 @@ Used when the patient is incompetent to give consent (minors, insane, unconsciou
 ---
 
 ### Ingredients of Valid Consent (Section 90 IPC)
-For consent to be legally valid in India, it must fulfill specific criteria laid down under **Section 90 of the [[Indian Penal Code]] (IPC)**. A consent is **NOT VALID** if:
+For consent to be legally valid in India, it must fulfill specific criteria laid down under **Section 90 of the Indian Penal Code (IPC)**. A consent is **NOT VALID** if:
 1.  **Fear of Injury:** Given by a person under fear of injury or intimidation.
 2.  **Misconception of Fact:** Given by a person under a misconception of fact (e.g., fraud, misrepresentation), and the doctor knows this.
 3.  **Insanity:** Given by a person who, from unsoundness of mind, cannot understand the nature and consequence of the act.
@@ -105,7 +105,7 @@ For consent to be legally valid in India, it must fulfill specific criteria laid
 | **Accused (Criminal)** | **Not Required** (Sec 53 CrPC) | Police (Sub-Inspector+) can request examination; reasonable force allowed. |
 | **Victim (Rape)** | **Mandatory Written Consent** | Cannot be examined without consent (even by court order). |
 | **Intoxicated Person** | Invalid | Wait for sobriety or take guardian consent. |
-| **[[Medicolegal Autopsy]]** | **Not Required** | Ordered by Police/Magistrate. |
+| **Medicolegal Autopsy** | **Not Required** | Ordered by Police/Magistrate. |
 | **Pathological Autopsy** | **Mandatory** | From next of kin. |
 | **MTP (Abortion)** | **Woman only** (>18 yrs) | Husband's consent **NOT** required. Guardian if <18/mentally ill. |
 | **Artificial Insemination**| **Both Spouses** | Written consent mandatory to avoid adultery/legitimacy issues. |
@@ -121,4 +121,41 @@ For consent to be legally valid in India, it must fulfill specific criteria laid
 5.  **Refusal of Treatment:** A mentally competent adult has the absolute right to refuse life-saving treatment (e.g., blood transfusion in Jehovah's Witnesses). This must be documented as **Informed Refusal**.
 
 ---
-**Previous:** [[Contributory Negligence]]  **Next:** [[Privileged Communication and Professional Secrecy]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

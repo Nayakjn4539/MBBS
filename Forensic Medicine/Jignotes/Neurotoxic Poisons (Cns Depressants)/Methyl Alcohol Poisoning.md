@@ -1,12 +1,15 @@
 ---
 status: pending
-tags: [methyl_alcohol, methanol, toxicology, neurotoxic_poisons, forensic_medicine, blindness, metabolic_acidosis, fomepizole, hooch_tragedy, putaminal_necrosis, folinic_acid]
+tags: []
 subject: Forensic Medicine
 topic: Neurotoxic Poisons (Cns Depressants)
 up: 220
+Date: 2026-06-27
+Time: 06:09
+video link:
 ---
 
-# [[Neurotoxic Poisons (Cns Depressants)]] > Methyl Alcohol Poisoning
+# Methyl Alcohol Poisoning
 
 ### [[Methyl Alcohol]] (Methanol) Poisoning
 
@@ -20,9 +23,9 @@ up: 220
 #### 2. Mode of Action (Toxicokinetics)
 Methanol itself is mildly toxic (causing inebriation), but its **metabolites** are highly toxic.
 *   **Absorption:** Rapidly absorbed via GIT, skin, and lungs.
-*   **Metabolism:** Occurs in the [[Liver]] via the enzyme **[[Alcohol Dehydrogenase]] (ADH)**.
-    1.  Methanol $\xrightarrow{ADH}$ **[[Formaldehyde]]** (33 times more toxic than methanol).
-    2.  Formaldehyde $\xrightarrow{Aldehyde\ Dehydrogenase}$ **[[Formic Acid]]** (6 times more toxic than methanol).
+*   **Metabolism:** Occurs in the Liver via the enzyme **Alcohol Dehydrogenase (ADH)**.
+    1.  Methanol $\xrightarrow{ADH}$ **[[Cleaning Agents|Formaldehyde]]** (33 times more toxic than methanol).
+    2.  Formaldehyde $\xrightarrow{Aldehyde\ Dehydrogenase}$ **Formic Acid** (6 times more toxic than methanol).
 *   **Pathophysiology:**
     *   **[[Metabolic Acidosis]]:** Caused by accumulation of Formic acid and lactic acid (due to inhibition of mitochondrial cytochrome oxidase).
     *   **Ocular Toxicity:** Formic acid targets the optic nerve, causing optic neuritis and retinal edema.
@@ -38,7 +41,7 @@ Methanol itself is mildly toxic (causing inebriation), but its **metabolites** a
 | **Fatal Period** | 24 to 36 hours. Can be delayed up to 3-4 days. |
 
 #### 4. Clinical Features
-Symptoms typically appear after a **latent period** of 12–24 hours (time required for metabolism to toxic metabolites).
+Symptoms typically appear after a **latent period** of 12-24 hours (time required for metabolism to toxic metabolites).
 
 **A. CNS Effects (Inebriation is less prominent than Ethanol)**
 *   Headache, vertigo, dizziness, confusion.
@@ -47,18 +50,18 @@ Symptoms typically appear after a **latent period** of 12–24 hours (time requi
 *   **Putaminal Necrosis:** Leads to Parkinsonian symptoms in survivors.
 
 **B. Ocular Symptoms (Hallmark of Toxicity)**
-*   **[[Snowstorm Vision]]:** Blurred, misty vision or seeing white spots/snowfields.
+*   **Snowstorm Vision:** Blurred, misty vision or seeing white spots/snowfields.
 *   **Photophobia** and dilated, fixed pupils (non-reactive to light).
 *   **Fundoscopy:** Hyperemia of optic disc and retinal edema.
 *   **Sequelae:** Optic atrophy and permanent irreversible **blindness**.
 
 **C. Gastrointestinal**
 *   Nausea, persistent vomiting.
-*   Severe abdominal pain (often due to acute **[[Pancreatitis]]**).
+*   Severe abdominal pain (often due to acute **[[Acute Pancreatitis|Pancreatitis]]**).
 
 **D. Metabolic**
 *   **Severe Metabolic Acidosis:** High Anion Gap Metabolic Acidosis (HAGMA).
-*   **Kussmaul’s breathing:** Deep, labored breathing (air hunger) due to acidosis.
+*   **Kussmaul's breathing:** Deep, labored breathing (air hunger) due to acidosis.
 
 #### 5. Diagnosis
 1.  **History:** Consumption of illicit liquor or solvents.
@@ -75,21 +78,21 @@ Symptoms typically appear after a **latent period** of 12–24 hours (time requi
 *   **Activated Charcoal:** Not very effective for alcohols but may be given for co-ingestants.
 
 **B. Specific Antidotes**
-1.  **[[Ethanol]] (Ethyl Alcohol):**
-    *   **Mechanism:** Acts as a competitive substrate for Alcohol Dehydrogenase (ADH). ADH has 10–20x higher affinity for ethanol than methanol. This prevents the formation of toxic metabolites (Formaldehyde/Formic acid).
-    *   **Dose:** Oral or IV. Maintain blood ethanol level at **100–130 mg/dL**.
+1.  **[[Effects of Alcohol|Ethanol]] (Ethyl Alcohol):**
+    *   **Mechanism:** Acts as a competitive substrate for Alcohol Dehydrogenase (ADH). ADH has 10-20x higher affinity for ethanol than methanol. This prevents the formation of toxic metabolites (Formaldehyde/Formic acid).
+    *   **Dose:** Oral or IV. Maintain blood ethanol level at **100-130 mg/dL**.
     *   *Regimen:* 10% Ethanol IV or 50% Ethanol orally (mixed with juice).
-2.  **[[Fomepizole]] (4-Methylpyrazole / 4-MP):**
+2.  **Fomepizole (4-Methylpyrazole / 4-MP):**
     *   **Mechanism:** Potent inhibitor of Alcohol Dehydrogenase.
     *   **Advantage:** No CNS depression, easier dosing than ethanol.
     *   **Dose:** Loading dose 15 mg/kg IV.
 
 **C. Adjunctive Therapy**
-*   **[[Folinic Acid]] / Folic Acid:** Enhances the metabolism of Formic acid to CO2 and water (50 mg IV every 4 hours).
+*   **Folinic Acid / Folic Acid:** Enhances the metabolism of Formic acid to CO2 and water (50 mg IV every 4 hours).
 *   **Sodium Bicarbonate:** Aggressive correction of metabolic acidosis.
 
 **D. Enhanced Elimination**
-*   **[[Haemodialysis]]:** The **GOLD STANDARD** for severe poisoning.
+*   **Haemodialysis:** The **GOLD STANDARD** for severe poisoning.
     *   *Indications:* Visual impairment, Methanol > 50 mg/dL, severe resistant acidosis, renal failure.
 
 **E. Supportive Care**
@@ -104,7 +107,7 @@ Symptoms typically appear after a **latent period** of 12–24 hours (time requi
 **Internal:**
 *   **Stomach:** Mucosa is congested, inflamed, and shows patch hemorrhages (**Red Velvety** appearance).
 *   **Lungs:** Congested and edematous.
-*   **Brain:** Cerebral edema, **[[Putaminal Necrosis]]** (bilateral symmetrical necrosis of Putamen is characteristic).
+*   **Brain:** Cerebral edema, **Putaminal Necrosis** (bilateral symmetrical necrosis of Putamen is characteristic).
 *   **Eyes:** Retinal edema and optic nerve atrophy.
 *   **Liver & Kidneys:** Fatty degeneration and tubular necrosis.
 
@@ -127,4 +130,55 @@ Symptoms typically appear after a **latent period** of 12–24 hours (time requi
 *   **L** - **L**avage with Sodium Bicarbonate
 
 ---
-**Previous:** [[Alcohol - Acute and Chronic]]  **Next:** [[Barbiturates and Benzodiazepines]]
+```dataviewjs
+const current = dv.current();
+
+// 1. TEMPLATE PROTECTION
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+
+    // 2. CHECK FOR VALID NUMBER
+    if (!isNaN(upValue)) {
+        
+        // 3. GET SUBJECT FOLDER
+        const subjectFolder = current.file.folder.split("/")[0];
+
+        // 4. FETCH AND SORT NOTES
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        // 5. FIND NEIGHBORS
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        // 6. RENDER CLICKABLE LINKS (Pure Markdown)
+        let nav = "---\n**";
+        
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+
+        // Add spacing and a divider between the links
+        nav += "** &emsp; | &emsp; **";
+
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+
+        nav += "**";
+        dv.paragraph(nav);
+
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```

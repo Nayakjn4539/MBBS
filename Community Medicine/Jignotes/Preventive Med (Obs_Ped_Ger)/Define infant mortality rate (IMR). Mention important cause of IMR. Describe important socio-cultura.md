@@ -1,18 +1,18 @@
 ---
 status: pending
-tags: [IMR, InfantMortalityRate, MaternalChildHealth, SocialObstetrics, PreventiveMedicine, PublicHealthIndicators, NeonatalMortality]
+tags: []
 subject: Community Medicine
 topic: PREVENTIVE MEDICINE IN OBSTETRICS, PAEDIATRICS AND GERIATRICS
 up: 254
 ---
 
-# [[PREVENTIVE MEDICINE IN OBSTETRICS, PAEDIATRICS AND GERIATRICS]] > Define infant mortality rate (IMR). Mention important cause of IMR. Describe important socio-cultural factors affecting infant mortality.
+# PREVENTIVE MEDICINE IN OBSTETRICS, PAEDIATRICS AND GERIATRICS > Define infant mortality rate (IMR). Mention important cause of IMR. Describe important socio-cultural factors affecting infant mortality.
 
 ### Definition of Infant Mortality Rate (IMR)
 
-**[[Infant Mortality Rate (IMR)]]** is defined as the ratio of infant deaths (deaths of children under 1 year of age) registered in a given year to the total number of live births registered in the same year, usually expressed as a rate per **1,000 live births**.
+**[[Indicators of Health\|Infant Mortality Rate (IMR)]]** is defined as the ratio of infant deaths (deaths of children under 1 year of age) registered in a given year to the total number of live births registered in the same year, usually expressed as a rate per **1,000 live births**.
 
-It is widely regarded as the **most sensitive indicator** of the health status of a community, the level of living of people, and the effectiveness of [[Maternal and Child Health (MCH)]] services.
+It is widely regarded as the **most sensitive indicator** of the health status of a community, the level of living of people, and the effectiveness of Maternal and Child Health (MCH) services.
 
 **Formula:**
 $$IMR = \frac{\text{Number of deaths of children less than 1 year of age in a year}}{\text{Number of live births in the same year}} \times 1000$$
@@ -25,8 +25,8 @@ The causes are generally divided into neonatal (first 4 weeks) and post-neonatal
 
 | **Neonatal Mortality (Endogenous Factors)** | **Post-Neonatal Mortality (Exogenous Factors)** |
 | :--- | :--- |
-| 1. **[[Low Birth Weight]] (LBW) and Prematurity** (Single most important cause) | 1. **[[Diarrhoeal diseases]]** |
-| 2. Birth injury and difficult labor | 2. **[[Acute Respiratory Infections]] (ARI)** |
+| 1. **[[Perinatal Mortality Rate and Causes\|Low Birth Weight]] (LBW) and Prematurity** (Single most important cause) | 1. **Diarrhoeal diseases** |
+| 2. Birth injury and difficult labor | 2. **Acute Respiratory Infections (ARI)** |
 | 3. Sepsis | 3. Malnutrition |
 | 4. Congenital anomalies | 4. Communicable diseases |
 | 5. Hemolytic diseases of newborn | 5. Accidents |
@@ -100,7 +100,43 @@ To remember the factors affecting IMR, use **"BIG FEMALES"**:
 *   **E**nvironmental sanitation
 *   **S**ocial customs (Brutal habits/Untrained dais)
 
----
 
 ---
-**Previous:** [[Define Geriatrics. Enumerate the common health problems of elderly in our country. Discuss their con]]  **Next:** [[What are the different maternal health problem in India. Explain antenatal care]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

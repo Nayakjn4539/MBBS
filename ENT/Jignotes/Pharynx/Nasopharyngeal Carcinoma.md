@@ -1,19 +1,18 @@
 ---
 status: pending
-tags: [NasopharyngealCarcinoma, FossaOfRosenmuller, EpsteinBarrVirus, TrottersTriad, Radiotherapy, HeadAndNeckOncology, SerousOtitisMedia, CervicalLymphadenopathy]
+tags: []
 subject: ENT
 topic: Pharynx
 up: 107
 ---
 
-# [[Pharynx]] > Nasopharyngeal Carcinoma
 
 # Nasopharyngeal Carcinoma (NPC)
 
 ### Overview
 **Nasopharyngeal Carcinoma (NPC)** is a squamous cell malignancy arising from the epithelial lining of the nasopharynx. It is biologically and clinically distinct from other head and neck cancers.
 
-*   **Most Common Site of Origin:** [[Fossa of Rosenmüller]] (Lateral pharyngeal recess).
+*   **Most Common Site of Origin:** Fossa of Rosenmüller (Lateral pharyngeal recess).
 *   **Epidemiology:**
     *   **Geography:** Highest incidence in Southern China (Guangdong region), Southeast Asia, and Africa (Tunisia, Sudan).
     *   **Age:** Bimodal distribution. Peaks at 15–25 years and 55–65 years.
@@ -38,19 +37,19 @@ The World Health Organization classifies NPC into three types based on light mic
 
 | WHO Type | Description | Characteristics |
 | :--- | :--- | :--- |
-| **Type I** | [[Keratinizing Squamous Cell Carcinoma]] | Similar to other head/neck cancers; worse prognosis; less radiosensitive. |
-| **Type II** | [[Non-keratinizing Differentiated Carcinoma]] | Associated with EBV; radiosensitive. |
-| **Type III** | [[Non-keratinizing Undifferentiated Carcinoma]] | **Most common type** in endemic areas; strongly associated with EBV; most aggressive but **most radiosensitive**. |
+| **Type I** | Keratinizing Squamous Cell Carcinoma | Similar to other head/neck cancers; worse prognosis; less radiosensitive. |
+| **Type II** | Non-keratinizing Differentiated Carcinoma | Associated with EBV; radiosensitive. |
+| **Type III** | Non-keratinizing Undifferentiated Carcinoma | **Most common type** in endemic areas; strongly associated with EBV; most aggressive but **most radiosensitive**. |
 
 ### Routes of Spread
 1.  **Local Spread:**
     *   **Anterior:** Into the nasal cavity (causing obstruction).
     *   **Inferior:** Into the [[Oropharynx]].
-    *   **Lateral:** Into the [[Parapharyngeal space]] and [[Sinus of Morgagni]].
-    *   **Superior (Intracranial):** Through the [[Foramen lacerum]] and [[Foramen ovale]] into the middle cranial fossa.
+    *   **Lateral:** Into the Parapharyngeal space and Sinus of Morgagni.
+    *   **Superior (Intracranial):** Through the Foramen lacerum and Foramen ovale into the middle cranial fossa.
 2.  **Lymphatic Spread:**
     *   Very common (60–90% at presentation).
-    *   First echelon: [[Retropharyngeal lymph nodes]] (Nodes of Rouviere).
+    *   First echelon: Retropharyngeal lymph nodes (Nodes of Rouviere).
     *   Subsequent spread: Upper deep cervical nodes (Level II) $\rightarrow$ Posterior triangle nodes (Level V).
     *   Bilateral involvement is common.
 3.  **Distant Metastasis:**
@@ -60,7 +59,7 @@ The World Health Organization classifies NPC into three types based on light mic
 Symptoms can be grouped by the structure involved.
 
 *   **Cervical (Most Common):**
-    *   Painless [[Cervical lymphadenopathy]] is the presenting complaint in up to 90% of cases. Often bilateral or posterior triangle nodes.
+    *   Painless Cervical lymphadenopathy is the presenting complaint in up to 90% of cases. Often bilateral or posterior triangle nodes.
 *   **Otologic:**
     *   Unilateral [[Serous Otitis Media]] (SOM) due to [[Eustachian tube]] obstruction.
     *   Symptoms: Conductive hearing loss, tinnitus, aural fullness.
@@ -83,7 +82,7 @@ Caused by lateral spread involving the Sinus of Morgagni.
 
 ### Diagnosis and Investigations
 1.  **Nasal Endoscopy:**
-    *   Visualization of mass in the [[Fossa of Rosenmüller]].
+    *   Visualization of mass in the Fossa of Rosenmüller.
     *   Appearance: Proliferative, ulcerative, or infiltrative.
 2.  **Biopsy:**
     *   Essential for definitive diagnosis.
@@ -122,8 +121,45 @@ The tumor is deeply located and surgically inaccessible but highly radiosensitiv
 3.  **Surgery:**
     *   Limited role due to difficult access.
     *   **Indications:**
-        *   Salvage for residual/recurrent neck nodes ([[Neck Dissection]]).
+        *   Salvage for residual/recurrent neck nodes (Neck Dissection).
         *   Salvage nasopharyngectomy for local recurrence (e.g., Maxillary swing approach).
 
 ---
-**Previous:** [[Juvenile Nasopharyngeal Angiofibroma]]  **Next:** [[Acute and Chronic Pharyngitis]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

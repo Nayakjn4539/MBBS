@@ -1,16 +1,16 @@
 ---
-status: pending
-tags: [HealthPlanning, PlanningCycle, PublicHealthManagement, MonitoringAndEvaluation, CommunityMedicine]
+status: Exam2
+tags: []
 subject: Community medicine - kpark
 topic: Health Planning And Management
 up: 180
 ---
 
-# [[Health Planning And Management]] > Planning Cycle
+# Planning Cycle
 
 ### **The Planning Cycle in Health Management**
 
-[[Health Planning]] is defined as the orderly process of defining community health problems, identifying unmet needs, surveying resources to meet them, establishing priority goals that are realistic and feasible, and projecting administrative action to accomplish the purpose of the proposed programme.
+[[Planning Cycle|Health Planning]] is defined as the orderly process of defining community health problems, identifying unmet needs, surveying resources to meet them, establishing priority goals that are realistic and feasible, and projecting administrative action to accomplish the purpose of the proposed programme.
 
 The **Planning Cycle** is a continuous, dynamic process involving a succession of steps to analyze a system and initiate necessary action.
 
@@ -22,8 +22,8 @@ The **Planning Cycle** is a continuous, dynamic process involving a succession o
 ### **Pre-Planning Phase**
 Before the actual planning cycle begins, certain **Pre-conditions** must be met for success,:
 1.  **Government Interest:** Strong political will and clear directives.
-2.  **Legislation:** Necessary laws (e.g., [[MTP Act]], Epidemic Diseases Act) to support health policies.
-3.  **Organization for Planning:** A structured body (e.g., [[NITI Aayog]] in India) to prepare the plan.
+2.  **Legislation:** Necessary laws (e.g., [[National Family Welfare Program|MTP Act]], Epidemic Diseases Act) to support health policies.
+3.  **Organization for Planning:** A structured body (e.g., NITI Aayog in India) to prepare the plan.
 4.  **Administrative Capacity:** Ability to coordinate and implement the plan at central and state levels.
 
 ---
@@ -33,7 +33,7 @@ Before the actual planning cycle begins, certain **Pre-conditions** must be met 
 The cycle consists of **8 major steps**,:
 
 #### **1. Analysis of the Health Situation**
-*   This is the first step, also known as [[Community Diagnosis]].
+*   This is the first step, also known as Community Diagnosis.
 *   It involves the collection, assessment, and interpretation of data to create a clear picture of the health status.
 *   **Data required:**
     *   Population demographics (Age/Sex structure).
@@ -46,7 +46,7 @@ The cycle consists of **8 major steps**,:
 *   Without clear targets, there is haphazard activity and waste of funds.
 *   **Objectives:** Planned endpoints of all activities; they are precise and concerned with the problem itself.
 *   **Goals:** Ultimate desired state towards which objectives are directed; not constrained by time or resources (e.g., Health for All).
-*   **Targets:** Discrete activities to measure the attainment of objectives (e.g., [[IMR]] reduction to 25/1000).
+*   **Targets:** Discrete activities to measure the attainment of objectives (e.g., [[Indicators of Health\|IMR]] reduction to 25/1000).
 
 #### **3. Assessment of Resources**
 *   Implies the evaluation of **Manpower, Money, Materials**, skills, knowledge, and time needed vs. what is available.
@@ -69,7 +69,7 @@ The cycle consists of **8 major steps**,:
 *   This stage depends on effective organization.
 *   **Key components:**
     *   Definition of roles and tasks.
-    *   Selection, training, motivation, and supervision of [[Health Manpower]].
+    *   Selection, training, motivation, and supervision of Health Manpower.
     *   Establishing communication channels.
 *   *Note:* Shortcomings often appear at this stage due to delays in supplies or inappropriate staff use.
 
@@ -101,9 +101,46 @@ The cycle consists of **8 major steps**,:
 ---
 
 ### **Clinical & Managerial Relevance**
-*   **District Health Officers:** Use this cycle to create the [[District Health Action Plan]] under [[National Health Mission]].
-*   **Hospital Administrators:** Use it to plan new wings (e.g., ICU) or introduce new protocols (e.g., [[Biomedical Waste Management]]).
+*   **District Health Officers:** Use this cycle to create the District Health Action Plan under [[National Health Mission]].
+*   **Hospital Administrators:** Use it to plan new wings (e.g., ICU) or introduce new protocols (e.g., [[Biomedical Waste Management Rules|Biomedical Waste Management]]).
 *   **Resource Allocation:** Helps prevent wastage by ensuring money and manpower are directed toward high-priority health burdens like [[Tuberculosis]] or [[Maternal Mortality]].
 
 ---
-**Previous:** [[Media in Health Education]]  **Next:** [[Health Committees in India]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

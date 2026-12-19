@@ -1,14 +1,13 @@
 ---
 status: pending
-tags: [Zoonoses, Rabies, PostExposureProphylaxis, AntiRabiesVaccine, CommunicableDiseases, CommunityMedicine]
+tags: []
 subject: Community Medicine
 topic: COMMUNICABLE DISEASES
 up: 74
 ---
 
-# [[COMMUNICABLE DISEASES]] > Common zoonotic diseases. Epidemiology and prevention of Rabies
+# Common zoonotic diseases. Epidemiology and prevention of Rabies
 
-# Common Zoonotic Diseases
 
 **Zoonoses** are defined as those diseases and infections which are naturally transmitted between vertebrate animals and man. They constitute a major public health problem, with over 150 diseases recognized as zoonotic.
 
@@ -17,11 +16,11 @@ up: 74
 Zoonoses can be classified based on the direction of transmission or the life cycle of the infecting organism.
 
 #### 1. Based on Direction of Transmission
-*   **[[Anthropozoonoses]]:** Infections transmitted from **animals to man**.
+*   **Anthropozoonoses:** Infections transmitted from **animals to man**.
     *   *Examples:* Rabies, Plague, Anthrax, Hydatid disease.
-*   **[[Zooanthroponoses]] (Reverse Zoonoses):** Infections transmitted from **man to animals**.
+*   **Zooanthroponoses (Reverse Zoonoses):** Infections transmitted from **man to animals**.
     *   *Examples:* Human Tuberculosis in cattle, Human diphtheria in calves.
-*   **[[Amphixenoses]]:** Infections maintained in both man and lower vertebrates that may be transmitted in **either direction**.
+*   **Amphixenoses:** Infections maintained in both man and lower vertebrates that may be transmitted in **either direction**.
     *   *Examples:* *Trypanosoma cruzi*, *Schistosoma japonicum*.
 
 #### 2. Based on Life Cycle (Epidemiological Classification)
@@ -30,8 +29,8 @@ Zoonoses can be classified based on the direction of transmission or the life cy
 | :--- | :--- | :--- |
 | **Direct Zoonoses** | Transmitted from infected vertebrate to susceptible host by direct contact, fomite, or mechanical vector. No developmental change of agent occurs. | [[Rabies]], [[Brucellosis]], [[Anthrax]] |
 | **Cyclo-Zoonoses** | Requires more than one vertebrate host species (but no invertebrate host) to complete the developmental cycle. | [[Taeniasis]], [[Echinococcosis]] |
-| **Meta-Zoonoses** | Transmitted biologically by invertebrate vectors. The agent multiplies or develops in the vector (Extrinsic incubation period). | [[Plague]], [[Arboviral infections]], [[Schistosomiasis]] |
-| **Sapro-Zoonoses** | Requires a vertebrate host and a non-animal developmental site (soil, organic matter, plants). | [[Mycoses]], [[Larva migrans]] |
+| **Meta-Zoonoses** | Transmitted biologically by invertebrate vectors. The agent multiplies or develops in the vector (Extrinsic incubation period). | [[Plague]], Arboviral infections, [[Schistosomiasis]] |
+| **Sapro-Zoonoses** | Requires a vertebrate host and a non-animal developmental site (soil, organic matter, plants). | Mycoses, Larva migrans |
 
 > **Mnemonic for Bacterial Zoonoses:** **B-PLAGUE**
 > **B**rucellosis
@@ -51,7 +50,7 @@ Zoonoses can be classified based on the direction of transmission or the life cy
 ### 1. Epidemiological Determinants
 
 **A. Agent Factors**
-*   **Agent:** [[Lyssavirus type 1]] (Family: *Rhabdoviridae*). It is a bullet-shaped, neurotropic RNA virus.
+*   **Agent:** [[Rabies\|Lyssavirus type 1]] (Family: *Rhabdoviridae*). It is a bullet-shaped, neurotropic RNA virus.
 *   **Resistance:** The virus is rapidly inactivated by sunlight, heat, and disinfectants (soap, ethanol, iodine).
 *   **Virus Types:**
     *   *Street Virus:* Freshly isolated from natural cases; variable incubation period; produces Negri bodies.
@@ -83,7 +82,6 @@ Zoonoses can be classified based on the direction of transmission or the life cy
 
 ---
 
-# Prevention of Rabies
 
 Prevention is based on **Post-Exposure Prophylaxis (PEP)**, as there is no cure once symptoms manifest. Every animal bite should be treated as a medical emergency.
 
@@ -91,7 +89,7 @@ Prevention is based on **Post-Exposure Prophylaxis (PEP)**, as there is no cure 
 **This is the most important step.**
 *   **Immediate Washing:** Flush and wash the wound with plenty of soap and running water for at least **15 minutes**.
 *   **Chemical Treatment:** Apply virucidal agents like 70% alcohol or Povidone-Iodine.
-*   **Suturing:** **Avoided** if possible. If necessary, suture loosely only after infiltrating [[Rabies Immunoglobulin]] (RIG) around the wound.
+*   **Suturing:** **Avoided** if possible. If necessary, suture loosely only after infiltrating Rabies Immunoglobulin (RIG) around the wound.
 
 ### Step 2: Categorization of Exposure & Management
 Decide the treatment based on the severity of contact.
@@ -138,4 +136,41 @@ Modern Cell Culture Vaccines (CCV) are used (e.g., Purified Chick Embryo Cell Va
     *   *Schedule:* Days 0, 7, and 21 (or 28).
 
 ---
-**Previous:** [[Insect borne diseases. Explain lymphatic filariasis. Add a note on its control programme]]  **Next:** [[Describe in detail the post – exposure prophylaxis of human rabies]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

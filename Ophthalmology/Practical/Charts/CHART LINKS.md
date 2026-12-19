@@ -1,0 +1,19 @@
+- **OSCE 1 and 2:** Hordeolum = [[Hordeolum Internum vs Hordeolum Externum#Comparison Hordeolum Externum vs. Hordeolum Internum]]
+   - Risk Factor = [[Hordeolum Internum vs Hordeolum Externum#Etiology]] 
+- **OSCE 3:** Chalazion = [[Chalazion]]
+   - Signs = [[Chalazion#Signs]]
+- **OSCE 4:** Bacterial Ulcerative Blepharitis = [[Blepharitis]]
+  - see table
+  - Coagulase +ve staph 
+  - mangement = [[Blepharitis#Management]]
+- **OSCE 5:** Squamous Blepharitis = [[Blepharitis]]
+  - management = [[Blepharitis#Management]]
+- **OSCE 6:** Ptosis left eye = [[Ptosis]]
+   - Management = [[Ptosis#Management]]
+   - Classification = [[Ptosis#Classification of Ptosis]]
+   - Treatment = [[Ptosis#Surgical Approaches based on Evaluation]]
+- **OSCE 7:** Parasitic Blepharitis = [[Parasitic Blepharitis]] 
+   - Signs: 
+   - Organism = Crab louse/head louse 
+   - management: 
+- **OSCE 8:** Senile Entroopion = [[Entropion and Ectropion#Classification and Etiology]]

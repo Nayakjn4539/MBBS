@@ -1,21 +1,21 @@
 ---
 status: pending
-tags: [Fluorosis, Dental_Fluorosis, Skeletal_Fluorosis, Nalgonda_Technique, Nutrition_and_Health, Public_Health, Environmental_Health]
+tags: []
 subject: Community medicine - kpark
 topic: Nutrition And Health
 up: 130
 ---
 
-# [[Nutrition And Health]] > Fluorosis
+# Fluorosis
 
 ### **Fluorosis (Dental and Skeletal)**
 
-[[Fluorine]] is often described as a **"double-edged sword"**. It is an essential element for the normal mineralization of bones and the formation of dental enamel, but ingestion in excess or deficiency leads to pathological states.
+[[Fluorosis\|Fluorine]] is often described as a **"double-edged sword"**. It is an essential element for the normal mineralization of bones and the formation of dental enamel, but ingestion in excess or deficiency leads to pathological states.
 
 ### **Epidemiological Determinants**
 
 **1. Agent Factors**
-*   **Source:** The major source is [[Drinking water]].
+*   **Source:** The major source is Drinking water.
 *   **Food Sources:** Sea fish, cheese, and tea are rich in fluorides.
 *   **Body Distribution:** About 96% of fluoride in the body is found in bones and teeth.
 *   **Safe Levels:** The recommended level of fluoride in drinking water in India is **0.5 to 0.8 mg/L**. In temperate climates (where water intake is lower), the optimum is 1–2 mg/L.
@@ -36,10 +36,10 @@ The biological effects of fluoride depend heavily on its concentration in drinki
 
 | Fluoride Concentration (mg/L) | Effect on Health |
 | :--- | :--- |
-| **< 0.5** | **[[Dental Caries]]** (Deficiency) |
+| **< 0.5** | **Dental Caries** (Deficiency) |
 | **0.5 – 0.8** | **Optimum** (Prevents caries, strong bones) |
-| **> 1.5** | **[[Dental Fluorosis]]** (Mottling of enamel) |
-| **3.0 – 6.0** | **[[Skeletal Fluorosis]]** |
+| **> 1.5** | **Dental Fluorosis** (Mottling of enamel) |
+| **3.0 – 6.0** | **Skeletal Fluorosis** |
 | **> 10.0** | **Crippling Fluorosis** |
 
 ---
@@ -95,7 +95,7 @@ Fluorosis is irreversible; therefore, prevention is the only cure.
 **1. Changing the Water Source**
 *   Switch to surface water (rivers/reservoirs) which generally has lower fluoride than groundwater (wells).
 
-**2. Chemical Treatment ([[Nalgonda Technique]])**
+**2. Chemical Treatment (Nalgonda Technique)**
 Developed by NEERI (National Environmental Engineering Research Institute), Nagpur. It involves adding chemicals in a specific **sequence** to precipitate fluoride:
 1.  **Lime** (Calcium oxide)
 2.  **Alum** (Aluminum sulphate) - *Major agent*
@@ -130,4 +130,41 @@ Developed by NEERI (National Environmental Engineering Research Institute), Nagp
 *   **Public Health:** In areas with high fluoride, **defluoridation** is a level of **primary prevention** (specific protection). Conversely, in areas with low fluoride (<0.5 mg/L), **fluoridation** is done to prevent dental caries.
 
 ---
-**Previous:** [[Iodine Deficiency Disorders]]  **Next:** [[Lathyrism]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

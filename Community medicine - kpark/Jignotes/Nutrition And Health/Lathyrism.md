@@ -1,30 +1,28 @@
 ---
 status: pending
-tags: [Lathyrism, Neurolathyrism, BOAA, KhesariDal, PublicHealth, Nutrition, Toxicology]
+tags: []
 subject: Community medicine - kpark
 topic: Nutrition And Health
 up: 131
 ---
 
-# [[Nutrition And Health]] > Lathyrism
-
-### **Lathyrism**
+# Lathyrism
 
 **Lathyrism** is a paralyzing disease of humans and animals caused by the excessive consumption of the pulse ***Lathyrus sativus***. It is a classic example of a food-borne disease caused by naturally occurring toxins.
 
 It is classified into two types:
 1.  **[[Neurolathyrism]]:** Affects humans, impacting the nervous system.
-2.  **[[Osteolathyrism]] (Odoratism):** Affects animals, causing pathological changes in bones and skeletal deformities.
+2.  **Osteolathyrism (Odoratism):** Affects animals, causing pathological changes in bones and skeletal deformities.
 
 ---
 
 ### **Epidemiological Determinants**
 
 #### **1. Agent Factors**
-*   **The Pulse:** *Lathyrus sativus*, commonly known as **[[Khesari Dhal]]**, Teora dhal, or Lak dhal.
+*   **The Pulse:** *Lathyrus sativus*, commonly known as **Khesari Dhal**, Teora dhal, or Lak dhal.
     *   It is a hardy crop, grows in drought conditions, and is very cheap.
     *   **Appearance:** Seeds have a characteristic **triangular shape** and grey color. When dehusked, it resembles red gram or Bengal gram and is often used to adulterate them.
-*   **The Toxin:** The neurotoxin identified is **[[BOAA]]** (Beta-Oxalyl-Amino-Alanine).
+*   **The Toxin:** The neurotoxin identified is **BOAA** (Beta-Oxalyl-Amino-Alanine).
     *   Characteristics: It is **water-soluble** (this property is used for detoxification).
     *   It interferes with the neurotransmitters in the spinal cord.
 
@@ -41,7 +39,7 @@ It is classified into two types:
 
 ### **Clinical Features**
 
-The disease is a **Crippling disease of the Nervous System** characterized by gradually developing **[[Spastic Paralysis]]** of the lower limbs (Upper Motor Neuron lesion).
+The disease is a **Crippling disease of the Nervous System** characterized by gradually developing **Spastic Paralysis** of the lower limbs (Upper Motor Neuron lesion).
 
 The disease manifests in **5 progressive stages**:
 
@@ -72,7 +70,7 @@ There is no cure once permanent damage occurs, but the following interventions a
 **3. Removal of Toxin (Detoxification)**
 Since the toxin (BOAA) is water-soluble, it can be removed by:
 *   **Steeping Method:** Soaking the pulse in hot water for 2 hours, draining the water, and drying the pulse. *Disadvantage:* Loss of vitamins/minerals.
-*   **[[Parboiling]]:** Soaking in **lime water** overnight followed by boiling. This destroys the toxin and trypsin inhibitors.
+*   **Parboiling:** Soaking in **lime water** overnight followed by boiling. This destroys the toxin and trypsin inhibitors.
 
 **4. Genetic Approach**
 *   Cultivation of low-toxin varieties of *Lathyrus* (strains containing very low levels of toxin, e.g., Pusa-24).
@@ -96,4 +94,41 @@ Since the toxin (BOAA) is water-soluble, it can be removed by:
     *   **C** - Crawler
 
 ---
-**Previous:** [[Fluorosis]]  **Next:** [[Balanced Diet and RDA]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

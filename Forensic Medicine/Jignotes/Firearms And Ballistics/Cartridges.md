@@ -5,8 +5,7 @@ subject: Forensic Medicine
 topic: Firearms And Ballistics
 up: 94
 ---
-
-# [[Firearms And Ballistics]] > Cartridges
+# Cartridges
 
 ### **Cartridge (Ammunition)**
 
@@ -28,7 +27,7 @@ A typical cartridge consists of four (or five in shotguns) main components:
 5.  **Wad** (Specific to Shotguns)
 
 #### **1. Cartridge Case**
-*   **Material:** Usually made of brass (copper + zinc) for rifled firearms; paper or plastic tube with a brass base for [[shotguns]].
+*   **Material:** Usually made of brass (copper + zinc) for rifled firearms; paper or plastic tube with a brass base for shotguns.
 *   **Function:**
     *   It holds all components together.
     *   **Obturation:** It expands upon firing to seal the breech against the escape of high-pressure gases backward.
@@ -41,7 +40,7 @@ A typical cartridge consists of four (or five in shotguns) main components:
 #### **2. Primer (Percussion Cap)**
 *   **Location:** Situated at the center of the base (Center-fire) or inside the rim (Rim-fire).
 *   **Function:** It contains a highly sensitive explosive mixture that ignites when struck by the **firing pin**. It acts as the "spark" to ignite the main gunpowder.
-*   **Composition:** Crucial for detecting [[Gunshot Residue]] (GSR).
+*   **Composition:** Crucial for detecting Gunshot Residue (GSR).
     *   **Lead Styphnate** (Initiator)
     *   **Barium Nitrate** (Oxidizer)
     *   **Antimony Sulphide** (Fuel)
@@ -75,7 +74,7 @@ A typical cartridge consists of four (or five in shotguns) main components:
     *   **Separation:** Prevents mixing of powder and shot.
     *   **Gas Seal:** Prevents gas leakage (obturation) to ensure maximum force pushes the pellets.
     *   **Lubrication:** Cleans the barrel during exit.
-*   **Medicolegal Importance:** It acts as a secondary missile at close range and can help determine the **range of fire** and the **gauge** of the weapon,.
+*   **Medicolegal Importance:** It acts as a secondary missile at close range and can help determine the **range of fire** and the **gauge** of the weapon.
 
 ---
 
@@ -95,7 +94,7 @@ A typical cartridge consists of four (or five in shotguns) main components:
 ### **Medicolegal Importance of Cartridges**
 
 #### **1. Identification of the Weapon**
-The fired [[cartridge case]] is often found at the scene of the crime (especially in automatic weapons) and provides distinct "ballistic fingerprints":
+The fired cartridge case is often found at the scene of the crime (especially in automatic weapons) and provides distinct "ballistic fingerprints":
 *   **Firing Pin Impression:** A dent on the primer cup; unique to the weapon.
 *   **Breech Face Markings:** Marks impressed on the base of the cartridge by the backward thrust against the breech block.
 *   **Extractor and Ejector Marks:** Scratches on the rim or groove caused by the mechanism ejecting the shell.
@@ -110,9 +109,43 @@ The fired [[cartridge case]] is often found at the scene of the crime (especiall
 *   **Marking:** Scratch identification initials on the **inside** of the open end or near the mouth, never on the base (head) where microscopic evidence resides.
 *   **Preservation:** Wrap individually in cotton and pack in cardboard boxes.
 
----
-
-tags: #cartridge #ballistics #forensic_medicine #firearms #gunshot_residue #medicolegal_autopsy
 
 ---
-**Previous:** [[Choking in Firearms]]  **Next:** [[Bullets]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

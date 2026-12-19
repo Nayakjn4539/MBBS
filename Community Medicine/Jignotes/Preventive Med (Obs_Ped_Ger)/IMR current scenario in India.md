@@ -1,23 +1,23 @@
 ---
 status: pending
-tags: [IMR, InfantMortalityRate, PreventivePediatrics, MCH_Indicators, PublicHealthStatistics, NationalHealthMission]
+tags: []
 subject: Community Medicine
 topic: PREVENTIVE MEDICINE IN OBSTETRICS, PAEDIATRICS AND GERIATRICS
 up: 265
 ---
 
-# [[PREVENTIVE MEDICINE IN OBSTETRICS, PAEDIATRICS AND GERIATRICS]] > IMR current scenario in India
+# PREVENTIVE MEDICINE IN OBSTETRICS, PAEDIATRICS AND GERIATRICS > IMR current scenario in India
 
 ### Infant Mortality Rate (IMR): Current Scenario in India
 
 **Definition**
-[[Infant Mortality Rate (IMR)]] is defined as the number of deaths of children less than **one year** of age per **1000 live births** in a given year.
+[[Indicators of Health\|Infant Mortality Rate (IMR)]] is defined as the number of deaths of children less than **one year** of age per **1000 live births** in a given year.
 *   **Formula:**
     $$IMR = \frac{\text{Number of deaths of children < 1 year in a year}}{\text{Number of live births in the same year}} \times 1000$$
 
 **Significance:**
 *   It is considered a sensitive indicator of the **health status** of a community.
-*   It reflects the **socio-economic development** and the effectiveness of [[Maternal and Child Health (MCH)]] services.
+*   It reflects the **socio-economic development** and the effectiveness of Maternal and Child Health (MCH) services.
 *   It is one of the best predictors of state failure.
 
 ---
@@ -90,9 +90,9 @@ The causes are generally multifactorial, usually grouped into Neonatal (0-28 day
 
 ### Key Interventions for Reduction
 
-1.  **Promotion of Institutional Deliveries:** Through schemes like [[Janani Suraksha Yojana (JSY)]] and [[Janani Shishu Suraksha Karyakram (JSSK)]] to ensure skilled attendance at birth.
+1.  **Promotion of Institutional Deliveries:** Through schemes like [[National Family Welfare Program|Janani Suraksha Yojana (JSY)]] and [[Janani Shishu Suraksha Karyakram\|Janani Shishu Suraksha Karyakram (JSSK)]] to ensure skilled attendance at birth.
 2.  **Newborn Care:** Establishment of **Special Newborn Care Units (SNCUs)** and Newborn Care Corners (NBCCs).
-3.  **Home Based Newborn Care (HBNC):** Performed by [[ASHA]] workers to identify danger signs early.
+3.  **Home Based Newborn Care (HBNC):** Performed by [[Accredited Social Health Activist|ASHA]] workers to identify danger signs early.
 4.  **Immunization:** Strengthening coverage through **Mission Indradhanush** to prevent vaccine-preventable diseases.
 5.  **Nutrition:** Promotion of **Exclusive Breastfeeding** for the first 6 months and appropriate complementary feeding.
 6.  **Nutritional Rehabilitation Centers (NRCs):** For management of Severe Acute Malnutrition (SAM).
@@ -101,4 +101,41 @@ The causes are generally multifactorial, usually grouped into Neonatal (0-28 day
 > Flowchart showing the decline of IMR in India from 1947 to present day vs Targets
 
 ---
-**Previous:** [[Birth preparedness and complication readiness]]  **Next:** [[Facility based newborn care]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

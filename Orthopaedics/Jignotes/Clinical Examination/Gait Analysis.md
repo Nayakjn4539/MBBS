@@ -1,12 +1,12 @@
 ---
 status: pending
-tags: [Gait, ClinicalExamination, Orthopedics, TrendelenburgGait, FootDrop, AntalgicGait, CerebralPalsy, NeuromuscularDisorders]
+tags: []
 subject: Orthopaedics
 topic: Clinical Examination
 up: 218
 ---
 
-# [[Clinical Examination]] > Gait Analysis
+# Gait Analysis
 
 ### Definition
 **Gait** is defined as a rhythmic, forward propulsive, coordinated movement of the body. It relies on the integrated function of the [[Central Nervous System]], [[Peripheral Nervous System]], labyrinthine function, and a healthy musculoskeletal system (bones, joints, and muscles).
@@ -39,33 +39,33 @@ This phase occurs when the foot is off the ground and moving forward.
 Abnormalities in gait can result from pain, muscle weakness, bony deformity, joint stiffness, or neurological disorders.
 
 #### 1. Pain-Related Gait
-*   **[[Antalgic Gait]] (Painful Gait):**
+*   **Antalgic Gait (Painful Gait):**
     *   **Mechanism:** The patient minimizes the time spent in the **stance phase** on the affected (painful) side to reduce weight-bearing. The body weight is shifted quickly to the normal leg.
     *   **Appearance:** A "dot-dash" rhythm; a short step on the affected side and a regular step on the normal side.
     *   **Causes:** Trauma, acute infection (e.g., [[Septic Arthritis]]), osteoarthritis, or any painful condition of the lower limb.
 
 #### 2. Neuromuscular Gaits
-*   **[[Trendelenburg Gait]] (Abductor Lurch):**
-    *   **Mechanism:** Weakness of the hip abductors ([[Gluteus Medius]] and Minimus). Normally, these muscles stabilize the pelvis during the single-leg stance. When weak, the pelvis drops to the opposite (unaffected) side.
+*   **Trendelenburg Gait (Abductor Lurch):**
+    *   **Mechanism:** Weakness of the hip abductors (Gluteus Medius and Minimus). Normally, these muscles stabilize the pelvis during the single-leg stance. When weak, the pelvis drops to the opposite (unaffected) side.
     *   **Appearance:** The patient lurches (leans) the trunk towards the **affected** side to shift the center of gravity and prevent the pelvic drop.
-    *   **Causes:** Polio, [[Fracture Neck of Femur]], superior gluteal nerve injury.
-*   **[[Waddling Gait]]:**
+    *   **Causes:** Polio, Fracture Neck of Femur, superior gluteal nerve injury.
+*   **Waddling Gait:**
     *   **Mechanism:** Bilateral weakness of hip abductors or hip dislocation.
     *   **Appearance:** The trunk is thrown from side to side with each step (like a duck).
-    *   **Causes:** Bilateral [[Developmental Dysplasia of the Hip]] (DDH), muscular dystrophy.
-*   **[[High-Stepping Gait]] (Foot Drop Gait):**
-    *   **Mechanism:** Weakness or paralysis of the ankle dorsiflexors (mainly [[Tibialis Anterior]]).
+    *   **Causes:** Bilateral [[Developmental Dysplasia of Hip|Developmental Dysplasia of the Hip]] (DDH), muscular dystrophy.
+*   **High-Stepping Gait (Foot Drop Gait):**
+    *   **Mechanism:** Weakness or paralysis of the ankle dorsiflexors (mainly Tibialis Anterior).
     *   **Appearance:** The patient lifts the leg higher than normal during the swing phase to allow the dropped foot to clear the ground. The foot may "slap" the ground at heel strike.
-    *   **Causes:** [[Common Peroneal Nerve]] palsy, Sciatic nerve injury, Polio, Leprosy.
-*   **[[Hand-Knee Gait]] (Quadriceps Gait):**
-    *   **Mechanism:** Weakness of the [[Quadriceps]] muscle.
+    *   **Causes:** Common Peroneal Nerve palsy, Sciatic nerve injury, Polio, Leprosy.
+*   **Hand-Knee Gait (Quadriceps Gait):**
+    *   **Mechanism:** Weakness of the Quadriceps muscle.
     *   **Appearance:** The patient supports the knee anteriorly with their hand when taking weight on the affected leg to prevent the knee from buckling (giving way).
     *   **Causes:** Polio, Quadriceps tendon rupture.
 *   **Scissoring Gait:**
     *   **Mechanism:** Spasticity of the hip adductors.
     *   **Appearance:** The legs cross in front of each other during walking due to severe adduction.
     *   **Causes:** [[Cerebral Palsy]] (Spastic Diplegia).
-*   **[[Ataxic Gait]]:**
+*   **Ataxic Gait:**
     *   **Mechanism:** Loss of balance or proprioception.
     *   **Appearance:** Irregular, broad-based gait with uncontrollable staggering.
     *   **Causes:** Cerebellar pathology, posterior column lesions.
@@ -77,9 +77,9 @@ Abnormalities in gait can result from pain, muscle weakness, bony deformity, joi
     *   **Mechanism:** Loss of motion at the hip joint.
     *   **Appearance:** The patient lifts the pelvis and swings the entire leg forward in one piece. Forward-backward movement of the lumbar spine is used for propulsion.
     *   **Causes:** Ankylosis (Bony or Fibrous), Tuberculosis of the hip.
-*   **[[Alderman's Gait]]:**
+*   **Alderman's Gait:**
     *   **Appearance:** The patient walks with small steps and a rigid, straight back to avoid jarring the spine.
-    *   **Causes:** [[Tuberculosis of the Spine]] (Pott’s Disease) or other painful spinal conditions.
+    *   **Causes:** Tuberculosis of the Spine (Pott’s Disease) or other painful spinal conditions.
 
 #### 4. Cerebral Palsy Specific Gaits
 Specific patterns seen in CP due to combinations of spasticity and weakness:
@@ -117,4 +117,41 @@ Specific patterns seen in CP due to combinations of spasticity and weakness:
 *   **H**igh stepping (Foot drop)
 
 ---
-**Previous:** [[Examination of Peripheral Nerves]]  **Next:** [[X-ray Views for Specific Fractures]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

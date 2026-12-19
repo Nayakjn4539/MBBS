@@ -1,12 +1,10 @@
 ---
 status: pending
-tags: [Renal_Osteodystrophy, Rugger_Jersey_Spine, Secondary_Hyperparathyroidism, Chronic_Kidney_Disease, Osteosclerosis, Metabolic_Bone_Disease]
+tags: []
 subject: Orthopaedics
 topic: Metabolic Bone Diseases
 up: 139
 ---
-
-# [[Metabolic Bone Diseases]] > Renal Osteodystrophy
 
 # Renal Osteodystrophy
 
@@ -29,7 +27,7 @@ The skeletal changes are primarily driven by the kidneys' inability to maintain 
 
 ### Clinical Features
 The clinical presentation varies by age:
-*   **Children (Renal Rickets):** Growth retardation, bone deformities (e.g., [[Genu Valgum]]), and slipped epiphysis.
+*   **Children (Renal Rickets):** Growth retardation, bone deformities (e.g., Genu Valgum), and slipped epiphysis.
 *   **Adults:** Bone pain, muscle weakness (proximal myopathy), and pathological fractures.
 *   **General:** Pruritus (itching) due to calcium-phosphate deposition in skin, and metastatic calcification in soft tissues.
 
@@ -39,7 +37,7 @@ The clinical presentation varies by age:
 While renal osteodystrophy affects the entire skeleton, the most characteristic and exam-relevant sign is found in the vertebral column.
 
 #### 1. Rugger Jersey Spine
-This is the pathognomonic radiological sign of [[Osteosclerosis]] associated with [[Renal Osteodystrophy]].
+This is the pathognomonic radiological sign of Osteosclerosis associated with Renal Osteodystrophy.
 
 *   **Appearance:** On lateral X-rays of the lumbar spine, the vertebrae show alternating bands of density.
 *   **Pattern:**
@@ -63,7 +61,7 @@ This is the pathognomonic radiological sign of [[Osteosclerosis]] associated wit
 ### Laboratory Findings
 Differentiation from other metabolic bone disorders is crucial.
 
-| Parameter | [[Renal Osteodystrophy]] | [[Nutritional Rickets]]/[[Osteomalacia]] | [[Primary Hyperparathyroidism]] | [[Osteoporosis]] |
+| Parameter | Renal Osteodystrophy | Nutritional Rickets/Osteomalacia | [[Hyperparathyroidism#Primary Hyperparathyroidism\|Primary Hyperparathyroidism]] | [[Osteoporosis]] |
 | :--- | :--- | :--- | :--- | :--- |
 | **Serum Calcium** | **Low** or Normal | Low or Normal | **High** | Normal |
 | **Serum Phosphate** | **High** (Retention) | Low | Low | Normal |
@@ -86,7 +84,44 @@ Treatment is primarily medical, addressing the underlying renal failure.
 *   **Orthopedic Intervention:** Correction of severe deformities (e.g., osteotomy) is usually deferred until the metabolic status is stabilized, often after renal transplantation.
 
 **Clinical Implications:**
-Patients with [[Renal Osteodystrophy]] have poor bone quality. Internal fixation of fractures may be difficult due to poor screw purchase in the osteopenic/sclerotic bone. Fracture healing may be delayed.
+Patients with Renal Osteodystrophy have poor bone quality. Internal fixation of fractures may be difficult due to poor screw purchase in the osteopenic/sclerotic bone. Fracture healing may be delayed.
 
 ---
-**Previous:** [[Paget's Disease of Bone]]  **Next:** [[Fluorosis]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

@@ -1,17 +1,15 @@
 ---
 status: pending
-tags: [ophthalmia_neonatorum, neonatal_conjunctivitis, gonococcal_conjunctivitis, chlamydia_trachomatis, credes_method, ophthalmology, conjunctiva, pediatric_ophthalmology]
+tags: []
 subject: Ophthalmology
 topic: Diseases Of Conjunctiva
 up: 45
 ---
 
-# [[Diseases Of Conjunctiva]] > Ophthalmia Neonatorum
-
 # Ophthalmia Neonatorum
 
 ### Definition
-[[Ophthalmia Neonatorum]] (neonatal conjunctivitis) is defined as bilateral inflammation of the [[conjunctiva]] occurring in an infant less than **30 days old**.
+Ophthalmia Neonatorum (neonatal conjunctivitis) is defined as bilateral inflammation of the conjunctiva occurring in an infant less than **30 days old**.
 *   Any discharge, even watery secretion, from an infant's eyes during the first week of life should be viewed with suspicion since tears are not secreted so early in life (tear production begins at 6 weeks).
 
 ### Etiology and Time of Onset
@@ -19,7 +17,7 @@ The causative agents can be identified based on the incubation period following 
 
 | Causative Agent | Incubation Period | Clinical Characteristics | Notes |
 | :--- | :--- | :--- | :--- |
-| **Chemical** | **< 24 hours** (usually 6 hrs) | Mild conjunctival hyperaemia, watering. | Due to [[Silver nitrate]] (Credé’s method) or antibiotics used for prophylaxis. Self-limiting. |
+| **Chemical** | **< 24 hours** (usually 6 hrs) | Mild conjunctival hyperaemia, watering. | Due to Silver nitrate (Credé’s method) or antibiotics used for prophylaxis. Self-limiting. |
 | **Gonococcal** ([[Neisseria gonorrhoeae]]) | **2–5 days** (Hyperacute) | Hyperacute, copious **purulent** discharge, marked chemosis, lid swelling. | Most severe form; can invade intact corneal epithelium causing perforation. |
 | **Bacterial** (Other) | **4–7 days** | Mucopurulent discharge, lid edema. | *Staph. aureus*, *Strep. pneumoniae*, *Haemophilus*, *Pseudomonas*. |
 | **Viral** ([[Herpes Simplex Virus]]) | **5–7 days** (or up to 2 weeks) | Blepharoconjunctivitis, keratitis, vesicular lesions on lid. | Usually HSV-2 from birth canal. |
@@ -42,7 +40,7 @@ The causative agents can be identified based on the incubation period following 
     *   Marked **chemosis** (conjunctival swelling) and intense congestion.
     *   **Lid edema:** Lids are tense, swollen, and overhanging, making examination difficult.
     *   **Corneal involvement:** Because *N. gonorrhoeae* can penetrate intact corneal epithelium, there is a high risk of ulceration, perforation, and anterior staphyloma if untreated.
-    *   [[Pseudomembrane]] formation may occur.
+    *   [[Diphtheria|Pseudomembrane]] formation may occur.
 
 #### 2. Chlamydial Ophthalmia Neonatorum (Neonatal Inclusion Conjunctivitis)
 *   **Onset:** 5–14 days after birth.
@@ -74,7 +72,7 @@ The causative agents can be identified based on the incubation period following 
 
 ### Complications
 If untreated, ophthalmia neonatorum can lead to blindness.
-1.  **Corneal Ulceration:** Especially in Gonococcal infection. Can lead to perforation, adherent leucoma, or [[anterior staphyloma]].
+1.  **Corneal Ulceration:** Especially in Gonococcal infection. Can lead to perforation, adherent leucoma, or anterior staphyloma.
 2.  **Endophthalmitis:** Spread of infection internally.
 3.  **Secondary Glaucoma:** Due to anterior synechiae.
 4.  **Nystagmus:** Development of fixation is impaired due to corneal opacities (sensory deprivation).
@@ -86,7 +84,7 @@ Preventive measures are crucial (obstetric asepsis and ocular prophylaxis).
 2.  **Natal:** Aseptic delivery; cleaning the newborn's closed lids.
 3.  **Postnatal (Ocular Prophylaxis):**
     *   **Povidone-Iodine (2.5%):** Effective against bacteria, fungi, and viruses.
-    *   **Antibiotic Ointment:** 1% [[Tetracycline]] or 0.5% [[Erythromycin]] instilled immediately after birth.
+    *   **Antibiotic Ointment:** 1% [[Antibacterials that Cause misreading of m-RNA|Tetracycline]] or 0.5% [[Erythromycin]] instilled immediately after birth.
     *   **Credé’s Method (Historical):** Instillation of 1 drop of 1% **Silver Nitrate**. *Disadvantage:* Causes chemical conjunctivitis in 90% of cases; largely obsolete now.
 
 ### Treatment
@@ -110,4 +108,41 @@ Treatment depends on the causative organism identified by smear/culture. **In se
 > *   Remember: **"C-G-B-H-C"** - **C**hemical **G**irls **B**uy **H**igh **C**hoice.
 
 ---
-**Previous:** [[Membranous Conjunctivitis]]  **Next:** [[Trachoma]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

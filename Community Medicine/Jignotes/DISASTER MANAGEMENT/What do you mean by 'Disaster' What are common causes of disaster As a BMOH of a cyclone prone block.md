@@ -1,12 +1,12 @@
 ---
 status: pending
-tags: [DisasterManagement, BMOH, CyclonePreparedness, Triage, PublicHealth]
+tags: []
 subject: Community Medicine
 topic: DISASTER MANAGEMENT
 up: 339
 ---
 
-# [[DISASTER MANAGEMENT]] > What do you mean by 'Disaster'? What are common causes of disaster? As a BMOH of a cyclone prone block how will you proceed for preparedness to tackle the impending disaster in your block?
+# What do you mean by 'Disaster'? What are common causes of disaster? As a BMOH of a cyclone prone block how will you proceed for preparedness to tackle the impending disaster in your block?
 
 ### Definition of Disaster
 
@@ -29,14 +29,14 @@ $$ \text{Disaster} = \text{Hazard} \times \text{Vulnerability} $$
 Disasters are broadly classified based on their origin into Natural and Man-made (Human-induced).
 
 **1. Natural Disasters**
-*   **Geophysical:** [[Earthquakes]], [[Tsunamis]], Volcanic eruptions, Landslides.
-*   **Meteorological:** [[Cyclones]], Hurricanes, Tornadoes, Storms.
-*   **Hydrological:** [[Floods]] (Flash floods), Avalanches.
-*   **Climatological:** [[Drought]], Heat waves, Cold waves, Forest wildfires.
+*   **Geophysical:** Earthquakes, Tsunamis, Volcanic eruptions, Landslides.
+*   **Meteorological:** Cyclones, Hurricanes, Tornadoes, Storms.
+*   **Hydrological:** Floods (Flash floods), Avalanches.
+*   **Climatological:** Drought, Heat waves, Cold waves, Forest wildfires.
 *   **Biological:** Epidemics (e.g., [[COVID-19]], Cholera), Insect infestations (Locusts).
 
 **2. Man-Made (Human-Induced) Disasters**
-*   **Technological:** Industrial accidents (e.g., [[Bhopal Gas Tragedy]]), Nuclear explosions (e.g., Chernobyl), Chemical spills.
+*   **Technological:** Industrial accidents (e.g., [[Methyl Isocyanate 1|Bhopal Gas Tragedy]]), Nuclear explosions (e.g., Chernobyl), Chemical spills.
 *   **Transport Accidents:** Major road, rail, air, or sea accidents.
 *   **Social/Political:** War, terrorism, riots, civil unrest, stampedes.
 *   **Complex Emergencies:** Displaced populations (Refugees).
@@ -53,14 +53,14 @@ Disasters are broadly classified based on their origin into Natural and Man-made
 As the **Block Medical Officer of Health (BMOH)**, the primary objective during the **Warning Phase** (impending disaster) is to mobilize resources to minimize loss of life and prevent disease outbreaks. The plan of action includes:
 
 #### 1. Coordination and Communication (Command Post)
-*   **Control Room:** Activate a 24x7 [[Disaster Control Room]] at the Block Primary Health Centre (BPHC).
+*   **Control Room:** Activate a 24x7 Disaster Control Room at the Block Primary Health Centre (BPHC).
 *   **Inter-sectoral Coordination:** Establish direct communication links with the Block Development Officer (BDO), Police, and District administration.
 *   **Warning Dissemination:** Ensure cyclone warnings reach the remotest sub-centers using ASHAs and Anganwadi workers.
 
 #### 2. Resource Mobilization (Logistics)
 *   **Buffer Stock:** Ensure adequate stock of essential medicines.
-    *   **Essential Drugs:** IV fluids (Ringer Lactate, Normal Saline), [[ORS]] packets, Antibiotics, Paracetamol, Anti-snake venom (ASV), Tetanus Toxoid.
-    *   **Disinfectants:** [[Bleaching powder]], Chlorine tablets (Halogen tablets) for water purification.
+    *   **Essential Drugs:** IV fluids (Ringer Lactate, Normal Saline), [[Acute Diarrhoeal Diseases|ORS]] packets, Antibiotics, Paracetamol, Anti-snake venom (ASV), Tetanus Toxoid.
+    *   **Disinfectants:** Bleaching powder, Chlorine tablets (Halogen tablets) for water purification.
     *   **Dressings:** Cotton, bandages, splints for trauma care.
 *   **Ambulance Services:** Ensure 108/102 ambulances are fueled and stationed at strategic points.
 
@@ -91,7 +91,43 @@ As the **Block Medical Officer of Health (BMOH)**, the primary objective during 
 **Clinical Relevance:**
 The most common disease reported in the post-disaster phase of a cyclone/flood is **Gastroenteritis**. Therefore, the foremost step for disease prevention is the **Chlorination of water** (maintaining residual chlorine > 0.7 mg/L).
 
----
 
 ---
-**Previous:** [[What is disaster Management in Relation to recent cyclone Amphan]]  **Next:** [[Enumerate different health hazards occur during and following flood. As a BMOH describe your prepare]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

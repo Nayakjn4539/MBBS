@@ -1,22 +1,16 @@
 ---
 status: pending
-tags: [screening, epidemiology, biostatistics, validity, sensitivity, specificity, public_health]
+tags: []
 subject: Community medicine - kpark
 topic: Screening For Disease
 up: 34
 ---
+# Sensitivity and Specificity
 
-# [[Screening For Disease]] > Sensitivity and Specificity
-
-### Sensitivity and Specificity
-
-[[Sensitivity]] and [[Specificity]] are inherent properties of a screening test that determine its **Validity** (Accuracy). They measure the ability of a test to distinguish between those who have the disease and those who do not.
+[[Sensitivity and Specificity|Sensitivity]] and Specificity are inherent properties of a screening test that determine its **Validity** (Accuracy). They measure the ability of a test to distinguish between those who have the disease and those who do not.
 
 #### 1. The 2x2 Contingency Table
 To calculate these values, we use a standard 2x2 table comparing the Screening Test results against a **Gold Standard** (Diagnostic Test).
-
-> [!warning] Diagram Alert
-> 2x2 table showing Disease Status (Diseased/Not Diseased) in columns and Test Result (Positive/Negative) in rows, labeling cells a (True Positive), b (False Positive), c (False Negative), and d (True Negative)
 
 | **Test Result** | **Disease Present** | **Disease Absent** | **Total** |
 | :--- | :---: | :---: | :---: |
@@ -39,13 +33,9 @@ To calculate these values, we use a standard 2x2 table comparing the Screening T
 
 *   **Clinical Relevance:**
     *   Used for **Screening**.
-    *   Essential for diseases where early detection is critical (e.g., [[Phenylketonuria]], [[Hypothyroidism]]).
-    *   Required for diseases that are fatal if missed (e.g., [[HIV]]).
+    *   Essential for diseases where early detection is critical (e.g., [[Phenylketonuria]], [[Physiology/Jignotes/Thyroid Gland/Hypothyroidism]]).
+    *   Required for diseases that are fatal if missed (e.g., [[HIV  AIDS|HIV]]).
     *   **Statistical Link:** Power of a test = Sensitivity ($1 - \beta$).
-
-> **Mnemonic:** **SN-OUT**
-> **S**e**N**sitive test, when **N**egative, rules **OUT** the disease. (Because false negatives are rare).
-
 ---
 
 #### 3. Specificity (True Negative Rate)
@@ -61,15 +51,10 @@ To calculate these values, we use a standard 2x2 table comparing the Screening T
 
 *   **Clinical Relevance:**
     *   Used for **Confirmation/Diagnosis**.
-    *   Essential when the treatment is toxic, invasive, or expensive (e.g., [[Chemotherapy]] for Cancer).
+    *   Essential when the treatment is toxic, invasive, or expensive (e.g., [[Germ cell tumours of ovary#Chemotherapy|Chemotherapy]] for Cancer).
     *   High specificity avoids labeling healthy people as diseased (prevents stigmatization).
     *   **Statistical Link:** Type I Error ($\alpha$) = $1 - \text{Specificity}$.
-
-> **Mnemonic:** **SP-IN**
-> **SP**ecific test, when **P**ositive, rules **IN** the disease. (Because false positives are rare).
-
 ---
-
 #### 4. Relationship Between Sensitivity and Specificity
 They are **inversely proportional**. You cannot increase one without decreasing the other (unless you change the test entirely).
 
@@ -79,24 +64,38 @@ They are **inversely proportional**. You cannot increase one without decreasing 
 
 > [!warning] Diagram Alert
 > Two overlapping bell curves representing 'Healthy' and 'Diseased' populations with a vertical line moving left or right to show changing cut-off points
-
-*   **[[ROC Curve]] (Receiver Operating Characteristic):**
+```mermaid
+%%{init: {
+  "theme": "dark",
+  "themeVariables": {
+    "xyChart": {
+      "plotColorPalette": "#4CAF50, #F44336, #FFEB3B"
+    }
+  }
+} }%%
+xychart-beta
+    title "Screening Cut-offs: Healthy vs Diseased"
+    x-axis "Test Values" ["60", "70", "80", "90", "100", "110 (Cut-off A)", "120 (Cut-off B)", "130 (Cut-off C)", "140", "150", "160", "170", "180"]
+    y-axis "Population Density" 0.0 --> 1.0
+    line [0.01, 0.05, 0.24, 0.54, 0.80, 0.54, 0.24, 0.05, 0.01, 0.00, 0.00, 0.00, 0.00]
+    line [0.00, 0.00, 0.00, 0.00, 0.01, 0.05, 0.24, 0.54, 0.80, 0.54, 0.24, 0.05, 0.01]
+    bar [0.00, 0.00, 0.00, 0.00, 0.00, 0.00, 0.90, 0.00, 0.00, 0.00, 0.00, 0.00, 0.00]
+```
+*   **ROC Curve (Receiver Operating Characteristic):**
     *   A graphical plot of **Sensitivity (y-axis)** vs **1 – Specificity (x-axis)**.
     *   Used to determine the optimal cut-off point.
     *   The larger the area under the curve (AUC), the better the test.
 
 ---
-
 #### 5. Combination of Tests
 Sometimes multiple tests are used to improve accuracy.
 
 | Mode | Procedure | Effect on Sensitivity | Effect on Specificity | Example |
 | :--- | :--- | :--- | :--- | :--- |
-| **Series** | Test A is done; if positive, Test B is done. | **Decreases** | **Increases** | HIV Testing: [[ELISA]] (Screening) followed by [[Western Blot]] (Confirmatory). |
+| **Series** | Test A is done; if positive, Test B is done. | **Decreases** | **Increases** | HIV Testing: [[Enzyme-Linked Immunosorbent Assay\|ELISA]] (Screening) followed by [[HIV  AIDS\|Western Blot]] (Confirmatory). |
 | **Parallel**| Test A and Test B are done simultaneously. | **Increases** | **Decreases** | Rapid assessment in emergency triage. |
 
 ---
-
 #### 6. Summary Comparison Table
 
 | Feature | Sensitivity | Specificity |
@@ -109,4 +108,41 @@ Sometimes multiple tests are used to improve accuracy.
 | **Statistical** | Power ($1 - \beta$) | $1 - \alpha$ (Type I error) |,,,,,,
 
 ---
-**Previous:** [[Concept and Criteria for Screening]]  **Next:** [[Predictive Values]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

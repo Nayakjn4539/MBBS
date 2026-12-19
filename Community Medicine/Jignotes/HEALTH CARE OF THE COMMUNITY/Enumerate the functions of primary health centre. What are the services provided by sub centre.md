@@ -1,16 +1,16 @@
 ---
 status: pending
-tags: [Primary_Health_Centre, Sub_Centre, Health_Care_Delivery, Public_Health_Infrastructure, Maternal_Child_Health]
+tags: []
 subject: Community Medicine
 topic: HEALTH CARE OF THE COMMUNITY
 up: 435
 ---
 
-# [[HEALTH CARE OF THE COMMUNITY]] > Enumerate the functions of primary health centre. What are the services provided by sub centre
+# Enumerate the functions of primary health centre. What are the services provided by sub centre
 
 ### Primary Health Centre (PHC)
 
-The [[Primary Health Centre]] is the basic structural unit of the public health services in developing countries like India. It acts as the **first contact point** between the village community and the Medical Officer.
+The [[Levels of Health Care|Primary Health Centre]] is the basic structural unit of the public health services in developing countries like India. It acts as the **first contact point** between the village community and the Medical Officer.
 
 #### Functions of Primary Health Centre (PHC)
 The functions of the PHC cover preventive, promotive, curative, and rehabilitative aspects of health care:
@@ -19,7 +19,7 @@ The functions of the PHC cover preventive, promotive, curative, and rehabilitati
     *   OPD services: 4 hours in the morning and 2 hours in the afternoon/evening.
     *   24-hour emergency services.
     *   In-patient services: Provision of **4–6 beds**.
-    *   Referral services to [[Community Health Centre]] (CHC) or District Hospital.
+    *   Referral services to Community Health Centre (CHC) or District Hospital.
 
 2.  **Maternal and Child Health (MCH) & Family Planning**:
     *   **Antenatal Care:** Early registration, minimum 3-4 checkups, high-risk pregnancy identification.
@@ -29,8 +29,8 @@ The functions of the PHC cover preventive, promotive, curative, and rehabilitati
     *   **Family Planning:** Counseling, provision of contraceptives (OCPs, Condoms, IUDs), and permanent methods like [[Tubectomy]] and [[Vasectomy]].
 
 3.  **Prevention and Control of Locally Endemic Diseases**:
-    *   Surveillance and management of diseases like [[Malaria]], [[Kala-azar]], Japanese Encephalitis, and Dengue.
-    *   Active participation in the **National Vector Borne Disease Control Programme** ([[NVBDCP]]).
+    *   Surveillance and management of diseases like [[Malaria]], [[Leishmaniasis|Kala-azar]], Japanese Encephalitis, and Dengue.
+    *   Active participation in the **National Vector Borne Disease Control Programme** ([[National Vector Borne Disease Control Program - Malaria\|NVBDCP]]).
 
 4.  **Implementation of National Health Programmes**:
     *   **RNTCP (NTEP):** Function as a Designated Microscopy Centre (DMC) and provide [[DOTS]].
@@ -48,7 +48,7 @@ The functions of the PHC cover preventive, promotive, curative, and rehabilitati
     *   Regular check-ups, treatment of minor ailments, and deworming.
 
 8.  **Training of Health Personnel**:
-    *   The Medical Officer trains the Health Assistants, Health Workers (Male/Female), [[ASHA]], and Traditional Birth Attendants (Dais).
+    *   The Medical Officer trains the Health Assistants, Health Workers (Male/Female), [[Accredited Social Health Activist|ASHA]], and Traditional Birth Attendants (Dais).
 
 9.  **Collection and Reporting of Vital Statistics**:
     *   Recording births, deaths, and reporting to higher authorities.
@@ -57,7 +57,7 @@ The functions of the PHC cover preventive, promotive, curative, and rehabilitati
     *   Testing water quality, disinfection of water sources, and promotion of sanitary latrines.
 
 11. **Nutritional Services**:
-    *   Coordination with [[ICDS]] (Integrated Child Development Services).
+    *   Coordination with [[ICDS Scheme|ICDS]] (Integrated Child Development Services).
     *   Vitamin A prophylaxis and Iron Folic Acid supplementation.
 
 12. **Mainstreaming of AYUSH**:
@@ -66,7 +66,7 @@ The functions of the PHC cover preventive, promotive, curative, and rehabilitati
 **Mnemonic for PHC Functions: "ELEMENTS"**
 *   **E**ducation regarding health problems.
 *   **L**ocally endemic disease control.
-*   **E**xpanded Programme on Immunization ([[Universal Immunization Programme]]).
+*   **E**xpanded Programme on Immunization ([[Universal Immunization Program and NIS|Universal Immunization Programme]]).
 *   **M**aternal and Child Health Care.
 *   **E**ssential Drugs provision.
 *   **N**utrition promotion.
@@ -77,13 +77,13 @@ The functions of the PHC cover preventive, promotive, curative, and rehabilitati
 
 ### Sub-Centre (SC)
 
-The [[Sub-Centre]] is the **most peripheral** and first contact point between the primary health care system and the community. It is manned by one **Health Worker Female (ANM)** and one **Health Worker Male**.
+The Sub-Centre is the **most peripheral** and first contact point between the primary health care system and the community. It is manned by one **Health Worker Female (ANM)** and one **Health Worker Male**.
 
 #### Services Provided by Sub-Centre
 The services are classified into **Essential (Minimum Assured)** and Desirable categories under Indian Public Health Standards (IPHS).
 
 **1. Maternal and Child Health:**
-*   **Antenatal:** Early registration (within 12 weeks), minimum 4 ANC checkups, Hb estimation, urine test for albumin/sugar, and administration of TT/Td injections and [[IFA tablets]].
+*   **Antenatal:** Early registration (within 12 weeks), minimum 4 ANC checkups, Hb estimation, urine test for albumin/sugar, and administration of TT/Td injections and IFA tablets.
 *   **Intranatal:** Promotion of institutional deliveries. Skilled attendance at home deliveries if necessary.
 *   **Postnatal:** Minimum 2 postpartum home visits (within 48 hrs and 7th day).
 *   **Child Health:** Promotion of exclusive breastfeeding, complementary feeding, and assessment of growth.
@@ -95,7 +95,7 @@ The services are classified into **Essential (Minimum Assured)** and Desirable c
 **3. Family Planning and Contraception:**
 *   Education and motivation for family planning.
 *   Distribution of oral contraceptive pills, condoms, and emergency contraceptives.
-*   [[IUCD]] insertion (if trained) and follow-up.
+*   [[Family Planning Methods|IUCD]] insertion (if trained) and follow-up.
 
 **4. Prevention and Control of Diseases:**
 *   **Malaria:** Collection of blood slides/RDT from fever cases.
@@ -137,4 +137,41 @@ The Medical Officer at the PHC plays a dual role: a **clinician** treating patie
 > Flowchart showing the referral system from Village -> Sub-Centre -> PHC -> CHC -> District Hospital**
 
 ---
-**Previous:** [[What is Primary Health Centre Enumerate elements of Primary Health Care. Describe the principles of]]  **Next:** [[Enumerate the objectives of school health programs. Briefly mention different components under the p]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

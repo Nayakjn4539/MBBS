@@ -1,16 +1,15 @@
 ---
 status: pending
-tags: [Senile_Cataract, Cortical_Cataract, Nuclear_Sclerosis, Morgagnian_Cataract, Phacomorphic_Glaucoma, Phacolytic_Glaucoma, Second_Sight]
+tags: []
 subject: Ophthalmology
 topic: Diseases Of Lens
 up: 105
 ---
 
-# [[Diseases Of Lens]] > Senile Cataract
 
 # Senile Cataract: Overview
 
-**Senile Cataract** (Age-Related Cataract) is the most common type of acquired cataract, typically affecting persons above the age of 50 years. It is bilateral but often develops earlier in one eye than the other. It involves the opacification of the normally transparent [[crystalline lens]] or its capsule due to degenerative processes.
+**Senile Cataract** (Age-Related Cataract) is the most common type of acquired cataract, typically affecting persons above the age of 50 years. It is bilateral but often develops earlier in one eye than the other. It involves the opacification of the normally transparent crystalline lens or its capsule due to degenerative processes.
 
 ### Etiopathogenesis
 The exact etiology is multifactorial, involving oxidative damage to lens proteins and lipids due to deficient anti-oxidant mechanisms.
@@ -42,9 +41,9 @@ This involves the sclerosis of the central nuclear fibers while the cortical fib
 *   **Grading of Nuclear Color:**
     *   **Grade 1:** Grey/Yellowish.
     *   **Grade 2:** Amber.
-    *   **Grade 3:** Brown ([[Cataracta Brunescens]]).
-    *   **Grade 4:** Black ([[Cataracta Nigra]]).
-    *   **Rare:** Red ([[Cataracta Rubra]]).
+    *   **Grade 3:** Brown (Cataracta Brunescens).
+    *   **Grade 4:** Black (Cataracta Nigra).
+    *   **Rare:** Red (Cataracta Rubra).
 
 ---
 
@@ -53,7 +52,7 @@ This involves the opacification of the superficial lens cortex. It is the most c
 
 *   **Pathology:**
     *   Hydration leading to the formation of water clefts and vacuoles.
-    *   Separation of lens fibers ([[Lamellar separation]]).
+    *   Separation of lens fibers (Lamellar separation).
     *   Coagulation of proteins.
 
 *   **Clinical Features:**
@@ -70,7 +69,7 @@ This involves the opacification of the superficial lens cortex. It is the most c
 | **2. Incipient Cataract** | **Cuneiform Opacities:** Wedge-shaped radial spokes extending from equator to center. <br> **Cupuliform:** Posterior subcapsular opacity (loss of vision is earlier here). | Cuneiform opacities seen as dark lines against red fundal glow. Most common in lower nasal quadrant. |
 | **3. Immature Senile Cataract (ISC)** | Opacification increases but clear cortex remains. <br> **Intumescent Cataract:** Lens becomes swollen due to continued hydration. | **Iris Shadow Test:** Positive (Iris throws a shadow on the lens). <br> Lens appears greyish white. |
 | **4. Mature Senile Cataract (MSC)** | Complete opacification of the cortex. | **Iris Shadow Test:** Negative (No clear cortex left). <br> Lens appears **Pearly White**. |
-| **5. Hypermature Senile Cataract (HMSC)** | **Morgagnian:** Cortex liquefies, nucleus sinks to bottom. <br> **Sclerotic:** Cortex disintegrates, lens shrinks, anterior capsule thickens. | **Morgagnian:** Milky white bag of fluid with semicircular line of sunken nucleus. <br> **Sclerotic:** Dirty white shrunken lens, tremulous iris ([[Iridodonesis]]). |
+| **5. Hypermature Senile Cataract (HMSC)** | **Morgagnian:** Cortex liquefies, nucleus sinks to bottom. <br> **Sclerotic:** Cortex disintegrates, lens shrinks, anterior capsule thickens. | **Morgagnian:** Milky white bag of fluid with semicircular line of sunken nucleus. <br> **Sclerotic:** Dirty white shrunken lens, tremulous iris (Iridodonesis). |
 
 > [!warning] Diagram Alert
 > Draw the stages of cortical cataract maturation: 1. Cuneiform spokes at periphery. 2. Intumescent swollen lens. 3. Mature pearly white lens. 4. Morgagnian cataract with sunken nucleus.
@@ -97,11 +96,11 @@ This involves the opacification of the superficial lens cortex. It is the most c
 
 **1. Phacomorphic Glaucoma:**
 *   Occurs during the **Intumescent stage** of cortical cataract.
-*   The swollen lens pushes the iris forward $\rightarrow$ secondary [[angle-closure glaucoma]].
+*   The swollen lens pushes the iris forward $\rightarrow$ secondary angle-closure glaucoma.
 
 **2. Phacolytic Glaucoma:**
 *   Occurs in **Morgagnian (Hypermature)** cataract.
-*   Lens proteins leak through the capsule $\rightarrow$ engulfed by macrophages $\rightarrow$ clog the trabecular meshwork $\rightarrow$ secondary [[open-angle glaucoma]].
+*   Lens proteins leak through the capsule $\rightarrow$ engulfed by macrophages $\rightarrow$ clog the trabecular meshwork $\rightarrow$ secondary open-angle glaucoma.
 
 **3. Subluxation/Dislocation:**
 *   Occurs in **Sclerotic Hypermature** cataract due to degeneration of zonules.
@@ -110,4 +109,41 @@ This involves the opacification of the superficial lens cortex. It is the most c
 *   Early symptom of cataract due to rapid changes in refractive index (Index myopia in nuclear, irregular refraction in cortical).
 
 ---
-**Previous:** [[Acquired Cataract Classification]]  **Next:** [[Maturity of Cataract]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

@@ -1,14 +1,12 @@
 ---
 status: pending
-tags: [UvealTumors, MalignantMelanoma, ChoroidalMelanoma, Retinoblastoma, Ophthalmology, MasqueradeSyndrome, LischNodules, EyeCancer]
+tags: []
 subject: Ophthalmology
 topic: Diseases Of Uveal Tract
 up: 100
 ---
 
-# [[Diseases Of Uveal Tract]] > Tumors of Uveal Tract
-
-# Tumors of the Uveal Tract
+# Tumors of Uveal Tract
 
 ## Classification
 
@@ -16,9 +14,9 @@ The tumors of the uveal tract are classified based on their anatomical location 
 
 | Site | Benign Tumors | Malignant Tumors |
 | :--- | :--- | :--- |
-| **Choroid** | • [[Choroidal Naevus]]<br>• [[Choroidal Haemangioma]]<br>• [[Melanocytoma]]<br>• [[Choroidal Osteoma]] | • [[Malignant Melanoma of Choroid]] (Primary)<br>• Metastatic Carcinoma (Secondary) |
-| **Ciliary Body** | • Benign Cyst<br>• Hyperplasia<br>• [[Medulloepithelioma]] (Diktyoma) | • [[Malignant Melanoma of Ciliary Body]] |
-| **Iris** | • [[Iris Naevus]]<br>• Benign Cyst<br>• [[Naevoxanthoendothelioma]] (Juvenile Xanthogranuloma)<br>• [[Lisch Nodules]] | • [[Malignant Melanoma of Iris]] |
+| **Choroid** | • Choroidal Naevus<br>• Choroidal Haemangioma<br>• Melanocytoma<br>• Choroidal Osteoma | • Malignant Melanoma of Choroid (Primary)<br>• Metastatic Carcinoma (Secondary) |
+| **Ciliary Body** | • Benign Cyst<br>• Hyperplasia<br>• Medulloepithelioma (Diktyoma) | • Malignant Melanoma of Ciliary Body |
+| **Iris** | • Iris Naevus<br>• Benign Cyst<br>• Naevoxanthoendothelioma (Juvenile Xanthogranuloma)<br>• [[Neurocutaneous Syndromes\|Lisch Nodules]] | • [[Tumors of Uveal Tract#Malignant Melanoma of Iris\|Malignant Melanoma of Iris]] |
 
 ---
 
@@ -33,9 +31,9 @@ It is the **most common primary intraocular malignant tumor in adults**.,,
 *   **Origin:** Arises from neural crest-derived pigment cells (dendritic melanocytes) of the uvea.
 
 ### Pathology
-The tumor may arise *de novo* or from a pre-existing [[Naevus]].
+The tumor may arise *de novo* or from a pre-existing Naevus.
 **Gross Morphology:**
-1.  **Circumscribed (Pedunculated):** Initially flat slate-grey area $\rightarrow$ becomes raised $\rightarrow$ ruptures through [[Bruch's Membrane]]. This gives the characteristic **Mushroom** or **Collar-Stud appearance**.,
+1.  **Circumscribed (Pedunculated):** Initially flat slate-grey area $\rightarrow$ becomes raised $\rightarrow$ ruptures through Bruch's Membrane. This gives the characteristic **Mushroom** or **Collar-Stud appearance**.,
 2.  **Diffuse (Flat):** Spreads laterally throughout the uvea without forming a distinct mass (rare, 5%).,
 
 **Histopathology (Modified Callender’s Classification):**
@@ -55,13 +53,13 @@ The natural history is classically divided into four stages:,
 *   **Signs:**
     *   Elevated pigmented oval mass.
     *   **Orange patches** (lipofuscin accumulation) over the surface.,
-    *   [[Exudative Retinal Detachment]]: Smooth, convex, shifting fluid (hallmark), absence of retinal holes.,
+    *   Exudative Retinal Detachment: Smooth, convex, shifting fluid (hallmark), absence of retinal holes.,
     *   **Sentinel Vessels:** Dilated episcleral vessels in the quadrant of the tumor.
 
 #### 2. Glaucomatous Stage
 Painful red eye due to raised Intraocular Pressure (IOP). Mechanisms include:
 *   Direct pressure on lens-iris diaphragm causing angle closure.
-*   Blockage of venous outflow (pressure on [[Vortex Veins]]).
+*   Blockage of venous outflow (pressure on Vortex Veins).
 *   Infiltration of trabecular meshwork.
 *   Neovascularization of the angle (NVA).
 
@@ -134,7 +132,7 @@ Treatment depends on tumor size, location, and the status of the other eye.
 
 | Tumor | Features | Clinical Significance |
 | :--- | :--- | :--- |
-| **Choroidal Haemangioma** | **Localized:** Salmon-pink, dome-shaped mass at posterior pole.<br>**Diffuse:** Diffuse red "Tomato Ketchup" fundus. | Localized causes exudative RD.<br>Diffuse type is associated with **[[Sturge-Weber Syndrome]]**. |
+| **Choroidal Haemangioma** | **Localized:** Salmon-pink, dome-shaped mass at posterior pole.<br>**Diffuse:** Diffuse red "Tomato Ketchup" fundus. | Localized causes exudative RD.<br>Diffuse type is associated with **Sturge-Weber Syndrome**. |
 | **Melanocytoma** | Jet black lesion, usually on/adjacent to Optic Disc. | Benign, usually stationary. |
 | **Choroidal Osteoma** | Yellow-orange, bony tumor. Usually young females. | Calcified (Bone within eye). |
 | **Metastatic Carcinoma** | **Most common intraocular tumor overall**. Creamy yellow, flat, multiple, bilateral. | **Primary Sites:**<br>• Females: **Breast** (most common).<br>• Males: **Lung** (most common).<br>• Others: GIT, Kidney, Prostate. |
@@ -187,4 +185,41 @@ Conditions that mimic uveitis but are actually neoplastic.
 *   **Leukemia:** Can cause hypopyon (pseudohypopyon), infiltration of iris/choroid.
 
 ---
-**Previous:** [[Masquerade Syndromes]]  **Next:** [[Uveal Tract Disorders table]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

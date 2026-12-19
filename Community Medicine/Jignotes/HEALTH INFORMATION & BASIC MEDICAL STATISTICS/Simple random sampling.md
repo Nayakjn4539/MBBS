@@ -1,22 +1,20 @@
 ---
 status: pending
-tags: [sampling, biostatistics, research_methodology, epidemiology, clinical_trials]
+tags: []
 subject: Community Medicine
 topic: HEALTH INFORMATION & BASIC MEDICAL STATISTICS
 up: 408
 ---
 
-# [[HEALTH INFORMATION & BASIC MEDICAL STATISTICS]] > Simple random sampling
-
 ### Simple Random Sampling
 
 **Definition**
-Simple Random Sampling is a type of [[probability sampling]] where every individual or unit in the defined population (universe) has an **equal and known chance** of being selected. It is also known as **Unrestricted Random Sampling**.
+Simple Random Sampling is a type of probability sampling where every individual or unit in the defined population (universe) has an **equal and known chance** of being selected. It is also known as **Unrestricted Random Sampling**.
 
 **Prerequisites**
 For this method to be effective, the following conditions must be met:
 1.  The population must be **small**, **homogeneous**, and readily available.
-2.  A complete list of all units in the population ([[sampling frame]]) must be available.
+2.  A complete list of all units in the population (sampling frame) must be available.
 
 **Methods of Selection**
 There are three common techniques to conduct simple random sampling:
@@ -41,7 +39,7 @@ There are three common techniques to conduct simple random sampling:
 **Merits (Advantages)**
 *   **Unbiased**: It eliminates personal selection bias/human preference.
 *   **Representativeness**: If the population is homogeneous, it provides a highly representative sample.
-*   **Statistical Validity**: It allows for the calculation of [[sampling error]] and confidence limits.
+*   **Statistical Validity**: It allows for the calculation of [[Sampling error]] and confidence limits.
 
 **Demerits (Disadvantages)**
 *   **Impractical for Large Populations**: Numbering every individual in a large country or city is impossible.
@@ -49,7 +47,7 @@ There are three common techniques to conduct simple random sampling:
 *   **Cost and Time**: It can be laborious if the selected units are widely scattered geographically.
 
 **Clinical Relevance**
-*   **[[Clinical Trials]]**: Used when selecting a small group of patients from a specific hospital ward to test the efficacy of a new drug.
+*   **Clinical Trials**: Used when selecting a small group of patients from a specific hospital ward to test the efficacy of a new drug.
 *   **Pilot Studies**: useful for preliminary investigations in a defined, small setting.
 
 **Mnemonic**
@@ -59,4 +57,41 @@ To remember the features of **SRS** (Simple Random Sampling):
 *   **S** - **S**ame Chance (Equal probability for everyone)
 
 ---
-**Previous:** [[Source of health information]]  **Next:** [[Rate, ratio and proportion]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

@@ -1,16 +1,14 @@
 ---
 status: pending
-tags: [HealthCareDelivery, PrimaryHealthCare, ASHA, Anganwadi, MPW, ICDS, NRHM, CommunityMedicine, Manpower]
+tags: []
 subject: Community medicine - kpark
 topic: Health Care Of The Community
 up: 186
 ---
 
-# [[Health Care Of The Community]] > Job Responsibilities of Health Workers
+# Job Responsibilities of Health Workers
 
-### **Job Responsibilities of Health Workers**
-
-The delivery of [[Primary Health Care]] in India relies heavily on the efficient functioning of grassroots-level workers. These workers act as the interface between the community and the public health system.
+The delivery of [[Primary Health Care#Primary Health Care|Primary Health Care]] in India relies heavily on the efficient functioning of grassroots-level workers. These workers act as the interface between the community and the public health system.
 
 ---
 
@@ -20,7 +18,7 @@ The MPW (F) is the key field functionary at the **Sub-centre level** (covering 5
 **Key Responsibilities:**
 
 *   **Maternal and Child Health (MCH):**
-    *   **Antenatal Care:** Register every pregnant woman within 12 weeks. Conduct 4 ANC visits. Test urine for albumin/sugar and estimate Hemoglobin. Distribute [[Iron and Folic Acid]] tablets.
+    *   **Antenatal Care:** Register every pregnant woman within 12 weeks. Conduct 4 ANC visits. Test urine for albumin/sugar and estimate Hemoglobin. Distribute Iron and Folic Acid tablets.
     *   **Intranatal:** Conduct safe deliveries (if trained/facilities available) and refer high-risk cases.
     *   **Postnatal:** Make home visits on days 0, 3, 7, and 42 for home deliveries (for institutional, start from day 3) to monitor mother and baby.
 *   **Family Planning:**
@@ -48,7 +46,7 @@ The MPW (M) works alongside the ANM at the Sub-centre but focuses more on enviro
 
 **Key Responsibilities:**
 
-*   **National Vector Borne Disease Control ([[NVBDCP]]):**
+*   **National Vector Borne Disease Control ([[National Vector Borne Disease Control Program - Malaria\|NVBDCP]]):**
     *   **Active Surveillance:** Visit every house once a fortnight (every 14 days) to detect fever cases.
     *   **Slide Collection:** Collect thick and thin blood smears for malaria diagnosis.
     *   **Treatment:** Administer radical treatment for positive malaria cases.
@@ -62,7 +60,7 @@ The MPW (M) works alongside the ANM at the Sub-centre but focuses more on enviro
 *   **Health Education:** Educate the community on personal hygiene, safe water, and disposal of waste.
 *   **Record Keeping:** Maintain survey registers and malaria passive surveillance registers.
 
-> **Clinical Relevance:** The MPW (Male) is the **first line of defense** in malaria control. If he fails to visit homes fortnightly, the [[Annual Parasite Incidence]] (API) data becomes unreliable, leading to outbreaks.
+> **Clinical Relevance:** The MPW (Male) is the **first line of defense** in malaria control. If he fails to visit homes fortnightly, the Annual Parasite Incidence (API) data becomes unreliable, leading to outbreaks.
 
 ---
 
@@ -74,9 +72,9 @@ The MPW (M) works alongside the ANM at the Sub-centre but focuses more on enviro
 
 *   **Bridge Worker:** Acts as an interface between the community and the public health system.
 *   **Mobilizer:** Mobilizes the community for ANC, immunization, and sanitization.
-*   **Escort Service:** Accompanies pregnant women to the hospital for institutional delivery under [[Janani Suraksha Yojana]] (JSY).
+*   **Escort Service:** Accompanies pregnant women to the hospital for institutional delivery under [[Institutional deliveries can reduce maternal mortality to a great extent\|Janani Suraksha Yojana]] (JSY).
 *   **Depot Holder:** Keeps essential provisions like **ORS**, **Iron Folic Acid (IFA)**, **Chloroquine**, **Disposable Delivery Kits (DDK)**, **Oral Pills**, and **Condoms**.
-*   **Newborn Care:** Provides **Home Based Newborn Care ([[HBNC]])** through home visits (6 visits for institutional, 7 for home deliveries) up to 42 days.
+*   **Newborn Care:** Provides **Home Based Newborn Care ([[Intranatal and Postnatal Care|HBNC]])** through home visits (6 visits for institutional, 7 for home deliveries) up to 42 days.
 *   **Disease Control:** Acts as a **DOTS Provider** for Tuberculosis and helps in Leprosy case detection.
 *   **Incentives:** She is an honorary volunteer but receives performance-based incentives (e.g., for JSY institutional delivery, immunization completion).
 
@@ -90,7 +88,7 @@ The MPW (M) works alongside the ANM at the Sub-centre but focuses more on enviro
 ---
 
 ### **4. Anganwadi Worker (AWW)**
-**Scheme:** Integrated Child Development Services ([[ICDS]]).
+**Scheme:** Integrated Child Development Services ([[ICDS Scheme|ICDS]]).
 **Location:** Anganwadi Centre (AWC).
 **Norm:** 1 AWC per 400–800 population (Plains); 300–800 (Tribal/Hilly).
 
@@ -121,4 +119,41 @@ The MPW (M) works alongside the ANM at the Sub-centre but focuses more on enviro
 | **Admin Control** | Ministry of Health | Ministry of Health | Ministry of Health (NHM) | Ministry of Women & Child Dev (ICDS) |
 
 ---
-**Previous:** [[Health Care Delivery System]]  **Next:** [[World Health Organization]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

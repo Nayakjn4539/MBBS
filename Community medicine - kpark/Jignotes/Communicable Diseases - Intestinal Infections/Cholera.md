@@ -1,12 +1,10 @@
 ---
 status: pending
-tags: [Cholera, CommunicableDiseases, VibrioCholerae, ORS, Epidemiology, PublicHealth, Microbiology, InfectiousDiseases]
+tags: []
 subject: Community medicine - kpark
 topic: Communicable Diseases - Intestinal Infections
 up: 57
 ---
-
-# [[Communicable Diseases - Intestinal Infections]] > Cholera
 
 # Cholera
 
@@ -17,13 +15,13 @@ Cholera is an acute diarrheal disease caused by [[Vibrio cholerae]] (serogroups 
 #### **Agent Factors**
 *   **Agent:** *Vibrio cholerae*, a Gram-negative, comma-shaped, motile bacillus.
 *   **Serogroups:** The disease is caused by O1 and O139 serogroups. The O1 serogroup has two biotypes: **Classical** and **El Tor**.
-    *   **El Tor** is currently the most common cause of epidemics (more resistant to environmental factors),.
+    *   **El Tor** is currently the most common cause of epidemics (more resistant to environmental factors).
     *   **Serotypes:** Ogawa, Inaba, and Hikojima.
-*   **Toxin:** Produces a powerful **exotoxin** (enterotoxin) responsible for massive diarrhea,.
-*   **Resistance:** Killed by heat (56°C for 30 min), drying, and sunlight. Easily destroyed by coal tar disinfectants (Cresol) and bleaching powder. However, it can survive in **ice** for 4-6 weeks,.
+*   **Toxin:** Produces a powerful **exotoxin** (enterotoxin) responsible for massive diarrhea.
+*   **Resistance:** Killed by heat (56°C for 30 min), drying, and sunlight. Easily destroyed by coal tar disinfectants (Cresol) and bleaching powder. However, it can survive in **ice** for 4-6 weeks.
 
 #### **Host Factors**
-*   **Natural Host:** Human beings are the only known reservoir,.
+*   **Natural Host:** Human beings are the only known reservoir.
 *   **Age/Sex:** Affects all ages and both sexes. In endemic areas, the attack rate is highest in children.
 *   **Gastric Acidity:** Acts as a barrier; vibrio is destroyed at pH ≤ 5. Reduced acidity increases susceptibility.
 *   **Blood Group:** Individuals with **Blood Group O** are most susceptible.
@@ -45,7 +43,7 @@ Transmission is primarily **Fecal-Oral**.
 
 ### **3. Incubation Period**
 *   Range: Few hours to 5 days.
-*   Commonly: **1–2 days**,.
+*   Commonly: **1–2 days**.
 
 ---
 
@@ -70,7 +68,7 @@ A typical case presents in **three stages**,:
 **II. Stage of Collapse** (Due to rapid dehydration)
 *   **Appearance:** Sunken eyes, hollow cheeks, scaphoid abdomen.
 *   **Skin:** Loss of elasticity, cold and clammy.
-*   **Hands:** [[Washerman’s hands]] (wrinkled skin).
+*   **Hands:** Washerman’s hands (wrinkled skin).
 *   **Vitals:** Pulse absent/thready, BP unrecordable, subnormal temperature.
 *   **Other signs:** Intense thirst, muscular cramps (legs/abdomen), oliguria/anuria.
 
@@ -144,7 +142,7 @@ Antibiotics reduce fluid loss and duration of vibrio excretion. They should be g
 **D. Chemoprophylaxis**
 *   **Mass chemoprophylaxis is NOT advised**.
 *   Recommended *only* for household contacts.
-*   Drug: **Tetracycline**,.
+*   Drug: **Tetracycline**.
 
 **E. Vaccination**
 *   Parenteral vaccines have low efficacy and are not recommended for outbreak control.
@@ -167,4 +165,41 @@ To remember the clinical features of Cholera: **"RICE"**
 > Flowchart showing the management of dehydration (Plan A, B, and C) according to IMNCI guidelines
 
 ---
-**Previous:** [[Acute Diarrhoeal Diseases]]  **Next:** [[Typhoid and Paratyphoid Fever]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

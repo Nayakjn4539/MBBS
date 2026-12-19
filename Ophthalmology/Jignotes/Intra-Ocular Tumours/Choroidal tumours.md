@@ -1,12 +1,10 @@
 ---
 status: pending
-tags: [Choroidal_Melanoma, Metastatic_Carcinoma, Intraocular_Tumours, Ophthalmology, Retina]
+tags: []
 subject: Ophthalmology
 topic: Intra-Ocular Tumours
 up: 186
 ---
-
-# [[Intra-Ocular Tumours]] > Choroidal tumours
 
 # Choroidal Tumours
 
@@ -15,10 +13,10 @@ up: 186
 **[[Malignant melanoma]]** of the choroid is the most common **primary** intraocular malignancy in adults. It arises from the neural crest-derived pigment cells (dendritic melanocytes) of the uvea.
 
 ### Epidemiology and Risk Factors
-*   **Age:** Typically occurs between 40–70 years.
+*   **Age:** Typically occurs between 40-70 years.
 *   **Race:** More common in Whites; rare in Blacks and Asians.
 *   **Laterality:** Almost always **unilateral** and single.
-*   **Risk Factors:** Ocular melanocytosis, neurofibromatosis, and pre-existing [[choroidal nevus]].
+*   **Risk Factors:** Ocular melanocytosis, neurofibromatosis, and pre-existing choroidal nevus.
 
 ### Pathology (Modified Callender's Classification)
 Histopathologically, tumors are classified based on cell type, which determines prognosis:
@@ -35,7 +33,7 @@ Histopathologically, tumors are classified based on cell type, which determines 
 
 ### Growth Pattern
 1.  **Initial Growth:** Starts as a lens-shaped mass in the outer choroid.
-2.  **Bruch's Membrane Rupture:** As the tumor grows, it stretches and eventually ruptures [[Bruch's membrane]].
+2.  **Bruch's Membrane Rupture:** As the tumor grows, it stretches and eventually ruptures Bruch's membrane.
 3.  **Mushroom/Collar-Stud Shape:** The tumor proliferates through the rupture into the subretinal space, forming a globular mass with a narrow neck, giving it a characteristic **Mushroom** or **Collar-stud appearance**.
 4.  **Diffuse Type:** Rare (5%); spreads laterally thickening the choroid without forming a distinct mass.
 
@@ -48,7 +46,7 @@ The natural history is classically divided into four stages:
     *   **Exudative Retinal Detachment:** Fluid accumulates due to vascular leakage.
 
 2.  **Glaucomatous Stage:**
-    *   Due to venous stasis (pressure on vortex veins) or forward displacement of the lens-iris diaphragm causing [[secondary angle closure glaucoma]].
+    *   Due to venous stasis (pressure on vortex veins) or forward displacement of the lens-iris diaphragm causing secondary angle closure glaucoma.
     *   Can present as a painful red eye.
 
 3.  **Stage of Extraocular Extension:**
@@ -56,7 +54,7 @@ The natural history is classically divided into four stages:
 
 4.  **Stage of Distant Metastasis:**
     *   Spread is primarily **hematogenous**.
-    *   Most common site: **[[Liver]]**.
+    *   Most common site: **Liver**.
     *   Lymphatic spread is rare (unless conjunctival extension occurs).
 
 ### Investigations
@@ -131,4 +129,57 @@ Since the patient often has widespread systemic metastasis, treatment is palliat
 | **Treatment** | Enucleation / Brachytherapy | Radiotherapy / Chemotherapy |
 
 ---
-**Previous:** [[Ciliary body tumors]]  **Next:** [[Choroidal Hemangioma]]
+
+```dataviewjs
+const current = dv.current();
+
+// 1. TEMPLATE PROTECTION
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+
+    // 2. CHECK FOR VALID NUMBER
+    if (!isNaN(upValue)) {
+        
+        // 3. GET SUBJECT FOLDER
+        const subjectFolder = current.file.folder.split("/")[0];
+
+        // 4. FETCH AND SORT NOTES
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        // 5. FIND NEIGHBORS
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        // 6. RENDER CLICKABLE LINKS (Pure Markdown)
+        let nav = "---\n**";
+        
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+
+        // Add spacing and a divider between the links
+        nav += "** &emsp; | &emsp; **";
+
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+
+        nav += "**";
+        dv.paragraph(nav);
+
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

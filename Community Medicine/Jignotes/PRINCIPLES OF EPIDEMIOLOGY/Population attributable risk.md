@@ -1,14 +1,14 @@
 ---
 status: pending
-tags: [epidemiology, population_attributable_risk, public_health, biostatistics, preventive_medicine, risk_assessment]
+tags:
+  - shifttomain
 subject: Community Medicine
 topic: PRINCIPLES OF EPIDEMIOLOGY
 up: 36
 ---
 
-# [[PRINCIPLES OF EPIDEMIOLOGY]] > Population attributable risk
 
-# [[Population Attributable Risk]] (PAR)
+# Population Attributable Risk (PAR)
 
 **Population Attributable Risk (PAR)** is a crucial epidemiological measure used to estimate the magnitude of a health problem in the community caused by a specific exposure.
 
@@ -33,9 +33,9 @@ If a risk factor is modified or eliminated, the PAR tells us the percentage redu
 *   **Example:** If the PAR for smoking and lung cancer is 86%, it implies that if smoking were eliminated from the entire population, the incidence of lung cancer in that population would drop by 86%.,
 
 ### 4. Importance and Application
-*   **Public Health Perspective:** While [[Relative Risk]] (RR) is important for clinicians and researchers to establish etiology (strength of association), **PAR** is of prime importance to **Public Health Programme Managers** and **Epidemiologists**.,
+*   **Public Health Perspective:** While [[Analytical Epidemiology|Relative Risk]] (RR) is important for clinicians and researchers to establish etiology (strength of association), **PAR** is of prime importance to **Public Health Programme Managers** and **Epidemiologists**.,
 *   **Policy Making:** It helps determine priorities for health action. A risk factor with a high PAR indicates that controlling it will yield a significant reduction in the disease burden for the community.
-*   **Community Impact:** REDUCING the risk factor $\rightarrow$ REDUCES disease load in the [[Community]].
+*   **Community Impact:** REDUCING the risk factor $\rightarrow$ REDUCES disease load in the Community.
 
 > [!warning] Diagram Alert
 > Pie chart showing the total burden of disease, with a slice highlighted representing the portion attributable to a specific risk factor (PAR), and the remaining slice representing background risk
@@ -43,7 +43,7 @@ If a risk factor is modified or eliminated, the PAR tells us the percentage redu
 ### 5. Differences: RR vs AR vs PAR
 This is a high-yield exam topic. Do not confuse these three indices.
 
-| Feature | [[Relative Risk]] (RR) | [[Attributable Risk]] (AR) | [[Population Attributable Risk]] (PAR) |
+| Feature | Relative Risk (RR) | Attributable Risk (AR) | Population Attributable Risk (PAR) |
 | :--- | :--- | :--- | :--- |
 | **Focus** | **Etiology** (Causation) | **Individual** (Clinical) | **Community** (Public Health) |
 | **Question** | How *strong* is the association? | How much risk in the *exposed* is due to exposure? | How much risk in the *total population* is due to exposure? |
@@ -73,4 +73,41 @@ To remember the formula for PAR compared to AR:
 > *“**P**AR is for the **P**ublic (Total Population)”*
 
 ---
-**Previous:** [[Importance of incubation period]]  **Next:** [[Triple blinding in epidemiological studies]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

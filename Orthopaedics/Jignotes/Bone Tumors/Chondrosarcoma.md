@@ -5,13 +5,10 @@ subject: Orthopaedics
 topic: Bone Tumors
 up: 124
 ---
-
-# [[Bone Tumors]] > Chondrosarcoma
-
 # Chondrosarcoma
 
 ### Definition
-[[Chondrosarcoma]] is a malignant primary bone tumor characterized by the production of cartilage matrix by tumor cells. It is the second most common primary non-hematological malignant bone tumor (after [[Osteosarcoma]]).
+Chondrosarcoma is a malignant primary bone tumor characterized by the production of cartilage matrix by tumor cells. It is the second most common primary non-hematological malignant bone tumor (after [[Osteosarcoma]]).
 
 ### Epidemiology
 *   **Age:** primarily affects adults.
@@ -26,7 +23,7 @@ Chondrosarcomas are classified based on origin and location.
 | Type | Description |
 | :--- | :--- |
 | **Primary Chondrosarcoma** | Arises *de novo* in previously normal bone. |
-| **Secondary Chondrosarcoma** | Arises from a pre-existing benign cartilaginous lesion, such as an [[Osteochondroma]] or [[Enchondroma]]. |
+| **Secondary Chondrosarcoma** | Arises from a pre-existing benign cartilaginous lesion, such as an [[Osteochondroma]] or Enchondroma. |
 
 #### 2. Based on Location
 *   **Central (Intramedullary):** Arises within the medullary canal.
@@ -40,8 +37,8 @@ Chondrosarcomas are classified based on origin and location.
 
 ### Anatomical Sites
 It can arise in any bone formed by endochondral ossification.
-*   **Flat bones (Most Common):** [[Pelvis]] (ilium, pubis), [[Scapula]], [[Ribs]].
-*   **Long bones:** [[Proximal Femur]], [[Proximal Humerus]], [[Proximal Tibia]].
+*   **Flat bones (Most Common):** Pelvis (ilium, pubis), Scapula, Ribs.
+*   **Long bones:** Proximal Femur, Proximal Humerus, Proximal Tibia.
 *   **Location within bone:** Usually involves the **metaphysis** or diaphysis.
 
 ### Clinical Features
@@ -95,9 +92,9 @@ It can arise in any bone formed by endochondral ossification.
 *   **Precaution:** Biopsy must be carefully planned because chondrosarcoma is notorious for **soft tissue seeding** (implantation of tumor cells in the biopsy track). The biopsy scar must be small and placed so it can be excised during definitive surgery.
 
 ### Differential Diagnosis
-*   [[Enchondroma]] (Benign, usually asymptomatic).
-*   [[Chondromyxoid Fibroma]].
-*   [[Osteosarcoma]] (has sun-burst appearance, Codman's triangle).
+*   Enchondroma (Benign, usually asymptomatic).
+*   Chondromyxoid Fibroma.
+*   Osteosarcoma (has sun-burst appearance, Codman's triangle).
 *   Bone Metastasis.
 
 ### Treatment
@@ -134,8 +131,43 @@ The type of surgery depends on the grade and location:
     *   **R**esection (Wide excision is treatment)
     *   **O**rigin (Primary or Secondary)
 
----
-tags: #Chondrosarcoma #Bone_Tumors #Orthopedic_Oncology #Cartilage_Tumors #Malignant_Bone_Tumors #Popcorn_Calcification
 
 ---
-**Previous:** [[Osteosarcoma]]  **Next:** [[Ewing's Sarcoma]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

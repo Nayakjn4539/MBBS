@@ -1,12 +1,10 @@
 ---
 status: pending
-tags: [measles, rubeola, communicablediseases, koplikspots, SSPE, naturalhistoryofdisease, immunization]
+tags: []
 subject: Community Medicine
 topic: COMMUNICABLE DISEASES
 up: 84
 ---
-
-# [[COMMUNICABLE DISEASES]] > Natural history of measles
 
 # Natural History of Measles
 
@@ -17,7 +15,7 @@ up: 84
 **A. Agent Factors**
 *   **Agent:** Caused by an **RNA Paramyxovirus** (Genus: Morbillivirus).
     *   There is only **one serotype** of the measles virus.
-*   **Source of Infection:** A clinical case of measles is the only source. **Carriers are not known to occur**,.
+*   **Source of Infection:** A clinical case of measles is the only source. **Carriers are not known to occur**.
 *   **Infective Material:** Secretions of the nose, throat, and respiratory tract of a case during the prodromal period and early stages of rash.
 *   **Period of Communicability:** Highly infectious. It ranges from **4 days before to 5 days after** the appearance of the rash.
     *   *Secondary Attack Rate:* >80% (Very high).
@@ -25,7 +23,7 @@ up: 84
 **B. Host Factors**
 *   **Age:** Affects virtually everyone in infancy or childhood. In developing countries, it commonly attacks children between **6 months and 3 years** of age.
     *   *Immunity:* Infants are protected by maternal antibodies up to 6 months of age. One attack of measles generally confers **life-long immunity**.
-*   **Nutrition:** Measles is often known as a disease of poverty. It is very severe in malnourished children (especially those with [[Vitamin A Deficiency]]). Mortality can be up to 400 times higher in children with **Protein Energy Malnutrition (PEM)**.
+*   **Nutrition:** Measles is often known as a disease of poverty. It is very severe in malnourished children (especially those with [[Vitamin A|Vitamin A Deficiency]]). Mortality can be up to 400 times higher in children with **Protein Energy Malnutrition (PEM)**.
 
 **C. Environmental Factors**
 *   **Season:** In temperate climates, it is a winter disease. In tropical zones, most cases occur during the **dry season**.
@@ -41,7 +39,7 @@ The incubation period is commonly **10 days** from exposure to the onset of feve
 #### I. Prodromal Stage (Pre-eruptive Stage)
 *   **Duration:** Begins 10 days after infection and lasts until day 14.
 *   **Symptoms:** Characterized by the **3 C's**: **C**ough, **C**oryza, and **C**onjunctivitis (red eyes/photophobia) along with fever.
-*   **Pathognomonic Sign:** [[Koplik's Spots]].
+*   **Pathognomonic Sign:** [[Measles\|Koplik's Spots]].
     *   Small, bluish-white spots on a red base (resembling table salt crystals).
     *   Location: Buccal mucosa opposite the first and second lower molars.
     *   Appearance: A day or two *before* the rash appears.
@@ -74,7 +72,7 @@ Complications occur in approximately 30% of cases, more frequently in children u
 | **Gastrointestinal** | Diarrhea | Very common; can lead to malnutrition. |
 | **Neurological** | Febrile Convulsions | Common in young children. |
 | | Encephalitis | Occurs in 1 per 1000–2000 cases. |
-| | [[SSPE]] | **Subacute Sclerosing Panencephalitis**. A rare, fatal, late complication developing 7–10 years after infection. |
+| | SSPE | **Subacute Sclerosing Panencephalitis**. A rare, fatal, late complication developing 7–10 years after infection. |
 | **Ocular** | Keratomalacia | Due to Vitamin A deficiency; can lead to blindness. |
 
 ---
@@ -96,7 +94,7 @@ Complications occur in approximately 30% of cases, more frequently in children u
 
 To remember the progression and features of Measles: **"MEASLES"**
 
-*   **M** - **M**outh spots ([[Koplik's spots]]) / **M**aculopapular rash
+*   **M** - **M**outh spots (Koplik's spots) / **M**aculopapular rash
 *   **E** - **E**yes red (Conjunctivitis) / **E**ars (Rash starts behind ears)
 *   **A** - **A**ge (6 months - 3 years common)
 *   **S** - **S**erious complication (**S**SPE)
@@ -110,4 +108,41 @@ To remember the progression and features of Measles: **"MEASLES"**
 > Timeline of Measles Infection showing Incubation period, Prodrome (Koplik spots), Rash onset, and Communicability window
 
 ---
-**Previous:** [[Epidemiological factors that have led to the eradication of smallpox in the world]]  **Next:** [[Measles vaccination]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

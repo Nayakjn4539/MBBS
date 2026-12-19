@@ -1,21 +1,21 @@
 ---
-status: pending
-tags: [DNA_Fingerprinting, Forensic_Serology, Identification, Paternity, Sexual_Offences, Forensic_Genetics]
+status: Done
+tags: []
 subject: Forensic Medicine
 topic: Identification
 up: 37
 ---
 
-# [[Identification]] > DNA Profiling and Fingerprinting
+# DNA Profiling and Fingerprinting
 
 ### DNA Profiling (DNA Fingerprinting)
 
-**DNA Profiling**, also known as **DNA Typing** or **Genetic Fingerprinting**, is the most reliable method of identification, capable of distinguishing every individual with the exception of [[monozygotic twins]]. It was developed by **Sir Alec Jeffreys** in 1985.
+**DNA Profiling**, also known as **DNA Typing** or **Genetic Fingerprinting**, is the most reliable method of identification, capable of distinguishing every individual with the exception of monozygotic twins. It was developed by **Sir Alec Jeffreys** in 1985.
 
 ### Biological Basis
 *   **Human Genome:** Contains about 30,000–35,000 genes. 99.9% of the DNA sequence is identical in all humans.
 *   **Polymorphism:** The remaining 0.1% varies significantly between individuals. This variation is found in the non-coding regions (introns) often called **"Junk DNA"**.
-*   **VNTRs (Variable Number Tandem Repeats):** Short sequences of bases (e.g., GCTA) repeat themselves like a stutter. These hypervariable regions are called **Minisatellites** or [[Satellite DNA]]. The number of repeats varies between individuals, forming the basis of identification.
+*   **VNTRs (Variable Number Tandem Repeats):** Short sequences of bases (e.g., GCTA) repeat themselves like a stutter. These hypervariable regions are called **Minisatellites** or Satellite DNA. The number of repeats varies between individuals, forming the basis of identification.
 
 ### Techniques of DNA Typing
 
@@ -33,7 +33,7 @@ up: 37
 
 **Sources of DNA:**
 *   **Living Subjects:** Liquid [[blood]] (most common), **buccal swabs** (easiest/non-invasive), hair (plucked with root).
-*   **Dead/Decomposed:** [[Teeth]] (pulp is protected), long bones (femur), deep muscle, hair roots.
+*   **Dead/Decomposed:** Teeth (pulp is protected), long bones (femur), deep muscle, hair roots.
 *   **Crime Scene:** Semen stains, saliva (cigarette butts, stamps), skin cells (fingernail scrapings), blood spatters.
 
 **Preservation Methods:**
@@ -96,4 +96,41 @@ The process typically takes weeks (unlike the rapid PCR/STR methods).
 *   **Admissibility:** Courts generally accept DNA evidence, but the statistical probability (Random Match Probability) must be interpreted carefully to avoid the **Prosecutor's Fallacy**.
 
 ---
-**Previous:** [[Poroscopy]]  **Next:** [[STR Profiling]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

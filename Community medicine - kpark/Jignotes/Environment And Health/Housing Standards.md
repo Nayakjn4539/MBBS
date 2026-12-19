@@ -1,16 +1,14 @@
 ---
 status: pending
-tags: [HousingStandards, EnvironmentalHealth, Overcrowding, PublicHealth, CommunityMedicine]
+tags: []
 subject: Community medicine - kpark
 topic: Environment And Health
 up: 153
 ---
 
-# [[Environment And Health]] > Housing Standards
+# Housing Standards
 
-### **Housing Standards**
-
-Housing is an integral part of the **[[Residential Environment]]**, which includes the physical structure, immediate surroundings, and related community services. The standards for healthful housing in India, primarily recommended by the **[[Environmental Hygiene Committee]] (1949)**, aim to promote physical, mental, and social well-being.
+Housing is an integral part of the **Residential Environment**, which includes the physical structure, immediate surroundings, and related community services. The standards for healthful housing in India, primarily recommended by the **Environmental Hygiene Committee (1949)**, aim to promote physical, mental, and social well-being.
 
 #### **1. Criteria for Healthful Housing**
 
@@ -27,7 +25,7 @@ To be considered healthful, housing must fulfill specific physiological and sani
 | **Floor Area** | • **Per person:** Minimum 50 sq. ft; Optimum **100 sq. ft**.<br>• **Living room area:** $\ge$ 120 sq. ft for >1 person; $\ge$ 100 sq. ft for single person. |
 | **Cubic Space** | • **500 c.ft per capita** (preferably 1000 c.ft).<br>• Height >10-12 ft is not counted in calculation (as respiration products accumulate at lower levels)., |
 | **Windows** | • At least **2 windows** per living room (opening directly to open space).<br>• Placement: Height $\le$ 3 ft from floor.<br>• **Window Area:** 1/5th of floor area.<br>• **Doors + Windows Area:** 2/5th of floor area. |
-| **Lighting** | • **[[Daylight factor]]** should exceed **1%** over half the floor area. |
+| **Lighting** | • **Daylight factor** should exceed **1%** over half the floor area. |
 | **Kitchen** | • Separate kitchen is a MUST.<br>• Protected from dust/smoke; impervious floor.<br>• Fitted with a sink and proper drainage. |
 | **Sanitation** | • **Privy:** Sanitary latrine in every house.<br>• **Garbage:** Daily removal and sanitary disposal.<br>• **Water:** Safe and adequate continuous supply., |
 
@@ -49,27 +47,26 @@ In rural areas, slightly lower "approved" standards may apply:
 Overcrowding is a significant health hazard promoting the spread of respiratory infections. It is assessed using three specific criteria. **Overcrowding exists if ANY ONE of the following is violated:**
 
 **A. Persons Per Room**
-| Number of Rooms | Maximum Persons Allowed |
-| :--- | :--- |
-| 1 Room | 2 persons |
-| 2 Rooms | 3 persons |
-| 3 Rooms | 5 persons |
-| 4 Rooms | 7 persons |
-| 5 Rooms | 10 persons (+2 for each extra room) |
-**
+
+| Number of Rooms | Maximum Persons Allowed             |
+| :-------------- | :---------------------------------- |
+| 1 Room          | 2 persons                           |
+| 2 Rooms         | 3 persons                           |
+| 3 Rooms         | 5 persons                           |
+| 4 Rooms         | 7 persons                           |
+| 5 Rooms         | 10 persons (+2 for each extra room) |
 
 **B. Floor Space Per Person**
 *(Note: Baby < 12 months = 0 unit; Child 1–10 years = ½ unit)*
 
 | Floor Area (sq. ft) | Permissible Persons |
-| :--- | :--- |
-| $\ge$ 110 | 2 |
-| 90 – 100 | 1 ½ |
-| 70 – 90 | 1 |
-| 50 – 70 | ½ |
-| < 50 | Nil |
-**
-
+| :------------------ | :------------------ |
+| $\ge$ 110           | 2                   |
+| 90 – 100            | 1 ½                 |
+| 70 – 90             | 1                   |
+| 50 – 70             | ½                   |
+| < 50                | Nil                 |
+|                     |                     |
 **C. Sex Separation**
 Overcrowding exists if **2 persons over 9 years of age**, not husband and wife, of opposite sexes are obliged to sleep in the same room.
 
@@ -82,7 +79,7 @@ Overcrowding exists if **2 persons over 9 years of age**, not husband and wife, 
 ---
 
 #### **4. Housing and Health (Clinical Relevance)**
-Poor housing is part of the **[[Web of Causation]]** for many diseases.
+Poor housing is part of the **Web of Causation** for many diseases.
 
 1.  **Respiratory Infections:** Air-borne transmission is facilitated by overcrowding and poor ventilation (e.g., **[[Tuberculosis]]**, Influenza, Diphtheria, Measles).
 2.  **Skin Infections:** Contact transmission due to crowding and lack of water (e.g., Scabies, Ringworm, Impetigo, Leprosy).
@@ -92,4 +89,41 @@ Poor housing is part of the **[[Web of Causation]]** for many diseases.
 6.  **Psychosocial Effects:** "Sense of isolation" in high-rise buildings or stress/lack of privacy in crowded slums can lead to neurosis and behavioral disorders.
 
 ---
-**Previous:** [[Disposal of Wastes Excreta Disposal]]  **Next:** [[Medical Entomology Mosquitoes]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

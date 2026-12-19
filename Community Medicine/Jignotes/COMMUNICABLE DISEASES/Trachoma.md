@@ -1,22 +1,20 @@
 ---
 status: pending
-tags: [Trachoma, CommunicableDiseases, Ophthalmology, SAFEstrategy, Chlamydia, PublicHealth, PreventiveMedicine]
+tags: []
 subject: Community Medicine
 topic: COMMUNICABLE DISEASES
 up: 128
 ---
 
-# [[COMMUNICABLE DISEASES]] > Trachoma
-
 # Trachoma
 
-**Trachoma** (also known as "Rough Eye") is a chronic infectious disease of the [[conjunctiva]] and [[cornea]]. It is the leading cause of preventable **infectious blindness** worldwide. While not fatal, it causes immense suffering and disability due to visual impairment,.
+**Trachoma** (also known as "Rough Eye") is a chronic infectious disease of the conjunctiva and [[cornea]]. It is the leading cause of preventable **infectious blindness** worldwide. While not fatal, it causes immense suffering and disability due to visual impairment.
 
 ### 1. Epidemiological Determinants
 
 #### A. Agent Factors
 *   **Causative Agent:** *[[Chlamydia trachomatis]]*.
-*   **Serotypes:** The classical endemic blinding trachoma is caused by serotypes **A, B, Ba, and C**,.
+*   **Serotypes:** The classical endemic blinding trachoma is caused by serotypes **A, B, Ba, and C**.
 *   **Nature:** It is an obligatory intracellular bacterium.
 *   **Reservoir:** Children with active disease are the main reservoir. Older children and adults act as chronic carriers.
 *   **Infectivity:** Low infectivity. It is infective as long as active lesions are present; not infective after complete cicatrization (scarring).
@@ -49,7 +47,7 @@ Transmission is often described as **"Eye-to-Eye"**.
 ---
 
 ### 3. Clinical Features and Classification
-The [[WHO]] developed a simplified grading system for Trachoma (FISTO) for field surveys,.
+The [[WHO]] developed a simplified grading system for Trachoma (FISTO) for field surveys.
 
 | WHO Grade | Definition | Clinical Significance |
 | :--- | :--- | :--- |
@@ -59,7 +57,7 @@ The [[WHO]] developed a simplified grading system for Trachoma (FISTO) for field
 | **TT** (Trachomatous Trichiasis) | At least one eyelash rubs on the eyeball. | **Blinding stage**; requires surgery. |
 | **CO** (Corneal Opacity) | Easily visible corneal opacity over the pupil. | Causes significant visual impairment/blindness. |
 
-**[[Clinical Relevance]]**: **Herbert's Pits** (healed limbal follicles) are pathognomonic clinical signs of past trachoma infection.
+**[[A 10-year-old boy, scratch by street cat on left leg with oozing of scanty blood. Wound was washed c#Clinical Relevance|Clinical Relevance]]**: **Herbert's Pits** (healed limbal follicles) are pathognomonic clinical signs of past trachoma infection.
 
 ---
 
@@ -76,7 +74,7 @@ For field diagnosis in children (0-10 years), at least **two** of the following 
 ---
 
 ### 5. Prevention and Control: The SAFE Strategy
-The WHO adopted the **[[SAFE Strategy]]** for the global elimination of blinding trachoma,,.
+The WHO adopted the **SAFE Strategy** for the global elimination of blinding trachoma.
 
 #### **S** - Surgery
 *   **Target:** For **Trachomatous Trichiasis (TT)**.
@@ -110,4 +108,41 @@ The WHO adopted the **[[SAFE Strategy]]** for the global elimination of blinding
 *   **Current Goal:** To eliminate Trachomatous Trichiasis (TT) and prevent recurrence.
 
 ---
-**Previous:** [[Echinococcus granulosis]]  **Next:** [[Prevention of neonatal tetanus]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

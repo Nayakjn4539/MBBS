@@ -1,19 +1,19 @@
 ---
 status: pending
-tags: [Audiometry, PureToneAudiometry, Tympanometry, BERA, OAE, HearingLoss, Otosclerosis, AcousticNeuroma, MeniereDisease, PediatricAudiology]
+tags: []
 subject: ENT
 topic: Ear
 up: 13
 ---
 
-# [[Ear]] > Audiometry
+# Audiometry
 
 ### **Pure Tone Audiometry (PTA)**
 
 **Definition and Principle**
 *   **Definition:** A subjective test used to measure the threshold of hearing (auditory sensitivity) across a range of frequencies.
 *   **Principle:** Uses pure tones generated electronically to determine the lowest intensity (threshold) at which a person can detect sound 50% of the time.
-*   **AC (Air Conduction):** Tests the entire [[auditory pathway]] (external ear, middle ear, inner ear, and nerve). Measured via headphones/earphones.
+*   **AC (Air Conduction):** Tests the entire auditory pathway (external ear, middle ear, inner ear, and nerve). Measured via headphones/earphones.
 *   **BC (Bone Conduction):** Bypasses the external and middle ear to stimulate the [[cochlea]] directly via a bone vibrator placed on the mastoid.
 
 **Procedure and Parameters**
@@ -42,7 +42,7 @@ up: 13
 *   **BC:** Abnormal (> 25 dB).
 *   **AC:** Abnormal (> 25 dB).
 *   **Air-Bone Gap:** **< 15 dB** (No significant gap; AC and BC curves run close together).
-*   *Pathology:* Defect in [[cochlea]] (sensory) or [[auditory nerve]] (neural).
+*   *Pathology:* Defect in cochlea (sensory) or auditory nerve (neural).
 
 **4. Mixed Hearing Loss**
 *   **BC:** Abnormal (> 25 dB).
@@ -55,7 +55,7 @@ up: 13
 *   **Acoustic Dip (Boiler’s Notch):** A dip in AC and BC at **4000 Hz**. Characteristic of **Noise Induced Hearing Loss (NIHL)** or early acoustic trauma.
 *   **Cookie Bite / U-Shaped Curve:** Mid-frequency hearing loss. Suggestive of **Congenital SNHL** or cochlear otosclerosis.
 *   **Down-sloping Curve:** High frequencies affected more. Seen in **Presbycusis** (age-related), Ototoxicity.
-*   **Up-sloping Curve:** Low frequencies affected. Seen in early [[Meniere’s disease]] .
+*   **Up-sloping Curve:** Low frequencies affected. Seen in early Meniere’s disease .
 
 **Masking**
 *   **Definition:** Introducing **narrow band noise** to the non-test ear to prevent it from hearing the sound meant for the test ear.
@@ -104,7 +104,7 @@ up: 13
 | **Type C** | Peak at negative pressure | Normal | **Eustachian Tube Dysfunction**, Retracted TM |
 
 **2. Acoustic Reflex (Stapedial Reflex)**
-*   **Mechanism:** Loud sound (>70–100 dB above threshold) causes bilateral contraction of the [[stapedius muscle]] via the Facial Nerve (CN VII).
+*   **Mechanism:** Loud sound (>70–100 dB above threshold) causes bilateral contraction of the stapedius muscle via the Facial Nerve (CN VII).
 *   **Reflex Arc:** CN VIII (Afferent) $\rightarrow$ Cochlear Nucleus $\rightarrow$ Superior Olivary Complex $\rightarrow$ CN VII Nucleus $\rightarrow$ Stapedius Muscle (Efferent).
 *   **Clinical Implications:**
     *   **Recruitment:** In cochlear lesions (e.g., Meniere's), reflex is present at lower thresholds (< 60 dB above threshold).
@@ -165,4 +165,41 @@ up: 13
     *   **Play Audiometry:** 2 – 5 years. Conditioned to perform a task (e.g., put block in box) upon hearing sound.
 
 ---
-**Previous:** [[Electrophysiology]]  **Next:** [[Hearing loss - causes and management]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

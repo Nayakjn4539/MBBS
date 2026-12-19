@@ -1,29 +1,29 @@
 ---
 status: pending
-tags: [SolidWasteManagement, EnvironmentalHealth, Composting, SanitaryLandfill, BiomedicalWaste, CommunityMedicine, PSM]
+tags: []
 subject: Community medicine - kpark
 topic: Environment And Health
 up: 151
 ---
 
-# [[Environment And Health]] > Disposal of Wastes Solid Waste Management
+# Disposal of Wastes Solid Waste Management
 
 ### Solid Waste Management: Disposal of Wastes
 
 **Definition and Classification**
-The term [[Refuse]] or Solid Waste applies to all solid waste from human habitations that is *not* carried by sewers (i.e., excludes night soil/human excreta and sullage).
+The term Refuse or Solid Waste applies to all solid waste from human habitations that is *not* carried by sewers (i.e., excludes night soil/human excreta and sullage).
 
 *   **Garbage:** Waste from food processing, cooking, and serving (organic, fermentable).
 *   **Rubbish:** Paper, cardboard, plastics, wood, glass, dust (combustible or non-combustible).
 *   **Ash:** Residue from burning fuel.
-*   **Industrial Refuse:** Toxic or inert material from factories,.
+*   **Industrial Refuse:** Toxic or inert material from factories.
 
 **Health Hazards of Improper Disposal**
 Accumulation of solid waste poses significant public health risks,:
-1.  **Vector Breeding:** Favors breeding of [[flies]] (vectors for typhoid, cholera) and mosquitoes (Aedes in artificial water collections).
+1.  **Vector Breeding:** Favors breeding of flies (vectors for typhoid, cholera) and mosquitoes (Aedes in artificial water collections).
 2.  **Rodent Harborage:** Attracts rats, increasing risk of plague, salmonellosis, and leptospirosis.
 3.  **Pollution:**
-    *   **Water:** Rainwater percolating through dumps produces [[Leachate]], a highly toxic liquid that pollutes groundwater and surface water.
+    *   **Water:** Rainwater percolating through dumps produces <mark style="background: #fff100; color: black;">Leachate</mark>, a highly toxic liquid that pollutes groundwater and surface water.
     *   **Air:** Burning refuse causes air pollution.
     *   **Soil:** Contamination with pathogens and chemicals.
 4.  **Nuisance:** Unsightly appearance and bad odors.
@@ -56,7 +56,7 @@ There is no single "best" method; the choice depends on land availability, cost,
 #### 3. Incineration
 *   **Process:** High-temperature dry oxidation process.
 *   **Mechanism:** Reduces waste volume and weight considerably.
-*   **Indication:** Best for **[[Biomedical Waste]]** (hospital refuse) which is dangerous.
+*   **Indication:** Best for **[[Biomedical Waste Management Rules|Biomedical Waste]]** (hospital refuse) which is dangerous.
 *   **Drawback:** Very expensive and not suitable if waste contains high ash/dust content (common in Indian refuse).
 
 #### 4. Composting
@@ -80,7 +80,7 @@ There is no single "best" method; the choice depends on land availability, cost,
 > *   **IA:** **I**ndore is **A**erobic (requires Air/turning).
 
 #### 5. Manure Pits
-*   **Target Group:** Individual householders in **[[Rural Areas]]**.
+*   **Target Group:** Individual householders in **Rural Areas**.
 *   **Process:** Garbage, cattle dung, straw dumped into pits and covered with earth daily.
 *   **Outcome:** Converted to manure in 5–6 months.
 
@@ -92,7 +92,44 @@ There is no single "best" method; the choice depends on land availability, cost,
 ---
 
 ### Public Health Importance
-Proper solid waste management breaks the chain of disease transmission (Sanitation Barrier concept). In India, mechanical composting and sanitary landfills are increasingly encouraged over open dumping to prevent [[Soil Pollution]] and vector-borne diseases.
+Proper solid waste management breaks the chain of disease transmission (Sanitation Barrier concept). In India, mechanical composting and sanitary landfills are increasingly encouraged over open dumping to prevent Soil Pollution and vector-borne diseases.
 
 ---
-**Previous:** [[Radiation Hazards]]  **Next:** [[Disposal of Wastes Excreta Disposal]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

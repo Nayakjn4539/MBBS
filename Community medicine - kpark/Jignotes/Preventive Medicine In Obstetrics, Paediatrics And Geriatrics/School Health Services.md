@@ -1,16 +1,14 @@
 ---
 status: pending
-tags: [SchoolHealthServices, PreventiveMedicine, MidDayMealScheme, HealthfulSchoolEnvironment, AyushmanBharat, PublicHealth, CommunityMedicine]
+tags: []
 subject: Community medicine - kpark
 topic: Preventive Medicine In Obstetrics, Paediatrics And Geriatrics
 up: 116
 ---
 
-# [[Preventive Medicine In Obstetrics, Paediatrics And Geriatrics]] > School Health Services
-
 # School Health Services
 
-[[School Health Service]] is an economical and powerful method of improving community health by focusing on the 6–14 years age group. It is a branch of community medicine dealing with comprehensive care of the health and well-being of children throughout their school years.
+School Health Service is an economical and powerful method of improving community health by focusing on the 6–14 years age group. It is a branch of community medicine dealing with comprehensive care of the health and well-being of children throughout their school years.
 
 ### Objectives
 1.  **Promotion of Positive Health:** Physical, mental, and social well-being.
@@ -26,10 +24,10 @@ up: 116
 
 | Category | Specific Conditions | Prevalence |
 | :--- | :--- | :--- |
-| **Nutritional** | [[Protein Energy Malnutrition]] (PEM), Anemia, Vitamin A deficiency | 40–75% |
+| **Nutritional** | [[Integrated Child Development Services\|Protein Energy Malnutrition]] (PEM), Anemia, Vitamin A deficiency | 40–75% |
 | **Infectious** | URI, Skin infections (Scabies), Eye infections (Trachoma) | 10% |
 | **Parasitic** | Intestinal worms (Ascariasis, Hookworm) | 20–40% |
-| **Dental** | [[Dental Caries]], Periodontal disease | 70–90% |
+| **Dental** | [[Fluorosis\|Dental Caries]], Periodontal disease | 70–90% |
 | **Others** | Refractive errors, Rheumatic heart disease | 4–8% |
 
 ---
@@ -43,7 +41,7 @@ This involves periodic medical examinations and daily observations.
         1.  School Entry (5–6 years)
         2.  Class 4/5 (10–11 years)
         3.  Class 8/Middle School (13–14 years)
-        *   *Note:* [[NRHM]]/RBSK guidelines recommend screening **once every 6 months**.
+        *   *Note:* [[National Health Mission|NRHM]]/RBSK guidelines recommend screening **once every 6 months**.
 *   **Daily Morning Inspection:**
     *   Carried out by the **Class Teacher**.
     *   **Clues to look for:** Flushed face, rash, red eyes, coughing, sneezing, skin infections (scabies), lice, listlessness.
@@ -51,7 +49,7 @@ This involves periodic medical examinations and daily observations.
 
 #### 2. Remedial Measures and Follow-up
 *   Screening is useless without treatment.
-*   Special clinics for school children should be arranged at the [[Primary Health Centre]] (PHC).
+*   Special clinics for school children should be arranged at the [[Levels of Health Care|Primary Health Centre]] (PHC).
 *   Referral services to specialists for dental, eye, and ENT defects.
 
 #### 3. Prevention of Communicable Diseases
@@ -68,7 +66,7 @@ A healthy environment prevents disease and serves as a practical health educatio
 | **Site** | 10 acres for Higher Secondary; 5 acres for Primary. |
 | **Structure** | Heat-resistant walls, single-storied preferably. |
 | **Classroom** | Max **40 students** per class. >10 sq. ft per student. |
-| **Furniture** | **[[Minus type desk]]** (Zero or Plus type are bad for posture). |
+| **Furniture** | **Minus type desk** (Zero or Plus type are bad for posture). |
 | **Lighting** | Natural light from the **left side**. |
 | **Ventilation** | Doors + Windows area should be **>25% of floor area**. |
 | **Water** | Safe, potable, continuous supply. |
@@ -80,11 +78,11 @@ A healthy environment prevents disease and serves as a practical health educatio
 > *   **Zero:** **Z**ero gap (Edge of desk touches edge of seat).
 
 #### 5. Nutritional Services
-*   **[[Mid-Day Meal Scheme]] (MDMS):**
+*   **Mid-Day Meal Scheme (MDMS):**
     *   **Objective:** Enhance enrollment/retention and improve nutrition.
     *   **Requirement:** Meal must provide **1/3rd of daily calorie** and **1/2 of daily protein** requirement.
     *   **Menu:** Locally available foods, low cost, frequently changed.
-*   **Micronutrients:** Weekly Iron and Folic Acid Supplementation ([[WIFS]]), Vitamin A prophylaxis, and bi-annual deworming ([[Albendazole]] 400mg).
+*   **Micronutrients:** Weekly Iron and Folic Acid Supplementation ([[Nutritional Anaemia|WIFS]]), Vitamin A prophylaxis, and bi-annual deworming ([[Albendazole]] 400mg).
 
 #### 6. First Aid and Emergency Care
 *   Teachers must be trained in First Aid.
@@ -134,10 +132,47 @@ Recent initiative to strengthen health promotion.
 ### Role of the Primary Health Centre (PHC)
 *   The Medical Officer of the PHC is responsible for school health in rural areas.
 *   **Workload:** One MO can cover roughly 5,000–6,000 children per year.
-*   **[[School Health Committee]]:** Recommended at village, block, and district levels to mobilize community resources.
+*   **[[School Health Services|School Health Committee]]:** Recommended at village, block, and district levels to mobilize community resources.
 
 > [!warning] Diagram Alert
 > Flowchart showing the referral system from School Teacher -> PHC Medical Officer -> Community Health Centre/District Hospital for specialists "What do you understand by 'socialized medicine'?" "Could you tell me more about the role of the medical officer in the School Health Programme?" "What are the common health problems faced by school children in India?" "Can you explain the 'minus type' desk and why it's preferred?" "What are the nutritional requirements for the Mid-Day Meal Scheme?" "Describe the 'School Eye Screening Programme' in more detail." "What are the sanitary standards for a school lavatory?" "What is the 'Health and Wellness Ambassador' initiative under Ayushman Bharat?"
 
 ---
-**Previous:** [[Indicators of MCH]]  **Next:** [[Integrated Management of Neonatal and Childhood Illnesses]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

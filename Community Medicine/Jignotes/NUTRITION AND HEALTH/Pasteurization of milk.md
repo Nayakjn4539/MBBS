@@ -1,17 +1,15 @@
 ---
-status: pending
-tags: [Pasteurization, Milk_Hygiene, Food_Safety, Phosphatase_Test, Nutrition, Public_Health]
+status: Exam
+tags: []
 subject: Community Medicine
 topic: NUTRITION AND HEALTH
 up: 294
 ---
 
-# [[NUTRITION AND HEALTH]] > Pasteurization of milk
-
 ### Pasteurization of Milk
 
 **Definition**
-[[Pasteurization]] is defined as the heating of milk to such temperatures and for such periods of time as are required to destroy any [[pathogens]] that may be present while causing **minimal changes** in the composition, flavor, and nutritive value.
+[[Food Hygiene and Milk Pasteurization|Pasteurization]] is defined as the heating of milk to such temperatures and for such periods of time as are required to destroy any pathogens that may be present while causing **minimal changes** in the composition, flavor, and nutritive value.
 
 **Objectives**
 1.   To render milk safe for human consumption by destroying pathogenic bacteria.
@@ -40,28 +38,49 @@ There are three primary methods used for pasteurization:
 > [!warning] Diagram Alert
 > Flowchart showing Raw Milk -> Heating (72°C/15s) -> Rapid Cooling (4°C) -> Bottling/Packaging -> Distribution
 
+>[!Extras] Extras
+>In the HTST (High-Temperature Short-Time) method and UHT (Ultra-High Temperature) method, organisms such as:
+ >   1. **Spores**: Specifically, bacterial spores (e.g., Clostridium botulinum, Bacillus subtilis) can escape both methods.
+>    2. **Vegetative cells**: Some types of bacteria and their vegetative cells (e.g., some thermoresistant bacteria) may survive both methods.
+>    Note that these methods are designed to kill or inactivate most microorganisms, but not all. However, the actual organisms that escape can depend on various factors, such as the heat treatment conditions and the type of microorganisms present.
+
 ---
 
 ### Tests for Pasteurization Efficiency
 
-To ensure the milk has been adequately pasteurized, specific tests are conducted:
+To ensure pasteurization efficiency and check for contamination, the following standard tests are routinely employed:
 
-1.  **[[Phosphatase Test]] (The most important test):**
-    *   **Principle:** Raw milk contains the enzyme phosphatase, which is destroyed at temperatures slightly higher than those required to kill *Mycobacterium tuberculosis* and *Q fever* organisms.
-    *   **Result:** If phosphatase is present (Positive test), it indicates **inadequate pasteurization** or the addition of raw milk. A negative test indicates satisfactory pasteurization.
+1.  **Phosphatase Test:** 
+    *   *Principle:* Raw milk naturally contains the enzyme phosphatase, which is entirely destroyed on heating at 60°C for 30 minutes. 
+    *   *Utility:* Used to detect *inadequate pasteurization* or the illegal addition of raw milk to pasteurized milk.
+2.  **Standard Plate Count:** 
+    *   *Principle:* Determines the overall bacteriological quality of the pasteurized milk. The number of colonies that develop on a plate is directly proportional to the number of microorganisms in the original sample. By diluting the sample to a known concentration, it is possible to estimate the total number of microorganisms in the sample.
+    *   *Standard:* Most Western countries enforce a strict limit of $\le$ 30,000 bacterial count per ml.
+3.  **Coliform Count:** 
+    *   *Principle:* Coliform organisms are completely destroyed by proper pasteurization.
+    *   *Utility:* Their presence strictly indicates either *improper pasteurization* or *post-pasteurization contamination*. Standard limit: Coliforms must be **absent in 1 ml** of milk.
+4.  **Methylene Blue Reduction Test (MBRT):** #marrow
+    *   *Principle:* An indirect method for detecting microorganisms in milk accepted for pasteurization. Bacteria growing in milk decrease the blue colour imparted by methylene blue.
+    *   *Utility:* The sample is held at 37°C; the milk that remains blue the longest is considered to be of the *best quality*. 
+    >[!Note] Note
+    >The **Methylene Blue Reduction Test** is used to determine the ==**total microbial count**== in a milk sample, specifically to evaluate the **quality of raw milk**. It is not a specific test for a particular type of organism, but rather a general measure of microbial load.
+    >In this test, a milk sample is mixed with methylene blue dye. The amount of time it takes for the dye to turn from blue to colorless is inversely related to the microbial count. Faster reduction indicates a lower microbial load, while slower reduction indicates a higher microbial load.
+    >The test is useful for:
+    >1. **Grading raw milk quality**: To assess the microbial quality of milk before pasteurization.
+    >2. **Quality control**: To monitor the effectiveness of the pasteurization process.
+    >3. **Routine testing**: To determine the microbial count in milk and dairy products.
+    >
+	>  So, while the methylene blue reduction test is not used to check the efficiency of pasteurization (as mentioned earlier), it is indeed an important test for evaluating raw milk quality and microbial contamination.
 
-2.  **[[Standard Plate Count]]:**
-    *   Checks bacteriological quality.
-    *   Limit: Not more than **30,000 bacterial count per ml** of pasteurized milk.
+> **💡 Mnemonic for Milk Quality Tests:**
+> **"P**lease **S**ell **C**lean **M**ilk**"**
+> *   **P**hosphatase Test
+> *   **S**tandard Plate Count
+> *   **C**oliform Count
+> *   **M**ethylene Blue Reduction Test
 
-3.  **[[Coliform Count]]:**
-    *   Checks for post-pasteurization contamination.
-    *   Standard: Coliforms should be **absent** in 1 ml of milk.
-
-> **Mnemonic for Tests:** **P.S.C.**
-> *   **P** - Phosphatase Test
-> *   **S** - Standard Plate Count
-> *   **C** - Coliform Count
+> **🏥 Clinical Relevance:** #marrow 
+> *Coxiella burnetii*, the causative agent of **Q fever**, is highly resistant to heat and drying. It is considered the *benchmark organism* for pasteurization. If the pasteurization time and temperature are adequate to destroy *C. burnetii*, all other non-spore-forming milk-borne pathogens (such as *Brucella* and *Mycobacterium*) are guaranteed to be destroyed.
 
 ---
 
@@ -82,4 +101,41 @@ To ensure the milk has been adequately pasteurized, specific tests are conducted
 *   **Nutrient Preservation:** Unlike boiling, pasteurization preserves Vitamin C and prevents the precipitation of Calcium and Magnesium phosphates (which are lost in the scum during boiling), making it nutritionally superior for infants.
 
 ---
-**Previous:** [[Neurolathyrism]]  **Next:** [[Food safety]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

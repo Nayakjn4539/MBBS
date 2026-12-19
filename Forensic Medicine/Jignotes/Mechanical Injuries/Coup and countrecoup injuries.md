@@ -1,16 +1,16 @@
 ---
 status: pending
-tags: [forensic_traumatology, head_injury, brain_injury, mechanical_injuries, autopsy_findings]
+tags: []
 subject: Forensic Medicine
 topic: Mechanical Injuries
 up: 88
 ---
 
-# [[Mechanical Injuries]] > Coup and countrecoup injuries
+# Coup and countrecoup injuries
 
 ### Coup and Contrecoup Injuries
 
-These terms describe the pattern of [[brain injury]] (specifically cerebral contusions) in relation to the point of impact on the head. They are fundamental concepts in **Forensic Traumatology** and **Neurotrauma** for understanding the mechanics of head injuries.
+These terms describe the pattern of brain injury (specifically cerebral contusions) in relation to the point of impact on the head. They are fundamental concepts in **Forensic Traumatology** and **Neurotrauma** for understanding the mechanics of head injuries.
 
 #### 1. Definitions
 *   **Coup Injury:** A brain lesion (contusion/laceration) occurring at the **site of impact**.
@@ -72,4 +72,41 @@ While primarily described in the brain, this phenomenon is not exclusive to the 
 *   **"Moving Head = Messy Opposite"** (Moving head hits floor $\rightarrow$ injury at Opposite side = **Contrecoup**).
 
 ---
-**Previous:** [[intra-cranial hemorrhages]]  **Next:** [[skull Fractures]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

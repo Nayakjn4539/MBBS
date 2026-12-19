@@ -1,12 +1,10 @@
 ---
 status: pending
-tags: [MeningococcalMeningitis, Chemoprophylaxis, Rifampicin, CommunicableDiseases, PublicHealth, Carriers]
+tags: []
 subject: Community Medicine
 topic: COMMUNICABLE DISEASES
 up: 149
 ---
-
-# [[COMMUNICABLE DISEASES]] > Chemoprophylaxis of meningococcal meningitis
 
 # Chemoprophylaxis of Meningococcal Meningitis
 
@@ -29,7 +27,7 @@ The following antibiotics are effective for eradicating the carriage of the inva
 | :--- | :--- | :--- | :--- |
 | **[[Rifampicin]]** | **600 mg** | **Twice daily for 2 days** (Oral) | **Drug of Choice** for contacts. Urine may turn orange. Contraindicated in pregnancy. |
 | **[[Ciprofloxacin]]** | 500 mg | **Single Dose** (Oral) | Preferred for adults due to ease of single dose. |
-| **[[Ceftriaxone]]** | 250 mg | **Single Dose** (Intramuscular) | Drug of choice for **pregnant women**. |
+| **[[Antibacterials that Inhibit Cell Wall Synthesis\|Ceftriaxone]]** | 250 mg | **Single Dose** (Intramuscular) | Drug of choice for **pregnant women**. |
 | **Azithromycin** | 500 mg | Single Dose (Oral) | Alternative oral agent. |
 
 > **Note:** [[Minocycline]] and [[Spiramycin]] are also mentioned as effective agents in some protocols.
@@ -46,7 +44,7 @@ Mass chemoprophylaxis involves medicating the total population (some of whom are
 ---
 
 ### **Clinical Relevance: The "Tip of the Iceberg"**
-In [[Meningococcal disease]], clinical cases represent a negligible source of infection compared to carriers.
+In Meningococcal disease, clinical cases represent a negligible source of infection compared to carriers.
 *   **Carrier Rate:** During inter-epidemic periods, 4–35% of the population may harbor the organism. During epidemics, the carrier rate may rise to **70–80%**.
 *   **Significance:** Isolation of cases is of limited use in controlling epidemics because healthy carriers vastly outnumber clinical cases. Therefore, eradicating the carrier state through chemoprophylaxis is crucial for contacts.
 
@@ -65,4 +63,41 @@ To remember the drugs for prophylaxis: **"R**omeo **C**alls **C**aesar **A**t **
 *   **M** - **M**inocycline
 
 ---
-**Previous:** [[Pentavalent Vaccine]]  **Next:** [[Drug supply for management of paediatric TB under RNTCP]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

@@ -1,27 +1,28 @@
 ---
-status: pending
-tags: [Rubella, Congenital_Rubella_Syndrome, Communicable_Diseases, Vaccines, Pediatrics, Obstetrics, Microbiology]
+status: Done
+tags: []
 subject: Community medicine - kpark
 topic: Communicable Diseases - Respiratory Infections
 up: 41
+video link: https://youtu.be/ePNYxg4CPtE?si=T1ftLs3zZu0bCIdW
 ---
 
-# [[Communicable Diseases - Respiratory Infections]] > Rubella and CRS
+# Rubella and CRS
 
 # Rubella (German Measles)
 
-Rubella, often called **German Measles** or **3-day Measles**, is an acute viral infection that is generally mild in children but has disastrous consequences if acquired by pregnant women, leading to [[Congenital Rubella Syndrome]] (CRS).
+Rubella, often called **German Measles** or **3-day Measles**, is an acute viral infection that is generally mild in children but has disastrous consequences if acquired by pregnant women, leading to Congenital Rubella Syndrome (CRS).
 
 ### 1. Epidemiological Determinants
 
 #### Agent Factors
-*   **Agent:** [[Rubella virus]], an RNA virus belonging to the **Togavirus** family.
+*   **Agent:** [[Rubella virus]], an +ve sense ssRNA virus belonging to the **Togavirus** family.
 *   **Serotype:** Only one antigenic type exists.
 *   **Viability:** The virus is heat labile and rapidly inactivated by chemical agents, low pH, heat, and UV light.
 
 #### Host Factors
 *   **Natural Host:** **Humans** are the only known reservoir.
-*   **Carrier State:** There is **no carrier state** for postnatally acquired rubella. However, infants with [[Congenital Rubella Syndrome]] (CRS) may shed the virus for months (up to 12-18 months) acting as a reservoir.
+*   **Carrier State:** There is **no carrier state** for postnatally acquired rubella. However, infants with Congenital Rubella Syndrome (CRS) may shed the virus for months (up to 12-18 months) acting as a reservoir.
 *   **Immunity:** A single attack confers **lifelong immunity**.
 *   **Age:** Commonly affects children (3–10 years) and adolescents.
 *   **Susceptibility:** About 40% of women of reproductive age in India are estimated to be susceptible (seronegative).
@@ -54,7 +55,7 @@ The disease is often mild or subclinical (20-50% cases).
     *   Starts on the face and spreads rapidly to the trunk and extremities.
     *   Disappears by the **3rd day** (hence called "3-day measles").
     *   Leaves no staining or desquamation (unlike measles).
-*   **Forchheimer’s spots:** Small red papules on the soft palate (seen in 20% of cases).
+*   **<font color="#ff0000">Forchheimer’s spots:</font>** Small red papules on the soft palate (seen in 20% of cases).
 *   **Complications in Adults:** **Arthralgia** and arthritis (common in women), thrombocytopenic purpura, and rarely encephalitis.
 
 > **Mnemonic for Clinical Features: "R-U-B-E-L-L-A"**
@@ -68,14 +69,14 @@ The disease is often mild or subclinical (20-50% cases).
 
 ---
 
-### 4. Congenital Rubella Syndrome (CRS)
+### 4. [[Congenital Rubella Syndrome]] (CRS)
 
 This is the most significant public health concern associated with Rubella.
 
 *   **Risk:** The earlier in pregnancy infection occurs, the greater the damage.
     *   **1st Trimester:** Maximum risk (up to 90%). "Most Disastrous Time".
     *   **>20 Weeks:** Risk of defects is negligible.
-*   **Classical Triad of CRS (Gregg's Triad):**
+*   **Classical Triad of CRS (<font color="#ffff00">Gregg's Triad</font>):**
     1.  **Deafness:** Sensorineural (Most common sequelae).
     2.  **Cardiac Malformations:** [[Patent Ductus Arteriosus]] (PDA) is most common, followed by Pulmonary Stenosis.
     3.  **Cataracts:** Pearly white nuclear cataract (often bilateral) and Microphthalmia.
@@ -103,8 +104,8 @@ This is the most significant public health concern associated with Rubella.
     *   **IgM ELISA:** Presence of Rubella-specific IgM indicates recent infection.
     *   **Four-fold rise in IgG titer:** Between acute and convalescent sera (taken 2 weeks apart).
 *   **Diagnosis of CRS:**
-    *   Presence of IgM antibodies in the newborn (IgM does not cross the placenta, so its presence implies fetal production).
-    *   Persistence of IgG antibodies beyond 6 months of age (maternal IgG wanes by then).
+    *   Presence of <mark style="background:#afaad1">IgM antibodies in the newborn</mark> (IgM does not cross the placenta, so its presence implies fetal production).
+    *   Persistence of <mark style="background:#afaad1">IgG antibodies beyond 6 months</mark> of age (maternal IgG wanes by then).
     *   Isolation of virus from throat swabs, urine, or CSF of the infant.
 
 ---
@@ -134,4 +135,41 @@ This is the most significant public health concern associated with Rubella.
     3.  **Catch-up campaigns:** Targeting children 9 months to 15 years.
 
 ---
-**Previous:** [[Measles]]  **Next:** [[Mumps]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

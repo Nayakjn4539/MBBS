@@ -1,12 +1,10 @@
 ---
 status: pending
-tags: [Ancylostomiasis, Hookworm, CommunicableDiseases, PublicHealth, ChandlersIndex, Albendazole, Anaemia]
+tags: []
 subject: Community Medicine
 topic: COMMUNICABLE DISEASES
 up: 66
 ---
-
-# [[COMMUNICABLE DISEASES]] > Epidemiology, prevention and control of Ancylostomiasis
 
 # Epidemiology, Prevention, and Control of Ancylostomiasis
 
@@ -20,7 +18,7 @@ up: 66
 *   **Agent:** The two main nematode parasites are:
     1.  ***Ancylostomiasis duodenale***: Prevalent in Europe, South-western Asia, and throughout India.
     2.  ***Necator americanus***: Prevalent in tropical Africa, Americas, and South India.
-*   **Habitat:** Adult worms live in the [[small intestine]] (mainly jejunum) attaching to villi.
+*   **Habitat:** Adult worms live in the small intestine (mainly jejunum) attaching to villi.
 *   **Life Span:** *A. duodenale* (~1 year) and *N. americanus* (~4 years).
 *   **Infective Stage:** Filariform larva.
 *   **Reservoir:** **Man** is the only important reservoir of infection.
@@ -34,7 +32,7 @@ up: 66
 #### C. Environmental Factors
 *   **Soil:** Damp, **sandy**, or friable soil with decaying vegetation is most favorable. Clay soil is unfavorable.
 *   **Temperature:** 24°C to 32°C is optimum for larval survival.
-*   **Human Habits:** Indiscriminate [[open defecation]], going barefoot, and using untreated sewage for farming are crucial factors.
+*   **Human Habits:** Indiscriminate open defecation, going barefoot, and using untreated sewage for farming are crucial factors.
 
 ---
 
@@ -70,7 +68,7 @@ The primary pathology is chronic blood loss leading to **Iron Deficiency Anaemia
 
 ---
 
-### 4. Assessment of Burden: [[Chandler's Index]]
+### 4. Assessment of Burden: [[Hookworm Infection|Chandler's Index]]
 
 This is the standard epidemiological index to measure the intensity of hookworm infection in a community. It is the average number of hookworm eggs per gram of feces for the entire community.
 
@@ -122,4 +120,41 @@ Periodic case finding and treatment reduce the worm burden and transmission.
 *   Like the 300 Spartans were important warriors, **>300** eggs/gm is an **Important** public health problem.
 
 ---
-**Previous:** [[Epidemiology and prevention of Typhoid fever]]  **Next:** [[Epidemiology of hookworm infection, prevention and its control measures]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

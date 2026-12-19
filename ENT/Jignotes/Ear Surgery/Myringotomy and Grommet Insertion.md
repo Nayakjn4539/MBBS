@@ -1,14 +1,12 @@
 ---
 status: pending
-tags: [Myringotomy, Grommet, OtitisMediaWithEffusion, ASOM, TympanicMembrane, ENT_Surgery, Audiology, EustachianTube]
+tags: []
 subject: ENT
 topic: Ear Surgery
 up: 161
 ---
 
-# [[Ear Surgery]] > Myringotomy and Grommet Insertion
-
-### Myringotomy and Grommet Insertion
+# Myringotomy and Grommet Insertion
 
 **Myringotomy** (also known as Tympanotomy or Paracentesis tympani) is the surgical incision of the [[tympanic membrane]] to drain middle ear fluid (suppurative or non-suppurative) or to provide aeration in cases of [[Eustachian tube]] dysfunction.
 
@@ -18,13 +16,13 @@ up: 161
 
 ### Indications
 
-**1. Acute Suppurative Otitis Media ([[ASOM]])**
+**1. Acute Suppurative Otitis Media ([[Acute Suppurative Otitis Media|ASOM]])**
 *   **Bulging Tympanic Membrane:** Severe earache with a bulging drum [].
 *   **Incomplete Resolution:** Persistent conductive deafness and opaque drum despite antibiotics [].
-*   **Complications:** To drain pus in cases of [[facial nerve palsy]], [[labyrinthitis]], or [[meningitis]] associated with AOM [,].
+*   **Complications:** To drain pus in cases of facial nerve palsy, labyrinthitis, or meningitis associated with AOM [,].
 *   **Recurrent AOM:** To prevent frequent episodes [].
 
-**2. Otitis Media with Effusion ([[OME]] / Glue Ear)**
+**2. Otitis Media with Effusion (OME / Glue Ear)**
 *   Chronic effusion persisting > 3 months (chronic OME) [,].
 *   Hearing loss > 25–30 dB in the better ear [].
 *   **Atelectatic Ear:** To provide long-term aeration and prevent retraction pockets [,].
@@ -35,7 +33,7 @@ up: 161
 ---
 
 ### Contraindications
-*   **Intratympanic [[Glomus Tumor]]:** Myringotomy can cause profuse, life-threatening bleeding if a red mass behind the drum is actually a glomus tumor [].
+*   **Intratympanic Glomus Tumor:** Myringotomy can cause profuse, life-threatening bleeding if a red mass behind the drum is actually a glomus tumor [].
 
 ---
 
@@ -50,9 +48,9 @@ up: 161
 ---
 
 ### Instrumentation
-*   **[[Operating Microscope]]:** Essential for magnification and depth perception [,].
-*   **[[Myringotome]]:** A sharp, sickle-shaped knife used to incise the TM [,].
-*   **Suction tip:** To aspirate fluid/pus (e.g., [[Zollner suction tip]]).
+*   **Operating Microscope:** Essential for magnification and depth perception [,].
+*   **Myringotome:** A sharp, sickle-shaped knife used to incise the TM [,].
+*   **Suction tip:** To aspirate fluid/pus (e.g., Zollner suction tip).
 *   **Grommet (Ventilation tube):** If insertion is planned.
 
 ---
@@ -62,10 +60,10 @@ up: 161
 The procedure varies slightly based on the pathology (ASOM vs. OME).
 
 #### 1. Site of Incision
-*   **[[Posteroinferior Quadrant]] (PIQ):** Preferred for **[[ASOM]]**.
-    *   *Reason:* It is the safest area, midway between the handle of [[malleus]] and the annulus. It avoids injury to the ossicular chain ([[incus]], [[stapes]]) and [[chorda tympani]] nerve [,,].
+*   **Posteroinferior Quadrant (PIQ):** Preferred for **ASOM**.
+    *   *Reason:* It is the safest area, midway between the handle of malleus and the annulus. It avoids injury to the ossicular chain (incus, stapes) and chorda tympani nerve [,,].
     *   *Incision Shape:* **Curvilinear or Circumferential**. This cuts across fibers, keeping the opening patent for drainage [,].
-*   **[[Anteroinferior Quadrant]] (AIQ):** Preferred for **[[OME]]** (Grommet insertion).
+*   **Anteroinferior Quadrant (AIQ):** Preferred for **OME** (Grommet insertion).
     *   *Reason:* It simulates the physiological position of the Eustachian tube, is less vascular, and allows the grommet to stay longer (due to epithelial migration pattern) [,,].
     *   *Incision Shape:* **Radial**. This separates fibers rather than cutting them, helping the drum grip the grommet tightly [,].
 
@@ -88,7 +86,7 @@ The procedure varies slightly based on the pathology (ASOM vs. OME).
 | :--- | :--- | :--- | :--- | :--- |
 | **Short-term** | Teflon/Silicone | < 6 months | Shepard, Donaldson | First-line for OME [,] |
 | **Mid-term** | Teflon/Silicone | 6–12 months | Shah, Armstrong, Paparella | Recurrent OME [,] |
-| **Long-term** | Silicone/Titanium | > 1 year | **[[T-tube]]** (Goode), Per Lee | Chronic atelectasis, multiple extrusions [,] |
+| **Long-term** | Silicone/Titanium | > 1 year | **T-tube** (Goode), Per Lee | Chronic atelectasis, multiple extrusions [,] |
 
 ---
 
@@ -96,12 +94,12 @@ The procedure varies slightly based on the pathology (ASOM vs. OME).
 
 #### Intra-operative
 1.  **Injury to Ossicles:** Dislocation of the incudostapedial joint (especially with posterosuperior incisions) [,].
-2.  **Bleeding:** Injury to a high-riding [[jugular bulb]] if the floor of the middle ear is dehiscent [,].
+2.  **Bleeding:** Injury to a high-riding jugular bulb if the floor of the middle ear is dehiscent [,].
 3.  **Chorda Tympani Injury:** Leading to taste disturbance.
 
 #### Post-operative / Late
-1.  **[[Otorrhea]]:** Most common complication (infection via the tube) [,].
-2.  **[[Myringosclerosis]] (Tympanosclerosis):** Calcification/scarring of the TM at the insertion site [,,].
+1.  **Otorrhea:** Most common complication (infection via the tube) [,].
+2.  **Myringosclerosis (Tympanosclerosis):** Calcification/scarring of the TM at the insertion site [,,].
 3.  **Persistent Perforation:** The hole may fail to close after the tube extrudes [,].
 4.  **Granuloma formation:** Around the tube [].
 5.  **Cholesteatoma:** Due to implantation of squamous epithelium [].
@@ -126,4 +124,41 @@ The procedure varies slightly based on the pathology (ASOM vs. OME).
     *   *Why?* Risk to **I**ncus, **C**horda tympani, **O**val window, **F**acial nerve (**ICOF**).
 
 ---
-**Previous:** [[Radiology of thyroid gland]]  **Next:** [[Tympanoplasty]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

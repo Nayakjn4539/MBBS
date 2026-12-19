@@ -5,9 +5,6 @@ subject: ENT
 topic: Trachea
 up: 143
 ---
-
-# [[Trachea]] > Foreign Bodies in Airway
-
 # Foreign Bodies in Airway
 
 A foreign body (FB) in the airway is a life-threatening emergency. It can lodge in the larynx, trachea, or bronchi depending on the size and shape of the object.
@@ -24,7 +21,7 @@ A foreign body (FB) in the airway is a life-threatening emergency. It can lodge 
 **Types of Foreign Bodies:**
 | Type | Characteristics | Examples |
 | :--- | :--- | :--- |
-| **Vegetative (Organic)** | Irritating, toxic, and hygroscopic (absorb water and swell). Causes diffuse violent reaction ([[vegetal bronchitis]]). | Peanuts, seeds (watermelon, custard apple), beans. |
+| **Vegetative (Organic)** | Irritating, toxic, and hygroscopic (absorb water and swell). Causes diffuse violent reaction (vegetal bronchitis). | Peanuts, seeds (watermelon, custard apple), beans. |
 | **Non-vegetative (Inorganic)** | Inert, less irritating. May remain symptomless for a long time (latent). | Plastic, glass, coins, whistle, metallic pins. |
 
 ---
@@ -46,7 +43,7 @@ The symptomatology is classically divided into three stages:
 *   Clinical presentation depends on the location:
 
 #### A. Laryngeal Foreign Body
-*   **Partial Obstruction:** Discomfort, pain, [[hoarseness]], croupy cough, [[aphonia]], dyspnea, and [[inspiratory stridor]].
+*   **Partial Obstruction:** Discomfort, pain, [[Foreign body aspiration, Tracheostomy and Hoarseness#Hoarseness|hoarseness]], croupy cough, aphonia, dyspnea, and inspiratory stridor.
 *   **Complete Obstruction:** Cyanosis and death unless immediate resuscitation is performed.
 
 #### B. Tracheal Foreign Body
@@ -55,10 +52,10 @@ The symptomatology is classically divided into three stages:
 *   **Asthmatoid Wheeze:** Audible at the patient's open mouth.
 
 #### C. Bronchial Foreign Body
-*   **Classic Triad:** Cough, [[wheeze]], and diminished air entry on the affected side.
+*   **Classic Triad:** Cough, wheeze, and diminished air entry on the affected side.
 *   **Mechanism of Obstruction:**
     *   **Bypass Valve:** Partial obstruction; air passes in and out (minimal symptoms).
-    *   **Check Valve (Ball-valve):** Air enters during inspiration (bronchial dilation) but is trapped during expiration (bronchial collapse). Leads to **[[Obstructive Emphysema]]**.
+    *   **Check Valve (Ball-valve):** Air enters during inspiration (bronchial dilation) but is trapped during expiration (bronchial collapse). Leads to **Obstructive Emphysema**.
     *   **Stop Valve:** Complete obstruction. Air cannot enter. Residual air is absorbed, leading to **[[Atelectasis]]** (Collapse).
 
 > [!warning] Diagram Alert
@@ -108,7 +105,7 @@ Due to the anatomy of the vocal cords and tracheal rings (incomplete posteriorly
 *   **[[Tracheostomy]]:** May be required if cricothyrotomy is insufficient or for long-term management.
 
 #### 3. Definitive Management: Bronchoscopy
-**[[Rigid Bronchoscopy]]** is the **procedure of choice** for removal of airway foreign bodies.
+**[[Bronchoscopy#Rigid Bronchoscopy|Rigid Bronchoscopy]]** is the **procedure of choice** for removal of airway foreign bodies.
 
 *   **Anesthesia:** General anesthesia.
 *   **Equipment:**
@@ -129,15 +126,50 @@ Due to the anatomy of the vocal cords and tracheal rings (incomplete posteriorly
 
 ### Complications
 If the foreign body is not removed promptly, it can lead to:
-*   **Laryngeal:** [[Laryngeal edema]], complete obstruction, death.
+*   **Laryngeal:** Laryngeal edema, complete obstruction, death.
 *   **Bronchial/Lung:**
     *   [[Pneumonia]] / Pneumonitis.
     *   [[Lung abscess]].
     *   [[Bronchiectasis]] (irreversible damage).
-    *   Spontaneous [[Pneumothorax]] or [[Pneumomediastinum]].
+    *   Spontaneous [[Pneumothorax]] or Pneumomediastinum.
+
 
 ---
-tags: #ForeignBody #AirwayObstruction #Bronchoscopy #Trachea #HeimlichManeuver #ENT #Pediatrics #Radiology #RespiratoryEmergencies
 
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
 ---
-**Previous:** [[Anatomy and Stenosis of Trachea]]  **Next:** [[Disorders of Trachea]]

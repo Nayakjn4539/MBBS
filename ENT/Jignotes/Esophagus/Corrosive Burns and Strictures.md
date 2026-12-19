@@ -1,16 +1,16 @@
 ---
 status: pending
-tags: [esophagus, corrosive_burns, stricture, dysphagia, ENT_emergencies, Zargar_classification, barium_swallow, esophagoscopy, alkali_ingestion, acid_ingestion]
+tags: []
 subject: ENT
 topic: Esophagus
 up: 148
 ---
 
-# [[Esophagus]] > Corrosive Burns and Strictures
+# Corrosive Burns and Strictures
 
 ### Definition and Etiology
 
-**Corrosive burns** of the [[esophagus]] result from the ingestion of strong chemical agents, leading to severe tissue damage, necrosis, and potential long-term sequelae like strictures.
+**Corrosive burns** of the esophagus result from the ingestion of strong chemical agents, leading to severe tissue damage, necrosis, and potential long-term sequelae like strictures.
 
 *   **Epidemiology**:
     *   **Children**: Usually accidental ingestion.
@@ -36,7 +36,7 @@ The severity of injury depends on the nature, quantity, concentration, and durat
 *   **Oral Signs**: Burns on lips, face, and oral cavity. *Note: The absence of oral burns does not rule out esophageal injury*.
 *   **Respiratory**: [[Stridor]], hoarseness, or dyspnea indicates laryngeal edema or upper airway obstruction.
 *   **Systemic**: Shock, tachycardia, fever.
-*   **Advanced signs**: Signs of [[mediastinitis]] or [[peritonitis]] (chest pain, abdominal rigidity) suggest perforation.
+*   **Advanced signs**: Signs of mediastinitis or [[peritonitis]] (chest pain, abdominal rigidity) suggest perforation.
 
 ### Grading of Injury (Zargar's Classification)
 
@@ -60,7 +60,7 @@ This is determined via endoscopy and helps predict prognosis.
 1.  **X-rays (Chest and Neck)**:
     *   To detect **perforation** (pneumomediastinum, surgical emphysema, gas under diaphragm).
     *   To assess pulmonary status (aspiration pneumonia).
-2.  **Upper GI Endoscopy ([[Esophagoscopy]])**:
+2.  **Upper GI Endoscopy (Esophagoscopy)**:
     *   **Timing**: Should be done early (within 24–48 hours) to assess extent and grade of injury.
     *   **Precaution**: Do **not** pass the scope beyond the first severe circumferential burn to avoid iatrogenic perforation.
     *   **Contraindication**: Some sources suggest avoiding after 12–24 hours due to wall softening, or if perforation is suspected.
@@ -97,13 +97,13 @@ If deep burns occur, granulation tissue contracts leading to **esophageal strict
 *   **Weight Loss**: Malnutrition due to inability to eat.
 
 #### Diagnosis
-*   **[[Barium Swallow]]**: Shows the number, extent, and severity of strictures (smooth tapering, often multiple or long segments).
+*   **Barium Swallow**: Shows the number, extent, and severity of strictures (smooth tapering, often multiple or long segments).
 *   **Endoscopy**: To rule out malignancy and assess lumen for dilatation.
 
 #### Treatment of Strictures
 1.  **Dilatation (First Line)**:
     *   **Prograde Dilatation**: Using bougies (e.g., Savary-Gilliard) or balloon dilators under endoscopic vision or fluoroscopy.
-    *   **Retrograde Dilatation**: In tight strictures or children, a string is swallowed and retrieved via a [[gastrostomy]]. Tucker’s bougies are linked to the string and pulled upwards from the stomach (safer method).
+    *   **Retrograde Dilatation**: In tight strictures or children, a string is swallowed and retrieved via a gastrostomy. Tucker’s bougies are linked to the string and pulled upwards from the stomach (safer method).
 2.  **Surgery**: Indicated if dilatation fails, stricture is impermeable, or multiple/long strictures exist.
     *   **Procedures**: Esophageal reconstruction or bypass using **stomach pull-up**, **colonic transposition**, or **jejunum**.
 
@@ -111,7 +111,7 @@ If deep burns occur, granulation tissue contracts leading to **esophageal strict
 
 *   **Early**:
     *   Laryngeal edema (Asphyxia).
-    *   Esophageal Perforation $\rightarrow$ [[Mediastinitis]], Pericarditis, Empyema.
+    *   Esophageal Perforation $\rightarrow$ Mediastinitis, Pericarditis, Empyema.
     *   Tracheoesophageal fistula.
 *   **Late**:
     *   **Stricture formation**: The most common late complication.
@@ -127,4 +127,41 @@ If deep burns occur, granulation tissue contracts leading to **esophageal strict
 *   **T**ube (Nasogastric for feeding)
 
 ---
-**Previous:** [[Foreign Bodies in Esophagus]]  **Next:** [[Carcinoma of Esophagus]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

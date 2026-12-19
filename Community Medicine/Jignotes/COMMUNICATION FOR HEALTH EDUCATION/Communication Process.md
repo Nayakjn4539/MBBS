@@ -1,15 +1,15 @@
 ---
 status: pending
-tags: [CommunicationProcess, HealthEducation, CommunityMedicine, InterpersonalCommunication, MassMedia]
+tags: []
 subject: Community Medicine
 topic: COMMUNICATION FOR HEALTH EDUCATION
 up: 417
 ---
 
-# [[COMMUNICATION FOR HEALTH EDUCATION]] > Communication Process
+# Communication Process
 
 ### Definition
-[[Communication]] is a **two-way process** of exchanging or shaping ideas, feelings, and information. It is the basis of human interaction and is essential for effecting behavior change in health education.
+Communication is a **two-way process** of exchanging or shaping ideas, feelings, and information. It is the basis of human interaction and is essential for effecting behavior change in health education.
 
 ### Components of the Communication Process
 The communication process consists of **five** essential components:
@@ -39,8 +39,8 @@ This is the information or technical know-how transmitted. A good message must b
 
 #### 4. Channel (Medium)
 The channel is the physical bridge between the sender and the receiver. The total communication effort is based on three media systems:
-*   **[[Interpersonal Communication]]:** Face-to-face. It is the most persuasive and effective for changing behavior.
-*   **[[Mass Media]]:** (TV, Radio, Internet, Press). Reaches a large population quickly but is generally one-way and less effective for behavioral change.
+*   **[[Methods of Communication\|Interpersonal Communication]]:** Face-to-face. It is the most persuasive and effective for changing behavior.
+*   **Mass Media:** (TV, Radio, Internet, Press). Reaches a large population quickly but is generally one-way and less effective for behavioral change.
 *   **Folk Media:** Traditional methods (Keerthan, Drama, Puppet shows). Closer to the cultural values of the rural population.
 
 #### 5. Feedback (Effect)
@@ -99,4 +99,41 @@ Even with a perfect process, barriers can distort the message:
 *   **Behavioral Change:** To convince a patient to quit smoking, **interpersonal communication** (two-way) is far more effective than simply handing them a pamphlet (one-way).
 
 ---
-**Previous:** [[Barriers of communication]]  **Next:** [[Telemedicine is now an important field in medical communication]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

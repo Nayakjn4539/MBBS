@@ -1,21 +1,21 @@
 ---
 status: pending
-tags: [forensic_traumatology, head_injury, regional_injuries, subdural_hemorrhage, autopsy_findings, intracranial_hemorrhage]
+tags: []
 subject: Forensic Medicine
 topic: Regional Injuries
 up: 109
 ---
 
-# [[Regional Injuries]] > Head Injury Subdural Hemorrhage
+# Head Injury Subdural Hemorrhage
 
 ### Subdural Hemorrhage (SDH)
 
 **Definition**
-Subdural hemorrhage (SDH) is the collection of blood in the potential space between the **dura mater** and the **arachnoid mater** [[meninges]]. It is essentially a venous or capillary bleeding, unlike Extradural Hemorrhage (EDH) which is arterial.
+Subdural hemorrhage (SDH) is the collection of blood in the potential space between the **dura mater** and the **arachnoid mater** meninges. It is essentially a venous or capillary bleeding, unlike Extradural Hemorrhage (EDH) which is arterial.
 
 ### Anatomy and Mechanism
 *   **Source of Bleeding:**
-    *   Most commonly due to the rupture of **[[bridging veins]]** (communicating veins) that pass from the cerebral cortex across the subdural space to drain into the superior sagittal sinus.
+    *   Most commonly due to the rupture of **bridging veins** (communicating veins) that pass from the cerebral cortex across the subdural space to drain into the superior sagittal sinus.
     *   Can also occur from torn cortical veins, dural venous sinuses, or lacerations of the brain.
 *   **Mechanism:**
     *   **Shear Strain:** It usually results from rotational acceleration or deceleration injuries.
@@ -73,7 +73,7 @@ SDH is classified based on the time interval between injury and the appearance o
 | Feature | Extradural Hemorrhage (EDH) | Subdural Hemorrhage (SDH) |
 | :--- | :--- | :--- |
 | **Location** | Between Skull and Dura | Between Dura and Arachnoid |
-| **Source** | Arterial ([[Middle Meningeal Artery]]) | Venous ([[Bridging Veins]]) |
+| **Source** | Arterial (Middle Meningeal Artery) | Venous (Bridging Veins) |
 | **CT Shape** | Biconvex / Lens-shaped | Crescent / Banana-shaped |
 | **Suture Lines** | Limited by sutures (Does not cross) | Crosses suture lines |
 | **Lucid Interval** | Classic / Well-defined | Less distinct / Absent |
@@ -83,8 +83,45 @@ SDH is classified based on the time interval between injury and the appearance o
 *   **Nature:** Usually **Accidental** (falls) or **Homicidal** (assaults). Suicidal is rare.
 *   **Trivial Trauma:** In alcoholics and the elderly, fatal SDH can occur from minor falls or impacts that might be overlooked or forgotten (e.g., bumping head against a door).
 *   **"Acute on Chronic":** Re-bleeding into an old encapsulated SDH can be triggered by minor fresh trauma, leading to death. The autopsy surgeon must distinguish the fresh bleed from the old lesion.
-*   **Child Abuse:** SDH in an infant without a history of significant trauma is highly suspicious of [[Non-accidental injury]] (Shaken Baby Syndrome).
+*   **Child Abuse:** SDH in an infant without a history of significant trauma is highly suspicious of Non-accidental injury (Shaken Baby Syndrome).
 *   **Artefacts:** Care must be taken not to create artefactual SDH during skull cap removal at autopsy.
 
 ---
-**Previous:** [[Head Injury Extradural Hemorrhage]]  **Next:** [[Head Injury Subarachnoid Hemorrhage]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

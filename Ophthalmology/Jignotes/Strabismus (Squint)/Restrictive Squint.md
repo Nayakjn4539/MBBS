@@ -1,12 +1,11 @@
 ---
 status: pending
-tags: [RestrictiveSquint, DuanesRetractionSyndrome, BrownsSyndrome, Strabismus, ForcedDuctionTest, Ophthalmology]
+tags: []
 subject: Ophthalmology
 topic: Strabismus (Squint)
 up: 200
 ---
 
-# [[Strabismus (Squint)]] > Restrictive Squint
 
 # Restrictive Squint (Incomitant Strabismus)
 
@@ -21,10 +20,10 @@ Restrictive squint is a type of **incomitant strabismus** where the movement of 
 
 ## 1. Duane's Retraction Syndrome (DRS)
 
-**Definition:** A congenital ocular motility defect, now classified as a **Congenital Cranial Dysinnervation Disorder (CCDD)**. It is characterized by paradoxical innervation of the [[lateral rectus]] or [[medial rectus]] muscles.
+**Definition:** A congenital ocular motility defect, now classified as a **Congenital Cranial Dysinnervation Disorder (CCDD)**. It is characterized by paradoxical innervation of the lateral rectus or medial rectus muscles.
 
 **Etiology and Pathogenesis:**
-*   **Paradoxical Innervation:** The [[abducens nerve]] (CN VI) nucleus or nerve is hypoplastic or absent. The [[lateral rectus]] is aberrantly innervated by branches from the [[oculomotor nerve]] (CN III).
+*   **Paradoxical Innervation:** The abducens nerve (CN VI) nucleus or nerve is hypoplastic or absent. The lateral rectus is aberrantly innervated by branches from the oculomotor nerve (CN III).
 *   **Co-contraction:** When the patient attempts **adduction** (an action controlled by CN III), the lateral rectus (also receiving CN III signals) contracts simultaneously with the medial rectus.
 *   **Globe Retraction:** This co-contraction of opposing horizontal recti pulls the globe backward into the orbit.
 
@@ -67,7 +66,7 @@ Restrictive squint is a type of **incomitant strabismus** where the movement of 
 
 ## 2. Brown's Superior Oblique Tendon Sheath Syndrome
 
-**Definition:** A congenital motility defect caused by mechanical restriction of the [[superior oblique]] tendon, preventing it from passing freely through the [[trochlea]].
+**Definition:** A congenital motility defect caused by mechanical restriction of the superior oblique tendon, preventing it from passing freely through the trochlea.
 
 **Etiology:**
 *   **Congenital:** Short, inelastic, or tight superior oblique tendon/sheath.
@@ -104,7 +103,7 @@ Restrictive squint is a type of **incomitant strabismus** where the movement of 
 ## 3. Other Forms of Restrictive Strabismus
 
 ### Strabismus Fixus
-*   **Definition:** A rare condition where one or both eyes are fixed in a specific position (usually convergent/esotropia) due to severe fibrous tightening of the extraocular muscles (usually [[medial rectus]]).
+*   **Definition:** A rare condition where one or both eyes are fixed in a specific position (usually convergent/esotropia) due to severe fibrous tightening of the extraocular muscles (usually medial rectus).
 *   **Features:** The eye is "fixed" and cannot be moved, even with forceps (extremely positive FDT).
 *   **Treatment:** Surgical release of the tight muscles.
 
@@ -133,4 +132,41 @@ This is the most critical test to differentiate Restrictive from Paralytic squin
 > Schematic of Forced Duction Test showing forceps gripping the limbus**
 
 ---
-**Previous:** [[Paralytic Squint vs Comitant Squint]]  **Next:** [[A and V Patterns]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

@@ -1,17 +1,15 @@
 ---
 status: pending
-tags: [API, Malaria, Epidemiology, National_Health_Programs, NVBDCP, Community_Medicine]
+tags: []
 subject: Community Medicine
 topic: COMMUNICABLE DISEASES
 up: 160
 ---
 
-# [[COMMUNICABLE DISEASES]] > Annual parasite incidence [API]
-
 # Annual Parasite Incidence (API)
 
 **Definition**
-[[Annual Parasite Incidence]] (API) is defined as the number of **confirmed** malaria cases per thousand population under surveillance in a given year. It is considered a sophisticated measure of malaria incidence in a community.
+Annual Parasite Incidence (API) is defined as the number of **confirmed** malaria cases per thousand population under surveillance in a given year. It is considered a sophisticated measure of malaria incidence in a community.
 
 **Formula**
 $$API = \frac{\text{Total Confirmed Malaria Cases during one year}}{\text{Total Population under surveillance}} \times 1000$$
@@ -27,7 +25,7 @@ $$API = \frac{\text{Total Confirmed Malaria Cases during one year}}{\text{Total 
 4.  **Replacement:** It has replaced older, less sensitive indices like Spleen Rate and Infant Parasite Rate for monitoring purposes.
 
 **Operational Efficiency (The ABER Connection)**
-For API to be valid, the surveillance mechanism must be efficient. This is cross-checked using the **[[Annual Blood Examination Rate]] (ABER)**.
+For API to be valid, the surveillance mechanism must be efficient. This is cross-checked using the **Annual Blood Examination Rate (ABER)**.
 *   **ABER Formula:** $\frac{\text{No. of slides examined}}{\text{Population}} \times 100$
 *   **Rule:** ABER should be **>10%**. If ABER is low, a low API might simply mean "missed cases" rather than low disease burden.
 
@@ -57,7 +55,7 @@ States and Union Territories (UTs) are categorized based on API to decide the in
 ---
 
 **Mnemonic for Elimination Categories**
-To remember the categories for [[Malaria Elimination]]: **"ZEPI"**
+To remember the categories for Malaria Elimination: **"ZEPI"**
 
 *   **Z**ero cases = Category **0**
 *   **E**limination = Category **1** (API < **1**, All districts)
@@ -71,4 +69,41 @@ To remember the categories for [[Malaria Elimination]]: **"ZEPI"**
 *   **Epidemic Monitoring:** A sudden rise in API in a previously low API area indicates a potential outbreak or failure of control measures.
 
 ---
-**Previous:** [[Manmade malaria]]  **Next:** [[Behavioural change communication in malaria]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

@@ -1,16 +1,16 @@
 ---
 status: pending
-tags: [PCV, Universal_Immunization_Programme, Pneumonia, Vaccines, Community_Medicine]
+tags: []
 subject: Community Medicine
 topic: PRINCIPLES OF EPIDEMIOLOGY
 up: 39
 ---
 
-# [[PRINCIPLES OF EPIDEMIOLOGY]] > Pneumococcal conjugate vaccine has been introduced into NIS
+# Pneumococcal conjugate vaccine has been introduced into NIS
 
 ### **Introduction of Pneumococcal Conjugate Vaccine (PCV) in NIS**
 
-The [[Pneumococcal Conjugate Vaccine (PCV)]] was introduced into the [[Universal Immunization Programme (UIP)]] to combat the high burden of pneumococcal diseases, specifically pneumonia, among children in India.
+The Pneumococcal Conjugate Vaccine (PCV) was introduced into the Universal Immunization Programme (UIP) to combat the high burden of pneumococcal diseases, specifically pneumonia, among children in India.
 
 #### **1. Launch and Implementation**
 *   **Launch Date:** The vaccine was officially launched in **May 2017**.
@@ -54,7 +54,7 @@ The vaccine follows a **"2 + 1"** schedule (2 Primary doses + 1 Booster).
 *   **Side Effects:** Mild fever, irritability, swelling, or tenderness at the injection site.
 
 ### **Clinical Relevance**
-Pneumonia is a leading cause of under-five mortality in India. The introduction of [[PCV]] aims to significantly lower the incidence of bacterial pneumonia and invasive pneumococcal disease (IPD), thereby contributing to the reduction of the **Infant Mortality Rate (IMR)** and **Under-5 Mortality Rate (U5MR)**.
+Pneumonia is a leading cause of under-five mortality in India. The introduction of [[Childhood Immunization Programme|PCV]] aims to significantly lower the incidence of bacterial pneumonia and invasive pneumococcal disease (IPD), thereby contributing to the reduction of the **Infant Mortality Rate (IMR)** and **Under-5 Mortality Rate (U5MR)**.
 
 ### **Mnemonic to Remember**
 **"PCV is Right for Respiration"**
@@ -62,4 +62,41 @@ Pneumonia is a leading cause of under-five mortality in India. The introduction 
 *   **Respiration:** Protects against **Respiratory** infection (Pneumonia).
 
 ---
-**Previous:** [[Bias and confounding are not synonymous]]  **Next:** [[Natural history of disease is best established by cohort study]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

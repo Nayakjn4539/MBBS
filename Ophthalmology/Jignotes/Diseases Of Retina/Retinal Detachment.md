@@ -1,17 +1,16 @@
 ---
 status: pending
-tags: [RetinalDetachment, RhegmatogenousRD, TractionalRD, ExudativeRD, VitreoretinalSurgery, Ophthalmology, Retina]
+tags: []
 subject: Ophthalmology
 topic: Diseases Of Retina
 up: 156
 ---
 
-# [[Diseases Of Retina]] > Retinal Detachment
 
 # Diseases of the Retina: Retinal Detachment
 
 **Definition**
-[[Retinal detachment]] (RD) is the separation of the **neurosensory retina** from the underlying **retinal pigment epithelium** (RPE) with the accumulation of [[subretinal fluid]] in the potential space between them. This space represents the original primary optic vesicle in embryonic development.
+Retinal detachment (RD) is the separation of the **neurosensory retina** from the underlying **retinal pigment epithelium** (RPE) with the accumulation of subretinal fluid in the potential space between them. This space represents the original primary optic vesicle in embryonic development.
 
 ### Classification of Retinal Detachment
 Clinico-etiologically, RD is classified into three main types:
@@ -31,10 +30,10 @@ It is caused by the interplay of three factors:
 3.  **Retinal Break:** A hole or tear allows the liquefied vitreous to seep through into the subretinal space. This is often caused by dynamic **vitreoretinal traction**.
 
 **Risk Factors (Predisposing Factors)**
-*   **High Myopia:** [[Pathological myopia]] is a common cause.
+*   **High Myopia:** Pathological myopia is a common cause.
 *   **Aphakia/Pseudophakia:** Following cataract surgery.
 *   **Trauma:** Blunt or penetrating ocular injury.
-*   **Retinal Degenerations:** Specifically [[Lattice degeneration]], snail track degeneration, and focal pigment clumps.
+*   **Retinal Degenerations:** Specifically Lattice degeneration, snail track degeneration, and focal pigment clumps.
 *   **Systemic:** Marfan’s syndrome, Stickler’s syndrome.
 
 **Clinical Features**
@@ -49,7 +48,7 @@ It is caused by the interplay of three factors:
     *   **Retinal Break:** A horseshoe tear, round hole, or anterior dialysis is visible.
     *   **Shafer’s Sign (Tobacco Dust):** Presence of pigment cells in the anterior vitreous. This is pathognomonic for a retinal break.
     *   **IOP:** Intraocular pressure is usually lower than the fellow eye (hypotony).
-    *   **Pupil:** Relative Afferent Pupillary Defect ([[RAPD]]) or Marcus Gunn pupil is present in extensive RD.
+    *   **Pupil:** Relative Afferent Pupillary Defect ([[Pupil and Pupillary Reflexes|RAPD]]) or Marcus Gunn pupil is present in extensive RD.
 
 > **Clinical Implication:** **Lincoff's Rules** are used to clinically localize the retinal break based on the configuration of the subretinal fluid. For example, in a superior detachment crossing the midline, the break is usually near 12 o'clock.
 
@@ -69,16 +68,16 @@ It is caused by the interplay of three factors:
 Occurs when the retina is mechanically pulled away from the RPE by the contraction of fibrous tissue in the vitreous.
 
 **Etiology**
-*   [[Proliferative Diabetic Retinopathy]] (PDR) - Most common cause.
+*   Proliferative Diabetic Retinopathy (PDR) - Most common cause.
 *   [[Retinopathy of Prematurity]] (ROP).
 *   Penetrating trauma.
-*   [[Eales' disease]].
+*   Eales' disease.
 *   Sickle cell retinopathy.
 
 **Clinical Features**
 *   **No** photopsia or floaters usually (as breaks are absent).
 *   **Retinal Appearance:** The detached retina is **concave**, immobile, and taut.
-*   The detachment is more localized and rarely extends to the [[ora serrata]].
+*   The detachment is more localized and rarely extends to the ora serrata.
 *   Highest elevation is at the site of vitreoretinal traction.
 
 **Management**
@@ -91,10 +90,10 @@ Occurs when the retina is mechanically pulled away from the RPE by the contracti
 Occurs due to the accumulation of fluid beneath the retina caused by inflammatory or vascular lesions, without a retinal break or traction.
 
 **Etiology**
-*   **Systemic:** [[Toxaemia of pregnancy]], Renal hypertension.
-*   **Ocular Tumors:** [[Choroidal melanoma]] (malignant), Retinoblastoma (exophytic type), Hemangioma.
-*   **Inflammatory:** [[Vogt-Koyanagi-Harada syndrome]] (VKH), Posterior scleritis, Sympathetic ophthalmitis.
-*   **Vascular:** [[Coats' disease]], [[Central Serous Chorioretinopathy]] (CSCR).
+*   **Systemic:** Toxaemia of pregnancy, Renal hypertension.
+*   **Ocular Tumors:** Choroidal melanoma (malignant), Retinoblastoma (exophytic type), Hemangioma.
+*   **Inflammatory:** Vogt-Koyanagi-Harada syndrome (VKH), Posterior scleritis, Sympathetic ophthalmitis.
+*   **Vascular:** Coats' disease, [[Central Serous Chorioretinopathy]] (CSCR).
 
 **Clinical Features**
 *   **Shifting Fluid:** The pathognomonic sign. The subretinal fluid moves with gravity as the patient changes head position.
@@ -143,4 +142,41 @@ Occurs due to the accumulation of fluid beneath the retina caused by inflammator
 *   **E**xplant (Scleral buckling).
 
 ---
-**Previous:** [[Retinitis Pigmentosa and Night Blindness]]  **Next:** [[Macular Hole and Epiretinal Membrane]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

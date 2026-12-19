@@ -1,15 +1,15 @@
 ---
 status: pending
-tags: [forensic_psychiatry, hallucination, schizophrenia, delirium, medical_jurisprudence, toxicology]
+tags: []
 subject: Forensic Medicine
 topic: Forensic Psychiatry
 up: 177
 ---
 
-# [[Forensic Psychiatry]] > hallucination
+# hallucination
 
 ### **Definition**
-[[Hallucination]] is defined as a false sense of perception without any external object or stimulus. It is a perception in the absence of an external stimulus that has the qualities of a real perception.
+Hallucination is defined as a false sense of perception without any external object or stimulus. It is a perception in the absence of an external stimulus that has the qualities of a real perception.
 *   The subject perceives things which do not exist.
 *   It originates from within the mind but is projected outwards as if appearing in the external world.
 
@@ -20,9 +20,9 @@ The classification is primarily based on the sensory modality involved:
 #### **1. Visual Hallucinations**
 *   Seeing objects, people, or flashes of light that are not present.
 *   **Common in:**
-    *   **Organic brain syndromes:** [[Delirium]] (e.g., high fevers, metabolic disorders).
-    *   **Substance withdrawal:** [[Delirium Tremens]] (alcohol withdrawal) – often terrifying images of animals, insects, or snakes.
-    *   **Poisoning:** [[Datura]], [[Cannabis]], LSD.
+    *   **Organic brain syndromes:** Delirium (e.g., high fevers, metabolic disorders).
+    *   **Substance withdrawal:** [[Barbiturates and Benzodiazepines|Delirium Tremens]] (alcohol withdrawal) – often terrifying images of animals, insects, or snakes.
+    *   **Poisoning:** Datura, [[Cannabis]], LSD.
     *   **Lilliputian Hallucinations (Micropsia):** Seeing small people or objects; seen in cocaine intoxication or delirium.
 
 #### **2. Auditory Hallucinations**
@@ -60,9 +60,9 @@ The classification is primarily based on the sensory modality involved:
 
 | Category | Causes |
 | :--- | :--- |
-| **Psychiatric Disorders** | [[Schizophrenia]], Severe Depression, Mania, Brief Psychotic Disorder. |
-| **Neurological/Organic** | Temporal lobe [[epilepsy]], Brain tumors, Meningitis, Encephalitis, Dementia, Stroke. |
-| **Substance Use** | **Intoxication:** [[Cannabis]], LSD, [[Datura]], Cocaine, Amphetamines.<br>**Withdrawal:** Alcohol ([[Delirium Tremens]]), Sedatives. |
+| **Psychiatric Disorders** | Schizophrenia, Severe Depression, Mania, Brief Psychotic Disorder. |
+| **Neurological/Organic** | Temporal lobe epilepsy, Brain tumors, Meningitis, Encephalitis, Dementia, Stroke. |
+| **Substance Use** | **Intoxication:** Cannabis, LSD, Datura, Cocaine, Amphetamines.<br>**Withdrawal:** Alcohol (Delirium Tremens), Sedatives. |
 | **Physiological** | Sensory deprivation (solitary confinement), extreme fatigue, sleep deprivation. |
 
 ---
@@ -132,4 +132,41 @@ The classification is primarily based on the sensory modality involved:
 *   **HypnoPOMPic:** Occurs when you **POP** out of bed (wake up).
 
 ---
-**Previous:** [[illusion]]  **Next:** [[Schizophrenia]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

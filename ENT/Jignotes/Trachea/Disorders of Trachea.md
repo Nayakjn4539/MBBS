@@ -5,12 +5,9 @@ subject: ENT
 topic: Trachea
 up: 144
 ---
-
-# [[Trachea]] > Disorders of Trachea
-
 # Disorders of Trachea
 
-The [[trachea]] (windpipe) is a membranocartilaginous tube extending from the cricoid cartilage (C6) to the carina (T5). Disorders of the trachea can be broadly classified into congenital, inflammatory/infectious, traumatic, neoplastic, and structural/acquired conditions.
+The trachea (windpipe) is a membranocartilaginous tube extending from the cricoid cartilage (C6) to the carina (T5). Disorders of the trachea can be broadly classified into congenital, inflammatory/infectious, traumatic, neoplastic, and structural/acquired conditions.
 
 ---
 
@@ -20,7 +17,7 @@ These conditions present at birth or shortly thereafter, typically manifesting w
 
 #### 1. Tracheoesophageal Fistula (TEF) and Esophageal Atresia
 A developmental failure of the separation between the trachea and esophagus.
-*   **Pathophysiology:** Fusion failure of the lateral furrows creating the [[tracheoesophageal septum]] during the 5th–7th weeks of gestation.
+*   **Pathophysiology:** Fusion failure of the lateral furrows creating the tracheoesophageal septum during the 5th–7th weeks of gestation.
 *   **Types:**
     *   **Type I:** Esophageal atresia without fistula (blind pouches).
     *   **Type II:** Upper esophageal segment communicates with trachea; lower is blind.
@@ -44,13 +41,13 @@ A developmental failure of the separation between the trachea and esophagus.
 Flaccidity of the tracheal support cartilage leading to tracheal collapse, especially during expiration.
 *   **Etiology:**
     *   **Primary:** Intrinsic abnormality of cartilage/muscle ratio (normal 4:1 decreases to 2:1).
-    *   **Secondary:** Extrinsic compression by vascular rings (e.g., [[double aortic arch]]), mediastinal tumors, or cysts.
+    *   **Secondary:** Extrinsic compression by vascular rings (e.g., double aortic arch), mediastinal tumors, or cysts.
 *   **Clinical Features:**
     *   **Expiratory stridor** (or biphasic).
     *   "Dying spells" (apnea and cyanosis) or reflex apnea.
     *   Barking cough.
     *   Symptoms worsen with agitation, crying, or feeding.
-*   **Diagnosis:** [[Microlaryngoscopy]] and [[bronchoscopy]] (gold standard) to visualize collapse.
+*   **Diagnosis:** Microlaryngoscopy and [[bronchoscopy]] (gold standard) to visualize collapse.
 *   **Management:**
     *   Mild cases (<75% collapse): Observation (usually resolves by 2 years).
     *   Severe cases: Surgical suspension (aortopexy) or stenting.
@@ -67,7 +64,7 @@ Flaccidity of the tracheal support cartilage leading to tracheal collapse, espec
 #### 1. Acute Laryngotracheobronchitis (Croup)
 The most common infectious cause of airway obstruction in children (6 months – 3 years).
 *   **Etiology:** Viral (Parainfluenza types I, II, III).
-*   **Pathology:** Edema of the loose areolar tissue in the [[subglottis]] (narrowest part of pediatric airway).
+*   **Pathology:** Edema of the loose areolar tissue in the subglottis (narrowest part of pediatric airway).
 *   **Clinical Features:**
     *   Prodromal URI symptoms.
     *   **Barking/seal-like cough.**
@@ -79,8 +76,8 @@ The most common infectious cause of airway obstruction in children (6 months –
     *   X-ray Neck (AP View): **Steeple Sign** (pencil-tip narrowing of the subglottic airway).
 *   **Management:**
     *   Humidification (mist tent).
-    *   Systemic [[steroids]] (Dexamethasone).
-    *   Nebulized [[adrenaline]] (epinephrine) for mucosal vasoconstriction.
+    *   Systemic steroids (Dexamethasone).
+    *   Nebulized adrenaline (epinephrine) for mucosal vasoconstriction.
     *   Intubation in severe obstruction.
 
 #### 2. Bacterial Tracheitis (Pseudomembranous Croup)
@@ -89,7 +86,7 @@ A bacterial superinfection of viral croup, often life-threatening.
 *   **Pathology:** Thick, purulent secretions and crusting within the trachea leading to obstruction ("Toxic Croup").
 *   **Clinical Features:** High fever, toxicity, poor response to croup therapy (adrenaline), biphasic stridor.
 *   **Management:**
-    *   **Airway:** Intubation or rigid [[bronchoscopy]] for toileting (removal of crusts).
+    *   **Airway:** Intubation or rigid bronchoscopy for toileting (removal of crusts).
     *   **Medical:** IV Antibiotics.
 
 #### 3. Diphtheria (Laryngeal/Tracheal)
@@ -131,7 +128,7 @@ A bacterial superinfection of viral croup, often life-threatening.
 *   **Types:**
     *   **Blunt:** Dashboard injury, strangulation, clothesline injury. Can cause tracheal separation or fracture.
     *   **Penetrating:** Stab or gunshot wounds.
-*   **Signs:** [[Surgical emphysema]] (subcutaneous crepitus), hemoptysis, stridor, flattening of anterior neck contour.
+*   **Signs:** Surgical emphysema (subcutaneous crepitus), hemoptysis, stridor, flattening of anterior neck contour.
 *   **Management:** Secure airway (Tracheostomy/Intubation) $\rightarrow$ Surgical exploration and repair.
 
 #### 3. Inhalational Injury
@@ -202,8 +199,43 @@ Primary tracheal tumors are rare. Secondary invasion from thyroid, esophageal, o
 > [!warning] Diagram Alert
 > Flow volume loops indicating fixed upper airway obstruction vs variable intrathoracic obstruction
 
----
-tags: #Trachea #Stridor #Croup #Tracheoesophageal_Fistula #Tracheal_Stenosis #Foreign_Body_Airway #Bronchoscopy #Tracheostomy #Laryngotracheal_Trauma #Pediatric_ENT
 
 ---
-**Previous:** [[Foreign Bodies in Airway]]  **Next:** [[Deglutition]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

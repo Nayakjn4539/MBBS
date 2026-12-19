@@ -1,27 +1,26 @@
 ---
 status: pending
-tags: [radiation_hazards, occupational_health, ionizing_radiation, preventive_medicine, radiology_safety]
+tags: []
 subject: Community Medicine
 topic: OCCUPATIONAL HEALTH
 up: 361
 ---
 
-# [[OCCUPATIONAL HEALTH]] > Hazards of radiation
 
 # Hazards of Radiation in Occupational Health
 
-Radiation hazards in the workplace stem from exposure to [[Ionizing radiation]] (X-rays, gamma rays) and [[Non-ionizing radiation]] (UV rays, infrared). The effects depend on the dose, duration of exposure, and the specific tissue involved.
+Radiation hazards in the workplace stem from exposure to [[Radiation Hazards\|Ionizing radiation]] (X-rays, gamma rays) and Non-ionizing radiation (UV rays, infrared). The effects depend on the dose, duration of exposure, and the specific tissue involved.
 
 ### Sources of Occupational Exposure
 
 Occupational exposure occurs in various industries involving radioactive substances or radiation-generating equipment:
-*   **Medical & Dental:** Radiologists, technicians, and dentists exposed to [[X-rays]] and radioisotopes.
+*   **Medical & Dental:** Radiologists, technicians, and dentists exposed to [[Occupational Hazards|X-rays]] and radioisotopes.
 *   **Mining:** Workers in uranium mines or monazite sand workers (inhalation of radioactive dust).
 *   **Industrial:**
     *   Luminous dial painting (Radium).
     *   Atomic energy plants and nuclear reactors.
     *   Industrial radiography (detecting flaws in metals).
-    *   Welding (exposure to [[Ultraviolet radiation]]).
+    *   Welding (exposure to Ultraviolet radiation).
 
 ### Types of Radiation
 
@@ -46,17 +45,17 @@ These effects appear in the exposed individual either immediately or after a lat
 Occur following massive doses (e.g., nuclear accidents).
 *   **Acute Radiation Syndrome:** Characterized by nausea, vomiting, and loss of appetite within hours.
 *   **Skin:** Erythema, burns, dermatitis, and epilation (hair loss).
-*   **Blood:** [[Blood dyscrasias]] (drop in blood cell counts), increased susceptibility to infections due to bone marrow depression.
+*   **Blood:** Blood dyscrasias (drop in blood cell counts), increased susceptibility to infections due to bone marrow depression.
 *   **CNS:** In extreme doses, death occurs due to CNS failure.
 
 **B. Delayed (Chronic) Effects:**
 Occur due to prolonged exposure to low doses over months/years.
 *   **Malignancy:**
-    *   [[Leukemia]] (most common radiation-induced malignancy).
+    *   Leukemia (most common radiation-induced malignancy).
     *   Skin cancer (Epidermoid carcinoma).
     *   Lung cancer (common in uranium miners).
     *   Bone cancer (Osteosarcoma).
-*   **Ocular:** [[Cataract]] (specifically posterior subcapsular cataract) caused by neutrons or IR rays.
+*   **Ocular:** Cataract (specifically posterior subcapsular cataract) caused by neutrons or IR rays.
 *   **Reproductive:** Sterility (permanent or temporary) and fetal malformations if exposed during pregnancy.
 *   **Others:** Aplastic anemia, shortening of life span.
 
@@ -102,7 +101,7 @@ The International Commission on Radiological Protection (**ICRP**) sets the Maxi
 3.  **D**istance: Intensity of radiation decreases inversely with the square of the distance (**Inverse Square Law**). Use long forceps for radioactive needles; stay as far as possible from the source.
 
 #### Additional Measures:
-*   **Monitoring:** All workers must wear a [[Film Badge]] or dosimeter to track cumulative exposure.
+*   **Monitoring:** All workers must wear a Film Badge or dosimeter to track cumulative exposure.
 *   **Ventilation:** Adequate exhaust systems to remove radioactive dust/gas.
 *   **Hygiene:** Wet mopping (no dry sweeping) to prevent inhaling radioactive dust. No eating/drinking in workrooms.
 *   **Medical Surveillance:**
@@ -113,4 +112,41 @@ The International Commission on Radiological Protection (**ICRP**) sets the Maxi
 > Flowchart showing the interaction of radiation with DNA leading to either cell death (deterministic effect) or mutation/cancer (stochastic effect)
 
 ---
-**Previous:** [[Pre-placement examination]]  **Next:** [[Sickness absenteeism]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

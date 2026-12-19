@@ -1,16 +1,14 @@
 ---
 status: pending
-tags: [Aedes_aegypti, Entomological_Indices, Yellow_Fever, Dengue, Public_Health_Surveillance, International_Health_Regulations, Breteau_Index, House_Index, Container_Index, Vector_Control]
+tags: []
 subject: Community Medicine
 topic: COMMUNICABLE DISEASES
 up: 168
 ---
 
-# [[COMMUNICABLE DISEASES]] > Aedes aegypti index
-
 ### Aedes Aegypti Index
 
-The **[[Aedes aegypti index]]** is a critical entomological surveillance tool used to measure the density of the *Aedes aegypti* mosquito vector in a specific area. It is primarily used to assess the risk of outbreaks for arboviral diseases like **[[Yellow Fever]]**, **[[Dengue]]**, and **[[Chikungunya]]**.
+The **Aedes aegypti index** is a critical entomological surveillance tool used to measure the density of the *Aedes aegypti* mosquito vector in a specific area. It is primarily used to assess the risk of outbreaks for arboviral diseases like **[[Yellow Fever]]**, **[[Dengue]]**, and **[[Chikungunya]]**.
 
 Historically, under the **[[International Health Regulations]]**, the term "Aedes aegypti index" specifically refers to the **House Index**.
 
@@ -27,15 +25,15 @@ While the Aedes aegypti index (House Index) is the classic measure, comprehensiv
 
 | Index Name | Formula | Interpretation |
 | :--- | :--- | :--- |
-| **[[House Index]] (HI)** | $\frac{\text{Positive Houses}}{\text{Total Houses Checked}} \times 100$ | Percentage of houses infested. |
-| **[[Container Index]] (CI)** | $\frac{\text{Positive Containers}}{\text{Total Containers Checked}} \times 100$ | Percentage of water-holding containers infested. |
-| **[[Breteau Index]] (BI)** | $\frac{\text{Positive Containers}}{\text{Total Houses Checked}} \times 100$ | Number of positive containers per 100 houses. Considered the **most informative** index for transmission risk. |
+| **House Index (HI)** | $\frac{\text{Positive Houses}}{\text{Total Houses Checked}} \times 100$ | Percentage of houses infested. |
+| **Container Index (CI)** | $\frac{\text{Positive Containers}}{\text{Total Containers Checked}} \times 100$ | Percentage of water-holding containers infested. |
+| **Breteau Index (BI)** | $\frac{\text{Positive Containers}}{\text{Total Houses Checked}} \times 100$ | Number of positive containers per 100 houses. Considered the **most informative** index for transmission risk. |
 
 > [!warning] Diagram Alert
 > flow chart showing the relationship between Aedes breeding sites (artificial containers), the mosquito lifecycle, and the calculation of these three indices
 
 #### 3. Public Health Targets & Interpretation
-These indices are vital for preventing the international spread of **[[Yellow Fever]]**.
+These indices are vital for preventing the international spread of **Yellow Fever**.
 
 *   **The 1% Rule:** To ensure freedom from Yellow Fever, the Aedes aegypti index (specifically the **Breteau Index**) should be **less than 1%** in towns and seaports in endemic areas.
 *   **Zero Target:** Ideally, this index is kept at **zero** at international airports and seaports.
@@ -46,7 +44,7 @@ These indices are vital for preventing the international spread of **[[Yellow Fe
 *   **Outbreak Prediction:**
     *   **HI > 10%:** High risk of disease transmission.
     *   **HI < 1%:** Safe level (Yellow fever risk is negligible).
-*   **Control Strategy:** If indices are high, **[[Source Reduction]]** (emptying containers, covering tanks) is the primary intervention, followed by chemical control if an outbreak is imminent.
+*   **Control Strategy:** If indices are high, **[[Medical Entomology Mosquitoes|Source Reduction]]** (emptying containers, covering tanks) is the primary intervention, followed by chemical control if an outbreak is imminent.
 
 ---
 ### 💡 Mnemonic: "ABC for Aedes"
@@ -62,4 +60,41 @@ To remember the three indices and their denominators:
 *"**H**arry lives in a **H**ouse (**H**ouse index). **C**harlie lives in a **C**ontainer (**C**ontainer Index). But **B**reteau is a **B**east who puts **C**ontainers in everyone's **H**ouse (**B**reteau = **C**ontainers / **H**ouse)."*
 
 ---
-**Previous:** [[Vaccines for prevention of rabies]]  **Next:** [[JE Vaccine]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

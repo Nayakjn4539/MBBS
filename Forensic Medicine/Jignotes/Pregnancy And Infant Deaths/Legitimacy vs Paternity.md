@@ -1,22 +1,22 @@
 ---
 status: pending
-tags: [Legitimacy, Paternity, Section_112_IEA, Supposititious_Child, Superfecundation, DNA_Profiling, Forensic_Medicine, Sexual_Jurisprudence]
+tags: []
 subject: Forensic Medicine
 topic: Pregnancy And Infant Deaths
 up: 164
 ---
 
-# [[Pregnancy And Infant Deaths]] > Legitimacy vs Paternity
+# Legitimacy vs Paternity
 
 ### Definitions
 
-*   **[[Legitimacy]]:** It is the **legal status** of a child born to a couple who are legally married to each other. It determines the child's rights to inheritance and social status.
-*   **[[Paternity]]:** It refers to the **biological relationship** between a father and a child. It is a biological fact, regardless of the marital status of the parents.
-*   **[[Affiliation Case]]:** A legal process to fix the paternity of an illegitimate child to compel the biological father to provide maintenance.
+*   **Legitimacy:** It is the **legal status** of a child born to a couple who are legally married to each other. It determines the child's rights to inheritance and social status.
+*   **Paternity:** It refers to the **biological relationship** between a father and a child. It is a biological fact, regardless of the marital status of the parents.
+*   **Affiliation Case:** A legal process to fix the paternity of an illegitimate child to compel the biological father to provide maintenance.
 
 ---
 
-### Legal Presumption of Legitimacy ([[Section 112 IEA]])
+### Legal Presumption of Legitimacy (Section 112 IEA)
 
 According to **Section 112 of the Indian Evidence Act**, the legitimacy of a child is conclusively presumed if:
 1.  The child is born **during the continuance of a valid marriage** between the mother and any man.
@@ -29,11 +29,11 @@ The only valid legal defense to disprove legitimacy under this section is provin
 
 ### Differences between Legitimacy and Paternity
 
-| Feature | [[Legitimacy]] | [[Paternity]] |
+| Feature | Legitimacy | Paternity |
 | :--- | :--- | :--- |
 | **Nature** | **Legal** concept (Status) | **Biological** concept (Genetics) |
 | **Basis** | Based on the **marriage contract** | Based on **genetic inheritance** |
-| **Proof** | Proved by marriage certificate and timing of birth ([[Section 112 IEA]]) | Proved by [[DNA Profiling]] |
+| **Proof** | Proved by marriage certificate and timing of birth (Section 112 IEA) | Proved by DNA Profiling |
 | **Status of Child** | Legitimate | Can be legitimate or illegitimate |
 | **Focus** | Focuses on rights (Inheritance, Name) | Focuses on biological origin |
 | **Disproof** | Difficult; requires proof of non-access | Easier via scientific methods (DNA) |
@@ -54,26 +54,26 @@ Disputes usually arise in civil or criminal courts due to the following reasons 
 
 ### Medicolegal Aspects and Related Conditions
 
-#### 1. [[Supposititious Child]]
+#### 1. Supposititious Child
 *   **Definition:** A child produced by a woman who claims it to be her own when it is not.
 *   **Motive:** To inherit property, blackmail, or retain affection of the husband.
 *   **Medical Role:**
-    *   Examine the woman for **[[Signs of Recent Delivery]]**.
-    *   Check for signs of [[Pseudocyesis]] (Phantom pregnancy).
+    *   Examine the woman for **[[Pregnancy and Delivery#I. Signs of Recent Delivery in the Living|Signs of Recent Delivery]]**.
+    *   Check for signs of Pseudocyesis (Phantom pregnancy).
     *   Examine the child to check if its age corresponds to the alleged delivery date.
-    *   **[[DNA Profiling]]** is conclusive.
+    *   **DNA Profiling** is conclusive.
 
-#### 2. [[Posthumous Child]]
+#### 2. Posthumous Child
 *   **Definition:** A child born *after* the death of the father.
 *   **Legitimacy:** Legitimate if born within **280 days** of the father's death (provided the mother did not remarry).
 *   **Issues:** Claims of inheritance; mother’s character assassination.
 
-#### 3. [[Superfecundation]]
+#### 3. Superfecundation
 *   **Definition:** Fertilization of two separate ova released in the same menstrual cycle by sperms from **two different males** in separate acts of coitus within a short interval.
 *   **Result:** Twins with different fathers (one legitimate, one illegitimate, or both illegitimate).
 *   **Diagnosis:** Evident if fathers are of different races (one white, one black baby); confirmed by DNA.
 
-#### 4. [[Superfetation]]
+#### 4. Superfetation
 *   **Definition:** Fertilization of a second ovum released during an **already established pregnancy**.
 *   **Result:** Delivery of two babies of different gestational ages (e.g., one full term, one premature).
 *   **Validity:** Theoretically impossible in humans (as ovulation ceases during pregnancy) but claimed in rare cases.
@@ -93,7 +93,7 @@ The medical officer may be asked to establish parentage in cases of disputed pat
 *   **ABO/Rh System:** Can only **exclude** a falsely accused man but **cannot prove** paternity (as many men share the same blood group).
 *   **Example:** If Mother is 'O' and Child is 'AB', the Father *cannot* be 'O'.
 
-#### 3. [[DNA Fingerprinting]] (Gold Standard)
+#### 3. DNA Fingerprinting (Gold Standard)
 *   **Principle:** Every individual's DNA is unique (except monozygotic twins) and is inherited 50% from the mother and 50% from the father.
 *   **Technique:** [[PCR]] (Polymerase Chain Reaction) based analysis of **STRs** (Short Tandem Repeats).
 *   **Accuracy:** Offers **99.9% probability** of paternity inclusion and 100% certainty of exclusion.
@@ -113,4 +113,41 @@ The medical officer may be asked to establish parentage in cases of disputed pat
 **Section 112 IEA:** Think **"1 + 1 + 2 = 4 (Family of Four)"** -> Father + Mother + Valid Marriage = **Legitimate** Child. Also remember **280 days**.
 
 ---
-**Previous:** [[Sexual Perversions]]  **Next:** [[Impotence vs Sterility]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

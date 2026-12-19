@@ -1,12 +1,12 @@
 ---
 status: pending
-tags: [Phlyctenular_Conjunctivitis, Type_IV_Hypersensitivity, Cornea, Ophthalmology, Phlycten, Fascicular_Ulcer, Staphylococcus, Tuberculosis]
+tags: []
 subject: Ophthalmology
 topic: Diseases Of Conjunctiva
 up: 52
 ---
 
-# [[Diseases Of Conjunctiva]] > Phlyctenular Conjunctivitis
+# Phlyctenular Conjunctivitis
 
 ### Phlyctenular Conjunctivitis (Phlyctenulosis)
 
@@ -18,7 +18,7 @@ It is a **Type IV cell-mediated delayed hypersensitivity reaction** to endogenou
 **1. Causative Allergens:**
 *   **Tuberculous proteins:** Previously considered the most common cause; still a common cause in developing countries like India.
 *   **Staphylococcal proteins:** Now considered the most common cause in many regions (especially Western countries).
-*   **Other allergens:** Proteins from [[Moraxella Axenfeld]] bacillus and certain parasites (worm infestation).
+*   **Other allergens:** Proteins from Moraxella Axenfeld bacillus and certain parasites (worm infestation).
 
 **2. Predisposing Factors:**
 *   **Age:** Peak age group is **3–15 years**.
@@ -40,7 +40,7 @@ The characteristic lesion is the **Phlycten** (a pinkish-white nodule near the l
 **Types of Conjunctival Presentation:**
 1.  **Simple Phlyctenular Conjunctivitis:**
     *   Most common variety.
-    *   Presence of a typical pinkish-white nodule (phlycten) on the [[bulbar conjunctiva]], usually near the **limbus**.
+    *   Presence of a typical pinkish-white nodule (phlycten) on the bulbar conjunctiva, usually near the **limbus**.
     *   Surrounded by a zone of **hyperaemia** (congestion).
     *   The nodule ulcerates at the apex and later epithelizes.
     *   Disappears in 8–10 days leaving no trace (conjunctival ulcers heal without scarring).
@@ -77,10 +77,10 @@ Corneal involvement generally occurs secondarily from the extension of a conjunc
 Treatment involves local therapy to control inflammation and specific therapy to eradicate the cause.
 
 #### 1. Local Therapy
-*   **[[Topical Corticosteroids]]:** (e.g., Dexamethasone or Betamethasone). They produce a dramatic effect and are the mainstay of treatment.
+*   **Corticosteroids:** (e.g., Dexamethasone or Betamethasone). They produce a dramatic effect and are the mainstay of treatment.
 *   **Antibiotics:** Drops/ointment to treat associated secondary infection (often Staphylococcal).
 *   **Cycloplegics:** [[Atropine]] (1%) eye ointment is applied if the **cornea** is involved to relieve ciliary spasm and prevent posterior synechiae.
-*   **Dark Goggles:** To prevent [[photophobia]].
+*   **Dark Goggles:** To prevent photophobia.
 
 #### 2. Specific Therapy (Treating the Cause)
 *   **Tuberculosis:** Exclude TB by Chest X-ray, Mantoux test, and ESR. If positive, start Antitubercular drugs.
@@ -91,4 +91,41 @@ Treatment involves local therapy to control inflammation and specific therapy to
 *   Improvement of health with a high-protein diet and administration of Vitamins A, C, and D.
 
 ---
-**Previous:** [[Atopic Keratoconjunctivitis]]  **Next:** [[Giant Papillary Conjunctivitis]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

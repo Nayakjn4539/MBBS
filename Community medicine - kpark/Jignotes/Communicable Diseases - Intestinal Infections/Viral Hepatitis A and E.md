@@ -1,12 +1,11 @@
 ---
-status: pending
-tags: [ViralHepatitis, HepatitisA, HepatitisE, CommunicableDiseases, WaterBorneDiseases, FulminantHepatitis, PreventiveMedicine, PSM]
+status: Done
+tags: []
 subject: Community medicine - kpark
 topic: Communicable Diseases - Intestinal Infections
 up: 54
 ---
 
-# [[Communicable Diseases - Intestinal Infections]] > Viral Hepatitis A and E
 
 # Viral Hepatitis A and E (Enteric Hepatitis)
 
@@ -19,9 +18,9 @@ Both Hepatitis A and Hepatitis E are transmitted primarily through the **fecal-o
 An acute infectious disease characterized by fever, anorexia, and jaundice, formerly known as "Infectious Hepatitis". It is often a disease of childhood in developing countries.
 
 *   **Agent Factor:**
-    *   **Agent:** [[Hepatitis A Virus (HAV)]]. It is an **Enterovirus type 72** belonging to the *Picornaviridae* family (RNA virus).
+    *   **Agent:** Hepatitis A Virus (HAV). It is an **Enterovirus type 72** belonging to the *Picornaviridae* family (RNA virus).
     *   **Resistance:** The virus is resistant to heat (56°C for 30 mins) and acid. It survives for weeks in water and shellfish.
-    *   **Inactivation:** It is inactivated by boiling for 5 minutes, autoclaving, or ultraviolet rays. [[Chlorination]] requires a higher concentration/contact time (1 mg/L free residual chlorine for 30 mins) to kill HAV compared to bacteria.
+    *   **Inactivation:** It is inactivated by boiling for 5 minutes, autoclaving, or ultraviolet rays. [[Water Purification on Small Scale|Chlorination]] requires a higher concentration/contact time (1 mg/L free residual chlorine for 30 mins) to kill HAV compared to bacteria.
 
 *   **Reservoir & Host:**
     *   **Reservoir:** **Humans** are the only reservoir (Cases only).
@@ -31,7 +30,7 @@ An acute infectious disease characterized by fever, anorexia, and jaundice, form
     *   **Immunity:** Infection confers lifelong immunity.
 
 *   **Transmission:**
-    *   **Route:** [[Fecal-oral route]] is the major route.
+    *   **Route:** Fecal-oral route is the major route.
     *   **Direct:** Person-to-person via contaminated hands (fecal contamination).
     *   **Indirect:** Vehicle-borne via contaminated **water, food, and milk** (common source epidemics).
     *   **Sexual:** Oral-anal contact (MSM).
@@ -57,7 +56,7 @@ An acute infectious disease characterized by fever, anorexia, and jaundice, form
 
 *   **Prevention:**
     *   **Sanitation:** Sanitary disposal of excreta and purification of community water.
-    *   **Vaccine:** [[Hepatitis A Vaccine]].
+    *   **Vaccine:** Hepatitis A Vaccine.
         *   **Types:** Formaldehyde Inactivated (e.g., Havrix) or Live Attenuated (H2 strain).
         *   **Schedule:** 2 doses given 6 months apart (Inactivated).
     *   **Immunoglobulin:** Human normal immunoglobulin (0.02 ml/kg) can provide temporary passive immunity (3-5 months) for travelers or post-exposure prophylaxis (within 14 days).
@@ -69,7 +68,7 @@ An acute infectious disease characterized by fever, anorexia, and jaundice, form
 Hepatitis E is essentially a water-borne disease that causes large-scale epidemics in developing countries. It is biologically similar to Hep A but epidemiologically different regarding age groups and pregnancy risks.
 
 *   **Agent Factor:**
-    *   **Agent:** [[Hepatitis E Virus (HEV)]]. It is an RNA virus (Calcivirus/Hepevirus family).
+    *   **Agent:** Hepatitis E Virus (HEV). It is an RNA virus (Calcivirus/Hepevirus family).
     *   **Genotypes:** Genotype 1 causes epidemics in developing countries (human only).
 
 *   **Reservoir & Host:**
@@ -85,7 +84,7 @@ Hepatitis E is essentially a water-borne disease that causes large-scale epidemi
 
 *   **Clinical Picture:**
     *   Similar to Hepatitis A (acute self-limiting).
-    *   **[[Clinical Relevance]]:** **Pregnancy** is a major risk factor. HEV infection in the **3rd trimester** of pregnancy has a high case fatality rate (**20–25%**) due to **Fulminant Hepatic Failure**.
+    *   **[[A 10-year-old boy, scratch by street cat on left leg with oozing of scanty blood. Wound was washed c#Clinical Relevance|Clinical Relevance]]:** **Pregnancy** is a major risk factor. HEV infection in the **3rd trimester** of pregnancy has a high case fatality rate (**20–25%**) due to **Fulminant Hepatic Failure**.
 
 *   **Diagnosis:**
     *   Detection of **IgM anti-HEV** or HEV RNA by RT-PCR.
@@ -124,4 +123,41 @@ Hepatitis E is essentially a water-borne disease that causes large-scale epidemi
     *   **E**xpectant Mothers (High mortality in pregnancy).
 
 ---
-**Previous:** [[Poliomyelitis]]  **Next:** [[Viral Hepatitis B and C]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

@@ -1,16 +1,16 @@
 ---
-status: pending
-tags: [STR_profiling, DNA_fingerprinting, forensic_identification, PCR, microsatellites, Y-STR, electropherogram, paternity_testing]
+status: Done
+tags: []
 subject: Forensic Medicine
 topic: Identification
 up: 38
 ---
 
-# [[Identification]] > STR Profiling
+# STR Profiling
 
 ### STR Profiling (Short Tandem Repeat Profiling)
 
-**STR Profiling** is currently the gold standard method for [[DNA Profiling]] in forensic medicine. It utilizes specific regions of DNA that are highly variable among individuals to establish identification.
+**STR Profiling** is currently the gold standard method for DNA Profiling in forensic medicine. It utilizes specific regions of DNA that are highly variable among individuals to establish identification.
 
 ### 1. Definition and Structure
 *   **STRs (Microsatellites):** These are short sequences of DNA, typically **2 to 7 base pairs** in length, that are repeated numerous times in a head-to-tail manner.
@@ -23,7 +23,7 @@ up: 38
 *   This unique combination constitutes the genetic fingerprint.
 
 ### 3. Procedure of STR Analysis
-The process relies on [[Polymerase Chain Reaction]] (PCR) technology.
+The process relies on [[Recombinant DNA technology and polymerase chain reaction|Polymerase Chain Reaction]] (PCR) technology.
 
 1.  **DNA Extraction:** DNA is isolated from the biological sample (blood, semen, hair root, bone).
 2.  **Quantitation:** Determining the amount of human DNA present.
@@ -82,4 +82,41 @@ The output consists of peaks on a graph.
 *   **G**reat discrimination power
 
 ---
-**Previous:** [[DNA Profiling and Fingerprinting]]  **Next:** [[Superimposition and Facial Reconstruction]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

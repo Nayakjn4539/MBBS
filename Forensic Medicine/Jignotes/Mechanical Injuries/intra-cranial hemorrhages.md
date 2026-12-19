@@ -1,15 +1,15 @@
 ---
 status: pending
-tags: [intracranial_hemorrhage, forensic_pathology, head_injury, autopsy_findings, extradural_hemorrhage, subdural_hemorrhage, subarachnoid_hemorrhage, lucid_interval]
+tags: []
 subject: Forensic Medicine
 topic: Mechanical Injuries
 up: 87
 ---
 
-# [[Mechanical Injuries]] > intra-cranial hemorrhages
+# intra-cranial hemorrhages
 
 ### Classification of Intracranial Hemorrhages
-Intracranial hemorrhages are classified based on their location relative to the meningeal layers ([[Dura mater]], [[Arachnoid mater]], and [[Pia mater]]). They are broadly categorized into four types:
+Intracranial hemorrhages are classified based on their location relative to the meningeal layers (Dura mater, Arachnoid mater, and Pia mater). They are broadly categorized into four types:
 1.  **Extradural/Epidural Hemorrhage (EDH)**
 2.  **Subdural Hemorrhage (SDH)**
 3.  **Subarachnoid Hemorrhage (SAH)**
@@ -21,7 +21,7 @@ Intracranial hemorrhages are classified based on their location relative to the 
 Also known as Epidural Hematoma. It is the accumulation of blood between the **inner table of the skull** and the **dura mater**.
 
 *   **Source of Bleeding:**
-    *   **Arterial (Most common):** Rupture of the [[Middle Meningeal Artery]] (specifically the posterior branch) due to a fracture of the temporal bone (squamous part) or parietal bone.
+    *   **Arterial (Most common):** Rupture of the Middle Meningeal Artery (specifically the posterior branch) due to a fracture of the temporal bone (squamous part) or parietal bone.
     *   **Venous:** Injury to dural venous sinuses (e.g., Sagittal sinus from vertex blows) or diploic veins.
 *   **Mechanism:** Usually caused by a direct blow or local impact (low velocity) causing local deformation of the skull and stripping of the dura.
 *   **Lucid Interval:**
@@ -50,7 +50,7 @@ Accumulation of blood in the potential space between the **dura mater** and the 
     *   Rupture of **Bridging Veins** (communicating veins) that pass from the cerebral cortex to the superior sagittal sinus.
     *   Can also occur from lacerations of the brain or rupture of dural sinuses.
 *   **Mechanism:**
-    *   **Rotational/Shearing forces:** Sudden acceleration or deceleration (e.g., falls, traffic accidents, [[Shaken Baby Syndrome]]).
+    *   **Rotational/Shearing forces:** Sudden acceleration or deceleration (e.g., falls, traffic accidents, Shaken Baby Syndrome).
     *   It requires less force than EDH and can occur without a skull fracture.
 *   **Classification:**
     *   **Acute:** Symptoms within 24 hours.
@@ -71,7 +71,7 @@ Accumulation of blood in the potential space between the **dura mater** and the 
 Accumulation of blood in the subarachnoid space (between **arachnoid** and **pia mater**), where CSF circulates. This is the **most common** form of traumatic intracranial hemorrhage.
 
 *   **Source of Bleeding:**
-    *   **Traumatic:** Laceration of cortical vessels, direct injury to vertebral arteries (blow to the side of the neck/angle of the jaw),.
+    *   **Traumatic:** Laceration of cortical vessels, direct injury to vertebral arteries (blow to the side of the neck/angle of the jaw).
     *   **Spontaneous (Pathological):** Rupture of **Berry Aneurysms** (Circle of Willis), arteriovenous malformations (AVMs), or hypertension.
 *   **Berry Aneurysms:** Most commonly found at the bifurcation of cerebral arteries (Circle of Willis). Rupture is often precipitated by physical/emotional stress or trauma (e.g., a fistfight).
 
@@ -89,7 +89,7 @@ Bleeding within the **brain parenchyma** (substance of the brain).
 
 *   **Source/Mechanism:**
     *   **Traumatic:** **Coup and Contrecoup** injuries. Laceration of brain tissue by bony prominences (e.g., orbital plates, sphenoid ridges).
-    *   **Spontaneous:** Hypertension (rupture of Charcot-Bouchard aneurysms in basal ganglia), leukemia, or tumors,.
+    *   **Spontaneous:** Hypertension (rupture of Charcot-Bouchard aneurysms in basal ganglia), leukemia, or tumors.
 *   **Duret Hemorrhages:** Secondary brainstem hemorrhages (in midbrain/pons) due to raised intracranial pressure and herniation.
 
 #### Autopsy Appearances (ICH)
@@ -123,9 +123,46 @@ Bleeding within the **brain parenchyma** (substance of the brain).
     *   **S**DH = **S**ickle / **C**rescent -> **B**anana
 
 ### Medicolegal Aspects
-1.  **Lucid Interval:** Vital in negligence cases. If a doctor fails to diagnose EDH during the lucid interval and discharges the patient (who later collapses and dies), it constitutes **criminal negligence**,.
+1.  **Lucid Interval:** Vital in negligence cases. If a doctor fails to diagnose EDH during the lucid interval and discharges the patient (who later collapses and dies), it constitutes **criminal negligence**.
 2.  **Trauma vs. Natural:** Differentiating traumatic SAH (vertebral artery rupture) from spontaneous SAH (Berry aneurysm rupture) is critical in homicide charges.
 3.  **Boxer's Brain:** Repeated head trauma leads to **Dementia Pugilistica** (Chronic Traumatic Encephalopathy), characterized by cerebral atrophy, thickened meninges, and cavum septum pellucidum, .
 
 ---
-**Previous:** [[whiplash Injuries]]  **Next:** [[Coup and countrecoup injuries]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

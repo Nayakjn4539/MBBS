@@ -1,16 +1,15 @@
 ---
 status: pending
-tags: [Leukocoria, Retinoblastoma, Ophthalmology, PediatricOphthalmology, Pseudoglioma]
+tags: []
 subject: Ophthalmology
 topic: Intra-Ocular Tumours
 up: 188
 ---
 
-# [[Intra-Ocular Tumours]] > Leukocoria
 
-# [[Leukocoria]] (White Pupillary Reflex)
+# Leukocoria (White Pupillary Reflex)
 
-**Definition**: [[Leukocoria]] (Amaurotic cat’s eye reflex) refers to a whitish, pinkish, or yellowish-white pupillary reflex seen instead of the normal red fundal glow. It indicates a loss of transparency of structures behind the pupil or the presence of a white mass within the eye.
+**Definition**: Leukocoria (Amaurotic cat’s eye reflex) refers to a whitish, pinkish, or yellowish-white pupillary reflex seen instead of the normal red fundal glow. It indicates a loss of transparency of structures behind the pupil or the presence of a white mass within the eye.
 
 **Clinical Implication**: It is the most common presenting sign of [[Retinoblastoma]] (60% of cases). Every case of leukocoria in a child must be considered Retinoblastoma until proven otherwise to save life and vision.
 
@@ -18,36 +17,35 @@ up: 188
 
 ### Differential Diagnosis (Etiology)
 
-Conditions mimicking retinoblastoma are collectively termed **[[Pseudoglioma]]**.
+Conditions mimicking retinoblastoma are collectively termed **Pseudoglioma**.
 
 #### Common Causes
 1.  **[[Congenital Cataract]]**: The most common cause of leukocoria in general.
-2.  **[[Retinoblastoma]]**: The most common primary intraocular malignancy in children.
-3.  **[[Retinopathy of Prematurity]] (ROP)**: Previously known as retrolental fibroplasia.
+2.  **Retinoblastoma**: The most common primary intraocular malignancy in children.
 4.  **[[Persistent Hyperplastic Primary Vitreous]] (PHPV)** / Persistent Fetal Vasculature (PFVS): Failure of the primary vitreous to regress.
-5.  **[[Coats' Disease]]**: Retinal telangiectasia with exudation.
-6.  **[[Ocular Toxocariasis]]**: Nematode infestation.
+5.  **[[Coat's Disease and Eales' Disease#Coats' Disease|Coats' Disease]]**: Retinal telangiectasia with exudation.
+6.  **Ocular Toxocariasis**: Nematode infestation.
 
 #### Less Common Causes
 *   **[[Retinal Detachment]]** (long-standing).
-*   **[[Coloboma]]** of the choroid/optic disc (large).
-*   **[[Retinal Dysplasia]]** / Norrie disease.
-*   **[[Endophthalmitis]]** (Metastatic/Fungal).
-*   **[[Cyclitic Membrane]]** (Uveitis).
-*   **[[Medulloepithelioma]]** (Diktyoma).
-*   **[[Retinal Astrocytoma]]**.
+*   **Coloboma** of the choroid/optic disc (large).
+*   **Retinal Dysplasia** / Norrie disease.
+*   **Endophthalmitis** (Metastatic/Fungal).
+*   **Cyclitic Membrane** (Uveitis).
+*   **Medulloepithelioma** (Diktyoma).
+*   **Retinal Astrocytoma**.
 *   **Organized [[Vitreous Hemorrhage]]**.
 
 **Mnemonic for Causes of Leukocoria: "C P R"**
-*   **C**: [[Congenital Cataract]], [[Coats' Disease]], [[Coloboma]], [[Cyclitic Membrane]]
-*   **P**: [[PHPV]] (Persistent Hyperplastic Primary Vitreous)
-*   **R**: [[Retinoblastoma]], [[Retinopathy of Prematurity]], [[Retinal Detachment]], [[Retinal Dysplasia]]
+*   **C**: Congenital Cataract, Coats' Disease, Coloboma, Cyclitic Membrane
+*   **P**: PHPV (Persistent Hyperplastic Primary Vitreous)
+*   **R**: Retinoblastoma, Retinopathy of Prematurity, Retinal Detachment, Retinal Dysplasia
 
 ---
 
 ### Differentiating Features of Major Causes
 
-| Feature | [[Retinoblastoma]] | [[Congenital Cataract]] | [[PHPV]] / PFVS | [[Coats' Disease]] | [[Retinopathy of Prematurity]] (ROP) | [[Ocular Toxocariasis]] |
+| Feature | Retinoblastoma | Congenital Cataract | PHPV / PFVS | Coats' Disease | Retinopathy of Prematurity (ROP) | Ocular Toxocariasis |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
 | **Laterality** | Unilateral (75%) or Bilateral (25%) | Bilateral (common) or Unilateral | Unilateral (90%) | Unilateral (mostly) | Bilateral | Unilateral |
 | **Age/History** | 1–2 years (avg); 90% <3 years | Present at birth/infancy | Present at birth (full term) | First decade (Boys > Girls) | Preterm, Low birth weight, O2 therapy | History of pica (eating dirt), contact with puppies |
@@ -63,17 +61,17 @@ Conditions mimicking retinoblastoma are collectively termed **[[Pseudoglioma]]**
 
 ### Diagnostic Work-Up
 
-A systematic approach is required to rule out malignancy ([[Retinoblastoma]]).
+A systematic approach is required to rule out malignancy (Retinoblastoma).
 
 #### 1. Detailed History
 *   **Age of onset**: RB usually <3 years; Coats' ~5-8 years.
-*   **Prenatal/Birth History**: Prematurity and Oxygen therapy points to [[Retinopathy of Prematurity]]. Maternal infection (Rubella) points to [[Congenital Cataract]].
+*   **Prenatal/Birth History**: Prematurity and Oxygen therapy points to Retinopathy of Prematurity. Maternal infection (Rubella) points to Congenital Cataract.
 *   **Family History**: Positive in 6-10% of Retinoblastoma.
 *   **Contact with pets**: Suggests [[Toxocariasis]].
 
 #### 2. Ocular Examination (Examination Under Anesthesia - EUA)
 Required in young children for thorough assessment.
-*   **Anterior Segment**: Check for cataract, persistent pupillary membrane, corneal diameter (microphthalmos in [[PHPV]]).
+*   **Anterior Segment**: Check for cataract, persistent pupillary membrane, corneal diameter (microphthalmos in PHPV).
 *   **IOP Measurement**: Raised in RB; Low in many pseudogliomas (e.g., chronic uveitis).
 *   **Fundoscopy (Indirect)**:
     *   **RB**: White/pearly pink mass, vascularization on surface, cottage cheese calcification (Endophytic) or Exudative RD (Exophytic).
@@ -82,9 +80,9 @@ Required in young children for thorough assessment.
 
 #### 3. Imaging Studies
 *   **B-Scan Ultrasonography (USG)**:
-    *   **[[Retinoblastoma]]**: Mass with high internal reflectivity. **Calcification** (acoustic shadowing) is highly specific.
-    *   **[[PHPV]]**: Band extending from optic disc to posterior lens capsule.
-    *   **[[Coats' Disease]]**: Retinal detachment, no calcification.
+    *   **Retinoblastoma**: Mass with high internal reflectivity. **Calcification** (acoustic shadowing) is highly specific.
+    *   **PHPV**: Band extending from optic disc to posterior lens capsule.
+    *   **Coats' Disease**: Retinal detachment, no calcification.
 *   **CT Scan**:
     *   Detects **intraocular calcification** (seen in 75% of RB).
     *   Evaluates extraocular extension and optic nerve involvement.
@@ -95,7 +93,7 @@ Required in young children for thorough assessment.
     *   Differentiates RB (dark on T2) from exudative detachments like Coats' (bright on T2).
 
 #### 4. Laboratory Tests
-*   **ELISA**: For [[Toxocara]] titers.
+*   **ELISA**: For Toxocara titers.
 *   **LDH Levels**: Raised in aqueous humor in RB (ratio aqueous:plasma > 1.0).
 *   **FNAB**: Generally **contraindicated** in RB due to risk of extraocular spread.
 
@@ -139,4 +137,41 @@ Treatment depends entirely on the specific cause identified.
 *   **Surgical**: Vitrectomy for tractional bands/RD.
 
 ---
-**Previous:** [[Choroidal Hemangioma]]  **Next:** [[Normal eyeball movement]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

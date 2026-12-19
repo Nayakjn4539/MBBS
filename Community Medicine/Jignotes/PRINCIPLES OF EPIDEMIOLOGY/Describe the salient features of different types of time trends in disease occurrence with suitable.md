@@ -1,23 +1,23 @@
 ---
 status: pending
-tags: [TimeTrends, Epidemiology, EpidemicCurves, SecularTrend, SeasonalTrend, DiseaseSurveillance]
+tags: []
 subject: Community Medicine
 topic: PRINCIPLES OF EPIDEMIOLOGY
 up: 30
 ---
 
-# [[PRINCIPLES OF EPIDEMIOLOGY]] > Describe the salient features of different types of time trends in disease occurrence with suitable examples. What are the different possible changes over time that you should keep in mind while interpreting time trends?
+# Describe the salient features of different types of time trends in disease occurrence with suitable examples. What are the different possible changes over time that you should keep in mind while interpreting time trends?
 
 ### Time Trends in Disease Occurrence
 
-Epidemiologists study the distribution of disease over time to identify whether a disease is seasonal, periodic, or follows a consistent long-term trend. This helps in formulating **[[aetiological hypotheses]]** and planning control measures.
+Epidemiologists study the distribution of disease over time to identify whether a disease is seasonal, periodic, or follows a consistent long-term trend. This helps in formulating **aetiological hypotheses** and planning control measures.
 
 There are three major types of fluctuations in disease occurrence:
 
 ---
 
 #### I. Short-Term Fluctuations (Epidemics)
-An **[[epidemic]]** is defined as the occurrence of cases of an illness in a community or region clearly in excess of **[[normal expectancy]]**. There are three major types:
+An **epidemic** is defined as the occurrence of cases of an illness in a community or region clearly in excess of **normal expectancy**. There are three major types:
 
 **A. Common-Source Epidemics**
 1.  **Single Exposure (Point Source) Epidemics:**
@@ -26,7 +26,7 @@ An **[[epidemic]]** is defined as the occurrence of cases of an illness in a com
     *   **Time:** All cases develop within **one incubation period** of the disease.
     *   **Examples:**
         *   **Food poisoning** (e.g., Staphylococcal).
-        *   **[[Bhopal Gas Tragedy]]** (Industrial chemical exposure).
+        *   **[[Methyl Isocyanate 1|Bhopal Gas Tragedy]]** (Industrial chemical exposure).
         *   **Measles** or **Chickenpox** from a single index case in a classroom.
 
 2.  **Continuous or Repeated Exposure Epidemics:**
@@ -39,12 +39,12 @@ An **[[epidemic]]** is defined as the occurrence of cases of an illness in a com
 
 **B. Propagated Epidemics**
 *   **Feature:** Results from **person-to-person transmission** of an infectious agent.
-*   **Curve:** Shows a gradual rise and tails off over a much longer period. Transmission continues until the number of **[[susceptibles]]** is depleted or **[[herd immunity]]** is achieved.
-*   **Examples:** Epidemics of **[[Hepatitis A]]**, **[[Polio]]**, and **[[HIV]]**,.
+*   **Curve:** Shows a gradual rise and tails off over a much longer period. Transmission continues until the number of **susceptibles** is depleted or **herd immunity** is achieved.
+*   **Examples:** Epidemics of **[[Hepatitis A]]**, **[[Poliomyelitis\|Polio]]**, and **[[HIV  AIDS|HIV]]**.
 
 **C. Slow (Modern) Epidemics**
 *   **Feature:** Appearance of non-communicable diseases (NCDs) in epidemic proportions due to lifestyle changes.
-*   **Examples:** **[[Diabetes]]**, **[[Ischaemic Heart Disease]]**.
+*   **Examples:** **[[Diabetes Mellitus|Diabetes]]**, **[[Atherosclerosis\|Ischaemic Heart Disease]]**.
 
 > [!warning] Diagram Alert
 > Epidemic curve showing Point Source (steep rise and fall) vs. Propagated (gradual rise and long tail)
@@ -63,11 +63,11 @@ These are predictable changes in disease frequency over time.
     *   **[[Dengue]]/Malaria:** Peak post-monsoon (vector breeding).
 
 **2. Cyclic Trend**
-*   **Feature:** Diseases occur in cycles spread over short periods (days, weeks, months) or years. This is often due to natural variations in **[[herd immunity]]** or antigenic shifts,.
+*   **Feature:** Diseases occur in cycles spread over short periods (days, weeks, months) or years. This is often due to natural variations in **herd immunity** or antigenic shifts.
 *   **Examples:**
     *   **Measles:** Pre-vaccination cycles every 2–3 years.
     *   **Rubella:** Epidemics every 6–9 years.
-    *   **[[Influenza]] Pandemics:** Occur at intervals of 7–10 (or 10–40) years due to antigenic shift/drift,.
+    *   **[[Influenza]] Pandemics:** Occur at intervals of 7–10 (or 10–40) years due to antigenic shift/drift.
     *   **Non-infectious:** Automobile accidents are more frequent on weekends.
 
 ---
@@ -76,8 +76,8 @@ These are predictable changes in disease frequency over time.
 *   **Feature:** Implies changes in disease occurrence (progressive increase or decrease) over a long period, generally several years or decades.
 *   **Interpretation:** It indicates a consistent tendency to change in a particular direction.
 *   **Examples:**
-    *   **Consistent Increase:** **[[Lung cancer]]**, **[[Coronary Heart Disease]]** (CHD), and Diabetes in developed countries over the last 50 years.
-    *   **Consistent Decrease:** **[[Tuberculosis]]**, **[[Typhoid]]**, Diphtheria, and Polio due to better public health measures.
+    *   **Consistent Increase:** **[[Cancer Epidemiology\|Lung cancer]]**, **[[Atherosclerosis|Coronary Heart Disease]]** (CHD), and Diabetes in developed countries over the last 50 years.
+    *   **Consistent Decrease:** **[[Tuberculosis]]**, **[[Enteric Fever|Typhoid]]**, Diphtheria, and Polio due to better public health measures.
 
 ---
 
@@ -117,7 +117,43 @@ When analyzing changes in disease trends over time, an epidemiologist must deter
 *   **M** - **M**ortality/Case fatality changes
 *   **S** - **S**tructure of population (Age/Demography)
 
----
 
 ---
-**Previous:** [[Define epidemiology. How can you estimate the disease risk in case control study What are the biases]]  **Next:** [[In your district immunisation rate has fallen to 50%. How would you investigate to find out the reas]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

@@ -1,12 +1,12 @@
 ---
 status: pending
-tags: [Acculturation, Social_Medicine, Sociology_in_Health, Migrant_Studies, Lifestyle_Diseases]
+tags: []
 subject: Community Medicine
 topic: DEMOGRAPHY AND FAMILY PLANNING
 up: 241
 ---
 
-# [[DEMOGRAPHY AND FAMILY PLANNING]] > Acculturation has both merits & demerits
+# Acculturation has both merits & demerits
 
 # Acculturation (Culture Contact)
 
@@ -30,7 +30,7 @@ Culture contact and exchange occur through various channels:
 
 Acculturation often introduces beneficial practices that improve the **Quality of Life** and health indices.
 
-*   **Introduction of Scientific Medicine:** The shift from relying solely on folklore or supernatural cures to accepting [[Modern Medicine]], vaccination, and institutional deliveries.
+*   **Introduction of Scientific Medicine:** The shift from relying solely on folklore or supernatural cures to accepting Modern Medicine, vaccination, and institutional deliveries.
 *   **Dietary Improvements:** Breakdown of rigid food taboos. For example, some orthodox vegetarians may start consuming eggs or meat, improving protein intake.
 *   **Hygiene and Sanitation:** Adoption of better personal hygiene practices, use of soaps, and construction of sanitary latrines due to education and exposure to developed health systems.
 *   **Social Reform:** Improvement in the status of women, education of girls, and raising the age of marriage due to exposure to modern social values.
@@ -39,11 +39,11 @@ Acculturation often introduces beneficial practices that improve the **Quality o
 
 The adoption of a "modern" lifestyle often brings new health hazards, particularly **Non-communicable diseases (NCDs)**.
 
-*   **Lifestyle Diseases:** Widespread use of **tobacco** and **alcohol** is often a result of culture contact. This leads to an increase in [[Coronary Heart Disease]], hypertension, and cancers.
+*   **Lifestyle Diseases:** Widespread use of **tobacco** and **alcohol** is often a result of culture contact. This leads to an increase in [[Atherosclerosis|Coronary Heart Disease]], hypertension, and cancers.
 *   **Dietary Hazards:** Shift from traditional, high-fibre diets to refined, high-calorie "western" diets leading to obesity and diabetes.
 *   **Mental Health Issues:**
     *   **"Clash of Cultures":** In transitional societies, young people or migrants may face conflict between traditional parental values and modern mass media influences, leading to stress and alienation.
-    *   **Breakdown of Support:** Shift from [[Joint Family]] to nuclear families reduces social security for the elderly and increases mental stress.
+    *   **Breakdown of Support:** Shift from [[Medicine And Social Sciences/Family\|Joint Family]] to nuclear families reduces social security for the elderly and increases mental stress.
 *   **New Disease Vectors:** Improved transport and trade can introduce exotic diseases or vectors to new areas (e.g., dispersion of *Aedes* mosquitoes).
 
 ---
@@ -52,7 +52,7 @@ The adoption of a "modern" lifestyle often brings new health hazards, particular
 
 | Area of Impact | Merits (Positive Effects) | Demerits (Negative Effects) |
 | :--- | :--- | :--- |
-| **Medical Systems** | Acceptance of [[Immunization]], surgery, and antibiotics. | Over-reliance on pills; neglect of holistic/traditional preventive methods. |
+| **Medical Systems** | Acceptance of Immunization, surgery, and antibiotics. | Over-reliance on pills; neglect of holistic/traditional preventive methods. |
 | **Nutrition** | Removal of harmful food taboos; better protein intake. | Adoption of fast food, high sugar/salt intake (Junk food culture). |
 | **Social Habits** | improved education and hygiene awareness. | Addiction to alcohol, smoking, and drugs; sedentary lifestyle. |
 | **Mental Health** | Better awareness of rights and self-expression. | Stress, anxiety, "identity crisis" among migrants, and loss of social cohesion. |
@@ -74,4 +74,41 @@ To remember the effects of Acculturation, think of **"TRADE"**:
 *   **E** - **E**ducation & Hygiene (Merit)
 
 ---
-**Previous:** [[Unmet need for family planning]]  **Next:** [[Demographic transition has a role in economic growth of nation]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

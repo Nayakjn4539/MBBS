@@ -1,17 +1,17 @@
 ---
 status: pending
-tags: [Vipers, Vasculotoxic, Snake_Bite, Russells_Viper, Saw_Scaled_Viper, Forensic_Toxicology, 20WBCT, Renal_Failure, Anti_Snake_Venom]
+tags: []
 subject: Forensic Medicine
 topic: Irritant Poisons (Animal)
 up: 210
 ---
 
-# [[Irritant Poisons (Animal)]] > Vipers
+# Vipers
 
 ### Vipers (Vasculotoxic Snakes)
 
 Vipers belong to the family **Viperidae**. They are characterized by their specialized venom apparatus and hemotoxic/vasculotoxic venom. They are broadly classified into two subfamilies:
-1.  **Viperinae** (True Vipers / Pitless Vipers): e.g., [[Russell's Viper]], [[Saw-scaled Viper]].
+1.  **Viperinae** (True Vipers / Pitless Vipers): e.g., Russell's Viper, Saw-scaled Viper.
 2.  **Crotalinae** (Pit Vipers): Characterized by a loreal pit (thermoreceptor) between the eye and nostril. e.g., Common Green Pit Viper, Hump-nosed Viper.
 
 ### Identification Features
@@ -27,17 +27,17 @@ Vipers belong to the family **Viperidae**. They are characterized by their speci
 ### Important Species in India ("The Big Four")
 *Two of the "Big Four" venomous snakes in India are vipers:*
 
-1.  **[[Russell's Viper]]** (*Daboia russelii*):
+1.  **Russell's Viper** (*Daboia russelii*):
     *   **Appearance:** Robust, brownish body with **three rows of chain-like/diamond-shaped** dark spots on the dorsum.
     *   **Behavior:** Hisses loudly (like a pressure cooker) when threatened.
     *   **Toxicity:** Causes severe hemotoxicity and renal failure.
-2.  **[[Saw-scaled Viper]]** (*Echis carinatus*):
+2.  **Saw-scaled Viper** (*Echis carinatus*):
     *   **Appearance:** Small snake. Head has a whitish **arrow-shaped** or bird-foot mark. Body has wavy white lines.
     *   **Behavior:** Rubs its serrated scales together to produce a "sawing" or rasping sound (stridulation). Very aggressive.
     *   **Toxicity:** Severe coagulopathy.
 
 ### Mechanism of Action (Venom)
-The venom is primarily **[[Vasculotoxic]]** and **[[Hemotoxic]]** (cytolytic).
+The venom is primarily **Vasculotoxic** and **Hemotoxic** (cytolytic).
 *   **Enzymes:** Rich in proteases, hydrolases, hyaluronidase, and phospholipase.
 *   **Pathophysiology:**
     *   **Endothelial damage:** Increases vascular permeability leading to massive local edema and fluid loss (shock).
@@ -63,12 +63,12 @@ Unlike neurotoxic bites (Cobra/Krait), viper bites are marked by severe local ti
 *   **Shock:** Hypotension, tachycardia, cold clammy skin (due to fluid loss into tissues and internal bleeding).
 
 #### 3. Specific Organ Damage
-*   **[[Renal Failure]]:** Acute Tubular Necrosis (ATN) is the **most common cause of death** in viper bites (especially Russell's Viper). Features include oliguria/anuria and uremia.
+*   **[[Acute renal failure|Renal Failure]]:** Acute Tubular Necrosis (ATN) is the **most common cause of death** in viper bites (especially Russell's Viper). Features include oliguria/anuria and uremia.
 *   **Endocrine:** Russell's viper venom can cause hemorrhage into the anterior pituitary gland, leading to **Sheehan-like syndrome** (hypopituitarism). Long-term sequelae include loss of axillary/pubic hair, amenorrhea, and testicular atrophy.
 
 ### Diagnosis
 *   **Visual:** Identification of the snake (if killed/captured).
-*   **[[20 WBCT]] (20 Minute Whole Blood Clotting Test):**
+*   **20 WBCT (20 Minute Whole Blood Clotting Test):**
     *   Take 2 ml of fresh venous blood in a clean, dry glass tube.
     *   Keep undisturbed for 20 minutes.
     *   Tilt the tube. If blood remains liquid (doesn't clot), it indicates **incoagulable blood**. This confirms hemotoxic envenomation (Viper bite).
@@ -82,7 +82,7 @@ Unlike neurotoxic bites (Cobra/Krait), viper bites are marked by severe local ti
 *   **Do NOT** incise or suck the wound.
 
 **2. Specific Antidote:**
-*   **[[Polyvalent Anti-Snake Venom]] (ASV):**
+*   **Polyvalent Anti-Snake Venom (ASV):**
     *   It neutralizes circulating venom.
     *   Effective against Russell's Viper and Saw-scaled Viper.
     *   **Dose:** Usually 10 vials (mixed in saline) IV infusion over 1 hour. Repeat if clotting time does not normalize after 6 hours or if bleeding persists.
@@ -125,6 +125,42 @@ Unlike neurotoxic bites (Cobra/Krait), viper bites are marked by severe local ti
     *   **E**dema (Massive local swelling)
     *   **E**cchymosis (Bruising)
     *   **D**ead Kidney (Renal Failure)
-
 ---
-**Previous:** [[Cobra and Krait]]  **Next:** [[Scorpions and Cantharides]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

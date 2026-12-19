@@ -1,15 +1,15 @@
 ---
 status: pending
-tags: [forensic_medicine, thermal_injuries, traumatology, child_abuse, autopsy_findings]
+tags: []
 subject: Forensic Medicine
 topic: Special Injuries
 up: 116
 ---
 
-# [[Special Injuries]] > Scalds
+# Scalds
 
 ### Definition and Causation
-[[Scalds]] are thermal injuries produced by the application of **moist heat** to the body. This includes:
+Scalds are thermal injuries produced by the application of **moist heat** to the body. This includes:
 *   Liquids at temperatures generally above 60°C (e.g., boiling water, oil, tar).
 *   Steam (which causes severe damage due to latent heat).
 
@@ -47,7 +47,7 @@ Similar to burns, scalds are classified into three degrees based on tissue depth
 ---
 
 ### Comparison: Burns vs. Scalds
-This is a high-yield exam topic. [[Differentiation of Burns and Scalds]]
+This is a high-yield exam topic. Differentiation of Burns and Scalds
 
 | Feature | Dry Flame Burns | Scalds (Moist Heat) |
 | :--- | :--- | :--- |
@@ -101,4 +101,41 @@ This is highly indicative of **Child Abuse** or [[Battered Baby Syndrome]].
 > Draw a forearm showing "Glove and Stocking" anesthesia vs "Glove and Stocking" scalding to differentiate. Also, a diagram of the "Doughnut Sign" on buttocks for child abuse is helpful.
 
 ---
-**Previous:** [[Burns]]  **Next:** [[Cause of Death in Burns]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

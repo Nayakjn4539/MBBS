@@ -1,12 +1,10 @@
 ---
-status: pending
-tags: [Presbycusis, Sensorineural_Hearing_Loss, Audiology, Geriatric_ENT, Cochlea]
+status: Done
+tags: []
 subject: ENT
 topic: Ear
 up: 37
 ---
-
-# [[Ear]] > Presbycusis
 
 # Presbycusis
 
@@ -19,7 +17,7 @@ up: 37
 *   **Predisposing Factors:**
     *   **Hereditary:** Genetic predisposition plays a major role.
     *   **Noise Exposure:** Cumulative effect of daily noise exposure (sociocusis).
-    *   **Systemic Diseases:** [[Diabetes mellitus]], [[Hypertension]], arteriosclerosis, kidney disease.
+    *   **Systemic Diseases:** [[Diabetes mellitus]], [[Cardiovascular Diseases|Hypertension]], arteriosclerosis, kidney disease.
     *   **Ototoxic Drugs:** Cumulative effects of drugs like aminoglycosides or cisplatin.
     *   **Diet/Metabolism:** High-fat diet, hyperlipidemia.
 
@@ -32,17 +30,17 @@ The pathological changes in presbycusis are classified into four distinct types 
 *   **Speech Discrimination:** Good/preserved.
 
 **2. Neural Presbycusis**
-*   **Pathology:** Degeneration of the [[Spiral Ganglion]] cells and cochlear neurons. Can involve central auditory pathways.
+*   **Pathology:** Degeneration of the Spiral Ganglion cells and cochlear neurons. Can involve central auditory pathways.
 *   **Audiogram:** Down-sloping (variable) but usually shows high-tone loss.
 *   **Clinical Feature:** **Phonemic Regression**. This is the hallmark feature where speech discrimination is very poor and out of proportion to the pure tone threshold loss.
 
 **3. Metabolic (Strial) Presbycusis**
-*   **Pathology:** Atrophy of the [[Stria Vascularis]]. This disrupts the chemical and bioelectric balance (endocochlear potential) of the [[Endolymph]]. Often familial.
+*   **Pathology:** Atrophy of the Stria Vascularis. This disrupts the chemical and bioelectric balance (endocochlear potential) of the Endolymph. Often familial.
 *   **Audiogram:** **Flat** audiometric curve (involving all frequencies equally).
 *   **Speech Discrimination:** Excellent/Good.
 
 **4. Mechanical (Cochlear Conductive) Presbycusis**
-*   **Pathology:** Thickening and stiffening of the [[Basilar Membrane]] of the cochlea, affecting its motion mechanics.
+*   **Pathology:** Thickening and stiffening of the Basilar Membrane of the cochlea, affecting its motion mechanics.
 *   **Audiogram:** Gradual **sloping** (descending) curve.
 *   **Speech Discrimination:** Fair to good.
 
@@ -68,7 +66,7 @@ The pathological changes in presbycusis are classified into four distinct types 
 *   **Absolute Bone Conduction (ABC):** Reduced in both ears.
 
 **3. Pure Tone Audiometry (PTA)**
-*   **Type:** Bilateral [[Sensorineural Hearing Loss]] (no Air-Bone gap).
+*   **Type:** Bilateral Sensorineural Hearing Loss (no Air-Bone gap).
 *   **Configuration:** Usually **down-sloping** (descending) curve, affecting higher frequencies (2000–8000 Hz) more than lower frequencies.
     *   *Exception:* Metabolic presbycusis shows a flat curve.
 *   **Symmetry:** Curves are generally symmetrical for both ears.
@@ -84,14 +82,14 @@ The pathological changes in presbycusis are classified into four distinct types 
 Must be differentiated from other causes of bilateral SNHL:
 *   **Ototoxicity:** History of drug intake (aminoglycosides, diuretics).
 *   **Noise Induced Hearing Loss (NIHL):** History of exposure; Audiogram typically shows a dip/notch at 4000 Hz (**Acoustic Dip** or **Boiler's Notch**).
-*   **Bilateral Acoustic Neuroma:** Rare, associated with [[Neurofibromatosis type 2]].
+*   **Bilateral Acoustic Neuroma:** Rare, associated with Neurofibromatosis type 2.
 
 ### Treatment and Management
 Presbycusis is progressive and not curable, but it is manageable.
 
 **1. Prevention/Prophylaxis**
 *   Avoidance of loud noise exposure.
-*   Avoidance of [[Ototoxic drugs]].
+*   Avoidance of Ototoxic drugs.
 *   Control of systemic diseases (Diabetes, Hypertension, Hyperlipidemia).
 
 **2. Rehabilitation (Mainstay of Treatment)**
@@ -115,4 +113,41 @@ Since presbycusis primarily affects high frequencies, patients lose the ability 
 *   **D** - **D**isease (Hereditary)
 
 ---
-**Previous:** [[Noise Induced Hearing Loss]]  **Next:** [[Sudden Sensorineural Hearing Loss]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

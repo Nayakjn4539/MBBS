@@ -1,19 +1,19 @@
 ---
 status: pending
-tags: [Zinc_Supplementation, Diarrhea_Management, ORS, IMNCI, Child_Health, Micronutrients]
+tags: []
 subject: Community Medicine
 topic: NUTRITION AND HEALTH
 up: 303
 ---
 
-# [[NUTRITION AND HEALTH]] > Zinc is given with ORS in treatment of Diarrhoea
+# Zinc is given with ORS in treatment of Diarrhoea
 
 ### Role of Zinc in Diarrhea Management
 
-**Zinc supplementation** is a critical component of the [[National Diarrhoeal Disease Control Programme]] and is recommended by the WHO and UNICEF as an adjunct to [[Oral Rehydration Solution (ORS)]] for managing acute diarrhea in children.
+**Zinc supplementation** is a critical component of the [[National Diarrhoeal Disease Control Programme]] and is recommended by the WHO and UNICEF as an adjunct to Oral Rehydration Solution (ORS) for managing acute diarrhea in children.
 
 ### 1. Rationale
-Diarrhea leads to a significant loss of zinc from the body. Zinc deficiency compromises the [[immune system]], reduces mucosal integrity, and increases the risk of new infections. Supplementation helps replenish these stores and boosts recovery.
+Diarrhea leads to a significant loss of zinc from the body. Zinc deficiency compromises the immune system, reduces mucosal integrity, and increases the risk of new infections. Supplementation helps replenish these stores and boosts recovery.
 
 ### 2. Dosage and Administration Guidelines
 The Government of India and WHO recommend giving **Zinc Dispersible Tablets** for a duration of **14 days**, starting from the first day of treatment.
@@ -32,7 +32,7 @@ According to clinical studies and national guidelines, Zinc acts as a "treatment
 
 *   **Reduces Duration:** Significantly shortens the length of the acute diarrheal episode.
 *   **Reduces Severity:** Decreases the volume and frequency of stools.
-*   **Prevents Recurrence:** Lowers the incidence of subsequent diarrhea and pneumonia episodes for the following **2 to 3 months** by boosting immunity,.
+*   **Prevents Recurrence:** Lowers the incidence of subsequent diarrhea and pneumonia episodes for the following **2 to 3 months** by boosting immunity.
 *   **Reduces Mortality:** Decreases child mortality by 3–5%.
 *   **Reduces Drug Misuse:** Substantially reduces the unwarranted use of antibiotics during acute diarrhea.
 
@@ -41,7 +41,7 @@ According to clinical studies and national guidelines, Zinc acts as a "treatment
 *   **Mucosal repair:** It aids in the regeneration of the intestinal epithelium and improves the absorption of water and electrolytes.
 
 ### 5. Clinical Relevance: The "4 Rules" of Home Treatment
-In the [[Integrated Management of Neonatal and Childhood Illness (IMNCI)]], mothers are counseled on 4 main rules for home management of diarrhea (Plan A):
+In the Integrated Management of Neonatal and Childhood Illness (IMNCI), mothers are counseled on 4 main rules for home management of diarrhea (Plan A):
 1.  Give **Extra Fluid** (ORS, home fluids).
 2.  Give **Zinc Supplements** (for 14 days).
 3.  **Continue Feeding** (never withhold food).
@@ -57,4 +57,41 @@ To remember the benefits of Zinc in Diarrhea: **"Zinc S.T.O.P.S Diarrhea"**
 *   **S** - **S**urvival increased (Reduced Mortality).
 
 ---
-**Previous:** [[Combining rice and pulse in diet is a good practice]]  **Next:** [[ORS is an example of appropriate technology]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

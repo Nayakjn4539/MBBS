@@ -1,16 +1,16 @@
 ---
 status: pending
-tags: [forensic_ballistics, firearm_injuries, range_of_fire, entry_wound, tattooing, blackening, shotgun_injuries, abrasion_collar, autopsy, medicolegal]
+tags: []
 subject: Forensic Medicine
 topic: Firearms And Ballistics
 up: 102
 ---
 
-# [[Firearms And Ballistics]] > Distance of Fire determination
+# Distance of Fire determination
 
 ### Distance of Fire Determination (Range of Fire)
 
-The determination of the range of fire is a crucial aspect of [[Forensic Ballistics]]. It relies on the detection and analysis of the discharge products (flame, smoke, unburnt powder) found on the target (skin or clothing) around the entry wound.
+The determination of the range of fire is a crucial aspect of Forensic Ballistics. It relies on the detection and analysis of the discharge products (flame, smoke, unburnt powder) found on the target (skin or clothing) around the entry wound.
 
 The components emerging from the muzzle travel to different distances:
 1.  **Flame:** Travels the shortest distance.
@@ -22,7 +22,7 @@ The components emerging from the muzzle travel to different distances:
 
 ### 1. Rifled Firearms (Revolvers, Pistols, Rifles)
 
-The range is classified based on the presence of discharge residues around the [[entry wound]].
+The range is classified based on the presence of discharge residues around the entry wound.
 
 #### A. Contact Shot (Muzzle against the target)
 *   **Distance:** 0 cm (Touch).
@@ -30,7 +30,7 @@ The range is classified based on the presence of discharge residues around the [
     *   **Wound Shape:** often **Stellate/Cruciate** (irregular/torn) due to gases expanding subcutaneously, especially over bony areas like the forehead or sternum.
     *   **Muzzle Impression:** An abrasion corresponding to the muzzle rim may be seen (Recoil Abrasion/Copy Abrasion).
     *   **Internal Findings:** The wound track and surrounding tissues appear **Cherry Red/Pink** due to the formation of Carboxyhemoglobin (CO from combustion gases).
-    *   **Residues:** No external blackening/tattooing (all go inside the wound). [[Soot]] and powder are found **inside** the wound track.
+    *   **Residues:** No external blackening/tattooing (all go inside the wound). Soot and powder are found **inside** the wound track.
 *   **Loose Contact:** Muzzle touches skin lightly or is very close.
     *   **Findings:** A ring of soot (blackening) is seen around the wound. Singeing of hair may occur.
 
@@ -44,13 +44,13 @@ The range is classified based on the presence of discharge residues around the [
 #### C. Near Range (Smoke Range)
 *   **Distance:** Within the reach of smoke but outside flame range (approx. **12 to 18 inches** / **30 to 45 cm**).
 *   **Findings:**
-    *   **[[Blackening]] (Smudging/Fouling):** Deposition of carbon soot.
+    *   **Blackening (Smudging/Fouling):** Deposition of carbon soot.
     *   **Characteristic:** Superficial deposit; **can be wiped off** with a wet cloth.
 
 #### D. Intermediate Range (Powder Range)
 *   **Distance:** Within reach of unburnt powder particles (approx. **2 to 3 feet** / **60 to 90 cm**).
 *   **Findings:**
-    *   **[[Tattooing]] (Stippling/Peppering):** Unburnt or semi-burnt powder grains penetrate the epidermis and get embedded in the dermis.
+    *   **Tattooing (Stippling/Peppering):** Unburnt or semi-burnt powder grains penetrate the epidermis and get embedded in the dermis.
     *   **Characteristic:** These are antemortem injuries (punctuate abrasions). They **cannot be wiped off**.
     *   **Medicolegal Importance:** Proves the victim was alive when shot (vital reaction).
 
@@ -59,8 +59,8 @@ The range is classified based on the presence of discharge residues around the [
 *   **Findings:**
     *   **Absence:** No burning, blackening, or tattooing.
     *   **Entry Wound:** Circular/Oval defect with:
-        1.  **[[Abrasion Collar]]:** Rim of abraded skin due to bullet friction and spinning.
-        2.  **[[Grease Collar]] (Dirt Collar):** Black ring on the inner edge of abrasion collar due to lubricant/lead from the bullet.
+        1.  **Abrasion Collar:** Rim of abraded skin due to bullet friction and spinning.
+        2.  **Grease Collar (Dirt Collar):** Black ring on the inner edge of abrasion collar due to lubricant/lead from the bullet.
 
 > [!warning] Diagram Alert
 > Comparison of entry wounds at Contact, Close, Intermediate, and Distant ranges showing the concentric zones of burning, blackening, and tattooing
@@ -119,7 +119,7 @@ Range is determined primarily by the **dispersion of pellets** (lead shots) and 
 *   **Suicide vs. Homicide:**
     *   **Suicide:** Almost always **Contact** or **Close** range (within arm's reach).
     *   **Homicide:** Can be any range, but **Distant** shots are strongly suggestive of homicide (unless a mechanism to fire from a distance is found).
-*   **[[Back Spatter]]:** In contact shots (especially head), blood and tissue may be sucked back into the gun barrel due to gas expansion and vacuum creation. This links the weapon to the victim.
+*   **Back Spatter:** In contact shots (especially head), blood and tissue may be sucked back into the gun barrel due to gas expansion and vacuum creation. This links the weapon to the victim.
 *   **Kennedy Phenomenon:** Surgical alteration of the wound can make it impossible to determine the range or distinguish entry from exit wounds.
 *   **Chemical Tests:** IR photography or chemical tests (Sodium Rhodizonate for lead, Walker’s test for nitrites) can detect invisible residues to estimate range.
 
@@ -136,4 +136,41 @@ Range is determined primarily by the **dispersion of pellets** (lead shots) and 
     *   **T**attooing = **T**rapped (Embedded in skin, cannot be wiped).
 
 ---
-**Previous:** [[structure of wound caused due to firearm]]  **Next:** [[Shotgun Wounds]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

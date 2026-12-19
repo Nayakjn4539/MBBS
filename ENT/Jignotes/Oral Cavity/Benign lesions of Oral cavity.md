@@ -5,8 +5,7 @@ subject: ENT
 topic: Oral Cavity
 up: 90
 ---
-
-# [[Oral Cavity]] > Benign lesions of Oral cavity
+# Benign lesions of Oral cavity
 
 ### Classification of Benign Lesions of the Oral Cavity
 
@@ -14,22 +13,22 @@ Benign lesions of the oral cavity can be broadly classified based on their consi
 
 | **Category** | **Lesions** |
 | :--- | :--- |
-| **Solid Tumors** | [[Squamous Papilloma]], [[Fibroma]], [[Hemangioma]], [[Lymphangioma]], [[Granular Cell Tumor]], [[Pyogenic Granuloma]], [[Torus]], [[Ameloblastoma]], [[Pleomorphic Adenoma]] |
-| **Cystic Lesions** | [[Mucocele]], [[Ranula]], [[Dermoid Cyst]] |
-| **Premalignant Lesions** | [[Leukoplakia]], [[Erythroplakia]], [[Oral Submucous Fibrosis]], [[Lichen Planus]] |
-| **Miscellaneous** | [[Geographic Tongue]], [[Median Rhomboid Glossitis]], [[Fordyce Spots]], [[Hairy Tongue]] |
+| **Solid Tumors** | Squamous Papilloma, Fibroma, [[Hemangioma]], [[Lymphangioma]], [[Granular Cell Tumor]], Pyogenic Granuloma, Torus, Ameloblastoma, [[Pleomorphic Adenoma]] |
+| **Cystic Lesions** | [[Mucocele]], [[Surgery and complications of salivary gland disorders#Ranula\|Ranula]], [[Dermoid Cyst]] |
+| **Premalignant Lesions** | [[Leukoplakia]], [[Erythroplakia]], Oral Submucous Fibrosis, [[Lichen Planus]] |
+| **Miscellaneous** | Geographic Tongue, Median Rhomboid Glossitis, Fordyce Spots, Hairy Tongue |
 
 ---
 
 ### Solid Benign Tumors
 
 #### 1. Squamous Papilloma
-*   **Etiology:** Usually associated with **Human Papillomavirus ([[HPV]])** subtypes 6 and 11.
+*   **Etiology:** Usually associated with **Human Papillomavirus ([[Human Papilloma Virus|HPV]])** subtypes 6 and 11.
 *   **Clinical Features:**
     *   Common in 3rd to 5th decades.
     *   **Site:** Soft/Hard palate, uvula, tongue, lips.
     *   **Appearance:** Pedunculated, white, warty (verrucous) surface (cauliflower-like). Usually < 1 cm.
-*   **Treatment:** Surgical excision or ablation with [[CO2 Laser]]. Recurrence is rare.
+*   **Treatment:** Surgical excision or ablation with CO2 Laser. Recurrence is rare.
 
 #### 2. Fibroma (Irritation Fibroma/Fibroepithelial Polyp)
 *   **Etiology:** Reactive hyperplasia due to chronic irritation (e.g., cheek bite, sharp tooth) rather than a true neoplasm.
@@ -47,7 +46,7 @@ Benign lesions of the oral cavity can be broadly classified based on their consi
     *   **Phlebectasia:** Dilated veins seen in older adults (caviar tongue).
 *   **Treatment:**
     *   Observation (for spontaneous involution in children).
-    *   Active treatment for persistent/growing lesions: [[Microembolization]], Cryotherapy, Laser, or Sclerotherapy.
+    *   Active treatment for persistent/growing lesions: Microembolization, Cryotherapy, Laser, or Sclerotherapy.
 
 #### 4. Lymphangioma
 *   **Clinical Features:**
@@ -56,17 +55,17 @@ Benign lesions of the oral cavity can be broadly classified based on their consi
 *   **Treatment:** Surgical excision. Complete excision is difficult; partial excision is done to reduce bulk.
 
 #### 5. Pyogenic Granuloma
-*   **Etiology:** Reactive inflammatory hyperplasia in response to trauma or hormonal changes (e.g., **Pregnancy Tumor** or [[Pregnancy Granuloma]]).
+*   **Etiology:** Reactive inflammatory hyperplasia in response to trauma or hormonal changes (e.g., **Pregnancy Tumor** or Pregnancy Granuloma).
 *   **Clinical Features:**
-    *   **Site:** Anterior [[Gingiva]] (most common), lips, tongue.
+    *   **Site:** Anterior Gingiva (most common), lips, tongue.
     *   **Appearance:** Soft, reddish-purple, pedunculated/sessile, **bleeds easily** on touch.
 *   **Treatment:** Surgical excision. Recurrence is rare if excised completely.
 
 #### 6. Torus (Exostosis)
 *   **Definition:** Non-neoplastic bony outgrowth.
 *   **Types:**
-    *   **[[Torus Palatinus]]:** Midline of the hard palate.
-    *   **[[Torus Mandibularis]]:** Lingual surface of mandible (premolar region), usually bilateral.
+    *   **Torus Palatinus:** Midline of the hard palate.
+    *   **Torus Mandibularis:** Lingual surface of mandible (premolar region), usually bilateral.
 *   **Clinical Implications:** Usually innocuous. Removal indicated only if they interfere with denture fitting or speech.
 
 #### 7. Granular Cell Tumor (Myoblastoma)
@@ -89,11 +88,11 @@ Benign lesions of the oral cavity can be broadly classified based on their consi
 *   **Treatment:** Surgical excision of the cyst along with the underlying minor salivary gland to prevent recurrence.
 
 #### 2. Ranula
-*   **Definition:** Cystic lesion in the floor of the mouth arising from the **[[Sublingual Salivary Gland]]**.
+*   **Definition:** Cystic lesion in the floor of the mouth arising from the **Sublingual Salivary Gland**.
 *   **Appearance:** Unilateral, bluish, translucent swelling resembling a **frog's belly**.
 *   **Types:**
     1.  **Simple Ranula:** Confined to the floor of the mouth (above mylohyoid).
-    2.  **[[Plunging Ranula]]:** Herniates through the mylohyoid muscle into the neck (submandibular/submental space).
+    2.  **Plunging Ranula:** Herniates through the mylohyoid muscle into the neck (submandibular/submental space).
 *   **Treatment:**
     *   Small: Excision.
     *   Large/Plunging: Excision of the cyst **along with the sublingual gland** (to prevent recurrence). Marsupialization has high recurrence rates.
@@ -151,11 +150,11 @@ Benign lesions of the oral cavity can be broadly classified based on their consi
 
 | **Condition** | **Description** |
 | :--- | :--- |
-| **[[Geographic Tongue]]** | Migratory glossitis. Erythematous patches with white borders. Map-like appearance. Asymptomatic. |
-| **[[Median Rhomboid Glossitis]]** | Red depapillated patch in midline dorsum of tongue (anterior to circumvallate papillae). Associated with *Candida*. |
-| **[[Fordyce Spots]]** | Ectopic **sebaceous glands**. Yellowish granules on buccal mucosa/lips. Normal variant. |
-| **[[Hairy Tongue]]** | Hypertrophy of filiform papillae. Stained brown/black (tobacco/chromogenic bacteria). |
-| **[[Torus Palatinus]]** | Bony exostosis in the midline of hard palate. |
+| **Geographic Tongue** | Migratory glossitis. Erythematous patches with white borders. Map-like appearance. Asymptomatic. |
+| **Median Rhomboid Glossitis** | Red depapillated patch in midline dorsum of tongue (anterior to circumvallate papillae). Associated with *Candida*. |
+| **Fordyce Spots** | Ectopic **sebaceous glands**. Yellowish granules on buccal mucosa/lips. Normal variant. |
+| **Hairy Tongue** | Hypertrophy of filiform papillae. Stained brown/black (tobacco/chromogenic bacteria). |
+| **Torus Palatinus** | Bony exostosis in the midline of hard palate. |
 
 ---
 
@@ -170,8 +169,43 @@ Benign lesions of the oral cavity can be broadly classified based on their consi
 *   **S**ubmucous Fibrosis
 *   **P**lanus (Lichen Planus - erosive type)
 
----
-tags: #Benign_Oral_Lesions #Ranula #Leukoplakia #Oral_Submucous_Fibrosis #Mucocele #Pleomorphic_Adenoma #Oral_Pathology #ENT_Surgery
 
 ---
-**Previous:** [[Carcinoma of Oral Cavity and Tongue]]  **Next:** [[Salivary Glands]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

@@ -5,19 +5,16 @@ subject: ENT
 topic: Thyroid Gland
 up: 160
 ---
-
-# [[Thyroid Gland]] > Radiology of thyroid gland
-
 # Radiology of the Thyroid Gland
 
 ## 1. Ultrasonography (USG)
-[[High-resolution ultrasonography]] (7–15 MHz) is the **first-line** and most important imaging modality for the evaluation of the thyroid gland. It is safe, non-invasive, inexpensive, and provides excellent anatomical detail.
+High-resolution ultrasonography (7–15 MHz) is the **first-line** and most important imaging modality for the evaluation of the thyroid gland. It is safe, non-invasive, inexpensive, and provides excellent anatomical detail.
 
 ### Indications
-*   Evaluation of a palpable [[thyroid nodule]] or goiter.
+*   Evaluation of a palpable thyroid nodule or goiter.
 *   differentiation between cystic and solid masses.
 *   Screening for non-palpable nodules in high-risk patients (history of radiation).
-*   Guidance for [[Fine-Needle Aspiration Cytology]] (FNAC).
+*   Guidance for Fine-Needle Aspiration Cytology (FNAC).
 *   Monitoring response to suppressive therapy.
 *   Evaluation of cervical lymphadenopathy.
 
@@ -30,13 +27,13 @@ Differentiation between benign and malignant nodules is probabilistic based on s
 | **Composition** | Purely cystic or spongiform (honeycomb) | Solid |
 | **Margins** | Well-defined, smooth | Irregular, micro-lobulated, or infiltrative |
 | **Halo Sign** | Present (complete, thin hypoechoic rim) | **Absent** or thick/irregular halo |
-| **Calcification** | Coarse, peripheral "egg-shell" calcification | **Microcalcifications** (fine, stippled, non-shadowing; associated with [[Papillary Thyroid Carcinoma]]) |
+| **Calcification** | Coarse, peripheral "egg-shell" calcification | **Microcalcifications** (fine, stippled, non-shadowing; associated with Papillary Thyroid Carcinoma) |
 | **Shape** | Wider than tall | **Taller than wide** (anteroposterior dimension > transverse) |
 | **Vascularity** | Peripheral vascularity (Halo flow) | Central/Internal vascularity (Chaotic) |
 
 ### Specific Conditions on USG
 *   **Colloid Nodule:** Often shows cystic degeneration and comet-tail artifacts.
-*   **[[Hashimoto’s Thyroiditis]]:** Diffuse enlargement with multiple ill-defined hypoechoic foci (micronodules) and increased vascularity.
+*   **Hashimoto’s Thyroiditis:** Diffuse enlargement with multiple ill-defined hypoechoic foci (micronodules) and increased vascularity.
 *   **Thyroiditis:** Diffuse hypoechogenicity.
 *   **Lymph Node Metastasis:** Rounded shape, loss of fatty hilum, hyperechoic punctuations (microcalcifications), and cystic necrosis.
 
@@ -52,14 +49,14 @@ Differentiation between benign and malignant nodules is probabilistic based on s
 This functional imaging technique utilizes the thyroid's ability to trap and concentrate iodine (or analogs like Technetium).
 
 ### Radiopharmaceuticals Used
-1.  **Technetium-99m ([[Tc-99m]]) Pertechnetate:**
+1.  **Technetium-99m (Tc-99m) Pertechnetate:**
     *   Most commonly used.
     *   Trapped by the thyroid but not organified.
     *   Low radiation dose, rapid imaging (20–30 minutes), less expensive.
-2.  **Radioiodine ([[Iodine-123]] or [[Iodine-131]]):**
+2.  **Radioiodine (Iodine-123 or Iodine-131):**
     *   Trapped and organified.
     *   **I-123:** More physiological, used for uptake studies.
-    *   **I-131:** High energy, used primarily for **ablation therapy** (post-thyroidectomy) and searching for distant [[metastases]].
+    *   **I-131:** High energy, used primarily for **ablation therapy** (post-thyroidectomy) and searching for distant metastases.
 
 ### Classification of Nodules based on Uptake
 *   **Cold Nodule (Non-functioning):**
@@ -67,14 +64,14 @@ This functional imaging technique utilizes the thyroid's ability to trap and con
     *   **Clinical Significance:** Higher risk of malignancy (approximately 10–20%). Can also be a cyst, colloid nodule, or adenoma.
 *   **Hot Nodule (Hyper-functioning):**
     *   Area of increased uptake compared to surrounding tissue.
-    *   **Clinical Significance:** Almost always benign (e.g., [[Toxic Adenoma]]). Malignancy risk is <1%.
+    *   **Clinical Significance:** Almost always benign (e.g., Toxic Adenoma). Malignancy risk is <1%.
 *   **Warm Nodule:**
     *   Uptake similar to normal tissue.
 
 ### Other Scintigraphy Agents
-*   **[[Sestamibi]] Scan:** Primarily for [[parathyroid adenoma]], but can localize parathyroid pathology within the thyroid bed.
-*   **[[Metaiodobenzylguanidine]] (MIBG):** Taken up by [[Medullary Thyroid Carcinoma]] and [[Pheochromocytoma]] (useful in [[MEN syndromes]]).
-*   **Gallium-67 Citrate:** Useful in detecting [[Thyroid Lymphoma]] in long-standing Hashimoto’s thyroiditis.
+*   **Sestamibi Scan:** Primarily for parathyroid adenoma, but can localize parathyroid pathology within the thyroid bed.
+*   **Metaiodobenzylguanidine (MIBG):** Taken up by Medullary Thyroid Carcinoma and [[General Medicine/Jignotes/Endocrine/Pheochromocytoma]] (useful in MEN syndromes).
+*   **Gallium-67 Citrate:** Useful in detecting Thyroid Lymphoma in long-standing Hashimoto’s thyroiditis.
 
 > **Clinical Implication:**
 > Scintigraphy is **indicated only** when the TSH is suppressed (low) to rule out an autonomously functioning nodule. It is generally *not* the first-line test for a palpable nodule with normal TSH.
@@ -93,8 +90,8 @@ CT provides excellent anatomical detail but has poor soft-tissue contrast compar
 ### Radiological Signs on CT
 *   **Calcification:**
     *   **Egg-shell/Rim:** Benign lesions.
-    *   **Finely Stippled:** [[Papillary Thyroid Carcinoma]] (Psammoma bodies).
-    *   **Dense/Amorphous:** [[Medullary Thyroid Carcinoma]] (Amyloid deposition).
+    *   **Finely Stippled:** Papillary Thyroid Carcinoma (Psammoma bodies).
+    *   **Dense/Amorphous:** Medullary Thyroid Carcinoma (Amyloid deposition).
     *   **Heavy Irregular:** [[Multinodular Goiter]].
 *   **Berry's Sign:** Absence of the carotid pulse on palpation due to encasement by malignancy; CT shows the tumor surrounding the carotid sheath.
 
@@ -134,7 +131,7 @@ Largely superseded by cross-sectional imaging but may show:
     *   Cervical osteophytes (to rule out other causes of dysphagia).
 *   **Chest X-Ray:**
     *   Retrosternal extension (mediastinal widening).
-    *   Pulmonary metastases ("Cannon-ball" opacities in [[Follicular Thyroid Carcinoma]] or "Snowstorm" appearance in Papillary carcinoma).
+    *   Pulmonary metastases ("Cannon-ball" opacities in Follicular Thyroid Carcinoma or "Snowstorm" appearance in Papillary carcinoma).
 
 ---
 
@@ -145,8 +142,43 @@ Largely superseded by cross-sectional imaging but may show:
 *   **R**agged (irregular) margins
 *   **D**eposits of Calcium (Microcalcifications)
 
----
-tags: #thyroid #radiology #ultrasound #scintigraphy #goiter #thyroid_cancer #FNAC #ent_radiology
 
 ---
-**Previous:** [[Anaplastic carcinoma]]  **Next:** [[Myringotomy and Grommet Insertion]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

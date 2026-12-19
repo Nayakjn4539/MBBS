@@ -5,25 +5,24 @@ subject: ENT
 topic: Larynx
 up: 130
 ---
+# Vocal Nodules and Polyps
 
-# [[Larynx]] > Vocal Nodules and Polyps
+# Vocal Nodules (Singer's Nodes / Screamer's Nodes)
 
-# [[Vocal Nodules]] (Singer's Nodes / Screamer's Nodes)
-
-[[Vocal nodules]] are the most common benign lesions of the vocal folds, typically resulting from chronic phonotrauma. They are essentially localized areas of chronic inflammation and epithelial hyperplasia.
+Vocal nodules are the most common benign lesions of the vocal folds, typically resulting from chronic phonotrauma. They are essentially localized areas of chronic inflammation and epithelial hyperplasia.
 
 ### Aetiology and Risk Factors
 *   **Chronic Vocal Abuse:** Persistent use of voice in an unnatural range, high intensity, or for prolonged periods.
     *   Common in teachers, pop/rock singers, vendors, hawkers, and stock traders.
     *   **Children:** Known as "screamer's nodules," often seen in assertive, talkative boys.
 *   **Aggravating Factors:**
-    *   [[Gastroesophageal reflux disease]] (GERD) / Laryngopharyngeal reflux (LPR).
+    *   [[Gastro-oesophageal reflux Disease|Gastroesophageal reflux disease]] (GERD) / Laryngopharyngeal reflux (LPR).
     *   Upper respiratory infections.
     *   Allergy.
     *   Insufficient fluid intake/dehydration.
 
 ### Pathology
-*   **Site:** Located at the **junction of the anterior 1/3 and posterior 2/3** of the membranous [[vocal cord]].
+*   **Site:** Located at the **junction of the anterior 1/3 and posterior 2/3** of the membranous vocal cord.
     *   *Reason:* This is the point of maximum vibratory amplitude and mechanical impact during phonation.
 *   **Nature:** Usually **bilateral** and symmetrical.
 *   **Progression:**
@@ -40,19 +39,19 @@ up: 130
 **1. Conservative Management (First Line):**
 *   **Voice Rest:** Essential for early, soft nodules which may resolve completely.
 *   **[[Speech therapy]]:** Re-education on proper voice production to prevent recurrence. This is the mainstay of treatment.
-*   **Medical Therapy:** Treat aggravating factors like [[Laryngopharyngeal reflux]] (PPIs), allergies, and ensure hydration.
+*   **Medical Therapy:** Treat aggravating factors like Laryngopharyngeal reflux (PPIs), allergies, and ensure hydration.
 
 **2. Surgical Management:**
 *   **Indication:** Large, fibrotic nodules or those refractory to speech therapy.
-*   **Procedure:** **Microlaryngeal Surgery ([[MLS]])**. Precise excision under an operating microscope.
-    *   *Caution:* Avoid damage to the [[vocal ligament]] to prevent scarring. Lasers are generally avoided for nodules to prevent thermal damage to the vibratory edge.
-*   **Post-operative:** Strict voice rest (approx. 48 hours to 4 days) followed by speech therapy,.
+*   **Procedure:** **Microlaryngeal Surgery (MLS)**. Precise excision under an operating microscope.
+    *   *Caution:* Avoid damage to the vocal ligament to prevent scarring. Lasers are generally avoided for nodules to prevent thermal damage to the vibratory edge.
+*   **Post-operative:** Strict voice rest (approx. 48 hours to 4 days) followed by speech therapy.
 
 ---
 
-# [[Vocal Polyps]]
+# Vocal Polyps
 
-A [[vocal polyp]] is a benign, usually solitary lesion arising from the vocal fold mucosa. It is the most common structural abnormality causing hoarseness in adult males.
+A vocal polyp is a benign, usually solitary lesion arising from the vocal fold mucosa. It is the most common structural abnormality causing hoarseness in adult males.
 
 ### Aetiology
 *   **Sudden Vocal Trauma:** Often results from a single episode of severe vocal abuse (e.g., shouting at a sports event) leading to shearing force and capillary rupture.
@@ -61,7 +60,7 @@ A [[vocal polyp]] is a benign, usually solitary lesion arising from the vocal fo
 ### Pathology
 *   **Site:** Free edge of the vocal cord at the junction of the **anterior 1/3 and posterior 2/3** (same as nodules) or the [[anterior commissure]].
 *   **Nature:** Usually **unilateral**.
-*   **Histology:** Edema and hemorrhage in the [[Reinke's space]] (superficial lamina propria) with hyaline degeneration.
+*   **Histology:** Edema and hemorrhage in the Reinke's space (superficial lamina propria) with hyaline degeneration.
 *   **Types:**
     *   **Pedunculated:** Has a stalk; may flop in and out of the glottis.
     *   **Sessile:** Broad-based.
@@ -75,7 +74,7 @@ A [[vocal polyp]] is a benign, usually solitary lesion arising from the vocal fo
 
 ### Management
 *   **Surgical Management (Mainstay):** Unlike nodules, established polyps rarely regress with therapy alone.
-    *   **Procedure:** **Microlaryngeal Surgery ([[MLS]])**. Excision using micro-instruments (cold steel) or CO2 laser.
+    *   **Procedure:** **Microlaryngeal Surgery (MLS)**. Excision using micro-instruments (cold steel) or CO2 laser.
     *   *Technique:* Microflap technique is often used to preserve the mucosa.
 *   **Speech Therapy:** Pre- and post-operative therapy to correct faulty vocal habits.
 
@@ -100,13 +99,13 @@ A [[vocal polyp]] is a benign, usually solitary lesion arising from the vocal fo
 
 # Diagnosis (Common for Both)
 
-*   **Indirect Laryngoscopy ([[IDL]]):** Initial screening. Nodules appear as pinhead swellings; polyps as smooth, soft masses.
+*   **Indirect Laryngoscopy ([[High Density Lipoprotein|IDL]]):** Initial screening. Nodules appear as pinhead swellings; polyps as smooth, soft masses.
 *   **Flexible Fiberoptic Laryngoscopy:** Useful for patients with a strong gag reflex or difficult anatomy.
-*   **[[Videostroboscopy]]:** The **gold standard** for diagnosis. It allows visualization of the mucosal wave, glottic closure pattern, and differentiation between cysts, nodules, and polyps.
+*   **Videostroboscopy:** The **gold standard** for diagnosis. It allows visualization of the mucosal wave, glottic closure pattern, and differentiation between cysts, nodules, and polyps.
     *   *Finding:* Nodules cause an "hourglass" glottic closure pattern.
 
 ### Clinical Implications
-*   **[[Reinke's Edema]]:** Often confused with polyps. It is a *bilateral*, diffuse polypoid degeneration of the whole vocal cord, strongly associated with **smoking** and hypothyroidism.
+*   **Reinke's Edema:** Often confused with polyps. It is a *bilateral*, diffuse polypoid degeneration of the whole vocal cord, strongly associated with **smoking** and hypothyroidism.
 *   **Professional Voice Users:** Surgery for nodules/polyps carries a risk of scarring which can permanently alter the singing voice. Conservative management is pushed aggressively first for nodules.
 
 ---
@@ -118,8 +117,43 @@ A [[vocal polyp]] is a benign, usually solitary lesion arising from the vocal fo
 **Location Rule:**
 The **Meeting Point**: Where the Anterior 1/3 meets the Posterior 2/3 (Maximum vibration zone).
 
----
-tags: #Vocal_nodules #Vocal_polyps #Larynx #Hoarseness #Microlaryngeal_surgery #Phonotrauma #ENT #Otolaryngology #Reinke's_space
 
 ---
-**Previous:** [[Laryngotracheobronchitis and Croup]]  **Next:** [[Tests for speech assesment]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

@@ -1,16 +1,16 @@
 ---
 status: pending
-tags: [ShoulderDislocation, GlenohumeralJoint, BankartLesion, HillSachsLesion, AxillaryNerve, Orthopedics, Trauma, KochersMethod, LightBulbSign]
+tags: []
 subject: Orthopaedics
 topic: Upper Limb
 up: 33
 ---
 
-# [[Upper Limb]] > Shoulder Dislocation
+# Shoulder Dislocation
 
-### [[Shoulder Dislocation]] (Glenohumeral Joint Dislocation)
+### Shoulder Dislocation (Glenohumeral Joint Dislocation)
 
-The [[glenohumeral joint]] is the most mobile joint in the body, but this comes at a price: it is also the most frequently dislocated joint (approx. 50% of all dislocations). The large humeral head articulates with a small, shallow [[glenoid fossa]] (like a golf ball on a tee), making it inherently unstable.
+The glenohumeral joint is the most mobile joint in the body, but this comes at a price: it is also the most frequently dislocated joint (approx. 50% of all dislocations). The large humeral head articulates with a small, shallow glenoid fossa (like a golf ball on a tee), making it inherently unstable.
 
 > [!warning] Diagram Alert
 > Anatomy of the shoulder joint showing the head of humerus, glenoid fossa, labrum, and rotator cuff muscles
@@ -19,14 +19,14 @@ The [[glenohumeral joint]] is the most mobile joint in the body, but this comes 
 
 | Type | Frequency | Position of Humeral Head | Mechanism |
 | :--- | :--- | :--- | :--- |
-| **[[Anterior Dislocation]]** | **Most Common (95-98%)** | Anterior to glenoid, usually Subcoracoid | Abduction, Extension & External Rotation (e.g., Fall on outstretched hand) |
-| **[[Posterior Dislocation]]** | Rare (< 5%) | Posterior to glenoid | Adduction, Flexion & Internal Rotation (e.g., Seizures, Electric Shock) |
-| **[[Inferior Dislocation]]** | Very Rare (< 1%) | Below glenoid (Luxatio Erecta) | Hyperabduction force |
+| **Anterior Dislocation** | **Most Common (95-98%)** | Anterior to glenoid, usually Subcoracoid | Abduction, Extension & External Rotation (e.g., Fall on outstretched hand) |
+| **Posterior Dislocation** | Rare (< 5%) | Posterior to glenoid | Adduction, Flexion & Internal Rotation (e.g., Seizures, Electric Shock) |
+| **Inferior Dislocation** | Very Rare (< 1%) | Below glenoid (Luxatio Erecta) | Hyperabduction force |
 | **Superior Dislocation** | Extremely Rare | Above glenoid | Extreme upward force |
 
 ---
 
-### 1. [[Anterior Dislocation of Shoulder]]
+### 1. Anterior Dislocation of Shoulder
 
 This is the most common variety. The humeral head is forced out of the glenoid capsule anteriorly, usually ending up in a **subcoracoid** position.
 
@@ -41,18 +41,18 @@ This is the most common variety. The humeral head is forced out of the glenoid c
 *   **Loss of Contour:** The normal round contour of the shoulder is lost (flattened deltoid). The acromion appears prominent (squared-off shoulder).
 *   **Fullness:** Palpable fullness below the clavicle (the displaced head).
 *   **Duga’s Test:** The patient cannot touch the opposite shoulder with the hand of the affected side.
-*   **Hamilton’s Ruler Test:** A ruler placed on the lateral side of the arm can touch the [[acromion process]] and the [[lateral epicondyle]] simultaneously (normally the deltoid bulge prevents this).
+*   **Hamilton’s Ruler Test:** A ruler placed on the lateral side of the arm can touch the acromion process and the lateral epicondyle simultaneously (normally the deltoid bulge prevents this).
 *   **Callaway’s Test:** The vertical circumference of the axilla is increased compared to the normal side.
 
-**Clinical Implication:** Always check for **[[Axillary Nerve]] Injury** before and after reduction. This is tested by checking sensation over the "Regimental Badge" area (lateral aspect of the proximal arm) and contraction of the [[deltoid muscle]].
+**Clinical Implication:** Always check for **Axillary Nerve Injury** before and after reduction. This is tested by checking sensation over the "Regimental Badge" area (lateral aspect of the proximal arm) and contraction of the deltoid muscle.
 
 #### Radiology (X-Ray)
 *   **Anteroposterior (AP) View:** Shows the humeral head out of the glenoid fossa (usually inferomedial).
 *   **Axillary View / Y-View:** Confirms the anterior position.
 
 #### Pathology of Injury
-1.  **[[Bankart Lesion]]:** Avulsion of the anteroinferior [[glenoid labrum]] and capsule from the glenoid rim. This is the essential lesion responsible for recurrent dislocations.
-2.  **[[Hill-Sachs Lesion]]:** A compression fracture/dent on the posterolateral aspect of the [[humeral head]] caused by impaction against the anterior glenoid rim.
+1.  **Bankart Lesion:** Avulsion of the anteroinferior glenoid labrum and capsule from the glenoid rim. This is the essential lesion responsible for recurrent dislocations.
+2.  **Hill-Sachs Lesion:** A compression fracture/dent on the posterolateral aspect of the humeral head caused by impaction against the anterior glenoid rim.
 
 > [!warning] Diagram Alert
 > Cross section of shoulder showing Bankart lesion on the glenoid and Hill-Sachs lesion on the humeral head
@@ -79,7 +79,7 @@ The most classic method. Remember the mnemonic **TEAM**.
 
 ---
 
-### 2. [[Posterior Dislocation of Shoulder]]
+### 2. Posterior Dislocation of Shoulder
 
 Often missed or misdiagnosed as "Frozen Shoulder" because the deformity is less obvious.
 
@@ -108,7 +108,7 @@ Often missed or misdiagnosed as "Frozen Shoulder" because the deformity is less 
 
 ---
 
-### 3. [[Inferior Dislocation]] (Luxatio Erecta)
+### 3. Inferior Dislocation (Luxatio Erecta)
 
 *   **Presentation:** The patient presents with the arm locked in **hyperabduction** (hand raised above the head, often resting on the head).
 *   **Pathology:** The humeral head is forced below the glenoid.
@@ -121,17 +121,17 @@ Often missed or misdiagnosed as "Frozen Shoulder" because the deformity is less 
 
 1.  **Recurrent Dislocation:** The most common late complication, especially in young adults (<20 years).
 2.  **Nerve Injury:**
-    *   **[[Axillary Nerve]] (Circumflex nerve):** Most common. Causes deltoid paralysis and sensory loss over the "regimental badge" area. usually neuropraxia (recovers).
+    *   **Axillary Nerve (Circumflex nerve):** Most common. Causes deltoid paralysis and sensory loss over the "regimental badge" area. usually neuropraxia (recovers).
     *   Musculocutaneous nerve.
-3.  **Vascular Injury:** [[Axillary artery]] damage (older patients with arteriosclerosis).
+3.  **Vascular Injury:** Axillary artery damage (older patients with arteriosclerosis).
 4.  **Associated Fractures:**
-    *   Fracture of the **[[Greater Tuberosity]]** (common in anterior dislocation).
+    *   Fracture of the **Greater Tuberosity** (common in anterior dislocation).
     *   Fracture of the **Surgical Neck of Humerus**.
 5.  **Joint Stiffness:** Especially in elderly patients ("Frozen shoulder").
 
 ---
 
-### [[Recurrent Anterior Dislocation]]
+### Recurrent Anterior Dislocation
 
 If the initial Bankart lesion does not heal, the shoulder becomes unstable.
 
@@ -140,9 +140,46 @@ If the initial Bankart lesion does not heal, the shoulder becomes unstable.
 *   **Relocation Test:** Applying a posterior force on the humeral head during the apprehension test relieves the fear.
 
 **Surgical Management:**
-*   **Arthroscopic [[Bankart Repair]]:** Reattaching the torn labrum to the glenoid using suture anchors (Gold Standard).
+*   **Arthroscopic Bankart Repair:** Reattaching the torn labrum to the glenoid using suture anchors (Gold Standard).
 *   **Putti-Platt Operation:** (Historical) Double-breasting (shortening) the subscapularis tendon to limit external rotation.
-*   **Bristow-Latarjet Procedure:** Transfer of the [[coracoid process]] (with conjoined tendon) to the anterior glenoid rim. Used for cases with significant glenoid bone loss.
+*   **Bristow-Latarjet Procedure:** Transfer of the coracoid process (with conjoined tendon) to the anterior glenoid rim. Used for cases with significant glenoid bone loss.
 
 ---
-**Previous:** [[Scapula Fractures]]  **Next:** [[Recurrent Shoulder Dislocation]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

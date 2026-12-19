@@ -5,8 +5,7 @@ subject: ENT
 topic: Sinus
 up: 80
 ---
-
-# [[Sinus]] > Fungal Sinusitis
+# Fungal Sinusitis
 
 # Fungal Rhinosinusitis
 
@@ -18,8 +17,8 @@ The consensus panel (Chakravarti et al., 2009) classifies fungal sinus disease a
 
 | Category | Subtypes | Key Feature | Immune Status |
 | :--- | :--- | :--- | :--- |
-| **Non-Invasive** | 1. [[Fungal Ball]] (Mycetoma)<br>2. [[Allergic Fungal Rhinosinusitis]] (AFRS)<br>3. Saprophytic Fungal Infestation | No tissue invasion by fungus. | Immunocompetent |
-| **Invasive** | 1. [[Acute Invasive Fungal Sinusitis]] (Fulminant)<br>2. Chronic Invasive Fungal Sinusitis<br>3. Granulomatous Invasive Fungal Sinusitis | Fungal hyphae invade mucosa, bone, and blood vessels. | Immunocompromised (Acute)<br>Immunocompetent (Granulomatous) |
+| **Non-Invasive** | 1. Fungal Ball (Mycetoma)<br>2. [[Fungal Sinusitis\|Allergic Fungal Rhinosinusitis]] (AFRS)<br>3. Saprophytic Fungal Infestation | No tissue invasion by fungus. | Immunocompetent |
+| **Invasive** | 1. Acute Invasive Fungal Sinusitis (Fulminant)<br>2. Chronic Invasive Fungal Sinusitis<br>3. Granulomatous Invasive Fungal Sinusitis | Fungal hyphae invade mucosa, bone, and blood vessels. | Immunocompromised (Acute)<br>Immunocompetent (Granulomatous) |
 
 ---
 
@@ -30,8 +29,8 @@ These forms occur in immunocompetent individuals and do not show microscopic evi
 ### A. Fungal Ball (Mycetoma)
 *   **Definition:** Clumps of fungal spores/hyphae within a sinus cavity without invasion.
 *   **Etiology:** Most commonly **[[Aspergillus]]** (*A. fumigatus*).
-*   **Site:** **[[Maxillary Sinus]]** is the most common site, followed by sphenoid.
-*   **Pathogenesis:** Often due to entrapment of fungi (inhalational) or via **[[Oroantral Fistula]]** (following dental procedures).
+*   **Site:** **Maxillary Sinus** is the most common site, followed by sphenoid.
+*   **Pathogenesis:** Often due to entrapment of fungi (inhalational) or via **Oroantral Fistula** (following dental procedures).
 *   **Clinical Features:**
     *   Often asymptomatic.
     *   Unilateral nasal obstruction or purulent discharge.
@@ -46,7 +45,7 @@ These forms occur in immunocompetent individuals and do not show microscopic evi
 
 ### B. Allergic Fungal Rhinosinusitis (AFRS)
 *   **Definition:** A hypersensitivity reaction (Type I) to fungal antigens in atopic individuals.
-*   **Etiology:** Dematiaceous fungi (pigmented) like **[[Bipolaris]]**, **[[Curvularia]]**, **[[Alternaria]]**, and sometimes *Aspergillus*.
+*   **Etiology:** Dematiaceous fungi (pigmented) like **Bipolaris**, **Curvularia**, **Alternaria**, and sometimes *Aspergillus*.
 *   **Pathophysiology:** Fungal spores entrapment $\rightarrow$ Type I Hypersensitivity $\rightarrow$ Eosinophilic mucin production $\rightarrow$ Obstruction of osteomeatal complex $\rightarrow$ Polyposis.
 *   **Clinical Features:**
     *   Young, immunocompetent adults with a history of atopy/asthma.
@@ -59,7 +58,7 @@ These forms occur in immunocompetent individuals and do not show microscopic evi
 | :--- | :--- |
 | 1. Type I Hypersensitivity (Raised IgE) | 1. Asthma |
 | 2. [[Nasal Polyps]] | 2. Unilateral predominance |
-| 3. Characteristic **[[CT Scan]]** findings | 3. Fungal culture positive |
+| 3. Characteristic **[[Computed Tomographyscan\|CT Scan]]** findings | 3. Fungal culture positive |
 | 4. **Eosinophilic Mucin** (without invasion) | 4. Charcot-Leyden crystals |
 | 5. Positive Fungal Stain/Smear | 5. Serum eosinophilia |
 
@@ -148,9 +147,43 @@ These forms involve fungal invasion into the mucosa, blood vessels, and bone. Th
 *   **Double Density Sign:** On CT scan, central hyperdensity within hypodense mucosa is pathognomonic for **Allergic Fungal Rhinosinusitis** or Fungal Ball.
 *   **Peanut Butter Mucin:** Thick, eosinophilic mucin found intra-operatively is a hallmark of AFRS.
 
----
-
-tags: #FungalSinusitis #Mucormycosis #Aspergillosis #AFRS #ENT #Rhinology #FESS
 
 ---
-**Previous:** [[Chronic Sinusitis]]  **Next:** [[Complications of Sinusitis]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

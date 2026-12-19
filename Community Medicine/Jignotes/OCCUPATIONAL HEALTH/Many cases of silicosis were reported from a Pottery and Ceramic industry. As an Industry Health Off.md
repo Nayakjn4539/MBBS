@@ -1,16 +1,16 @@
 ---
 status: pending
-tags: [silicosis, occupational_health, pneumoconiosis, prevention_and_control, engineering_measures, medical_measures, factories_act]
+tags: []
 subject: Community Medicine
 topic: OCCUPATIONAL HEALTH
 up: 357
 ---
 
-# [[OCCUPATIONAL HEALTH]] > Many cases of silicosis were reported from a Pottery and Ceramic industry. As an Industry Health Officer, what measures will you recommend for prevention and control the problem.
+# Many cases of silicosis were reported from a Pottery and Ceramic industry. As an Industry Health Officer, what measures will you recommend for prevention and control the problem.
 
 ### Prevention and Control of Silicosis in Pottery and Ceramic Industry
 
-As an Industry Health Officer, the primary objective is to interrupt the transmission of [[silica dust]] to the respiratory tract of the workers. Since [[silicosis]] is irreversible and progressive, prevention is the only cure. The control measures are broadly classified into **Medical Measures**, **Engineering Measures**, and **Legislative Measures**.
+As an Industry Health Officer, the primary objective is to interrupt the transmission of silica dust to the respiratory tract of the workers. Since [[silicosis]] is irreversible and progressive, prevention is the only cure. The control measures are broadly classified into **Medical Measures**, **Engineering Measures**, and **Legislative Measures**.
 
 ---
 
@@ -27,14 +27,14 @@ These measures target the worker's health status and early detection.
     *   Regular health check-ups (usually annually) for all workers exposed to silica dust.
     *   **Monitoring:** Watch for early symptoms like irritant cough, dyspnea on exertion, and chest pain.
     *   **Radiology:** Periodic X-rays to detect the characteristic **"Snow-storm appearance"** (nodular fibrosis) in the lung fields.
-    *   If early signs are detected, the worker must be removed from the dusty environment immediately to prevent progression to [[Progressive Massive Fibrosis]].
+    *   If early signs are detected, the worker must be removed from the dusty environment immediately to prevent progression to Progressive Massive Fibrosis.
 
 *   **Health Education & Counseling:**
     *   Educate workers about the risks of silica dust and the importance of using protective gear.
     *   Training on personal hygiene and the dangers of smoking (which synergistically worsens lung damage).
 
 *   **Notification:**
-    *   [[Silicosis]] is a **notifiable disease** under the [[The Factories Act, 1948]]. Any suspected or confirmed case must be reported to the factory inspectorate and health authorities.
+    *   Silicosis is a **notifiable disease** under the [[Factories Act#The Factories Act, 1948|The Factories Act, 1948]]. Any suspected or confirmed case must be reported to the factory inspectorate and health authorities.
 
 ### 2. Engineering Measures
 These are technical measures designed to control dust at its source (Primary Prevention).
@@ -79,12 +79,48 @@ These are technical measures designed to control dust at its source (Primary Pre
 ---
 
 **Clinical Relevance:**
-Workers with silicosis are highly susceptible to [[Pulmonary Tuberculosis]], a condition known as **Silico-tuberculosis**. The silica dust damages pulmonary macrophages, inhibiting their ability to kill mycobacteria. Therefore, latent TB infection screening is crucial in this population.
+Workers with silicosis are highly susceptible to [[National Tuberculosis Elimination Program|Pulmonary Tuberculosis]], a condition known as **Silico-tuberculosis**. The silica dust damages pulmonary macrophages, inhibiting their ability to kill mycobacteria. Therefore, latent TB infection screening is crucial in this population.
 
 > [!warning] Diagram Alert
 > Flowchart showing the hierarchy of controls: Elimination -> Substitution -> Engineering Controls -> Administrative Controls -> PPE
 
----
 
 ---
-**Previous:** [[Define Factory under Indian Factories Act 1948. Write in brief the provisions recommended in Indian]]  **Next:** [[Name the types of occupational hazards. Describe the different medical measures for prevention of oc]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

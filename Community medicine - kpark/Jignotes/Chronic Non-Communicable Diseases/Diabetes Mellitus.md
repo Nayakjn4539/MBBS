@@ -1,18 +1,16 @@
 ---
 status: pending
-tags: [DiabetesMellitus, NCDs, InsulinResistance, Hyperglycemia, Epidemiology, PreventiveMedicine, NPNCD, PublicHealth]
+tags: []
 subject: Community medicine - kpark
 topic: Chronic Non-Communicable Diseases
 up: 94
 ---
 
-# [[Chronic Non-Communicable Diseases]] > Diabetes Mellitus
-
 # Diabetes Mellitus
 
-**Diabetes Mellitus** is a group of metabolic disorders characterized by [[Hyperglycaemia]] resulting from defects in insulin secretion, insulin action, or both. It is a chronic condition that acts as a major risk factor for cardiovascular diseases, stroke, and renal failure.
+**Diabetes Mellitus** is a group of metabolic disorders characterized by Hyperglycaemia resulting from defects in insulin secretion, insulin action, or both. It is a chronic condition that acts as a major risk factor for cardiovascular diseases, stroke, and renal failure.
 
-In Public Health, Diabetes is classically described as an **[[Iceberg Disease]]**, where the known cases constitute only the tip of the iceberg, while a vast number of undiagnosed (subclinical) cases remain submerged.
+In Public Health, Diabetes is classically described as an **[[Iceberg Phenomenon|Iceberg Disease]]**, where the known cases constitute only the tip of the iceberg, while a vast number of undiagnosed (subclinical) cases remain submerged.
 
 ---
 
@@ -25,10 +23,10 @@ In Public Health, Diabetes is classically described as an **[[Iceberg Disease]]*
     *   Prone to **Ketosis**.
 2.  **Type 2 Diabetes (Non-insulin dependent):**
     *   Predominant form (>90% of cases).
-    *   Characterized by **[[Insulin Resistance]]** and relative insulin deficiency.
+    *   Characterized by **[[Metabolic Syndrome|Insulin Resistance]]** and relative insulin deficiency.
     *   Associated with obesity and sedentary lifestyle.
     *   Slow onset, often asymptomatic.
-3.  **Gestational Diabetes Mellitus ([[GDM]]):**
+3.  **Gestational Diabetes Mellitus (GDM):**
     *   Hyperglycemia first detected during pregnancy.
     *   Increases risk of Type 2 DM in both mother and child later in life.
 4.  **Other Specific Types:**
@@ -42,8 +40,8 @@ In Public Health, Diabetes is classically described as an **[[Iceberg Disease]]*
 *   **Agent:** Insulin deficiency (absolute or relative).
 *   **Pathology:** Reduced utilization of glucose leads to hyperglycemia and glycosuria.
 *   **Risk Factors:**
-    *   **Diet:** High intake of saturated fats and sucrose; low intake of [[Dietary Fibre]].
-    *   **Obesity:** Specifically **Central Adiposity** (Visceral fat). High [[Waist-Hip Ratio]] is a better predictor than BMI.
+    *   **Diet:** High intake of saturated fats and sucrose; low intake of Dietary Fibre.
+    *   **Obesity:** Specifically **Central Adiposity** (Visceral fat). High Waist-Hip Ratio is a better predictor than BMI.
     *   **Physical Inactivity:** Sedentary lifestyle alters insulin-receptor interaction.
 
 #### B. Host Factors
@@ -91,11 +89,11 @@ Diagnosis should not be based on a single abnormal blood value in asymptomatic p
 | **Normal** | < 110 mg/dl | < 140 mg/dl | < 5.7% |
 | **Impaired Glucose Tolerance (IGT)** | < 126 mg/dl | 140 – 199 mg/dl | 5.7 – 6.4% |
 | **Impaired Fasting Glucose (IFG)** | 110 – 125 mg/dl | < 140 mg/dl | - |
-| **[[Diabetes Mellitus]]** | **$\ge$ 126 mg/dl** | **$\ge$ 200 mg/dl** | **$\ge$ 6.5%** |
+| **Diabetes Mellitus** | **$\ge$ 126 mg/dl** | **$\ge$ 200 mg/dl** | **$\ge$ 6.5%** |
 
 *Note: Random Plasma Glucose $\ge$ 200 mg/dl with classic symptoms is also diagnostic.*
 
-**Clinical Relevance:** [[Glycosylated Haemoglobin]] (HbA1c) reflects the mean blood glucose level over the previous 2–3 months. It is the gold standard for monitoring long-term control.
+**Clinical Relevance:** [[Diabetes Mellitus|Glycosylated Haemoglobin]] (HbA1c) reflects the mean blood glucose level over the previous 2–3 months. It is the gold standard for monitoring long-term control.
 
 ---
 
@@ -110,8 +108,8 @@ Prevention of the emergence of risk factors in populations where they have not y
 Action taken prior to the onset of disease to remove the possibility of occurrence.
 *   **Population Strategy:**
     *   Promote physical exercise ("Move for Health").
-    *   [[Prudent Diet]]: Reduce saturated fats, increase complex carbohydrates.
-    *   Maintain ideal [[Body Mass Index]] (BMI 18.5 – 22.9 for Asians).
+    *   [[Balanced Diet and RDA|Prudent Diet]]: Reduce saturated fats, increase complex carbohydrates.
+    *   Maintain ideal Body Mass Index (BMI 18.5 – 22.9 for Asians).
 *   **High-Risk Strategy:**
     *   Targeting groups: Age >40, Family history, Obese, Women with history of GDM or macrosomic baby (>4kg).
     *   Avoid diabetogenic drugs (e.g., steroids, OCPs).
@@ -130,7 +128,7 @@ Measures to reduce or limit impairments and disabilities.
 *   **Prevention of Complications:**
     *   **Blindness:** Regular fundus examination for Diabetic Retinopathy.
     *   **Renal Failure:** Monitoring microalbuminuria/creatinine for Diabetic Nephropathy.
-    *   **Gangrene:** Proper **[[Foot Care]]** to prevent amputation.
+    *   **Gangrene:** Proper **Foot Care** to prevent amputation.
 *   **Rehabilitation:** For those with visual impairment or limb amputation.
 
 > [!warning] Diagram Alert
@@ -139,10 +137,47 @@ Measures to reduce or limit impairments and disabilities.
 ---
 
 ### National Programme
-In India, Diabetes control is integrated under **[[NP-NCD]]** (National Programme for Prevention and Control of Non-Communicable Diseases).
+In India, Diabetes control is integrated under **[[Cancer Epidemiology\|NP-NCD]]** (National Programme for Prevention and Control of Non-Communicable Diseases).
 *   **Key Strategy:** Opportunistic screening of all persons > 30 years at Sub-centers and PHCs.
 *   **NCD Clinics:** Established at CHCs and District Hospitals for management.
 *   **mDiabetes:** A mobile health initiative by MoHFW to increase awareness.
 
 ---
-**Previous:** [[National Program for Prevention and Control of Cancer, Diabetes, CVD and Stroke]]  **Next:** [[Obesity]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

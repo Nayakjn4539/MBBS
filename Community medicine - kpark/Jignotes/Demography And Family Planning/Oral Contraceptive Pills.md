@@ -1,13 +1,10 @@
 ---
-status: pending
-tags: [OralContraceptivePills, EmergencyContraception, FamilyPlanning, MALA-N, Chhaya, Centchroman, Levonorgestrel, PearlIndex, Contraindications]
+status: Exam2
+tags: []
 subject: Community medicine - kpark
 topic: Demography And Family Planning
 up: 105
 ---
-
-# [[Demography And Family Planning]] > Oral Contraceptive Pills
-
 # Oral Contraceptive Pills (OCPs)
 
 **Oral Contraceptives** are hormonal methods used for the spacing of pregnancies. They are among the most effective reversible contraceptive methods when used correctly.
@@ -19,7 +16,7 @@ up: 105
 These pills contain a combination of synthetic estrogen and synthetic progestogen.
 
 **Composition**
-Most low-dose pills in India (like [[MALA-N]] and [[MALA-D]]) contain:
+Most low-dose pills in India (like MALA-N and MALA-D) contain:
 *   **Estrogen:** Ethinyl estradiol (0.03 mg or 30 mcg)
 *   **Progestogen:** Levonorgestrel (0.15 mg or 150 mcg) or Desogestrel
 
@@ -89,12 +86,12 @@ Most low-dose pills in India (like [[MALA-N]] and [[MALA-D]]) contain:
 ### 3. Centchroman (Chhaya / Saheli)
 
 *   **Type:** **Non-hormonal**, **Non-steroidal** oral contraceptive.
-*   **Mechanism:** It is a Selective Estrogen Receptor Modulator ([[SERM]]). It causes embryo-uterine asynchrony (prevents implantation).
+*   **Mechanism:** It is a Selective Estrogen Receptor Modulator (SERM). It causes embryo-uterine asynchrony (prevents implantation).
 *   **Developed by:** CDRI (Central Drug Research Institute), Lucknow.
 *   **Dose Schedule:**
     *   First 3 months: **Twice weekly**
     *   From 4th month onwards: **Once weekly**.
-*   **Brand Name in Govt Supply:** [[Chhaya]].
+*   **Brand Name in Govt Supply:** ==Chhaya==.
 *   **Side Effect:** Delayed menstruation (most common).
 *   **Pearl Index:** 1.83 – 2.84.
 
@@ -103,31 +100,69 @@ Most low-dose pills in India (like [[MALA-N]] and [[MALA-D]]) contain:
 ---
 
 ### 4. Emergency Contraception (Post-Coital Contraception)
-
 Used to prevent pregnancy after unprotected sexual intercourse. It is **NOT** an abortifacient (acts before implantation).
-
 **Indications:** Condom rupture, missed pills (>2 consecutive), sexual assault, unprotected sex.
 
 **Methods:**
+The available methods are broadly divided into **Hormonal Methods (ECPs)** and **Intrauterine Devices (IUDs)**. 
 
-1.  **Levonorgestrel (LNG) [Drug of Choice]:**
-    *   **Dose:** Single dose of **1.5 mg** OR two doses of 0.75 mg 12 hours apart.
-    *   **Timing:** Within **72 hours** of unprotected intercourse.
-    *   **Brand:** [[Ezy Pill]] / i-Pill.
-    *   **Efficacy:** ~89% risk reduction.
+#### **1. Hormonal Methods (Emergency Contraceptive Pills - ECPs)**
+These should ideally be initiated as soon as possible, generally **within 72 hours** (and up to 5 days for some specific drugs) of unprotected intercourse.
 
-2.  **Intrauterine Device (Cu-T):**
-    *   **Method:** Insertion of Copper-T.
-    *   **Timing:** Within **5 days** (120 hours) of unprotected intercourse.
-    *   **Efficacy:** **Most effective method** (>99%).
+*   **Levonorgestrel (LNG) Only Pill:** 
+    *   **Regimen:** A single dose of **1.5 mg** LNG taken within 72 hours (iPILL, Ezy pill). *Alternatively*, two doses of **0.75 mg** taken 12 hours apart.
+    *   **Efficacy:** Reduces the risk of pregnancy by 89%. If taken within the first 24 hours, it prevents 95% of expected pregnancies.
+*   **Yuzpe and Lancee Regimen (Combined OCPs):**
+    *   **Regimen:** Relies on high-dose estrogen and progestin. 
+        *   If using **50 mcg** estrogen pills: 2 pills immediately + 2 pills after 12 hours.
+        *   If using **30 mcg** estrogen pills (like Mala-N or Mala-D): 4 pills immediately + 4 pills after 12 hours.
+    *   **Efficacy:** Less effective and has a higher incidence of nausea/vomiting compared to LNG.
+*   **Antiprogestogens (Mifepristone / RU-486):**
+    *   **Regimen:** A single dose of **10 mg** to **600 mg** (typically 10 mg is used for EC) taken within 72 hours of coitus.
+*   **Selective Progesterone Receptor Modulator (Ulipristal Acetate):**
+    *   **Regimen:** A single dose of **300 mg** taken within **5 days (120 hours)** of unprotected intercourse.
 
-3.  **Mifepristone (RU-486):**
-    *   **Dose:** 10 mg - 600 mg single dose.
-    *   **Timing:** Within 72 hours.
-
-4.  **Yuzpe Method (Obsolete):**
-    *   Uses high dose combined OCPs (100mcg Ethinyl estradiol + 0.5mg LNG) repeated after 12 hours.
-    *   High incidence of nausea and vomiting.
+#### **2. Intrauterine Device (IUD)**
+*   **Copper-T (Cu-T 380A):** 
+    *   **Regimen:** Must be inserted within **5 days (120 hours)** of unprotected intercourse. 
+    *   **Efficacy:** It is the **most effective** method of emergency contraception (>99% effective). It provides the added advantage of continued, long-term contraception for up to 10 years.
 
 ---
-**Previous:** [[Intrauterine Devices]]  **Next:** [[Sterilization Techniques]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

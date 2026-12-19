@@ -1,18 +1,18 @@
 ---
 status: pending
-tags: [Malnutrition, ProteinQuality, NPU, ICDS, Anganwadi, NutritionProgrammes, CommunityMedicine, PublicHealth]
+tags: []
 subject: Community Medicine
 topic: NUTRITION AND HEALTH
 up: 285
 ---
 
-# [[NUTRITION AND HEALTH]] > Define malnutrition. How will you assess the quality of a protein? Name the nutritional programme currently available in India. Discuss any one of them.
+# Define malnutrition. How will you assess the quality of a protein? Name the nutritional programme currently available in India. Discuss any one of them.
 
 ### 1. Definition of Malnutrition
 
-[[Malnutrition]] is defined as a pathological state resulting from a relative or absolute deficiency or excess of one or more essential nutrients. It comprises four forms:
+[[Integrated Child Development Services|Malnutrition]] is defined as a pathological state resulting from a relative or absolute deficiency or excess of one or more essential nutrients. It comprises four forms:
 
-1.  **Undernutrition:** Resulting from insufficient food eaten over an extended period (e.g., [[Protein Energy Malnutrition]]).
+1.  **Undernutrition:** Resulting from insufficient food eaten over an extended period (e.g., Protein Energy Malnutrition).
 2.  **Overnutrition:** Resulting from consumption of excessive quantity of food (e.g., [[Obesity]], Hypervitaminosis).
 3.  **Imbalance:** Disproportion among essential nutrients.
 4.  **Specific Deficiency:** Relative or absolute lack of an individual nutrient (e.g., Scurvy, Goitre).
@@ -23,18 +23,18 @@ up: 285
 
 ### 2. Assessment of Protein Quality
 
-The protein content of food is not enough; its quality depends on the essential amino acid composition and digestibility. The quality is assessed by comparison to a **"Reference Protein"** (usually [[Egg protein]], which has a score of 100).
+The protein content of food is not enough; its quality depends on the essential amino acid composition and digestibility. The quality is assessed by comparison to a **"Reference Protein"** (usually Egg protein, which has a score of 100).
 
 **Key Methods of Assessment:**
 
-| Method | Description | Formula/Key Point |
-| :--- | :--- | :--- |
-| **Amino Acid Score** | Measures concentration of limiting amino acid in test protein vs reference protein. | $\frac{\text{mg of AA in 1g test protein}}{\text{mg of AA in 1g reference protein}} \times 100$ |
-| **Net Protein Utilization ([[NPU]])** | **Best indicator.** Proportion of ingested protein retained in the body. | $\frac{\text{Nitrogen retained}}{\text{Nitrogen intake}} \times 100$ |
-| **Biological Value (BV)** | Fraction of absorbed nitrogen retained for growth/maintenance. | $\frac{\text{Nitrogen retained}}{\text{Nitrogen absorbed}} \times 100$ |
-| **Protein Efficiency Ratio (PER)** | Ratio of weight gain to protein consumed (used in growing animals). | $\frac{\text{Weight gain (g)}}{\text{Protein intake (g)}}$ |
-| **Digestibility Coefficient** | Proportion of food nitrogen that is absorbed. | $\frac{\text{Nitrogen absorbed}}{\text{Nitrogen intake}} \times 100$ |
-| **PDCAAS** | **Current Standard.** Protein Digestibility Corrected Amino Acid Score. | Amino Acid Score $\times$ Protein Digestibility |
+| Method                             | Description                                                                         | Formula/Key Point                                                                               |
+| :--------------------------------- | :---------------------------------------------------------------------------------- | :---------------------------------------------------------------------------------------------- |
+| **Amino Acid Score**               | Measures concentration of limiting amino acid in test protein vs reference protein. | $\frac{\text{mg of AA in 1g test protein}}{\text{mg of AA in 1g reference protein}} \times 100$ |
+| **Net Protein Utilization (NPU)**  | **Best indicator.** Proportion of ingested protein retained in the body.            | $\frac{\text{Nitrogen retained}}{\text{Nitrogen intake}} \times 100$                            |
+| **Biological Value (BV)**          | Fraction of absorbed nitrogen retained for growth/maintenance.                      | $\frac{\text{Nitrogen retained}}{\text{Nitrogen absorbed}} \times 100$                          |
+| **Protein Efficiency Ratio (PER)** | Ratio of weight gain to protein consumed (used in growing animals).                 | $\frac{\text{Weight gain (g)}}{\text{Protein intake (g)}}$                                      |
+| **Digestibility Coefficient**      | Proportion of food nitrogen that is absorbed.                                       | $\frac{\text{Nitrogen absorbed}}{\text{Nitrogen intake}} \times 100$                            |
+| **PDCAAS**                         | **Current Standard.** Protein Digestibility Corrected Amino Acid Score.             | Amino Acid Score $\times$ Protein Digestibility                                                 |
 
 **Mnemonic for Assessment Methods: "A**ll **B**oys **P**refer **N**ice **D**inner"
 *   **A** - Amino Acid Score
@@ -49,7 +49,7 @@ The protein content of food is not enough; its quality depends on the essential 
 
 The Government of India has initiated several programmes to combat malnutrition:
 
-1.  **[[Integrated Child Development Services]] (ICDS) Scheme**
+1.  **Integrated Child Development Services (ICDS) Scheme**
 2.  **Mid-day Meal Programme** (Now PM POSHAN - Pradhan Mantri Poshan Shakti Nirman)
 3.  **National Iodine Deficiency Disorders Control Programme (NIDDCP)**
 4.  **National Nutritional Anaemia Prophylaxis Programme** (Now under **Anaemia Mukt Bharat**)
@@ -64,7 +64,7 @@ The Government of India has initiated several programmes to combat malnutrition:
 
 **Launched:** 2nd October 1975.
 **Nodal Ministry:** Ministry of Women and Child Development.
-**Heart of ICDS:** The [[Anganwadi Centre]] (AWC).
+**Heart of ICDS:** The Anganwadi Centre (AWC).
 
 #### A. Objectives
 1.  Improve the nutritional and health status of children (0–6 years).
@@ -109,7 +109,43 @@ Food is provided for **300 days** in a year.
 *   **E** - Extra Food (Supplementary Nutrition)
 *   **R** - Referral Services
 
----
 
 ---
-**Previous:** [[What is a balanced diet Enumerate different nutritional problems prevalent in India. How primary pre]]  **Next:** [[Enumerate four major nutritional problems in our country. How would you assess the nutritional statu]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

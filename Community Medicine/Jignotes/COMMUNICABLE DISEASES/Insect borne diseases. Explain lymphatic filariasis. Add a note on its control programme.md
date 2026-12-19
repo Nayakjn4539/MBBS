@@ -1,22 +1,22 @@
 ---
 status: pending
-tags: [Lymphatic_Filariasis, Wuchereria_bancrofti, Culex_mosquito, Mass_Drug_Administration, NVBDCP, Elephantiasis, Diethylcarbamazine, Communicable_Diseases, Public_Health]
+tags: []
 subject: Community Medicine
 topic: COMMUNICABLE DISEASES
 up: 73
 ---
 
-# [[COMMUNICABLE DISEASES]] > Insect borne diseases. Explain lymphatic filariasis. Add a note on its control programme
+# Insect borne diseases. Explain lymphatic filariasis. Add a note on its control programme
 
 # **[[Lymphatic Filariasis]] (Elephantiasis)**
 
-**Lymphatic Filariasis** is a vector-borne parasitic disease that affects the lymphatic system, leading to abnormal enlargement of body parts, pain, and severe disability. It is a major public health problem in India, often associated with poverty, poor sanitation, and urbanization,.
+**Lymphatic Filariasis** is a vector-borne parasitic disease that affects the lymphatic system, leading to abnormal enlargement of body parts, pain, and severe disability. It is a major public health problem in India, often associated with poverty, poor sanitation, and urbanization.
 
 ### **1. Epidemiological Determinants**
 
 | **Component** | **Details** |
 | :--- | :--- |
-| **Agent** | Caused by nematode worms:<br>1. **_[[Wuchereria bancrofti]]_** (Responsible for **95-99%** of cases in India),.<br>2. _Brugia malayi_<br>3. _Brugia timori_ |
+| **Agent** | Caused by nematode worms:<br>1. **_[[Wuchereria bancrofti]]_** (Responsible for **95-99%** of cases in India).<br>2. _Brugia malayi_<br>3. _Brugia timori_ |
 | **Vector** | **Culex quinquefasciatus** (_C. fatigans_): Transmits Bancroftian filariasis. Breeds in **dirty/polluted water**.<br>**Mansonia** species (*M. annulifera*): Transmits Brugian filariasis. Associated with aquatic plant *Pistia stratiotes*. |
 | **Host** | **Man** is the Definitive Host.<br>**Mosquito** is the Intermediate Host. |
 | **Mode of Transmission** | Bite of infected vector mosquito depositing **L3 larvae** (Infective stage). |
@@ -53,7 +53,7 @@ The disease spectrum ranges from asymptomatic infection to chronic disfigurement
     *   **Chyluria:** Milky white urine due to rupture of lymphatics into the urinary tract.
 4.  **Occult Filariasis:**
     *   Hypersensitivity reaction to filarial antigens.
-    *   **[[Tropical Pulmonary Eosinophilia]] (TPE):** Cough, wheezing, high eosinophil count.
+    *   **Tropical Pulmonary Eosinophilia (TPE):** Cough, wheezing, high eosinophil count.
 
 > **Clinical Relevance:**
 > In *Brugia malayi* infection, the swelling is usually restricted to the leg **below the knee**, whereas *W. bancrofti* can affect the entire leg and genitals.
@@ -74,7 +74,7 @@ The disease spectrum ranges from asymptomatic infection to chronic disfigurement
 The strategy involves attacking the parasite (Chemotherapy) and the vector.
 
 **A. Chemotherapy**
-*   **Drug of Choice:** **[[Diethylcarbamazine]] (DEC)**.
+*   **Drug of Choice:** **[[Diethylcarbamazine#Diethylcarbamazine|Diethylcarbamazine]] (DEC)**.
 *   **Dose:**
     *   *W. bancrofti:* 6 mg/kg/day for 12 days.
     *   *B. malayi:* 3–6 mg/kg/day for 6–12 days.
@@ -89,9 +89,9 @@ The strategy involves attacking the parasite (Chemotherapy) and the vector.
 
 ### **6. National Programme: Elimination of Lymphatic Filariasis (ELF)**
 
-The **National Filaria Control Programme (NFCP)** (launched 1955) is now integrated into the **[[National Vector Borne Disease Control Programme]] (NVBDCP)**.
+The **National Filaria Control Programme (NFCP)** (launched 1955) is now integrated into the **[[National Vector Borne Disease Control Program - Malaria\|National Vector Borne Disease Control Programme]] (NVBDCP)**.
 
-**Goal:** Elimination of Lymphatic Filariasis as a public health problem (Target: **2027** for India),.
+**Goal:** Elimination of Lymphatic Filariasis as a public health problem (Target: **2027** for India).
 *   *Definition of Elimination:* Microfilaria rate **<1%** in the community.
 
 #### **Twin-Pillar Strategy for Elimination:**
@@ -100,7 +100,7 @@ The **National Filaria Control Programme (NFCP)** (launched 1955) is now integra
 *   **Concept:** Administration of single-dose anti-filarial drugs to the *entire eligible population* (except pregnant women, children <2 years, and seriously ill) once a year for 5–6 years to interrupt transmission.
 *   **Regimens:**
     *   **Double Drug Therapy (DA):** DEC (6 mg/kg) + Albendazole (400 mg).
-    *   **Triple Drug Therapy (IDA):** **[[Ivermectin]]** + DEC + Albendazole. (Recommended by WHO and adopted in India to accelerate elimination),.
+    *   **Triple Drug Therapy (IDA):** **[[Ivermectin]]** + DEC + Albendazole. (Recommended by WHO and adopted in India to accelerate elimination).
 *   **Observation:** Must be **directly observed** (drug swallowed in front of health worker).
 
 **2. Morbidity Management and Disability Prevention (MMDP)**
@@ -112,4 +112,41 @@ The **National Filaria Control Programme (NFCP)** (launched 1955) is now integra
 *   **Transmission Assessment Survey (TAS):** Used to decide when to stop MDA.
 
 ---
-**Previous:** [[Modified plan of action for malaria control]]  **Next:** [[Common zoonotic diseases. Epidemiology and prevention of Rabies]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

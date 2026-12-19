@@ -1,12 +1,12 @@
 ---
 status: pending
-tags: [ForensicToxicology, AgriculturalPoisons, Carbamates, Organochlorines, Endrin, DDT, PesticidePoisoning]
+tags: []
 subject: Forensic Medicine
 topic: Agricultural Poisons
 up: 240
 ---
 
-# [[Agricultural Poisons]] > Carbamates and Organochlorines
+# Carbamates and Organochlorines
 
 Based on the provided sources, here is the detailed information regarding **Carbamates** and **Organochlorines** under Agricultural Poisons.
 
@@ -50,7 +50,7 @@ The clinical presentation is similar to OP poisoning but generally **milder and 
 *   **Antidote:**
     *   **[[Atropine]]:** The mainstay of treatment to counteract muscarinic effects (bronchorrhea, bradycardia). Dosing is titrated to the clearing of bronchial secretions.
 *   **Contraindication/Controversy:**
-    *   **[[Oximes]] (e.g., Pralidoxime/2-PAM):** Generally **not recommended** and often **contraindicated**, particularly in **Carbaryl** poisoning, as they can form a complex that is more toxic than the pesticide itself.
+    *   **Oximes (e.g., Pralidoxime/2-PAM):** Generally **not recommended** and often **contraindicated**, particularly in **Carbaryl** poisoning, as they can form a complex that is more toxic than the pesticide itself.
     *   *Exception:* Oximes may be useful adjuncts in **Aldicarb** poisoning.
 
 ---
@@ -126,4 +126,41 @@ There is **no specific antidote**. Treatment is symptomatic and supportive.
 | **Contraindications** | Oximes (mostly, esp. Carbaryl) | Oils/Fats, Adrenaline |
 
 ---
-**Previous:** [[Organophosphorus Compounds]]  **Next:** [[Aluminium Phosphide]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

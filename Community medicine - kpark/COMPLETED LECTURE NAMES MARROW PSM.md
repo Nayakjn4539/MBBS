@@ -1,0 +1,80 @@
+ - [x] 25 Infectious Disease Epidemiology 1.mp4
+ - [x] 26 Infectious Disease Epidemiology 2.mp4
+ - [ ] 01 Concept of Health And Disease
+ - [x] 27 Infectious Disease Epidemiology part 3
+ - [ ] Small pox and chicken pox - com med marrow
+
+
+Exam Portions Paper 1
+  - [ ] Concept of health and Disease
+      - [x] mindmap
+      - [ ] study
+  - [ ] Environment and health
+    - [x] mindmap
+    - [ ] study
+  - [ ] health education and communication
+      - [x] mindmap 
+      - [ ] study
+ - [ ] Nutrition and health
+      - [x] mindmap
+      - [ ] study
+  - [ ] occupational health
+       - [x] mindmap
+       - [ ] study
+  - [ ] medical Sociology
+       - [x] mindmap
+       - [ ] study
+  - [x] mental health
+       - [x] mindmap
+       - [ ] study
+  - [ ] biostats and health information
+       - [x] mindmap ""E:\MBBS Mindmaps\Community Medicine\Health Information And Medical Statistics.png""
+       - [ ] study
+  - [x] Basic epidemiology and infectious disease epidemiology
+       - [x] mindmap
+       - [ ] study
+  - [x] screening for diseases
+       - [x] mindmap
+       - [ ] study
+  - [ ] tribal health in india
+       - [x] mindmap
+       - [ ] study
+  - [ ] hospital waste management
+       - [x] mindmap
+       - [ ] study
+   - [ ] Environment
+
+**<u>Exam Portions paper 2</u>**
+- [ ] epidemiology of specific disease - communicable
+    - [ ] Mindmap
+    - [ ] Study
+- [ ] epidemiology of specific diseases - non communicable
+    - [ ] Mindmap
+    - [ ] Study
+- [ ] demography and family planning
+    - [x] Mindmap
+    - [x] Study
+- [ ] reproductive and child health
+    - [x] Mindmap
+    - [x] Study
+- [ ] preventive geriatrics
+    - [x] Mindmap
+    - [x] Study
+- [ ] school health
+    - [x] Mindmap
+    - [x] Study
+- [ ] health system: health care of community
+    - [x] Mindmap
+    - [ ] Study
+- [ ] health planning and management including disaster management
+    - [x] Mindmap
+    - [ ] Study
+- [ ] international health
+    - [x] Mindmap
+    - [ ] Study
+- [ ] national health programmes
+    - [x] Mindmap
+    - [ ] Study
+- [ ] essential medicine and counterfeit medicines
+    - [x] Mindmap
+    - [ ] Study

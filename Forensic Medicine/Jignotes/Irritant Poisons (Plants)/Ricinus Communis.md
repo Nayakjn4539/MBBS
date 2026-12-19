@@ -1,15 +1,11 @@
 ---
 status: pending
-tags: [Ricinus_Communis, Ricin, Irritant_Poisons, Plant_Poisons, Toxalbumin, Forensic_Toxicology, Castor_Oil]
+tags: []
 subject: Forensic Medicine
 topic: Irritant Poisons (Plants)
 up: 213
 ---
-
-# [[Irritant Poisons (Plants)]] > Ricinus Communis
-
-### **Ricinus Communis (Castor Plant)**
-
+# **Ricinus Communis (Castor Plant)**
 **Synonyms:** Castor oil plant, Arandi, Palma Christi.
 
 #### **Physical Characteristics**
@@ -19,23 +15,23 @@ up: 213
     *   **Shape:** Oval, flattened, slightly smaller than *Croton tiglium* seeds.
     *   **Appearance:** Glossy, smooth surface with **mottled** markings (brown, gray, white, and black).
     *   **Resemblance:** They look like engorged ticks or beetles.
-    *   **Structure:** Has a distinct raised appendage at one end called the [[Caruncle]].
+    *   **Structure:** Has a distinct raised appendage at one end called the Caruncle.
     *   > [!warning] Diagram Alert
 > Drawing of Ricinus communis seed showing mottled appearance and caruncle vs Croton tiglium seed
 
 #### **Active Principles**
-1.  **[[Ricin]]:**
-    *   A **[[Toxalbumin]]** (Phytotoxin).
+1.  **Ricin:**
+    *   A **Toxalbumin** (Phytotoxin).
     *   Found in the **seeds** (specifically in the "press cake" left after oil extraction).
     *   It is **Super Toxic** (one of the most toxic substances known).
     *   It is heat-labile (destroyed by cooking/boiling).
-2.  **Ricinoleic Acid:** Found in [[Castor Oil]]. It acts as a strong purgative/irritant but is *not* responsible for systemic toxicity.
+2.  **Ricinoleic Acid:** Found in Castor Oil. It acts as a strong purgative/irritant but is *not* responsible for systemic toxicity.
 3.  **Ricinine:** An alkaloid found in leaves.
 
 > **Note:** **Castor Oil** extracted cold is non-toxic because Ricin does not pass into the oil. However, the remaining pulp (press cake) is extremely poisonous.
 
 #### **Mechanism of Action**
-*   **Cellular Level:** [[Ricin]] is a powerful inhibitor of **cellular protein synthesis**. It enters the cell and inactivates the **60S ribosomal subunit**, leading to cell death.
+*   **Cellular Level:** Ricin is a powerful inhibitor of **cellular protein synthesis**. It enters the cell and inactivates the **60S ribosomal subunit**, leading to cell death.
 *   **Hematological:** Causes agglutination and hemolysis of Red Blood Cells (RBCs) in vitro (less significant in vivo).
 *   **Local:** Acts as a powerful gastrointestinal irritant causing severe inflammation, mucosal erosion, and fluid loss.
 
@@ -73,11 +69,11 @@ There is usually a **latent period (asymptomatic interval)** of several hours af
 ---
 
 #### **Treatment**
-*There is no specific [[Antidote]] for Ricin.*
+*There is no specific Antidote for Ricin.*
 
 1.  **Decontamination:**
     *   **Gastric Lavage:** With warm water or activated charcoal (useful if done early).
-    *   **[[Activated Charcoal]]:** Repeated doses to adsorb toxins.
+    *   **Activated Charcoal:** Repeated doses to adsorb toxins.
     *   **Whole Bowel Irrigation:** May be considered if seeds are visible on X-ray.
 2.  **Symptomatic Management:**
     *   **Fluid & Electrolytes:** Aggressive IV fluid resuscitation to correct shock and dehydration.
@@ -128,4 +124,41 @@ To remember the effects of **RICIN**:
 *   **N** - **N**ecrosis (Liver/Kidney)
 
 ---
-**Previous:** [[Abrus Precatorius]]  **Next:** [[Croton tiglium]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

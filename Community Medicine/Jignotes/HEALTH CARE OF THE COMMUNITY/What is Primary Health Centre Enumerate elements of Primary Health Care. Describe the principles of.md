@@ -1,16 +1,16 @@
 ---
 status: pending
-tags: [PrimaryHealthCentre, PHC, PrinciplesOfPHC, AlmaAtaDeclaration, MedicalOfficerRole, CommunityMedicine, HealthCareDeliverySystem, MCH, RuralHealth]
+tags: []
 subject: Community Medicine
 topic: HEALTH CARE OF THE COMMUNITY
 up: 434
 ---
 
-# [[HEALTH CARE OF THE COMMUNITY]] > What is Primary Health Centre? Enumerate elements of Primary Health Care. Describe the principles of primary health care. Enumerate the services provided at a Primary Health Centre. Discuss the role of medical officer in PHC.
+# What is Primary Health Centre? Enumerate elements of Primary Health Care. Describe the principles of primary health care. Enumerate the services provided at a Primary Health Centre. Discuss the role of medical officer in PHC.
 
 ### Primary Health Centre (PHC)
 
-The [[Primary Health Centre]] (PHC) is the cornerstone of rural health services and acts as the **first contact point** between the village community and the Medical Officer. It is established and maintained by the State Governments under the Minimum Needs Programme (MNP).
+The [[Levels of Health Care|Primary Health Centre]] (PHC) is the cornerstone of rural health services and acts as the **first contact point** between the village community and the Medical Officer. It is established and maintained by the State Governments under the Minimum Needs Programme (MNP).
 
 **Population Norms:**
 *   **Plains:** 1 PHC for every **30,000** population.
@@ -46,10 +46,10 @@ The **Alma-Ata Declaration (1978)** outlined 8 essential components of Primary H
 
 There are four pillars or principles that support the concept of Primary Health Care.
 
-1.  **[[Equitable Distribution]]:** Health services must be shared equally by all people irrespective of their ability to pay. It aims to redress the imbalance between urban and rural health care by shifting the focus to rural areas where the majority of the population lives.
-2.  **[[Community Participation]]:** Involvement of individuals, families, and communities in promoting their own health and welfare. It emphasizes self-reliance and ensures that health programmes are not just government-imposed but accepted by the people (e.g., ASHA, Village Health Guides).
-3.  **[[Intersectoral Coordination]]:** Health cannot be improved by the health sector alone. It requires the joint effort of related sectors such as agriculture, animal husbandry, food, industry, education, housing, and public works.
-4.  **[[Appropriate Technology]]:** The technology used should be scientifically sound, adaptable to local needs, acceptable to those who apply it, and affordable for the community and country (e.g., ORS, vaccine vial monitors).
+1.  **Equitable Distribution:** Health services must be shared equally by all people irrespective of their ability to pay. It aims to redress the imbalance between urban and rural health care by shifting the focus to rural areas where the majority of the population lives.
+2.  **[[Approaches to Health Education|Community Participation]]:** Involvement of individuals, families, and communities in promoting their own health and welfare. It emphasizes self-reliance and ensures that health programmes are not just government-imposed but accepted by the people (e.g., ASHA, Village Health Guides).
+3.  **[[Principles of Primary Health Care\|Intersectoral Coordination]]:** Health cannot be improved by the health sector alone. It requires the joint effort of related sectors such as agriculture, animal husbandry, food, industry, education, housing, and public works.
+4.  **Appropriate Technology:** The technology used should be scientifically sound, adaptable to local needs, acceptable to those who apply it, and affordable for the community and country (e.g., ORS, vaccine vial monitors).
 
 ---
 
@@ -110,7 +110,43 @@ The **Medical Officer (MO)** is the captain of the health team at the PHC and pr
 > [!warning] Diagram Alert
 > Flowchart showing the staffing pattern of a PHC and its linkage to Sub-centres and CHC
 
----
 
 ---
-**Previous:** [[Cost effective analysis and cost benefit analysis are not synonymous]]  **Next:** [[Enumerate the functions of primary health centre. What are the services provided by sub centre]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

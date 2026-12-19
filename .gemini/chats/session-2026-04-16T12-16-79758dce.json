@@ -1,0 +1,19 @@
+{
+  "sessionId": "79758dce-0a7b-4771-a310-a2772e9528c1",
+  "projectHash": "49c884684639e61abdde836bd2a96b4fbd737ddc56c16297174f51cfbeb063ca",
+  "startTime": "2026-04-16T12:16:53.612Z",
+  "lastUpdated": "2026-04-16T12:17:10.058Z",
+  "messages": [
+    {
+      "id": "5aa58784-8506-49f2-94e2-04eb91f1f272",
+      "timestamp": "2026-04-16T12:17:10.058Z",
+      "type": "user",
+      "content": [
+        {
+          "text": "Task: Clean up wikilinks and ghostlinks across the entire MBBS Obsidian vault.\r\n\r\nContext & File Paths:\r\n- Target Workspace: D:\\Anomaly-Website\\MBBS\\\r\n- Ghostlink Lists: Check all lists inside D:\\Anomaly-Website\\MBBS\\Ghostlinks\\\r\n- Directory Map: D:\\Anomaly-Website\\MBBS\\directory_map.md\r\n\r\nExclusions (Strictly DO NOT TOUCH files in these folders):\r\n- D:\\Anomaly-Website\\MBBS\\Essentials\\\r\n- D:\\Anomaly-Website\\MBBS\\Tables\\\r\n- D:\\Anomaly-Website\\MBBS\\Templates(templater)\\\r\n\r\nExecution Rules:\r\n1. Assess Necessity: If a ghostlink is a valid, necessary medical term that should remain a placeholder for future notes, leave it exactly as it is.\r\n2. Alias Synonyms: Cross-reference the ghostlinks with the Directory Map. If a ghostlink is a semantic synonym of an existing note (e.g., \"Menstruation\" aiming for \"Menstrual Cycle.md\"), rewrite it as an alias: [[Actual_File_Name|Ghostlink_Text]].\r\n   * TABLE EXCEPTION: If you are making an alias edit INSIDE a Markdown table, you MUST escape the pipe character so it doesn't break the table structure. Format it like this: [[Actual_File_Name\\|Ghostlink_Text]].\r\n3. Unlink Fickle Words: If the ghostlink is a common, vague, or non-medical word with no logical match in the Directory Map, remove the brackets to unlink it (e.g., change [[process]] to process, and [[6 days]] to 6 days).\r\n4. Log Doubts: If you are unsure whether a term is a valid medical placeholder, a synonym, or a fickle word, do NOT touch it. Log the exact file path and the doubtful term into D:\\Anomaly-Website\\MBBS\\Doubtful.md.\r\n\r\nStrict Constraints:\r\n- NEVER create any new notes.\r\n- Do NOT modify YAML frontmatter, tags, or standard non-link text.\r\n- Do NOT write or execute Python scripts. Use your native system tools to edit files directly.\r\n- Environment: You are operating on Windows. Use ONLY PowerShell-compatible commands (e.g., use `Remove-Item -Force`, do not use `rm -rf`). Ensure all commands self-terminate so the terminal does not hang.\r\n- Do NOT edit the files starting with \".\"\r\n"
+        }
+      ]
+    }
+  ],
+  "kind": "main"
+}

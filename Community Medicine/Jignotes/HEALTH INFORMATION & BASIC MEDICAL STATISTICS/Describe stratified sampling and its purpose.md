@@ -1,17 +1,17 @@
 ---
 status: pending
-tags: [StratifiedSampling, Biostatistics, ResearchMethodology, SamplingTechniques]
+tags: []
 subject: Community Medicine
 topic: HEALTH INFORMATION & BASIC MEDICAL STATISTICS
 up: 401
 ---
 
-# [[HEALTH INFORMATION & BASIC MEDICAL STATISTICS]] > Describe stratified sampling and its purpose
+# Describe stratified sampling and its purpose
 
 ### Stratified Random Sampling
 
 **Definition**
-[[Stratified Random Sampling]] is a method of **probability sampling** used when the population under study is **not homogeneous** (heterogeneous). The entire population is first divided into homogeneous subgroups or classes called **strata** (singular: stratum) based on specific characteristics (e.g., age, sex, socioeconomic status, religion). A random sample is then drawn from *each* stratum, usually in proportion to its size in the total population.
+[[Describe stratified sampling and its purpose#Stratified Random Sampling|Stratified Random Sampling]] is a method of **probability sampling** used when the population under study is **not homogeneous** (heterogeneous). The entire population is first divided into homogeneous subgroups or classes called **strata** (singular: stratum) based on specific characteristics (e.g., age, sex, socioeconomic status, religion). A random sample is then drawn from *each* stratum, usually in proportion to its size in the total population.
 
 **Methodology**
 1.  **Identification:** The non-homogeneous population is converted into **homogeneous groups** (strata).
@@ -20,7 +20,7 @@ up: 401
 
 **Purpose and Advantages**
 *   **Ensures Representation:** It guarantees that every segment of the population (even minority groups) is adequately represented. None of the categories are under or over-represented.
-*   **Greater Accuracy:** It provides a more representative sample than simple random sampling for a given large population, thereby increasing the [[Precision]] of the result.
+*   **Greater Accuracy:** It provides a more representative sample than simple random sampling for a given large population, thereby increasing the Precision of the result.
 *   **Comparison:** It allows for the statistical comparison of subgroups (e.g., comparing disease prevalence between different age groups or social classes).
 *   **Administrative Convenience:** It enables the use of existing administrative divisions (like wards or districts) as strata.
 
@@ -47,4 +47,41 @@ To remember the concept of Stratified Sampling: **"S-P-L-I-T"**
 *   **T** - **T**hen Randomly select
 
 ---
-**Previous:** [[Formulas for standard error]]  **Next:** [[Define regression & types of regression]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

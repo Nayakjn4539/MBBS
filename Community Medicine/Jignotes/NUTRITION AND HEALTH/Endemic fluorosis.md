@@ -1,19 +1,17 @@
 ---
 status: pending
-tags: [EndemicFluorosis, NalgondaTechnique, DentalFluorosis, SkeletalFluorosis, WaterQuality, PublicHealth]
+tags: []
 subject: Community Medicine
 topic: NUTRITION AND HEALTH
 up: 292
 ---
 
-# [[NUTRITION AND HEALTH]] > Endemic fluorosis
-
 ### **Endemic Fluorosis**
 
-[[Endemic Fluorosis]] is a public health problem resulting from the prolonged ingestion of high levels of [[fluorine]] (fluoride), primarily through drinking water. It is often described as a **"double-edged sword"** because while optimal levels prevent dental caries, excess levels lead to toxicity.
+Endemic Fluorosis is a public health problem resulting from the prolonged ingestion of high levels of fluorine (fluoride), primarily through drinking water. It is often described as a **"double-edged sword"** because while optimal levels prevent dental caries, excess levels lead to toxicity.
 
 ### **1. Sources and Requirement**
-*   **Major Source:** [[Drinking water]] (90% of intake).
+*   **Major Source:** Drinking water (90% of intake).
 *   **Food Sources:** Sea fish, cheese, and tea are rich in fluorine.
 *   **Daily Requirement:** The optimum level in drinking water in India is **0.5 to 0.8 mg/L** (ppm). In temperate climates (where water intake is lower), the limit is up to 1-2 mg/L.
 
@@ -82,7 +80,7 @@ Since fluorosis is irreversible, prevention is the only cure.
 
 #### **B. Defluoridation of Water**
 Removal of excess fluoride from water.
-*   **[[Nalgonda Technique]]:** Developed by **NEERI** (National Environmental Engineering Research Institute), Nagpur. It is a household/community level technique.
+*   **[[Fluorosis\|Nalgonda Technique]]:** Developed by **NEERI** (National Environmental Engineering Research Institute), Nagpur. It is a household/community level technique.
     *   **Method:** Sequential addition of **Lime**, **Alum**, and **Bleaching Powder** to water.
     *   **Mechanism:** Rapid mixing $\rightarrow$ Flocculation (Alum settles fluoride) $\rightarrow$ Sedimentation $\rightarrow$ Filtration.
     *   *Note:* **Alum** is the main agent responsible for removing fluoride. Lime maintains pH.
@@ -113,4 +111,41 @@ Removal of excess fluoride from water.
 *   **Differential Diagnosis:** Dental fluorosis must be differentiated from enamel hypoplasia due to nutritional deficiencies. Fluorosis is usually generalized, while hypoplasia is localized.,,,,,,
 
 ---
-**Previous:** [[Prevention of IDD]]  **Next:** [[Neurolathyrism]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

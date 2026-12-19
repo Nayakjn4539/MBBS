@@ -1,16 +1,16 @@
 ---
 status: pending
-tags: [MDGs, MillenniumDevelopmentGoals, PublicHealth, InternationalHealth, ChildMortality, MaternalHealth, SustainableDevelopmentGoals, SDGs, PreventiveMedicine]
+tags: []
 subject: Community medicine - kpark
-topic: Man And Medicine: Towards Health For All
+topic: Man And Medicine Towards Health For All
 up: 2
 ---
 
-# [[Man And Medicine: Towards Health For All]] > Millennium Development Goals
+# Man And Medicine: Towards Health For All > Millennium Development Goals
 
 ### Millennium Development Goals (MDGs)
 
-The [[Millennium Development Goals]] (MDGs) were a set of 8 goals adopted by **189 countries** at the **United Nations Millennium Summit** in September 2000. They placed health at the heart of development and represented a commitment to reduce poverty and hunger, and tackle ill-health, gender inequality, lack of education, lack of access to clean water, and environmental degradation.
+The Millennium Development Goals (MDGs) were a set of 8 goals adopted by **189 countries** at the **United Nations Millennium Summit** in September 2000. They placed health at the heart of development and represented a commitment to reduce poverty and hunger, and tackle ill-health, gender inequality, lack of education, lack of access to clean water, and environmental degradation.
 
 ### **Key Framework**
 *   **Adoption:** September 2000 by the United Nations.
@@ -40,15 +40,15 @@ The [[Millennium Development Goals]] (MDGs) were a set of 8 goals adopted by **1
 
 ### **Detailed Health-Related Targets**
 
-**1. Goal 4: Reduce [[Child Mortality]]**
-*   **Target:** Reduce by **two-thirds (2/3)** the [[Under-Five Mortality Rate]] (U5MR) between 1990 and 2015.
+**1. Goal 4: Reduce [[Measurement of Mortality|Child Mortality]]**
+*   **Target:** Reduce by **two-thirds (2/3)** the Under-Five Mortality Rate (U5MR) between 1990 and 2015.
 *   **Indicators:** Under-five mortality rate, Infant mortality rate, Proportion of 1-year-old children immunized against measles.
 
-**2. Goal 5: Improve [[Maternal Health]]**
-*   **Target:** Reduce by **three-quarters (3/4)** the [[Maternal Mortality Ratio]] (MMR) between 1990 and 2015.
+**2. Goal 5: Improve Maternal Health**
+*   **Target:** Reduce by **three-quarters (3/4)** the [[Indicators of Health|Maternal Mortality Ratio]] (MMR) between 1990 and 2015.
 *   **Indicators:** Maternal mortality ratio, Proportion of births attended by skilled health personnel.
 
-**3. Goal 6: Combat [[HIV/AIDS]], [[Malaria]] and Other Diseases**
+**3. Goal 6: Combat [[HIV  AIDS|HIV/AIDS]], [[Malaria]] and Other Diseases**
 *   **Target:** Have halted by 2015 and begun to reverse the spread of HIV/AIDS.
 *   **Target:** Have halted by 2015 and begun to reverse the incidence of malaria and other major diseases (specifically [[Tuberculosis]]).
 *   **Indicators:** HIV prevalence among young people, condom use rate, prevalence/death rates associated with malaria and TB, proportion of TB cases detected and cured under [[DOTS]].
@@ -90,4 +90,41 @@ The [[Millennium Development Goals]] (MDGs) were a set of 8 goals adopted by **1
 *   There are **17 SDGs** compared to 8 MDGs.
 
 ---
-**Previous:** [[Concept of Health for All and Primary Health Care]]  **Next:** [[Sustainable Development Goals]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

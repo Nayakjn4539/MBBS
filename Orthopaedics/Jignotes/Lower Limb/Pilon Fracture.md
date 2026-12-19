@@ -1,36 +1,31 @@
 ---
 status: pending
-tags: [Pilon_Fracture, Distal_Tibial_Fracture, Ankle_Trauma, Ruedi_Allgower_Classification, Orthopedics, Traumatology, External_Fixator, ORIF]
+tags: []
 subject: Orthopaedics
 topic: Lower Limb
 up: 85
 ---
 
-# [[Lower Limb]] > Pilon Fracture
-
 # Pilon Fracture (Distal Tibial Plafond Fracture)
 
 ### Definition and Introduction
-A **Pilon fracture** (also known as a **Plafond fracture**) is a fracture of the distal part of the [[tibia]], involving its articular surface at the [[ankle joint]]. The term "Pilon" is derived from the French word for "pestle," describing the mechanism where the [[talus]] acts as a hammer driving into the distal tibia (the anvil).
+A **Pilon fracture** (also known as a **Plafond fracture**) is a fracture of the distal part of the tibia, involving its articular surface at the ankle joint. The term "Pilon" is derived from the French word for "pestle," describing the mechanism where the [[talus]] acts as a hammer driving into the distal tibia (the anvil).
 
 These are complex injuries characterized by:
 *   Intra-articular comminution.
-*   Significant [[metaphyseal]] bone defects.
-*   Severe associated [[soft tissue injury]].
-
----
-
+*   Significant metaphyseal bone defects.
+*   Severe associated soft tissue injury.
 ### Mechanism of Injury
 The primary force involved is **axial compression** (vertical loading) combined with rotational or shear forces.
 
-*   **High-Energy Trauma:** (Most common) Falls from a significant height or motor vehicle accidents. The [[talus]] is driven vertically into the tibial plafond, causing the articular surface to explode.
+*   **High-Energy Trauma:** (Most common) Falls from a significant height or motor vehicle accidents. The talus is driven vertically into the tibial plafond, causing the articular surface to explode.
 *   **Low-Energy Trauma:** Rotational injuries (skiing) causing torsional fractures.
 *   **Position of the Foot:**
     *   **Plantarflexion:** Fracture tends to be in the posterior part of the tibia.
     *   **Dorsiflexion:** Fracture tends to be in the anterior part of the tibia.
     *   **Neutral:** Fracture affects the central or whole plafond.
 
-**Clinical Implication:** Because the mechanism involves high energy, always adhere to [[ATLS]] protocols to rule out associated injuries (e.g., [[lumbar spine fractures]], [[calcaneus fracture]]).
+**Clinical Implication:** Because the mechanism involves high energy, always adhere to ATLS protocols to rule out associated injuries (e.g., lumbar spine fractures, calcaneus fracture).
 
 ---
 
@@ -56,7 +51,7 @@ Standard views are required:
 *   **Lateral:** Shows anterior/posterior comminution and subluxation.
 *   **Mortise view:** Assesses the talar shift and syndesmosis.
 
-#### CT Scan [[Computed Tomography]]
+#### CT Scan [[Computed Tomographyscan|Computed Tomography]]
 *   **Gold Standard:** Essential for preoperative planning.
 *   **Utility:** Defines the number of articular fragments, the degree of depression, and the location of fracture lines (sagittal/coronal planes).,
 
@@ -87,16 +82,16 @@ The management of Pilon fractures is challenging and relies heavily on the **"Sp
 #### 2. The Staged Protocol (Standard of Care for High Energy Injuries)
 Attempting immediate open reduction in a swollen limb leads to high rates of wound breakdown and infection.
 
-*   **Stage 1 (Day 0):** Application of a spanning [[external fixator]] (delta frame) across the ankle joint to maintain length and alignment. Often, the [[fibula]] is fixed internally (ORIF) at this stage to restore limb length and lateral column stability.
+*   **Stage 1 (Day 0):** Application of a spanning external fixator (delta frame) across the ankle joint to maintain length and alignment. Often, the fibula is fixed internally (ORIF) at this stage to restore limb length and lateral column stability.
 *   **Wait Period (7–21 days):** Wait for soft tissues to settle.
     *   **Clinical Indicator:** The appearance of the **"Wrinkle Sign"** (skin wrinkles when pinched) indicates edema has subsided enough for definitive surgery.
-*   **Stage 2 (Definitive Fixation):** [[Open Reduction and Internal Fixation]] (ORIF) of the tibia.
+*   **Stage 2 (Definitive Fixation):** Open Reduction and Internal Fixation (ORIF) of the tibia.
 
 #### 3. Definitive Surgical Management
 *   **Goal:** Anatomic reconstruction of the articular surface and stable fixation to allow early movement.
 *   **Technique:**
     *   **ORIF:** Using anatomical locking plates (medial, anterolateral, or posterior plates) and screws.
-    *   **MIPPO:** [[Minimally Invasive Percutaneous Plate Osteosynthesis]] to preserve blood supply.
+    *   **MIPPO:** Minimally Invasive Percutaneous Plate Osteosynthesis to preserve blood supply.
     *   **Bone Grafting:** May be required to fill metaphyseal voids caused by impaction.,
 
 #### 4. Conservative Management
@@ -110,10 +105,10 @@ Attempting immediate open reduction in a swollen limb leads to high rates of wou
 #### Early Complications
 1.  **Skin Necrosis and Wound Dehiscence:** Due to thin soft tissue cover and postoperative swelling. This is the most feared early complication.
 2.  **Infection:** Superficial or deep (osteomyelitis).
-3.  **[[Compartment Syndrome]]:** Rare in pilon but possible; requires fasciotomy.
+3.  **Compartment Syndrome:** Rare in pilon but possible; requires fasciotomy.
 
 #### Late Complications
-1.  **Post-Traumatic [[Osteoarthritis]]:** Very common due to cartilage damage at the time of impact. May require ankle [[arthrodesis]] (fusion) or [[arthroplasty]] later.
+1.  **Post-Traumatic [[Osteoarthritis]]:** Very common due to cartilage damage at the time of impact. May require ankle [[arthrodesis]] (fusion) or arthroplasty later.
 2.  **Malunion:** Varus or valgus deformity affecting gait.
 3.  **Non-union:** Failure of the metaphyseal-diaphyseal junction to heal.
 4.  **Stiffness:** Loss of ankle dorsiflexion/plantarflexion.
@@ -131,4 +126,41 @@ Attempting immediate open reduction in a swollen limb leads to high rates of wou
 | **Prognosis** | Worse (High risk of arthritis) | Better |
 
 ---
-**Previous:** [[Ankle Fractures]]  **Next:** [[Calcaneum Fracture]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

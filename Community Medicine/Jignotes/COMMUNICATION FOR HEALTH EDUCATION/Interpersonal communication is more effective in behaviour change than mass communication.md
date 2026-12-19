@@ -1,16 +1,16 @@
 ---
 status: pending
-tags: [HealthEducation, Communication, BehaviorChange, InterpersonalCommunication, PublicHealth]
+tags: []
 subject: Community Medicine
 topic: COMMUNICATION FOR HEALTH EDUCATION
 up: 420
 ---
 
-# [[COMMUNICATION FOR HEALTH EDUCATION]] > Interpersonal communication is more effective in behaviour change than mass communication
+# Interpersonal communication is more effective in behaviour change than mass communication
 
 ### Interpersonal Communication vs. Mass Communication in Behaviour Change
 
-**[[Interpersonal Communication]] (IPC)**, often referred to as face-to-face communication, is universally recognized in medical sociology and public health as being superior to mass media when the objective is **changing behavior**, attitudes, or beliefs. While mass media is effective for creating *awareness*, IPC is the key to *action*.
+**[[Methods of Communication\|Interpersonal Communication]] (IPC)**, often referred to as face-to-face communication, is universally recognized in medical sociology and public health as being superior to mass media when the objective is **changing behavior**, attitudes, or beliefs. While mass media is effective for creating *awareness*, IPC is the key to *action*.
 
 #### Why Interpersonal Communication is More Effective
 
@@ -19,7 +19,7 @@ up: 420
     *   It allows the learner (receiver) to ask questions, clear doubts, and express fears immediately.
 
 2.  **Immediate Feedback**
-    *   This is the most distinct advantage. The communicator receives immediate **[[feedback]]** (verbal and non-verbal).
+    *   This is the most distinct advantage. The communicator receives immediate **feedback** (verbal and non-verbal).
     *   If the message is misunderstood, it can be corrected instantly. In mass media, feedback is delayed or absent.
 
 3.  **Persuasion and Motivation**
@@ -37,7 +37,7 @@ up: 420
 
 #### Comparison: Mass Media vs. Interpersonal Communication
 
-| Feature | [[Mass Media]] (TV, Radio, Internet) | [[Interpersonal Communication]] (Face-to-Face) |
+| Feature | Mass Media (TV, Radio, Internet) | Interpersonal Communication (Face-to-Face) |
 | :--- | :--- | :--- |
 | **Reach** | Reaches millions quickly (High) | Reaches few people (Low) |
 | **Direction** | One-way (**Didactic**) | Two-way (**Socratic**) |
@@ -63,7 +63,7 @@ Sociologists describe the adoption of a new idea (e.g., Family Planning) in stag
 
 #### Clinical Relevance
 
-*   **[[Counseling]] (GATHER Approach):** In clinical settings (e.g., HIV or Contraceptive counseling), IPC is the only method used because it allows for empathy, confidentiality, and informed choice.
+*   **[[Methods of Communication|Counseling]] (GATHER Approach):** In clinical settings (e.g., HIV or Contraceptive counseling), IPC is the only method used because it allows for empathy, confidentiality, and informed choice.
 *   **Frontline Workers:** ASHA and Anganwadi workers use IPC during home visits to convince reluctant parents for immunization. This "personal touch" succeeds where TV ads fail.
 *   **Doctor-Patient Relationship:** A doctor uses IPC to improve treatment compliance.
 
@@ -82,4 +82,41 @@ To remember why **IPC** is better for behavior change, remember **"FACE"**:
 *   **E** - **E**motional connection/Empathy.
 
 ---
-**Previous:** [[Interpersonal communication is better than mass media for advocacy purpose]]  **Next:** [[Immunisation dropouts and left outs are found to be quite high for consecutive years in a block. Men]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

@@ -1,12 +1,12 @@
 ---
 status: pending
-tags: [Strabismus, Squint, Ophthalmology, ParalyticSquint, ComitantSquint, Diplopia, HeringsLaw, CranialNerves]
+tags: []
 subject: Ophthalmology
 topic: Strabismus (Squint)
 up: 199
 ---
 
-# [[Strabismus (Squint)]] > Paralytic Squint vs Comitant Squint
+# Paralytic Squint vs Comitant Squint
 
 ### Overview of Strabismus (Squint)
 
@@ -30,7 +30,7 @@ The fundamental difference lies in the pathology: **Comitant squint** usually in
 | **Head Posture** | Usually **Normal** | **Abnormal** (Turned/tilted to compensate) |
 | **False Projection** | Negative (Normal localization) | **Positive** (Past-pointing) |
 | **Nausea/Vertigo** | Absent | Present (due to confusion/diplopia) |
-| **Sensory Adaptation** | Present ([[Amblyopia]], [[Suppression]], [[ARC]]) | Absent (in recent cases) |
+| **Sensory Adaptation** | Present ([[Amblyopia]], Suppression, ARC) | Absent (in recent cases) |
 | **Etiology** | Refractive errors, sensory obstacles (e.g., cataract) | Neurogenic (CN III, IV, VI palsy), Myogenic |
 
 ***
@@ -41,7 +41,7 @@ The fundamental difference lies in the pathology: **Comitant squint** usually in
 In this condition, the efferent (motor) pathways are intact, but the fusion mechanism is defective or underdeveloped.
 
 *   **Mechanism:**
-    *   **Sensory Obstacles:** Conditions preventing clear image formation (e.g., [[Refractive Error]], [[Corneal Opacity]], [[Cataract]]) lead to dissociation of eyes.
+    *   **Sensory Obstacles:** Conditions preventing clear image formation (e.g., Refractive Error, Corneal Opacity, [[Cataract]]) lead to dissociation of eyes.
     *   **Motor Obstacles:** Convergence/accommodation abnormalities (e.g., High AC/A ratio in accommodative esotropia).
 *   **Deviation:** The angle remains the same whichever eye is fixing and in whatever direction the patient looks.
 *   **Sensory Adaptations:** Because the onset is usually in childhood, the brain adapts to avoid [[Diplopia]]:
@@ -56,7 +56,7 @@ This results from the paralysis of one or more extraocular muscles due to lesion
 *   **Primary vs. Secondary Deviation:**
     *   **Primary Deviation:** Deviation of the affected eye when the normal eye fixes.
     *   **Secondary Deviation:** Deviation of the normal eye when the affected eye is forced to fix.
-    *   **Clinical Law:** **Secondary Deviation > Primary Deviation**. Based on [[Hering's Law of Equal Innervation]]. To force the paretic muscle to fixate, the brain sends excessive innervation to it; this same excessive innervation is sent to the contralateral yoke muscle (synergist), causing a massive deviation in the normal eye.
+    *   **Clinical Law:** **Secondary Deviation > Primary Deviation**. Based on Hering's Law of Equal Innervation. To force the paretic muscle to fixate, the brain sends excessive innervation to it; this same excessive innervation is sent to the contralateral yoke muscle (synergist), causing a massive deviation in the normal eye.
 *   **Compensatory Head Posture (CHP):** The patient adopts a head position that moves the eyes *away* from the field of action of the paralyzed muscle to minimize diplopia and permit binocular single vision.
     *   *Face Turn:* Towards the field of action of the paretic muscle.
     *   *Head Tilt:* seen in torsional/vertical diplopia (e.g., [[Trochlear Nerve Palsy]]).
@@ -79,7 +79,7 @@ This results from the paralysis of one or more extraocular muscles due to lesion
 #### Causes of Paralytic Squint
 1.  **Neurogenic:**
     *   Congenital hypoplasia of nuclei.
-    *   Inflammation ([[Meningitis]], [[Encephalitis]]).
+    *   Inflammation ([[Acute Bacterial Meningitis|Meningitis]], [[Arboviral Encephalitis\|Encephalitis]]).
     *   Vascular (Hypertension, Diabetes – causing microvascular ischemia).
     *   Trauma (Head injury involving CN VI, IV, III).
     *   Tumors (Intracranial space-occupying lesions).
@@ -125,4 +125,41 @@ Used to differentiate **Paralytic** (Nerve issue) from **Restrictive** (Mechanic
 *   **S**econdary deviation > Primary deviation
 
 ---
-**Previous:** [[Exotropia]]  **Next:** [[Restrictive Squint]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

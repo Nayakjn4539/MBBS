@@ -1,16 +1,15 @@
 ---
 status: pending
-tags: [AntenatalCare, PreventiveMedicine, MaternalHealth, HighRiskPregnancy, Immunization]
+tags: []
 subject: Community medicine - kpark
 topic: Preventive Medicine In Obstetrics, Paediatrics And Geriatrics
 up: 109
 ---
 
-# [[Preventive Medicine In Obstetrics, Paediatrics And Geriatrics]] > Antenatal Care
 
 # Antenatal Care (ANC)
 
-[[Antenatal care]] refers to the care of the woman during pregnancy. The primary aim of ANC is to achieve a **healthy mother and a healthy baby** at the end of a pregnancy. Ideally, this care should begin soon after conception and continue throughout pregnancy.
+Antenatal care refers to the care of the woman during pregnancy. The primary aim of ANC is to achieve a **healthy mother and a healthy baby** at the end of a pregnancy. Ideally, this care should begin soon after conception and continue throughout pregnancy.
 
 ### Objectives of Antenatal Care
 
@@ -18,7 +17,7 @@ The specific objectives of ANC are to ensure a normal pregnancy with delivery of
 
 **Mnemonic: "PROMISE"**
 *   **P** - **Promote**, protect, and maintain the health of the mother during pregnancy.
-*   **R** - **Reduce** [[Maternal Mortality Rate (MMR)]] and [[Infant Mortality Rate (IMR)]].
+*   **R** - **Reduce** Maternal Mortality Rate (MMR) and [[Indicators of Health|Infant Mortality Rate (IMR)]].
 *   **O** - **Observe** and detect **"High Risk"** cases and give them special attention.
 *   **M** - **Manage** and foresee complications (e.g., Pre-eclampsia, Malpresentation) and prevent them.
 *   **I** - **Instruct** (Teach) the mother elements of child care, nutrition, personal hygiene, and environmental sanitation.
@@ -42,12 +41,12 @@ While ideal visits are frequent, in developing countries like India, a minimum n
 #### 2. Minimum Suggested Schedule (Recommended by GOI/WHO)
 To ensure effective maternal care, a minimum of **4 visits** are recommended:
 
-| Visit Number | Period of Gestation | Key Activities |
-| :--- | :--- | :--- |
+| Visit Number  | Period of Gestation                      | Key Activities                                                                                                                                |
+| :------------ | :--------------------------------------- | :-------------------------------------------------------------------------------------------------------------------------------------------- |
 | **1st Visit** | Within **12 weeks** (Early Registration) | • Registration of pregnancy<br>• Screening for health status/risk factors<br>• Baselines (BP, Weight, Hb)<br>• **Folic Acid** supplementation |
-| **2nd Visit** | Between **14 and 26 weeks** | • Monitoring fetal growth<br>• Tetanus Toxoid (TT/Td) immunization<br>• **Iron Folic Acid (IFA)** supplementation start |
-| **3rd Visit** | Between **28 and 34 weeks** | • Screen for anemia, PIH, Gestational Diabetes<br>• Assessment of fetal growth |
-| **4th Visit** | Between **36 weeks and Term** | • Identification of fetal lie/presentation<br>• Birth preparedness<br>• Identification of hospital for delivery |
+| **2nd Visit** | Between **14 and 26 weeks**              | • Monitoring fetal growth<br>• Tetanus Toxoid (TT/Td) immunization<br>• **Iron Folic Acid (IFA)** supplementation start                       |
+| **3rd Visit** | Between **28 and 34 weeks**              | • Screen for anemia, PIH, Gestational Diabetes<br>• Assessment of fetal growth                                                                |
+| **4th Visit** | Between **36 weeks and Term**            | • Identification of fetal lie/presentation<br>• Birth preparedness<br>• Identification of hospital for delivery                               |
 
 ---
 
@@ -57,18 +56,18 @@ The preventive services provided during ANC can be categorized into:
 
 #### 1. History Taking and Registration
 *   **Registration:** Use of **Mother and Child Protection Card (MCP Card)**.
-*   **History:** Confirm pregnancy, record date of [[Last Menstrual Period (LMP)]] to calculate **Expected Date of Delivery (EDD)**.
+*   **History:** Confirm pregnancy, record date of Last Menstrual Period (LMP) to calculate **Expected Date of Delivery (EDD)**.
 *   **History of Illness:** Identify hypertension, diabetes, heart disease, tuberculosis, etc.
 *   **Obstetric History:** Previous stillbirths, caesarean sections, or obstructed labor.
 
 #### 2. Physical Examination
 *   **Weight:**
     *   Average weight gain during pregnancy: **9 - 11 kg**.
-    *   Weight gain of <2 kg/month affects fetal growth ([[Intrauterine Growth Retardation]]).
+    *   Weight gain of <2 kg/month affects fetal growth ([[Grand multipara#Antenatal Care|Antenatal Care]]).
 *   **Blood Pressure:**
-    *   Essential to rule out [[Hypertensive disorders of pregnancy]].
+    *   Essential to rule out [[Hypertensive Disorders in Pregnancy|Hypertensive disorders of pregnancy]].
     *   **Significance:** BP $\ge$ 140/90 mmHg requires immediate attention.
-*   **Pallor:** To detect [[Anaemia]].
+*   **Pallor:** To detect [[Definition and Classification of Anemia|Anaemia]].
 *   **Oedema:** Swelling of face/hands/abdominal wall suggests Pre-eclampsia.
 
 #### 3. Abdominal Examination
@@ -84,7 +83,7 @@ The preventive services provided during ANC can be categorized into:
 | **Blood Grouping** | ABO and **Rh factor** (To prevent Rh Isoimmunization). |
 | **VDRL/RPR** | Screening for [[Syphilis]]. |
 | **HIV/HBsAg** | Screening for HIV and Hepatitis B. |
-| **Blood Sugar** | Screening for [[Gestational Diabetes Mellitus]]. |
+| **Blood Sugar** | Screening for [[Diabetes Mellitus in Pregnancy\|Gestational Diabetes Mellitus]]. |
 
 ---
 
@@ -130,4 +129,41 @@ During visits, counsel the mother on:
 5.  **Family Planning:** Motivation for puerperal sterilization (if 2+ children).
 
 ---
-**Previous:** [[National Family Welfare Program]]  **Next:** [[High Risk Pregnancy]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

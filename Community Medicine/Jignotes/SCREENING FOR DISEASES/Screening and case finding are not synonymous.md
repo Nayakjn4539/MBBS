@@ -1,16 +1,16 @@
 ---
 status: pending
-tags: [Screening, CaseFinding, OpportunisticScreening, Epidemiology, PreventiveMedicine, PublicHealth]
+tags: []
 subject: Community Medicine
 topic: SCREENING FOR DISEASES
 up: 53
 ---
 
-# [[SCREENING FOR DISEASES]] > Screening and case finding are not synonymous
+# Screening and case finding are not synonymous
 
 ### **Introduction: Screening vs. Case Finding**
 
-While the terms are often used interchangeably in loose conversation, in the strict epidemiological sense, **[[Screening]]** and **[[Case Finding]]** represent two distinct approaches to disease detection. The primary distinction lies in **who initiates the process** and the **status of the individual** being tested.
+While the terms are often used interchangeably in loose conversation, in the strict epidemiological sense, **Screening** and **Case Finding** represent two distinct approaches to disease detection. The primary distinction lies in **who initiates the process** and the **status of the individual** being tested.
 
 ---
 
@@ -29,11 +29,11 @@ While the terms are often used interchangeably in loose conversation, in the str
 
 ### **2. Key Differences**
 
-| Feature | [[Screening]] | [[Case Finding]] |
+| Feature | Screening | Case Finding |
 | :--- | :--- | :--- |
 | **Target Population** | **Apparently healthy** individuals or specific population groups (e.g., all newborns, all women >30). | Individuals **already in the health system** (patients) seeking care for other ailments. |
 | **Initiative** | Comes from the **Health Authority/Investigator**. People are invited/recruited to be tested. | Comes from the **Health Care Provider/Doctor**. The doctor seizes the opportunity to test. |
-| **Also Known As** | Mass Screening or Prescriptive Screening (depending on context). | **[[Opportunistic Screening]]**. |
+| **Also Known As** | Mass Screening or Prescriptive Screening (depending on context). | **Opportunistic Screening**. |
 | **Example** | Serological testing for HIV in **blood donors** or the general population. | Using VDRL to detect Syphilis in **pregnant women** visiting an ANC clinic. |
 | **Scope** | Often a public health measure. | Often a component of comprehensive clinical care. |
 
@@ -70,4 +70,41 @@ To remember the difference between the two:
     *   (You catch the disease in patients who are already "visiting" you).
 
 ---
-**Previous:** [[Monitoring & surveillance are not synonymous]]  **Next:** [[Ideal screening test needs some criteria to be fulfilled]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

@@ -1,33 +1,33 @@
 ---
 status: pending
-tags: [Oculomotor_Nerve, CN_III, Neuro_Ophthalmology, Diplopia, Ptosis, Brainstem_Syndromes, Webers_Syndrome]
+tags: []
 subject: Ophthalmology
 topic: Neuro-Ophthalmology
 up: 177
 ---
 
-# [[Neuro-Ophthalmology]] > Oculomotor Nerve Palsy
+# Neuro-Ophthalmology > Oculomotor Nerve Palsy
 
-# [[Oculomotor Nerve Palsy]] (Third Cranial Nerve)
+# Oculomotor Nerve Palsy (Third Cranial Nerve)
 
 ### 1. Anatomical Basis
-The [[Oculomotor Nerve]] (CN III) is the chief motor nerve of the eye. Understanding its complex nuclear arrangement and course is vital for localizing lesions.
+The Oculomotor Nerve (CN III) is the chief motor nerve of the eye. Understanding its complex nuclear arrangement and course is vital for localizing lesions.
 
 #### Nuclear Complex
-Located in the **Midbrain** at the level of the [[Superior Colliculus]], ventral to the [[Aqueduct of Sylvius]]. It consists of sub-nuclei:
+Located in the **Midbrain** at the level of the Superior Colliculus, ventral to the Aqueduct of Sylvius. It consists of sub-nuclei:
 *   **Levator Subnucleus:** Single, unpaired, caudal midline nucleus. (Lesion here causes **Bilateral Ptosis**).
 *   **Superior Rectus Subnucleus:** Paired, but fibers decussate. Innervates the **Contralateral** muscle.
 *   **Medial Rectus, Inferior Rectus, Inferior Oblique:** Paired, innervate **Ipsilateral** muscles.
-*   **Edinger-Westphal Nucleus:** Parasympathetic accessory nucleus. Controls [[Sphincter Pupillae]] (constriction) and [[Ciliary Muscle]] (accommodation).
+*   **Edinger-Westphal Nucleus:** Parasympathetic accessory nucleus. Controls Sphincter Pupillae (constriction) and [[Uveal Tract#Ciliary Muscle|Ciliary Muscle]] (accommodation).
 
 #### Course of the Nerve
-1.  **Fascicular Part:** Fibers pass through the [[Red Nucleus]] and medial aspect of the [[Cerebral Peduncle]].
+1.  **Fascicular Part:** Fibers pass through the Red Nucleus and medial aspect of the Cerebral Peduncle.
 2.  **Basilar Part:** Exits midbrain in the interpeduncular fossa. Passes between the **Posterior Cerebral Artery** and **Superior Cerebellar Artery**.
-    *   *Clinical Note:* This site is prone to compression by [[Posterior Communicating Artery]] aneurysms.
-3.  **Intracavernous Part:** Runs in the lateral wall of the [[Cavernous Sinus]] (above the Trochlear nerve).
-4.  **Intraorbital Part:** Enters orbit through the [[Superior Orbital Fissure]] (within the [[Annulus of Zinn]]) and divides into:
-    *   **Superior Division:** Supplies [[Superior Rectus]] and [[Levator Palpebrae Superioris]].
-    *   **Inferior Division:** Supplies [[Medial Rectus]], [[Inferior Rectus]], and [[Inferior Oblique]]. (Parasympathetic fibers travel with the nerve to the Inferior Oblique to reach the [[Ciliary Ganglion]]).
+    *   *Clinical Note:* This site is prone to compression by Posterior Communicating Artery aneurysms.
+3.  **Intracavernous Part:** Runs in the lateral wall of the Cavernous Sinus (above the Trochlear nerve).
+4.  **Intraorbital Part:** Enters orbit through the Superior Orbital Fissure (within the Annulus of Zinn) and divides into:
+    *   **Superior Division:** Supplies Superior Rectus and Levator Palpebrae Superioris.
+    *   **Inferior Division:** Supplies Medial Rectus, Inferior Rectus, and Inferior Oblique. (Parasympathetic fibers travel with the nerve to the Inferior Oblique to reach the Ciliary Ganglion).
 
 ---
 
@@ -40,11 +40,11 @@ A complete third nerve palsy presents with a dramatic and easily recognizable cl
 *   **Blurring of vision:** Due to loss of accommodation (near vision difficulty).
 
 **Signs (The "Down and Out" Eye):**
-*   **Ptosis:** Complete, due to paralysis of [[Levator Palpebrae Superioris]].
+*   **Ptosis:** Complete, due to paralysis of Levator Palpebrae Superioris.
 *   **Ocular Deviation:** The eye is deviated **Outward (Exotropia)** and **Downward (Hypotropia)**.
-    *   *Mechanism:* Unopposed action of the [[Lateral Rectus]] (CN VI - Abduction) and [[Superior Oblique]] (CN IV - Depression/Intorsion).
+    *   *Mechanism:* Unopposed action of the Lateral Rectus (CN VI - Abduction) and Superior Oblique (CN IV - Depression/Intorsion).
 *   **Restricted Movements:** Limitation of Adduction, Elevation, and Depression.
-*   **Pupil:** Fixed and Dilated ([[Mydriasis]]). Loss of light and near reflexes (Internal Ophthalmoplegia).
+*   **Pupil:** Fixed and Dilated (Mydriasis). Loss of light and near reflexes (Internal Ophthalmoplegia).
 *   **Accommodation:** Lost (Cycloplegia).
 *   **Head Posture:** Head may be turned to the opposite side to compensate for diplopia (if ptosis is incomplete).
 
@@ -58,7 +58,7 @@ Differentiation between surgical (compressive) and medical (ischemic) causes is 
 
 | Feature | **Surgical Third Nerve Palsy** | **Medical Third Nerve Palsy** |
 | :--- | :--- | :--- |
-| **Pathology** | Compression (e.g., Aneurysm, Tumor, Uncal Herniation) | Microvascular Ischemia (e.g., [[Diabetes Mellitus]], [[Hypertension]]) |
+| **Pathology** | Compression (e.g., Aneurysm, Tumor, Uncal Herniation) | Microvascular Ischemia (e.g., [[Diabetes Mellitus]], [[Cardiovascular Diseases\|Hypertension]]) |
 | **Mechanism** | Compresses superficial fibers first. | Affects deep **Vasa Nervorum**, causing central nerve infarction. |
 | **Pupil Status** | **Pupil Involved** (Dilated/Fixed). | **Pupil Spared** (Normal reflexes). |
 | **Reason** | Pupillomotor fibers are located **superficially** on the nerve trunk. | Superficial fibers receive collateral pial blood supply and are spared. |
@@ -120,7 +120,7 @@ If the nerve is damaged (usually trauma or compression, rarely ischemic), fibers
     *   **Aneurysm:** Neurosurgical clipping or coiling.
     *   **Strabismus Surgery:** Considered only after 6 months of non-recovery.
         *   Techniques: Recession-Resection procedures or Transposition surgeries (to center the eye).
-    *   **Ptosis Correction:** [[Frontalis Sling]] surgery or Levator resection (if function remains).
+    *   **Ptosis Correction:** Frontalis Sling surgery or Levator resection (if function remains).
 
 ---
 **Mnemonics:**
@@ -130,4 +130,41 @@ If the nerve is damaged (usually trauma or compression, rarely ischemic), fibers
     *   **M**edical = **M**iddle fibers (core) = **M**icrovascular = Pupil **M**issed (Spared).
 
 ---
-**Previous:** [[Adie's Tonic Pupil and Argyll Robertson Pupil]]  **Next:** [[Trochlear Nerve Palsy]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

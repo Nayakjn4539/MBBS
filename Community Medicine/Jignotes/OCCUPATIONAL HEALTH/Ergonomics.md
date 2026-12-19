@@ -1,12 +1,12 @@
 ---
 status: pending
-tags: [Ergonomics, OccupationalHealth, IndustrialMedicine, PreventiveMedicine]
+tags: []
 subject: Community Medicine
 topic: OCCUPATIONAL HEALTH
 up: 363
 ---
 
-# [[OCCUPATIONAL HEALTH]] > Ergonomics
+# Ergonomics
 
 ### **ERGONOMICS (Human Engineering)**
 
@@ -14,7 +14,7 @@ up: 363
 The term **Ergonomics** is derived from two Greek words:
 *   *Ergon* = Work
 *   *Nomos* = Law
-It literally means the laws of work. In the context of [[Occupational Health]], it is defined as **"Fitting the job to the worker"**.
+It literally means the laws of work. In the context of Occupational Health, it is defined as **"Fitting the job to the worker"**.
 
 It is the scientific discipline concerned with the understanding of interactions among humans and other elements of a system.
 
@@ -28,7 +28,7 @@ Training in ergonomics involves designing the following to suit the worker's phy
 3.  **Manufacturing Processes:** Reducing repetitive strain.
 4.  **Layout of Workplaces:** Proper height of desks/workbenches.
 5.  **Methods of Work:** Work-rest cycles.
-6.  **Environment:** Control of [[Physical Environment: Place of Work]] factors like lighting, noise, and temperature.
+6.  **Environment:** Control of Physical Environment: Place of Work factors like lighting, noise, and temperature.
 
 ---
 
@@ -45,7 +45,7 @@ Training in ergonomics involves designing the following to suit the worker's phy
 ### **Application in Occupational Health**
 
 **1. Prevention of Accidents**
-*   **Human Factor:** Human failure is responsible for a majority of [[Industrial Accidents]]. Ergonomics reduces fatigue and mental stress, thereby reducing errors.
+*   **Human Factor:** Human failure is responsible for a majority of [[Web of Causation of Accidents\|Industrial Accidents]]. Ergonomics reduces fatigue and mental stress, thereby reducing errors.
 *   **Machine Factor:** Designing machines with automatic protection (safety guards) reduces mechanical hazards.,
 
 **2. Pre-placement Examination**
@@ -57,8 +57,8 @@ Training in ergonomics involves designing the following to suit the worker's phy
 
 **4. Design of Work Environment**
 *   **Lighting:** Preventing glare and shadows to reduce eye strain.
-*   **Ventilation:** Ensuring thermal comfort (Comfort Zone) to prevent [[Heat Stress]].
-*   **Noise:** Reducing noise levels to prevent [[Occupational Deafness]].,
+*   **Ventilation:** Ensuring thermal comfort (Comfort Zone) to prevent Heat Stress.
+*   **Noise:** Reducing noise levels to prevent Occupational Deafness.,
 
 ---
 
@@ -84,4 +84,41 @@ To remember the goals of Ergonomics, think of **"EFECT"**:
 *   **T** - Trauma/Injury (Prevented)
 
 ---
-**Previous:** [[Sickness absenteeism]]  **Next:** [[Social security measures have a great role in preventing the health problems]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

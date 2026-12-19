@@ -1,23 +1,21 @@
 ---
 status: pending
-tags: [screening, multiphasic_screening, preventive_medicine, epidemiology, public_health]
+tags: []
 subject: Community Medicine
 topic: SCREENING FOR DISEASES
 up: 50
 ---
 
-# [[SCREENING FOR DISEASES]] > Multiphasic screening
-
 ### Multiphasic Screening
 
 **Definition**
-Multiphasic screening is defined as the application of **[[two or more screening tests]]** in combination to a large number of people at one time, rather than carrying out separate screening tests for single diseases.
+Multiphasic screening is defined as the application of **two or more screening tests** in combination to a large number of people at one time, rather than carrying out separate screening tests for single diseases.
 
 It acts as a logical extension of the annual health examination, designed to bring examinations within reach of large masses with minimal time and cost.
 
 **Components of the Procedure**
 The procedure is usually automated and rapid, involving appropriate staffing and equipment. It typically includes:
-1.  **[[Health Questionnaire]]**: To gather history and symptoms.
+1.  **Health Questionnaire**: To gather history and symptoms.
 2.  **Clinical Examination**: Basic physical check-up.
 3.  **Measurements and Investigations**:
     *   Chemical and haematological tests on blood and urine specimens.
@@ -33,7 +31,7 @@ The procedure is usually automated and rapid, involving appropriate staffing and
 **Evaluation and Current Status**
 Despite its initial popularity, the utility of multiphasic screening has been heavily debated.
 
-*   **Evidence from Trials:** Evidence from **[[Randomized Controlled Trials (RCTs)]]** (e.g., the South-East London study) indicated that multiphasic screening **did not show any significant benefit** in reducing mortality or morbidity in the population.
+*   **Evidence from Trials:** Evidence from **Randomized Controlled Trials (RCTs)** (e.g., the South-East London study) indicated that multiphasic screening **did not show any significant benefit** in reducing mortality or morbidity in the population.
 *   **Cost-Effectiveness:** It was found to increase the cost of health services without providing observable health benefits.
 *   **Validity Issues:** In many current practices of multiphasic screening, many of the tests used have not been fully validated.
 
@@ -47,7 +45,7 @@ Despite its initial popularity, the utility of multiphasic screening has been he
 | **Outcome** | **No proven reduction** in morbidity or mortality in large populations. |
 
 **Clinical Relevance**
-In modern clinical practice, the concept of "executive health check-ups" or "whole body packages" offered by private hospitals is a form of **[[Multiphasic Screening]]**. However, as a public health policy, it is generally *not recommended* due to the low yield and high cost compared to selective or high-risk screening.
+In modern clinical practice, the concept of "executive health check-ups" or "whole body packages" offered by private hospitals is a form of **Multiphasic Screening**. However, as a public health policy, it is generally *not recommended* due to the low yield and high cost compared to selective or high-risk screening.
 
 ---
 ### Mnemonic
@@ -63,4 +61,41 @@ In modern clinical practice, the concept of "executive health check-ups" or "who
 > Flowchart showing a healthy individual entering a screening center, undergoing multiple stations (blood test, eye check, lung function) simultaneously, and exiting with a report card leading to either 'Normal' or 'Referral'
 
 ---
-**Previous:** [[Interpretation of false negatives of a screening test]]  **Next:** [[Significance of a false positive screening test]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

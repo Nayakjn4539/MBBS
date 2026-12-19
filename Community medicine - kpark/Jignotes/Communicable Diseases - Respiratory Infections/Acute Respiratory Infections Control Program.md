@@ -1,16 +1,15 @@
 ---
 status: pending
-tags: [ARI, Pneumonia, IMNCI, Amoxicillin, FastBreathing, PublicHealth, PSM, SAANS]
+tags: []
 subject: Community medicine - kpark
 topic: Communicable Diseases - Respiratory Infections
 up: 48
 ---
-
-# [[Communicable Diseases - Respiratory Infections]] > Acute Respiratory Infections Control Program
+# Acute Respiratory Infections Control Program
 
 ### Acute Respiratory Infections (ARI) Control Program
 
-Acute Respiratory Infections (ARI), particularly [[Pneumonia]], remain a leading cause of under-five mortality in India. The ARI Control Program is now integrated into the [[Reproductive and Child Health (RCH)]] Programme and the [[National Health Mission (NHM)]] under the strategy of [[IMNCI]] (Integrated Management of Neonatal and Childhood Illness).
+Acute Respiratory Infections (ARI), particularly [[Pneumonia]], remain a leading cause of under-five mortality in India. The ARI Control Program is now integrated into the [[National Family Welfare Program\|Reproductive and Child Health (RCH)]] Programme and the [[National Health Mission\|National Health Mission (NHM)]] under the strategy of [[Acute Respiratory Infections Control Program|IMNCI]] (Integrated Management of Neonatal and Childhood Illness).
 
 ### 1. Goal and Objectives
 *   **Goal:** To reduce the mortality and morbidity due to pneumonia in children under 5 years of age.
@@ -18,7 +17,7 @@ Acute Respiratory Infections (ARI), particularly [[Pneumonia]], remain a leading
 
 ### 2. Epidemiological Determinants
 *   **Agent Factors:**
-    *   **Bacteria:** *[[Streptococcus pneumoniae]]* (Pneumococcus) and *[[Haemophilus influenzae]]* are the most important causes of fatal pneumonia.
+    *   **Bacteria:** *Streptococcus pneumoniae* (Pneumococcus) and *[[Haemophilus influenzae]]* are the most important causes of fatal pneumonia.
     *   **Viruses:** Respiratory Syncytial Virus (RSV), Influenza virus, Measles virus.
 *   **Host Factors:**
     *   **Age:** Infants and young children are most vulnerable.
@@ -39,7 +38,7 @@ The health worker must look for three key signs:
 2.  **Chest Indrawing:** Lower chest wall moves *in* when the child breathes *in*.
 3.  **General Danger Signs:** Indicates very severe disease.
 
-**[[Mnemonic: 4 C's of Danger Signs]]**
+**Mnemonic: 4 C's of Danger Signs**
 *   **C**onvulsions (current or history)
 *   **C**an't drink/feed (Inability to breastfeed)
 *   **C**omatose (Lethargic or unconscious)
@@ -75,9 +74,9 @@ Young infants are special because they can deteriorate very fast.
 ### 6. Prevention Strategies
 The program adopts a holistic approach:
 1.  **Immunization:**
-    *   **[[Measles Vaccine]]:** Measles complications often lead to pneumonia.
+    *   **[[Management of Complicated SAM in hospital|Measles Vaccine]]:** Measles complications often lead to pneumonia.
     *   **Pentavalent Vaccine:** Protects against *H. influenzae* type b (Hib) and Whooping Cough (Pertussis).
-    *   **[[PCV]] (Pneumococcal Conjugate Vaccine):** Protects against *Strep. pneumoniae*.
+    *   **[[Childhood Immunization Programme|PCV]] (Pneumococcal Conjugate Vaccine):** Protects against *Strep. pneumoniae*.
 2.  **Nutrition:**
     *   **Exclusive Breastfeeding:** For the first 6 months reduces the risk of respiratory infections.
     *   **Vitamin A:** Routine supplementation strengthens mucosal immunity.
@@ -90,4 +89,41 @@ The program adopts a holistic approach:
 *   **Mothers' Empowerment:** Teaching mothers to recognize "Fast Breathing" and "Chest Indrawing" to seek timely care.
 
 ---
-**Previous:** [[Meningococcal Meningitis]]  **Next:** [[Tuberculosis]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

@@ -1,16 +1,16 @@
 ---
 status: pending
-tags: [identification, forensic_anthropology, cephalic_index, race_determination, skeletal_remains]
+tags: []
 subject: Forensic Medicine
 topic: Identification
 up: 22
 ---
 
-# [[Identification]] > Race from skeletal remains
+# Race from skeletal remains
 
 ### Determination of Race from Skeletal Remains
 
-Determination of [[Race]] (ancestry) from skeletal remains is a complex aspect of [[Forensic Anthropology]]. It is generally less reliable than sex or age estimation due to extensive intermixing of populations. However, the **skull** is the most reliable bone for this purpose (accuracy approx. 90%), followed by the **long bones**.
+Determination of Race (ancestry) from skeletal remains is a complex aspect of Forensic Anthropology. It is generally less reliable than sex or age estimation due to extensive intermixing of populations. However, the **skull** is the most reliable bone for this purpose (accuracy approx. 90%), followed by the **long bones**.
 
 The three major broad racial groups historically classified in forensic osteology are:
 1.  **Caucasoid** (Europeans, Indians)
@@ -19,7 +19,7 @@ The three major broad racial groups historically classified in forensic osteolog
 
 ---
 
-### 1. Determination from Skull ([[Cephalic Index]])
+### 1. Determination from Skull (Cephalic Index)
 
 The primary method for determining race from the skull is utilizing the **Cephalic Index (C.I.)**.
 
@@ -103,7 +103,7 @@ The ratio of lengths of different long bones can provide clues to ancestry.
 *   **Negroids:** ~ 69.
 *   **Caucasoids/Mongoloids:** ~ 72.
 
-> **General Rule:** [[Negroid]] populations tend to have longer distal segments of limbs (radius/tibia) compared to proximal segments (humerus/femur).
+> **General Rule:** Negroid populations tend to have longer distal segments of limbs (radius/tibia) compared to proximal segments (humerus/femur).
 
 ---
 
@@ -122,4 +122,41 @@ While not skeletal, hair found with remains can aid racial identification via cr
 *   **Commingling:** In cases where bones are mixed, determining race can help segregate skeletons if the individuals were of different ancestries.
 
 ---
-**Previous:** [[Corpus Delicti]]  **Next:** [[Sex from skeletal remains]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

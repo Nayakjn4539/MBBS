@@ -5,17 +5,14 @@ subject: Ophthalmology
 topic: Diseases Of Orbit
 up: 227
 ---
-
-# [[Diseases Of Orbit]] > Rhabdomyosarcoma
-
 # Rhabdomyosarcoma
 
 ### Overview
-[[Rhabdomyosarcoma]] is a highly malignant tumor of the [[Orbit]].
-*   **Origin:** Arises from **pluripotent mesenchymal cells** which have the potential to differentiate into [[Striated Muscle]] cells.
+Rhabdomyosarcoma is a highly malignant tumor of the Orbit.
+*   **Origin:** Arises from **pluripotent mesenchymal cells** which have the potential to differentiate into Striated Muscle cells.
 *   **Epidemiology:**
     *   **Most common primary malignant orbital tumor in children**.
-    *   Most common [[Primary Orbital Tumor]] in children overall (benign + malignant) is [[Capillary Hemangioma]], but for malignant, it is Rhabdomyosarcoma.
+    *   Most common Primary Orbital Tumor in children overall (benign + malignant) is Capillary Hemangioma, but for malignant, it is Rhabdomyosarcoma.
     *   **Age:** Usually occurs in the **first decade** of life (average age 7–8 years). 90% of cases occur below 15 years of age.
     *   **Gender:** Slight male preponderance.
 
@@ -32,13 +29,13 @@ There are four main histological types:
 ### Clinical Features
 The clinical presentation often mimics an acute inflammatory process due to its speed of growth.
 
-*   **Onset:** **Rapidly progressive** [[Unilateral Proptosis]] of sudden onset.
+*   **Onset:** **Rapidly progressive** Unilateral Proptosis of sudden onset.
 *   **Location:** Can invade any part of the orbit, but most commonly involves the **superonasal quadrant**.
 *   **Signs:**
     *   Mass in the orbit.
     *   **Eyelid edema** and redness (mimics [[Orbital Cellulitis]]).
     *   Proptosis (axial or non-axial depending on location).
-    *   No bone destruction in early stages (unlike [[Lacrimal Gland Tumors]] or [[Metastasis]]), but may be seen later.
+    *   No bone destruction in early stages (unlike Lacrimal Gland Tumors or [[Metastasis]]), but may be seen later.
 *   **History:** Short duration of symptoms.
 
 > [!warning] Diagram Alert
@@ -46,16 +43,16 @@ The clinical presentation often mimics an acute inflammatory process due to its 
 
 ### Differential Diagnosis
 Due to the rapid onset and signs of inflammation, it is often misdiagnosed.
-1.  **[[Orbital Cellulitis]]:** Differentiated by fever, leukocytosis, and response to antibiotics (Rhabdomyosarcoma does not respond).
+1.  **Orbital Cellulitis:** Differentiated by fever, leukocytosis, and response to antibiotics (Rhabdomyosarcoma does not respond).
 2.  **[[Neuroblastoma]] (Metastatic):** Often presents with bilateral proptosis and lid ecchymosis.
-3.  **[[Chloroma]] (Acute Myeloid Leukemia):** Can present as a rapidly growing orbital mass.
+3.  **Chloroma (Acute Myeloid Leukemia):** Can present as a rapidly growing orbital mass.
 4.  **[[Lymphangioma]]:** May present with sudden proptosis due to spontaneous hemorrhage (chocolate cyst).
 
 ### Investigations
-1.  **[[CT Scan]]:**
+1.  **[[Computed Tomographyscan|CT Scan]]:**
     *   Shows an irregular, well-defined soft tissue mass.
     *   May show adjacent **bone destruction**.
-2.  **[[Biopsy]]:**
+2.  **Biopsy:**
     *   **Confirmatory test**.
     *   Essential to establish histopathological diagnosis.
 3.  **Systemic Investigation:**
@@ -83,7 +80,7 @@ Rhabdomyosarcoma is a **radiosensitive** and **chemosensitive** tumor.
 
 **3. Surgery**
 *   **Excision Biopsy:** Only possible for well-circumscribed, localized tumors (rare).
-*   **[[Exenteration]]:** Reserved for:
+*   **Exenteration:** Reserved for:
     *   Rare, radiotherapy-resistant tumors.
     *   Unresponsive patients.
     *   Recurrences despite aggressive medical management.
@@ -96,8 +93,43 @@ Rhabdomyosarcoma is a **radiosensitive** and **chemosensitive** tumor.
 ---
 **Clinical Implication:** Any child presenting with rapidly progressive proptosis should be suspected of having Rhabdomyosarcoma until proven otherwise. It should not be dismissed simply as an inflammatory condition without proper investigation because early diagnosis significantly improves survival.
 
----
-tags: #Rhabdomyosarcoma #Orbital_Tumors #Proptosis #Pediatric_Ophthalmology #Orbital_Cellulitis #Radiotherapy #Chemotherapy #Embryonal_Sarcoma #Alveolar_Sarcoma
 
 ---
-**Previous:** [[Lymphangioma]]  **Next:** [[Orbital Blow-out Fracture]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

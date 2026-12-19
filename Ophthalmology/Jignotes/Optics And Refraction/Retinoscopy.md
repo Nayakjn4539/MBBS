@@ -1,22 +1,20 @@
 ---
 status: pending
-tags: [Retinoscopy, Optics, Refraction, Ophthalmology, Cycloplegics, Myopia, Hypermetropia, Astigmatism, Keratoconus]
+tags: []
 subject: Ophthalmology
 topic: Optics And Refraction
 up: 37
 ---
-
-# [[Optics And Refraction]] > Retinoscopy
 
 # Retinoscopy
 
 **Synonyms:** Skiascopy, Shadow Test.
 
 ### Definition and Principle
-[[Retinoscopy]] is an objective method of determining the refractive error of the eye by the method of neutralization.
+Retinoscopy is an objective method of determining the refractive error of the eye by the method of neutralization.
 *   **Principle:** When light is reflected from a mirror into the eye, the direction in which the light travels across the pupil depends upon the refractive state of the eye.
-*   **Goal:** To locate the **far point** ([[punctum remotum]]) of the patient's eye.
-*   **Neutralization Point:** When the far point of the patient's eye corresponds to the [[nodal point]] of the observer's eye, a neutral point is reached. At this point, the pupil appears completely illuminated or completely dark, and movement ceases.
+*   **Goal:** To locate the **far point** (punctum remotum) of the patient's eye.
+*   **Neutralization Point:** When the far point of the patient's eye corresponds to the nodal point of the observer's eye, a neutral point is reached. At this point, the pupil appears completely illuminated or completely dark, and movement ceases.
 
 ### Prerequisites and Equipment
 To perform retinoscopy effectively, the following are required:
@@ -29,7 +27,7 @@ To perform retinoscopy effectively, the following are required:
 ### Types of Retinoscopes
 | Type | Description | Key Features |
 | :--- | :--- | :--- |
-| **Mirror Retinoscope** | Examples: [[Priestley-Smith retinoscope]]. | Uses an external source of light placed above/behind the patient. Can have a plane or concave mirror. |
+| **Mirror Retinoscope** | Examples: Priestley-Smith retinoscope. | Uses an external source of light placed above/behind the patient. Can have a plane or concave mirror. |
 | **Self-Illuminated** | **Spot Retinoscope**: Projects a circular beam. <br> **Streak Retinoscope**: Projects a linear streak. | **Streak** is the most popular/common type. It is more sensitive in detecting [[astigmatism]]. |
 
 ### Procedure
@@ -47,7 +45,7 @@ To perform retinoscopy effectively, the following are required:
 | Movement of Reflex | Interpretation | Refractive State |
 | :--- | :--- | :--- |
 | **No Movement** | Point of reversal achieved. | [[Myopia]] of exactly 1 Dioptre (1D). |
-| **With Movement** | Reflex moves in the *same* direction as the mirror. | [[Hypermetropia]], [[Emmetropia]], or Myopia < 1D. |
+| **With Movement** | Reflex moves in the *same* direction as the mirror. | [[Hypermetropia]], Emmetropia, or Myopia < 1D. |
 | **Against Movement** | Reflex moves in the *opposite* direction to the mirror. | Myopia > 1D. |
 
 > **Note:** If a **concave mirror** is used, the movements are reversed (i.e., "Against" movement indicates Hypermetropia).
@@ -100,10 +98,47 @@ Cycloplegics paralyze the ciliary muscle (paralysis of accommodation) and dilate
 *   **Phenylephrine:** Only a mydriatic, causes no cycloplegia. No deduction is needed for tone.
 
 ### Difficulties in Retinoscopy
-*   **Scissoring Reflex:** Seen in irregular astigmatism or dilated pupils. Two bands of light move towards each other like scissors closing. Common in [[Keratoconus]].
+*   **Scissoring Reflex:** Seen in irregular astigmatism or dilated pupils. Two bands of light move towards each other like scissors closing. Common in [[Corneal Diseases|Keratoconus]].
 *   **Triangular Shadow:** Reflex appears triangular with apex at the cone; swirls around the apex (Yawning reflex). Seen in **Keratoconus**.
 *   **Dim Reflex:** Due to hazy media (cataract, corneal opacity) or very high refractive error.
 *   **Conflicting Shadows:** Moving in various directions, seen in irregular astigmatism.
 
 ---
-**Previous:** [[Low Vision Aids]]  **Next:** [[Refractive Surgeries]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

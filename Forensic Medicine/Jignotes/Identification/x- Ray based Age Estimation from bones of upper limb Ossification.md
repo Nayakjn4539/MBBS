@@ -1,16 +1,16 @@
 ---
 status: pending
-tags: [forensic_medicine, identification, age_estimation, radiology, ossification, medicolegal_importance, upper_limb_bones]
+tags: []
 subject: Forensic Medicine
 topic: Identification
 up: 31
 ---
 
-# [[Identification]] > x- Ray based Age Estimation from bones of upper limb Ossification
+# x- Ray based Age Estimation from bones of upper limb Ossification
 
 ### X-Ray Based Age Estimation from Bones of Upper Limb
 
-Radiological examination of the upper limb is a crucial method for [[age estimation]] in living individuals (for judicial purposes) and in skeletal remains. It involves studying the appearance of [[ossification centers]] and their fusion with the diaphysis (shaft).
+Radiological examination of the upper limb is a crucial method for age estimation in living individuals (for judicial purposes) and in skeletal remains. It involves studying the appearance of ossification centers and their fusion with the diaphysis (shaft).
 
 The estimation is typically accurate within a range of **± 1 to 2 years**. Females generally achieve ossification milestones **1–2 years earlier** than males.
 
@@ -41,6 +41,15 @@ This is a medicolegally significant bone as it is the **first bone to ossify** (
 *   **Conjoint Epiphysis:** The centers for the head, greater tuberosity, and lesser tuberosity fuse together to form a "conjoint epiphysis" at **6 years**.
 *   **Fusion with Shaft:** The conjoint epiphysis fuses with the shaft at **18–20 years**.
 
+| **Bone**            | **Appearance** | **Fusion**   |
+| ------------------- | -------------- | ------------ |
+| Head of Humerus     | 1 year         | 18-19 years  |
+| Greater Tuberosity  | 3 years        | 18-19 yearrs |
+| Lesser Tuberosity   | 5 years        | 18-19 years  |
+| Coracoid            | 10-11 years    | 16 years     |
+| Acromion            | 14-15 years    | 17-18 years  |
+| Clavicle Medial End | 18-19 years    | 20-22 years  |
+
 ---
 
 ### 2. The Elbow Joint
@@ -49,18 +58,22 @@ The elbow is critical for estimating age in the **adolescent age group (13–17 
 **Mnemonic for Appearance: CRITOE**
 (Note: Ages are approximate ranges found in Indian subjects)
 
-| Order | Structure | Appearance | Fusion with Shaft |
-| :--- | :--- | :--- | :--- |
-| **C** | **C**apitulum (Lateral Condyle) | 1 year | 16–17 years |
-| **R** | **R**adial Head | 3–5 years | 16–17 years |
-| **I** | **I**nternal (Medial) Epicondyle | 5–7 years | **16–17 years** |
-| **T** | **T**rochlea | 9–10 years | 16–17 years |
-| **O** | **O**lecranon (Ulna) | 9–10 years | 16–17 years |
-| **E** | **E**xternal (Lateral) Epicondyle | 11–12 years | Fuses with capitulum/trochlea ~14 yrs, then to shaft at 16–17 yrs |
+| Order | Structure                         | Appearance  | Fusion with Shaft                                                 |
+| :---- | :-------------------------------- | :---------- | :---------------------------------------------------------------- |
+| **C** | **C**apitulum (Lateral Condyle)   | 1 year      | 16–17 years                                                       |
+| **R** | **R**adial Head                   | 3–5 years   | 16–17 years                                                       |
+| **I** | **I**nternal (Medial) Epicondyle  | 5–7 years   | **16–17 years**                                                   |
+| **T** | **T**rochlea                      | 9–10 years  | 16–17 years                                                       |
+| **O** | **O**lecranon (Ulna)              | 9–10 years  | 16–17 years                                                       |
+| **L** | **L**ateral (External) Epicondyle | 11–12 years | Fuses with capitulum/trochlea ~14 yrs, then to shaft at 16–17 yrs |
 
 **Key Points:**
 *   At **14 years**: The Lateral epicondyle fuses with the Capitulum and Trochlea.
 *   By **16–17 years**: All epiphyses around the elbow joint typically complete fusion with their respective shafts.
+*   **Composite Epiphysis:** formed by 6-8 years due to these bones:
+	  - head of humerus
+	  - greater tuberosity
+	  - lesser tuberosity
 
 ---
 
@@ -73,19 +86,23 @@ These are useful for determining age in early childhood.
 
 *Note: The order of appearance is actually Capitate first.*
 
-| Bone | Appearance Age |
-| :--- | :--- |
-| **Capitate** | 2 months |
-| **Hamate** | 3 months |
-| **Triquetral** | 3 years |
-| **Lunate** | 4 years |
-| **Scaphoid** | 5 years |
-| **Trapezium** | 5–6 years |
-| **Trapezoid** | 5–6 years |
-| **Pisiform** | **9–12 years** |
+| Bone                                                   | Appearance Age | **Fuse**    |
+| :----------------------------------------------------- | :------------- | ----------- |
+| **Capitate**                                           | 1 months       |             |
+| **Hamate**                                             | 2 months       |             |
+| **lower end of radius**                                | 2 years        | 18-19 years |
+| **base of first metacarpal**                           | 2-3 years      | 15-17 years |
+| **heads of 2<sup>nd</sup>-5<sup>th</sup> metacarpals** | 2-4 years      | 15-19 years |
+| **Triquetral**                                         | 3 years        |             |
+| **Lunate**                                             | 4 years        |             |
+| **Scaphoid**                                           | 5 years        |             |
+| **Trapezium**                                          | 5–6 years      |             |
+| **Trapezoid**                                          | 5–6 years      |             |
+| **Lower end of Ulna**                                  | 6 years        | 17-18 year  |
+| **Pisiform**                                           | **11 years**   |             |
 
 *   **Rule of Thumb for Carpals:** Number of carpal bones visible on X-ray roughly equals **Age in years** (up to 7 years).
-*   **Pisiform:** It is a sesamoid bone and the last carpal to appear (9–12 years).
+*   **Pisiform:** It is a sesamoid bone and the last carpal to appear (11 years).
 
 #### B. Lower Ends of Radius and Ulna
 *   **Lower end of Radius:** Appears at 1–2 years.
@@ -129,4 +146,41 @@ These are useful for determining age in early childhood.
 6.  **Identification:** To establish the identity of unknown skeletal remains or decomposing bodies.
 
 ---
-**Previous:** [[x- Ray based Age Estimation from bones of Skull Ossification]]  **Next:** [[x- Ray based Age Estimation from bones of lower limb Ossification]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

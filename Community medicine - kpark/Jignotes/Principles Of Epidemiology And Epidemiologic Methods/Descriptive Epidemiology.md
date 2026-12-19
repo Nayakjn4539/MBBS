@@ -1,12 +1,13 @@
 ---
+id: 98ca5884-8886-4fd0-84f5-0a8d31171f1e
 status: pending
-tags: [Descriptive_Epidemiology, Time_Place_Person, Epidemic_Curve, Spot_Map, Cross_Sectional_Study, Hypothesis_Formulation, John_Snow, Public_Health]
+tags: []
 subject: Community medicine - kpark
 topic: Principles Of Epidemiology And Epidemiologic Methods
 up: 21
 ---
 
-# [[Principles Of Epidemiology And Epidemiologic Methods]] > Descriptive Epidemiology
+# Descriptive Epidemiology
 
 **Descriptive Epidemiology** is the first phase of epidemiological investigation. It is the study of the distribution of disease or health-related events in human populations. It is essentially an observational study where we allow nature to take its course and the investigator merely measures the events without intervention.
 
@@ -21,12 +22,12 @@ There is a systematic procedure consisting of **6 Steps** to conduct a descripti
 
 **1. Defining the Population**
 *   Epidemiology studies populations, not individuals.
-*   The first step is to define the [[population base]] or the **"Population at risk"**.
+*   The first step is to define the population base or the **"Population at risk"**.
 *   This provides the **denominator** for calculating rates (incidence/prevalence) which are essential for measuring disease frequency.
 
 **2. Defining the Disease**
 *   The clinician needs a definition for treatment (which can change), but the epidemiologist needs a precise and valid definition to accurately measure disease in a large population.
-*   This is called an **[[Operational Definition]]**.
+*   This is called an **Operational Definition**.
 *   *Example:* Tonsillitis is clinically "inflammation of tonsils". Operational definition: "Enlarged red tonsils with white exudate, positive for *S. pyogenes* on culture".,
 
 **3. Describing the Disease (Time, Place, and Person)**
@@ -36,19 +37,35 @@ This is the core of descriptive epidemiology.
 Disease patterns change over time. These fluctuations are classified into three types:
 
 1.  **Short-term Fluctuations (Epidemics):**
-    *   Occurrence of cases clearly in excess of [[Normal Expectancy]].
+    *   Occurrence of cases clearly in excess of Normal Expectancy.
     *   **Types of Epidemics:**
         *   **Common Source:**
-            *   *Single Exposure (Point Source):* Sharp rise and fall, clustering of cases within one incubation period. *Example:* [[Bhopal Gas Tragedy]], Food poisoning. > [!warning] Diagram Alert
-> Point source epidemic curve showing sharp peak
-            *   *Continuous/Multiple Exposure:* Sharp rise but fall is interrupted by secondary waves. *Example:* Contaminated well water.,
-        *   **Propagated Epidemic:** Person-to-person transmission. Gradual rise and long tail off. *Example:* Hepatitis A, Polio.
+            *   *Single Exposure (Point Source):* Sharp rise and fall, clustering of cases within one incubation period. *Example:* Bhopal Gas Tragedy, Food poisoning.    
+            *  *Continuous/Multiple Exposure:* Sharp rise but fall is interrupted by secondary waves. *Example:* Contaminated well water.,
+        *   **Propagated Epidemic:** Person-to-person transmission. Gradual rise and long tail off. *Example:* Hepatitis A, Polio. ^d5g45r
+
+```mermaid
+%%{init: {
+  "theme": "dark",
+  "themeVariables": {
+    "xyChart": {
+      "plotColorPalette": "#FFEB3B"
+    }
+  }
+}}%%
+xychart-beta
+  title "Point-Source Epidemic Curve"
+  x-axis "Time (Days since exposure)" ["1", "2", "3", "4", "5", "6", "7", "8", "9", "10"]
+  y-axis "Number of Cases" 0 --> 100
+  bar [0, 5, 45, 90, 60, 30, 15, 5, 2, 0]
+```
+
 
 2.  **Periodic Fluctuations:**
     *   **Seasonal Trend:** Related to environmental conditions (temp, humidity, vectors). *Example:* Measles in early spring, GI infections in summer, Malaria in rainy season.
-    *   **Cyclic Trend:** Disease occurs in cycles over days, months, or years due to variation in [[Herd Immunity]]. *Example:* Measles every 2-3 years (pre-vaccination), Influenza pandemics every 7-10 years.
+    *   **Cyclic Trend:** Disease occurs in cycles over days, months, or years due to variation in [[Tetanus (General and Neonatal)|Herd Immunity]]. *Example:* Measles every 2-3 years (pre-vaccination), Influenza pandemics every 7-10 years.
 
-3.  **Long-term or [[Secular Trends]]:**
+3.  **Long-term or Secular Trends:**
     *   Consistent change (increase or decrease) over decades.
     *   *Example:* Decline in TB/Polio, Rise in Coronary Heart Disease, Lung Cancer, Diabetes.
 
@@ -57,11 +74,12 @@ Comparing disease frequency in different geographical areas to gain clues about 
 *   **International Variations:** Cancer of stomach is common in Japan; Oral cancer in India.
 *   **National Variations:** Goitre belt in Himalayan region; Malaria in specific zones.
 *   **Rural-Urban Variations:** Urban areas have higher rates of lung cancer, accidents, mental illness. Rural areas have higher skin/zoonotic diseases.
-*   **Local Distributions:** Studied using **[[Spot Maps]]**.
+*   **Local Distributions:** Studied using **Spot Maps**.
     *   Shows clustering of cases.
-    *   *Classic Example:* **John Snow's** spot map of cholera cases in London (Broad Street Pump) proved cholera was water-borne before bacteria were discovered. > [!warning] Diagram Alert
-> John Snow's Spot Map of London,
-*   **Migration Studies:** Comparing migrants to locals helps distinguish between **Genetic** and **Environmental** factors.
+    *   *Classic Example:* **John Snow's** spot map of cholera cases in London (Broad Street Pump) proved cholera was water-borne before bacteria were discovered.  
+	  *   **Migration Studies:** Comparing migrants to locals helps distinguish between **Genetic** and **Environmental** factors.
+> [!warning] Diagram Alert
+>John Snow's Spot Map of London,
 
 #### **C. Person Distribution**
 Defining the host characteristics associated with the disease.
@@ -108,5 +126,44 @@ Defining the host characteristics associated with the disease.
 *   **C**ompare
 *   **H**ypothesis Formulation
 
+
+
 ---
-**Previous:** [[Measurement of Morbidity]]  **Next:** [[Epidemic Curves]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

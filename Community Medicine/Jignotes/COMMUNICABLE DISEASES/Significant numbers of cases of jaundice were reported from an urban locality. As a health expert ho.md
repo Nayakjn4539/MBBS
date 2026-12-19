@@ -1,12 +1,12 @@
 ---
 status: pending
-tags: [Jaundice, Hepatitis_A, Hepatitis_E, Epidemic_Investigation, Water_Borne_Diseases, Public_Health_Response]
+tags: []
 subject: Community Medicine
 topic: COMMUNICABLE DISEASES
 up: 194
 ---
 
-# [[COMMUNICABLE DISEASES]] > Significant numbers of cases of jaundice were reported from an urban locality. As a health expert how do you investigate it & what remedial measures do you suggest for the problems?
+# Significant numbers of cases of jaundice were reported from an urban locality. As a health expert how do you investigate it & what remedial measures do you suggest for the problems?
 
 ### Investigation of Jaundice Outbreak
 
@@ -36,7 +36,7 @@ An outbreak of [[Jaundice]] in an urban locality typically points towards a **wa
 
 #### 5. Data Analysis (Time, Place, Person)
 *   **Time:** Construct an **Epidemic Curve**.
-    *   A [[Point Source Epidemic]] (sharp rise and fall) suggests a single contamination event.
+    *   A Point Source Epidemic (sharp rise and fall) suggests a single contamination event.
     *   A continuous source epidemic suggests ongoing contamination (e.g., a leaking sewage pipe mixing with water supply).
     *   > [!warning] Diagram Alert
 > Epidemic Curve showing Point Source vs Continuous Source
@@ -93,7 +93,43 @@ As a health expert, immediate and long-term measures must be instituted to break
 | **Patient Care** | Supportive therapy, High alert for pregnant women (Hep E risk). |
 | **Long Term** | Upgrade sewage disposal, repair water distribution systems. |
 
----
 
 ---
-**Previous:** [[A six-month-old child was brought by the mother at OPD, presenting with loose stool for more than th]]  **Next:** [[Mention the modes of transmission of HIV or AIDS, Explain the role of high-risk group and bridge pop]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

@@ -1,14 +1,11 @@
 ---
 status: pending
-tags: [Fats, EssentialFattyAcids, Nutrition, Phrynoderma, Cholesterol, TransFats, DietaryGuidelines, PreventiveMedicine]
+tags: []
 subject: Community medicine - kpark
 topic: Nutrition And Health
 up: 124
 ---
-
-# [[Nutrition And Health]] > Fats and Essential Fatty Acids
-
-### Fats and Essential Fatty Acids
+# Fats and Essential Fatty Acids
 
 ### 1. Classification of Fats
 Fats are classified based on chemical composition and nutritional value.
@@ -80,12 +77,12 @@ Dietary fats are categorized into two types based on visibility:
 ---
 
 ### 5. Hydrogenation and Trans-Fatty Acids
-*   **Hydrogenation:** Process of converting liquid vegetable oils into semi-solid fats (e.g., **[[Vanaspati]]** or vegetable ghee) using high temperature and pressure.
+*   **Hydrogenation:** Process of converting liquid vegetable oils into semi-solid fats (e.g., **Vanaspati** or vegetable ghee) using high temperature and pressure.
     *   *Advantage:* Improved keeping quality and consistency.
     *   *Disadvantage:* Reduces EFA content and creates Trans-fatty acids.
 *   **Trans-Fatty Acids (TFA):**
     *   Formed during partial hydrogenation.
-    *   **Harmful Effects:** Increase LDL (Bad cholesterol), Decrease HDL (Good cholesterol), Increase risk of **[[Coronary Heart Disease]]** (CHD).
+    *   **Harmful Effects:** Increase LDL (Bad cholesterol), Decrease HDL (Good cholesterol), Increase risk of **[[Atherosclerosis|Coronary Heart Disease]]** (CHD).
     *   **Sources:** Fried fast foods, bakery products, vanaspati.
     *   **Goal:** Intake should be **<1%** of total energy.
 
@@ -105,7 +102,7 @@ Dietary fats are categorized into two types based on visibility:
 *   **Obesity:** High fat intake leads to positive energy balance.
 *   **Coronary Heart Disease (CHD):**
     *   High intake of Saturated Fats and Cholesterol is a major risk factor.
-    *   High **[[LDL Cholesterol]]** is atherogenic; **[[HDL Cholesterol]]** is protective.
+    *   High **LDL Cholesterol** is atherogenic; **HDL Cholesterol** is protective.
     *   **Cancer:** High fat intake is associated with colon and breast cancer.
 
 ---
@@ -121,4 +118,41 @@ To prevent chronic diseases, the following goals are recommended:
 *   **Choice of Cooking Oil:** Use a blend of oils (e.g., Groundnut + Mustard) to ensure a balance of fatty acids. Limit ghee/butter.
 
 ---
-**Previous:** [[Proteins and Amino Acids]]  **Next:** [[Carbohydrates and Dietary Fiber]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

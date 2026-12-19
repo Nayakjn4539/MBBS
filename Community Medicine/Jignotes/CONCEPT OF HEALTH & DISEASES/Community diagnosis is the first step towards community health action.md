@@ -1,16 +1,16 @@
 ---
 status: pending
-tags: [CommunityDiagnosis, Epidemiology, PublicHealth, CommunityTreatment, HealthPlanning, VitalStatistics]
+tags: []
 subject: Community Medicine
 topic: CONCEPT OF HEALTH & DISEASES
 up: 15
 ---
 
-# [[CONCEPT OF HEALTH & DISEASES]] > Community diagnosis is the first step towards community health action
+# Community diagnosis is the first step towards community health action
 
 ### Community Diagnosis: The Foundation of Health Action
 
-**Community Diagnosis** refers to the identification and quantification of health problems in a community in terms of mortality and morbidity rates and ratios, and the identification of their correlates for the purpose of defining those individuals or groups at risk or those in need of health care,. Just as a clinical diagnosis is necessary before treating an individual patient, **Community Diagnosis** is the essential first step before initiating any [[Community Health Action]] (or Community Treatment).
+**Community Diagnosis** refers to the identification and quantification of health problems in a community in terms of mortality and morbidity rates and ratios, and the identification of their correlates for the purpose of defining those individuals or groups at risk or those in need of health care. Just as a clinical diagnosis is necessary before treating an individual patient, **Community Diagnosis** is the essential first step before initiating any Community Health Action (or Community Treatment).
 
 It provides the baseline data required to plan, implement, and evaluate health services.
 
@@ -20,8 +20,8 @@ The concept is best understood by comparing the role of a clinician with that of
 
 | Feature | Clinical Diagnosis (Individual) | Community Diagnosis (Population) |
 | :--- | :--- | :--- |
-| **Object of Study** | The Individual Patient | The [[Defined Population]] or Community |
-| **Tool Used** | Clinical skills (Stethoscope, Thermometer) | [[Epidemiology]] and Biostatistics |
+| **Object of Study** | The Individual Patient | The Defined Population or Community |
+| **Tool Used** | Clinical skills (Stethoscope, Thermometer) | Epidemiology and Biostatistics |
 | **Diagnosis Basis** | Signs and Symptoms | Statistical indicators (Mortality, Morbidity) |
 | **Goal** | Prescribe specific treatment for the person | Plan and prioritize health services for the group |
 | **Outcome** | Cure / Relief / Rehabilitation | Reduction in Disease frequency / Health Promotion |
@@ -29,7 +29,7 @@ The concept is best understood by comparing the role of a clinician with that of
 #### **Basis of Community Diagnosis**
 To arrive at a community diagnosis, a doctor must collect and interpret relevant data regarding:
 1.  **Demography:** Age and sex distribution, distribution by social groups.
-2.  **[[Vital Statistics]]:** Birth rates, death rates.
+2.  **Vital Statistics:** Birth rates, death rates.
 3.  **Morbidity:** Incidence and prevalence of important diseases in the area.
 4.  **Socio-economic factors:** Cultural beliefs, economic status, and environment.
 
@@ -54,7 +54,7 @@ The process follows a logical sequence similar to managing a patient.
 3.  **E**xamination of community (Review of records).
 4.  **S**urvey investigation of community.
 5.  **T**entative diagnosis.
-6.  **T**reatment of community ([[Community Health Action]]).
+6.  **T**reatment of community (Community Health Action).
 7.  **F**ollow-up of community.
 8.  **I**ntervention evaluation.
 9.  **R**e-planning of services.
@@ -68,7 +68,7 @@ Through community surveys and diagnosis, problems are categorized as:
 *   **Direct Health Problems:** e.g., [[Tuberculosis]], Hypertension.
 *   **Indirect Health Problems:** e.g., Lack of safe water, insanitation.
 *   **Health Related Problems:** e.g., Poverty, Unemployment.
-*   **Service Related Problems:** e.g., Inadequate drug supply at the [[Primary Health Centre]].
+*   **Service Related Problems:** e.g., Inadequate drug supply at the [[Levels of Health Care|Primary Health Centre]].
 
 ---
 
@@ -83,7 +83,7 @@ Once the diagnosis is established and priorities are set, the next step is **Com
 
 **Examples of Action:**
 *   Improvement of water supplies.
-*   [[Immunization]] drives.
+*   Immunization drives.
 *   Health education campaigns.
 *   Control of specific diseases (e.g., Malaria, TB).
 *   Health legislation.
@@ -91,8 +91,45 @@ Once the diagnosis is established and priorities are set, the next step is **Com
 ---
 
 ### **Clinical Relevance**
-*   **For the Medical Officer:** When a doctor takes charge of a [[Primary Health Centre]], they must first perform a community diagnosis to understand the "pattern of disease" in their catchment area before ordering drugs or planning camps.
+*   **For the Medical Officer:** When a doctor takes charge of a Primary Health Centre, they must first perform a community diagnosis to understand the "pattern of disease" in their catchment area before ordering drugs or planning camps.
 *   **For Resource Allocation:** Without a proper diagnosis, scarce resources might be wasted on diseases that have low prevalence in that specific area, while major killers are ignored.
 
 ---
-**Previous:** [[Cost effectiveness analysis in health]]  **Next:** [[We need to be more careful about the hidden part of the iceberg]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

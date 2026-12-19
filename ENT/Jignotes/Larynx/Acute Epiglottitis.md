@@ -5,12 +5,11 @@ subject: ENT
 topic: Larynx
 up: 126
 ---
-
-# [[Larynx]] > Acute Epiglottitis
+# Acute Epiglottitis
 
 ### Acute Epiglottitis (Supraglottitis)
 
-**Acute Epiglottitis**, also known as **[[Supraglottitis]]**, is a life-threatening, rapidly progressive bacterial infection of the supraglottic structures (epiglottis, aryepiglottic folds, and arytenoids) leading to gross edema and potential upper airway obstruction.
+**Acute Epiglottitis**, also known as **Supraglottitis**, is a life-threatening, rapidly progressive bacterial infection of the supraglottic structures (epiglottis, aryepiglottic folds, and arytenoids) leading to gross edema and potential upper airway obstruction.
 
 ---
 
@@ -25,7 +24,7 @@ up: 126
 
 ### Pathology
 
-*   **Site:** Infection is localized to the **[[Supraglottis]]**. The loose areolar tissue allows for massive swelling.
+*   **Site:** Infection is localized to the **Supraglottis**. The loose areolar tissue allows for massive swelling.
 *   **Glottis Sparing:** The vocal cords (glottis) and subglottis are usually **not** involved.
 *   **Mechanism:** Inflammation causes the epiglottis to curl posteriorly and inferiorly (becoming "omega-shaped" or "horseshoe-shaped" in extreme edema, though distinct from the omega shape of laryngomalacia), mechanically obstructing the laryngeal inlet.
 
@@ -51,7 +50,7 @@ The onset is usually **abrupt** (within hours) and rapidly progressive.
 *   **Stridor:** Inspiratory stridor (late and ominous sign).
 *   **Toxic Appearance:** The child looks septic, anxious, and lethargic.
 
-> **Clinical Implication:** **DO NOT** use a tongue depressor or attempt to examine the throat of a child with suspected epiglottitis in the OPD. This can trigger a reflex **[[Laryngospasm]]** causing total airway obstruction and death.
+> **Clinical Implication:** **DO NOT** use a tongue depressor or attempt to examine the throat of a child with suspected epiglottitis in the OPD. This can trigger a reflex **Laryngospasm** causing total airway obstruction and death.
 
 ### Investigations and Diagnosis
 
@@ -60,7 +59,7 @@ Diagnosis is primarily clinical. Investigations should not delay airway manageme
 1.  **Laryngoscopy (Definitive Diagnosis):**
     *   **Children:** Performed **only** in the Operating Theatre (OT) where intubation/tracheostomy facilities are ready.
     *   **Adults:** Flexible fiberoptic laryngoscopy can be done cautiously if the airway is stable.
-    *   **Finding:** **[[Cherry Red Epiglottis]]** (swollen, fiery red epiglottis). Edema of aryepiglottic folds.
+    *   **Finding:** **Cherry Red Epiglottis** (swollen, fiery red epiglottis). Edema of aryepiglottic folds.
 
 2.  **Radiology (X-ray Soft Tissue Neck - Lateral View):**
     *   **Thumb Sign:** The swollen epiglottis resembles a thumb (normally leaf-shaped).
@@ -115,8 +114,43 @@ Diagnosis is primarily clinical. Investigations should not delay airway manageme
 *   **Systemic Spread:** Meningitis, Pneumonia, Pericarditis, Septicemia.
 *   **Pulmonary Edema:** Negative pressure pulmonary edema due to effort against obstruction.
 
----
-tags: #AcuteEpiglottitis #Supraglottitis #ThumbSign #Stridor #PediatricENT #AirwayEmergency #HaemophilusInfluenzae #CherryRedEpiglottis
 
 ---
-**Previous:** [[Acute Laryngitis]]  **Next:** [[Chronic Laryngitis]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

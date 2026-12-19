@@ -1,30 +1,28 @@
 ---
 status: pending
-tags: [Fibromyalgia, Rheumatology, SoftTissueAffection, PainManagement, Orthopedics]
+tags: []
 subject: Orthopaedics
 topic: Affections Of Soft Tissues
 up: 107
 ---
 
-# [[Affections Of Soft Tissues]] > Fibromyalgia
-
 # Fibromyalgia
 
 ### Definition
-[[Fibromyalgia]] is not so much a specific diagnosis as a descriptive term for a clinical syndrome characterized by widespread pain and tenderness in the [[muscles]] and soft tissues. It is a widespread disease affecting both sides of the body, both above and below the waist, lasting for more than 3 months.
+Fibromyalgia is not so much a specific diagnosis as a descriptive term for a clinical syndrome characterized by widespread pain and tenderness in the muscles and soft tissues. It is a widespread disease affecting both sides of the body, both above and below the waist, lasting for more than 3 months.
 
 *   **Key Characteristic:** There is a complete absence of demonstrable pathological changes in the affected tissues.
-*   **Nature:** It falls in the ambit of [[muscular endurance]] disorders.
+*   **Nature:** It falls in the ambit of muscular endurance disorders.
 *   **Distinction:** It is a distinct entity from [[fibrositis]], which is a localized disorder.
 
 ### Etiology and Risk Factors
 The exact etiology is unknown, but several factors are implicated:
 *   **Sleep Disorders:** Loss of Stage IV delta wave sleep is a significant trigger.
 *   **Genetics:** Hereditary factors may play a role in 5–10% of cases.
-*   **Psychological Factors:** A significant number of patients develop psychological [[depression]] and [[anxiety]].
+*   **Psychological Factors:** A significant number of patients develop psychological depression and anxiety.
 *   **Trauma:** Can be triggered by trauma or accidents (sometimes trivial injuries).
 *   **Associated Conditions:** Connective tissue disorders and infections may lower muscle endurance, triggering the condition.
-*   **Fatigue Syndrome:** It is proposed to be a part of [[chronic fatigue syndrome]].
+*   **Fatigue Syndrome:** It is proposed to be a part of chronic fatigue syndrome.
 
 ### Clinical Features
 The symptoms are often described as "Charley horses" scattered all over the body.
@@ -50,8 +48,8 @@ Diagnosis is primarily clinical, based on criteria put forward by the **American
 > Chart showing the anatomical locations of the 18 specific tender points on the anterior and posterior body, such as occiput, trapezius, supraspinatus, gluteal, greater trochanter, etc.
 
 ### Differential Diagnosis
-Before confirming [[fibromyalgia]], other organic conditions must be ruled out through careful investigation:
-*   [[Hypothyroidism]]
+Before confirming fibromyalgia, other organic conditions must be ruled out through careful investigation:
+*   [[Physiology/Jignotes/Thyroid Gland/Hypothyroidism]]
 *   [[Systemic Lupus Erythematosus]] (SLE)
 *   [[Hyperparathyroidism]]
 *   [[Osteomalacia]]
@@ -71,10 +69,47 @@ A multidisciplinary approach is the most effective strategy.
 #### 3. Medical Management
 *   **Antidepressants:** Often used to manage associated depression/anxiety and improve sleep.
 *   **Analgesics:** For pain relief (though often limited efficacy).
-*   **Injection Therapy:** Trigger point injections into tender areas using dry needling, normal saline, local anesthetic, or [[corticosteroids]].
+*   **Injection Therapy:** Trigger point injections into tender areas using dry needling, normal saline, local anesthetic, or [[Topical and Systemic Corticosteroids|corticosteroids]].
 
 **Clinical Implication:**
 It is often difficult to give credence to the patient's complaints due to the lack of pathological signs. Clinicians must avoid the trap of dismissing the patient, as the "illness behavior" can be self-perpetuating. Proper support and exclusion of organic pathology are vital.
 
 ---
-**Previous:** [[Meralgia Paraesthetica]]  **Next:** [[Acute Osteomyelitis]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

@@ -1,12 +1,11 @@
 ---
 status: pending
-tags: [CGHS, HealthInsurance, PublicHealth, CommunityMedicine, HealthAdministration, SocialSecurity]
+tags: []
 subject: Community Medicine
 topic: HEALTH CARE OF THE COMMUNITY
 up: 443
 ---
 
-# [[HEALTH CARE OF THE COMMUNITY]] > Central Government Health Scheme
 
 # CENTRAL GOVERNMENT HEALTH SCHEME (CGHS)
 
@@ -43,7 +42,7 @@ The scheme offers comprehensive health services through a network of **dispensar
 *   **R** - **Reproductive Health:** Antenatal, natal, postnatal services, and Family Welfare services.
 *   **S** - **Supplies:** Supply of necessary drugs and dressings; Supply of optical and dental aids at reasonable rates.
 
-> **Note:** Emergency treatment is covered, and pediatric services including [[immunization]] are integral parts of the scheme.
+> **Note:** Emergency treatment is covered, and pediatric services including [[Influenza#Immunization|immunization]] are integral parts of the scheme.
 
 ---
 
@@ -54,7 +53,7 @@ The CGHS does not restrict itself to Allopathy. It embraces the concept of medic
 *   **Ayurvedic**
 *   **Unani**
 *   **Siddha** and **Yoga**
-This falls under the umbrella of [[AYUSH]] services.
+This falls under the umbrella of [[Family physician|AYUSH]] services.
 
 ---
 
@@ -63,7 +62,7 @@ This falls under the umbrella of [[AYUSH]] services.
 *   **Infrastructure:** It operates through:
     *   **Wellness Centres:** 417+ units across the country (329 Allopathic and 88 AYUSH).
     *   **Empanelled Hospitals:** Over 1403 hospitals (including Eye Care and Dental Clinics) and 272 Diagnostic Centres.
-*   **Administration:** It is administered by the **Directorate General of Health Services ([[DGHS]])** under the **Ministry of Health and Family Welfare**.
+*   **Administration:** It is administered by the **Directorate General of Health Services (DGHS)** under the **Ministry of Health and Family Welfare**.
 
 > [!warning] Diagram Alert
 > Flowchart showing the referral system in CGHS: Wellness Centre (Primary) -> Polyclinic/Govt Specialist (Secondary) -> Empanelled Private Hospital/Tertiary Govt Hospital (Tertiary)
@@ -73,4 +72,41 @@ This falls under the umbrella of [[AYUSH]] services.
 *   **Cashless Service:** For pensioners, the treatment at empanelled private hospitals is generally cashless (the hospital bills the CGHS directly), which significantly reduces the financial burden on the elderly.
 
 ---
-**Previous:** [[Preventive services offered by your Medical College & Hospital]]  **Next:** [[Health insurance scheme]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

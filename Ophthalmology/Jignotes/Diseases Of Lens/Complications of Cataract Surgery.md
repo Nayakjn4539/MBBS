@@ -1,22 +1,22 @@
 ---
-status: pending
-tags: [Cataract_Surgery, Posterior_Capsular_Opacification, Cystoid_Macular_Edema, Endophthalmitis, Irvine_Gass_Syndrome, Nd_YAG_Laser, Ophthalmology]
+status: Done
+tags: []
 subject: Ophthalmology
 topic: Diseases Of Lens
 up: 114
 ---
 
-# [[Diseases Of Lens]] > Complications of Cataract Surgery
+# Complications of Cataract Surgery
 
 ### Classification of Cataract Surgery Complications
 
 Complications can be broadly classified based on the time of onset relative to the surgery:
 
-| **Phase** | **Complications** |
-| :--- | :--- |
-| **Operative (Intra-operative)** | • [[Posterior Capsular Rupture]] (PCR)<br>• [[Vitreous loss]]<br>• [[Expulsive choroidal hemorrhage]]<br>• [[Descemet membrane detachment]]<br>• Iris injury/dialysis |
-| **Early Post-operative** (Days to weeks) | • [[Acute Bacterial Endophthalmitis]]<br>• [[Hyphaema]]<br>• [[Iris prolapse]]<br>• Striate keratopathy<br>• Flat/shallow [[Anterior chamber]]<br>• [[Toxic Anterior Segment Syndrome]] (TASS) |
-| **Late Post-operative** (Months to years) | • [[Posterior Capsular Opacification]] (PCO)<br>• [[Cystoid Macular Edema]] (CME)<br>• [[Retinal detachment]]<br>• [[Pseudophakic bullous keratopathy]]<br>• [[Intraocular lens]] dislocation (Sunset/Sunrise syndrome) |
+| **Phase**                                 | **Complications**                                                                                                                                                                                                                                               |
+| :---------------------------------------- | :-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **Operative (Intra-operative)**           | • Posterior Capsular Rupture (PCR)<br>• Vitreous loss<br>• Expulsive choroidal hemorrhage<br>• Descemet membrane detachment<br>• Iris injury/dialysis                                                                                           |
+| **Early Post-operative** (Days to weeks)  | • Acute Bacterial Endophthalmitis<br>• Hyphaema<br>• Iris prolapse<br>• Striate keratopathy<br>• Flat/shallow Anterior chamber<br>• Toxic Anterior Segment Syndrome (TASS)                                                                  |
+| **Late Post-operative** (Months to years) | • [[#1. Posterior Capsular Opacification (PCO)\|Posterior Capsular Opacification]] (PCO)<br>• [[Cystoid Macular Edema]] (CME)<br>• [[Retinal detachment]]<br>• Pseudophakic bullous keratopathy<br>• Intraocular lens dislocation (Sunset/Sunrise syndrome) |
 
 ---
 
@@ -24,7 +24,7 @@ Complications can be broadly classified based on the time of onset relative to t
 Also known as **"After Cataract"** or **"Secondary Cataract"**. It is the most common late complication of cataract surgery.
 
 #### Etiopathogenesis
-*   **Cause:** Proliferation and migration of residual [[lens epithelial cells]] left behind in the capsular bag after extracapsular extraction.
+*   **Cause:** Proliferation and migration of residual lens epithelial cells left behind in the capsular bag after extracapsular extraction.
 *   **Time of Onset:** Usually months to years after surgery. Can occur in 10-50% of patients within 3-5 years.
 
 #### Clinical Types
@@ -43,7 +43,7 @@ Also known as **"After Cataract"** or **"Secondary Cataract"**. It is the most c
 
 #### Clinical Features
 *   **Symptoms:** Gradual, painless diminution of vision (blurring), glare, and uniocular diplopia.
-*   **Signs:** Opacity visible behind the [[Intraocular lens]] (IOL) on slit-lamp examination.
+*   **Signs:** Opacity visible behind the Intraocular lens (IOL) on slit-lamp examination.
 
 #### Management
 *   **Nd:YAG Laser Capsulotomy:** The treatment of choice. It creates an opening in the posterior capsule (photodisruption).
@@ -54,7 +54,7 @@ Also known as **"After Cataract"** or **"Secondary Cataract"**. It is the most c
 ---
 
 ### 2. Cystoid Macular Edema (CME)
-Fluid accumulation in the outer plexiform layer (Henle's layer) and inner nuclear layer of the [[retina]], centered around the foveola.
+Fluid accumulation in the outer plexiform layer (Henle's layer) and inner nuclear layer of the [[Retina|retina]], centered around the foveola.
 
 #### Irvine-Gass Syndrome
 When CME occurs specifically as a complication of cataract surgery, it is termed **Irvine-Gass Syndrome**.
@@ -65,7 +65,7 @@ When CME occurs specifically as a complication of cataract surgery, it is termed
 Inflammation releases mediators (prostaglandins) $\rightarrow$ Breakdown of blood-retinal barrier $\rightarrow$ Leakage from perifoveal capillaries $\rightarrow$ Fluid accumulation in retinal layers.
 
 #### Clinical Features
-*   **Symptoms:** Painless decrease in central vision, [[metamorphopsia]] (distorted vision), and positive scotoma.
+*   **Symptoms:** Painless decrease in central vision, metamorphopsia (distorted vision), and positive scotoma.
 *   **Signs:** Loss of foveal depression, retinal thickening.
 
 #### Diagnosis
@@ -77,7 +77,7 @@ Inflammation releases mediators (prostaglandins) $\rightarrow$ Breakdown of bloo
 > OCT scan showing cystic fluid spaces in the retina and FFA showing flower petal pattern
 
 #### Treatment
-*   **Prophylaxis:** Topical [[NSAIDs]] (e.g., Nepafenac, Ketorolac) pre- and post-operatively.
+*   **Prophylaxis:** Topical NSAIDs (e.g., Nepafenac, Ketorolac) pre- and post-operatively.
 *   **Curative:**
     *   Topical NSAIDs + Topical Steroids.
     *   Systemic [[Carbonic anhydrase inhibitors]] (Acetazolamide).
@@ -93,7 +93,7 @@ A devastating, suppurative inflammation of the inner coats of the eye (vitreous 
 
 | **Type** | **Onset** | **Common Organisms** |
 | :--- | :--- | :--- |
-| **Acute Post-operative** | Within 1-7 days | **[[Staphylococcus epidermidis]]** (Coagulase-negative Staph - most common), *Staph aureus*, *Pseudomonas*. |
+| **Acute Post-operative** | Within 1-7 days | **Staphylococcus epidermidis** (Coagulase-negative Staph - most common), *Staph aureus*, *Pseudomonas*. |
 | **Late Onset** | Weeks to months | *Propionibacterium acnes* (sequestered in capsular bag), Fungi. |
 | **Traumatic** | Following injury | *Bacillus cereus*, mixed flora. |
 | **Endogenous** | Metastatic spread | *Klebsiella*, *Candida*. |
@@ -110,7 +110,7 @@ A devastating, suppurative inflammation of the inner coats of the eye (vitreous 
 *   **Lids:** Edema and erythema.
 *   **Conjunctiva:** Chemosis and congestion.
 *   **Cornea:** Hazy, edema.
-*   **Anterior Chamber:** **[[Hypopyon]]** (pus in AC), fibrinous exudates.
+*   **Anterior Chamber:** **Hypopyon** (pus in AC), fibrinous exudates.
 *   **Vitreous:** Vitritis, loss of red reflex (yellow glow/amaurotic cat's eye reflex).
 
 > [!warning] Diagram Alert
@@ -149,4 +149,41 @@ Based on the **Endophthalmitis Vitrectomy Study (EVS)** guidelines.
 *   **E**pinephrine
 
 ---
-**Previous:** [[Intraocular Lenses]]  **Next:** [[Lens Disorders table]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

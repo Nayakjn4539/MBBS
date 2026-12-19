@@ -1,16 +1,16 @@
 ---
 status: pending
-tags: [Giant, Cell, Tumor, Osteoclastoma, Bone, Tumors, Orthopedic, Oncology, Soap, Bubble, Appearance]
+tags: []
 subject: Orthopaedics
 topic: Bone Tumors
 up: 126
 ---
 
-# [[Bone Tumors]] > Giant Cell Tumor
+# Giant Cell Tumor
 
 ### **Giant Cell Tumor (Osteoclastoma)**
 
-**Giant Cell Tumor (GCT)**, also known as [[Osteoclastoma]], is a distinct, locally aggressive neoplasm of the bone. It is generally classified as benign but has a significant tendency for local recurrence and a small potential for metastasis.
+**Giant Cell Tumor (GCT)**, also known as Osteoclastoma, is a distinct, locally aggressive neoplasm of the bone. It is generally classified as benign but has a significant tendency for local recurrence and a small potential for metastasis.
 
 ---
 
@@ -26,11 +26,11 @@ up: 126
 ### **Anatomical Location**
 
 *   **Location in Bone:**
-    *   **Epiphysio-metaphyseal:** It originates in the [[metaphysis]] and extends into the [[epiphysis]] after the growth plate has closed.
+    *   **Epiphysio-metaphyseal:** It originates in the metaphysis and extends into the epiphysis after the growth plate has closed.
     *   It typically extends right up to the **subchondral bone plate** (articular cartilage), often bulging into the joint.
     *   **Eccentric:** Located off-center within the medullary canal.
 *   **Common Sites:**
-    1.  **Around the Knee (50%):** [[Distal Femur]] > [[Proximal Tibia]].
+    1.  **Around the Knee (50%):** Distal Femur > Proximal Tibia.
     2.  **Distal Radius:** Third most common site (and the most common tumor of the distal radius).
     3.  **Proximal Humerus.**
     4.  **Sacrum:** Most common site in the axial skeleton.
@@ -49,7 +49,7 @@ up: 126
 
 #### **Histopathology**
 The tumor consists of two main cell populations:
-1.  **Mononuclear Stromal Cells:** These are the **true neoplastic cells**. They are spindle-shaped or round, proliferating cells. They express [[RANK ligand]], which recruits and activates osteoclasts.
+1.  **Mononuclear Stromal Cells:** These are the **true neoplastic cells**. They are spindle-shaped or round, proliferating cells. They express RANK ligand, which recruits and activates osteoclasts.
 2.  **Multinucleated Giant Cells:** These are reactive (non-neoplastic), osteoclast-like cells containing 20–100 nuclei. They are responsible for bone resorption.
 
 *   **Key Feature:** The nuclei of the giant cells look identical to the nuclei of the stromal cells.
@@ -98,12 +98,12 @@ The classic X-ray appearance is diagnostic in many cases.
 ### **Differential Diagnosis**
 
 The mnemonic **BLUNACH** covers lesions containing giant cells:
-*   **B** - [[Brown tumor]] (Hyperparathyroidism)
+*   **B** - Brown tumor (Hyperparathyroidism)
 *   **L** - Location (Epiphyseal) helps distinguish GCT
 *   **U** - [[Unicameral Bone Cyst]] (usually diaphyseal/metaphyseal)
 *   **N** - [[Non-ossifying Fibroma]]
 *   **A** - [[Aneurysmal Bone Cyst]] (ABC)
-*   **C** - [[Chondroblastoma]] (Epiphyseal, but in skeletally *immature* patients)
+*   **C** - Chondroblastoma (Epiphyseal, but in skeletally *immature* patients)
 *   **H** - [[Hyperparathyroidism]] / Histiocytoma
 
 **Key Differentiator:**
@@ -118,7 +118,7 @@ The mnemonic **BLUNACH** covers lesions containing giant cells:
 The goal is local control while preserving joint function.
 
 #### **1. Conservative/Medical Management**
-*   **Denosumab:** A monoclonal antibody against [[RANK ligand]]. It inhibits osteoclast maturation. Used for:
+*   **Denosumab:** A monoclonal antibody against RANK ligand. It inhibits osteoclast maturation. Used for:
     *   Unresectable tumors (e.g., spine/sacrum).
     *   Neoadjuvant therapy to downstage a large tumor before surgery.
 *   **Bisphosphonates:** May help reduce recurrence.
@@ -130,11 +130,11 @@ The goal is local control while preserving joint function.
     *   **High-speed burring:** To remove microscopic disease from the cavity walls.
     *   **Adjuvants:** Application of **Chemical cauterization** (Phenol, Alcohol) or **Cryotherapy** (Liquid Nitrogen) to kill residual cells.
     *   **Filling the defect:**
-        *   **Bone Cement ([[PMMA]]):** Thermal effect of cement also kills tumor cells; provides immediate stability.
+        *   **Bone Cement (PMMA):** Thermal effect of cement also kills tumor cells; provides immediate stability.
         *   **Bone Graft:** Sandwich technique (Graft near joint, cement behind it).
 
 *   **Wide Excision / Resection:**
-    *   Indicated for Grade 3 tumors, massive destruction, or expendable bones (e.g., [[Proximal Fibula]], [[Distal Ulna]]).
+    *   Indicated for Grade 3 tumors, massive destruction, or expendable bones (e.g., Proximal Fibula, Distal Ulna).
     *   **Reconstruction** options after resection:
         *   **Arthrodesis** (Joint fusion).
         *   **Megaprosthesis** (Custom-made joint replacement).
@@ -150,7 +150,7 @@ The goal is local control while preserving joint function.
     *   Occurs in **20–50%** of cases if simple curettage is done.
     *   Reduces to **<10-20%** with extended curettage + adjuvants (Phenol/Cement).
     *   Most recurrences happen within the first 2 years.
-2.  **Malignant Transformation:** Rare (<5%), usually into [[Osteosarcoma]] or [[Fibrosarcoma]], often after radiation therapy.
+2.  **Malignant Transformation:** Rare (<5%), usually into [[Osteosarcoma]] or Fibrosarcoma, often after radiation therapy.
 3.  **Pulmonary Metastasis:** "Benign metastasis" occurs in 1-3% of cases. Usually indolent; treated by wedge resection.
 
 ### **Mnemonics**
@@ -163,4 +163,41 @@ The goal is local control while preserving joint function.
 5.  **E**xtended curettage (Treatment)
 
 ---
-**Previous:** [[Ewing's Sarcoma]]  **Next:** [[Multiple Myeloma]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

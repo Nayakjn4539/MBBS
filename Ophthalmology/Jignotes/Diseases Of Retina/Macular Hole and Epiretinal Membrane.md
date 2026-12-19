@@ -1,28 +1,27 @@
 ---
 status: pending
-tags: [Macular_Hole, Epiretinal_Membrane, Retina, Ophthalmology, Vitrectomy, OCT, Metamorphopsia, Gass_Classification]
+tags: []
 subject: Ophthalmology
 topic: Diseases Of Retina
 up: 157
 ---
 
-# [[Diseases Of Retina]] > Macular Hole and Epiretinal Membrane
+# Macular Hole and Epiretinal Membrane
 
-# Macular Hole
 
 ### Definition
-A **Macular Hole** is a partial-thickness or full-thickness defect in the [[neurosensory retina]] involving the foveal region.
+A **Macular Hole** is a partial-thickness or full-thickness defect in the neurosensory retina involving the foveal region.
 
 ### Etiology and Risk Factors
 *   **Idiopathic/Senile (Most Common):** Accounts for 83% of cases. Typically affects females (F:M = 3:1) in the 6th–8th decade of life.
-*   **Trauma:** Blunt ocular trauma causing [[Commotio Retinae]] (Berlin's edema) can progress to a macular hole (5% of cases).
-*   **High Myopia:** Associated with [[pathological myopia]] and posterior staphyloma,.
-*   **Cystoid Macular Edema (CME):** Chronic CME can lead to the rupture of cystoid spaces causing a hole,.
+*   **Trauma:** Blunt ocular trauma causing Commotio Retinae (Berlin's edema) can progress to a macular hole (5% of cases).
+*   **High Myopia:** Associated with pathological myopia and posterior staphyloma.
+*   **Cystoid Macular Edema (CME):** Chronic CME can lead to the rupture of cystoid spaces causing a hole.
 *   **Vitreomacular Traction:** Persistent traction on the fovea.
 *   **Others:** Solar retinopathy, post-surgical, post-laser treatment, inflammation.
 
 ### Pathogenesis
-Idiopathic macular holes are primarily caused by tangential tractional forces exerted by the [[cortical vitreous]] on the foveal surface, often associated with an early or evolving [[Posterior Vitreous Detachment]] (PVD).
+Idiopathic macular holes are primarily caused by tangential tractional forces exerted by the cortical vitreous on the foveal surface, often associated with an early or evolving Posterior Vitreous Detachment (PVD).
 
 ### Clinical Features
 *   **Symptoms:**
@@ -33,7 +32,7 @@ Idiopathic macular holes are primarily caused by tangential tractional forces ex
 *   **Signs:**
     *   **Watzke-Allen Test:** A thin slit beam projected over the macula appears "broken" or "thinned" to the patient.
     *   **Amsler Grid:** Demonstrates central distortion or scotoma.
-    *   **Fundoscopy:** Round, reddish spot at the fovea punched-out appearance. In Stage 3/4, a grey halo (cuff of [[subretinal fluid]]) surrounds the hole. Yellowish deposits may be seen at the base.
+    *   **Fundoscopy:** Round, reddish spot at the fovea punched-out appearance. In Stage 3/4, a grey halo (cuff of subretinal fluid) surrounds the hole. Yellowish deposits may be seen at the base.
 
 ### Gass Classification of Idiopathic Macular Holes
 This staging system is based on biomicroscopic findings and [[Optical Coherence Tomography]] (OCT).
@@ -44,7 +43,7 @@ This staging system is based on biomicroscopic findings and [[Optical Coherence 
 | **Stage 1b** | Occult Hole | Yellow ring at the fovea. | Progression of pseudocyst with a break in outer foveal layer. |
 | **Stage 2** | Small Full-Thickness Hole | Full-thickness defect **< 400 µm**. Can be central or eccentric. | Full-thickness break < 400 µm. |
 | **Stage 3** | Full-Thickness Hole | Hole size **> 400 µm** with a cuff of subretinal fluid. **No PVD** (No Weiss ring). | Full-thickness hole > 400 µm with partial vitreomacular adhesion. |
-| **Stage 4** | Full-Thickness Hole + PVD | Full-thickness hole with complete **[[Posterior Vitreous Detachment]]** (Weiss ring visible). | Large hole with posterior vitreous detached from disc and macula. |
+| **Stage 4** | Full-Thickness Hole + PVD | Full-thickness hole with complete **Posterior Vitreous Detachment** (Weiss ring visible). | Large hole with posterior vitreous detached from disc and macula. |
 
 > [!warning] Diagram Alert
 > Gass classification stages of Macular Hole showing vitreous traction and hole formation
@@ -65,9 +64,9 @@ This staging system is based on biomicroscopic findings and [[Optical Coherence 
 **2. Surgical Management (Pars Plana Vitrectomy):**
 *   **Indication:** Stage 2–4 holes of recent onset (<1 year) with VA < 6/24.
 *   **Procedure Steps:**
-    *   **[[Pars Plana Vitrectomy]] (PPV):** Removal of vitreous gel.
+    *   **Pars Plana Vitrectomy (PPV):** Removal of vitreous gel.
     *   **Posterior Hyaloid Removal:** Relieves traction.
-    *   **ILM Peeling:** Peeling of the [[Internal Limiting Membrane]] reduces tangential traction and improves closure rates.
+    *   **ILM Peeling:** Peeling of the Internal Limiting Membrane reduces tangential traction and improves closure rates.
     *   **Gas Tamponade:** Fluid-air exchange followed by injection of non-expansile gas (SF6 or C3F8).
     *   **Post-op Positioning:** Strict **prone positioning** (face down) for 1–2 weeks to keep the gas bubble against the macula.
 *   **Success Rate:** Anatomical closure in 80–90% of cases.
@@ -84,18 +83,18 @@ This staging system is based on biomicroscopic findings and [[Optical Coherence 
 # Epiretinal Membrane (ERM)
 
 ### Terminology
-Also known as **Macular Pucker**, **Cellophane Maculopathy**, **Preretinal Macular Fibrosis**, or **Surface Wrinkling Retinopathy**,.
+Also known as **Macular Pucker**, **Cellophane Maculopathy**, **Preretinal Macular Fibrosis**, or **Surface Wrinkling Retinopathy**.
 
 ### Etiology
-*   **Idiopathic (Senile):** Most common. Associated with aging and [[Posterior Vitreous Detachment]] (PVD).
+*   **Idiopathic (Senile):** Most common. Associated with aging and Posterior Vitreous Detachment (PVD).
 *   **Secondary Causes:**
-    *   Retinal vascular diseases (e.g., [[Diabetic Retinopathy]], [[Retinal Vein Occlusion]]).
+    *   Retinal vascular diseases (e.g., [[Diabetic Retinopathy]], Retinal Vein Occlusion).
     *   Post-surgical (Retinal detachment surgery, cryotherapy, photocoagulation).
-    *   Intraocular inflammation ([[Uveitis]]).
+    *   Intraocular inflammation ([[Anterior Uveitis|Uveitis]]).
     *   Trauma.
 
 ### Pathogenesis
-*   Proliferation of glial cells (astrocytes, hyalocytes) or retinal pigment epithelial cells on the inner surface of the retina (on the Internal Limiting Membrane),.
+*   Proliferation of glial cells (astrocytes, hyalocytes) or retinal pigment epithelial cells on the inner surface of the retina (on the Internal Limiting Membrane).
 *   Contraction of this membrane leads to wrinkling (puckering) of the underlying macula.
 
 ### Clinical Features
@@ -111,9 +110,46 @@ Also known as **Macular Pucker**, **Cellophane Maculopathy**, **Preretinal Macul
 ### Management
 1.  **Observation:** For mild cases with minimal symptoms or good visual acuity.
 2.  **Surgical Treatment:**
-    *   **[[Pars Plana Vitrectomy]] (PPV) with Membrane Peeling:**
+    *   **Pars Plana Vitrectomy (PPV) with Membrane Peeling:**
     *   Indicated when central vision is threatened or significantly impaired causing visual handicap (metamorphopsia).
     *   The epiretinal membrane is carefully dissected and peeled off the retinal surface using micro-forceps.
 
 ---
-**Previous:** [[Retinal Detachment]]  **Next:** [[Retinoblastoma]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

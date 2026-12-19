@@ -1,16 +1,16 @@
 ---
 status: pending
-tags: [forensic_ballistics, firearm_injuries, wound_ballistics, entry_wound, exit_wound, abrasion_collar, tattooing, medicolegal_autopsy]
+tags: []
 subject: Forensic Medicine
 topic: Firearms And Ballistics
 up: 101
 ---
 
-# [[Firearms And Ballistics]] > structure of wound caused due to firearm
+# structure of wound caused due to firearm
 
 ### **Structure of Firearm Wounds**
 
-The structure of a wound caused by a firearm depends heavily on the type of weapon ([[Rifled Firearm]] vs. [[Shotgun]]), the ammunition used, and most importantly, the **range of fire**. These injuries are broadly classified into **Entry Wounds** (Entrance/In-shot) and **Exit Wounds** (Out-shot).
+The structure of a wound caused by a firearm depends heavily on the type of weapon (Rifled Firearm vs. Shotgun), the ammunition used, and most importantly, the **range of fire**. These injuries are broadly classified into **Entry Wounds** (Entrance/In-shot) and **Exit Wounds** (Out-shot).
 
 ---
 
@@ -26,13 +26,13 @@ The entry wound is created when the projectile penetrates the skin. Its appearan
 #### **Specific Zones/Collars**
 These are pathognomonic of entry wounds.
 
-1.  **[[Grease Collar]] (Dirt Collar/Bullet Wipe):**
+1.  **Grease Collar (Dirt Collar/Bullet Wipe):**
     *   A black, ring-like margin at the immediate edge of the hole.
     *   **Cause:** The bullet wipes off grease, lubricants, and lead oxide from its surface onto the skin as it enters.
     *   **Location:** The innermost ring.
     *   **Forensic Significance:** Proves it is an entry wound. Absent if the bullet has passed through intermediate targets (e.g., clothing, bone).
 
-2.  **[[Abrasion Collar]] (Contusion Collar):**
+2.  **Abrasion Collar (Contusion Collar):**
     *   A reddish-brown, abraded zone surrounding the grease collar.
     *   **Cause:** The spinning bullet (gyroscopic action) rubs against and crushes the skin epidermis before perforating it.
     *   **Forensic Significance:**
@@ -52,9 +52,9 @@ The presence of secondary discharge products determines the range.
 
 | **Range** | **Distance** | **Key Features** |
 | :--- | :--- | :--- |
-| **Contact Shot** | Muzzle touching skin | • **Muzzle Impression ([[Werkgartner's Mark]]):** An imprint of the gun muzzle due to heat and recoil.<br>• **Blow-back Effect:** Gas expansion causes stellate/cruciate tearing of skin (especially over bone like the skull).<br>• **Cherry Red Color:** Tissues in the track appear pink due to Carbon Monoxide (Carboxyhemoglobin formation).<br>• No external tattooing (soot/powder is driven *inside* the wound). |
+| **Contact Shot** | Muzzle touching skin | • **Muzzle Impression (Werkgartner's Mark):** An imprint of the gun muzzle due to heat and recoil.<br>• **Blow-back Effect:** Gas expansion causes stellate/cruciate tearing of skin (especially over bone like the skull).<br>• **Cherry Red Color:** Tissues in the track appear pink due to Carbon Monoxide (Carboxyhemoglobin formation).<br>• No external tattooing (soot/powder is driven *inside* the wound). |
 | **Close Range** | Within flame reach (~6 inches) | • **Burning/Scorching:** Due to flame.<br>• **Singeing:** Burnt hair around the wound.<br>• **Cherry red musculature:** Due to CO. |
-| **Near/Intermediate** | ~6 inches to 2-3 feet | • **[[Blackening]] (Smudging):** Deposit of smoke/soot. *Can be wiped off*.<br>• **[[Tattooing]] (Stippling/Peppering):** Unburnt powder grains embed into the skin causing punctate abrasions. *Cannot be wiped off*. |
+| **Near/Intermediate** | ~6 inches to 2-3 feet | • **Blackening (Smudging):** Deposit of smoke/soot. *Can be wiped off*.<br>• **Tattooing (Stippling/Peppering):** Unburnt powder grains embed into the skin causing punctate abrasions. *Cannot be wiped off*. |
 | **Distant Range** | > 2-3 feet (Beyond powder reach) | • **Clean Wound:** Only the bullet hole, abrasion collar, and grease collar are visible.<br>• No burning, blackening, or tattooing.<br>• "Rat-hole" appearance may be seen in distant shotgun wounds. |
 
 **Mnemonic for Range Effects:** **F-S-P**
@@ -88,7 +88,7 @@ These occur when the bullet leaves the body.
 *   **Size:** Usually **larger** and more irregular than the entry wound (due to bullet deformation or tumbling).
 *   **Edges:** **Everted** (turned outward).
 *   **Absence:** No abrasion collar, grease collar, burning, blackening, or tattooing.
-*   **Exception - [[Shored Exit Wound]]:** If the exit site is supported by a tight belt, wall, or floor, the skin is slapped against the support, creating a false abrasion collar. This mimics an entry wound.
+*   **Exception - Shored Exit Wound:** If the exit site is supported by a tight belt, wall, or floor, the skin is slapped against the support, creating a false abrasion collar. This mimics an entry wound.
 
 **Comparison Table: Entry vs. Exit Wound**
 
@@ -113,7 +113,7 @@ Bone behaves like a brittle solid, aiding in determining direction.
 2.  **Exit in Skull:**
     *   **Inner Table:** Clean hole.
     *   **Outer Table:** Beveled/Cratered (External Beveling). The hole is larger on the outside.
-3.  **[[Keyhole Defect]]:**
+3.  **Keyhole Defect:**
     *   Caused when a bullet strikes the skull tangentially.
     *   Shows features of both entry and exit in a single defect.
 
@@ -132,8 +132,45 @@ Bone behaves like a brittle solid, aiding in determining direction.
     *   Caliber can be estimated from the entry wound size (roughly).
 *   **Range and Direction:**
     *   Determined by tattooing density and abrasion collar eccentricity.
-    *   **[[Kennedy Phenomenon]]:** Surgical alteration of a gunshot wound (e.g., suturing an entry wound) makes it look like a surgical incision, complicating medicolegal interpretation.
+    *   **Kennedy Phenomenon:** Surgical alteration of a gunshot wound (e.g., suturing an entry wound) makes it look like a surgical incision, complicating medicolegal interpretation.
 *   **X-Ray:** Mandatory in all firearm autopsies to locate the bullet, fragments, or estimate the angle of fire ("Lead snowstorm" appearance in high-velocity rounds).
 
 ---
-**Previous:** [[Characteristics of Firearm Wounds]]  **Next:** [[Distance of Fire determination]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

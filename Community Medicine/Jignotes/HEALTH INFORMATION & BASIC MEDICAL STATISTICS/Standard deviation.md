@@ -1,16 +1,16 @@
 ---
 status: pending
-tags: [Biostatistics, StandardDeviation, NormalDistribution, Variance, StandardError]
+tags: []
 subject: Community Medicine
 topic: HEALTH INFORMATION & BASIC MEDICAL STATISTICS
 up: 381
 ---
 
-# [[HEALTH INFORMATION & BASIC MEDICAL STATISTICS]] > Standard deviation
+# Standard deviation
 
 ### Standard Deviation (SD)
 
-**Standard Deviation** is the most frequently used and generally the most appropriate measure of **dispersion** (variability) in medical statistics. It measures the spread or scatter of individual observations around the **Mean** [[Arithmetic Mean]].
+**Standard Deviation** is the most frequently used and generally the most appropriate measure of **dispersion** (variability) in medical statistics. It measures the spread or scatter of individual observations around the **Mean** Arithmetic Mean.
 
 #### 1. Definition
 *   Technically defined as the **"Root-Mean-Square Deviation"**.
@@ -23,7 +23,7 @@ To calculate the SD of a series of observations:
 2.  **Find the Deviation** ($x - \bar{x}$) of each observation from the mean.
 3.  **Square the Deviations** $(x - \bar{x})^2$.
 4.  **Sum the Squares** $\sum(x - \bar{x})^2$.
-5.  **Calculate Variance:** Divide the sum by the number of observations minus one ($n-1$) for sample data. This value is called [[Variance]] ($s^2$).
+5.  **Calculate Variance:** Divide the sum by the number of observations minus one ($n-1$) for sample data. This value is called Variance ($s^2$).
 6.  **Square Root:** Take the square root of the variance to get the **Standard Deviation**.
 
 **Formula:**
@@ -52,9 +52,9 @@ In a **Normal Distribution** (Gaussian curve), the SD defines the limits of norm
 #### 5. Uses of Standard Deviation
 1.  **Summarizes Deviations:** It provides a single unit of variation for a large distribution.
 2.  **Defines Normality:** It helps determine the normal range of biological characteristics (e.g., Height, BP).
-3.  **Basis for Tests of Significance:** It is essential for calculating [[Standard Error]] (SE) and determining if differences between means are real or due to chance.
+3.  **Basis for Tests of Significance:** It is essential for calculating [[Community Medicine/Jignotes/HEALTH INFORMATION & BASIC MEDICAL STATISTICS/Standard error]] (SE) and determining if differences between means are real or due to chance.
 4.  **Sample Size Calculation:** It helps in finding the suitable size of a sample for valid conclusions.
-5.  **Comparison:** It is used to calculate the [[Coefficient of Variation]] to compare variability between two different units of measurement.
+5.  **Comparison:** It is used to calculate the Coefficient of Variation to compare variability between two different units of measurement.
 
 ---
 ### Clinical Relevance
@@ -69,4 +69,41 @@ To remember the area coverage under the normal curve:
 *   **3** SD covers **99.7%** (Three - Nine - Nine)
 
 ---
-**Previous:** [[Uses of standard deviation]]  **Next:** [[Community Medicine/Jignotes/HEALTH INFORMATION & BASIC MEDICAL STATISTICS/Measures of dispersion]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

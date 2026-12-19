@@ -6,11 +6,9 @@ topic: Diseases Of Conjunctiva
 up: 48
 ---
 
-# [[Diseases Of Conjunctiva]] > Acute Hemorrhagic Conjunctivitis
-
 # Acute Hemorrhagic Conjunctivitis (AHC)
 
-**Acute Hemorrhagic Conjunctivitis** (AHC), also known as **Apollo Conjunctivitis** or **Epidemic Hemorrhagic Conjunctivitis**, is a highly contagious viral infection of the [[conjunctiva]] characterized by multiple conjunctival hemorrhages, hyperemia, and mild follicular hyperplasia.
+**Acute Hemorrhagic Conjunctivitis** (AHC), also known as **Apollo Conjunctivitis** or **Epidemic Hemorrhagic Conjunctivitis**, is a highly contagious viral infection of the conjunctiva characterized by multiple conjunctival hemorrhages, hyperemia, and mild follicular hyperplasia.
 
 ### Etiology
 AHC is primarily caused by **RNA viruses** belonging to the **Picornavirus** group.
@@ -35,13 +33,13 @@ The disease usually follows a short, self-limiting course of **5–7 days**.
 *   **Pain:** Foreign body sensation to severe pain.
 *   **Discharge:** Profuse **watery discharge** (serous).
 *   **Visual disturbance:** Transient blurring of vision may occur.
-*   **Others:** Redness, mild [[photophobia]], and lid swelling.
+*   **Others:** Redness, mild photophobia, and lid swelling.
 
 #### Signs
 1.  **Conjunctival Hyperemia:** Marked congestion and chemosis (edema of the bulbar conjunctiva).
 2.  **Subconjunctival Hemorrhages (SCH):**
     *   This is the hallmark sign.
-    *   Initially appears as petechial hemorrhages in the [[bulbar conjunctiva]].
+    *   Initially appears as petechial hemorrhages in the bulbar conjunctiva.
     *   These can coalesce to form large diffuse hemorrhages, often starting superiorly and spreading.
 3.  **Follicular Reaction:** Mild follicular hyperplasia is typically seen in the palpebral conjunctiva (lower fornix).
 4.  **Lid Edema:** Eyelids are often swollen.
@@ -51,8 +49,8 @@ The disease usually follows a short, self-limiting course of **5–7 days**.
 > Clinical image showing a red eye with discrete patches of bright red subconjunctival hemorrhage on the bulbar conjunctiva and watery discharge
 
 #### Corneal Involvement
-*   **Epithelial Keratitis:** Fine [[superficial punctate keratitis]] (SPK) may occur.
-*   Corneal involvement is generally mild compared to [[epidemic keratoconjunctivitis]] (EKC).
+*   **Epithelial Keratitis:** Fine superficial punctate keratitis (SPK) may occur.
+*   Corneal involvement is generally mild compared to epidemic keratoconjunctivitis (EKC).
 
 ### Diagnosis
 Diagnosis is primarily **clinical**, based on the rapid onset, epidemic nature, and characteristic presence of hemorrhages.
@@ -88,8 +86,43 @@ Because the incubation period is very short (1–2 days) and the virus is highly
 *   **Landed:** **L**mphadenopathy (pre-auricular).
 *   **Fast:** Very short incubation (1-2 days) and rapid spread.
 
----
-tags: #Acute_Hemorrhagic_Conjunctivitis #Apollo_Conjunctivitis #Enterovirus_70 #Coxsackie_A24 #Subconjunctival_Hemorrhage #Picornavirus #Eye_Infections
 
 ---
-**Previous:** [[Adenoviral Conjunctivitis]]  **Next:** [[Follicular Conjunctivitis]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

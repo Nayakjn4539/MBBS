@@ -1,32 +1,32 @@
 ---
 status: pending
-tags: [AEFI, Immunization_Safety, Programmatic_Errors, Vaccine_Pharmacovigilance, Public_Health]
+tags: []
 subject: Community Medicine
 topic: PRINCIPLES OF EPIDEMIOLOGY
 up: 48
 ---
 
-# [[PRINCIPLES OF EPIDEMIOLOGY]] > AEFI include events beyond side effects of vaccines
+# AEFI include events beyond side effects of vaccines
 
 ### **Introduction to AEFI: Beyond Side Effects**
 
-In medical epidemiology, it is a fundamental error to equate an [[Adverse Event Following Immunization (AEFI)]] solely with the side effects of a vaccine. An AEFI is defined as **any untoward medical occurrence** which follows immunization and which **does not necessarily have a causal relationship** with the usage of the vaccine,.
+In medical epidemiology, it is a fundamental error to equate an Adverse Event Following Immunization (AEFI) solely with the side effects of a vaccine. An AEFI is defined as **any untoward medical occurrence** which follows immunization and which **does not necessarily have a causal relationship** with the usage of the vaccine.
 
 The event may be any unfavorable or unintended sign, abnormal laboratory finding, symptom, or disease. The key concept to grasp is **Temporality vs. Causality**: just because an event occurred *after* vaccination does not mean it was *caused* by the vaccine.
 
 ### **Classification of AEFI**
 
-The [[Council for International Organizations of Medical Sciences (CIOMS)]] and WHO revised the classification (2012) to categorize these events based on their specific cause. Only the first two categories below represent actual "side effects" or issues with the vaccine itself.
+The Council for International Organizations of Medical Sciences (CIOMS) and WHO revised the classification (2012) to categorize these events based on their specific cause. Only the first two categories below represent actual "side effects" or issues with the vaccine itself.
 
 > [!warning] Diagram Alert
 > Flowchart showing the 5 categories of AEFI stemming from a central node
 
 | **Category** | **Description** | **Example** |
 | :--- | :--- | :--- |
-| **1. Vaccine Product-related Reaction** | An event caused by the inherent properties of the vaccine. This is what is traditionally called a **"side effect."** | Extensive limb swelling following [[DTP vaccination]]. |
+| **1. Vaccine Product-related Reaction** | An event caused by the inherent properties of the vaccine. This is what is traditionally called a **"side effect."** | Extensive limb swelling following DTP vaccination. |
 | **2. Vaccine Quality Defect-related Reaction** | An event caused by a defect in the vaccine product (manufacturing or administration device defect). | Failure to completely inactivate the virus during manufacturing (e.g., Cutter incident leading to paralytic polio)., |
 | **3. Immunization Error-related Reaction** | An event caused by inappropriate handling, prescribing, or administration. These are **preventable** and often called **Programmatic Errors**. | Transmission of infection by a non-sterile injection; abscess due to wrong technique. |
-| **4. Immunization Anxiety-related Reaction** | An event arising from anxiety about the immunization, not the vaccine itself. | [[Vasovagal syncope]] (fainting) in an adolescent during or after vaccination. |
+| **4. Immunization Anxiety-related Reaction** | An event arising from anxiety about the immunization, not the vaccine itself. | [[Adverse events following immnunization\|Vasovagal syncope]] (fainting) in an adolescent during or after vaccination. |
 | **5. Coincidental Event** | An event that happens after immunization but is caused by something else. It is only **temporally associated**. | A fever occurs after vaccination but is actually caused by underlying [[Malaria]] or [[Pneumonia]]. |
 
 ---
@@ -38,12 +38,12 @@ To fully answer the question, we must focus on categories 3, 4, and 5, which pro
 #### **1. Immunization Error-Related Reactions (Programmatic Errors)**
 These are the most common source of AEFI clusters and are entirely preventable. They result from human or system error, not vaccine toxicity.
 
-*   **Non-sterile injection:** Can lead to local abscesses, sepsis, or transmission of [[Blood-borne viruses]] (HIV, HBV, HCV).
+*   **Non-sterile injection:** Can lead to local abscesses, sepsis, or transmission of Blood-borne viruses (HIV, HBV, HCV).
 *   **Reconstitution errors:**
     *   Using the wrong diluent (can cause toxic shock).
     *   Using a drug (like insulin or muscle relaxant) instead of a diluent due to similar vial appearance.
 *   **Wrong route/site:** Injecting [[BCG vaccine]] subcutaneously instead of intradermally can cause severe local reactions or lymphadenitis.
-*   **Cold Chain Failures:** Freezing vaccines that are freeze-sensitive (like DPT or Hepatitis B) causing sterile abscesses due to aluminum adjuvant precipitation,.
+*   **Cold Chain Failures:** Freezing vaccines that are freeze-sensitive (like DPT or Hepatitis B) causing sterile abscesses due to aluminum adjuvant precipitation.
 
 #### **2. Immunization Anxiety-Related Reactions**
 This is a physiological response to fear, not a toxicological response to the chemical.
@@ -53,7 +53,7 @@ This is a physiological response to fear, not a toxicological response to the ch
 
 #### **3. Coincidental Events**
 Vaccines are often given to infants and children during the exact age window when other common illnesses (infections, congenital anomalies becoming apparent) occur.
-*   **Chance Association:** If a child is vaccinated in the morning and develops high fever from a pre-existing viral infection in the evening, the fever is an AEFI (temporally related) but is *coincidental* (not causally related),.
+*   **Chance Association:** If a child is vaccinated in the morning and develops high fever from a pre-existing viral infection in the evening, the fever is an AEFI (temporally related) but is *coincidental* (not causally related).
 *   **Importance:** Distinguishing these is vital to maintain public confidence in immunization programs.
 
 ---
@@ -79,4 +79,41 @@ To remember the **5 Categories** of AEFI (**V**accine product, **Q**uality defec
 *   **Public Trust:** Misidentifying a coincidental event (like a SIDS death occurring days after vaccination) as a vaccine side effect can destroy public trust and lead to disease outbreaks (e.g., the Measles resurgence).
 
 ---
-**Previous:** [[Carrier stage of a disease is not amenable to control]]  **Next:** [[Interpretation of false negatives of a screening test]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

@@ -1,19 +1,17 @@
 ---
 status: pending
-tags: [Osteomalacia, Loosers_Zones, Metabolic_Bone_Disease, Vitamin_D_Deficiency, Pseudofractures, Orthopedics]
+tags: []
 subject: Orthopaedics
 topic: Metabolic Bone Diseases
 up: 134
 ---
 
-# [[Metabolic Bone Diseases]] > Osteomalacia
-
 # Osteomalacia
 
 ### Definition
-[[Osteomalacia]] is a generalized metabolic bone disease characterized by the softening of bones due to defective **mineralization** of the organic matrix ([[osteoid]]). It is the adult equivalent of [[Rickets]] (which occurs in the growing skeleton).
+Osteomalacia is a generalized metabolic bone disease characterized by the softening of bones due to defective **mineralization** of the organic matrix ([[osteoid]]). It is the adult equivalent of [[Rickets]] (which occurs in the growing skeleton).
 
-Unlike [[Osteoporosis]], where there is a decrease in the absolute mass of bone (both matrix and mineral), [[Osteomalacia]] presents with a normal amount of bone matrix but insufficient mineral deposition (low calcium/phosphorus ratio).
+Unlike [[Osteoporosis]], where there is a decrease in the absolute mass of bone (both matrix and mineral), Osteomalacia presents with a normal amount of bone matrix but insufficient mineral deposition (low calcium/phosphorus ratio).
 
 ---
 
@@ -35,11 +33,11 @@ The condition is primarily caused by a deficiency in [[Vitamin D]] or a disturba
 ---
 
 ### Pathophysiology
-1.  Deficiency of active [[Vitamin D]] ([[Calcitriol]]).
+1.  Deficiency of active Vitamin D ([[1,25-Dihydroxycholecalciferol|Calcitriol]]).
 2.  Reduced absorption of **Calcium** and **Phosphate** from the gut.
 3.  Low serum calcium stimulates the [[Parathyroid Gland]] (Secondary [[Hyperparathyroidism]]).
-4.  [[Parathyroid Hormone (PTH)]] increases, causing mobilization of calcium from bone and phosphaturia (loss of phosphate in urine).
-5.  **Result:** The [[calcium-phosphate product]] in the blood drops below the critical level required for precipitation.
+4.  Parathyroid Hormone (PTH) increases, causing mobilization of calcium from bone and phosphaturia (loss of phosphate in urine).
+5.  **Result:** The calcium-phosphate product in the blood drops below the critical level required for precipitation.
 6.  **Bone Histology:** Osteoblasts continue to produce collagen (osteoid), but it fails to calcify. This leads to the accumulation of wide, unmineralized **osteoid seams**.
 
 ---
@@ -64,10 +62,10 @@ Also known as **Pseudofractures** or **Milkman's Fractures**. These are pathogno
 *   **Appearance:** Narrow, radiolucent bands running perpendicular to the cortex. They are often symmetrical and may have sclerotic margins.
 *   **Pathology:** These represent stress fractures that have been repaired by fibrous tissue (osteoid) but have failed to mineralize.
 *   **Common Locations:**
-    *   [[Axillary border of scapula]].
-    *   [[Ribs]].
-    *   [[Pubic rami]].
-    *   Medial cortex of the [[Femoral neck]].
+    *   Axillary border of scapula.
+    *   Ribs.
+    *   Pubic rami.
+    *   Medial cortex of the Femoral neck.
     *   Ischium.
 
 > [!warning] Diagram Alert
@@ -100,8 +98,8 @@ If a patient presents with generalized body pain and the labs show **High ALP** 
 The goal is to replenish mineral stores and correct the underlying deficiency.
 
 1.  **Vitamin D Supplementation:**
-    *   Daily administration of Vitamin D (e.g., 2000–5000 IU) or therapeutic doses of [[Cholecalciferol]] (600,000 IU) followed by maintenance.
-    *   Active metabolites ([[Calcitriol]]) are required for patients with renal osteodystrophy.
+    *   Daily administration of Vitamin D (e.g., 2000–5000 IU) or therapeutic doses of Cholecalciferol (600,000 IU) followed by maintenance.
+    *   Active metabolites (Calcitriol) are required for patients with renal osteodystrophy.
 2.  **Calcium Supplementation:** Essential to mineralize the osteoid.
 3.  **Treat Underlying Cause:** E.g., gluten-free diet for celiac disease.
 4.  **Monitoring:** Treatment response is monitored by a drop in Alkaline Phosphatase levels and healing of Looser's zones on X-ray.
@@ -117,4 +115,41 @@ The goal is to replenish mineral stores and correct the underlying deficiency.
 *   **N**eck of Femur
 
 ---
-**Previous:** [[Rickets]]  **Next:** [[Osteoporosis]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

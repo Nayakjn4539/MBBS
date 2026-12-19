@@ -1,20 +1,19 @@
 ---
 status: pending
-tags: [PerthesDisease, LCPD, PediatricOrthopaedics, AvascularNecrosis, HipPathology, OrthopaedicRadiology, CatterallClassification]
+tags: []
 subject: Orthopaedics
 topic: Pediatric Orthopaedics
 up: 146
 ---
 
-# [[Pediatric Orthopaedics]] > Perthes Disease
 
 # Perthes Disease (Legg-Calvé-Perthes Disease)
 
 ### Definition and Nomenclature
-[[Legg-Calvé-Perthes disease]] (LCPD) is a self-limiting, idiopathic condition characterized by **[[avascular necrosis]]** of the [[femoral head]] epiphysis in children, leading to bone death, resorption, and eventual re-ossification.
+Legg-Calvé-Perthes disease (LCPD) is a self-limiting, idiopathic condition characterized by **[[avascular necrosis]]** of the femoral head epiphysis in children, leading to bone death, resorption, and eventual re-ossification.
 
 **Synonyms:**
-*   [[Coxa plana]] (Flattened head)
+*   Coxa plana (Flattened head)
 *   Pseudocoxalgia
 *   Osteochondritis deformans juvenilis
 
@@ -33,7 +32,7 @@ The disease is a local, self-healing disorder that typically spans **2 to 4 year
 > Timeline of Perthes Disease stages showing Ischemia -> Revascularization -> Healing
 
 #### Pathological Stages
-1.  **Stage of Ischaemia/Bone Death:** Disruption of blood supply leads to infarction. The bony [[epiphysis]] dies but looks normal on plain X-ray initially. Growth stops.
+1.  **Stage of Ischaemia/Bone Death:** Disruption of blood supply leads to infarction. The bony epiphysis dies but looks normal on plain X-ray initially. Growth stops.
 2.  **Stage of Revascularization and Repair:** New blood vessels invade the necrotic bone. Dead trabeculae are resorbed (fragmentation) and replaced by fibrous tissue and new woven bone (creeping substitution).
 3.  **Stage of Distortion/Remodeling:** The bone heals, but the shape may be altered (coxa plana/magna) depending on the biological plasticity and mechanical forces.
 
@@ -44,7 +43,7 @@ This system divides the disease evolution into four distinct stages visible on X
 
 | Stage | Name | Radiological Features | Clinical Correlation |
 | :--- | :--- | :--- | :--- |
-| **I** | **Initial / Avascular Necrosis** | • **[[Waldenstrom's sign]]**: Widening of the medial joint space (earliest sign).<br>• Increased density (sclerosis) of the epiphysis.<br>• Subchondral fracture line (**[[Crescent sign]]**) may be visible. | Synovitis, limping, pain. |
+| **I** | **Initial / Avascular Necrosis** | • **Waldenstrom's sign**: Widening of the medial joint space (earliest sign).<br>• Increased density (sclerosis) of the epiphysis.<br>• Subchondral fracture line (**Crescent sign**) may be visible. | Synovitis, limping, pain. |
 | **II** | **Fragmentation** | • Epiphysis appears fragmented and shrunken.<br>• Areas of radiolucency (resorption) mixed with sclerosis.<br>• "Head within a head" appearance. | Most active phase; highest risk of deformity. |
 | **III** | **Reossification / Regeneration** | • New bone formation begins.<br>• Density normalizes.<br>• Head shape starts to redefine. | Healing phase. |
 | **IV** | **Healed / Residual** | • Complete re-ossification.<br>• No avascular or fragmented areas.<br>• Residual deformity may be present (Coxa magna, Coxa plana, mushroom-shaped head). | Asymptomatic or residual stiffness. |
@@ -73,7 +72,7 @@ Based on the height of the lateral pillar of the epiphysis during the fragmentat
 *   **Group C:** Loss of > 50% of the lateral pillar height (Poor prognosis).
 
 #### 3. Salter-Thompson Classification
-Based on the extent of the **[[subchondral fracture]]** (crescent sign).
+Based on the extent of the **subchondral fracture** (crescent sign).
 *   **Group A:** Fracture involves < 50% of the head (Good prognosis).
 *   **Group B:** Fracture involves > 50% of the head (Poor prognosis).
 
@@ -91,11 +90,11 @@ Based on the extent of the **[[subchondral fracture]]** (crescent sign).
     *   Aggravated by activity, relieved by rest.
 
 #### Physical Signs
-*   **Gait:** **[[Antalgic gait]]** (painful) or **Trendelenburg gait** (due to abductor weakness in late stages).
+*   **Gait:** **Antalgic gait** (painful) or **Trendelenburg gait** (due to abductor weakness in late stages).
 *   **Muscle Wasting:** Atrophy of the thigh (quadriceps) and gluteal muscles.
 *   **Tenderness:** Anterior hip joint tenderness (Scarpa's triangle).
 *   **Range of Motion (ROM):**
-    *   **Limitation of [[Abduction]] and [[Internal Rotation]]** is characteristic.
+    *   **Limitation of Abduction and Internal Rotation** is characteristic.
     *   In the stage of synovitis, the hip is held in flexion, abduction, and lateral rotation (position of ease).
     *   In later stages, fixed flexion deformity or adduction contracture may develop.
 *   **Limb Length Discrepancy:** Supratrochanteric shortening (limb shortening) due to collapse of the femoral head.
@@ -122,7 +121,44 @@ Described by **Catterall**, these are radiological signs present during the acti
     *   **Age of onset:** Younger children (<6 years) have a better prognosis due to higher remodeling potential. Older children (>9 years) have a worse prognosis.
     *   **Gender:** Girls have a worse prognosis (less time for remodeling before skeletal maturity).
     *   **Head Involvement:** Catterall III/IV or Herring C have poorer outcomes.
-    *   **Containment:** Loss of containment (subluxation) leads to deformity (Coxa Magna/Plana) and early **[[secondary osteoarthritis]]**.
+    *   **Containment:** Loss of containment (subluxation) leads to deformity (Coxa Magna/Plana) and early **secondary osteoarthritis**.
 
 ---
-**Previous:** [[Management of DDH]]  **Next:** [[Slipped Capital Femoral Epiphysis]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

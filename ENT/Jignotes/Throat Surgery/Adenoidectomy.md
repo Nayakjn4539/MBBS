@@ -1,27 +1,25 @@
 ---
 status: pending
-tags: [Adenoidectomy, Nasopharyngeal_tonsil, Waldeyers_ring, Rose_position, St_Clair_Thomson_curette, Obstructive_Sleep_Apnea, Otitis_Media_with_Effusion, Grisel_syndrome, Velopharyngeal_insufficiency, ENT_surgery]
+tags: []
 subject: ENT
 topic: Throat Surgery
 up: 175
 ---
 
-# [[Throat Surgery]] > Adenoidectomy
-
-### **Adenoidectomy**
+# Adenoidectomy
 
 **Definition**
-[[Adenoidectomy]] is the surgical removal of the [[nasopharyngeal tonsil]] (adenoids). It is one of the most common surgical procedures performed in pediatric otorhinolaryngology, often combined with [[tonsillectomy]] (adenotonsillectomy).
+Adenoidectomy is the surgical removal of the nasopharyngeal tonsil (adenoids). It is one of the most common surgical procedures performed in pediatric otorhinolaryngology, often combined with [[tonsillectomy]] (adenotonsillectomy).
 
 **Applied Anatomy of Adenoids**
 *   **Location:** Subepithelial collection of lymphoid tissue situated at the junction of the roof and posterior wall of the [[nasopharynx]].
-*   **Structure:** Composed of vertical ridges of lymphoid tissue separated by deep clefts. Unlike [[palatine tonsils]], adenoids have **no capsule** and **no crypts**.
+*   **Structure:** Composed of vertical ridges of lymphoid tissue separated by deep clefts. Unlike palatine tonsils, adenoids have **no capsule** and **no crypts**.
 *   **Epithelium:** Covered by ciliated pseudostratified columnar epithelium (respiratory epithelium), with patches of stratified squamous epithelium.
 *   **Growth Cycle:** Present at birth, physiological enlargement occurs up to 6 years (immunologically active age), then atrophy starts at puberty and usually disappears by age 20.
 *   **Blood Supply:**
-    *   Ascending palatine branch of [[facial artery]].
+    *   Ascending palatine branch of facial artery.
     *   Ascending pharyngeal artery.
-    *   Pharyngeal branch of [[maxillary artery]].
+    *   Pharyngeal branch of maxillary artery.
     *   Ascending cervical branch of inferior thyroid artery.
 
 > [!warning] Diagram Alert
@@ -39,7 +37,7 @@ Enlarged adenoids act as a space-occupying lesion in the nasopharynx and a focus
 
 **2. Aural Symptoms**
 *   **Eustachian Tube Dysfunction:** Adenoid mass blocks the [[Eustachian tube]] orifice.
-*   **Otitis Media:** Recurrent acute otitis media (AOM) or [[Otitis Media with Effusion]] (OME/Glue ear) leading to conductive hearing loss.
+*   **Otitis Media:** Recurrent acute otitis media (AOM) or Otitis Media with Effusion (OME/Glue ear) leading to conductive hearing loss.
 
 **3. General Symptoms and Facies**
 *   **Adenoid Facies:** Characteristic appearance due to chronic nasal obstruction and mouth breathing.
@@ -48,7 +46,7 @@ Enlarged adenoids act as a space-occupying lesion in the nasopharynx and a focus
     *   High arched palate.
     *   Crowding of upper teeth (malocclusion).
     *   Hitched up upper lip.
-*   **Sleep Apnea:** Snoring and [[Obstructive Sleep Apnea]] (OSA).
+*   **Sleep Apnea:** Snoring and Obstructive Sleep Apnea (OSA).
 *   **Cor Pulmonale:** Pulmonary hypertension due to long-standing airway obstruction (rare).
 
 ---
@@ -66,16 +64,16 @@ Enlarged adenoids act as a space-occupying lesion in the nasopharynx and a focus
 
 | Category | Specific Indications |
 | :--- | :--- |
-| **Obstruction** | • [[Obstructive Sleep Apnea]] (OSA) syndrome.<br>• Chronic mouth breathing and snoring.<br>• [[Adenoid facies]] and dental malocclusion.<br>• Speech abnormalities ([[Rhinolalia clausa]]). |
-| **Infection** | • Recurrent [[rhinosinusitis]] despite medical therapy.<br>• Purulent adenoiditis.<br>• Chronic adenoiditis acting as a septic focus. |
-| **Otologic** | • [[Otitis Media with Effusion]] (OME) persisting > 3 months (often combined with grommet insertion).<br>• Recurrent acute [[otitis media]].<br>• Recurrent ear discharge in benign [[CSOM]]. |
+| **Obstruction** | • Obstructive Sleep Apnea (OSA) syndrome.<br>• Chronic mouth breathing and snoring.<br>• [[Adenoids\|Adenoid facies]] and dental malocclusion.<br>• Speech abnormalities (Rhinolalia clausa). |
+| **Infection** | • Recurrent rhinosinusitis despite medical therapy.<br>• Purulent adenoiditis.<br>• Chronic adenoiditis acting as a septic focus. |
+| **Otologic** | • Otitis Media with Effusion (OME) persisting > 3 months (often combined with grommet insertion).<br>• Recurrent acute [[otitis media]].<br>• Recurrent ear discharge in benign [[Chronic Suppurative Otitis Media\|CSOM]]. |
 
 ---
 
 ### **Contraindications**
 
 **Absolute**
-*   **Cleft Palate:** Overt cleft palate or **[[Submucous cleft palate]]** (bifid uvula). Removal causes **[[Velopharyngeal insufficiency]]** (VPI), leading to hypernasal speech and nasal regurgitation.
+*   **Cleft Palate:** Overt cleft palate or **Submucous cleft palate** (bifid uvula). Removal causes **Velopharyngeal insufficiency** (VPI), leading to hypernasal speech and nasal regurgitation.
 *   **Acute Infection:** Surgery should be deferred until infection resolves.
 *   **Bleeding Disorders:** Hemophilia, leukemia, purpura.
 
@@ -92,13 +90,13 @@ Enlarged adenoids act as a space-occupying lesion in the nasopharynx and a focus
 *   General Anesthesia (GA) with oral endotracheal intubation.
 
 **Position**
-*   **[[Rose’s position]]**: Patient supine with a sandbag under the shoulders to extend the neck. The head is stabilized on a head ring (preventing hyperextension).
+*   **Rose’s position**: Patient supine with a sandbag under the shoulders to extend the neck. The head is stabilized on a head ring (preventing hyperextension).
 
 **Techniques**
 1.  **Conventional Curettage (Cold Method):**
-    *   **Mouth Gag:** [[Boyle-Davis mouth gag]] inserted to open the mouth; tongue retracted.
+    *   **Mouth Gag:** Boyle-Davis mouth gag inserted to open the mouth; tongue retracted.
     *   **Palpation:** Digital examination of nasopharynx to assess size and rule out aberrant pulsations.
-    *   **Instrument:** **[[St. Clair Thomson adenoid curette]]** (with or without cage/guard).
+    *   **Instrument:** **St. Clair Thomson adenoid curette** (with or without cage/guard).
     *   **Procedure:** Curette is introduced behind the soft palate until it touches the posterior border of the nasal septum. With a sweeping movement, the adenoid mass is shaved off. A curette *without* a cage is used for lateral masses to avoid injury to the Eustachian tube.
     *   **Hemostasis:** Nasopharynx is packed with gauze packs for a few minutes.
 
@@ -118,14 +116,14 @@ Enlarged adenoids act as a space-occupying lesion in the nasopharynx and a focus
 *   **Hemorrhage:** Primary or Reactionary. Can be due to adenoid remnants or injury to aberrant vessels.
     *   *Management:* Postnasal packing or electrocoagulation under GA.
 *   **Injury to Adjacent Structures:**
-    *   **[[Eustachian tube]] orifice:** Leading to stenosis or OME.
+    *   **Eustachian tube orifice:** Leading to stenosis or OME.
     *   **Uvula/Soft Palate:** Accidental amputation or trauma.
     *   **Teeth/Lips:** Injury from the mouth gag.
 *   **Aspiration:** Blood or adenoid tissue causing airway obstruction (Coroner's clot).
 
 **Delayed**
 *   **Secondary Hemorrhage:** Rare, usually due to infection (5th–10th day).
-*   **[[Grisel’s Syndrome]] (Nasopharyngeal Torticollis):** Inflammatory subluxation of the atlanto-axial joint due to infection spreading from the pharynx to prevertebral muscles. Patient presents with stiff neck and tilted head.
+*   **Grisel’s Syndrome (Nasopharyngeal Torticollis):** Inflammatory subluxation of the atlanto-axial joint due to infection spreading from the pharynx to prevertebral muscles. Patient presents with stiff neck and tilted head.
 *   **Velopharyngeal Insufficiency (VPI):** Hypernasal speech (Rhinolalia Aperta) and nasal regurgitation. Common if submucous cleft was missed.
 *   **Nasopharyngeal Stenosis:** Scarring leading to narrowing.
 *   **Recurrence:** Regrowth of lymphoid tissue if removal was incomplete.
@@ -139,4 +137,41 @@ Enlarged adenoids act as a space-occupying lesion in the nasopharynx and a focus
 *   **A**cute infection / **A**nemia / **A**ge < 3 years
 
 ---
-**Previous:** [[Tonsillectomy]]  **Next:** [[Tracheostomy and procedures for airway management]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

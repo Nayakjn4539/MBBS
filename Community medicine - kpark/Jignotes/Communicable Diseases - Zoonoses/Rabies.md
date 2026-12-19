@@ -1,25 +1,22 @@
 ---
 status: pending
-tags: [Rabies, Hydrophobia, Zoonoses, PostExposureProphylaxis, NegriBodies, VaccinationSchedule, Lyssavirus, CommunicableDiseases]
+tags: []
 subject: Community medicine - kpark
 topic: Communicable Diseases - Zoonoses
 up: 72
 ---
-
-# [[Communicable Diseases - Zoonoses]] > Rabies
-
 # Rabies (Hydrophobia)
 
-Rabies is a rapidly progressive, acute viral infection of the central nervous system (encephalomyelitis) that is practically **100% fatal** once clinical symptoms appear. It is a major **[[Zoonotic Disease]]** transmitted from animals to humans.
+Rabies is a rapidly progressive, acute viral infection of the central nervous system (encephalomyelitis) that is practically **100% fatal** once clinical symptoms appear. It is a major **Zoonotic Disease** transmitted from animals to humans.
 
 ### 1. Epidemiological Determinants
 
 #### Agent Factors
-*   **Agent:** [[Lyssavirus type 1]] (Family: Rhabdoviridae).
+*   **Agent:** Lyssavirus type 1 (Family: Rhabdoviridae).
 *   **Structure:** Bullet-shaped, negative-sense **ssRNA** virus.
 *   **Resistance:** Killed by sunlight, heat, and standard disinfectants (soap, ethanol, iodine).
 *   **Virus Types:**
-    *   **Street Virus:** Freshly isolated from natural cases. Variable incubation period (20-60 days). Pathogenic to all mammals. Produces **[[Negri Bodies]]**.
+    *   **Street Virus:** Freshly isolated from natural cases. Variable incubation period (20-60 days). Pathogenic to all mammals. Produces **Negri Bodies**.
     *   **Fixed Virus:** Laboratory modified (serial brain-to-brain passage). Fixed/short incubation (4-6 days). Used for **vaccine production**. Does *not* form Negri bodies.
 
 #### Host Factors
@@ -29,7 +26,7 @@ Rabies is a rapidly progressive, acute viral infection of the central nervous sy
 
 #### Environmental Factors
 *   **Rabies Free Areas:** Australia, New Zealand, Japan, UK.
-*   **In India:** [[Lakshadweep]] and [[Andaman & Nicobar Islands]] are rabies-free.
+*   **In India:** Lakshadweep and Andaman & Nicobar Islands are rabies-free.
 
 ---
 
@@ -58,7 +55,7 @@ Rabies is a rapidly progressive, acute viral infection of the central nervous sy
 *   **Clinical Features:**
     1.  **Prodromal Phase:** Fever, malaise, and **tingling/pain at the site of the bite** (specific symptom).
     2.  **Acute Neurologic Phase:**
-        *   **[[Hydrophobia]]:** Fear of water. Spasms of pharyngeal muscles upon seeing/trying to drink water. **Pathognomonic**.
+        *   **Hydrophobia:** Fear of water. Spasms of pharyngeal muscles upon seeing/trying to drink water. **Pathognomonic**.
         *   **Aerophobia:** Fear of air drafts precipitating spasms.
         *   Excitation, hallucinations, aggression.
     3.  **Coma and Death:** Usually within 2–6 days of symptom onset due to respiratory paralysis.
@@ -78,11 +75,10 @@ Management relies on three pillars: Wound Care, Vaccination, and Immunoglobulin.
 #### Step 1: Local Wound Care (Immediate)
 *   **Flush and Wash:** Wash wound with plenty of soap and running water for at least **15 minutes**. This removes physical viral load.
 *   **Disinfect:** Apply Virucidal agents like Povidone-iodine, Alcohol, or Tincture.
-*   **Suturing:** **Avoid** suturing. If necessary, loose sutures only *after* infiltrating [[Rabies Immunoglobulin]].
+*   **Suturing:** **Avoid** suturing. If necessary, loose sutures only *after* infiltrating [[Rabies|Rabies Immunoglobulin]].
 *   **Others:** Tetanus toxoid and Antibiotics if indicated.
 
 #### Step 2: Categorization of Bite and Action Plan
-*(Crucial for Exam)*
 
 | Category | Type of Contact with Suspect Animal | Recommended Prophylaxis |
 | :--- | :--- | :--- |
@@ -96,7 +92,7 @@ Management relies on three pillars: Wound Care, Vaccination, and Immunoglobulin.
 
 ### 5. Vaccination Regimens
 
-**[[Anti-Rabies Vaccines (ARV)]]** are cell-culture vaccines (Potency $\ge$ 2.5 IU/dose).
+**Anti-Rabies Vaccines (ARV)** are cell-culture vaccines (Potency $\ge$ 2.5 IU/dose).
 
 #### Intramuscular (IM) Regimen (Essen Regimen)
 *   **Dose:** 0.5 ml or 1.0 ml (as per vial) into **Deltoid** (Never gluteal region).
@@ -137,4 +133,41 @@ Indicated for all **Category III** bites to neutralize virus at the wound site b
 > Flowchart of Wound Management -> Categorization -> Vaccine/RIG Decision
 
 ---
-**Previous:** [[Leishmaniasis]]  **Next:** [[Yellow Fever]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

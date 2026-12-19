@@ -1,27 +1,27 @@
 ---
 status: pending
-tags: [ICDS, Malnutrition, CommunityMedicine, MaternalChildHealth, GrowthMonitoring]
+tags: []
 subject: Community Medicine
 topic: HEALTH PROGRAMMES IN INDIA
 up: 212
 ---
 
-# [[HEALTH PROGRAMMES IN INDIA]] > A 2-year-old male child presented at the immunisation clinic with weight between 2SD and -3SD for his age. What measures will you take for his management under the ICDS scheme? Enumerate the beneficiaries under the scheme. Discuss the services provided under this scheme.
+# A 2-year-old male child presented at the immunisation clinic with weight between 2SD and -3SD for his age. What measures will you take for his management under the ICDS scheme? Enumerate the beneficiaries under the scheme. Discuss the services provided under this scheme.
 
 ### Management of the Child Under ICDS Scheme
 
 **Case Assessment:**
-A 2-year-old male child with weight between **-2SD and -3SD** falls into the **Yellow Zone** on the [[WHO Growth Chart]].
+A 2-year-old male child with weight between **-2SD and -3SD** falls into the **Yellow Zone** on the WHO Growth Chart.
 *   **Diagnosis:** **Moderately Underweight** (Mild to Moderate Malnutrition).
 *   **Target:** Prevent progression to Severe Acute Malnutrition (Red Zone/ < -3SD) and promote catch-up growth.
 
 **Management Measures:**
 
 1.  **Nutritional Support (Supplementary Nutrition):**
-    *   Since the child is < 3 years old, he should be provided with **[[Take Home Ration (THR)]]**.
+    *   Since the child is < 3 years old, he should be provided with **Take Home Ration (THR)**.
     *   **Nutritional Norms:** He must receive **500 Calories** and **12-15 grams of Protein** per day for 300 days in a year.
 2.  **Growth Monitoring:**
-    *   The [[Anganwadi Worker (AWW)]] must weigh the child **monthly** and plot the weight on the growth chart to monitor the trajectory.
+    *   The Anganwadi Worker (AWW) must weigh the child **monthly** and plot the weight on the growth chart to monitor the trajectory.
     *   **Goal:** Upward trend of the growth curve.
 3.  **Health Interventions:**
     *   **Deworming:** Administer **Albendazole** (400 mg or age-appropriate dose) if not given recently (biannual).
@@ -36,13 +36,13 @@ A 2-year-old male child with weight between **-2SD and -3SD** falls into the **Y
 
 ### Beneficiaries of the ICDS Scheme
 
-The **[[Integrated Child Development Services (ICDS)]]** scheme covers the following vulnerable groups:
+The **[[ICDS Scheme|Integrated Child Development Services (ICDS)]]** scheme covers the following vulnerable groups:
 
 1.  **Children:** Age 0 to 6 years.
 2.  **Pregnant Women.**
 3.  **Lactating Mothers.**
 4.  **Women:** Age 15–45 years (specifically for Nutrition and Health Education).
-5.  **Adolescent Girls:** Age 11–18 years (Under specific schemes like [[Kishori Shakti Yojana]] or SABLA linked with ICDS).
+5.  **Adolescent Girls:** Age 11–18 years (Under specific schemes like [[ICDS Scheme\|Kishori Shakti Yojana]] or SABLA linked with ICDS).
 
 ---
 
@@ -63,7 +63,7 @@ The ICDS delivers a **Package of Six Services** in an integrated manner to maxim
 
 | **Service** | **Target Group (Beneficiaries)** | **Service Provider** |
 | :--- | :--- | :--- |
-| **1. Supplementary Nutrition** | Children < 6 years, Pregnant & Lactating Mothers, Adolescent Girls | **[[Anganwadi Worker]] (AWW)** & Helper |
+| **1. Supplementary Nutrition** | Children < 6 years, Pregnant & Lactating Mothers, Adolescent Girls | **Anganwadi Worker (AWW)** & Helper |
 | **2. Immunization** | Children < 6 years, Pregnant Women | **ANM** / MO (AWW assists) |
 | **3. Health Check-up** | Children < 6 years, Pregnant & Lactating Mothers | **ANM** / MO / AWW |
 | **4. Referral Services** | Children < 6 years, Pregnant & Lactating Mothers | AWW / ANM / MO |
@@ -91,7 +91,43 @@ The ICDS delivers a **Package of Six Services** in an integrated manner to maxim
 
 **Note:** The Anganwadi Worker is the focal point for delivery, but services like Immunization and Health Check-ups are delivered by the Health System (ANM/MO) with support from the AWW.
 
----
 
 ---
-**Previous:** [[Role of IPV in polio eradication]]  **Next:** [[What is full form of ASHA Write down the eligibility criteria for selecting ASHA in West Bengal. Giv]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

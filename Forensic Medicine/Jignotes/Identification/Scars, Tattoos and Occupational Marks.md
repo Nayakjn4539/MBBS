@@ -1,17 +1,17 @@
 ---
-status: pending
-tags: [Identification, ForensicMedicine, Dermatology, Tattoos, Scars, Medicolegal]
+status: Done
+tags: []
 subject: Forensic Medicine
 topic: Identification
 up: 42
 ---
 
-# [[Identification]] > Scars, Tattoos and Occupational Marks
+# Scars, Tattoos and Occupational Marks
 
 ### **Scars**
 
 **Definition**
-A [[scar]] (Cicatrix) is a permanent fibrous tissue replacement resulting from the healing of a wound involving the loss of substance of the true skin ([[dermis]]).
+A [[Secondary Skin Lesions#Scar|scar]] (Cicatrix) is a permanent fibrous tissue replacement resulting from the healing of a wound involving the loss of substance of the true skin (dermis).
 *   **Key Feature:** Scars are devoid of hair follicles, sweat glands, sebaceous glands, and pigment. They are covered by epithelium.
 *   **Note:** Superficial injuries involving only the epidermis heal without scarring.
 
@@ -27,7 +27,7 @@ A [[scar]] (Cicatrix) is a permanent fibrous tissue replacement resulting from t
     *   **Corrosives:** Thin, parchment-like, or hypertrophic.
 3.  **Surgical Scars:** Linear with regular stitch marks on either side (railroad track appearance).
 4.  **Pathological Scars:** Resulting from diseases like smallpox, syphilis, chickenpox (pitted scars), tuberculosis (irregular, puckered).
-5.  **Physiological Scars:** [[Linea albicantes]] (Striae gravidarum) on the abdomen/thighs indicating previous pregnancy or obesity.
+5.  **Physiological Scars:** Linea albicantes (Striae gravidarum) on the abdomen/thighs indicating previous pregnancy or obesity.
 6.  **Vaccination Scars:** Circular, flat, or slightly depressed, usually on the deltoid region (left arm).
 
 **Age of Scars**
@@ -57,7 +57,7 @@ Estimating the age of a scar is crucial for linking it to a specific alleged inc
 ### **Tattoo Marks**
 
 **Definition**
-[[Tattoo marks]] are designs produced in the skin by making multiple small puncture wounds with needles dipped in coloring matter/dye. To be permanent, the dye must penetrate the **dermis**. If deposited only in the epidermis, it disappears as the skin desquamates.
+Tattoo marks are designs produced in the skin by making multiple small puncture wounds with needles dipped in coloring matter/dye. To be permanent, the dye must penetrate the **dermis**. If deposited only in the epidermis, it disappears as the skin desquamates.
 
 **Dyes Used in Tattoos**
 
@@ -109,7 +109,7 @@ Criminals often attempt to alter or remove tattoos to hide identity.
 ### **Occupational Marks**
 
 **Definition**
-[[Occupational marks]] are physical changes, stains, or callosities on the body resulting from the prolonged practice of a specific trade or occupation. They serve as valuable clues for identification, especially in unknown dead bodies.
+Occupational marks are physical changes, stains, or callosities on the body resulting from the prolonged practice of a specific trade or occupation. They serve as valuable clues for identification, especially in unknown dead bodies.
 
 **Common Occupational Marks**
 
@@ -130,4 +130,41 @@ Criminals often attempt to alter or remove tattoos to hide identity.
 2.  **Lifestyle Habits:** Gives insight into the socioeconomic status and daily habits of the deceased.
 
 ---
-**Previous:** [[other prints and methods]]  **Next:** [[Stack's Identification method and Gustafson's Method]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

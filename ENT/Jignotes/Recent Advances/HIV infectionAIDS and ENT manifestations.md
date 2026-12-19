@@ -1,16 +1,14 @@
 ---
 status: pending
-tags: [HIV, AIDS, Otorhinolaryngology, Kaposi_Sarcoma, Oral_Candidiasis, Hairy_Leukoplakia, Malignant_Otitis_Externa, Pneumocystis, Lymphadenopathy, Parotid_Cysts, ENT_Manifestations]
+tags: []
 subject: ENT
 topic: Recent Advances
 up: 186
 ---
 
-# [[Recent Advances]] > HIV infectionAIDS and ENT manifestations
-
 # HIV Infection/AIDS and ENT Manifestations
 
-[[Human Immunodeficiency Virus]] (HIV) is a retrovirus that targets the immune system, specifically the [[CD4+ T-lymphocytes]]. The resulting immunodeficiency predisposes the host to a wide array of opportunistic infections and neoplasms. Otorhinolaryngological symptoms are extremely common, with over **40–50%** of patients presenting initially with ENT complaints, and up to **80%** developing them during the disease.
+[[Human Immunodeficiency Virus]] (HIV) is a retrovirus that targets the immune system, specifically the CD4+ T-lymphocytes. The resulting immunodeficiency predisposes the host to a wide array of opportunistic infections and neoplasms. Otorhinolaryngological symptoms are extremely common, with over **40–50%** of patients presenting initially with ENT complaints, and up to **80%** developing them during the disease.
 
 ### Pathophysiology and Immunology
 *   **Agent:** HIV Type 1 (most common/pathogenic) and HIV Type 2.
@@ -26,12 +24,12 @@ up: 186
 Manifestations can affect the external, middle, and inner ear, as well as the facial nerve.
 
 #### 1. External Ear
-*   **[[Kaposi's Sarcoma]] (KS):** Can involve the concha, pinna, or external auditory canal (EAC). Appears as red-purple/violaceous non-blanching nodules or plaques,.
+*   **[[Vascular Anomalies|Kaposi's Sarcoma]] (KS):** Can involve the concha, pinna, or external auditory canal (EAC). Appears as red-purple/violaceous non-blanching nodules or plaques.
 *   **Seborrheic Dermatitis:** Common on the pinna and scalp.
-*   **[[Malignant Otitis Externa]] (Necrotizing Otitis Externa):**
+*   **Malignant Otitis Externa (Necrotizing Otitis Externa):**
     *   Typically seen in immunocompromised patients.
     *   **Organisms:** *Pseudomonas aeruginosa* (predominant) and *Aspergillus fumigatus*.
-    *   **Features:** Severe otalgia, otorrhea, granulation tissue on the floor of EAC, cranial nerve palsies,.
+    *   **Features:** Severe otalgia, otorrhea, granulation tissue on the floor of EAC, cranial nerve palsies.
 *   **Fungal Infections:** *Candida* and *Aspergillus* otitis externa are common.
 
 #### 2. Middle Ear
@@ -39,11 +37,11 @@ Manifestations can affect the external, middle, and inner ear, as well as the fa
     *   **Causes:** Eustachian tube dysfunction secondary to nasopharyngeal lymphoid hyperplasia (adenoid hypertrophy), recurrent viral infections, or nasopharyngeal neoplasms (KS or Lymphoma).
     *   **Management:** Ruling out nasopharyngeal mass is crucial. Myringotomy and grommet insertion may be required.
 *   **Acute Otitis Media (AOM):** Recurrent. Caused by common pathogens like *Strep. pneumoniae*, *H. influenzae*.
-*   **[[Pneumocystis carinii]] Mastoiditis:**
+*   **Pneumocystis carinii Mastoiditis:**
     *   Rare but distinct entity in AIDS.
     *   **Pathology:** Caused by *Pneumocystis jirovecii* (formerly *carinii*).
     *   **Clinical Features:** Otalgia, otorrhea, and hearing loss. Frequently presents with an **aural polyp** in the EAC.
-    *   **Diagnosis:** Biopsy of the polyp stained with Grocott-Gomori methenamine silver nitrate,.
+    *   **Diagnosis:** Biopsy of the polyp stained with Grocott-Gomori methenamine silver nitrate.
 
 #### 3. Inner Ear and Neuro-otology
 *   **[[Sensorineural Hearing Loss]] (SNHL):** Frequency ranges from 21–49%.
@@ -52,7 +50,7 @@ Manifestations can affect the external, middle, and inner ear, as well as the fa
 *   **Vertigo and Tinnitus:** Can result from CNS infections (encephalopathy) or medications.
 
 #### 4. Facial Nerve Paralysis
-*   **[[Ramsay Hunt Syndrome]] (Herpes Zoster Oticus):** Reactivation of Varicella Zoster Virus in the geniculate ganglion. Presents with severe pain, vesicles on concha/EAC, and facial palsy.
+*   **[[HSV Infection|Ramsay Hunt Syndrome]] (Herpes Zoster Oticus):** Reactivation of Varicella Zoster Virus in the geniculate ganglion. Presents with severe pain, vesicles on concha/EAC, and facial palsy.
 *   **Bell’s Palsy:** Can occur due to HIV seroconversion or direct neuropathic effects.
 
 ---
@@ -60,15 +58,15 @@ Manifestations can affect the external, middle, and inner ear, as well as the fa
 ### Nasal and Sinus Manifestations
 
 #### 1. Rhinitis
-*   **Allergic Rhinitis:** High prevalence due to polyclonal B-cell activation and increased IgE levels,.
+*   **Allergic Rhinitis:** High prevalence due to polyclonal B-cell activation and increased IgE levels.
 *   **Viral Rhinitis:** Herpetic lesions of the nose.
 
 #### 2. Rhinosinusitis
 *   Prevalence is high (20–68%). Can be acute, recurrent, or chronic.
 *   **Bacterial:** *Strep. pneumoniae*, *H. influenzae*, *Pseudomonas aeruginosa*, *Staph. aureus*.
 *   **Fungal:** *Aspergillus*, *Cryptococcus*, *Candida*.
-*   **Unusual Pathogens:** *Legionella pneumophila*, *Acanthamoeba*, *Cytomegalovirus* (CMV),.
-*   **[[Invasive Fungal Sinusitis]]:** Rapid tissue destruction, black eschar. Requires aggressive debridement,.
+*   **Unusual Pathogens:** *Legionella pneumophila*, *Acanthamoeba*, *Cytomegalovirus* (CMV).
+*   **Invasive Fungal Sinusitis:** Rapid tissue destruction, black eschar. Requires aggressive debridement.
 
 #### 3. Nasopharyngeal Lesions
 *   **Adenoidal Hypertrophy:** Common in adults with HIV (unlike immunocompetent adults). Due to reactive lymphoid hyperplasia. Can cause nasal obstruction and SOM.
@@ -81,11 +79,11 @@ Oral lesions are often the first sign of HIV infection and are markers of diseas
 
 | Condition | Etiology | Clinical Features | Treatment |
 | :--- | :--- | :--- | :--- |
-| **[[Oral Candidiasis]]** | *Candida albicans* | **Pseudomembranous (Thrush):** White curd-like plaques, removable.<br>**Erythematous:** Red patches (palate/tongue).<br>**Angular Cheilitis:** Fissures at mouth corners. | Clotrimazole, Fluconazole. |
-| **[[Hairy Leukoplakia]]** | [[Epstein-Barr Virus]] (EBV) | White, vertically corrugated, hairy lesions on **lateral borders of tongue**. Cannot be wiped off. Strongly predictive of AIDS progression. | High dose Acyclovir/Zidovudine (often regresses spontaneously),. |
+| **[[Candidiasis-Oral\|Oral Candidiasis]]** | *Candida albicans* | **Pseudomembranous (Thrush):** White curd-like plaques, removable.<br>**Erythematous:** Red patches (palate/tongue).<br>**Angular Cheilitis:** Fissures at mouth corners. | Clotrimazole, Fluconazole. |
+| **Hairy Leukoplakia** | [[Epstein-Barr Virus]] (EBV) | White, vertically corrugated, hairy lesions on **lateral borders of tongue**. Cannot be wiped off. Strongly predictive of AIDS progression. | High dose Acyclovir/Zidovudine (often regresses spontaneously). |
 | **Herpes Simplex** | HSV | Recurrent, painful vesicles and ulcers (gingivostomatitis). | Acyclovir. |
 | **Aphthous Ulcers** | Immune dysregulation | Giant, deep, painful ulcers. Persistent in severe immunodeficiency. | Steroids, Thalidomide. |
-| **[[Kaposi's Sarcoma]]** | HHV-8 | Red/purple/brown macules, plaques, or nodules. Common on **hard palate** and gingiva. | Radiotherapy, Chemotherapy, HAART. |
+| **Kaposi's Sarcoma** | HHV-8 | Red/purple/brown macules, plaques, or nodules. Common on **hard palate** and gingiva. | Radiotherapy, Chemotherapy, HAART. |
 | **Periodontal Disease** | Bacterial | Linear gingival erythema, Necrotizing Ulcerative Gingivitis (ANUG), Necrotizing Stomatitis. | Metronidazole, Debridement, Chlorhexidine. |
 
 > [!warning] Diagram Alert
@@ -104,7 +102,7 @@ Oral lesions are often the first sign of HIV infection and are markers of diseas
 *   **Neoplastic:** Lymphoma (NHL - rapidly enlarging, firm/rubbery nodes), Metastatic KS.
 
 #### 2. Salivary Glands (Parotid)
-*   **[[Benign Lymphoepithelial Cysts]]:** Characteristic of HIV. Present as bilateral, cystic, non-tender parotid enlargement. Associated with diffuse infiltrative lymphocytosis syndrome (DILS),.
+*   **Benign Lymphoepithelial Cysts:** Characteristic of HIV. Present as bilateral, cystic, non-tender parotid enlargement. Associated with diffuse infiltrative lymphocytosis syndrome (DILS).
     *   **Imaging:** CT/MRI shows multiple thin-walled cysts ("Swiss cheese" appearance).
 *   **Xerostomia:** Dry mouth due to glandular infiltration.
 
@@ -120,12 +118,12 @@ Oral lesions are often the first sign of HIV infection and are markers of diseas
 ### Diagnosis and Management
 
 #### Diagnostic Tests
-1.  **Screening:** [[ELISA]] (Sensitive).
-2.  **Confirmation:** [[Western Blot]] (Specific).
-3.  **Monitoring:** [[CD4 Count]] (predicts opportunistic risk) and Viral Load (PCR).
+1.  **Screening:** [[Enzyme-Linked Immunosorbent Assay|ELISA]] (Sensitive).
+2.  **Confirmation:** [[HIV  AIDS|Western Blot]] (Specific).
+3.  **Monitoring:** CD4 Count (predicts opportunistic risk) and Viral Load (PCR).
 
 #### Treatment Principles
-1.  **[[Highly Active Antiretroviral Therapy]] (HAART):** Combination of Nucleoside Reverse Transcriptase Inhibitors (NRTI), Non-Nucleoside RTIs (NNRTI), and Protease Inhibitors (PI). Restores immunity and reduces opportunistic infections.
+1.  **[[Ritonavir|Highly Active Antiretroviral Therapy]] (HAART):** Combination of Nucleoside Reverse Transcriptase Inhibitors (NRTI), Non-Nucleoside RTIs (NNRTI), and Protease Inhibitors (PI). Restores immunity and reduces opportunistic infections.
 2.  **Prophylaxis:** For opportunistic infections (e.g., Co-trimoxazole for *Pneumocystis*) based on CD4 levels.
 3.  **Universal Precautions:** For healthcare workers to prevent occupational transmission (risk from needle stick is ~0.3%).
 
@@ -148,4 +146,41 @@ Oral lesions are often the first sign of HIV infection and are markers of diseas
 *   **S**arcoma (Kaposi's)
 
 ---
-**Previous:** [[Hyper Baric oxygen therapy]]  **Next:** [[Diseases affecting the ear formation in utero]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

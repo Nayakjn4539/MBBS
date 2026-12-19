@@ -1,17 +1,15 @@
 ---
 status: pending
-tags: [Abortion, MTP_Act, Criminal_Abortion, Air_Embolism, Forensic_Toxicology, Sexual_Jurisprudence]
+tags: []
 subject: Forensic Medicine
 topic: Sexual Jurisprudence
 up: 151
 ---
 
-# [[Sexual Jurisprudence]] > Abortion
-
 ### **ABORTION**
 
 **Definition**
-*   **Medical:** The expulsion or extraction from its mother of an embryo or fetus weighing 500g or less (approximately 22 weeks gestation) when it is not capable of independent survival [[Viability]].
+*   **Medical:** The expulsion or extraction from its mother of an embryo or fetus weighing 500g or less (approximately 22 weeks gestation) when it is not capable of independent survival Viability.
 *   **Legal (India):** Premature expulsion of the fetus from the mother's womb at any time of pregnancy before the full term is completed.
 *   **Miscarriage:** Legally synonymous with abortion.
 
@@ -20,7 +18,7 @@ up: 151
 ### **Classification**
 1.  **Natural (Spontaneous):** Due to pathology in the mother or fetus (e.g., chromosomal defects, infections, trauma).
 2.  **Artificial (Induced):**
-    *   **Legal:** [[Medical Termination of Pregnancy (MTP) Act]].
+    *   **Legal:** Medical Termination of Pregnancy (MTP) Act.
     *   **Illegal:** [[Criminal Abortion]].
 
 ---
@@ -37,13 +35,13 @@ This Act legalizes abortion in India under specific conditions to protect matern
 5.  **E**nvironmental: Lunacy or environmental factors.,
 
 #### **Rules and Regulations (MTP Act)**
-| Feature | Requirement | Source |
-| :--- | :--- | :--- |
-| **Who can perform?** | **Registered Medical Practitioner (RMP)** with: <br> 1. PG Degree/Diploma in OBG. <br> 2. 6 months house surgency in OBG. <br> 3. 1 year experience in OBG hospital practice. <br> 4. Assisted in 25 MTPs (certified by CMO). | |
-| **Duration & Opinion** | **Up to 12 weeks:** Opinion of **one** RMP. <br> **12 to 20 weeks:** Opinion of **two** RMPs. <br> **Any duration:** One RMP (If immediate necessity to save woman's life). |, |
-| **Place** | Government hospital or a place approved by the Government/CMO. | |
-| **Consent** | **Only the woman's written consent** is required (if >18 years and mentally sound). <br> **Husband's consent is NOT required.** <br> If <18 years or mentally ill: Written consent of **Guardian**. |, |
-| **Records** | Kept in a secret "Admission Register". Intimation sent to CMO in a sealed "Secret" envelope. Records destroyed after 5 years. |, |
+| Feature                | Requirement                                                                                                                                                                                                                   |     |
+| :--------------------- | :---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | :-- |
+| **Who can perform?**   | **Registered Medical Practitioner (RMP)** with: <br> 1. PG Degree/Diploma in OBG. <br> 2. 6 months house surgency in OBG. <br> 3. 1 year experience in OBG hospital practice. <br> 4. Assisted in 25 MTPs (certified by CMO). |     |
+| **Duration & Opinion** | **Up to 12 weeks:** Opinion of **one** RMP. <br> **12 to 20 weeks:** Opinion of **two** RMPs. <br> **Any duration:** One RMP (If immediate necessity to save woman's life).                                                   |     |
+| **Place**              | Government hospital or a place approved by the Government/CMO.                                                                                                                                                                |     |
+| **Consent**            | **Only the woman's written consent** is required (if >18 years and mentally sound). <br> **Husband's consent is NOT required.** <br> If <18 years or mentally ill: Written consent of **Guardian**.                           |     |
+| **Records**            | Kept in a secret "Admission Register". Intimation sent to CMO in a sealed "Secret" envelope. Records destroyed after 5 years.                                                                                                 |     |
 
 **Note:** Under IPC 312, causing miscarriage is an offense unless done in good faith to save the woman's life. MTP Act provides protection to doctors.
 
@@ -78,7 +76,7 @@ Unlawful destruction or expulsion of the fetus from the mother's womb when there
 **Immediate:**
 1.  **Hemorrhage:** Severe bleeding from uterine/cervical tears.
 2.  **Shock:** Neurogenic (pain/vagal inhibition) or Hemorrhagic.
-3.  **[[Air Embolism]]:** Due to syringing (fluid mixed with air forced into uterine venous sinuses). Fatal dose ~100ml air.
+3.  **Air Embolism:** Due to syringing (fluid mixed with air forced into uterine venous sinuses). Fatal dose ~100ml air.
 4.  **Perforation:** Of uterus or vagina by unskilled instrumentation.
 
 **Delayed:**
@@ -92,9 +90,9 @@ Unlawful destruction or expulsion of the fetus from the mother's womb when there
 In cases of suspected criminal abortion:
 1.  **Medical Duty:** Treat the patient immediately (Life saving is priority).
 2.  **Professional Secrecy:** Do not divulge information to police voluntarily unless legally bound (varies by jurisdiction, generally privileged).
-3.  **Dying Declaration:** If the patient is in danger of death, arrange for a magistrate to record the [[Dying Declaration]].
+3.  **Dying Declaration:** If the patient is in danger of death, arrange for a magistrate to record the [[Dying Declaration and Dying Deposition#Dying Declaration|Dying Declaration]].
 4.  **Evidence:** Keep samples of vomitus, urine, undergarments (if stained), and any expelled products.
-5.  **Death:** If death occurs, **DO NOT** issue a death certificate. Inform police for [[Medicolegal Autopsy]].
+5.  **Death:** If death occurs, **DO NOT** issue a death certificate. Inform police for Medicolegal Autopsy.
 
 ---
 
@@ -112,7 +110,7 @@ In cases of suspected criminal abortion:
 *   **Abdominal Cavity:** Blood or pus (peritonitis).
 *   **Ovaries:** Presence of Corpus Luteum.
 
-**Specific Diagnosis: [[Air Embolism]]**
+**Specific Diagnosis: Air Embolism**
 *   *Cause:* Syringing.
 *   *Autopsy Test:* Open the chest. The heart is visualized. The right ventricle appears distended. Puncture the right ventricle under water (in the pericardial sac filled with water). **Bubbles of air escape.**
 *   Blood in heart is frothy "churned up".
@@ -137,7 +135,7 @@ In cases of suspected criminal abortion:
 | **Infection/Sepsis** | Rare | Common (Septic abortion) |
 | **Fetus/Placenta** | Often macerated/disease | Usually healthy/fresh |
 | **Cause** | Maternal disease/Genetic | Instrumentation/Drugs |
-Source:
+
 
 ---
 
@@ -149,4 +147,41 @@ Source:
 *   **Sec 316 IPC:** Causing death of quick unborn child by act amounting to culpable homicide.,
 
 ---
-**Previous:** [[Legitimacy and it medicolegal aspects]]  **Next:** [[Pregnancy and Delivery]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

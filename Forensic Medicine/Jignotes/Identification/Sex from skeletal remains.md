@@ -1,17 +1,17 @@
 ---
 status: pending
-tags: [identification, forensic_anthropology, skeletal_remains, sex_determination, pelvis, skull, mandible, sternum, krogman_accuracy, medico_legal_aspects]
+tags: []
 subject: Forensic Medicine
 topic: Identification
 up: 23
 ---
 
-# [[Identification]] > Sex from skeletal remains
+# Sex from skeletal remains
 
 ### General Considerations
-Determination of sex from [[skeletal remains]] is a crucial step in the identification of a deceased individual. It is generally not possible to determine sex with certainty before puberty because secondary sexual characteristics in bones do not develop until then,.
+Determination of sex from skeletal remains is a crucial step in the identification of a deceased individual. It is generally not possible to determine sex with certainty before puberty because secondary sexual characteristics in bones do not develop until then.
 
-**Accuracy of Sex Determination ([[Krogman's accuracy]])**,
+**Accuracy of Sex Determination (Krogman's accuracy)**,
 The degree of accuracy depends on the number of bones available for examination:
 *   **Entire skeleton:** 100%
 *   **Pelvis + Skull:** 98%
@@ -20,7 +20,7 @@ The degree of accuracy depends on the number of bones available for examination:
 *   **Long bones:** 80–85%
 
 ### 1. The Pelvis
-The [[pelvis]] is the **most reliable** bone for sex determination because of the anatomical adaptations required for childbearing in females.
+The pelvis is the **most reliable** bone for sex determination because of the anatomical adaptations required for childbearing in females.
 
 > [!warning] Diagram Alert
 > Comparison of Male and Female Pelvis showing inlet, sciatic notch and subpubic angle
@@ -56,7 +56,7 @@ The [[pelvis]] is the **most reliable** bone for sex determination because of th
     *   Female: > 95 (Pubis is longer than ischium)
 
 ### 2. The Skull
-The [[skull]] is the second most valuable bone for sexing. Male skulls are generally rugged with prominent sites for muscle attachment, while female skulls are smoother and more gracile.
+The skull is the second most valuable bone for sexing. Male skulls are generally rugged with prominent sites for muscle attachment, while female skulls are smoother and more gracile.
 
 > [!warning] Diagram Alert
 > Male vs Female Skull lateral view focusing on glabella, mastoid and mandible
@@ -85,7 +85,7 @@ The [[mandible]] acts as a reliable adjunct to the skull.
 | **Condyles** | Large | Small |
 
 ### 4. The Sternum
-Sex determination from the [[sternum]] relies heavily on the length of the manubrium and the body (mesosternum).
+Sex determination from the sternum relies heavily on the length of the manubrium and the body (mesosternum).
 
 *   **Length of Body:** In males, the body is more than twice the length of the manubrium. In females, it is less than twice the length.
 *   **Ashley's Rule of 149:**
@@ -103,7 +103,7 @@ Sex determination from the [[sternum]] relies heavily on the length of the manub
 *Formula for Corporobasal Index:* (Width of body of S1 × 100) / Width of base of sacrum.
 
 ### 6. Long Bones
-Measurements of the head of the [[femur]] and [[humerus]] are useful. Generally, male bones are heavier, thicker, and have more prominent ridges for muscle attachment.
+Measurements of the head of the femur and humerus are useful. Generally, male bones are heavier, thicker, and have more prominent ridges for muscle attachment.
 
 *   **Femur Head Diameter:**
     *   Male: > 48 mm
@@ -118,4 +118,41 @@ Measurements of the head of the [[femur]] and [[humerus]] are useful. Generally,
 *   **Intersex:** In cases of doubtful sex, skeletal analysis (especially pelvis) can provide clues regarding the genetic sex, though DNA analysis is definitive.
 
 ---
-**Previous:** [[Race from skeletal remains]]  **Next:** [[Methods of sex determination and medicolegal aspects]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

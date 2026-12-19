@@ -1,17 +1,16 @@
 ---
 status: pending
-tags: [Symblepharon, Ankyloblepharon, Conjunctiva, Ophthalmology, Chemical_Burns, Stevens_Johnson_Syndrome, Ankyloblepharon_Filiforme_Adnatum, Pseudopterygium]
+tags: []
 subject: Ophthalmology
 topic: Diseases Of Conjunctiva
 up: 56
 ---
 
-# [[Diseases Of Conjunctiva]] > Symblepharon and Ankyloblepharon
+# Symblepharon and Ankyloblepharon
 
-# Symblepharon
 
 ### Definition
-[[Symblepharon]] is a condition characterized by the formation of adhesions between the [[palpebral conjunctiva]] (lining the eyelids) and the [[bulbar conjunctiva]] (covering the eyeball). This results in the eyelid becoming adherent to the eyeball.
+Symblepharon is a condition characterized by the formation of adhesions between the palpebral conjunctiva (lining the eyelids) and the bulbar conjunctiva (covering the eyeball). This results in the eyelid becoming adherent to the eyeball.
 
 ### Etiology
 It results from the healing of two opposing raw surfaces of the palpebral and bulbar conjunctiva.
@@ -19,7 +18,7 @@ It results from the healing of two opposing raw surfaces of the palpebral and bu
 *   **Infections:** Membranous conjunctivitis (e.g., Diphtheria), severe purulent conjunctivitis.
 *   **Immunological/Mucocutaneous Disorders:**
     *   [[Stevens-Johnson syndrome]] (SJS).
-    *   [[Ocular Cicatricial Pemphigoid]] (OCP).
+    *   Ocular Cicatricial Pemphigoid (OCP).
 *   **Surgical/Iatrogenic:** Following excision of tumors or conjunctival ulceration.
 
 ### Clinical Types
@@ -28,7 +27,7 @@ Depending on the extent of the adhesion, it is classified into three types:
 | Type | Description | Clinical Feature |
 | :--- | :--- | :--- |
 | **Anterior Symblepharon** | Adhesions connect the lid to the globe in the anterior part. | A probe **can be passed** underneath the adhesion (bridge-like). The fornix is usually free. |
-| **Posterior Symblepharon** | Adhesions involve the [[fornix]]. | The fornix is obliterated. A probe **cannot** be passed to the full depth of the fornix. |
+| **Posterior Symblepharon** | Adhesions involve the fornix. | The fornix is obliterated. A probe **cannot** be passed to the full depth of the fornix. |
 | **Total Symblepharon** | Adhesions involve the entire lid. | The lids are completely plastered to the globe. |
 
 > [!warning] Diagram Alert
@@ -46,23 +45,22 @@ Depending on the extent of the adhesion, it is classified into three types:
 #### 1. Prophylaxis (Preventive)
 During the acute stage of raw surfaces (e.g., acute chemical burn):
 *   **Mechanical Separation:** Sweeping a glass rod coated with antibiotic ointment or lubricant around the fornices several times a day to break forming adhesions.
-*   **Devices:** Use of a large therapeutic [[soft contact lens]] or a scleral shell (glass shell) to separate the two raw surfaces.
+*   **Devices:** Use of a large therapeutic soft contact lens or a scleral shell (glass shell) to separate the two raw surfaces.
 
 #### 2. Curative Treatment (Symblepharectomy)
 The surgical separation of adhesions is required for established cases.
-*   **Mild Cases (Anterior Symblepharon):** Simple dissection (Symblepharectomy) and mobilizing the surrounding conjunctiva to cover the defect. [[Z-plasty]] may be performed.
+*   **Mild Cases (Anterior Symblepharon):** Simple dissection (Symblepharectomy) and mobilizing the surrounding conjunctiva to cover the defect. Z-plasty may be performed.
 *   **Severe/Extensive Cases:** After excising the scar tissue, the large raw area must be covered to prevent recurrence. Options include:
-    *   **[[Autograft]]:** Using free conjunctival autograft from the same or fellow eye.
+    *   **Autograft:** Using free conjunctival autograft from the same or fellow eye.
     *   **[[Amniotic Membrane Transplantation]] (AMT):** Used to cover the bare sclera and promote healing.
     *   **Mucosal Grafts:** Buccal mucous membrane graft (from the cheek) is used if the conjunctiva is insufficient.
     *   **Adjuncts:** Intraoperative **Mitomycin-C** may be used to reduce fibrosis in recurrent cases.
 
 ---
 
-# Ankyloblepharon
 
 ### Definition
-[[Ankyloblepharon]] refers to the adhesion between the **margins** of the upper and lower eyelids.
+Ankyloblepharon refers to the adhesion between the **margins** of the upper and lower eyelids.
 *   *Note the difference:* Unlike symblepharon (lid to globe), ankyloblepharon is lid to lid adhesion.
 
 ### Etiology
@@ -75,14 +73,14 @@ The surgical separation of adhesions is required for established cases.
     *   Membranous conjunctivitis (e.g., Diphtheria).
 
 ### Clinical Presentation
-*   **Partial/Incomplete:** The eyelids are fused at certain points, usually reducing the horizontal length of the [[palpebral fissure]] (can mimic or cause **[[blepharophimosis]]**).
+*   **Partial/Incomplete:** The eyelids are fused at certain points, usually reducing the horizontal length of the [[palpebral fissure]] (can mimic or cause **blepharophimosis**).
 *   **Complete:** The eyelids are totally fused (rare).
 *   It may be associated with symblepharon in severe burn cases.
 
 ### Treatment
 *   **Surgical Separation:** The adhesions are excised (cut) to separate the lid margins.
 *   **Prevention of Recurrence:** The raw marginal surfaces must be kept apart during the healing process.
-*   **Epithelial Grafts:** If adhesions extend to the [[canthi]], grafts may be required to prevent re-adhesion at the angles.
+*   **Epithelial Grafts:** If adhesions extend to the canthi, grafts may be required to prevent re-adhesion at the angles.
 
 ---
 
@@ -98,7 +96,44 @@ The surgical separation of adhesions is required for established cases.
 
 ### Clinical Implications
 *   **Visual Prognosis:** In severe symblepharon (e.g., SJS or chemical burns), the loss of stem cells and dry eye often compromise the cornea, leading to blindness. In ankyloblepharon, vision is usually preserved unless amblyopia develops from deprivation in congenital cases.
-*   **[[Pseudopterygium]]:** A form of symblepharon formed by the adhesion of a fold of bulbar conjunctiva to a corneal ulcer/marginal cornea. It is distinct because a probe *can* be passed underneath it near the limbus, unlike a true [[pterygium]].
+*   **Pseudopterygium:** A form of symblepharon formed by the adhesion of a fold of bulbar conjunctiva to a corneal ulcer/marginal cornea. It is distinct because a probe *can* be passed underneath it near the limbus, unlike a true [[pterygium]].
 
 ---
-**Previous:** [[Pterygium and Pinguecula]]  **Next:** [[Conjuctival Cysts]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

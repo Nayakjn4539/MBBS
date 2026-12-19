@@ -1,25 +1,25 @@
 ---
 status: pending
-tags: [forensic_psychiatry, section_84_IPC, McNaughten_rules, testamentary_capacity, feigned_insanity, medical_jurisprudence]
+tags: []
 subject: Forensic Medicine
 topic: Forensic Psychiatry
 up: 172
 ---
 
-# [[Forensic Psychiatry]] > Civil and Criminal Responsibility of Insane
+# Civil and Criminal Responsibility of Insane
 
 ### Civil Responsibility of the Insane
 
 The civil responsibility of a mentally ill person depends on whether they are capable of understanding the implications of their actions at the specific time.
 
 **1. Management of Property and Affairs**
-*   If a person is incapable of managing their property due to [[Mental Illness]], the court (District or High Court) can appoint a **Manager** to look after the property.
+*   If a person is incapable of managing their property due to Mental Illness, the court (District or High Court) can appoint a **Manager** to look after the property.
 *   If they cannot take care of themselves, a **Guardian** is appointed.
 *   Two medical certificates are usually required to prove incapacity.
 
 **2. Contracts**
 *   A contract is **invalid** if, at the time of making it, the person was incapable of understanding it and forming a rational judgment regarding its effect on their interests.
-*   A contract made during a [[Lucid Interval]] is **valid**.
+*   A contract made during a Lucid Interval is **valid**.
 
 **3. Marriage**
 *   **Hindu Marriage Act (1955):** Marriage is voidable if, at the time of marriage, a party was:
@@ -57,7 +57,7 @@ The testator must:
 
 The law presumes every person is sane until proven otherwise. The defense of insanity is based on the principle of *Mens Rea* (Guilty Mind)—an act is not a crime unless it is done with a guilty intent.
 
-#### 1. Section 84 IPC (McNaughten’s Rule)
+#### 1. Section 84 IPC/22 BNS (McNaughten’s Rule)
 This is the cornerstone of the insanity defense in India.
 *"Nothing is an offence which is done by a person who, at the time of doing it, by reason of unsoundness of mind, is incapable of knowing the nature of the act, or that he is doing what is either wrong or contrary to law."*
 
@@ -69,7 +69,7 @@ This is the cornerstone of the insanity defense in India.
     2.  That the act was **Wrong** or **Contrary to law**.
 
 #### 2. Legal vs. Medical Insanity
-*   **Medical Insanity:** Any mental disease or disorder defined by psychiatry (e.g., [[Schizophrenia]], [[Depression]]).
+*   **Medical Insanity:** Any mental disease or disorder defined by psychiatry (e.g., [[Schizophrenia]], Depression).
 *   **Legal Insanity:** A person is legally insane only if the mental illness deprives them of the power of reasoning (Cognitive Faculty) to understand the nature or wrongfulness of the act.
 *   *Note:* All medically insane persons are not legally insane.
 
@@ -81,8 +81,8 @@ Originated in England, adopted in Section 84 IPC.
 #### 4. Specific Conditions & Responsibility
 | Condition | Criminal Responsibility |
 | :--- | :--- |
-| **[[Lucid Interval]]** | **Responsible.** Acts done during a lucid interval are legally valid and punishable. |
-| **[[Delirium Tremens]]** | **Not Responsible.** Considered a form of insanity. |
+| **Lucid Interval** | **Responsible.** Acts done during a lucid interval are legally valid and punishable. |
+| **[[Barbiturates and Benzodiazepines\|Delirium Tremens]]** | **Not Responsible.** Considered a form of insanity. |
 | **Somnambulism** | **Not Responsible.** Acts are automatic/involuntary. |
 | **Epileptic Automatism** | **Not Responsible.** Acts performed during post-epileptic automatism lack intent. |
 | **Irresistible Impulse** | **Responsible** in India (generally), unless covered under Sec 84 (total loss of cognitive control). Known as "Policeman at the elbow test". |
@@ -123,4 +123,41 @@ Criminals often fake insanity to escape punishment. This is called **Feigned Ins
 5.  **Report:** The doctor must give an opinion on the mental state *at the time of examination* and, based on history/evidence, infer the state *at the time of the crime*.
 
 ---
-**Previous:** [[Battered Baby Syndrome]]  **Next:** [[True Insanity vs Feigned Insanity]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

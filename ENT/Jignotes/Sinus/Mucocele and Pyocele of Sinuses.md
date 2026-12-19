@@ -1,17 +1,17 @@
 ---
 status: pending
-tags: [Mucocele, Pyocele, Paranasal_Sinuses, FESS, Frontal_Sinus, Proptosis, ENT_Pathology]
+tags: []
 subject: ENT
 topic: Sinus
 up: 83
 ---
 
-# [[Sinus]] > Mucocele and Pyocele of Sinuses
+# Mucocele and Pyocele of Sinuses
 
 # Mucocele and Pyocele of Paranasal Sinuses
 
 ### Definition
-*   **Mucocele**: It is a chronic, cystic, epithelial-lined sac containing mucus within a [[paranasal sinus]]. It grows concentrically and has the capacity to expand and erode the bony walls of the sinus.
+*   **Mucocele**: It is a chronic, cystic, epithelial-lined sac containing mucus within a paranasal sinus. It grows concentrically and has the capacity to expand and erode the bony walls of the sinus.
     *   It is essentially a "retention cyst" that becomes expansile and destructive.
     *   Contents are usually sterile.
 *   **Pyocele**: It is a [[mucocele]] that has become infected. The contents are purulent (pus).
@@ -21,18 +21,18 @@ up: 83
 The primary mechanism is the obstruction of the sinus ostium or the duct of a mucous gland within the sinus.
 
 1.  **Obstruction of Sinus Ostium**:
-    *   **Chronic Infection/Inflammation**: [[Chronic rhinosinusitis]], allergic polyps causing blockage.
-    *   **Trauma**: Fractures involving the nasofrontal duct or scarring from previous surgeries (e.g., [[Caldwell-Luc operation]]).
-    *   **Tumors**: [[Osteoma]] or other benign/malignant tumors obstructing drainage.
+    *   **Chronic Infection/Inflammation**: Chronic rhinosinusitis, allergic polyps causing blockage.
+    *   **Trauma**: Fractures involving the nasofrontal duct or scarring from previous surgeries (e.g., [[Caldwell-Luc and Antral Washout|Caldwell-Luc operation]]).
+    *   **Tumors**: Osteoma or other benign/malignant tumors obstructing drainage.
 2.  **Cystic Dilatation**: Obstruction of the duct of a seromucinous gland within the mucosa.
 3.  **Mechanism**:
     *   Accumulation of mucus within the blocked sinus $\rightarrow$ Increased intra-sinus pressure $\rightarrow$ Thinning and expansion of bony walls $\rightarrow$ Bone destruction (pressure atrophy/erosion) $\rightarrow$ Extension into adjacent structures (Orbit, Cranium, Nose).
 
 ### Incidence by Location
-*   **Most Common**: [[Frontal Sinus]]
-*   **Second Common**: [[Ethmoid Sinus]]
-*   **Less Common**: [[Maxillary Sinus]]
-*   **Rare**: [[Sphenoid Sinus]]
+*   **Most Common**: Frontal Sinus
+*   **Second Common**: Ethmoid Sinus
+*   **Less Common**: Maxillary Sinus
+*   **Rare**: Sphenoid Sinus
 
 ---
 
@@ -44,13 +44,13 @@ The primary mechanism is the obstruction of the sinus ostium or the duct of a mu
 *   **Palpation**:
     *   The swelling is cystic and non-tender.
     *   **Egg-shell crackling** may be elicited due to thinning of the bone over the cyst.
-*   **Visual Symptoms**: [[Diplopia]] (double vision) due to globe displacement; epiphora due to compression of the [[nasolacrimal duct]].
+*   **Visual Symptoms**: [[Diplopia]] (double vision) due to globe displacement; epiphora due to compression of the nasolacrimal duct.
 *   **Pott’s Puffy Tumor**: If a pyocele erodes the anterior table of the frontal sinus, it presents as a subperiosteal abscess (soft doughy swelling) on the forehead.
 
 #### 2. Ethmoidal Mucocele
-*   **Extension**: Expands towards the **medial wall of the orbit** ([[lamina papyracea]]).
+*   **Extension**: Expands towards the **medial wall of the orbit** (lamina papyracea).
 *   **Displacement of Eyeball**: Displaces the eye **forwards and laterally**.
-*   **Nasal Findings**: May present as a smooth bulge in the [[middle meatus]] of the nose.
+*   **Nasal Findings**: May present as a smooth bulge in the middle meatus of the nose.
 
 #### 3. Sphenoidal Mucocele
 *   **Symptoms**: often vague but dangerous due to proximity to the skull base.
@@ -80,7 +80,7 @@ The primary mechanism is the obstruction of the sinus ostium or the duct of a mu
 
 ### Complications
 *   **Orbital**: [[Orbital cellulitis]], orbital abscess, proptosis, blindness (optic nerve compression).
-*   **Intracranial**: [[Meningitis]], extradural abscess, subdural abscess, brain abscess (if posterior wall of frontal/sphenoid erodes).
+*   **Intracranial**: [[Acute Bacterial Meningitis|Meningitis]], extradural abscess, subdural abscess, brain abscess (if posterior wall of frontal/sphenoid erodes).
 *   **Cosmetic**: Facial deformity (e.g., frog-face deformity).
 *   **Fistula**: Formation of sino-cutaneous fistula if a pyocele ruptures externally.
 
@@ -96,7 +96,7 @@ The treatment of choice is **Surgical Drainage** (Marsupialization). Antibiotics
     *   **Frontal**: Endoscopic frontal sinusotomy (Draf procedures).
     *   **Ethmoid**: Uncapping the bulge in the middle meatus.
     *   **Sphenoid**: Wide sphenoidotomy.
-    *   **Maxillary**: Wide [[middle meatus antrostomy]].
+    *   **Maxillary**: Wide middle meatus antrostomy.
 
 *   **External Approaches (Used if FESS is not feasible or anatomy is distorted)**:
     *   **Lynch-Howarth Operation**: External fronto-ethmoidectomy for frontal/ethmoid mucoceles.
@@ -112,4 +112,41 @@ The treatment of choice is **Surgical Drainage** (Marsupialization). Antibiotics
 *   **Emergency**: Acute visual loss in a patient with a sphenoid or posterior ethmoid mucocele is a surgical emergency requiring immediate decompression.
 
 ---
-**Previous:** [[fistulas]]  **Next:** [[Oral Cavity]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

@@ -1,12 +1,12 @@
 ---
-status: pending
-tags: [Sexual_offences, Rape, Forensic_Medicine, Sexual_Jurisprudence, 164A_CrPC, Evidence_Collection, Semen_Analysis, Medicolegal_Report, STD_Prophylaxis]
+status: Done
+tags: []
 subject: Forensic Medicine
 topic: Sexual Jurisprudence
 up: 155
 ---
 
-# [[Sexual Jurisprudence]] > Examination of Rape Survivor
+# Examination of Rape Survivor
 
 ### Examination of Rape Survivor / Victim
 
@@ -20,13 +20,13 @@ Before commencing the examination, specific protocols must be followed strictly 
 2.  **Consent:**
     *   **Informed Written Consent** is mandatory from the victim.
     *   If the victim is **< 12 years** or of **unsound mind**, consent from the guardian/parent is required.
-    *   Under **[[Section 164A CrPC]]**, the victim cannot be examined without consent.
+    *   Under **Section 184 BNSS**, the victim cannot be examined without consent.
     *   The victim has the right to refuse any part of the examination.
 3.  **Presence of Female Attendant:**
-    *   Examination must be conducted by or under the supervision of a female Registered Medical Practitioner ([[RMP]]).
+    *   Examination must be conducted by or under the supervision of a female Registered Medical Practitioner (RMP).
     *   If a male doctor examines, a female attendant/nurse must be present throughout (Third Party presence).
 4.  **Privacy:** Examination must be conducted in a private room with dignity.
-5.  **Free Treatment:** As per **[[Section 357C CrPC]]**, all hospitals (public/private) must provide immediate first-aid and medical treatment free of cost.
+5.  **Free Treatment:** As per **Section 396 BNSS**, all hospitals (public/private) must provide immediate first-aid and medical treatment free of cost.
 
 ---
 
@@ -74,7 +74,7 @@ This determines the loss of trace evidence. Ask if she has:
     *   Look for stains of blood or semen (stiff, starch-like feel; fluoresces under UV light/Wood's Lamp).
 3.  **General Injuries:**
     *   Examine the whole body for bruises, abrasions, bites, or scratches.
-    *   **Extragenital Injuries:** Look for [[defense wounds]] on hands/forearms.
+    *   **Extragenital Injuries:** Look for defense wounds on hands/forearms.
     *   Check specific sites: Breasts, face, lips, neck (throttling marks), inner aspect of thighs, buttocks, and back (imprint abrasions from ground).
     *   Use a body map to document injuries.
 
@@ -108,7 +108,7 @@ This determines the loss of trace evidence. Ask if she has:
 
 ### V. Collection of Forensic Evidence (The "Rape Kit")
 
-All samples must be collected, labeled, sealed, and handed over to the police under a strict **[[Chain of Custody]]**.
+All samples must be collected, labeled, sealed, and handed over to the police under a strict **Chain of Custody**.
 
 | Specimen | Purpose/Finding | Preservation/Method |
 | :--- | :--- | :--- |
@@ -143,9 +143,9 @@ All samples must be collected, labeled, sealed, and handed over to the police un
     *   *Chemical:* **[[Acid Phosphatase]]** test (highly specific for prostatic fluid).
     *   *Microscopy:* Detection of Spermatozoa (Christmas tree stain).
     *   *Serological:* P30 / PSA (Prostate Specific Antigen).
-    *   **[[DNA Profiling]]**: Gold standard for identification.
+    *   **DNA Profiling**: Gold standard for identification.
 2.  **Detection of Saliva:** Amylase test (for bite marks).
-3.  **Toxicology:** For date-rape drugs ([[Rohypnol]], [[GHB]], Ketamine).
+3.  **Toxicology:** For date-rape drugs (Rohypnol, GHB, Ketamine).
 
 ---
 
@@ -171,7 +171,44 @@ The doctor must give a provisional opinion based on clinical findings.
     *   Hepatitis B vaccination/Immunoglobulin.
     *   **HIV Post-Exposure Prophylaxis (PEP):** Start within **72 hours** (ideally < 2 hours). Regimen: Tenofovir + Lamivudine + Dolutegravir (or as per NACO guidelines).
 3.  **Pregnancy Prevention:** Emergency Contraception (**Levonorgestrel** 1.5 mg) within **72 hours**.
-4.  **Psychological Support:** Counseling for [[Rape Trauma Syndrome]] and PTSD. Referral to a crisis center or psychiatrist.
+4.  **Psychological Support:** Counseling for Rape Trauma Syndrome and PTSD. Referral to a crisis center or psychiatrist.
 
 ---
-**Previous:** [[Rape]]  **Next:** [[Examination of Accused in Rape]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

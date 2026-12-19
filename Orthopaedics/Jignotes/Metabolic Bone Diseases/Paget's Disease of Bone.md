@@ -1,18 +1,17 @@
 ---
 status: pending
-tags: [PagetsDisease, OsteitisDeformans, MetabolicBoneDisease, Osteosarcoma, AlkalinePhosphatase, Orthopedics]
+tags: []
 subject: Orthopaedics
 topic: Metabolic Bone Diseases
 up: 138
 ---
 
-# [[Metabolic Bone Diseases]] > Paget's Disease of Bone
 
-# [[Paget's Disease of Bone]] (Osteitis Deformans)
+# Paget's Disease of Bone (Osteitis Deformans)
 
 ### Definition
 A chronic disorder of the adult skeleton characterized by excessive and abnormal bone remodeling. The normal equilibrium between bone resorption and formation is disrupted, leading to bones that are enlarged, thickened, and structurally weak (brittle).
-*   **Synonym:** [[Osteitis Deformans]] (coined by Sir James Paget in 1877).
+*   **Synonym:** Osteitis Deformans (coined by Sir James Paget in 1877).
 *   **Nature:** It can be **Monostotic** (affecting a single bone) or **Polyostotic** (affecting multiple bones).
 
 ### Epidemiology
@@ -25,7 +24,7 @@ The exact cause is unknown, but two major factors are implicated:
 1.  **Genetic Factors:**
     *   Positive family history is often present.
     *   Mutations in the **SQSTM1 gene** (Sequestosome 1).
-    *   Mutation of **PDB2** on chromosome 18q22.1 (encodes [[RANK]] protein).
+    *   Mutation of **PDB2** on chromosome 18q22.1 (encodes RANK protein).
 2.  **Viral Infection:**
     *   Slow virus infection of [[osteoclasts]].
     *   Suspected agents: **Paramyxovirus** (measles), Canine distemper virus, Respiratory syncytial virus.,,
@@ -35,7 +34,7 @@ The disease progresses through three distinct phases of abnormal bone turnover:
 
 | Phase | Pathological Activity | Key Features |
 | :--- | :--- | :--- |
-| **1. Lytic Phase (Osteoclastic)** | Intense focal bone resorption. | Marked by excessive [[osteoclast]] activity. The bone is resorbed rapidly. |
+| **1. Lytic Phase (Osteoclastic)** | Intense focal bone resorption. | Marked by excessive osteoclast activity. The bone is resorbed rapidly. |
 | **2. Mixed Phase (Lytic & Blastic)** | Resorption continues, but compensatory bone formation begins. | The marrow is replaced by vascular fibrous tissue. New bone is laid down rapidly and chaotically (woven bone). |
 | **3. Sclerotic Phase (Blastic/Quiescent)** | Resorption declines; hard, dense bone is formed. | The final bone is enlarged, dense, and irregular but architecturally weak. The marrow becomes sclerotic. |
 
@@ -52,7 +51,7 @@ Many patients are **asymptomatic** and diagnosed incidentally via X-rays or elev
 
 **2. Bone Enlargement and Deformity**
 *   **Skull:** The skull enlarges; the patient may report that their "hat size has increased."
-*   **Face:** [[Leontiasis ossea]] (Lion-like face) due to facial bone involvement.
+*   **Face:** Leontiasis ossea (Lion-like face) due to facial bone involvement.
 *   **Spine:** Kyphosis may develop; patient height decreases.
 *   **Long Bones:**
     *   **Tibia:** Anterior bowing (Sabre tibia).
@@ -64,7 +63,7 @@ Many patients are **asymptomatic** and diagnosed incidentally via X-rays or elev
 *   **Cause:** Increased vascularity of the underlying bone (periosteal hypervascularity).
 
 **4. Neurological Symptoms**
-*   **Deafness:** Due to otosclerosis or compression of the [[auditory nerve]] (CN VIII) by the thickened skull base.
+*   **Deafness:** Due to otosclerosis or compression of the auditory nerve (CN VIII) by the thickened skull base.
 *   **Cranial Nerve Palsies:** Compression of nerves in the foramina (e.g., optic nerve, facial nerve).
 *   **Spinal Stenosis:** Vertebral thickening causing cord or root compression.,,
 
@@ -119,7 +118,7 @@ Findings vary by phase:
 *   Metastatic Bone Disease (Prostate cancer can cause sclerotic lesions).
 *   [[Fibrous Dysplasia]].
 *   Vertebral Hemangioma (for spinal lesions).
-*   [[Osteomyelitis]] (Chronic).
+*   Infections Of Bone (Chronic).
 
 ### Treatment
 
@@ -155,4 +154,41 @@ Most asymptomatic patients do not require treatment.
 *   **N**eoplasm (Osteosarcoma) / Nerve compression
 
 ---
-**Previous:** [[Scurvy]]  **Next:** [[Renal Osteodystrophy]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

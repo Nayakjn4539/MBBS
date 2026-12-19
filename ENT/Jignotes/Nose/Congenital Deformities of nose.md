@@ -1,12 +1,10 @@
 ---
 status: pending
-tags: [ChoanalAtresia, NasalDermoid, Encephalocele, NasalGlioma, CHARGESyndrome, PediatricENT, CongenitalNasalAnomalies]
+tags: []
 subject: ENT
 topic: Nose
 up: 55
 ---
-
-# [[Nose]] > Congenital Deformities of nose
 
 ### Congenital Deformities of the Nose
 
@@ -27,7 +25,7 @@ This is the most common congenital anomaly of the nose (Incidence 1:7000 births)
     *   **Bilateral:** Life-threatening emergency in neonates.
 
 #### Clinical Features
-*   **Bilateral [[Choanal Atresia]]:**
+*   **Bilateral [[Nasopharyngeal disorders#Choanal Atresia|Choanal Atresia]]:**
     *   **Neonates are obligate nasal breathers** (up to 3-5 months) because the high position of the larynx allows simultaneous suckling and breathing.
     *   **Cyclical Cyanosis/Asphyxia:** The baby is cyanotic and struggles to breathe when quiet/sleeping/feeding (mouth closed). When the baby cries, they breathe through the mouth, and cyanosis disappears ("Blue when quiet, Pink when crying").
     *   Feeding difficulty: Choking and regurgitation during feeds.
@@ -43,7 +41,7 @@ This is the most common congenital anomaly of the nose (Incidence 1:7000 births)
 5.  **CT Scan (Gold Standard):** Non-contrast CT (Axial view) confirms the type (bony/membranous) and thickness of the atretic plate. > [!warning] Diagram Alert
 > CT scan showing thickening of vomer and medial bowing of posterior maxilla
 
-#### Associated Syndrome: [[CHARGE Syndrome]]
+#### Associated Syndrome: CHARGE Syndrome
 *   **C** - **C**oloboma of the eye.
 *   **H** - **H**eart defects (Tetralogy of Fallot).
 *   **A** - **A**tresia of Choanae.
@@ -65,9 +63,9 @@ This is the most common congenital anomaly of the nose (Incidence 1:7000 births)
 
 ### 2. Congenital Midline Nasal Masses
 These present as swellings on the dorsum of the nose or intranasally. They occur due to faulty separation of neuroectoderm from the surface ectoderm.
-*   **Clinical Warning:** **NEVER biopsy a pediatric nasal mass** without imaging (CT/MRI) to rule out intracranial extension. Biopsy of an encephalocele can lead to CSF leak and [[Meningitis]].
+*   **Clinical Warning:** **NEVER biopsy a pediatric nasal mass** without imaging (CT/MRI) to rule out intracranial extension. Biopsy of an encephalocele can lead to CSF leak and [[Acute Bacterial Meningitis|Meningitis]].
 
-#### A. [[Nasal Dermoid]] (Nasal Dermoid Sinus Cyst)
+#### A. Nasal Dermoid (Nasal Dermoid Sinus Cyst)
 *   **Pathology:** Ectodermal inclusion cyst containing skin elements (hair follicles, sebaceous glands).
 *   **Location:** Anywhere from the glabella to the columella.
 *   **Presentation:**
@@ -77,7 +75,7 @@ These present as swellings on the dorsum of the nose or intranasally. They occur
 *   **Complication:** Deep tracts may extend intracranially through the foramen cecum.
 *   **Treatment:** Surgical excision (may require combined neurosurgical approach if intracranial extension exists).
 
-#### B. [[Nasal Glioma]]
+#### B. Nasal Glioma
 *   **Pathology:** Heterotopic/dysplastic brain tissue (glial cells) that has been "nipped off" from the brain.
 *   **Connection:** Usually has a fibrous stalk connected to the brain but **no fluid connection** to the subarachnoid space (No CSF).
 *   **Presentation:**
@@ -86,7 +84,7 @@ These present as swellings on the dorsum of the nose or intranasally. They occur
     *   **Furstenberg Test Negative:** Does not expand on crying or jugular vein compression.
 *   **Treatment:** Surgical excision.
 
-#### C. [[Encephalocele]] (Meningoencephalocele)
+#### C. Encephalocele (Meningoencephalocele)
 *   **Pathology:** Herniation of brain tissue and meninges through a skull base defect (usually cribriform plate or foramen cecum).
 *   **Presentation:**
     *   Soft, bluish, pulsatile mass.
@@ -152,4 +150,41 @@ These present as swellings on the dorsum of the nose or intranasally. They occur
 *   **E**ar anomalies
 
 ---
-**Previous:** [[history taking and Clinical Examination of Nose. write the entire model case proforma with proper to]]  **Next:** [[Vestibulitis]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

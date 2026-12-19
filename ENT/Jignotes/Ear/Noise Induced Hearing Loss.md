@@ -1,12 +1,11 @@
 ---
-status: pending
+status: Done
 tags: []
 subject: ENT
 topic: Ear
 up: 36
 ---
 
-# [[Ear]] > Noise Induced Hearing Loss
 
 # Noise Induced Hearing Loss (NIHL)
 
@@ -20,12 +19,12 @@ Damage to the ear by noise can be classified into two distinct types based on th
 | :--- | :--- | :--- |
 | **Nature of Exposure** | Single, brief exposure to very intense sound (Impulse noise). | Chronic, repeated exposure to less intense loud sounds over a long period. |
 | **Intensity** | > 140 dB (e.g., bomb blast, gunshot). | > 85–90 dB (e.g., factory noise, loud music). |
-| **Pathology** | Mechanical damage: Disruption of [[Organ of Corti]], rupture of [[Reissner’s Membrane]], ossicular disruption, or [[Tympanic Membrane]] perforation. | Metabolic damage: Oxidative stress, exhaustion of enzymes, and degeneration of hair cells. |
+| **Pathology** | Mechanical damage: Disruption of [[Organ of Corti]], rupture of Reissner’s Membrane, ossicular disruption, or [[Tympanic Membrane]] perforation. | Metabolic damage: Oxidative stress, exhaustion of enzymes, and degeneration of hair cells. |
 | **Onset** | Sudden | Insidious and progressive |
 
 ### Pathophysiology
 
-The primary site of lesion in NIHL is the **[[Cochlea]]**, specifically the [[Organ of Corti]].
+The primary site of lesion in NIHL is the **[[Cochlea]]**, specifically the Organ of Corti.
 
 1.  **Hair Cell Damage:**
     *   **Outer Hair Cells (OHC):** These are more sensitive and are affected *first*. They show degenerative changes starting in the basal turn of the cochlea.
@@ -50,7 +49,7 @@ Exposure to noise results in two types of hearing threshold shifts:
 
 2.  **Permanent Threshold Shift (PTS):**
     *   Result of continuous or repeated exposure without adequate recovery time.
-    *   **Irreversible:** Caused by apoptosis and permanent destruction of [[Hair Cells]].
+    *   **Irreversible:** Caused by apoptosis and permanent destruction of Hair Cells.
 
 ### Clinical Features
 
@@ -66,7 +65,7 @@ Exposure to noise results in two types of hearing threshold shifts:
 
 #### 1. Pure Tone Audiometry (PTA)
 This is the gold standard for diagnosis.
-*   **Type of Loss:** [[Sensorineural Hearing Loss]] (SNHL).
+*   **Type of Loss:** Sensorineural Hearing Loss (SNHL).
 *   **The Acoustic Dip (Boiler's Notch):**
     *   A characteristic **dip or notch at 4000 Hz (4 kHz)** is seen in both air conduction and bone conduction.
     *   **Recovery:** The hearing threshold often improves at higher frequencies (8000 Hz), creating a "V" or "U" shaped notch.
@@ -120,7 +119,7 @@ Since NIHL is irreversible, **prevention** is the primary goal.
 *   Regular follow-up audiometry (annual) to detect Temporary Threshold Shift.
 
 #### 4. Rehabilitation
-*   **[[Hearing Aids]]:** For patients with significant permanent hearing loss.
+*   **Hearing Aids:** For patients with significant permanent hearing loss.
 *   **Lip Reading/Auditory Training.**
 
 ### Differential Diagnosis of 4 kHz Dip
@@ -137,9 +136,42 @@ While 4 kHz dip is classic for NIHL, it may rarely be seen in:
 *   **O**totoxicity
 *   **N**oise Induced Hearing Loss
 *   **D** – Down-sloping audiogram (High frequencies affected first)
-
 ---
-tags: #NIHL #Audiometry #OccupationalHealth #ENT #SensorineuralHearingLoss #AcousticTrauma #Cochlea
 
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
 ---
-**Previous:** [[Ototoxicity]]  **Next:** [[Presbycusis]]

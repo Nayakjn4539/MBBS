@@ -1,16 +1,16 @@
 ---
 status: pending
-tags: [HIV, AIDS, Counselling, NACP, PreventiveMedicine]
+tags: []
 subject: Community Medicine
 topic: COMMUNICABLE DISEASES
 up: 210
 ---
 
-# [[COMMUNICABLE DISEASES]] > Role pre-test counselling for HIVAIDS is useful
+# Role pre-test counselling for HIVAIDS is useful
 
 ### Role and Usefulness of Pre-test Counselling for HIV/AIDS
 
-Pre-test counselling is a vital component of the [[National AIDS Control Programme]] (NACP). It acts as a confidential dialogue between the client and the care provider, ensuring that the decision to test is voluntary and informed.
+Pre-test counselling is a vital component of the [[HIV  AIDS\|National AIDS Control Programme]] (NACP). It acts as a confidential dialogue between the client and the care provider, ensuring that the decision to test is voluntary and informed.
 
 ### Core Components and Objectives
 
@@ -19,12 +19,12 @@ According to established guidelines, pre-test counselling involves four specific
 1.  **Awareness Generation:** Imparting clear knowledge on how the infection is acquired, identifying specific **risk factors**, and explaining methods of **prevention**.
 2.  **Implications of Results:** Explaining the medical, social, and psychological implications of a **positive** or **negative** test result.
 3.  **Window Period Explanation:** Clarifying the concept of the [[Window Period]] (the time between infection and the appearance of detectable antibodies) to ensure the patient understands that a negative test might need repetition.
-4.  **Informed Consent:** Obtaining explicit, voluntary [[Informed Consent]] for the test. Testing without consent is counter-productive and a violation of human rights.
+4.  **Informed Consent:** Obtaining explicit, voluntary Informed Consent for the test. Testing without consent is counter-productive and a violation of human rights.
 
 ### Additional Functions
 
 *   **Risk Assessment:** It helps assess the individual's specific behaviors to direct walk-in clients appropriately and determine the need for testing.
-*   **Decision Making:** It enables the client to take an informed decision regarding [[HIV testing]].
+*   **Decision Making:** It enables the client to take an informed decision regarding HIV testing.
 *   **Reducing Anxiety:** It prepares the client mentally for the outcome, whether positive or negative.
 
 ### The WHO "5 Cs" Principle
@@ -60,4 +60,41 @@ To remember the components of Pre-test Counselling: **C-RAWL**
 *   **L** - **L**ife Implications (of results)
 
 ---
-**Previous:** [[Vitamin A supplementation is necessary after Measles infection]]  **Next:** [[Role of IPV in polio eradication]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

@@ -1,21 +1,21 @@
 ---
 status: pending
-tags: [COVID19, SARSCoV2, CommunicableDiseases, Epidemiology, PublicHealth, Vaccination, HighRiskGroups]
+tags: []
 subject: Community Medicine
 topic: COMMUNICABLE DISEASES
 up: 184
 ---
 
-# [[COMMUNICABLE DISEASES]] > What are the different modes of transmission of covid 19 infection? Who are high risk groups? Discuss its prevention.
+# What are the different modes of transmission of covid 19 infection? Who are high risk groups? Discuss its prevention.
 
 ### **Modes of Transmission of COVID-19**
 
-[[SARS-CoV-2]], the causative agent of COVID-19, spreads primarily through respiratory secretions. Understanding these modes is crucial for breaking the chain of transmission.
+[[COVID-19|SARS-CoV-2]], the causative agent of COVID-19, spreads primarily through respiratory secretions. Understanding these modes is crucial for breaking the chain of transmission.
 
 **1. Respiratory Droplet Transmission (Direct/Close Contact)**
 *   This is the **primary mode** of transmission.
 *   Occurs when a person is in **close contact (within 1 meter)** with an infected person who has respiratory symptoms (coughing, sneezing) or is talking/singing.
-*   **Mechanism:** Respiratory droplets (>5–10 $\mu$m in diameter) containing the virus reach the [[mouth, nose, or eyes]] of a susceptible person directly.
+*   **Mechanism:** Respiratory droplets (>5–10 $\mu$m in diameter) containing the virus reach the mouth, nose, or eyes of a susceptible person directly.
 
 **2. Airborne Transmission (Aerosol)**
 *   Defined as the spread of an infectious agent caused by the transmission of **droplet nuclei (aerosols)** that are <5 $\mu$m in diameter.
@@ -25,7 +25,7 @@ up: 184
     *   **Indoor settings** with poor ventilation or crowded spaces.
 
 **3. Fomite Transmission (Indirect Contact)**
-*   Respiratory secretions or droplets expelled by infected persons can contaminate surfaces and objects, creating [[fomites]].
+*   Respiratory secretions or droplets expelled by infected persons can contaminate surfaces and objects, creating fomites.
 *   Viable virus or RNA can be found on surfaces for periods ranging from **hours to days**, depending on the environment (temperature/humidity) and surface type.
 *   **Mechanism:** Touching contaminated surfaces followed by touching the mouth, eyes, or nose.
 
@@ -46,7 +46,7 @@ While everyone is susceptible, certain groups are at a higher risk for developin
 *   **Age:** Individuals aged **> 60 years** (risk increases with age).
 *   **Non-Communicable Diseases (NCDs):**
     *   [[Diabetes Mellitus]]
-    *   [[Hypertension]]
+    *   [[Cardiovascular Diseases|Hypertension]]
     *   Cardiac disease
     *   Chronic lung disease (e.g., COPD)
     *   Cerebrovascular disease
@@ -90,7 +90,7 @@ The slogan *"Do gaj ki doori, mask hai jaroori"* emphasizes the basics.
 *   **Strategy:** Prioritized healthcare workers, frontline workers, and high-risk age groups/comorbidities initially, now expanded to general adult and adolescent populations.
 
 **3. Surveillance and Isolation**
-*   **Surveillance:** Using tools like the [[Aarogya Setu App]] for contact tracing and self-assessment.
+*   **Surveillance:** Using tools like the Aarogya Setu App for contact tracing and self-assessment.
 *   **Testing:** Prompt testing upon observing symptoms.
 *   **Isolation/Quarantine:** 
     *   **Isolation:** For confirmed or suspected cases.
@@ -98,13 +98,49 @@ The slogan *"Do gaj ki doori, mask hai jaroori"* emphasizes the basics.
 
 **4. Environmental Disinfection**
 *   **Indoor Areas:** Office spaces and conference rooms should be cleaned every evening or early morning.
-*   **Disinfectants:** If surfaces are visibly dirty, clean with soap/water prior to disinfection. Workers should wear proper [[Personal Protective Equipment (PPE)]].
+*   **Disinfectants:** If surfaces are visibly dirty, clean with soap/water prior to disinfection. Workers should wear proper Personal Protective Equipment (PPE).
 *   **Biomedical Waste:** Specific guidelines for handling COVID-19 waste (Double layered bags, labeled) to safeguard sanitation workers.
 
 **Clinical Relevance:**
 Strict adherence to preventive measures is vital not just to prevent acute infection but to avoid **Long COVID** (Post-COVID conditions), which can affect multiple organ systems weeks or months after recovery.
 
----
 
 ---
-**Previous:** [[A 25-year-old person presented in OPD of a primary health centre with cough and fever for one-month,]]  **Next:** [[Mention the objectives of RNTCP. Discuss the new protocol for diagnosing a case of pulmonary tubercu]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

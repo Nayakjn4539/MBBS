@@ -1,15 +1,15 @@
 ---
 status: pending
-tags: [DietaryFibre, Nutrition, NonCommunicableDiseases, PreventiveMedicine, CancerPrevention, GastrointestinalHealth]
+tags: []
 subject: Community Medicine
 topic: NUTRITION AND HEALTH
 up: 298
 ---
 
-# [[NUTRITION AND HEALTH]] > Dietary fibre has protective role in individual diet
+# Dietary fibre has protective role in individual diet
 
 ### Definition
-[[Dietary fibre]], also known as non-starch polysaccharides (NSP), constitutes the remnants of the edible part of plants that are resistant to digestion and absorption in the human small intestine. It undergoes complete or partial fermentation in the large intestine. Physiologically, it includes polysaccharides, oligosaccharides, lignin, and associated plant substances.
+[[Bulk Forming Agents|Dietary fibre]], also known as non-starch polysaccharides (NSP), constitutes the remnants of the edible part of plants that are resistant to digestion and absorption in the human small intestine. It undergoes complete or partial fermentation in the large intestine. Physiologically, it includes polysaccharides, oligosaccharides, lignin, and associated plant substances.
 
 ### Classification of Dietary Fibre
 Fibre is broadly classified based on its solubility in water, which determines its physiological function.
@@ -26,7 +26,7 @@ A daily intake of approximately **40 grams** of dietary fibre is considered desi
 
 #### 1. Gastrointestinal Health
 *   **Prevention of [[Constipation]]:** Fibre increases the water-holding capacity of colonic contents and adds bulk to the feces. This softens the stool and stimulates the defecation reflex (rectal distension).
-*   **Diverticular Disease:** By reducing the hardness of stool, fibre reduces the need for straining. This lowers intra-abdominal and intracolonic pressures, preventing the formation of diverticula (herniations) and **[[diverticulosis]]**.
+*   **Diverticular Disease:** By reducing the hardness of stool, fibre reduces the need for straining. This lowers intra-abdominal and intracolonic pressures, preventing the formation of diverticula (herniations) and **diverticulosis**.
 *   **Irritable Bowel Syndrome (IBS):** Fibre is used in the management of IBS to regulate bowel movements.
 
 #### 2. Cancer Prevention
@@ -35,8 +35,8 @@ A daily intake of approximately **40 grams** of dietary fibre is considered desi
 *   **Other Cancers:** Fibre intake is associated with a reduced incidence of stomach, breast, and prostate cancers.
 
 #### 3. Cardiovascular Health
-*   **Cholesterol Reduction:** Soluble fibres (like gums and pectins) bind to bile salts in the intestine, preventing their reabsorption. This forces the liver to use circulating cholesterol to produce more bile acids, thereby lowering serum total and **[[LDL cholesterol]]** levels.
-*   **Prevention of [[Coronary Heart Disease]] (CHD):** An inverse association exists between fibre intake and CHD risk due to its lipid-lowering and anti-atherosclerotic effects.
+*   **Cholesterol Reduction:** Soluble fibres (like gums and pectins) bind to bile salts in the intestine, preventing their reabsorption. This forces the liver to use circulating cholesterol to produce more bile acids, thereby lowering serum total and **[[Lipid Metabolism And Transport/Cholesterol\|LDL cholesterol]]** levels.
+*   **Prevention of [[Atherosclerosis|Coronary Heart Disease]] (CHD):** An inverse association exists between fibre intake and CHD risk due to its lipid-lowering and anti-atherosclerotic effects.
 
 #### 4. Metabolic Health ([[Diabetes Mellitus]])
 *   **Glycemic Control:** Soluble fibre delays gastric emptying and slows the absorption of glucose. This reduces post-prandial blood glucose spikes and insulin levels.
@@ -64,4 +64,41 @@ To remember the benefits of **FIBRE**:
 *   **E**arly Satiety (Prevents Obesity)
 
 ---
-**Previous:** [[Common homemade oral rehydration solution]]  **Next:** [[Parboiled rice is nutritionally superior to milled rice]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

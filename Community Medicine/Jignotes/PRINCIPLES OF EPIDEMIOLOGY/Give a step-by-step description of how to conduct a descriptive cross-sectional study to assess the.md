@@ -5,23 +5,22 @@ subject: Community Medicine
 topic: PRINCIPLES OF EPIDEMIOLOGY
 up: 27
 ---
-
-# [[PRINCIPLES OF EPIDEMIOLOGY]] > Give a step-by-step description of how to conduct a descriptive cross-sectional study to assess the extent of overweight and obesity among medical students.
+# Give a step-by-step description of how to conduct a descriptive cross-sectional study to assess the extent of overweight and obesity among medical students.
 
 ### Step-by-Step Conduct of a Descriptive Cross-Sectional Study
 
-A [[Cross-sectional study]], also known as a **prevalence study**, provides a snapshot of a population at a specific point in time. To assess the extent of overweight and obesity among medical students, the following logical steps of **Descriptive Epidemiology** must be followed:
+A Cross-sectional study, also known as a **prevalence study**, provides a snapshot of a population at a specific point in time. To assess the extent of overweight and obesity among medical students, the following logical steps of **Descriptive Epidemiology** must be followed:
 
 #### 1. Defining the Population
-The first step is to clearly define the "population base" or the [[Study population]].
+The first step is to clearly define the "population base" or the Study population.
 *   **Target Population:** All undergraduate medical students currently enrolled in the specific Medical College.
 *   **Inclusion Criteria:** Students willing to participate and present on the days of the survey.
 *   **Exclusion Criteria:** Students with chronic illnesses causing weight fluctuations (e.g., edema due to renal failure) or physical deformities preventing accurate height measurement.
-*   **Sample Size:** If the college is small, a complete enumeration (census) is ideal. If the population is large, a **Representative Sample** must be drawn using [[Stratified Random Sampling]] (stratified by batch/year of study to ensure all age groups are represented).
+*   **Sample Size:** If the college is small, a complete enumeration (census) is ideal. If the population is large, a **Representative Sample** must be drawn using [[Describe stratified sampling and its purpose#Stratified Random Sampling|Stratified Random Sampling]] (stratified by batch/year of study to ensure all age groups are represented).
 
 #### 2. Defining the Disease (Operational Definition)
 The epidemiologist needs a precise and valid definition to differentiate "diseased" (obese) from "non-diseased". For obesity, this is done using anthropometric indices.
-*   **Primary Indicator:** [[Body Mass Index]] (BMI) or Quetelet’s Index.
+*   **Primary Indicator:** Body Mass Index (BMI) or Quetelet’s Index.
 *   **Formula:** $BMI = \frac{Weight (kg)}{Height (m)^2}$.
 *   **Diagnostic Criteria:** Since Indians have higher body fat at lower BMI, the **Asian criteria** (or Consensus Guidelines for India) are preferred over global WHO standards.
 
@@ -53,7 +52,7 @@ This step involves the actual survey to measure the "disease load".
 *   **Procedure:**
     *   **Weight:** Measured with minimal clothing and without shoes.
     *   **Height:** Measured standing against a wall, heels together, looking straight (Frankfurt plane).
-    *   **Waist Circumference:** Measured at the midpoint between the lower rib margin and the iliac crest to assess [[Abdominal Obesity]].
+    *   **Waist Circumference:** Measured at the midpoint between the lower rib margin and the iliac crest to assess Abdominal Obesity.
 
 #### 5. Calculating Indices (Analysis)
 Data is analyzed to quantify the burden of the problem.
@@ -80,7 +79,7 @@ Based on the distribution, formulate an etiological hypothesis for further analy
 
 ---
 ### Clinical Relevance
-*   **High Risk Strategy:** Identifying students with high BMI allows for early intervention (Primordial and Primary Prevention) to prevent future Non-Communicable Diseases (NCDs) like [[Hypertension]], [[Diabetes Mellitus]], and Coronary Heart Disease.
+*   **High Risk Strategy:** Identifying students with high BMI allows for early intervention (Primordial and Primary Prevention) to prevent future Non-Communicable Diseases (NCDs) like [[Cardiovascular Diseases|Hypertension]], [[Diabetes Mellitus]], and Coronary Heart Disease.
 *   **Screening:** This study acts as a screening tool. BMI > 25 warrants further investigation for lipid profiles and blood sugar.
 
 ---
@@ -94,10 +93,44 @@ Based on the distribution, formulate an etiological hypothesis for further analy
 *   **C**ompare with known indices
 *   **H**ypothesis formulation
 
----
-tags: #cross_sectional_study #descriptive_epidemiology #BMI #obesity_assessment #study_design #medical_statistics
+
 
 ---
 
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
 ---
-**Previous:** [[Give a brief account of different types of human reservoir of infection. Describe in brief the metho]]  **Next:** [[Enlist the types of epidemiological studies. Discuss the importance of incubation period in epidemio]]

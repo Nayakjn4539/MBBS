@@ -1,16 +1,14 @@
 ---
 status: pending
-tags: [MedicalEthics, DutiesOfDoctor, PrivilegedCommunication, ProfessionalSecrecy, MedicalNegligence, Consent, ForensicMedicine]
+tags: []
 subject: Forensic Medicine
 topic: Medical Law And Ethics
 up: 10
 ---
 
-# [[Medical Law And Ethics]] > Duties of a Medical Practitioner
+# Duties of a Medical Practitioner
 
-### **Duties of a Medical Practitioner**
-
-The duties of a registered medical practitioner (RMP) are governed by the codes of [[Medical Ethics]], acts of the state, and the laws of the land. These duties are broadly classified into obligations towards the patient, the state/community, and the profession.
+The duties of a registered medical practitioner (RMP) are governed by the codes of Medical Ethics, acts of the state, and the laws of the land. These duties are broadly classified into obligations towards the patient, the state/community, and the profession.
 
 ### **I. Duties Towards the Patient**
 
@@ -27,7 +25,7 @@ Once a doctor agrees to attend to a patient, a **Doctor-Patient Relationship** i
 *   **Warning of Risks:** The doctor has a duty to warn the patient about potential side effects (e.g., drowsiness from antihistamines affecting driving).
 
 **3. Duty regarding Consent**
-*   **Mandatory:** No diagnostic or therapeutic procedure should be done without [[Informed Consent]].
+*   **Mandatory:** No diagnostic or therapeutic procedure should be done without Informed Consent.
 *   **Exceptions:** Life-threatening emergencies (Sec 92 IPC) where the patient is unconscious and no guardian is available (Doctrine of Necessity/Implied Consent).
 *   **Explanation:** The nature, risks, benefits, and alternatives of the treatment must be explained in simple language.
 
@@ -53,7 +51,7 @@ Once a doctor agrees to attend to a patient, a **Doctor-Patient Relationship** i
 These are statutory duties required by law to protect the community.
 
 **1. Notification of Diseases**
-*   The doctor is legally bound to inform public health authorities about **Notifiable Diseases** (e.g., Cholera, Plague, Smallpox, Polio, [[HIV]], Tuberculosis).
+*   The doctor is legally bound to inform public health authorities about **Notifiable Diseases** (e.g., Cholera, Plague, Smallpox, Polio, [[HIV  AIDS|HIV]], Tuberculosis).
 *   Failure to report can lead to legal penalties.
 
 **2. Notification of Births and Deaths**
@@ -106,7 +104,7 @@ If a doctor fails in their duties, they may face:
 
 2.  **Criminal Negligence:** Prosecution under **Section 304A IPC** (Causing death by rash and negligent act). Requires "Gross Negligence".
 
-3.  **Professional Misconduct:** Disciplinary action by the [[State Medical Council]] (Warning, Temporary/Penal Erasure of name from register).
+3.  **Professional Misconduct:** Disciplinary action by the State Medical Council (Warning, Temporary/Penal Erasure of name from register).
 
 ---
 
@@ -132,4 +130,41 @@ If a doctor fails in their duties, they may face:
 > Flowchart showing the classification of duties into Towards Patient, State, and Colleagues, with branches for key examples like Consent, Notification, and Etiquette
 
 ---
-**Previous:** [[Medical Council of India and State Councils]]  **Next:** [[Professional Misconduct]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

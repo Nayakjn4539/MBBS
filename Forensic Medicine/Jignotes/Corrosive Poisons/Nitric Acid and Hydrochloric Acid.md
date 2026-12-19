@@ -5,8 +5,7 @@ subject: Forensic Medicine
 topic: Corrosive Poisons
 up: 194
 ---
-
-# [[Corrosive Poisons]] > Nitric Acid and Hydrochloric Acid
+# Nitric Acid and Hydrochloric Acid
 
 # Nitric Acid ($HNO_3$)
 
@@ -22,8 +21,8 @@ up: 194
 *   **Uses:** Explosives (gun cotton, dynamite), fertilizers, etching metals, glass industry.
 
 ### Mechanism of Action
-*   **[[Coagulative Necrosis]]:** Like other mineral acids, it causes coagulation of surface proteins.
-*   **[[Xanthoproteic Reaction]]:** This is pathognomonic of Nitric acid. It reacts with organic matter (skin, mucosa, clothes) to liberate **Picric Acid**, causing a characteristic **Yellow discoloration**.
+*   **Coagulative Necrosis:** Like other mineral acids, it causes coagulation of surface proteins.
+*   **Xanthoproteic Reaction:** This is pathognomonic of Nitric acid. It reacts with organic matter (skin, mucosa, clothes) to liberate **Picric Acid**, causing a characteristic **Yellow discoloration**.
     *   *Note:* To differentiate from iodine stains (which are also yellow/brown), apply ammonia. Iodine stains vanish; Nitric acid stains deepen to orange.
 
 ### Clinical Features
@@ -32,12 +31,12 @@ up: 194
 *   Burning pain in the mouth, pharynx, and abdomen.
 *   **Eructation** and abdominal distension are *more severe* than sulfuric acid due to gas formation.
 *   **Vomiting:** The vomitus contains shreddy mucosal tissues, yellowish-brown in color, and reacts acid to litmus.
-*   **Perforation:** Less common than [[Sulfuric acid]] because the coagulum formed protects deeper tissues (limiting penetration).
+*   **Perforation:** Less common than Sulfuric acid because the coagulum formed protects deeper tissues (limiting penetration).
 
 **2. Respiratory System (Inhalation of Fumes):**
 *   This is a unique danger of Nitric acid due to its volatile nature.
 *   Lacrimation, photophobia, irritation of throat.
-*   **Delayed Effects:** Symptoms may subside, followed by a latent period, then sudden onset of **[[Pulmonary Edema]]** (chemical pneumonitis), dyspnea, cyanosis, and death from asphyxia.
+*   **Delayed Effects:** Symptoms may subside, followed by a latent period, then sudden onset of **Pulmonary Edema** (chemical pneumonitis), dyspnea, cyanosis, and death from asphyxia.
 
 ### Fatal Dose and Fatal Period
 *   **Fatal Dose:** 10 to 15 ml.
@@ -62,10 +61,9 @@ up: 194
 ### Medicolegal Aspects
 *   **Suicide:** Occasionally used.
 *   **Accidental:** Mistaken for medicine/syrups.
-*   **[[Vitriolage]]:** Used, but less common than sulfuric acid.
+*   **Vitriolage:** Used, but less common than sulfuric acid.
 
 ---
-
 # Hydrochloric Acid ($HCl$)
 
 ### Synonyms
@@ -87,7 +85,7 @@ up: 194
 *   Intense burning sensation in the mouth, throat, and stomach.
 *   The mucous membrane initially turns **grey or greyish-white**, later becoming brown/black (due to acid hematin formation).
 *   Vomiting of brownish-black matter.
-*   **Respiratory complications:** Due to its volatility, fumes are inhaled causing laryngeal spasm, coughing, and [[pulmonary edema]].
+*   **Respiratory complications:** Due to its volatility, fumes are inhaled causing laryngeal spasm, coughing, and pulmonary edema.
 
 **2. Skin Contact:**
 *   Usually produces erythema or superficial burns. Severe charring is absent.
@@ -97,7 +95,7 @@ up: 194
 *   **Fatal Period:** 18 to 24 hours.
 
 ### Diagnosis
-*   **Ammonia Test:** Place an open bottle of liquor ammonia near the vomit/gastric contents $\rightarrow$ Copious **white fumes** of [[Ammonium chloride]] are formed.
+*   **Ammonia Test:** Place an open bottle of liquor ammonia near the vomit/gastric contents $\rightarrow$ Copious **white fumes** of Ammonium chloride are formed.
 
 ### Autopsy Findings
 *   **Mucosa:** The tongue, pharynx, and esophagus appear whitened/bleached or "scalded". Later they may turn dark.
@@ -131,8 +129,43 @@ up: 194
 > [!warning] Diagram Alert
 > Draw a stomach showing Magenstrasse (gastric street) along the lesser curvature, indicating the primary site of acid flow and damage
 
----
-tags: #CorrosivePoisons #NitricAcid #HydrochloricAcid #ForensicToxicology #Vitriolage #XanthoproteicReaction #MuriaticAcid
 
 ---
-**Previous:** [[Sulphuric Acid]]  **Next:** [[Carbolic Acid]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

@@ -1,16 +1,16 @@
 ---
 status: pending
-tags: [MedicalEntomology, Vectors, Plague, Typhus, KFD, PublicHealth, CommunityMedicine]
+tags: []
 subject: Community medicine - kpark
 topic: Environment And Health
 up: 156
 ---
 
-# [[Environment And Health]] > Medical Entomology Lice, Fleas and Ticks
+# Medical Entomology Lice, Fleas and Ticks
 
 ### **I. LICE (PEDICULUS)**
 
-Lice are wingless ectoparasites. They are [[dorsoventrally flattened]] with clawed legs adapted for clinging to hair or clothing.
+Lice are wingless ectoparasites. They are dorsoventrally flattened with clawed legs adapted for clinging to hair or clothing.
 
 #### **1. Types of Human Lice**
 | Feature | **Head Louse** (*Pediculus capitis*) | **Body Louse** (*Pediculus corporis*) | **Crab/Pubic Louse** (*Phthirus pubis*) |
@@ -22,7 +22,7 @@ Lice are wingless ectoparasites. They are [[dorsoventrally flattened]] with claw
 
 #### **2. Life Cycle**
 *   **Metamorphosis:** Incomplete/Gradual (3 stages).
-*   **Stages:** [[Egg (Nit)]] $\rightarrow$ Nymph $\rightarrow$ Adult.
+*   **Stages:** Egg (Nit) $\rightarrow$ Nymph $\rightarrow$ Adult.
 *   **Duration:** Cycle takes about **15-17 days**.
 *   **Lifespan:** Adults live for 30–50 days.
 
@@ -66,7 +66,7 @@ Fleas are **laterally compressed**, wingless insects with powerful hind legs for
 *   **Stages:** Egg $\rightarrow$ Larva $\rightarrow$ Pupa $\rightarrow$ Adult.
 *   **Duration:** ~3 weeks to months depending on conditions.
 
-#### **3. Mechanism of Transmission: [[Blocked Flea]]**
+#### **3. Mechanism of Transmission: Blocked Flea**
 *   Plague bacilli multiply in the flea's stomach and block the **proventriculus**.
 *   The flea gets hungry (blood cannot enter stomach) $\rightarrow$ Bites frantically.
 *   During biting, it **regurgitates** bacilli-laden blood back into the host.
@@ -158,7 +158,44 @@ Ticks are blood-sucking arachnids (8 legs in adults/nymphs).
 *   **Vector:** Body Louse.
 *   **Reservoir:** Humans.
 *   **Transmission:** Scratching infected louse feces into skin.
-*   **Recrudescence:** [[Brill-Zinsser Disease]].,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+*   **Recrudescence:** [[Brill-Zinsser Disease]].
 
 ---
-**Previous:** [[Medical Entomology Flies]]  **Next:** [[Medical Entomology Insecticides and Control Measures]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

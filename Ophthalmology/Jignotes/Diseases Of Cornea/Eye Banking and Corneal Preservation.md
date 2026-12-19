@@ -1,17 +1,14 @@
 ---
 status: pending
-tags: [Eye_Banking, Corneal_Preservation, Keratoplasty, Optisol, Cornea, Donation]
+tags: []
 subject: Ophthalmology
 topic: Diseases Of Cornea
 up: 76
 ---
-
-# [[Diseases Of Cornea]] > Eye Banking and Corneal Preservation
-
 # Eye Banking and Corneal Preservation
 
 ### **Introduction to Eye Banking**
-An [[Eye Bank]] is a medical organization dedicated to the collection, storage, processing, and distribution of corneal tissue for the purpose of [[Keratoplasty]] (corneal grafting), research, and supply of eye tissue for other ophthalmic purposes.
+An Eye Bank is a medical organization dedicated to the collection, storage, processing, and distribution of corneal tissue for the purpose of [[Keratoplasty]] (corneal grafting), research, and supply of eye tissue for other ophthalmic purposes.
 
 **Functions of an Eye Bank:**
 1.  **Promotion:** Increasing public awareness about eye donation.
@@ -52,15 +49,15 @@ Strict screening is performed to ensure the safety of the recipient and the qual
 Donors with the following conditions are considered **unsuitable** due to the high risk of disease transmission or poor tissue quality:
 
 **Absolute Contraindications (Infectious/Malignancy):**
-*   **Viral Infections:** [[HIV]]/AIDS, [[Hepatitis B]] (HBsAg), [[Hepatitis C]], [[Rabies]].
+*   **Viral Infections:** [[HIV  AIDS|HIV]]/AIDS, [[Hepatitis B]] (HBsAg), [[Hepatitis C]], [[Rabies]].
 *   **Neurological Diseases:** [[Creutzfeldt-Jakob Disease]] (CJD), Subacute Sclerosing Panencephalitis (SSPE), Unexplained central nervous system diseases.
-*   **Systemic Infections:** Active [[Septicaemia]], Viremia, [[Syphilis]], [[Tuberculosis]] (Meningitis).
+*   **Systemic Infections:** Active Septicaemia, Viremia, [[Syphilis]], [[Tuberculosis]] (Meningitis).
 *   **Malignancies:** Disseminated haematological malignancies (Leukemia, Lymphoma), Blast forms of tumors, Active ocular inflammation (e.g., [[Retinoblastoma]], [[Malignant Melanoma]]).
 *   **Unknown cause of death.**
 
 **Relative Contraindications/Poor Tissue Quality:**
 *   Death from unknown cause.
-*   Gross anterior segment pathology (e.g., [[Glaucoma]], [[Iridocyclitis]]).
+*   Gross anterior segment pathology (e.g., [[Glaucoma]], Iridocyclitis).
 
 ---
 
@@ -79,7 +76,7 @@ The tissue is graded based on the condition of the epithelium, stroma, and endot
 
 **2. Specular Microscopy:**
 *   Used to assess **endothelial cell density** and morphology.
-*   **Clinical Implication:** A minimum cell count of **1500–2000 cells/mm²** (preferably >2000) is generally required for optical [[Penetrating Keratoplasty]].
+*   **Clinical Implication:** A minimum cell count of **1500–2000 cells/mm²** (preferably >2000) is generally required for optical Penetrating Keratoplasty.
 
 **3. Serology:**
 *   Blood from the deceased is tested for HIV, Hep B, Hep C, and Syphilis.
@@ -87,7 +84,7 @@ The tissue is graded based on the condition of the epithelium, stroma, and endot
 ---
 
 ### **Corneal Preservation Methods**
-Preservation maintains the viability of the [[Corneal Endothelium]] (the critical layer for graft clarity) during the interval between retrieval and surgery.
+Preservation maintains the viability of the Corneal Endothelium (the critical layer for graft clarity) during the interval between retrieval and surgery.
 
 #### **1. Short-Term Storage (Up to 48 - 96 hours)**
 *   **Moist Chamber:** The whole globe is stored in a sterile jar at **4°C**. Viable for up to **24 hours**.
@@ -113,7 +110,7 @@ This is the most commonly used method worldwide.
 *   **Glycerine Preservation:**
     *   Uses 95% Glycerine or Silica gel.
     *   **Duration:** Indefinite/Years.
-    *   **Use:** Tissue is non-viable (cells are dead). Used only for **Tectonic Grafts** (structural repair) or [[Lamellar Keratoplasty]] where live endothelium is not required.
+    *   **Use:** Tissue is non-viable (cells are dead). Used only for **Tectonic Grafts** (structural repair) or Lamellar Keratoplasty where live endothelium is not required.
 *   **Cryopreservation:**
     *   Frozen at **-70°C** or in liquid nitrogen.
     *   **Duration:** Up to 1 year. rarely used now due to technical difficulty.
@@ -134,4 +131,41 @@ This is the most commonly used method worldwide.
 | **Very Long Term**| Room Temp | Indefinite | Glycerine | Tectonic Grafts (Non-viable) |
 
 ---
-**Previous:** [[Keratoplasty]]  **Next:** [[Corneal Disorders table]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

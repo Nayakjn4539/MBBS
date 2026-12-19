@@ -1,16 +1,15 @@
 ---
 status: pending
-tags: [Optics, Refraction, Reduced_Eye, Visual_Axis, Angle_Kappa, Schematic_Eye, Hypermetropia, Myopia]
+tags: []
 subject: Ophthalmology
 topic: Optics And Refraction
 up: 25
 ---
 
-# [[Optics And Refraction]] > Optics of Normal Eye
 
 # Optics of Normal Eye (Reduced Eye)
 
-The optical system of the human eye is complex, consisting of multiple refracting surfaces (anterior and posterior surfaces of the [[Cornea]] and [[Crystalline Lens]]) and media with different refractive indices ([[Aqueous Humour]], [[Vitreous Humour]]). To simplify optical calculations and clinical applications, the concept of the **Reduced Eye** (Listing’s Reduced Eye) and **Schematic Eye** (Gullstrand’s) was developed.
+The optical system of the human eye is complex, consisting of multiple refracting surfaces (anterior and posterior surfaces of the [[Cornea]] and Crystalline Lens) and media with different refractive indices (Aqueous Humour, [[Vitreous Humour]]). To simplify optical calculations and clinical applications, the concept of the **Reduced Eye** (Listing’s Reduced Eye) and **Schematic Eye** (Gullstrand’s) was developed.
 
 ## 1. Concept of the Reduced Eye
 The **Reduced Eye**, proposed by Listing and Donders, treats the complex optical system of the eye as a **single ideal spherical refracting surface**. It simplifies the multiple cardinal points of the schematic eye into a unified system.
@@ -32,9 +31,9 @@ All distances are measured from the **anterior surface of the cornea**.
 | Cardinal Point | Symbol | Position (Distance from Anterior Corneal Surface) | Significance |
 | :--- | :---: | :--- | :--- |
 | **Principal Point** | **P** | **1.5 mm** behind anterior corneal surface | It is the theoretical single refracting surface. |
-| **Nodal Point** | **N** | **7.2 mm** behind anterior corneal surface | Situated in the posterior part of the [[Crystalline Lens]]. Rays passing through N are undeviated (Optical center). |
+| **Nodal Point** | **N** | **7.2 mm** behind anterior corneal surface | Situated in the posterior part of the Crystalline Lens. Rays passing through N are undeviated (Optical center). |
 | **Anterior Focal Point** | **$F_1$** | **15.7 mm** in front of anterior corneal surface | Parallel rays from inside the eye focus here. |
-| **Posterior Focal Point** | **$F_2$** | **24.4 mm** behind anterior corneal surface | Parallel rays from infinity focus here (falls on the [[Retina]]). |
+| **Posterior Focal Point** | **$F_2$** | **24.4 mm** behind anterior corneal surface | Parallel rays from infinity focus here (falls on the [[Anatomy and physiology of Retina|retina]]). |
 
 ### Focal Lengths
 *   **Anterior Focal Length ($f_1$):** Distance from Principal Point (P) to Anterior Focus ($F_1$) = **17.2 mm** ($15.7 + 1.5$).
@@ -63,7 +62,7 @@ Understanding the axes is crucial for explaining visual angles and strabismus.
 ### A. Optical Axis
 *   **Definition:** A theoretical line passing through the center of curvature of the cornea and the center of the lens.
 *   **Trajectory:** It passes through the center of the cornea (P) and the nodal point (N).
-*   **Termination:** It meets the [[Retina]] on the **nasal side** of the [[Fovea]].
+*   **Termination:** It meets the [[Retina|retina]] on the **nasal side** of the Fovea.
 *   **Clinical Note:** In practice, the exact center of the cornea is hard to determine, so the **Pupillary Line** (line perpendicular to the cornea passing through the center of the pupil) is often used as a proxy.
 
 ### B. Visual Axis
@@ -82,15 +81,15 @@ Understanding the axes is crucial for explaining visual angles and strabismus.
 These angles quantify the relationship between the anatomical and functional axes of the eye.
 
 ### Angle Alpha ($\alpha$)
-*   **Formed between:** [[Optical Axis]] and [[Visual Axis]].
+*   **Formed between:** Optical Axis and Visual Axis.
 *   **Crossing point:** At the **Nodal Point** (N).
 
 ### Angle Gamma ($\gamma$)
-*   **Formed between:** [[Optical Axis]] and **Fixation Axis**.
+*   **Formed between:** Optical Axis and **Fixation Axis**.
 *   **Crossing point:** At the **Center of Rotation** (C) of the eye.
 
 ### Angle Kappa ($\kappa$) - *Clinically Most Important*
-*   **Formed between:** [[Visual Axis]] and the **Pupillary Line** (Central anatomical axis).
+*   **Formed between:** Visual Axis and the **Pupillary Line** (Central anatomical axis).
 *   **Crossing point:** At the center of the **Cornea** (P).
 *   **Normal Value:** Slightly positive (approx. $5^\circ$) because the fovea lies temporal to the optical axis.
 
@@ -104,7 +103,7 @@ Angle Kappa results in the appearance of a squint (Pseudo-strabismus) when no tr
 
 > **Mnemonic for Angle Kappa:**
 > **P**ositive Kappa = **P**seudoexotropia = **H**ypermetropia (Think **PH** value)
-> **N**egative Kappa = **N**earsightedness ([[Myopia]]) = Pseudoesotropia
+> **N**egative Kappa = **N**earsightedness (Myopia) = Pseudoesotropia
 
 ---
 
@@ -120,4 +119,41 @@ While the Reduced Eye is used for simple calculations, Gullstrand’s Schematic 
     *   Used for locating the retinal image size and position.
 
 ---
-**Previous:** [[Refractory apparatus]]  **Next:** [[Myopia]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

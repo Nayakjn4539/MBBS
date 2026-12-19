@@ -1,16 +1,14 @@
 ---
 status: pending
-tags: [Thyroiditis, Hashimotos, DeQuervains, Endocrinology, ENT, Hypothyroidism, Goiter, Riedels]
+tags: []
 subject: ENT
 topic: Thyroid Gland
 up: 154
 ---
 
-# [[Thyroid Gland]] > Thyroiditis
-
 # Thyroiditis
 
-[[Thyroiditis]] encompasses a group of disorders characterized by inflammation of the [[thyroid gland]]. These conditions present with a spectrum of clinical features ranging from acute pain and systemic toxicity to painless goiter and thyroid dysfunction (hyperthyroidism or hypothyroidism).
+Thyroiditis encompasses a group of disorders characterized by inflammation of the thyroid gland. These conditions present with a spectrum of clinical features ranging from acute pain and systemic toxicity to painless goiter and thyroid dysfunction (hyperthyroidism or hypothyroidism).
 
 ---
 
@@ -28,9 +26,9 @@ The inflammatory conditions of the thyroid can be broadly classified based on on
 
 ---
 
-## 1. Hashimoto’s Thyroiditis (Chronic Lymphocytic Thyroiditis)
+## 1. Hashimoto's Thyroiditis (Chronic Lymphocytic Thyroiditis)
 
-This is the most common cause of [[hypothyroidism]] in iodine-sufficient areas. It is an autoimmune disorder occurring most frequently in middle-aged women.
+This is the most common cause of[[Physiology/Jignotes/Thyroid Gland/Hypothyroidism]]] in iodine-sufficient areas. It is an autoimmune disorder occurring most frequently in middle-aged women.
 
 ### Pathophysiology
 *   **Autoimmune Attack:** The body develops antibodies against thyroid antigens, specifically **Anti-Thyroid Peroxidase (Anti-TPO)** and **Anti-Thyroglobulin (Anti-Tg)**.
@@ -45,7 +43,7 @@ This is the most common cause of [[hypothyroidism]] in iodine-sufficient areas. 
 *   **Associated Conditions:** Vitiligo, Pernicious anemia, Type 1 Diabetes.
 
 ### Diagnosis
-*   **Thyroid Function Tests (TFTs):** Elevated [[TSH]], low T3 and T4.
+*   **Thyroid Function Tests (TFTs):** Elevated [[Thyroid-Stimulating Hormone|TSH]], low T3 and T4.
 *   **Antibody Titers:**
     *   **Anti-TPO (Antimicrosomal) antibodies:** Present in nearly 100% of cases.
     *   Anti-Thyroglobulin antibodies.
@@ -56,14 +54,14 @@ This is the most common cause of [[hypothyroidism]] in iodine-sufficient areas. 
 *   **Ultrasound:** Diffuse enlargement with multiple ill-defined foci of hypoechogenicity and increased vascularity. It is often difficult to differentiate from Graves' disease purely on ultrasound.
 
 ### Management
-*   **Medical:** Levothyroxine ([[T4]]) replacement therapy to normalize TSH levels.
+*   **Medical:** Levothyroxine (T4) replacement therapy to normalize TSH levels.
 *   **Surgical:** Indicated only for cosmetic reasons (large goiter) or pressure symptoms.
 
-> **Clinical Implication:** Patients with Hashimoto’s thyroiditis have an **80-times higher incidence** of developing [[Thyroid Lymphoma]] (specifically B-cell Non-Hodgkin Lymphoma). Any rapid enlargement of a long-standing goiter in a Hashimoto's patient warrants investigation for lymphoma or [[Papillary Thyroid Carcinoma]].
+> **Clinical Implication:** Patients with Hashimoto's thyroiditis have an **80-times higher incidence** of developing Thyroid Lymphoma (specifically B-cell Non-Hodgkin Lymphoma). Any rapid enlargement of a long-standing goiter in a Hashimoto's patient warrants investigation for lymphoma or Papillary Thyroid Carcinoma.
 
 ---
 
-## 2. De Quervain’s Thyroiditis (Subacute Granulomatous Thyroiditis)
+## 2. De Quervain's Thyroiditis (Subacute Granulomatous Thyroiditis)
 
 Also known as Giant Cell Thyroiditis. It is a self-limiting inflammatory condition.
 
@@ -79,7 +77,7 @@ Also known as Giant Cell Thyroiditis. It is a self-limiting inflammatory conditi
     3.  **Euthyroidism:** Recovery phase.
 
 ### Diagnosis
-*   **ESR (Erythrocyte Sedimentation Rate):** Markedly elevated (>50–100 mm/hr).
+*   **ESR (Erythrocyte Sedimentation Rate):** Markedly elevated (>50-100 mm/hr).
 *   **Thyroid Scan (RAIU):** **Low uptake** (Cold gland) despite high serum T3/T4 levels (this distinguishes it from Graves' disease where uptake is high).
 *   **FNAC:** Multinucleated giant cells and granulomas.
 
@@ -93,7 +91,7 @@ Also known as Giant Cell Thyroiditis. It is a self-limiting inflammatory conditi
 
 ---
 
-## 3. Riedel’s Thyroiditis (Invasive Fibrous Thyroiditis)
+## 3. Riedel's Thyroiditis (Invasive Fibrous Thyroiditis)
 
 A rare, chronic inflammatory disease resulting in extensive fibrosis.
 
@@ -104,7 +102,7 @@ A rare, chronic inflammatory disease resulting in extensive fibrosis.
 
 ### Clinical Features
 *   **Hard Goiter:** "Stony hard" or "Woody" consistency.
-*   **Fixity:** The gland is fixed to surrounding structures, clinically mimicking [[Anaplastic Thyroid Carcinoma]].
+*   **Fixity:** The gland is fixed to surrounding structures, clinically mimicking Anaplastic Thyroid Carcinoma.
 *   **Pressure Symptoms:** Dyspnea (tracheal compression), Dysphagia (esophageal compression), Hoarseness (Recurrent Laryngeal Nerve involvement).
 *   Usually euthyroid or hypothyroid.
 
@@ -113,7 +111,7 @@ A rare, chronic inflammatory disease resulting in extensive fibrosis.
 
 ### Treatment
 *   **Medical:** Corticosteroids or Tamoxifen (anti-estrogen) may help in early stages.
-*   **Surgical:** **Isthmusectomy** or wedge resection to relieve tracheal compression. Total thyroidectomy is often impossible and dangerous due to loss of tissue planes and risk to the [[Recurrent Laryngeal Nerve]].
+*   **Surgical:** **Isthmusectomy** or wedge resection to relieve tracheal compression. Total thyroidectomy is often impossible and dangerous due to loss of tissue planes and risk to the Recurrent Laryngeal Nerve.
 
 ---
 
@@ -156,4 +154,57 @@ Rare infection of the thyroid gland, as the thyroid is resistant to infection du
 *(A flowchart should depict the evaluation of a thyroid nodule/swelling: TSH $\to$ Ultrasound $\to$ FNAC $\to$ Diagnosis of Thyroiditis vs Malignancy)*
 
 ---
-**Previous:** [[Evaluation of Thyroid Nodule]]  **Next:** [[Goiter]]
+
+```dataviewjs
+const current = dv.current();
+
+// 1. TEMPLATE PROTECTION
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+
+    // 2. CHECK FOR VALID NUMBER
+    if (!isNaN(upValue)) {
+        
+        // 3. GET SUBJECT FOLDER
+        const subjectFolder = current.file.folder.split("/")[0];
+
+        // 4. FETCH AND SORT NOTES
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        // 5. FIND NEIGHBORS
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        // 6. RENDER CLICKABLE LINKS (Pure Markdown)
+        let nav = "---\n**";
+        
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+
+        // Add spacing and a divider between the links
+        nav += "** &emsp; | &emsp; **";
+
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+
+        nav += "**";
+        dv.paragraph(nav);
+
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

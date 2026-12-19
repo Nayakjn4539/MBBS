@@ -1,16 +1,14 @@
 ---
 status: pending
-tags: [forensic_medicine, toxicology, chemical_burns, vitriolage, corrosives, medicolegal_aspects, autopsy_findings]
+tags: []
 subject: Forensic Medicine
 topic: Special Injuries
 up: 121
 ---
 
-# [[Special Injuries]] > Chemical Burns
+# Chemical Burns
 
-### Chemical Burns
-
-Chemical burns (also known as [[corrosive burns]]) result from the destruction of tissues by chemical agents. Unlike thermal burns, the tissue destruction continues as long as the chemical remains in contact with the skin or mucosa.
+Chemical burns (also known as corrosive burns) result from the destruction of tissues by chemical agents. Unlike thermal burns, the tissue destruction continues as long as the chemical remains in contact with the skin or mucosa.
 
 ### Classification of Caustic Agents
 
@@ -25,15 +23,15 @@ The severity depends on the **concentration**, **quantity**, and **duration of c
 
 | Agent Type | Mechanism | Features |
 | :--- | :--- | :--- |
-| **Acids** | **[[Coagulative Necrosis]]** | Precipitate proteins to form a hard, dry protective scab (**eschar**) which limits deep tissue penetration. <br> *Exception:* [[Hydrofluoric acid]] causes liquefactive necrosis. |
-| **Alkalis** | **[[Liquefactive Necrosis]]** | Saponification of fats and solubilization of proteins. No protective eschar forms, allowing **deep penetration** into tissues. <br> *Note: Alkalis generally cause more severe damage than acids.* |
+| **Acids** | **Coagulative Necrosis** | Precipitate proteins to form a hard, dry protective scab (**eschar**) which limits deep tissue penetration. <br> *Exception:* Hydrofluoric acid causes liquefactive necrosis. |
+| **Alkalis** | **Liquefactive Necrosis** | Saponification of fats and solubilization of proteins. No protective eschar forms, allowing **deep penetration** into tissues. <br> *Note: Alkalis generally cause more severe damage than acids.* |
 
 ---
 
 ### Clinical Features
 
 **1. Local Effects:**
-*   **Pain:** Burning pain (intense). *Exception:* [[Carbolic acid]] causes local anesthesia, so the burn may be painless.
+*   **Pain:** Burning pain (intense). *Exception:* Carbolic acid causes local anesthesia, so the burn may be painless.
 *   **Discoloration:** Specific to the agent (see table below).
 *   **Vesication:** Blister formation is rare with strong acids but common with dilute acids and plants.
 *   **Inflammation:** Redness and swelling around the corroded area.
@@ -48,7 +46,7 @@ The severity depends on the **concentration**, **quantity**, and **duration of c
 | Agent | Colour of Stain/Eschar | Mechanism/Note |
 | :--- | :--- | :--- |
 | **Sulphuric Acid** | **Black / Brown** | Due to charring (dehydration) of tissues; resembles simple heat burns. |
-| **Nitric Acid** | **Yellow** | Due to **[[Xanthoproteic reaction]]**. |
+| **Nitric Acid** | **Yellow** | Due to **Xanthoproteic reaction**. |
 | **Hydrochloric Acid** | **Greyish-White** | Later turns brown/black due to blood. |
 | **Carbolic Acid** | **Bleached White / Grey** | Leathery texture; tough and corrugated skin. |
 | **Alkalis** | **Greyish-White** | Soggy, slimy, soapy, and soft texture. |
@@ -66,10 +64,10 @@ The severity depends on the **concentration**, **quantity**, and **duration of c
 
 **Specific Management:**
 1.  **Ocular Burns:** Irrigation is the absolute priority. Wash with water/saline for 30 mins. Consult ophthalmology.
-2.  **[[Hydrofluoric Acid]] Burns:**
+2.  **Hydrofluoric Acid Burns:**
     *   Penetrates deep to bone; causes severe hypocalcemia.
     *   **Antidote:** 2.5% **Calcium Gluconate** gel applied topically or injected intradermally/intra-arterially.
-3.  **[[Carbolic Acid]] (Phenol):**
+3.  **Carbolic Acid (Phenol):**
     *   Not water-soluble (can form a thin film).
     *   Wash with **Polyethylene Glycol (PEG)** or **Methylated Spirit/Alcohol** (swab), followed by water.
 4.  **Phosphorus Burns:**
@@ -86,7 +84,7 @@ The severity depends on the **concentration**, **quantity**, and **duration of c
 
 ### Medicolegal Aspects
 
-**1. [[Vitriolage]] (Acid Throwing):**
+**1. Vitriolage (Acid Throwing):**
 *   The act of throwing corrosive fluid (commonly Sulphuric acid—"Oil of Vitriol") on the face or body of another person.
 *   **Motive:** Usually jealousy, revenge, or refusal of marriage/relationship proposals.
 *   **Result:** Permanent disfiguration, blindness (grievous hurt), physical deformity, and psychological trauma.
@@ -105,7 +103,7 @@ The severity depends on the **concentration**, **quantity**, and **duration of c
 
 **External:**
 *   **Corrosion stains:** Present on lips, chin, neck, chest, and hands.
-*   **[[Trickle marks]]:** Linear streaks of corrosion running down from the angles of the mouth to the chin and neck (indicates liquid flowed down due to gravity).
+*   **Trickle marks:** Linear streaks of corrosion running down from the angles of the mouth to the chin and neck (indicates liquid flowed down due to gravity).
 *   **Clothing:** Stains, holes, or destruction of fabric. (Preserve clothes for chemical analysis).
 
 **Internal (if ingested):**
@@ -140,4 +138,41 @@ The severity depends on the **concentration**, **quantity**, and **duration of c
 *   **"Acid Coags"**: Acids cause **Coagulative** necrosis (forms eschar).
 
 ---
-**Previous:** [[Lightning Injuries]]  **Next:** [[Deaths from Cold]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

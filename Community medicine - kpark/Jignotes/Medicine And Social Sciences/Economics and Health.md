@@ -1,19 +1,17 @@
 ---
 status: pending
-tags: [HealthEconomics, CostBenefitAnalysis, PovertyAndHealth, HealthFinancing, QALY, DALY, SocialMedicine]
+tags: []
 subject: Community medicine - kpark
 topic: Medicine And Social Sciences
 up: 140
 ---
 
-# [[Medicine And Social Sciences]] > Economics and Health
-
 # Economics and Health
 
 ### **1. Introduction and Definitions**
 
-*   **Economics:** Traditionally defined as the study of wealth (Adam Smith) or the study of human behavior as a relationship between ends and scarce means. It deals with **production**, **distribution**, and **consumption** of goods and services,.
-*   **[[Health Economics]]:** A discipline determining the price and quantity of limited financial and non-financial resources devoted to the care of the sick and promotion of health.
+*   **Economics:** Traditionally defined as the study of wealth (Adam Smith) or the study of human behavior as a relationship between ends and scarce means. It deals with **production**, **distribution**, and **consumption** of goods and services.
+*   **Health Economics:** A discipline determining the price and quantity of limited financial and non-financial resources devoted to the care of the sick and promotion of health.
     *   **Goal:** To quantify resources used in health delivery and manage them for maximum efficiency to achieve optimal individual and national productivity.
 
 ### **2. Inter-relationship between Health and Development**
@@ -28,7 +26,7 @@ Health and economic development share a **reciprocal relationship**. Health is n
 
 **B. How Development Affects Health:**
 1.  **Improved Services:** Economic growth allows for better health infrastructure (hospitals, sanitation, water supply).
-2.  **Demographic Transition:** "Development is the best contraceptive." Development generally leads to decreased fertility and [[Infant Mortality Rate]].
+2.  **Demographic Transition:** "Development is the best contraceptive." Development generally leads to decreased fertility and [[Indicators of Health\|Infant Mortality Rate]].
 3.  **Negative Effects:** Unsustainable development can lead to environmental pollution, urbanization stress, and lifestyle diseases (obesity, hypertension).
 
 ---
@@ -58,13 +56,13 @@ Health and economic development share a **reciprocal relationship**. Health is n
 
 ### **5. Economic Evaluation Techniques (Health Management)**
 
-These are quantitative methods used to aid decision-making in health planning,,.
+These are quantitative methods used to aid decision-making in health planning.
 
 | Technique | Measurement of Cost | Measurement of Benefit/Outcome | Utility/Application |
 | :--- | :--- | :--- | :--- |
-| **[[Cost-Benefit Analysis]] (CBA)** | Monetary terms (Money) | **Monetary terms** (Money) | To determine if a project is economically sound. Comparing economic benefits vs. costs. |
-| **[[Cost-Effectiveness Analysis]] (CEA)** | Monetary terms | **Natural Units** (e.g., Life years gained, cases prevented, lives saved) | Used when benefits cannot be monetized. Compares different ways to achieve the same goal. |
-| **[[Cost-Utility Analysis]] (CUA)** | Monetary terms | **Quality Adjusted Life Years (QALYs)** or **DALYs** | Incorporates the *quality* of life outcomes, not just quantity. |
+| **[[Economics and Health\|Cost-Benefit Analysis]] (CBA)** | Monetary terms (Money) | **Monetary terms** (Money) | To determine if a project is economically sound. Comparing economic benefits vs. costs. |
+| **Cost-Effectiveness Analysis (CEA)** | Monetary terms | **Natural Units** (e.g., Life years gained, cases prevented, lives saved) | Used when benefits cannot be monetized. Compares different ways to achieve the same goal. |
+| **Cost-Utility Analysis (CUA)** | Monetary terms | **Quality Adjusted Life Years (QALYs)** or **DALYs** | Incorporates the *quality* of life outcomes, not just quantity. |
 | **Cost-Minimization Analysis** | Monetary terms | Assumed to be **identical** across options | Finding the cheapest way to do the exact same thing. |
 
 **Mnemonic for Evaluation Types:**
@@ -82,7 +80,7 @@ Sources of finance for the health sector include,:
 1.  **Public Sources:** Government taxation (State and Central).
 2.  **Private Sources:** Households (Out-of-pocket expenditure), NGOs, Corporate sector.
 3.  **Health Insurance:**
-    *   Social Insurance (e.g., [[ESI Scheme]], [[CGHS]]).
+    *   Social Insurance (e.g., ESI Scheme, CGHS).
     *   Voluntary/Private Insurance.
 4.  **External Aid:** Bilateral and International agencies (WHO, World Bank).
 
@@ -95,10 +93,47 @@ Sources of finance for the health sector include,:
 ### **7. Economic Indicators of Health**
 
 These indicators do not measure health directly but are crucial for interpretation.
-1.  **[[Gross National Product]] (GNP) per capita:** The total value of goods and services produced by residents of a country.
-2.  **[[Gross Domestic Product]] (GDP):** Gross income generated *within* a country.
+1.  **Gross National Product (GNP) per capita:** The total value of goods and services produced by residents of a country.
+2.  **Gross Domestic Product (GDP):** Gross income generated *within* a country.
 3.  **Dependency Ratio:** Ratio of economically dependent part of the population (0-14 yrs and >65 yrs) to the productive part (15-64 yrs).
 4.  **Employment Levels:** Unemployment is associated with higher morbidity and mortality.
 
 ---
-**Previous:** [[Social Psychology and Doctor-Patient Relationship]]  **Next:** [[Water Safe Water definition and Requirements]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

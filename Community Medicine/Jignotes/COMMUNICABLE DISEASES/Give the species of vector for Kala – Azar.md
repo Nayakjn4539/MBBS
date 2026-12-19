@@ -1,20 +1,20 @@
 ---
 status: pending
-tags: [KalaAzar, Sandfly, PhlebotomusArgentipes, VectorBorneDisease, CommunicableDiseases, MedicalEntomology]
+tags: []
 subject: Community Medicine
 topic: COMMUNICABLE DISEASES
 up: 170
 ---
 
-# [[COMMUNICABLE DISEASES]] > Give the species of vector for Kala – Azar
+# Give the species of vector for Kala – Azar
 
 ### Vector for Kala-Azar (Visceral Leishmaniasis)
 
-The specific species of vector responsible for transmitting **Kala-Azar** (Visceral Leishmaniasis) in India is the **Sandfly**, specifically the species **[[Phlebotomus argentipes]]**.
+The specific species of vector responsible for transmitting **Kala-Azar** (Visceral Leishmaniasis) in India is the **Sandfly**, specifically the species **[[Leishmaniasis|Phlebotomus argentipes]]**.
 
 While other species like *Phlebotomus papatasii* and *Phlebotomus sergentii* transmit other forms of leishmaniasis (like Oriental Sore/Cutaneous Leishmaniasis), *P. argentipes* is the proven vector for Kala-Azar.
 
-### Key Characteristics of the Vector ([[Phlebotomus argentipes]])
+### Key Characteristics of the Vector (Phlebotomus argentipes)
 
 **1. Morphology**
 *   **Size:** Smaller than mosquitoes, measuring about 1.5 to 2.5 mm in length.
@@ -35,7 +35,7 @@ While other species like *Phlebotomus papatasii* and *Phlebotomus sergentii* tra
 
 ### Clinical Relevance and Control
 *   **Reservoir:** In India, Kala-Azar is considered a non-zoonotic infection, meaning **Man** is the only known reservoir (Anthroponosis).
-*   **Vector Control:** Since *P. argentipes* rests indoors (endophilic) and in cracks, the insecticide of choice is **[[DDT]]** (Indoor Residual Spray) up to a height of 6 feet. Sanitation measures like filling cracks and removing organic waste are crucial.
+*   **Vector Control:** Since *P. argentipes* rests indoors (endophilic) and in cracks, the insecticide of choice is **[[Medical Entomology Insecticides and Control Measures|DDT]]** (Indoor Residual Spray) up to a height of 6 feet. Sanitation measures like filling cracks and removing organic waste are crucial.
 
 > [!warning] Diagram Alert
 > Life cycle of Leishmania showing the sandfly taking a blood meal and injecting promastigotes into the human host
@@ -55,4 +55,41 @@ OR
 **KALA** (Kala-Azar) is carried by **P.A.** (Phlebotomus Argentipes).
 
 ---
-**Previous:** [[JE Vaccine]]  **Next:** [[Environmental factors in trachoma]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

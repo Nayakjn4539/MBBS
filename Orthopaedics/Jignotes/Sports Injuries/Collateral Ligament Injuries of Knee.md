@@ -1,30 +1,30 @@
 ---
 status: pending
-tags: [Medial_Collateral_Ligament, Lateral_Collateral_Ligament, Knee_Injuries, Sports_Medicine, Valgus_Stress_Test, Pellegrini_Stieda_Disease, Orthopedics]
+tags: []
 subject: Orthopaedics
 topic: Sports Injuries
 up: 170
 ---
 
-# [[Sports Injuries]] > Collateral Ligament Injuries of Knee
+# Collateral Ligament Injuries of Knee
 
 ### **Collateral Ligament Injuries of the Knee (MCL/LCL)**
 
-Injuries to the collateral ligaments are common in sports, resulting from direct contact or indirect twisting forces. The [[Medial Collateral Ligament]] (MCL) is injured much more frequently than the [[Lateral Collateral Ligament]] (LCL) due to the anatomical protection offered to the medial side of the leg by the opposite limb.
+Injuries to the collateral ligaments are common in sports, resulting from direct contact or indirect twisting forces. The Medial Collateral Ligament (MCL) is injured much more frequently than the Lateral Collateral Ligament (LCL) due to the anatomical protection offered to the medial side of the leg by the opposite limb.
 
 ### **Relevant Anatomy**
 The collateral ligaments are **extracapsular** and **extrasynovial** structures that provide **coronal plane stability** to the knee.
-*   **[[Medial Collateral Ligament]] (MCL):** Resists valgus forces.
-*   **[[Lateral Collateral Ligament]] (LCL):** Resists varus forces.
+*   **Medial Collateral Ligament (MCL):** Resists valgus forces.
+*   **Lateral Collateral Ligament (LCL):** Resists varus forces.
 
 ### **Mechanism of Injury**
 
 | Ligament | Mechanism of Injury | Description |
 | :--- | :--- | :--- |
-| **[[Medial Collateral Ligament]]** | **[[Valgus Force]]** | Caused by a blow to the **lateral** aspect of the knee (forcing the knee inwards) or non-contact twisting with external rotation. This is the **most common** ligament injured around the knee. |
-| **[[Lateral Collateral Ligament]]** | **[[Varus Force]]** | Caused by a blow to the **medial** aspect of the knee (forcing the knee outwards). Less common due to protection by the other leg. |
+| **Medial Collateral Ligament** | **Valgus Force** | Caused by a blow to the **lateral** aspect of the knee (forcing the knee inwards) or non-contact twisting with external rotation. This is the **most common** ligament injured around the knee. |
+| **Lateral Collateral Ligament** | **Varus Force** | Caused by a blow to the **medial** aspect of the knee (forcing the knee outwards). Less common due to protection by the other leg. |
 
-**Clinical Implication:** [[Lateral Collateral Ligament]] injuries are often associated with injury to the [[Posterolateral Corner]] and the **[[Common Peroneal Nerve]]**, so always check distal neurovascular status.
+**Clinical Implication:** Lateral Collateral Ligament injuries are often associated with injury to the Posterolateral Corner and the **Common Peroneal Nerve**, so always check distal neurovascular status.
 
 ### **Classification (Grading of Sprains)**
 
@@ -43,7 +43,7 @@ Ligament injuries are graded based on the severity of the tear and the degree of
 *   **Swelling:**
     *   Usually appears **immediately** (unlike meniscal tears which swell gradually).
     *   If the capsule is torn, fluid may leak out, resulting in less tense swelling (diffuse).
-    *   **[[Haemarthrosis]]** is common in Grade II and III injuries (usually within 2 hours).
+    *   **Haemarthrosis** is common in Grade II and III injuries (usually within 2 hours).
 
 **Physical Examination**
 *   **Tenderness:** Localized over the femoral or tibial attachment of the ligament or along its course.
@@ -53,8 +53,8 @@ Ligament injuries are graded based on the severity of the tear and the degree of
 
 | Test | Procedure | Positive Finding |
 | :--- | :--- | :--- |
-| **[[Valgus Stress Test]]** | Apply force outwards (abduction) to the foot while stabilizing the knee laterally. | Pain or medial joint space opening indicates **MCL injury**. |
-| **[[Varus Stress Test]]** | Apply force inwards (adduction) to the foot while stabilizing the knee medially. | Pain or lateral joint space opening indicates **LCL injury**. |
+| **Valgus Stress Test** | Apply force outwards (abduction) to the foot while stabilizing the knee laterally. | Pain or medial joint space opening indicates **MCL injury**. |
+| **Varus Stress Test** | Apply force inwards (adduction) to the foot while stabilizing the knee medially. | Pain or lateral joint space opening indicates **LCL injury**. |
 
 > [!warning] Diagram Alert
 > Draw a diagram showing the Valgus Stress Test with arrows indicating force applied to the lateral knee and the medial joint space opening up.
@@ -65,10 +65,10 @@ Ligament injuries are graded based on the severity of the tear and the degree of
     *   Usually normal.
     *   May show an **avulsion fracture** (tiny chip of bone) at the ligament attachment.
     *   **Stress X-rays:** Can demonstrate abnormal opening of the joint space compared to the normal side.
-2.  **[[Magnetic Resonance Imaging]] (MRI):**
+2.  **[[Magnetic Resonance Imaging#Magnetic Resonance Imaging|Magnetic Resonance Imaging]] (MRI):**
     *   **Investigation of Choice (IOC)** for ligament injuries.
     *   Best viewed in the **Coronal View**.
-    *   Confirms the grade of the tear and identifies associated injuries (e.g., [[Meniscal Tear]], [[ACL Tear]]).
+    *   Confirms the grade of the tear and identifies associated injuries (e.g., Meniscal Tear, ACL Tear).
 
 ### **Treatment**
 
@@ -95,8 +95,8 @@ Surgery is rarely indicated for isolated collateral tears but is required for:
 
 ### **Complications**
 
-1.  **[[Pellegrini-Stieda Disease]]**:
-    *   Post-traumatic ossification (**[[Myositis Ossificans]]**) developing at the proximal attachment of the **[[Medial Collateral Ligament]]** (medial femoral condyle).
+1.  **Pellegrini-Stieda Disease**:
+    *   Post-traumatic ossification (**[[Myositis Ossificans]]**) developing at the proximal attachment of the **Medial Collateral Ligament** (medial femoral condyle).
     *   **Clinical Features:** Persistent pain and tenderness on the medial side of the knee weeks/months after injury. A bony lump may be palpable.
     *   **X-ray:** Shows calcification near the medial femoral condyle.
 2.  **Joint Stiffness:** Due to prolonged immobilization or adhesions (arthrofibrosis).
@@ -108,4 +108,41 @@ Surgery is rarely indicated for isolated collateral tears but is required for:
 *   **VAruS** force makes the knees go apart (Air between them) -> **Bow Legs** -> Tests **LCL**.
 
 ---
-**Previous:** [[Posterior Cruciate Ligament Injury]]  **Next:** [[Recurrent Dislocation of Patella]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

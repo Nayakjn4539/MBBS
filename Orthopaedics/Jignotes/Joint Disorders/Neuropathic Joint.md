@@ -1,40 +1,39 @@
 ---
 status: pending
-tags: [Neuropathic, Joint, Charcot's, Joint, Syringomyelia, Tabes, Dorsalis, Diabetes, Mellitus, Arthropathy]
+tags: []
 subject: Orthopaedics
 topic: Joint Disorders
 up: 165
 ---
 
-# [[Joint Disorders]] > Neuropathic Joint
 
 # Neuropathic Joint (Charcot's Joint)
 
 ### Definition
-A **Neuropathic Joint**, also known as **[[Charcot's Joint]]**, is a progressive degenerative and destructive joint disorder secondary to abnormal pain sensation and proprioception (position sense). It is characterized by joint destruction and disorganization that is out of proportion to the patient's symptoms (specifically pain).
+A **Neuropathic Joint**, also known as **Charcot's Joint**, is a progressive degenerative and destructive joint disorder secondary to abnormal pain sensation and proprioception (position sense). It is characterized by joint destruction and disorganization that is out of proportion to the patient's symptoms (specifically pain).
 
 ### Etiology
 The condition arises due to underlying neurological disorders that impair deep sensation.
 
 **Common Causes:**
-*   **[[Diabetes Mellitus]]**: Most common cause in developed countries (causes [[Diabetic Neuropathy]]).
+*   **[[Diabetes Mellitus]]**: Most common cause in developed countries (causes Diabetic Neuropathy).
 *   **[[Syringomyelia]]**: Fluid-filled cyst (syrinx) in the spinal cord.
 *   **[[Tabes Dorsalis]]**: A late manifestation of [[Neurosyphilis]].
-*   **[[Leprosy]]** ([[Hansen's Disease]]): Common cause in developing countries.
-*   **[[Spina Bifida]]** ([[Meningomyelocele]]).
-*   **Peripheral Nerve Lesions**: Traumatic division of nerves (e.g., [[Sciatic Nerve]]).
-*   **Congenital Indifference to Pain** ([[Hereditary Sensory Neuropathy]]).
+*   **[[Leprosy]]** (Hansen's Disease): Common cause in developing countries.
+*   **[[Neural Tube defects|Spina Bifida]]** (Meningomyelocele).
+*   **Peripheral Nerve Lesions**: Traumatic division of nerves (e.g., Sciatic Nerve).
+*   **Congenital Indifference to Pain** (Hereditary Sensory Neuropathy).
 *   **Intra-articular Steroids**: Repeated injections.
 
 **Table: Specific Associations of Etiology and Joint Involvement**
 
 | Underlying Condition | Common Joints Affected |
 | :--- | :--- |
-| **[[Tabes Dorsalis]]** | Knee, Hip, Ankle, Spine (Lumbar) |
-| **[[Syringomyelia]]** | **Upper Limb Joints**: Shoulder, Elbow, Wrist |
-| **[[Diabetes Mellitus]]** | **Foot and Ankle** ([[Midfoot]], [[Hindfoot]]) |
-| **[[Leprosy]]** | Hands and Feet (Small joints) |
-| **[[Spina Bifida]]** | Foot and Ankle |
+| **Tabes Dorsalis** | Knee, Hip, Ankle, Spine (Lumbar) |
+| **Syringomyelia** | **Upper Limb Joints**: Shoulder, Elbow, Wrist |
+| **Diabetes Mellitus** | **Foot and Ankle** (Midfoot, Hindfoot) |
+| **Leprosy** | Hands and Feet (Small joints) |
+| **Spina Bifida** | Foot and Ankle |
 
 ### Pathogenesis
 The pathological process is initiated by an injury or repetitive microtrauma in a joint that lacks protective sensation.
@@ -47,7 +46,7 @@ The pathological process is initiated by an injury or repetitive microtrauma in 
 
 2.  **Hypertrophic (Proliferative/Repair) Phase**:
     *   If the joint is protected, repair attempts occur.
-    *   Massive formation of **[[Callus]]** and **[[Osteophytes]]**.
+    *   Massive formation of **Callus** and **Osteophytes**.
     *   Sclerosis of bone ends.
     *   Calcification in surrounding soft tissues (heterotopic ossification).
     *   Loose bodies form within the joint.
@@ -56,7 +55,7 @@ The pathological process is initiated by an injury or repetitive microtrauma in 
 
 ### Clinical Features
 *   **Onset**: usually insidious, often following minor trauma.
-*   **Swelling**: The joint is grossly swollen due to **[[Effusion]]** or **[[Hemarthrosis]]**.
+*   **Swelling**: The joint is grossly swollen due to **[[Effusion]]** or **Hemarthrosis**.
 *   **Pain**: Surprisingly **painless** or the pain is disproportionately mild compared to the gross destruction visible. (Note: It is not always completely anesthetic; some discomfort may be present).
 *   **Instability**: Exaggerated range of movement and pathological mobility due to ligament laxity and bone destruction.
 *   **Deformity**: Gross deformity due to joint subluxation or dislocation.
@@ -89,7 +88,7 @@ The radiographic appearance is often dramatic and diagnostic. The features can b
 ### Differential Diagnosis
 1.  **[[Osteoarthritis]]**: Pain is usually severe; destruction is less rapid.
 2.  **[[Septic Arthritis]]**: Presents with fever, severe pain, and systemic toxicity (Charcot joint is usually afebrile and painless).
-3.  **[[Tumors]]**: Skeletal metastasis or primary bone tumors.
+3.  **Tumors**: Skeletal metastasis or primary bone tumors.
 4.  **[[Tuberculosis]]** of the joint.
 
 ### Management
@@ -101,7 +100,7 @@ Management is difficult and primarily conservative. The goal is to halt destruct
     *   Rest and non-weight bearing during the acute (inflammatory) phase.
     *   **Immobilization**: Use of total contact casts or splints to allow inflammation to subside.
 *   **Support**:
-    *   **[[Orthosis]]**: Calipers (e.g., weight-relieving caliper for the knee), braces, or molded shoes to stabilize the joint and prevent further deformity.
+    *   **Orthosis**: Calipers (e.g., weight-relieving caliper for the knee), braces, or molded shoes to stabilize the joint and prevent further deformity.
 *   **Medications**: Bisphosphonates may help reduce bone turnover during the active phase.
 
 #### 2. Surgical Management
@@ -111,7 +110,7 @@ Surgery is generally **discouraged** due to high complication rates (infection, 
     *   Difficult to achieve bony union.
     *   Compression arthrodesis (e.g., Charnley's clamp) may be attempted for the knee if the joint is grossly unstable and bracing fails.
     *   High risk of non-union or failure of fixation.
-*   **[[Arthroplasty]] (Joint Replacement)**:
+*   **Arthroplasty (Joint Replacement)**:
     *   **Contraindicated** in most cases.
     *   The prosthesis loosens rapidly due to poor bone stock and lack of protective sensation.
 *   **[[Amputation]]**:
@@ -120,4 +119,41 @@ Surgery is generally **discouraged** due to high complication rates (infection, 
 > **Clinical Implication:** Never perform a total knee replacement (TKR) on a Charcot knee; it is destined to fail due to ligamentous instability and bone destruction.
 
 ---
-**Previous:** [[Pseudogout]]  **Next:** [[Hemophilic Arthropathy]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

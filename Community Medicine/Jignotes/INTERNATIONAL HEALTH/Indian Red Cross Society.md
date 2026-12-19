@@ -1,22 +1,22 @@
 ---
 status: pending
-tags: [IndianRedCrossSociety, InternationalHealth, VoluntaryHealthAgencies, DisasterManagement, PublicHealth]
+tags: []
 subject: Community Medicine
 topic: INTERNATIONAL HEALTH
 up: 461
 ---
 
-# [[INTERNATIONAL HEALTH]] > Indian Red Cross Society
+# Indian Red Cross Society
 
 ### Indian Red Cross Society (IRCS)
 
-The [[Indian Red Cross Society]] is a premier voluntary, humanitarian organization in India, established in **1920** under the Indian Red Cross Society Act. It is a part of the International Red Cross and Red Crescent Movement.
+The Indian Red Cross Society is a premier voluntary, humanitarian organization in India, established in **1920** under the Indian Red Cross Society Act. It is a part of the International Red Cross and Red Crescent Movement.
 
 > [!warning] Diagram Alert
 > Red Cross Emblem (Red Cross on a white background)
 
 #### Historical Background
-*   **Founder of Red Cross:** [[Henry Dunant]], a Swiss businessman, founded the International Committee of the Red Cross (ICRC) after witnessing the suffering at the Battle of Solferino (1859).
+*   **Founder of Red Cross:** [[UNICEF and Other Agencies\|Henry Dunant]], a Swiss businessman, founded the International Committee of the Red Cross (ICRC) after witnessing the suffering at the Battle of Solferino (1859).
 *   **Establishment in India:** The Indian branch was established in **1920** by an Act of the Indian Legislature.
 *   **Network:** It has a network of over **400 branches** across India.
 
@@ -29,7 +29,7 @@ The primary objectives of the society can be remembered using the Mnemonic **IMP
 #### Principal Activities and Functions
 
 **1. Disaster Relief Work**
-*   The society plays a crucial role in [[Disaster Management]].
+*   The society plays a crucial role in Disaster Management.
 *   During natural calamities like floods, earthquakes, droughts, and epidemics, it mobilizes resources to aid victims.
 *   **Supplies provided:** Milk powder, medicines, vitamins, clothes, blankets, and other essential items.
 
@@ -59,7 +59,7 @@ The primary objectives of the society can be remembered using the Mnemonic **IMP
 | Feature | International Red Cross (ICRC) | Indian Red Cross Society (IRCS) |
 | :--- | :--- | :--- |
 | **Founded** | 1863 (First Geneva Convention 1864) | 1920 |
-| **Founder** | [[Henry Dunant]] | Established by Indian Legislature Act |
+| **Founder** | Henry Dunant | Established by Indian Legislature Act |
 | **Headquarters** | Geneva, Switzerland | New Delhi, India |
 | **Scope** | Global humanitarian aid in war/peace | National humanitarian aid & health promotion |
 
@@ -78,4 +78,41 @@ The primary objectives of the society can be remembered using the Mnemonic **IMP
 *   **Community Training:** It is a key resource for training paramedical staff and laypeople in First Aid and Home Nursing.
 
 ---
-**Previous:** [[CARE -India]]  **Next:** [[Functions of WHO]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

@@ -1,12 +1,12 @@
 ---
 status: pending
-tags: [ORS, Oral_Rehydration_Therapy, Diarrhea_Management, Communicable_Diseases, Child_Health, Biochemistry, Public_Health]
+tags: []
 subject: Community Medicine
 topic: COMMUNICABLE DISEASES
 up: 155
 ---
 
-# [[COMMUNICABLE DISEASES]] > Composition of ORS
+# Composition of ORS
 
 ### Composition of Oral Rehydration Solution (ORS)
 
@@ -50,7 +50,7 @@ The total osmolarity of the new ORS is **245 mOsm/L**.
 ---
 
 ### Mechanism of Action
-The efficacy of ORS is based on the physiological principle of **[[Coupled Sodium-Glucose Transport]]** in the small intestine.
+The efficacy of ORS is based on the physiological principle of **Coupled Sodium-Glucose Transport** in the small intestine.
 *   Absorption of sodium is greatly enhanced by the presence of glucose.
 *   Water follows sodium passively across the intestinal mucosa, effectively rehydrating the patient even during active diarrhea.
 
@@ -66,7 +66,7 @@ The older standard ORS had an osmolarity of 311 mOsm/L (Sodium 90 mmol/L). The *
 *   It reduces the need for unscheduled IV therapy by 33%.
 
 **2. Why Citrate instead of Bicarbonate?**
-Earlier formulas used Sodium Bicarbonate (2.5g). This was replaced by **[[Trisodium Citrate]]** (2.9g) because:
+Earlier formulas used Sodium Bicarbonate (2.5g). This was replaced by **[[Acute Diarrhoeal Diseases|Trisodium Citrate]]** (2.9g) because:
 *   Citrate makes the powder **more stable** (longer shelf life) in hot/humid climates.
 *   It reduces stool output more effectively in high-output diarrhea (like Cholera).
 
@@ -84,4 +84,41 @@ For children with **[[Severe Acute Malnutrition]] (SAM)**, standard ORS is dange
 *   **Zinc Supplementation:** Zinc (20mg for >6 months; 10mg for <6 months) should be given for 14 days alongside ORS to reduce severity and duration of the episode.
 
 ---
-**Previous:** [[Low Osmolarity ORS]]  **Next:** [[Home available fluids in diarrhoea]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

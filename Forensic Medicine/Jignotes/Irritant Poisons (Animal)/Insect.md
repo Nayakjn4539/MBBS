@@ -1,0 +1,60 @@
+---
+status: pending
+tags: []
+subject:
+topic:
+up: 211.1
+Date: 2026-04-29
+Time: 14:48
+video link:
+---
+# Insects
+
+| Name | Synonym | Physical appearance/identification features | Toxic part | Toxic principle | Uses | Mode of action | Fatal dose | Toxicokinetics | Clinical features | Syndromes | Clinical features and Syndromes | Forensic/post mortem findings | Diagnostics and tests | Treatment Protocol |
+| :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| **Honeybee** | <ul><li>*Apis mellifera*.</li></ul> | <ul><li>Bright yellow with black triangular markings on the abdomen.</li><li>Usually 10 to 15 mm long, folds wings back at rest.</li><li>Possesses a barbed stinger containing two lancets that firmly attach to human skin and detach from the bee's body along with the venom sac.</li></ul> | <ul><li>Venom (injected through the barbed stinger).</li></ul> | <ul><li>Biogenic amines (histamine, 5-hydroxytryptamine, acetylcholine).</li><li>Enzymes (phospholipase A, hyaluronidase, acid phosphatase).</li><li>Toxic peptides (melittin, apamin, mast cell degranulating peptide, adolapin).</li></ul> | <ul><li>Purified venom is used for prophylactic venom immunotherapy (desensitization).</li></ul> | <ul><li>Direct toxic effects on cell membranes (via melittin) and histamine release.</li><li>IgE-mediated Type I hypersensitivity allergic reactions leading to anaphylaxis.</li></ul> | <ul><li>Usually fatal only due to severe anaphylaxis (can occur within minutes).</li><li>Direct venom toxicity can be fatal after several hundred stings.</li></ul> | <ul><li>Rapid systemic absorption; a significant proportion of venom is transported via the lymphatic system.</li></ul> | <ul><li>**Local:** Immediate pain, redness, wheal-and-flare reaction, and slight swelling.</li><li>**Systemic (multiple stings):** Vomiting, diarrhea, generalized edema, hypotension, rhabdomyolysis, hemolysis, and acute renal failure.</li></ul> | <ul><li>Anaphylaxis.</li><li>Hymenopterism (vulgaris, intermedia, ultima).</li><li>Delayed serum sickness-like syndrome.</li></ul> | <ul><li>Combines localized wheal/flare with potential for systemic toxic reactions (rhabdomyolysis, hemolysis) and life-threatening IgE-mediated anaphylaxis (bronchospasm, glottic edema, shock).</li></ul> | <ul><li>Stinger left embedded in the skin.</li><li>Signs of asphyxia: edema of the larynx, pharynx, epiglottis, and lungs.</li><li>Petechial hemorrhages and visceral congestion.</li></ul> | <ul><li>Intradermal skin tests with venom dilutions (0.001 mcg to 1 mcg/ml) to check for wheal and flare.</li><li>Radioallergosorbent test (RAST) to measure venom-specific IgE antibodies in serum.</li></ul> | <ul><li>Remove stinger promptly by scraping with a blade or fingernail (do not grasp with forceps).</li><li>Apply ice packs to slow venom spread and relieve pain.</li><li>Administer oral antihistamines and topical calamine.</li><li>For anaphylaxis: Epinephrine/adrenaline (0.3–0.5 mL of 1:1000 SC/IM), oxygen, IV fluids, corticosteroids, and bronchodilators.</li></ul> |
+| **Paper wasp** | <ul><li>*Polistes annularis*.</li><li>*Ropalidia gregaria*.</li></ul> | <ul><li>Smooth stinger (does not detach), capable of inflicting multiple repeated stings.</li></ul> | <ul><li>Venom.</li></ul> | <ul><li>Biogenic amines (histamine, 5-hydroxytryptamine, acetylcholine).</li><li>Phospholipase A & B, hyaluronidase, acid phosphatase, Antigen 5.</li><li>Kinins.</li></ul> | <ul><li>Purified venom is used for venom immunotherapy (VIT).</li></ul> | <ul><li>IgE-mediated hypersensitivity reaction.</li><li>Inflammatory response mediated by vasoactive amines and kinins.</li></ul> | <ul><li>Usually fatal only due to severe anaphylactic shock.</li></ul> | <ul><li>Rapid systemic absorption via lymphatics.</li><li>Sensitization to wasp venom occurs much more rapidly than to bee venom.</li></ul> | <ul><li>Local pain, redness, and swelling.</li><li>Systemic signs in severe allergic responses: tingling of scalp, flushing, syncope, wheezing, tachycardia, and profound hypotension.</li></ul> | <ul><li>Anaphylaxis.</li><li>Delayed serum sickness-like syndrome.</li></ul> | <ul><li>Localized inflammatory edema progressing to systemic IgE-mediated anaphylaxis (hypotension, bronchospasm, coma) in sensitized individuals.</li></ul> | <ul><li>No stinger left behind in the tissues.</li><li>Laryngeal/pharyngeal edema and signs of asphyxia.</li></ul> | <ul><li>Intradermal skin tests.</li><li>Radioallergosorbent test (RAST).</li></ul> | <ul><li>Apply local ice compresses.</li><li>Administer antihistamines (e.g., diphenhydramine) and analgesics.</li><li>For severe reactions: Adrenaline (0.5 to 1 ml of 1:1000 SC/IM), systemic corticosteroids, and bronchodilators.</li></ul> |
+| **European wasp** | <ul><li>*Vespula germanica*.</li></ul> | <ul><li>Smooth stinger, capable of repeated stings.</li><li>Queens are larger and can grow up to 20 mm.</li></ul> | <ul><li>Venom.</li></ul> | <ul><li>Biogenic amines, phospholipase A & B, hyaluronidase, Antigen 5, acid phosphatase, kinins.</li></ul> | <ul><li>Used in mixed vespid venom preparations for immunotherapy.</li></ul> | <ul><li>Direct toxic and inflammatory effects from vasoactive peptides; IgE-mediated type I hypersensitivity.</li></ul> | <ul><li>Usually fatal only via anaphylactic shock.</li></ul> | <ul><li>Absorbed rapidly into systemic circulation via the lymphatic system.</li></ul> | <ul><li>Intense local pain, irritation, itching, and swelling.</li><li>Allergic responses include dizziness, abdominal cramps, diarrhea, and glottic edema.</li></ul> | <ul><li>Anaphylaxis.</li></ul> | <ul><li>Painful localized cutaneous reactions potentially escalating to full-blown anaphylaxis with glottic edema and cardiovascular collapse.</li></ul> | <ul><li>Absence of embedded stinger.</li><li>Features of acute asphyxia (airway edema).</li></ul> | <ul><li>Intradermal skin tests.</li><li>Radioallergosorbent test (RAST).</li></ul> | <ul><li>Ice packs for local pain relief.</li><li>Antihistamines and topical corticosteroids.</li><li>Adrenaline/epinephrine and airway management for anaphylaxis.</li></ul> |
+| **Yellow jacket** | <ul><li>*Vespula pensylvanica*.</li></ul> | <ul><li>Smooth stinger; capable of stinging numerous times in succession.</li></ul> | <ul><li>Venom.</li></ul> | <ul><li>Biogenic amines, phospholipase A & B, hyaluronidase, Antigen 5, acid phosphatase, kinins.</li></ul> | <ul><li>Used in mixed vespid venom preparations for immunotherapy.</li></ul> | <ul><li>Type I IgE-mediated hypersensitivity and direct toxic inflammatory response.</li></ul> | <ul><li>Death generally arises from anaphylaxis, though massive multiple sting attacks can cause lethal direct toxicity.</li></ul> | <ul><li>Rapid venom absorption and distribution.</li></ul> | <ul><li>Severe cutaneous infection and cellulitis (may pick up virulent bacteria from foraging on decaying matter).</li><li>Vomiting, diarrhea, generalized edema, dyspnea, and hypotension.</li></ul> | <ul><li>Anaphylaxis (cause twice as many allergic reactions as honeybees).</li></ul> | <ul><li>Prone to causing secondary bacterial cellulitis alongside typical hymenoptera symptoms like local wheal-and-flare and severe systemic anaphylaxis.</li></ul> | <ul><li>Signs of anaphylactic shock and airway obstruction.</li></ul> | <ul><li>Intradermal skin tests.</li><li>Radioallergosorbent test (RAST).</li></ul> | <ul><li>Cleanse and disinfect the sting site.</li><li>Apply ice packs, topical calamine, and administer oral antihistamines.</li><li>Epinephrine (1:1000 SC) for anaphylaxis.</li><li>Antibiotics if secondary bacterial infection (cellulitis) occurs.</li></ul> |
+| **Fire ants** | <ul><li>*Solenopsis invicta*.</li><li>*Myrmica rubra* (European fire ant).</li></ul> | <ul><li>Well-developed abdominal stingers.</li><li>Attach to the skin with powerful mandibles, rotate their bodies, and repeatedly inject venom with posteriorly situated stingers.</li></ul> | <ul><li>Venom.</li></ul> | <ul><li>Mainly insoluble alkaloids (piperidines).</li><li>Proteins with enzymatic activity (phospholipase, hyaluronidase) and biogenic amines.</li></ul> | <ul><li>Whole-body extracts are available for skin testing and prophylactic immunotherapy.</li></ul> | <ul><li>Cytotoxic/necrotic action from piperidines causing a sterile pustule.</li><li>IgE-mediated anaphylactic response.</li></ul> | <ul><li>Can be fatal due to allergic reaction (especially in young children) or massive swarming attacks.</li></ul> | <ul><li>Localized tissue concentration of alkaloids creating necrotic pustules, with systemic absorption of allergenic proteins.</li></ul> | <ul><li>Initial wheal-and-flare reaction, burning, and itching resolving in ~30 minutes.</li><li>Development of a sterile pustule within 24 hours that ulcerates over 48 hours.</li><li>Seizures and mononeuritis reported.</li></ul> | <ul><li>Anaphylaxis (occurs in <2% of victims).</li></ul> | <ul><li>Distinctive evolution from an immediate painful wheal to a characteristic sterile pustule, with a risk of anaphylaxis and neuropathy.</li></ul> | <ul><li>Multiple clustered pustular or ulcerated cutaneous lesions.</li><li>Signs of anaphylaxis/asphyxia.</li></ul> | <ul><li>Skin testing using fire ant whole-body extracts.</li></ul> | <ul><li>Apply ice packs, topical glucocorticoids, and oral antihistamines.</li><li>Cleanse pustules and cover with bandages and antibiotic ointment to prevent secondary infection.</li><li>Epinephrine and supportive measures for anaphylaxis.</li></ul> |
+| **Jumper ants** | <ul><li>*Myrmecia pilosula*.</li></ul> | <ul><li>Aggressive stinging ants.</li></ul> | <ul><li>Venom.</li></ul> | <ul><li>Biogenic amines, phospholipase, hyaluronidase (similar to other hymenoptera).</li></ul> | <ul><li>Not detailed in the provided sources.</li></ul> | <ul><li>IgE-mediated allergic reactions and localized inflammatory tissue damage.</li></ul> | <ul><li>Can cause fatal allergic reactions/anaphylaxis.</li></ul> | <ul><li>Systemic absorption via the lymphatic system.</li></ul> | <ul><li>Local pain, redness, irritation, and swelling.</li><li>Can cause systemic allergic reactions including glottic edema and hypotension.</li></ul> | <ul><li>Anaphylaxis.</li></ul> | <ul><li>Intense localized pain and edema that can progress rapidly to systemic anaphylactic shock.</li></ul> | <ul><li>Signs of anaphylaxis and airway obstruction.</li></ul> | <ul><li>Intradermal skin tests.</li><li>Radioallergosorbent test (RAST).</li></ul> | <ul><li>Local cold compress (ice packs) and antihistamines.</li><li>Adrenaline/epinephrine for severe anaphylaxis.</li></ul> |
+
+---
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

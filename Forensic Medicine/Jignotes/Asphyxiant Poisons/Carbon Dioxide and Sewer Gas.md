@@ -1,12 +1,11 @@
 ---
 status: pending
-tags: [asphyxiants, toxicology, carbon_dioxide, hydrogen_sulfide, sewer_gas, forensic_medicine, autopsy, occupational_hazard]
+tags: []
 subject: Forensic Medicine
 topic: Asphyxiant Poisons
 up: 238
 ---
 
-# [[Asphyxiant Poisons]] > Carbon Dioxide and Sewer Gas
 
 # Asphyxiant Poisons: Carbon Dioxide and Sewer Gas
 
@@ -21,12 +20,12 @@ Carbon dioxide is a heavy, colorless, odorless gas. It is heavier than air and t
 ### Sources of Exposure
 *   **Decomposition:** Formed during fermentation in **breweries** and grain elevators.
 *   **Combustion:** Product of complete combustion of carbon-containing fuels.
-*   **Natural Accumulation:** Found in **deep wells**, dried-up wells, caves, valleys, and coal mines (known as **[[Black Damp]]** or **Choke Damp**).
-*   **Industrial:** Used as a refrigerant in the solid form known as **[[Dry Ice]]**.
+*   **Natural Accumulation:** Found in **deep wells**, dried-up wells, caves, valleys, and coal mines (known as **Black Damp** or **Choke Damp**).
+*   **Industrial:** Used as a refrigerant in the solid form known as **Dry Ice**.
 *   **Lime Kilns:** Produced during the heating of limestone.
 
 ### Mechanism of Action
-*   **Simple Asphyxia:** $CO_2$ is not strictly toxic in itself but causes death by **displacing oxygen** from the alveolar air, leading to **[[Anoxic Anoxia]]**.
+*   **Simple Asphyxia:** $CO_2$ is not strictly toxic in itself but causes death by **displacing oxygen** from the alveolar air, leading to **Anoxic Anoxia**.
 *   It acts as a respiratory stimulant at lower concentrations but causes **respiratory depression** at high concentrations (narcosis).
 
 ### Clinical Features
@@ -69,7 +68,7 @@ Sewer gas is a mixture of gases ($CO_2$, methane, ammonia, etc.), but its toxici
 
 ### Mechanism of Action
 1.  **Irritant:** Irritates mucous membranes of eyes and respiratory tract.
-2.  **Systemic (Chemical Asphyxia):** Like **[[Cyanide]]**, it inhibits the enzyme **[[Cytochrome Oxidase]]** (cellular respiration), preventing tissues from using oxygen. This leads to **Histotoxic Hypoxia**.
+2.  **Systemic (Chemical Asphyxia):** Like **[[Cyanide Poisoning|Cyanide]]**, it inhibits the enzyme **Cytochrome Oxidase** (cellular respiration), preventing tissues from using oxygen. This leads to **Histotoxic Hypoxia**.
 
 ### Clinical Features
 *   **Olfactory Fatigue:** The "rotten egg" smell is detectable at low concentrations but high concentrations rapidly paralyze the olfactory nerve. *The disappearance of the smell is a grave danger signal.*
@@ -84,8 +83,8 @@ Sewer gas is a mixture of gases ($CO_2$, methane, ammonia, etc.), but its toxici
 ### Treatment
 1.  **Rescue:** Rescuers must use self-contained breathing apparatus (SCBA) to avoid becoming victims themselves.
 2.  **Oxygen:** 100% Oxygen inhalation.
-3.  **Antidote (Nitrites):** Similar to **[[Cyanide Poisoning]]**. Administer **Amyl Nitrite** inhalation or **Sodium Nitrite** IV.
-    *   *Mechanism:* Forms **[[Methemoglobin]]**, which binds toxic sulfide ions to form **Sulfmethemoglobin**, protecting cytochrome oxidase.
+3.  **Antidote (Nitrites):** Similar to **Cyanide Poisoning**. Administer **Amyl Nitrite** inhalation or **Sodium Nitrite** IV.
+    *   *Mechanism:* Forms **[[Methemoglobinemia|Methemoglobin]]**, which binds toxic sulfide ions to form **Sulfmethemoglobin**, protecting cytochrome oxidase.
     *   *Note:* Sodium thiosulfate is **not** usually required for $H_2S$ but may be given.
 
 ### Autopsy Findings
@@ -108,7 +107,7 @@ Sewer gas is a mixture of gases ($CO_2$, methane, ammonia, etc.), but its toxici
 | **Mechanism** | Displaces Oxygen | Inhibits Cytochrome Oxidase |
 | **Smell** | Odorless | Rotten Eggs (High conc. paralyzes smell) |
 | **Key Source** | Deep wells, Mines (Black damp) | Sewers, Cesspools, Tanneries |
-| **Antidote** | None (Oxygen only) | **[[Nitrites]]** (Amyl/Sodium Nitrite) |
+| **Antidote** | None (Oxygen only) | **Nitrites** (Amyl/Sodium Nitrite) |
 | **PM Finding** | General asphyxia signs | Green viscera, Tarnished silver coins |
 
 ---
@@ -122,4 +121,41 @@ Sewer gas is a mixture of gases ($CO_2$, methane, ammonia, etc.), but its toxici
 *   **R** - **R**apid knockdown (Sudden death).
 
 ---
-**Previous:** [[Methyl Isocyanate]]  **Next:** [[Organophosphorus Compounds]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

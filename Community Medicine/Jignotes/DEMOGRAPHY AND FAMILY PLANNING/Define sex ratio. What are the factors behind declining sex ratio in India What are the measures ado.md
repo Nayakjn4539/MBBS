@@ -1,16 +1,16 @@
 ---
 status: pending
-tags: [sex_ratio, demography, PCPNDT_Act, female_foeticide, Beti_Bachao_Beti_Padhao, social_obstetrics]
+tags: []
 subject: Community Medicine
 topic: DEMOGRAPHY AND FAMILY PLANNING
 up: 233
 ---
 
-# [[DEMOGRAPHY AND FAMILY PLANNING]] > Define "sex ratio". What are the factors behind declining sex ratio in India? What are the measures adopted to correct the situation?
+# Define "sex ratio". What are the factors behind declining sex ratio in India? What are the measures adopted to correct the situation?
 
 ### Definition of Sex Ratio
 
-[[Sex Ratio]] is defined as the number of **females per 1000 males** in a population.
+[[Fertility Indicators|Sex Ratio]] is defined as the number of **females per 1000 males** in a population.
 *   It is a basic demographic characteristic used to analyze the sex composition of a population.
 *   **Formula:**
     $$Sex Ratio = \frac{\text{Number of Females}}{\text{Number of Males}} \times 1000$$
@@ -19,7 +19,7 @@ up: 233
 
 **Current Status in India (Census 2011):**
 *   **Overall Sex Ratio:** 940 females per 1000 males.
-*   **[[Child Sex Ratio]] (0-6 years):** 914 girls per 1000 boys (This is considered highly unfavorable and alarming).
+*   **Child Sex Ratio (0-6 years):** 914 girls per 1000 boys (This is considered highly unfavorable and alarming).
 *   **Kerala** has the highest sex ratio (1084), while **Haryana** has the lowest (877) among states.
 
 ---
@@ -34,9 +34,9 @@ The decline, often termed as **"Female Deficit Syndrome"**, is attributed to a c
 *   **Neglect of the Girl Child:** Female infants often receive less attention regarding nutrition and healthcare compared to males, leading to higher female infant mortality.
 
 **2. Medical and Technological Factors**
-*   **[[Female Foeticide]]:** Misuse of pre-natal diagnostic techniques (Ultrasound/Amniocentesis) for sex determination followed by sex-selective abortion.
+*   **Female Foeticide:** Misuse of pre-natal diagnostic techniques (Ultrasound/Amniocentesis) for sex determination followed by sex-selective abortion.
 *   **Female Infanticide:** The deliberate killing of female infants soon after birth, still prevalent in some parts of the country.
-*   **High [[Maternal Mortality Ratio]] (MMR):** High death rates among women during reproductive age (15–34 years) due to childbirth complications reduce the overall female population.
+*   **High [[Indicators of Health|Maternal Mortality Ratio]] (MMR):** High death rates among women during reproductive age (15–34 years) due to childbirth complications reduce the overall female population.
 
 **3. Enumeration Issues**
 *   **Male Bias in Enumeration:** There is often under-counting of females during the census due to social prejudices.
@@ -59,28 +59,64 @@ The decline, often termed as **"Female Deficit Syndrome"**, is attributed to a c
 The Government of India has implemented a multi-pronged strategy involving legislation, social welfare, and awareness.
 
 #### 1. Legislative Measures
-*   **[[PCPNDT Act]] (Pre-conception and Pre-natal Diagnostic Techniques Act, 1994):**
+*   **[[National Family Welfare Program|PCPNDT Act]] (Pre-conception and Pre-natal Diagnostic Techniques Act, 1994):**
     *   Bans the use of sex selection techniques before or after conception.
     *   Regulates the use of pre-natal diagnostic techniques (like USG) only for detecting genetic abnormalities, not for sex determination.
     *   Punishment involves imprisonment and fines for violations.
-*   **[[MTP Act]] (Medical Termination of Pregnancy Act, 1971):** Regulates abortion services to prevent illegal and unsafe abortions, though it is often misused for sex-selective abortions despite legal prohibitions.
+*   **MTP Act (Medical Termination of Pregnancy Act, 1971):** Regulates abortion services to prevent illegal and unsafe abortions, though it is often misused for sex-selective abortions despite legal prohibitions.
 *   **Prohibition of Child Marriage Act, 2006:** Replaced the Child Marriage Restraint Act to prohibit early marriages, reducing high-risk teenage pregnancies.
 *   **Dowry Prohibition Act, 1961:** To reduce the economic burden associated with daughters.
 
 #### 2. Social and Educational Measures
-*   **[[Beti Bachao Beti Padhao]] (BBBP):** A flagship campaign to prevent gender-biased sex selective elimination, ensure survival and protection of the girl child, and ensure education of the girl child.
+*   **Beti Bachao Beti Padhao (BBBP):** A flagship campaign to prevent gender-biased sex selective elimination, ensure survival and protection of the girl child, and ensure education of the girl child.
 *   **Empowerment of Women:** Promoting female literacy and employment to raise the status of women in society.
 *   **Advocacy:** Using ASHA and Anganwadi workers to counsel families against gender discrimination.
 
 #### 3. Welfare Schemes and Incentives
 *   **Balika Samridhi Yojana:** Cash incentives are awarded at the birth of a girl child (up to two children) to promote their survival and care.
-*   **Maternity Benefit Schemes:** Cash incentives (e.g., [[Janani Suraksha Yojana]]) linked to institutional deliveries and registration, which helps in tracking births and reducing infanticide.
+*   **Maternity Benefit Schemes:** Cash incentives (e.g., [[Institutional deliveries can reduce maternal mortality to a great extent\|Janani Suraksha Yojana]]) linked to institutional deliveries and registration, which helps in tracking births and reducing infanticide.
 *   **Cradle Baby Scheme:** Setting up cradles at health centers/orphanages to receive abandoned female babies to prevent infanticide.
 
 #### 4. Technological Monitoring
 *   Strict monitoring of ultrasound clinics and tracking of pregnant women (e.g., Mother and Child Tracking System) to prevent sex determination.
 
----
 
 ---
-**Previous:** [[Write down the National Socio Demographic Goals for 2015. Outline the steps for evaluation of Family]]  **Next:** [[In a block of Nadia district CPR (couple protection rate) is less in comparison to neighbouring bloc]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

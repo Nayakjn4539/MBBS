@@ -1,18 +1,18 @@
 ---
 status: pending
-tags: [IHR2005, Surveillance, PHEIC, CommunicableDiseases, PublicHealth, WHO, Notification, Epidemiology]
+tags: []
 subject: Community Medicine
 topic: COMMUNICABLE DISEASES
 up: 178
 ---
 
-# [[COMMUNICABLE DISEASES]] > Criteria for surveillance as per the International Health regulations 2005
+# Criteria for surveillance as per the International Health regulations 2005
 
 ### **Criteria for Surveillance under International Health Regulations (IHR) 2005**
 
-The **[[International Health Regulations (IHR) 2005]]** represent a binding international legal agreement involving 196 countries, including all WHO Member States. The primary goal is to prevent, protect against, control, and provide a public health response to the international spread of disease in ways that are commensurate with and restricted to public health risks, and which avoid unnecessary interference with international traffic and trade.
+The **International Health Regulations (IHR) 2005** represent a binding international legal agreement involving 196 countries, including all WHO Member States. The primary goal is to prevent, protect against, control, and provide a public health response to the international spread of disease in ways that are commensurate with and restricted to public health risks, and which avoid unnecessary interference with international traffic and trade.
 
-Unlike the previous regulations (IHR 1969), which covered only three diseases (Cholera, Plague, Yellow Fever), the **[[IHR 2005]]** have broadened the scope to cover **any public health event** (biological, chemical, or radionuclear) that may constitute a **[[Public Health Emergency of International Concern (PHEIC)]]**.
+Unlike the previous regulations (IHR 1969), which covered only three diseases (Cholera, Plague, Yellow Fever), the **IHR 2005** have broadened the scope to cover **any public health event** (biological, chemical, or radionuclear) that may constitute a **Public Health Emergency of International Concern (PHEIC)**.
 
 ---
 
@@ -20,9 +20,9 @@ Unlike the previous regulations (IHR 1969), which covered only three diseases (C
 Four diseases are considered sufficiently serious that a single case constitutes a potential **PHEIC** and must be **automatically notified** to the WHO immediately.
 
 *   **[[Smallpox]]**
-*   **[[Orthopaedics/Jignotes/Pediatric Orthopaedics/Poliomyelitis]]** due to wild-type poliovirus
-*   **[[Human Influenza]]** caused by a new subtype (e.g., pandemic potential strains)
-*   **[[SARS]]** (Severe Acute Respiratory Syndrome)
+*   **[[Orthopaedics/Jignotes/Pediatric Orthopaedics/Poliomyelitis|Poliomyelitis]]** due to wild-type poliovirus
+*   **Human Influenza** caused by a new subtype (e.g., pandemic potential strains)
+*   **[[COVID-19|SARS]]** (Severe Acute Respiratory Syndrome)
 
 > **Mnemonic: SIPS**
 > *   **S**mallpox
@@ -54,8 +54,8 @@ Certain diseases are specifically listed in the IHR (2005) to be assessed using 
 *   **[[Cholera]]**
 *   **[[Pneumonic Plague]]**
 *   **[[Yellow Fever]]**
-*   **[[Viral Hemorrhagic Fevers]]** (e.g., Ebola, Lassa, Marburg)
-*   **[[West Nile Fever]]**
+*   **Viral Hemorrhagic Fevers** (e.g., Ebola, Lassa, Marburg)
+*   **[[Dengue|West Nile Fever]]**
 *   Other diseases of regional concern (e.g., Dengue, Rift Valley Fever, Meningococcal disease)
 
 *(Note: Under IHR 1969, Cholera, Plague, and Yellow Fever were automatically notifiable. Under IHR 2005, they are subject to assessment using the 4 criteria).*
@@ -68,4 +68,41 @@ Certain diseases are specifically listed in the IHR (2005) to be assessed using 
 *   **Core Capacities:** Countries are required to develop core public health capacities for surveillance, reporting, notification, verification, response, and collaboration activities.
 
 ---
-**Previous:** [[Define Window Period in AIDS and its importance]]  **Next:** [[Testing criteria for HIV infection under Integrated Counselling and Testing Strategy]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

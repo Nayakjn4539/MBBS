@@ -1,0 +1,490 @@
+Command was cancelled by user before it could complete. Below is the output before it was cancelled:
+Updated: D:\Anomaly-Website\MBBS\Biochemistry\Jignotes\Acid Base Balance\Alcoholic Ketoacidosis.md
+Updated: D:\Anomaly-Website\MBBS\Biochemistry\Jignotes\Acid Base Balance\Bicarbonate Buffer.md
+Updated: D:\Anomaly-Website\MBBS\Biochemistry\Jignotes\Acid Base Balance\Protein Buffer.md
+Updated: D:\Anomaly-Website\MBBS\Biochemistry\Jignotes\Aliphatic Acid Metabolism\Aliphatic Amino Acids.md
+Updated: D:\Anomaly-Website\MBBS\Biochemistry\Jignotes\Aliphatic Acid Metabolism\Cobalamin Deficiency.md
+Updated: D:\Anomaly-Website\MBBS\Biochemistry\Jignotes\Aliphatic Acid Metabolism\Cystathionine Beta Synthase Deficiency.md
+Updated: D:\Anomaly-Website\MBBS\Biochemistry\Jignotes\Aliphatic Acid Metabolism\Cystathioninuria.md
+Updated: D:\Anomaly-Website\MBBS\Biochemistry\Jignotes\Aliphatic Acid Metabolism\Homocystinurias.md
+Updated: D:\Anomaly-Website\MBBS\Biochemistry\Jignotes\Aliphatic Acid Metabolism\Maple Syrup Urine Disease.md
+Updated: D:\Anomaly-Website\MBBS\Biochemistry\Jignotes\Aliphatic Acid Metabolism\Polyamines.md
+Updated: D:\Anomaly-Website\MBBS\Biochemistry\Jignotes\Aliphatic Acid Metabolism\Primary Hyperoxaluria Type I.md
+Updated: D:\Anomaly-Website\MBBS\Biochemistry\Jignotes\Aliphatic Acid Metabolism\S-Adenosylmethionine.md
+Updated: D:\Anomaly-Website\MBBS\Biochemistry\Jignotes\Aliphatic Acid Metabolism\Spermine.md
+Updated: D:\Anomaly-Website\MBBS\Biochemistry\Jignotes\Aliphatic Acid Metabolism\Transmethylation Reactions.md
+Updated: D:\Anomaly-Website\MBBS\Biochemistry\Jignotes\Amino Acid Metabolism\Digestion of Proteins.md
+Updated: D:\Anomaly-Website\MBBS\Biochemistry\Jignotes\Amino Acid Metabolism\Intestinal Protein Digestion.md
+Updated: D:\Anomaly-Website\MBBS\Biochemistry\Jignotes\Amino Acid Metabolism\One-Carbon Metabolism.md
+Updated: D:\Anomaly-Website\MBBS\Biochemistry\Jignotes\Amino Acids And Proteins\Alanine.md
+Updated: D:\Anomaly-Website\MBBS\Biochemistry\Jignotes\Amino Acids And Proteins\Amino Acid.md
+Updated: D:\Anomaly-Website\MBBS\Biochemistry\Jignotes\Amino Acids And Proteins\Denaturation of proteins.md
+Updated: D:\Anomaly-Website\MBBS\Biochemistry\Jignotes\Amino Acids And Proteins\Isoleucine.md
+Updated: D:\Anomaly-Website\MBBS\Biochemistry\Jignotes\Amino Acids And Proteins\Precipitation reactions of Proteins.md
+Updated: D:\Anomaly-Website\MBBS\Biochemistry\Jignotes\Amino Acids And Proteins\Primary structure of proteins and amino acid sequence analysis.md
+Updated: D:\Anomaly-Website\MBBS\Biochemistry\Jignotes\Amino Acids And Proteins\Proline.md
+Updated: D:\Anomaly-Website\MBBS\Biochemistry\Jignotes\Amino Acids And Proteins\Protein.md
+Updated: D:\Anomaly-Website\MBBS\Biochemistry\Jignotes\Amino Acids And Proteins\SelenoCysteine.md
+Updated: D:\Anomaly-Website\MBBS\Biochemistry\Jignotes\Amino Acids And Proteins\Threonine.md
+Updated: D:\Anomaly-Website\MBBS\Biochemistry\Jignotes\Amino Acids And Proteins\Tryptophan.md
+Updated: D:\Anomaly-Website\MBBS\Biochemistry\Jignotes\Amino Acids And Proteins\Valine.md
+Updated: D:\Anomaly-Website\MBBS\Biochemistry\Jignotes\Aromatic And Heterocyclic Amino Acid Metabolism\5-Hydroxyindoleacetic Acid.md
+Updated: D:\Anomaly-Website\MBBS\Biochemistry\Jignotes\Aromatic And Heterocyclic Amino Acid Metabolism\Alkaptonuria.md
+Updated: D:\Anomaly-Website\MBBS\Biochemistry\Jignotes\Aromatic And Heterocyclic Amino Acid Metabolism\Carcinoid Tumours.md
+Updated: D:\Anomaly-Website\MBBS\Biochemistry\Jignotes\Aromatic And Heterocyclic Amino Acid Metabolism\Diagnosis of Aminoacidurias.md
+Updated: D:\Anomaly-Website\MBBS\Biochemistry\Jignotes\Aromatic And Heterocyclic Amino Acid Metabolism\Hartnup's Disease.md
+Updated: D:\Anomaly-Website\MBBS\Biochemistry\Jignotes\Aromatic And Heterocyclic Amino Acid Metabolism\Hyperornithinemia.md
+Updated: D:\Anomaly-Website\MBBS\Biochemistry\Jignotes\Aromatic And Heterocyclic Amino Acid Metabolism\Norepinephrine.md
+Updated: D:\Anomaly-Website\MBBS\Biochemistry\Jignotes\Aromatic And Heterocyclic Amino Acid Metabolism\Serotonin.md
+Updated: D:\Anomaly-Website\MBBS\Biochemistry\Jignotes\Aromatic And Heterocyclic Amino Acid Metabolism\Transamination.md
+Updated: D:\Anomaly-Website\MBBS\Biochemistry\Jignotes\Biological Oxidation\Redox Couples.md
+Updated: D:\Anomaly-Website\MBBS\Biochemistry\Jignotes\Biological Oxidation\Redox potentials.md
+Updated: D:\Anomaly-Website\MBBS\Biochemistry\Jignotes\Biomarkers Of Cvd\Diagnostic enzyme profiles in acute myocardial infarction.md
+Updated: D:\Anomaly-Website\MBBS\Biochemistry\Jignotes\Biomarkers Of Cvd\Inflammatory markers in Cardiovascular disease.md
+Updated: D:\Anomaly-Website\MBBS\Biochemistry\Jignotes\Biomarkers Of Cvd\Lipoprotein A (as a risk factor for atherosclerosis).md
+Updated: D:\Anomaly-Website\MBBS\Biochemistry\Jignotes\Biomarkers Of Cvd\Lipoprotein Associated Phospholipase A2.md
+Updated: D:\Anomaly-Website\MBBS\Biochemistry\Jignotes\Biomolecules\Enzymes.md
+Updated: D:\Anomaly-Website\MBBS\Biochemistry\Jignotes\Biomolecules\Nucleic Acids.md
+Updated: D:\Anomaly-Website\MBBS\Biochemistry\Jignotes\Biomolecules\Proteins.md
+Updated: D:\Anomaly-Website\MBBS\Biochemistry\Jignotes\Body Fluids\Pleural Fluid.md
+Updated: D:\Anomaly-Website\MBBS\Biochemistry\Jignotes\Carbohydrate Chemistry\Agar and Agarose.md
+Updated: D:\Anomaly-Website\MBBS\Biochemistry\Jignotes\Carbohydrate Chemistry\Carbohydrates 1.md
+Updated: D:\Anomaly-Website\MBBS\Biochemistry\Jignotes\Carbohydrate Chemistry\Chondroitin sulfate.md
+Updated: D:\Anomaly-Website\MBBS\Biochemistry\Jignotes\Carbohydrate Chemistry\Classification of monosaccharides.md
+Updated: D:\Anomaly-Website\MBBS\Biochemistry\Jignotes\Carbohydrate Chemistry\Dermatan sulfate.md
+Updated: D:\Anomaly-Website\MBBS\Biochemistry\Jignotes\Carbohydrate Chemistry\Fructose.md
+Updated: D:\Anomaly-Website\MBBS\Biochemistry\Jignotes\Carbohydrate Chemistry\Heparin.md
+Updated: D:\Anomaly-Website\MBBS\Biochemistry\Jignotes\Carbohydrate Chemistry\Monosaccharides.md
+Updated: D:\Anomaly-Website\MBBS\Biochemistry\Jignotes\Carbohydrate Chemistry\Pentoses.md
+Updated: D:\Anomaly-Website\MBBS\Biochemistry\Jignotes\Cell\Prokaryotic vs Eukaryotic cells.md
+Updated: D:\Anomaly-Website\MBBS\Biochemistry\Jignotes\Cholesterol\Bile Acids.md
+Updated: D:\Anomaly-Website\MBBS\Biochemistry\Jignotes\Cholesterol\Chenodeoxycholic acid.md
+Updated: D:\Anomaly-Website\MBBS\Biochemistry\Jignotes\Cholesterol\Cholesterol Synthesis.md
+Updated: D:\Anomaly-Website\MBBS\Biochemistry\Jignotes\Cholesterol\Cholesterol to steroid hormones.md
+Updated: D:\Anomaly-Website\MBBS\Biochemistry\Jignotes\Cholesterol\Cholesterol.md
+Updated: D:\Anomaly-Website\MBBS\Biochemistry\Jignotes\Cholesterol\Mevalonate Pathway.md
+Updated: D:\Anomaly-Website\MBBS\Biochemistry\Jignotes\Cholesterol\Plasma Lipids.md
+Updated: D:\Anomaly-Website\MBBS\Biochemistry\Jignotes\Cholesterol\SREBP pathway.md
+Updated: D:\Anomaly-Website\MBBS\Biochemistry\Jignotes\Citric Acid Cycle\Amphibolic nature of the Citric Acid Cycle.md
+Updated: D:\Anomaly-Website\MBBS\Biochemistry\Jignotes\Citric Acid Cycle\Anaplerotic reactions.md
+Updated: D:\Anomaly-Website\MBBS\Biochemistry\Jignotes\Citric Acid Cycle\Coenzymes and Cofactors of Citric Acid Cycle.md
+Updated: D:\Anomaly-Website\MBBS\Biochemistry\Jignotes\Citric Acid Cycle\Disorders of Citric Acid Cycle.md
+Updated: D:\Anomaly-Website\MBBS\Biochemistry\Jignotes\Citric Acid Cycle\Oxaloacetate.md
+Updated: D:\Anomaly-Website\MBBS\Biochemistry\Jignotes\Citric Acid Cycle\Significance of Citric Acid Cycle.md
+Updated: D:\Anomaly-Website\MBBS\Biochemistry\Jignotes\Citric Acid Cycle\Stoichiometry and ATP generation of the Citric Acid Cycle.md
+Updated: D:\Anomaly-Website\MBBS\Biochemistry\Jignotes\Clinical Enzymology\Functional versus non-functional plasma enzymes.md
+Updated: D:\Anomaly-Website\MBBS\Biochemistry\Jignotes\Clinical Enzymology\Gamma-glutamyl transferase.md
+Updated: D:\Anomaly-Website\MBBS\Biochemistry\Jignotes\Clinical Enzymology\Lactate dehydrogenase.md
+Updated: D:\Anomaly-Website\MBBS\Biochemistry\Jignotes\Clinical Enzymology\Lipase.md
+Updated: D:\Anomaly-Website\MBBS\Biochemistry\Jignotes\Clinical Enzymology\Pancreatic amylase.md
+Updated: D:\Anomaly-Website\MBBS\Biochemistry\Jignotes\Compound Lipids\Glycerophospholipids.md
+Updated: D:\Anomaly-Website\MBBS\Biochemistry\Jignotes\Detoxification And Xenobiotics\Phase Two reactions.md
+Updated: D:\Anomaly-Website\MBBS\Biochemistry\Jignotes\Dna\Cell Cycle.md
+Updated: D:\Anomaly-Website\MBBS\Biochemistry\Jignotes\Dna\DNA.md
+Updated: D:\Anomaly-Website\MBBS\Biochemistry\Jignotes\Dna\Exons.md
+Updated: D:\Anomaly-Website\MBBS\Biochemistry\Jignotes\Dna\Gene.md
+Updated: D:\Anomaly-Website\MBBS\Biochemistry\Jignotes\Dna\Introns.md
+Updated: D:\Anomaly-Website\MBBS\Biochemistry\Jignotes\Dna\Telomerase.md
+Updated: D:\Anomaly-Website\MBBS\Biochemistry\Jignotes\Dna\Telomere.md
+Updated: D:\Anomaly-Website\MBBS\Biochemistry\Jignotes\Donnan Membrane Equilibrium\Osmotic pressure effects.md
+Updated: D:\Anomaly-Website\MBBS\Biochemistry\Jignotes\Electron Transport Chain\Electron Flow in Electron Transport Chain.md
+Updated: D:\Anomaly-Website\MBBS\Biochemistry\Jignotes\Electron Transport Chain\Malate-Aspartate Shuttle System.md
+Updated: D:\Anomaly-Website\MBBS\Biochemistry\Jignotes\Electron Transport Chain\NAD.md
+Updated: D:\Anomaly-Website\MBBS\Biochemistry\Jignotes\Electron Transport Chain\NADH.md
+Updated: D:\Anomaly-Website\MBBS\Biochemistry\Jignotes\Electron Transport Chain\Regulation of ATP Synthesis in Electron Transport Chain.md
+Updated: D:\Anomaly-Website\MBBS\Biochemistry\Jignotes\Energy Metabolism And Nutrition\Biological Value of Carbohydrates.md
+Updated: D:\Anomaly-Website\MBBS\Biochemistry\Jignotes\Energy Metabolism And Nutrition\Ketogenic Diet.md
+Updated: D:\Anomaly-Website\MBBS\Biochemistry\Jignotes\Energy Metabolism And Nutrition\Quinoa.md
+Updated: D:\Anomaly-Website\MBBS\Biochemistry\Jignotes\Enzymology General Concepts\Active site.md
+Updated: D:\Anomaly-Website\MBBS\Biochemistry\Jignotes\Enzymology General Concepts\Biocatalysts.md
+Updated: D:\Anomaly-Website\MBBS\Biochemistry\Jignotes\Enzymology General Concepts\Classification of enzymes.md
+Updated: D:\Anomaly-Website\MBBS\Biochemistry\Jignotes\Enzymology General Concepts\Co-enzymes.md
+Updated: D:\Anomaly-Website\MBBS\Biochemistry\Jignotes\Enzymology General Concepts\Co-factors.md
+Updated: D:\Anomaly-Website\MBBS\Biochemistry\Jignotes\Enzymology General Concepts\Diagnostic and therapeutic applications of enzymes.md
+Updated: D:\Anomaly-Website\MBBS\Biochemistry\Jignotes\Enzymology General Concepts\Enzyme Specificity.md
+Updated: D:\Anomaly-Website\MBBS\Biochemistry\Jignotes\Enzymology General Concepts\Fischer's template.md
+Updated: D:\Anomaly-Website\MBBS\Biochemistry\Jignotes\Enzymology General Concepts\Iso-enzymes.md
+Updated: D:\Anomaly-Website\MBBS\Biochemistry\Jignotes\Enzymology General Concepts\Koshland's Induced Fit Theory.md
+Updated: D:\Anomaly-Website\MBBS\Biochemistry\Jignotes\Enzymology General Concepts\Mode of Enzyme Action.md
+Updated: D:\Anomaly-Website\MBBS\Biochemistry\Jignotes\Enzymology General Concepts\Physically distinct forms of enzymes.md
+Updated: D:\Anomaly-Website\MBBS\Biochemistry\Jignotes\Enzymology General Concepts\Processive enzymes.md
+Updated: D:\Anomaly-Website\MBBS\Biochemistry\Jignotes\Enzymology General Concepts\Prosthetic groups.md
+Updated: D:\Anomaly-Website\MBBS\Biochemistry\Jignotes\Enzymology General Concepts\Ribozymes.md
+Updated: D:\Anomaly-Website\MBBS\Biochemistry\Jignotes\Enzymology General Concepts\RNA-based enzymatic activity.md
+Updated: D:\Anomaly-Website\MBBS\Biochemistry\Jignotes\Enzymology-Enzyme Kinetics\Competitive Inhibition.md
+Updated: D:\Anomaly-Website\MBBS\Biochemistry\Jignotes\Enzymology-Enzyme Kinetics\Kinetics of one-substrate Chemical Reactions.md
+Updated: D:\Anomaly-Website\MBBS\Biochemistry\Jignotes\Enzymology-Enzyme Kinetics\Kinetics of two-substrate chemical reactions.md
+Updated: D:\Anomaly-Website\MBBS\Biochemistry\Jignotes\Enzymology-Enzyme Kinetics\Mechanisms of enzyme Inhibition.md
+Updated: D:\Anomaly-Website\MBBS\Biochemistry\Jignotes\Enzymology-Enzyme Kinetics\Michaelis-Menten theory.md
+Updated: D:\Anomaly-Website\MBBS\Biochemistry\Jignotes\Enzymology-Enzyme Kinetics\Transition-state analogs.md
+Updated: D:\Anomaly-Website\MBBS\Biochemistry\Jignotes\Enzymology-Enzyme Kinetics\Uncompetitive Inhibition.md
+Updated: D:\Anomaly-Website\MBBS\Biochemistry\Jignotes\Free Radicals\Glutathione Reductase.md
+Updated: D:\Anomaly-Website\MBBS\Biochemistry\Jignotes\Function Tests\Adrenal Function Tests.md
+Updated: D:\Anomaly-Website\MBBS\Biochemistry\Jignotes\Function Tests\Cardiac Function Tests.md
+Updated: D:\Anomaly-Website\MBBS\Biochemistry\Jignotes\Function Tests\Pituitary Function Tests.md
+Updated: D:\Anomaly-Website\MBBS\Biochemistry\Jignotes\Function Tests\Schilling Test.md
+Updated: D:\Anomaly-Website\MBBS\Biochemistry\Jignotes\Gene Therapy\Chimeric DNA.md
+Updated: D:\Anomaly-Website\MBBS\Biochemistry\Jignotes\Heavy Metal Poisoning\Lead Poisoning 1.md
+Updated: D:\Anomaly-Website\MBBS\Biochemistry\Jignotes\Heavy Metal Poisoning\Toxins Normally Present in Plants.md
+Updated: D:\Anomaly-Website\MBBS\Biochemistry\Jignotes\Heme And Hemoglobin Metabolism\Hemoglobin Derivatives.md
+Updated: D:\Anomaly-Website\MBBS\Biochemistry\Jignotes\Heme And Hemoglobin Metabolism\Hemoglobin.md
+Updated: D:\Anomaly-Website\MBBS\Biochemistry\Jignotes\Heme And Hemoglobin Metabolism\Lead Poisoning.md
+Updated: D:\Anomaly-Website\MBBS\Biochemistry\Jignotes\Heme And Hemoglobin Metabolism\Met-Hemoglobin.md
+Updated: D:\Anomaly-Website\MBBS\Biochemistry\Jignotes\Hyperlipidemia\Clinical manifestations of Hyperlipidemia.md
+Updated: D:\Anomaly-Website\MBBS\Biochemistry\Jignotes\Hyperlipidemia\Dysbetalipoproteinemia.md
+Updated: D:\Anomaly-Website\MBBS\Biochemistry\Jignotes\Hyperlipidemia\Familial hypercholesterolemia.md
+Updated: D:\Anomaly-Website\MBBS\Biochemistry\Jignotes\Hyperlipidemia\Fredericksons classification.md
+Updated: D:\Anomaly-Website\MBBS\Biochemistry\Jignotes\Hyperlipidemia\Hyperlipidemia.md
+Updated: D:\Anomaly-Website\MBBS\Biochemistry\Jignotes\Hyperlipidemia\Hypertriglyceridemia.md
+Updated: D:\Anomaly-Website\MBBS\Biochemistry\Jignotes\Hyperlipidemia\Hypolipidemic drugs.md
+Updated: D:\Anomaly-Website\MBBS\Biochemistry\Jignotes\Hyperlipidemia\LDL receptor deficiencies.md
+Updated: D:\Anomaly-Website\MBBS\Biochemistry\Jignotes\Hyperlipidemia\Xanthomas.md
+Updated: D:\Anomaly-Website\MBBS\Biochemistry\Jignotes\Inheritance\Cell Cycle 1.md
+Updated: D:\Anomaly-Website\MBBS\Biochemistry\Jignotes\Inheritance\Mosaicism.md
+Updated: D:\Anomaly-Website\MBBS\Biochemistry\Jignotes\Inheritance\Mutagenesis.md
+Updated: D:\Anomaly-Website\MBBS\Biochemistry\Jignotes\Inheritance\Revertants.md
+Updated: D:\Anomaly-Website\MBBS\Biochemistry\Jignotes\Inherited Metabolic Disorders\Metabolic Changes During Lactation.md
+Updated: D:\Anomaly-Website\MBBS\Biochemistry\Jignotes\Inherited Metabolic Disorders\Metabolic Profile of Adipose Tissue.md
+Updated: D:\Anomaly-Website\MBBS\Biochemistry\Jignotes\Inherited Metabolic Disorders\Metabolic Profile of Liver.md
+Updated: D:\Anomaly-Website\MBBS\Biochemistry\Jignotes\Inherited Metabolic Disorders\Metabolism Post well fed state.md
+Updated: D:\Anomaly-Website\MBBS\Biochemistry\Jignotes\Inherited Metabolic Disorders\Organic Acidemias.md
+Updated: D:\Anomaly-Website\MBBS\Biochemistry\Jignotes\Inherited Metabolic Disorders\Screening Urine Samples.md
+Updated: D:\Anomaly-Website\MBBS\Biochemistry\Jignotes\Lipid Chemistry\Classification of Lipids.md
+Updated: D:\Anomaly-Website\MBBS\Biochemistry\Jignotes\Lipid Chemistry\Glycosphingolipids.md
+Updated: D:\Anomaly-Website\MBBS\Biochemistry\Jignotes\Lipid Chemistry\Lipids 1.md
+Updated: D:\Anomaly-Website\MBBS\Biochemistry\Jignotes\Lipid Chemistry\Phosphatidylcholine.md
+Updated: D:\Anomaly-Website\MBBS\Biochemistry\Jignotes\Lipid Chemistry\Trans fatty Acids.md
+Updated: D:\Anomaly-Website\MBBS\Biochemistry\Jignotes\Lipid Chemistry\Triacylglycerols.md
+Updated: D:\Anomaly-Website\MBBS\Biochemistry\Jignotes\Lipoproteins\Abetalipoproteinemia.md
+Updated: D:\Anomaly-Website\MBBS\Biochemistry\Jignotes\Lipoproteins\Apolipoproteins.md
+Updated: D:\Anomaly-Website\MBBS\Biochemistry\Jignotes\Lipoproteins\Cholesterol distribution.md
+Updated: D:\Anomaly-Website\MBBS\Biochemistry\Jignotes\Lipoproteins\Cholesteryl ester transfer protein.md
+Updated: D:\Anomaly-Website\MBBS\Biochemistry\Jignotes\Lipoproteins\Endogenous Hepatic Triglycerides.md
+Updated: D:\Anomaly-Website\MBBS\Biochemistry\Jignotes\Lipoproteins\Exogenous Triglycerides.md
+Updated: D:\Anomaly-Website\MBBS\Biochemistry\Jignotes\Lipoproteins\High Density Lipoprotein.md
+Updated: D:\Anomaly-Website\MBBS\Biochemistry\Jignotes\Lipoproteins\Hypolipoproteinemias.md
+Updated: D:\Anomaly-Website\MBBS\Biochemistry\Jignotes\Lipoproteins\Lecithin-cholesterol acyltransferase.md
+Updated: D:\Anomaly-Website\MBBS\Biochemistry\Jignotes\Lipoproteins\Lipoproteins.md
+Updated: D:\Anomaly-Website\MBBS\Biochemistry\Jignotes\Lipoproteins\Low Density Lipoprotein.md
+Updated: D:\Anomaly-Website\MBBS\Biochemistry\Jignotes\Lipoproteins\Reverse Cholesterol Transport.md
+Updated: D:\Anomaly-Website\MBBS\Biochemistry\Jignotes\Lipoproteins\Scavenger Receptor B1.md
+Updated: D:\Anomaly-Website\MBBS\Biochemistry\Jignotes\Metabolic Pathways Of Glucose\Bypass of Irreversible Glycolytic steps.md
+Updated: D:\Anomaly-Website\MBBS\Biochemistry\Jignotes\Metabolic Pathways Of Glucose\Fructose metabolism.md
+Updated: D:\Anomaly-Website\MBBS\Biochemistry\Jignotes\Metabolic Pathways Of Glucose\Gluconeogenesis.md
+Updated: D:\Anomaly-Website\MBBS\Biochemistry\Jignotes\Metabolic Pathways Of Glucose\Glucuronic acid.md
+Updated: D:\Anomaly-Website\MBBS\Biochemistry\Jignotes\Metabolic Pathways Of Glucose\GLUT.md
+Updated: D:\Anomaly-Website\MBBS\Biochemistry\Jignotes\Metabolic Pathways Of Glucose\GN ratio.md
+Updated: D:\Anomaly-Website\MBBS\Biochemistry\Jignotes\Metabolic Pathways Of Glucose\Hexose Monophosphate Shunt.md
+Updated: D:\Anomaly-Website\MBBS\Biochemistry\Jignotes\Metabolic Pathways Of Glucose\Metabolism of Alcohol.md
+Updated: D:\Anomaly-Website\MBBS\Biochemistry\Jignotes\Metabolic Pathways Of Glucose\Non-oxidative phases of the Hexose Monophosphate Shunt.md
+Updated: D:\Anomaly-Website\MBBS\Biochemistry\Jignotes\Metabolic Pathways Of Glucose\Oxidative phases of the Hexose Monophosphate Shunt.md
+Updated: D:\Anomaly-Website\MBBS\Biochemistry\Jignotes\Metabolic Pathways Of Glucose\Phosphofructokinase.md
+Updated: D:\Anomaly-Website\MBBS\Biochemistry\Jignotes\Metabolic Pathways Of Glucose\Propionyl-CoA.md
+Updated: D:\Anomaly-Website\MBBS\Biochemistry\Jignotes\Metabolic Pathways Of Glucose\Pyruvate Dehydrogenase Complex.md
+Updated: D:\Anomaly-Website\MBBS\Biochemistry\Jignotes\Metabolic Pathways Of Glucose\Pyruvate.md
+Updated: D:\Anomaly-Website\MBBS\Biochemistry\Jignotes\Metabolic Pathways Of Glucose\SGLT.md
+Updated: D:\Anomaly-Website\MBBS\Biochemistry\Jignotes\Metabolic Pathways Of Glucose\Significance of the Hexose Monophosphate Shunt.md
+Updated: D:\Anomaly-Website\MBBS\Biochemistry\Jignotes\Metabolic Pathways Of Glucose\Uronic acid Pathway.md
+Updated: D:\Anomaly-Website\MBBS\Biochemistry\Jignotes\Metabolic Processes\Integration of carbohydrate, lipid, and protein metabolism.md
+Updated: D:\Anomaly-Website\MBBS\Biochemistry\Jignotes\Metabolic Processes\Metabolic adaptations during starvation.md
+Updated: D:\Anomaly-Website\MBBS\Biochemistry\Jignotes\Metabolic Processes\Metabolic profile of organs.md
+Updated: D:\Anomaly-Website\MBBS\Biochemistry\Jignotes\Metabolism Of Fatty Acids\Acetyl-CoA carboxylase.md
+Updated: D:\Anomaly-Website\MBBS\Biochemistry\Jignotes\Metabolism Of Fatty Acids\Beta-oxidation of fatty acids.md
+Updated: D:\Anomaly-Website\MBBS\Biochemistry\Jignotes\Metabolism Of Fatty Acids\De novo synthesis of fatty acids.md
+Updated: D:\Anomaly-Website\MBBS\Biochemistry\Jignotes\Metabolism Of Fatty Acids\Elongation of long-chain fatty acids.md
+Updated: D:\Anomaly-Website\MBBS\Biochemistry\Jignotes\Metabolism Of Fatty Acids\Fatty Liver.md
+Updated: D:\Anomaly-Website\MBBS\Biochemistry\Jignotes\Metabolism Of Fatty Acids\Hormone-sensitive Lipase.md
+Updated: D:\Anomaly-Website\MBBS\Biochemistry\Jignotes\Metabolism Of Fatty Acids\Ketolysis.md
+Updated: D:\Anomaly-Website\MBBS\Biochemistry\Jignotes\Metabolism Of Fatty Acids\Lipogenesis.md
+Updated: D:\Anomaly-Website\MBBS\Biochemistry\Jignotes\Metabolism Of Fatty Acids\Lipotropic factors.md
+Updated: D:\Anomaly-Website\MBBS\Biochemistry\Jignotes\Metabolism Of Fatty Acids\Metabolism of Adipose tissue.md
+Updated: D:\Anomaly-Website\MBBS\Biochemistry\Jignotes\Metabolism Of Fatty Acids\Oxidation of odd-chain fatty acids.md
+Updated: D:\Anomaly-Website\MBBS\Biochemistry\Jignotes\Minerals\Calcium.md
+Updated: D:\Anomaly-Website\MBBS\Biochemistry\Jignotes\Minerals\Cobalt.md
+Updated: D:\Anomaly-Website\MBBS\Biochemistry\Jignotes\Minerals\Manganese.md
+Updated: D:\Anomaly-Website\MBBS\Biochemistry\Jignotes\Minerals\Molybdenum.md
+Updated: D:\Anomaly-Website\MBBS\Biochemistry\Jignotes\Minerals\Phosphorus.md
+Updated: D:\Anomaly-Website\MBBS\Biochemistry\Jignotes\Minerals\Sulfur.md
+Updated: D:\Anomaly-Website\MBBS\Biochemistry\Jignotes\Nucleotides Chemistry And Metabolism\Nucleotide.md
+Updated: D:\Anomaly-Website\MBBS\Biochemistry\Jignotes\Nucleotides Chemistry And Metabolism\Pyrimidine.md
+Updated: D:\Anomaly-Website\MBBS\Biochemistry\Jignotes\Nutrition\Biotin.md
+Updated: D:\Anomaly-Website\MBBS\Biochemistry\Jignotes\Nutrition\Cobalamin.md
+Updated: D:\Anomaly-Website\MBBS\Biochemistry\Jignotes\Nutrition\Folate.md
+Updated: D:\Anomaly-Website\MBBS\Biochemistry\Jignotes\Nutrition\Niacin.md
+Updated: D:\Anomaly-Website\MBBS\Biochemistry\Jignotes\Nutrition\Pantothenic Acid.md
+Updated: D:\Anomaly-Website\MBBS\Biochemistry\Jignotes\Nutrition\Pyridoxine.md
+Updated: D:\Anomaly-Website\MBBS\Biochemistry\Jignotes\Nutrition\Riboflavin.md
+Updated: D:\Anomaly-Website\MBBS\Biochemistry\Jignotes\Nutrition\Thiamine.md
+Updated: D:\Anomaly-Website\MBBS\Biochemistry\Jignotes\Nutrition\Vitamin B.md
+Updated: D:\Anomaly-Website\MBBS\Biochemistry\Jignotes\Nutrition\Vitamin C.md
+Updated: D:\Anomaly-Website\MBBS\Biochemistry\Jignotes\Nutrition\Vitamin K.md
+Updated: D:\Anomaly-Website\MBBS\Biochemistry\Jignotes\Plasma Proteins\Alpha 1 antitrypsin.md
+Updated: D:\Anomaly-Website\MBBS\Biochemistry\Jignotes\Plasma Proteins\C-Reactive Protein.md
+Updated: D:\Anomaly-Website\MBBS\Biochemistry\Jignotes\Principles Of Thermodynamics\ATP and other high-energy compounds.md
+Updated: D:\Anomaly-Website\MBBS\Biochemistry\Jignotes\Regulation Of Blood Glucose\Blood glucose homeostasis.md
+Updated: D:\Anomaly-Website\MBBS\Biochemistry\Jignotes\Regulation Of Blood Glucose\Diabetes Mellitus.md
+Updated: D:\Anomaly-Website\MBBS\Biochemistry\Jignotes\Translation And Transcription\Alternate Splicing.md
+Updated: D:\Anomaly-Website\MBBS\Biochemistry\Jignotes\Translation And Transcription\Post Transcriptional Processing.md
+Updated: D:\Anomaly-Website\MBBS\Biochemistry\Jignotes\Translation And Transcription\Protein Biosynthesis.md
+Updated: D:\Anomaly-Website\MBBS\Biochemistry\Jignotes\Translation And Transcription\Proteome.md
+Updated: D:\Anomaly-Website\MBBS\Biochemistry\Jignotes\Translation And Transcription\Reverse Transcriptase.md
+Updated: D:\Anomaly-Website\MBBS\Biochemistry\Jignotes\Translation And Transcription\Termination of Translation.md
+Updated: D:\Anomaly-Website\MBBS\Biochemistry\Jignotes\Translation And Transcription\Transcription.md
+Updated: D:\Anomaly-Website\MBBS\Biochemistry\Jignotes\Translation And Transcription\tRNA.md
+Updated: D:\Anomaly-Website\MBBS\Biochemistry\Jignotes\Transport Mechanisms\Aquaporins.md
+Updated: D:\Anomaly-Website\MBBS\Biochemistry\Jignotes\Transport Mechanisms\Diseases Due to Defective Transport Systems.md
+Updated: D:\Anomaly-Website\MBBS\Biochemistry\Jignotes\Transport Mechanisms\Endocytosis.md
+Updated: D:\Anomaly-Website\MBBS\Biochemistry\Jignotes\Transport Mechanisms\Exocytosis.md
+Updated: D:\Anomaly-Website\MBBS\Biochemistry\Jignotes\Transport Mechanisms\Facilitated diffusion.md
+Updated: D:\Anomaly-Website\MBBS\Biochemistry\Jignotes\Transport Mechanisms\Important ABC proteins.md
+Get-Content : An object at the specified path D:\Anomaly-Website\MBBS\Community Medicine\Jignotes\COMMUNICABLE DISEASES\Annual parasite incidence [API].md 
+does not exist, or has been filtered by the -Include or -Exclude parameter.
+At D:\Anomaly-Website\MBBS\cleanup_links.ps1:74 char:20
++         $content = Get-Content -Path $file.FullName
++                    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : ObjectNotFound: (System.String[]:String[]) [Get-Content], Exception
+    + FullyQualifiedErrorId : ItemNotFound,Microsoft.PowerShell.Commands.GetContentCommand
+
+Updated: D:\Anomaly-Website\MBBS\Community Medicine\Jignotes\CONCEPT OF HEALTH & DISEASES\Healthy lifestyles.md
+Updated: D:\Anomaly-Website\MBBS\Community Medicine\Jignotes\CONCEPT OF HEALTH & DISEASES\WHO definition of 'Health' has defect.md
+Updated: D:\Anomaly-Website\MBBS\Community medicine - kpark\Jignotes\Concept Of Health And Disease\Indicators of Health.md
+Updated: D:\Anomaly-Website\MBBS\Community medicine - kpark\Jignotes\Concept Of Health And Disease\Levels of Prevention.md
+Updated: D:\Anomaly-Website\MBBS\Community medicine - kpark\Jignotes\Nutrition And Health\Balanced Diet and RDA.md
+Updated: D:\Anomaly-Website\MBBS\Community medicine - kpark\Jignotes\Screening For Disease\Concept and Criteria for Screening.md
+Updated: D:\Anomaly-Website\MBBS\Dermatology\Jignotes\Adverse Drug Reactions\Chemotherapy-Induced Dermatoses.md
+Updated: D:\Anomaly-Website\MBBS\Dermatology\Jignotes\Bacterial Infections\Bartonellosis.md
+Updated: D:\Anomaly-Website\MBBS\Dermatology\Jignotes\Connective Tissue Diseases\Dermatomyositis.md
+Updated: D:\Anomaly-Website\MBBS\Dermatology\Jignotes\Deposition Disorders\Amyloidosis.md
+Updated: D:\Anomaly-Website\MBBS\Dermatology\Jignotes\Hair Disorders\Androgenetic Alopecia.md
+Updated: D:\Anomaly-Website\MBBS\Dermatology\Jignotes\Histiocytoses\Multicentric Reticulohistiocytosis.md
+Updated: D:\Anomaly-Website\MBBS\Dermatology\Jignotes\Lipid And Metabolic Disorders\Xanthomas.md
+Updated: D:\Anomaly-Website\MBBS\Dermatology\Jignotes\Structure And Function Of Skin\Sweat.md
+Updated: D:\Anomaly-Website\MBBS\Dermatology\Jignotes\Urticaria And Erythemas\Pigmented Purpuric Dermatoses.md
+Updated: D:\Anomaly-Website\MBBS\ENT\Jignotes\Thyroid Gland\Anatomy and Physiology of Thyroid.md
+Updated: D:\Anomaly-Website\MBBS\ENT\Jignotes\Thyroid Gland\Goiter.md
+Updated: D:\Anomaly-Website\MBBS\ENT\Jignotes\Thyroid Gland\Thyroiditis.md
+Updated: D:\Anomaly-Website\MBBS\Forensic Medicine\Jignotes\Asphyxia\Autopsy findings in Asphyxia.md
+Updated: D:\Anomaly-Website\MBBS\Forensic Medicine\Jignotes\Asphyxiant Poisons\Hydrogen Sulphide.md
+Updated: D:\Anomaly-Website\MBBS\Forensic Medicine\Jignotes\Cardiac Poisons\Nicotine.md
+Updated: D:\Anomaly-Website\MBBS\Forensic Medicine\Jignotes\Mechanical Injuries\Causes of Death from Wounds.md
+Updated: D:\Anomaly-Website\MBBS\Forensic Medicine\Jignotes\Neurotoxic Poisons (Cns Depressants)\Methyl Alcohol Poisoning.md
+Updated: D:\Anomaly-Website\MBBS\Forensic Medicine\Jignotes\Thanatology\Organ Transplantation.md
+Updated: D:\Anomaly-Website\MBBS\Gynaecology\Jignotes\Abnormal Uterine Bleeding\post operative care of hysterectomy.md
+Updated: D:\Anomaly-Website\MBBS\Gynaecology\Jignotes\Amenorrhea\Kallmann Syndrome.md
+Updated: D:\Anomaly-Website\MBBS\Gynaecology\Jignotes\Amenorrhea\Primary Amenorrhea.md
+Updated: D:\Anomaly-Website\MBBS\Gynaecology\Jignotes\Amenorrhea\Secondary Amenorrhea.md
+Updated: D:\Anomaly-Website\MBBS\Gynaecology\Jignotes\Amenorrhea\Simmond disease.md
+Updated: D:\Anomaly-Website\MBBS\Gynaecology\Jignotes\Common Gynaecological Conditions\Assisted Reproductive Technology.md
+Updated: D:\Anomaly-Website\MBBS\Gynaecology\Jignotes\Common Gynaecological Conditions\Hormonal therapies for male infertility.md
+Updated: D:\Anomaly-Website\MBBS\Gynaecology\Jignotes\Common Gynaecological Conditions\Infertility in women.md
+Updated: D:\Anomaly-Website\MBBS\Gynaecology\Jignotes\Common Gynaecological Conditions\Investigations to diagnose infertility in Women.md
+Updated: D:\Anomaly-Website\MBBS\Gynaecology\Jignotes\Common Gynaecological Conditions\Management of Endocrine infertility.md
+Updated: D:\Anomaly-Website\MBBS\Gynaecology\Jignotes\Common Gynaecological Conditions\Management of male infertility.md
+Updated: D:\Anomaly-Website\MBBS\Gynaecology\Jignotes\Common Gynaecological Conditions\Management of Ovarian infertility.md
+Updated: D:\Anomaly-Website\MBBS\Gynaecology\Jignotes\Contraception\Hormonal Contraceptives.md
+Updated: D:\Anomaly-Website\MBBS\Gynaecology\Jignotes\Contraception\InjectableImplantable Contraceptives.md
+Updated: D:\Anomaly-Website\MBBS\Gynaecology\Jignotes\Disorders Of Menstruation\Polymenorrhoea and Epimenorrhoea.md
+Updated: D:\Anomaly-Website\MBBS\Gynaecology\Jignotes\Ectopic Gestation\Primary Abdominal pregnancy.md
+Updated: D:\Anomaly-Website\MBBS\Gynaecology\Jignotes\Gestational Trophoblastic Diseases\Hydatidiform Mole.md
+Updated: D:\Anomaly-Website\MBBS\Gynaecology\Jignotes\Gestational Trophoblastic Diseases\Invasive Mole.md
+Updated: D:\Anomaly-Website\MBBS\Gynaecology\Jignotes\Hormone Therapy In Gynaecology\Anti-Oestrogens.md
+Updated: D:\Anomaly-Website\MBBS\Gynaecology\Jignotes\Hormone Therapy In Gynaecology\Gonadotropins.md
+Updated: D:\Anomaly-Website\MBBS\Gynaecology\Jignotes\Hormone Therapy In Gynaecology\Oestrogens.md
+Updated: D:\Anomaly-Website\MBBS\Gynaecology\Jignotes\Hormone Therapy In Gynaecology\Prolactin.md
+Updated: D:\Anomaly-Website\MBBS\Gynaecology\Jignotes\Menopause And Related Problems\Hormone Replacement Therapy.md
+Updated: D:\Anomaly-Website\MBBS\Gynaecology\Jignotes\Menopause And Related Problems\Oestrogen Therapy.md
+Updated: D:\Anomaly-Website\MBBS\Gynaecology\Jignotes\Menopause And Related Problems\Post-Menopausal changessymptoms.md
+Updated: D:\Anomaly-Website\MBBS\Gynaecology\Jignotes\Menopause And Related Problems\Pre-Menopausal changessymptoms.md
+Updated: D:\Anomaly-Website\MBBS\Gynaecology\Jignotes\Menopause And Related Problems\Premature Menopause.md
+Updated: D:\Anomaly-Website\MBBS\Gynaecology\Jignotes\Menopause And Related Problems\Selective Oestrogen Receptor Modulators.md
+Updated: D:\Anomaly-Website\MBBS\Gynaecology\Jignotes\Normal Histology Of Ovary And Endometrium\Corpus Luteum.md
+Updated: D:\Anomaly-Website\MBBS\Gynaecology\Jignotes\Normal Histology Of Ovary And Endometrium\Graafian Follicle.md
+Updated: D:\Anomaly-Website\MBBS\Gynaecology\Jignotes\Normal Histology Of Ovary And Endometrium\Primordial follicle.md
+Updated: D:\Anomaly-Website\MBBS\Gynaecology\Jignotes\Obesity And Hirsutism\hirsutism.md
+Updated: D:\Anomaly-Website\MBBS\Gynaecology\Jignotes\Ovarian Malignancies\Choriocarcinoma.md
+Updated: D:\Anomaly-Website\MBBS\Gynaecology\Jignotes\Ovarian Malignancies\Dysgerminoma.md
+Updated: D:\Anomaly-Website\MBBS\Gynaecology\Jignotes\Ovarian Tumours\Benign Cystic Ovarian tumours.md
+Updated: D:\Anomaly-Website\MBBS\Gynaecology\Jignotes\Ovarian Tumours\Ovarian fibroma.md
+Updated: D:\Anomaly-Website\MBBS\Gynaecology\Jignotes\Ovulatioon And Menstruation Physiology\Feedback mechanism of the HPO axis.md
+Updated: D:\Anomaly-Website\MBBS\Gynaecology\Jignotes\Ovulatioon And Menstruation Physiology\Leptin.md
+Updated: D:\Anomaly-Website\MBBS\Gynaecology\Jignotes\Ovulatioon And Menstruation Physiology\Ovarian steroidogenesis.md
+Updated: D:\Anomaly-Website\MBBS\Gynaecology\Jignotes\Palliative Care For Gynaecological Cancers\Interstitial radiotherapy.md
+Updated: D:\Anomaly-Website\MBBS\Gynaecology\Jignotes\Puberty And Adolescence Related Gynaecological Problems\Delayed Puberty.md
+Updated: D:\Anomaly-Website\MBBS\Gynaecology\Jignotes\Puberty And Adolescence Related Gynaecological Problems\Precocious Puberty.md
+Updated: D:\Anomaly-Website\MBBS\Gynaecology\Jignotes\Puberty And Adolescence Related Gynaecological Problems\Reproductive Endocrinology of Growing females.md
+Updated: D:\Anomaly-Website\MBBS\Gynaecology\Jignotes\Puberty And Adolescence Related Gynaecological Problems\Sequential Changes in women in Puberty.md
+Updated: D:\Anomaly-Website\MBBS\Gynaecology\Jignotes\Sexual Development And Variations\Androgen Insensitivity Syndrome.md
+Updated: D:\Anomaly-Website\MBBS\Gynaecology\Jignotes\Sexual Development And Variations\Clinical Diagnosis of sex.md
+Updated: D:\Anomaly-Website\MBBS\Gynaecology\Jignotes\Sexual Development And Variations\CongenitalAdrenogenital Syndrome.md
+Updated: D:\Anomaly-Website\MBBS\Gynaecology\Jignotes\Sexual Development And Variations\male Pseudohermaphroditism.md
+Updated: D:\Anomaly-Website\MBBS\Gynaecology\Jignotes\Sexual Development And Variations\Mayer-Rokitansky-Küster-Hauser Syndrome.md
+Updated: D:\Anomaly-Website\MBBS\Gynaecology\Jignotes\Sexual Development And Variations\Postnatal adrenogenital Syndrome.md
+Updated: D:\Anomaly-Website\MBBS\Gynaecology\Jignotes\Urinary And Intestinal Tract In Gynaecology\Incontinence of Urine.md
+Updated: D:\Anomaly-Website\MBBS\Microbiology\Jignotes\Antimicrobials\Transferable Drug resistance.md
+Updated: D:\Anomaly-Website\MBBS\Microbiology\Jignotes\Bacteriology\Haemophilus Ducreyi.md
+Updated: D:\Anomaly-Website\MBBS\Microbiology\Jignotes\Bacteriology\Rickettsiae.md
+Updated: D:\Anomaly-Website\MBBS\Microbiology\Jignotes\Cns\Cryptococcal meningitis.md
+Updated: D:\Anomaly-Website\MBBS\Microbiology\Jignotes\Cns\Meningococcal Meningitis.md
+Updated: D:\Anomaly-Website\MBBS\Microbiology\Jignotes\Culture And Bacteria\Biochemical Tests for bacterial Identification.md
+Updated: D:\Anomaly-Website\MBBS\Microbiology\Jignotes\Culture And Bacteria\Growth conditions needed for anaerobic bacteria.md
+Updated: D:\Anomaly-Website\MBBS\Microbiology\Jignotes\Cvs\Infective Endocarditis.md
+Updated: D:\Anomaly-Website\MBBS\Microbiology\Jignotes\Cvs\Systemic Candidiasis.md
+Updated: D:\Anomaly-Website\MBBS\Microbiology\Jignotes\Cvs\Typhoidal Salmonella 1.md
+Updated: D:\Anomaly-Website\MBBS\Microbiology\Jignotes\Git\Ascaris infection.md
+Updated: D:\Anomaly-Website\MBBS\Microbiology\Jignotes\Hepatobiliary Infections\Fascioliasis.md
+Updated: D:\Anomaly-Website\MBBS\Microbiology\Jignotes\Hepatobiliary Infections\Hepatitis D.md
+Updated: D:\Anomaly-Website\MBBS\Microbiology\Jignotes\Immunology\Enzyme Linked Fluorescent Assays.md
+Updated: D:\Anomaly-Website\MBBS\Microbiology\Jignotes\Immunology\Enzyme Linked Immuno-sorbent Assays.md
+Updated: D:\Anomaly-Website\MBBS\Microbiology\Jignotes\Immunology\Innate Immunity.md
+Updated: D:\Anomaly-Website\MBBS\Microbiology\Jignotes\Immunology\Subunit Vaccines.md
+Updated: D:\Anomaly-Website\MBBS\Microbiology\Jignotes\Introduction And History Of Microbiology\Robert Koch.md
+Updated: D:\Anomaly-Website\MBBS\Microbiology\Jignotes\Introduction To Virology\Bacteriophages.md
+Updated: D:\Anomaly-Website\MBBS\Microbiology\Jignotes\Introduction To Virology\Morphology of Virus.md
+Updated: D:\Anomaly-Website\MBBS\Microbiology\Jignotes\Microbial Genetics\Blotting Techniques.md
+Updated: D:\Anomaly-Website\MBBS\Microbiology\Jignotes\Microbial Genetics\Gene Transfer by Artificial Methods.md
+Updated: D:\Anomaly-Website\MBBS\Microbiology\Jignotes\Microbial Genetics\Molecular Diagnostic Techniques.md
+Updated: D:\Anomaly-Website\MBBS\Microbiology\Jignotes\Microbial Genetics\PCR.md
+Updated: D:\Anomaly-Website\MBBS\Microbiology\Jignotes\Miscellaneous\HTLV-1 infections.md
+Updated: D:\Anomaly-Website\MBBS\Microbiology\Jignotes\Miscellaneous\Ocular bacterial Infections.md
+Updated: D:\Anomaly-Website\MBBS\Microbiology\Jignotes\Morphology Of Bacteria\Bacterial Metabolism.md
+Updated: D:\Anomaly-Website\MBBS\Microbiology\Jignotes\Morphology Of Bacteria\Cytoplasm.md
+Updated: D:\Anomaly-Website\MBBS\Microbiology\Jignotes\Morphology Of Bacteria\Flagella.md
+Updated: D:\Anomaly-Website\MBBS\Microbiology\Jignotes\Morphology Of Bacteria\L-Forms.md
+Updated: D:\Anomaly-Website\MBBS\Microbiology\Jignotes\Morphology Of Bacteria\Nutritional requirements for bacterial growth.md
+Updated: D:\Anomaly-Website\MBBS\Microbiology\Jignotes\Morphology Of Bacteria\Protoplasts and spheroplasts.md
+Updated: D:\Anomaly-Website\MBBS\Microbiology\Jignotes\Mycology\Paracoccidioides brasiliensis.md
+Updated: D:\Anomaly-Website\MBBS\Microbiology\Jignotes\Virology\Bunyavirus.md
+Updated: D:\Anomaly-Website\MBBS\Obstetrics\Jignotes\Diseases Of The Fetus And The Newborn\Neonatal Jaundice.md
+Updated: D:\Anomaly-Website\MBBS\Obstetrics\Jignotes\Diseases Of The Fetus And The Newborn\Seizures in the Newborn.md
+Updated: D:\Anomaly-Website\MBBS\Obstetrics\Jignotes\Fundamentals Of Reproduction\Ovulation.md
+Updated: D:\Anomaly-Website\MBBS\Obstetrics\Jignotes\Gynecological Disorders In Pregnancy\Ovarian Tumors in Pregnancy.md
+Updated: D:\Anomaly-Website\MBBS\Obstetrics\Jignotes\Hemorrhage In Early Pregnancy\Ectopic Pregnancy.md
+Updated: D:\Anomaly-Website\MBBS\Obstetrics\Jignotes\Hemorrhage In Early Pregnancy\Persistent Gestational Trophoblastic Disease.md
+Updated: D:\Anomaly-Website\MBBS\Obstetrics\Jignotes\Hypertensive Disorders In Pregnancy\HELLP Syndrome.md
+Updated: D:\Anomaly-Website\MBBS\Obstetrics\Jignotes\Medical And Surgical Illnesses Complicating Pregnancy\Infections in Pregnancy.md
+Updated: D:\Anomaly-Website\MBBS\Obstetrics\Jignotes\Medical And Surgical Illnesses Complicating Pregnancy\Liver Disorders and Jaundice in Pregnancy.md
+Updated: D:\Anomaly-Website\MBBS\Obstetrics\Jignotes\Normal Labor\Labour.md
+Updated: D:\Anomaly-Website\MBBS\Obstetrics\Jignotes\Physiological Changes During Pregnancy\Urinary System changes during Pregnancy.md
+Updated: D:\Anomaly-Website\MBBS\Obstetrics\Jignotes\Population Dynamics And Control Of Conception\Family Planning.md
+Updated: D:\Anomaly-Website\MBBS\Obstetrics\Jignotes\Population Dynamics And Control Of Conception\Perinatal Mortality.md
+Updated: D:\Anomaly-Website\MBBS\Obstetrics\Jignotes\Preterm Labor, Prom And Postmaturity\Intrauterine Fetal Death.md
+Updated: D:\Anomaly-Website\MBBS\Obstetrics\Jignotes\Safe Motherhood, Epidemiology And Obstetrics In Developing Countries\Perinatal Mortality Rate and Causes.md
+Updated: D:\Anomaly-Website\MBBS\Obstetrics\Jignotes\Vomiting In Pregnancy\Emesis Gravidarum.md
+Updated: D:\Anomaly-Website\MBBS\Obstetrics\Jignotes\Vomiting In Pregnancy\Hyperemesis Gravidarum.md
+Updated: D:\Anomaly-Website\MBBS\Ophthalmology\Jignotes\Anatomy And Physiology\Anatomy of Angle of Anterior Chamber.md
+Updated: D:\Anomaly-Website\MBBS\Ophthalmology\Jignotes\Anatomy And Physiology\Angle of Anterior Chamber.md
+Updated: D:\Anomaly-Website\MBBS\Ophthalmology\Jignotes\Diseases Of Uveal Tract\Choroidal Degeneration.md
+Updated: D:\Anomaly-Website\MBBS\Ophthalmology\Jignotes\Intra-Ocular Tumours\Choroidal tumours.md
+Updated: D:\Anomaly-Website\MBBS\Ophthalmology\Jignotes\Neuro-Ophthalmology\Nutritional Optic Neuropathies.md
+Updated: D:\Anomaly-Website\MBBS\Ophthalmology\Jignotes\Neuro-Opthalmology\Nutritional Optic Neuropathies.md
+Updated: D:\Anomaly-Website\MBBS\Ophthalmology\Jignotes\Radiology In Ophthalmology\CT and MRI of Orbit.md
+Updated: D:\Anomaly-Website\MBBS\Orthopaedics\Jignotes\General Orthopaedics\Traction.md
+Updated: D:\Anomaly-Website\MBBS\Orthopaedics\Jignotes\Surgical Procedures\Arthroplasty (Total Hip Replacement - THR).md
+Updated: D:\Anomaly-Website\MBBS\Orthopaedics\Jignotes\Surgical Procedures\Arthroplasty (Total Knee Replacement - TKR).md
+Updated: D:\Anomaly-Website\MBBS\Orthopaedics\Jignotes\Surgical Procedures\Shoulder Replacement.md
+Updated: D:\Anomaly-Website\MBBS\Pathology\Jignotes\Blood Vessels\Churg-Strauss Syndrome.md
+Updated: D:\Anomaly-Website\MBBS\Pathology\Jignotes\Blood Vessels\Microscopic Polyangiitis.md
+Updated: D:\Anomaly-Website\MBBS\Pathology\Jignotes\Blood Vessels\Pathogenesis of Atherosclerosis.md
+Updated: D:\Anomaly-Website\MBBS\Pathology\Jignotes\Bones, Joints, Soft Tissue Tumours\Renal Osteodystrophy.md
+Updated: D:\Anomaly-Website\MBBS\Pathology\Jignotes\Bones, Joints, Soft Tissue Tumours\Suppurative Arthritis.md
+Updated: D:\Anomaly-Website\MBBS\Pathology\Jignotes\Cell Injury\Causes of Cell Injury.md
+Updated: D:\Anomaly-Website\MBBS\Pathology\Jignotes\Cell Injury\Pathologic Calcification.md
+Updated: D:\Anomaly-Website\MBBS\Pathology\Jignotes\Central Nervous System\Atypical Parkinsonian Syndromes.md
+Updated: D:\Anomaly-Website\MBBS\Pathology\Jignotes\Central Nervous System\Creutzfeldt-Jakob Disease.md
+Updated: D:\Anomaly-Website\MBBS\Pathology\Jignotes\Central Nervous System\Mitochondrial Encephalomyopathies.md
+Updated: D:\Anomaly-Website\MBBS\Pathology\Jignotes\Central Nervous System\Vitamin B1 Deficiency.md
+Updated: D:\Anomaly-Website\MBBS\Pathology\Jignotes\Diseases Of The Immune System\AL related Amyloidosis.md
+Updated: D:\Anomaly-Website\MBBS\Pathology\Jignotes\Diseases Of The Immune System\Mechanism of AutoImmunity.md
+Updated: D:\Anomaly-Website\MBBS\Pathology\Jignotes\Diseases Of The Immune System\Systemic Sclerosis.md
+Updated: D:\Anomaly-Website\MBBS\Pathology\Jignotes\Diseases Of The Immune System\Type III Hypersesnsiticity.md
+Updated: D:\Anomaly-Website\MBBS\Pathology\Jignotes\Diseases Of Wbc, Lymph Node, Spleen And Thymus\Normal Hematopoiesis.md
+Updated: D:\Anomaly-Website\MBBS\Pathology\Jignotes\Diseases Of Wbc, Lymph Node, Spleen And Thymus\Primary Myelofibrosis.md
+Updated: D:\Anomaly-Website\MBBS\Pathology\Jignotes\Endocrine System\Adrenogenital Syndromes.md
+Updated: D:\Anomaly-Website\MBBS\Pathology\Jignotes\Endocrine System\Cretinism.md
+Updated: D:\Anomaly-Website\MBBS\Pathology\Jignotes\Endocrine System\Cushing Syndrome.md
+Updated: D:\Anomaly-Website\MBBS\Pathology\Jignotes\Endocrine System\Diabetic Microangiopathy.md
+Updated: D:\Anomaly-Website\MBBS\Pathology\Jignotes\Endocrine System\Graves Disease.md
+Updated: D:\Anomaly-Website\MBBS\Pathology\Jignotes\Endocrine System\Hyperthyroidism.md
+Updated: D:\Anomaly-Website\MBBS\Pathology\Jignotes\Endocrine System\Medullary Carcinoma of Thyroid.md
+Updated: D:\Anomaly-Website\MBBS\Pathology\Jignotes\Endocrine System\Multinodular Goiter.md
+Updated: D:\Anomaly-Website\MBBS\Pathology\Jignotes\Endocrine System\Pituitary Gland.md
+Updated: D:\Anomaly-Website\MBBS\Pathology\Jignotes\Endocrine System\Posterior Pituitary Syndromes.md
+Updated: D:\Anomaly-Website\MBBS\Pathology\Jignotes\Endocrine System\Secondary Adrenocortical Insufficiency.md
+Updated: D:\Anomaly-Website\MBBS\Pathology\Jignotes\Environmental And Nutritional Diseases\Arsenic.md
+Updated: D:\Anomaly-Website\MBBS\Pathology\Jignotes\Environmental And Nutritional Diseases\Effects of Alcohol.md
+Updated: D:\Anomaly-Website\MBBS\Pathology\Jignotes\Environmental And Nutritional Diseases\Injury by Ionizing Radiations.md
+Updated: D:\Anomaly-Website\MBBS\Pathology\Jignotes\Environmental And Nutritional Diseases\Lead.md
+Updated: D:\Anomaly-Website\MBBS\Pathology\Jignotes\Environmental And Nutritional Diseases\Vitamin C.md
+Updated: D:\Anomaly-Website\MBBS\Pathology\Jignotes\Eye\Corneal Keratopathies.md
+Updated: D:\Anomaly-Website\MBBS\Pathology\Jignotes\Gastro-Intestinal Diseases\Salmonella Enterocolitis.md
+Updated: D:\Anomaly-Website\MBBS\Pathology\Jignotes\Gastro-Intestinal Diseases\Shigella Enterocolitis.md
+Updated: D:\Anomaly-Website\MBBS\Pathology\Jignotes\Gastro-Intestinal Diseases\Viral Gastroenteritis.md
+Updated: D:\Anomaly-Website\MBBS\Pathology\Jignotes\Genetic Disorders\Epigenetic Alterations.md
+Updated: D:\Anomaly-Website\MBBS\Pathology\Jignotes\Genetic Disorders\Familial Hypercholestolemia.md
+Updated: D:\Anomaly-Website\MBBS\Pathology\Jignotes\Genetic Disorders\Fluorescence in situ Hybridization.md
+Updated: D:\Anomaly-Website\MBBS\Pathology\Jignotes\Genetic Disorders\McArdle Disease.md
+Updated: D:\Anomaly-Website\MBBS\Pathology\Jignotes\Genetic Disorders\Mutations.md
+Updated: D:\Anomaly-Website\MBBS\Pathology\Jignotes\Genetic Disorders\RNA analysis.md
+Updated: D:\Anomaly-Website\MBBS\Pathology\Jignotes\Heart\Cardiac Structure and Specializations.md
+Updated: D:\Anomaly-Website\MBBS\Pathology\Jignotes\Heart\Patent Foramen Ovale.md
+Updated: D:\Anomaly-Website\MBBS\Pathology\Jignotes\Hemodynamic Disorders\Cardiogenic Shock.md
+Updated: D:\Anomaly-Website\MBBS\Pathology\Jignotes\Hemodynamic Disorders\Shock.md
+Updated: D:\Anomaly-Website\MBBS\Pathology\Jignotes\Hemodynamic Disorders\Systemic Thromboembolism.md
+Updated: D:\Anomaly-Website\MBBS\Pathology\Jignotes\Infectious Diseases\Injurious effects of Host Immunity.md
+Updated: D:\Anomaly-Website\MBBS\Pathology\Jignotes\Inflammation And Repair\Abnormalities of Tissue Repair.md
+Updated: D:\Anomaly-Website\MBBS\Pathology\Jignotes\Inflammation And Repair\Complement System - lectin.md
+Updated: D:\Anomaly-Website\MBBS\Pathology\Jignotes\Inflammation And Repair\Inflammatory Reactions.md
+Updated: D:\Anomaly-Website\MBBS\Pathology\Jignotes\Inflammation And Repair\Kinins.md
+Updated: D:\Anomaly-Website\MBBS\Pathology\Jignotes\Inflammation And Repair\Mediators of Inflammation.md
+Updated: D:\Anomaly-Website\MBBS\Pathology\Jignotes\Inflammation And Repair\Tissue Repair.md
+Updated: D:\Anomaly-Website\MBBS\Pathology\Jignotes\Kidney\Glomerulosclerosis.md
+Updated: D:\Anomaly-Website\MBBS\Pathology\Jignotes\Kidney\Renal Cell Carcinoma.md
+Updated: D:\Anomaly-Website\MBBS\Pathology\Jignotes\Lower Urinary Tract And Male Genital System\Choriocarcinoma of Testis.md
+Updated: D:\Anomaly-Website\MBBS\Pathology\Jignotes\Lower Urinary Tract And Male Genital System\Mixed Germ Cell Tumours of Testis.md
+Updated: D:\Anomaly-Website\MBBS\Pathology\Jignotes\Lower Urinary Tract And Male Genital System\Seminoma Testis.md
+Updated: D:\Anomaly-Website\MBBS\Pathology\Jignotes\Lung\Chronic Bronchitis.md
+Updated: D:\Anomaly-Website\MBBS\Pathology\Jignotes\Lung\Lung Carcinoma.md
+Updated: D:\Anomaly-Website\MBBS\Pathology\Jignotes\Lung\Pleural Effusions.md
+Updated: D:\Anomaly-Website\MBBS\Pathology\Jignotes\Lung\Sarcoidosis.md
+Updated: D:\Anomaly-Website\MBBS\Pathology\Jignotes\Metazoal Infections\Schistosomiasis.md
+Updated: D:\Anomaly-Website\MBBS\Pathology\Jignotes\Neoplasia\Clinical Aspects of Neoplasia.md
+Updated: D:\Anomaly-Website\MBBS\Pathology\Jignotes\Neoplasia\Normal Angiogenesis and cancer cell Angiogenesis.md
+Updated: D:\Anomaly-Website\MBBS\Pathology\Jignotes\Neoplasia\Paraneoplastic Syndrome.md
+Updated: D:\Anomaly-Website\MBBS\Pathology\Jignotes\Pancreas\Acute Pancreatitis.md
+Updated: D:\Anomaly-Website\MBBS\Pathology\Jignotes\Peripheral Nerves And Skeletal Muscles\Axonal Neuropathies.md
+Updated: D:\Anomaly-Website\MBBS\Pathology\Jignotes\Red Blood Cell And Bleeding Disorders\Anemia of Folate Deficiency.md
+Updated: D:\Anomaly-Website\MBBS\Pathology\Jignotes\Skin\Acne Vulgaris.md
+Updated: D:\Anomaly-Website\MBBS\Pathology\Jignotes\The Cell As A Unit Of Health And Disease\Gene Editing.md
+Updated: D:\Anomaly-Website\MBBS\Pathology\Jignotes\The Cell As A Unit Of Health And Disease\The Genome.md
+Updated: D:\Anomaly-Website\MBBS\Pathology\Jignotes\The Female Genital Tract\Acute Cervicitis.md
+Updated: D:\Anomaly-Website\MBBS\Pathology\Jignotes\The Female Genital Tract\Eclampsia.md
+Updated: D:\Anomaly-Website\MBBS\Pathology\Jignotes\The Female Genital Tract\Pre-Eclampsia.md
+Updated: D:\Anomaly-Website\MBBS\Pathology\Jignotes\Yeast Infections\Cryptococcosis.md
+Updated: D:\Anomaly-Website\MBBS\Pediatrics\Jignotes\Chilhood Malignancies\Rhabdomyosarcoma.md
+Updated: D:\Anomaly-Website\MBBS\Pediatrics\Jignotes\Cns Diseases\paraplegia and quadriplegia.md
+Updated: D:\Anomaly-Website\MBBS\Pediatrics\Jignotes\Cns Diseases\Seizures.md
+Updated: D:\Anomaly-Website\MBBS\Pediatrics\Jignotes\Developmental And Behavioural Disorders\Enuresis.md
+Updated: D:\Anomaly-Website\MBBS\Pediatrics\Jignotes\Diseases Of Gastro-Intestinal System And Liver\Acute Pancreatitis.md
+Updated: D:\Anomaly-Website\MBBS\Pediatrics\Jignotes\Diseases Of Gastro-Intestinal System And Liver\Wilson's Disease.md
+Updated: D:\Anomaly-Website\MBBS\Pediatrics\Jignotes\Disorders Of Growth\Short Stature.md
+Updated: D:\Anomaly-Website\MBBS\Pediatrics\Jignotes\Endocrine And Metabolic Disorders\adrenocortical hyperfunction - Cushing Syndrome.md
+Updated: D:\Anomaly-Website\MBBS\Pediatrics\Jignotes\Endocrine And Metabolic Disorders\adrenocortical hypofunction - Addison's disease.md
+Updated: D:\Anomaly-Website\MBBS\Pediatrics\Jignotes\Endocrine And Metabolic Disorders\Delayed Puberty in boys.md
+Updated: D:\Anomaly-Website\MBBS\Pediatrics\Jignotes\Endocrine And Metabolic Disorders\Delayed Puberty in girls.md
+Updated: D:\Anomaly-Website\MBBS\Pediatrics\Jignotes\Endocrine And Metabolic Disorders\Diabetes insipidus.md
+Updated: D:\Anomaly-Website\MBBS\Pediatrics\Jignotes\Endocrine And Metabolic Disorders\Pheochromocytoma.md
+Updated: D:\Anomaly-Website\MBBS\Pediatrics\Jignotes\Endocrine And Metabolic Disorders\Precocious Puberty in boys.md
+Updated: D:\Anomaly-Website\MBBS\Pediatrics\Jignotes\Endocrine And Metabolic Disorders\Subclincial Hypothyroidism.md
+Updated: D:\Anomaly-Website\MBBS\Pediatrics\Jignotes\Fluid And Electrolyte Disturbance\Respiratory Acidosis.md
+Updated: D:\Anomaly-Website\MBBS\Pediatrics\Jignotes\Growth\Factors affecting Growth.md
+Updated: D:\Anomaly-Website\MBBS\Pediatrics\Jignotes\Growth\Growth in children below 5 years.md
+Updated: D:\Anomaly-Website\MBBS\Pediatrics\Jignotes\Growth\Normal Growth.md
+Updated: D:\Anomaly-Website\MBBS\Pediatrics\Jignotes\Hematological Disorders\Approach tpo thrombosis.md
+Updated: D:\Anomaly-Website\MBBS\Pediatrics\Jignotes\Hematological Disorders\Leukocytosis and leukopenia.md
+Updated: D:\Anomaly-Website\MBBS\Pediatrics\Jignotes\Important Medical Procedures\Abdominal paracentesis.md
+Updated: D:\Anomaly-Website\MBBS\Pediatrics\Jignotes\Important Medical Procedures\Nasogastric Tube insertion.md
+Updated: D:\Anomaly-Website\MBBS\Pediatrics\Jignotes\Inborn Errors Of Metabolism\classic homocystinuria.md
+Updated: D:\Anomaly-Website\MBBS\Pediatrics\Jignotes\Inborn Errors Of Metabolism\Mapse Syrup urine Disease.md
+Updated: D:\Anomaly-Website\MBBS\Pediatrics\Jignotes\Inborn Errors Of Metabolism\Phenylketonuria.md
+Updated: D:\Anomaly-Website\MBBS\Pediatrics\Jignotes\Infections And Infestations\Invasive candidiasis.md
+Updated: D:\Anomaly-Website\MBBS\Pediatrics\Jignotes\Infections And Infestations\Tuberculosis.md

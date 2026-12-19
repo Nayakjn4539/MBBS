@@ -1,12 +1,12 @@
 ---
 status: pending
-tags: [Dengue, Arbovirus, Epidemiology, Aedes_aegypti, Communicable_Diseases, Dengue_Hemorrhagic_Fever, Public_Health]
+tags: []
 subject: Community Medicine
 topic: COMMUNICABLE DISEASES
 up: 68
 ---
 
-# [[COMMUNICABLE DISEASES]] > Classify Arbo Viral diseases. Epidemiology, control of Dengue fever
+# Classify Arbo Viral diseases. Epidemiology, control of Dengue fever
 
 # Classification of Arboviral Diseases
 
@@ -17,7 +17,7 @@ Arboviruses (Arthropod-borne viruses) are a diverse group of viruses transmitted
 | Group | Virus Family | Examples of Diseases |
 | :--- | :--- | :--- |
 | **Group A** | **Alphaviruses** (Togaviridae) | [[Chikungunya]], Sindbis, O'Nyong-Nyong, Ross River virus |
-| **Group B** | **Flaviviruses** (Flaviviridae) | [[Dengue]], [[Japanese Encephalitis (JE)]], [[Yellow Fever]], [[Kyasanur Forest Disease (KFD)]], [[Zika Virus]], West Nile Fever |
+| **Group B** | **Flaviviruses** (Flaviviridae) | [[Dengue]], Japanese Encephalitis (JE), [[Yellow Fever]], Kyasanur Forest Disease (KFD), [[Zika Virus]], West Nile Fever |
 | **Others** | **Bunyaviridae** | Crimean-Congo Hemorrhagic Fever, Sandfly Fever, Hantavirus |
 
 **Mnemonic for Classification:**
@@ -41,10 +41,10 @@ Dengue is an acute viral infection with potential for fatal complications. It is
 *   **Agent:** [[Dengue Virus]] (DENV), a Group B **Flavivirus** (Single-stranded RNA).
 *   **Serotypes:** There are **4 Serotypes**: DEN-1, DEN-2, DEN-3, and DEN-4.
 *   **Immunity:** Infection with one serotype confers **lifelong immunity** to *that* specific serotype but only short-term cross-protection against others.
-*   **Virulence:** Secondary infection (re-infection with a different serotype) increases the risk of **Dengue Hemorrhagic Fever (DHF)** and **Dengue Shock Syndrome (DSS)** due to antibody-dependent enhancement,.
+*   **Virulence:** Secondary infection (re-infection with a different serotype) increases the risk of **Dengue Hemorrhagic Fever (DHF)** and **Dengue Shock Syndrome (DSS)** due to antibody-dependent enhancement.
 
 ### 2. Vector Factors
-*   **Vector:** Primarily **[[Aedes aegypti]]**; *Aedes albopictus* is a secondary vector.
+*   **Vector:** Primarily **[[Medical Entomology Mosquitoes|Aedes aegypti]]**; *Aedes albopictus* is a secondary vector.
 *   **Habits of Aedes aegypti:**
     *   **Feeding:** It is a **day biter** and a **nervous feeder** (bites multiple people to complete a blood meal), leading to clusters of cases.
     *   **Breeding:** Domestic breeder. Breeds in **artificial water collections** (flower pots, coolers, discarded tyres, coconut shells).
@@ -53,7 +53,7 @@ Dengue is an acute viral infection with potential for fatal complications. It is
 
 ### 3. Host Factors
 *   **Host:** Man is the reservoir. No known animal reservoir exists for urban dengue.
-*   **Age/Sex:** Affects all ages and genders. DHF is more common in children,.
+*   **Age/Sex:** Affects all ages and genders. DHF is more common in children.
 *   **Infective Period:** A patient is infective to the mosquito from **1 day before to 5 days after** the onset of fever.
 
 ### 4. Environmental Factors
@@ -66,7 +66,7 @@ Dengue is an acute viral infection with potential for fatal complications. It is
 
 **Clinical Relevance:**
 *   **Classical Dengue:** "Break-bone fever" (severe myalgia), retro-orbital pain, saddleback fever, and rash.
-*   **DHF/DSS:** Defined by plasma leakage (rising hematocrit), thrombocytopenia (<100,000), and shock (narrow pulse pressure <20 mmHg),.
+*   **DHF/DSS:** Defined by plasma leakage (rising hematocrit), thrombocytopenia (<100,000), and shock (narrow pulse pressure <20 mmHg).
 *   **Tourniquet Test:** A bedside test used to screen for DHF (>20 petechiae per square inch is positive).
 
 > [!warning] Diagram Alert
@@ -74,7 +74,6 @@ Dengue is an acute viral infection with potential for fatal complications. It is
 
 ***
 
-# Control of Dengue Fever
 
 There is no specific antiviral treatment; management is symptomatic (fluid replacement). Prevention relies on vector control.
 
@@ -84,7 +83,7 @@ This is the primary method of control.
     *   Eliminate breeding sites: Cover water containers, empty coolers weekly (**Dry Day** observance), dispose of tyres and trash properly.
     *   Cover overhead tanks and cisterns.
 *   **Chemical Control:**
-    *   Application of **[[Temephos]]** (Abate) granules (1 ppm) in potable water containers.
+    *   Application of **Temephos** (Abate) granules (1 ppm) in potable water containers.
 *   **Biological Control:**
     *   Use of larvivorous fish like ***Gambusia*** and ***Poecilia*** (Guppy).
     *   Use of *Bacillus thuringiensis* (biolarvicide).
@@ -94,7 +93,7 @@ This is the primary method of control.
 *   **Residual Sprays:** Indoor residual sprays are generally *not* effective because *Aedes* rests on hanging objects (clothes, curtains) rather than walls.
 
 ### 3. Personal Protection
-*   Use of **[[Insecticide Treated Bed Nets (ITBN)]]** or Long-Lasting Insecticidal Nets (LLINs).
+*   Use of **[[National Vector Borne Disease Control Program - Malaria\|Insecticide Treated Bed Nets (ITBN)]]** or Long-Lasting Insecticidal Nets (LLINs).
 *   Wearing long sleeves and using repellents (DEET, Picaridin).
 *   Screening of windows and doors.
 
@@ -112,4 +111,41 @@ Used to monitor *Aedes* density:
     *   **Warning:** It is **not** recommended for seronegative individuals (those who have never had dengue) as it may increase the risk of severe dengue upon subsequent natural infection.
 
 ---
-**Previous:** [[Epidemiology of hookworm infection, prevention and its control measures]]  **Next:** [[Management of Dengue Haemorrhagic fever]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

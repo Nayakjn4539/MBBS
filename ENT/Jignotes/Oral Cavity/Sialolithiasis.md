@@ -1,12 +1,11 @@
 ---
 status: pending
-tags: [Sialolithiasis, Salivary_Gland_Diseases, Submandibular_Gland, ENT_Surgery, Oral_Pathology]
+tags: []
 subject: ENT
 topic: Oral Cavity
 up: 93
 ---
 
-# [[Oral Cavity]] > Sialolithiasis
 
 # Sialolithiasis (Salivary Gland Calculus)
 
@@ -18,16 +17,16 @@ up: 93
 *   **Gender:** Men > Women.
 *   **Age:** Common in adults aged 30–60 years; rare in children.
 *   **Site Distribution:**
-    *   **[[Submandibular gland]] (Wharton's duct):** 80–90% (Most Common).
-    *   **[[Parotid gland]] (Stensen's duct):** 10–20%.
+    *   **Submandibular gland (Wharton's duct):** 80–90% (Most Common).
+    *   **Parotid gland (Stensen's duct):** 10–20%.
     *   **Sublingual gland:** Rare (~1%).
 
 ### Etiopathogenesis
 The exact etiology is uncertain, but salivary stasis, ductal inflammation, and injury are contributing factors.
 
 #### Why is the Submandibular Gland most commonly affected?
-The [[Submandibular gland]] is predisposed to calculus formation due to specific anatomical and physiological factors:
-1.  **Duct Anatomy:** [[Wharton's duct]] is longer, has a larger caliber, and a tortuous course.
+The Submandibular gland is predisposed to calculus formation due to specific anatomical and physiological factors:
+1.  **Duct Anatomy:** Wharton's duct is longer, has a larger caliber, and a tortuous course.
 2.  **Anti-gravity flow:** The duct is angulated around the **mylohyoid muscle**, requiring secretions to travel vertically against gravity.
 3.  **Chemical Composition:** Secretions are **alkaline**, which favors precipitation of salts.
 4.  **Consistency:** The saliva is **viscous** (mucinous) compared to the serous secretions of the parotid.
@@ -66,14 +65,14 @@ The [[Submandibular gland]] is predisposed to calculus formation due to specific
 | Modality | Findings/Utility |
 | :--- | :--- |
 | **Plain Radiography** | **X-ray Occlusal View:** Best for floor of mouth/submandibular stones. <br> **Lateral Oblique View:** For parotid stones. <br> *Note:* **80–90%** of submandibular stones are **radio-opaque**; Parotid stones are often radiolucent (only 10% parotid stones are visible on X-ray). |
-| **[[Ultrasound]]** | Can detect stones **>2 mm**. Useful for radiolucent stones. Shows acoustic shadowing. |
-| **[[CT Scan]]** | **Most sensitive** method. Excellent for visualizing small calculi, multiple stones, and parenchymal stones. Fine cuts required. |
-| **[[Sialography]]** | Contrast study of the ductal system. Useful for radiolucent stones, strictures, or sialectasis. <br> **Contraindication:** Acute infection/sialadenitis (can worsen sepsis). |
-| **[[Sialoendoscopy]]** | Minimally invasive; allows direct visualization of the ductal system and simultaneous retrieval of stones. |
+| **Ultrasound** | Can detect stones **>2 mm**. Useful for radiolucent stones. Shows acoustic shadowing. |
+| **[[Computed Tomographyscan\|CT Scan]]** | **Most sensitive** method. Excellent for visualizing small calculi, multiple stones, and parenchymal stones. Fine cuts required. |
+| **Sialography** | Contrast study of the ductal system. Useful for radiolucent stones, strictures, or sialectasis. <br> **Contraindication:** Acute infection/sialadenitis (can worsen sepsis). |
+| **Sialoendoscopy** | Minimally invasive; allows direct visualization of the ductal system and simultaneous retrieval of stones. |
 
 ### Differential Diagnosis
 *   **Lymphadenopathy:** Submandibular or upper cervical lymph nodes.
-*   **[[Ranula]] (Plunging):** Soft, cystic swelling; cross-fluctuation present.
+*   **[[Surgery and complications of salivary gland disorders#Ranula|Ranula]] (Plunging):** Soft, cystic swelling; cross-fluctuation present.
 *   **Tumors:** Salivary gland neoplasms (usually painless and slow-growing).
 *   **Dental Abscess:** Associated with carious teeth.
 
@@ -83,7 +82,7 @@ The [[Submandibular gland]] is predisposed to calculus formation due to specific
 Indicated for small stones or acute inflammation.
 *   **Hydration:** To dilute saliva.
 *   **Sialogogues:** Sour candy/lemon drops to stimulate flow and flush small stones.
-*   **Antibiotics:** If associated with infection ([[sialadenitis]]).
+*   **Antibiotics:** If associated with infection (sialadenitis).
 *   **Analgesics/Anti-inflammatories:** For pain and edema.
 *   **Milking/Massage:** Manual expression of stones located near the duct orifice.
 
@@ -94,7 +93,7 @@ Depends on the size and location of the stone.
     *   Indicated for stones in the **distal** part of the duct (within 2 cm of the orifice).
     *   The duct is incised over the stone, the stone is delivered, and the duct is usually left open (marsupialization) or repaired (sialodochoplasty) to prevent stenosis.
 
-*   **[[Sialadenectomy]] (Gland Excision):**
+*   **Sialadenectomy (Gland Excision):**
     *   Indicated for:
         *   Stones located within the **gland parenchyma** or at the **hilum**.
         *   Multiple stones or recurrent stone formation.
@@ -102,16 +101,53 @@ Depends on the size and location of the stone.
     *   Submandibular gland excision is done via a transcervical approach. Parotidectomy may be required for deep parotid stones.
 
 *   **Minimally Invasive Techniques:**
-    *   **[[Sialoendoscopy]]:** Use of wire baskets or graspers to remove small mobile stones.
+    *   **Sialoendoscopy:** Use of wire baskets or graspers to remove small mobile stones.
     *   **Lithotripsy:**
         *   **Extracorporeal Shock Wave Lithotripsy (ESWL):** Fragments stones to be flushed out naturally.
         *   **Intracorporeal Lithotripsy:** Laser or pneumatic fragmentation via endoscope.
 
 ### Complications
-*   **Acute Suppurative [[Sialadenitis]]:** Infection behind the obstruction.
+*   **Acute Suppurative Sialadenitis:** Infection behind the obstruction.
 *   **Chronic Sialadenitis:** Gland atrophy and fibrosis due to long-term obstruction.
 *   **Abscess Formation:** Potential spread to deep neck spaces (e.g., Ludwig's angina).
 *   **Ductal Stricture:** Post-inflammatory or post-surgical scarring.
 
 ---
-**Previous:** [[Sialadenitis]]  **Next:** [[Pleomorphic Adenoma]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

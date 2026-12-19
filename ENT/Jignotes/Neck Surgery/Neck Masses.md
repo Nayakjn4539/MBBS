@@ -1,17 +1,17 @@
 ---
 status: pending
-tags: [NeckMass, HeadAndNeckSurgery, ThyroglossalCyst, BranchialCyst, CarotidBodyTumor, NeckDissection, Lymphadenopathy ,ENT, Oncology
+tags: []
 ]
 subject: ENT
 topic: Neck Surgery
 up: 178
 ---
 
-# [[Neck Surgery]] > Neck Masses
+# Neck Masses
 
 ### Classification of Neck Masses
 
-A clinical approach to [[neck masses]] relies heavily on the age of the patient and the anatomical location of the swelling.
+A clinical approach to neck masses relies heavily on the age of the patient and the anatomical location of the swelling.
 
 #### 1. Epidemiological Classification (Rule of 80)
 Applicable to non-thyroid neck masses in adults (>40 years):
@@ -29,7 +29,7 @@ Applicable to non-thyroid neck masses in adults (>40 years):
 
 | Age Group | Most Common Cause | Second Most Common | Examples |
 | :--- | :--- | :--- | :--- |
-| **Pediatric (<15 yrs)** | Inflammatory | Congenital | Reactive lymphadenitis, [[Thyroglossal duct cyst]], [[Branchial cyst]], [[Cystic hygroma]] |
+| **Pediatric (<15 yrs)** | Inflammatory | Congenital | Reactive lymphadenitis, [[Thyroglossal duct cyst]], Branchial cyst, Cystic hygroma |
 | **Young Adult (16-40)** | Inflammatory | Congenital/ Neoplastic | Viral/Bacterial lymphadenitis, Lymphoma, Thyroid nodules |
 | **Adult (>40 yrs)** | Neoplastic | Inflammatory | Metastatic [[Squamous cell carcinoma]], [[Lymphoma]], Thyroid malignancy |
 
@@ -37,9 +37,9 @@ Applicable to non-thyroid neck masses in adults (>40 years):
 
 | **Midline Swellings** | **Lateral Swellings (Anterior Triangle)** | **Lateral Swellings (Posterior Triangle)** |
 | :--- | :--- | :--- |
-| [[Ludwig’s angina]] | [[Branchial cyst]] | [[Cystic hygroma]] |
-| [[Thyroglossal duct cyst]] | [[Carotid body tumor]] | Lymphadenopathy (TB, Lymphoma, Mets) |
-| [[Sublingual dermoid]] | Laryngocele | [[Cervical rib]] |
+| Ludwig’s angina | Branchial cyst | Cystic hygroma |
+| Thyroglossal duct cyst | Carotid body tumor | Lymphadenopathy (TB, Lymphoma, Mets) |
+| Sublingual dermoid | Laryngocele | Cervical rib |
 | Thyroid isthmus mass | Enlarged lymph nodes | Pharyngeal pouch |
 | Thymic cyst | Thyroid lobe enlargement | |
 | Subhyoid bursitis | Submandibular salivary gland swelling | |
@@ -52,7 +52,7 @@ Applicable to non-thyroid neck masses in adults (>40 years):
 > Draw the anterior and posterior triangles of the neck and the cervical lymph node levels I-VII
 
 #### Cervical Lymph Node Levels
-Crucial for describing [[Neck Dissection]] and tumor metastasis.
+Crucial for describing Neck Dissection and tumor metastasis.
 
 *   **Level I:** Submental (IA) and Submandibular (IB).
 *   **Level II:** Upper Jugular (Skull base to hyoid/carotid bifurcation).
@@ -82,15 +82,15 @@ Crucial for describing [[Neck Dissection]] and tumor metastasis.
 *   **Location:** Determine which triangle the mass occupies.
 *   **Consistency:**
     *   **Hard:** Carcinoma metastasis.
-    *   **Rubbery:** [[Lymphoma]].
+    *   **Rubbery:** Lymphoma.
     *   **Soft/Cystic:** Cysts, Lipoma, Abscess.
     *   **Matted:** [[Tuberculosis]].
 *   **Fixity:** Fixation to skin or underlying muscle/bone suggests malignancy or advanced inflammation.
 *   **Specific Signs:**
     *   **Movement with swallowing:** Thyroid masses, Thyroglossal cysts, Subhyoid bursitis.
-    *   **Movement with tongue protrusion:** [[Thyroglossal duct cyst]] (due to attachment to foramen caecum).
+    *   **Movement with tongue protrusion:** Thyroglossal duct cyst (due to attachment to foramen caecum).
     *   **Pulsation:** Carotid body tumor (transmitted), Aneurysm (expansile).
-    *   **Transillumination:** [[Cystic hygroma]].
+    *   **Transillumination:** Cystic hygroma.
     *   **Compressibility:** Hemangioma, Lymphangioma.
 
 ---
@@ -107,7 +107,7 @@ Crucial for describing [[Neck Dissection]] and tumor metastasis.
 *   **Treatment:** **Sistrunk Operation** (Excision of cyst, tract, and the central body of the hyoid bone up to the foramen caecum) to prevent recurrence.
 
 #### 2. Branchial Cyst
-*   **Defect:** Remnants of the [[branchial apparatus]] (usually 2nd branchial cleft).
+*   **Defect:** Remnants of the [[Branchial apparatus]] (usually 2nd branchial cleft).
 *   **Clinical Features:**
     *   Smooth, oval, fluctuating swelling.
     *   Location: Anterior to the sternocleidomastoid muscle (junction of upper 1/3 and lower 2/3).
@@ -137,7 +137,7 @@ Crucial for describing [[Neck Dissection]] and tumor metastasis.
 *   **Adults >40 years:** Consider malignant until proven otherwise.
 *   **Characteristics:** Hard, painless, fixity.
 *   **Solitary Nodule:** Often squamous cell carcinoma from the aerodigestive tract.
-*   **Management:** Search for primary (panendoscopy, imaging). If unknown primary: [[Neck dissection]] +/- Radiotherapy.
+*   **Management:** Search for primary (panendoscopy, imaging). If unknown primary: Neck dissection +/- Radiotherapy.
 
 #### 2. Lymphoma (Hodgkin's & Non-Hodgkin's)
 *   **Clinical Features:** Rubbery, discrete or matted nodes, hepatosplenomegaly, "B" symptoms (fever, night sweats, weight loss).
@@ -162,20 +162,20 @@ Crucial for describing [[Neck Dissection]] and tumor metastasis.
 
 ### Diagnostic Investigations
 
-1.  **Fine Needle Aspiration Cytology ([[FNAC]]):**
+1.  **Fine Needle Aspiration Cytology (FNAC):**
     *   **First-line investigation** for neck masses.
     *   Distinguishes benign vs. malignant, cystic vs. solid.
     *   **Contraindication:** Vascular masses (e.g., Carotid body tumor) - relative; Pulsatile masses.
 
-2.  **Ultrasonography ([[USG]]):**
+2.  **Ultrasonography (USG):**
     *   Differentiates solid vs. cystic.
     *   Non-invasive, no radiation. Good for thyroid and lymph node characterization.
 
-3.  **Computed Tomography ([[CT]]):**
+3.  **Computed Tomography (CT):**
     *   Contrast-enhanced CT (CECT) is standard for staging malignancy, assessing extent, bone erosion, and retropharyngeal/deep nodes.
     *   **Rim enhancement:** Suggests abscess or necrotic node.
 
-4.  **Magnetic Resonance Imaging ([[MRI]]):**
+4.  **Magnetic Resonance Imaging ([[Magnetic Resonance Imaging#Magnetic Resonance Imaging|Magnetic Resonance Imaging]]):**
     *   Better soft-tissue resolution. Preferred for nasopharynx, parapharyngeal space, and skull base lesions.
 
 5.  **PET Scan:**
@@ -187,21 +187,21 @@ Crucial for describing [[Neck Dissection]] and tumor metastasis.
 
 Surgery to remove lymph nodes and fibrofatty tissue for cancer management.
 
-#### 1. Radical Neck Dissection ([[RND]])
+#### 1. Radical Neck Dissection (RND)
 *   **Removal of:** Lymph node levels I-V.
 *   **Sacrifice of:**
     1.  Sternocleidomastoid muscle (SCM).
     2.  Internal Jugular Vein (IJV).
     3.  Spinal Accessory Nerve (SAN).
 
-#### 2. Modified Radical Neck Dissection ([[MRND]])
+#### 2. Modified Radical Neck Dissection (MRND)
 *   **Removal of:** Levels I-V.
 *   **Preservation of:** One or more non-lymphatic structures (SAN, IJV, SCM).
     *   **Type I:** Preserves SAN.
     *   **Type II:** Preserves SAN + IJV.
     *   **Type III (Functional):** Preserves SAN + IJV + SCM.
 
-#### 3. Selective Neck Dissection ([[SND]])
+#### 3. Selective Neck Dissection (SND)
 *   Removal of only selected nodal groups at highest risk of metastasis based on the primary tumor site.
     *   **Supraomohyoid:** Levels I-III (Oral cavity cancer).
     *   **Lateral:** Levels II-IV (Larynx/Oropharynx cancer).
@@ -224,4 +224,41 @@ Surgery to remove lymph nodes and fibrofatty tissue for cancer management.
     *   **E**nophthalmos
 
 ---
-**Previous:** [[Cricothyrotomy]]  **Next:** [[Direct Laryngoscopy]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

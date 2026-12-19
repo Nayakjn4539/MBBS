@@ -1,16 +1,14 @@
 ---
 status: pending
-tags: [ART, NACO, Dolutegravir, HIV, Pharmacology, CommunityMedicine, NACP, CommunicableDiseases]
+tags: []
 subject: Community Medicine
 topic: COMMUNICABLE DISEASES
 up: 147
 ---
 
-# [[COMMUNICABLE DISEASES]] > Newer drugs introduced in ART under NACO
-
 # Newer Drugs Introduced in ART under NACO
 
-The [[National AIDS Control Organisation]] (NACO) has updated the **Antiretroviral Therapy (ART)** guidelines to include potent, well-tolerated drugs with a high barrier to resistance. The most significant introduction is the class of **Integrase Strand Transfer Inhibitors (INSTIs)**, specifically **Dolutegravir**.
+The [[HIV  AIDS\|National AIDS Control Organisation]] (NACO) has updated the **Antiretroviral Therapy (ART)** guidelines to include potent, well-tolerated drugs with a high barrier to resistance. The most significant introduction is the class of **Integrase Strand Transfer Inhibitors (INSTIs)**, specifically **Dolutegravir**.
 
 ### 1. Dolutegravir (DTG) - The Game Changer
 This is an **Integrase Strand Transfer Inhibitor (INSTI)** which has replaced Efavirenz (NNRTI) in the preferred first-line regimen.
@@ -24,7 +22,7 @@ This is an **Integrase Strand Transfer Inhibitor (INSTI)** which has replaced Ef
     *   Harmonization of treatment across various groups (adults, adolescents, pregnant women).
 
 ### 2. The TLD Regimen (Preferred First-Line)
-NACO now recommends a **Fixed Dose Combination ([[FDC]])** in a single pill taken once daily. This is the standard of care for all [[PLHIV]] (People Living with HIV) > 10 years of age and body weight > 30 kg.
+NACO now recommends a **Fixed Dose Combination (FDC)** in a single pill taken once daily. This is the standard of care for all [[HIV  AIDS|PLHIV]] (People Living with HIV) > 10 years of age and body weight > 30 kg.
 
 **Composition of TLD:**
 *   **T**enofovir Disoproxil Fumarate (**TDF**) – 300 mg (NtRTI)
@@ -50,7 +48,7 @@ For patients failing second-line therapy, NACO rolled out third-line regimens in
     *   Usually boosted with Ritonavir.
 
 ### 5. Drugs for Post-Exposure Prophylaxis (PEP)
-The newer drugs are also utilized for [[Post-Exposure Prophylaxis]] (e.g., after needle stick injury). The preferred regimen is **TLD**.
+The newer drugs are also utilized for [[Measles containing vaccine#Post-Exposure Prophylaxis|Post-Exposure Prophylaxis]] (e.g., after needle stick injury). The preferred regimen is **TLD**.
 
 *   **Regimen:** Tenofovir (300 mg) + Lamivudine (300 mg) + Dolutegravir (50 mg).
 *   **Duration:** Single pill daily for **28 days**.
@@ -82,4 +80,41 @@ The newer drugs are also utilized for [[Post-Exposure Prophylaxis]] (e.g., after
 > A flowchart depicting the viral life cycle and where INSTIs (Dolutegravir) act—specifically blocking the integration of viral DNA into the host nucleus—would be beneficial for exams.
 
 ---
-**Previous:** [[Community Medicine/Jignotes/COMMUNICABLE DISEASES/Amoebiasis]]  **Next:** [[Pentavalent Vaccine]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

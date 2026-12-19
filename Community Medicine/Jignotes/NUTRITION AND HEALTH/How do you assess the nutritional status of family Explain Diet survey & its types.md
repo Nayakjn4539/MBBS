@@ -1,12 +1,12 @@
 ---
 status: pending
-tags: [diet_survey, nutritional_assessment, consumption_unit, weighment_method, 24_hour_recall, anthropometry, RDA, community_medicine]
+tags: []
 subject: Community Medicine
 topic: NUTRITION AND HEALTH
 up: 280
 ---
 
-# [[NUTRITION AND HEALTH]] > How do you assess the nutritional status of family Explain Diet survey & its types
+# How do you assess the nutritional status of family Explain Diet survey & its types
 
 ### Assessment of Nutritional Status of a Family
 
@@ -17,7 +17,7 @@ The assessment is broadly classified into two categories:
 
 **A. Direct Methods (Focused on Individuals within the family)**
 These methods deal with the individuals to detect clinical or sub-clinical malnutrition.
-*   **[[Anthropometry]]:** Measurement of physical dimensions (Height, Weight, Mid-arm circumference, Skinfold thickness).
+*   **Anthropometry:** Measurement of physical dimensions (Height, Weight, Mid-arm circumference, Skinfold thickness).
     *   *Tools:* Weighing scale, Infantometer/Stadiometer, Shakir's tape.
 *   **Biochemical Tests:** Laboratory tests to detect sub-clinical deficiencies (e.g., Hemoglobin for Anemia, Urinary Iodine).
 *   **Clinical Examination:** Head-to-toe examination looking for specific signs of deficiency (e.g., Bitot's spots, angular stomatitis, edema).
@@ -37,10 +37,10 @@ These methods deal with the individuals to detect clinical or sub-clinical malnu
 
 ### Diet Survey
 
-A **[[Diet Survey]]** is the systematic assessment of food consumption to determine the nutrient intake of a family or individual. The data collected is analyzed using food composition tables (e.g., *Nutritive Value of Indian Foods* by NIN) to calculate the intake of Energy, Proteins, Fats, and micronutrients. This is then compared against the **[[Recommended Dietary Allowance (RDA)]]**.
+A **Diet Survey** is the systematic assessment of food consumption to determine the nutrient intake of a family or individual. The data collected is analyzed using food composition tables (e.g., *Nutritive Value of Indian Foods* by NIN) to calculate the intake of Energy, Proteins, Fats, and micronutrients. This is then compared against the **Recommended Dietary Allowance (RDA)**.
 
 #### Calculation of Family Intake (Consumption Unit)
-Since a family consists of members of different ages and genders, their intake cannot be simply averaged. We use the concept of **[[Consumption Unit (CU)]]**.
+Since a family consists of members of different ages and genders, their intake cannot be simply averaged. We use the concept of **Consumption Unit (CU)**.
 *   The reference **Adult Male (Sedentary worker)** is considered **1 CU**.
 *   Other members are assigned coefficients based on their age/sex (e.g., Adult female = 0.8 CU).
 *   **Formula:** $\text{Average Intake per CU} = \frac{\text{Total food cooked for family}}{\text{Total Consumption Units of family}}$
@@ -54,7 +54,7 @@ There are several methods to conduct a diet survey, chosen based on the target g
 #### 1. Weighment of Raw Foods (Gold Standard for Families)
 This is the most widely used and practical method in India for assessing **family** dietary intake.
 *   **Procedure:** The survey team visits the household and weighs all **raw food ingredients** before they are cooked.
-*   **Duration:** Ideally conducted for **7 consecutive days** (one **[[Dietary Cycle]]**) to account for weekly variations in food habits (e.g., fasting days, weekend feasts). A minimum of 3 days can be done if resources are limited.
+*   **Duration:** Ideally conducted for **7 consecutive days** (one **Dietary Cycle**) to account for weekly variations in food habits (e.g., fasting days, weekend feasts). A minimum of 3 days can be done if resources are limited.
 *   **Process:**
     1.  Weigh edible raw food before cooking.
     2.  Subtract plate waste or food discarded.
@@ -104,8 +104,45 @@ This is the most widely used and practical method in India for assessing **famil
 
 ### Clinical Relevance
 *   **Weighment Method** is crucial for identifying families below the poverty line regarding caloric intake.
-*   **24-hour recall** is the standard for national surveys like **[[NFHS]]** to assess breastfeeding practices and complementary feeding.
+*   **24-hour recall** is the standard for national surveys like **NFHS** to assess breastfeeding practices and complementary feeding.
 *   Understanding the **Dietary Cycle** ensures that "fasting and feasting" days do not skew the data.
 
 ---
-**Previous:** [[Many children are reported to be suffering from severe acute malnutrition in a rural block. Briefly]]  **Next:** [[Mention the causes and detrimental effects of nutritional anaemia. Describe the measures undertaken]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

@@ -1,16 +1,16 @@
 ---
 status: pending
-tags: [DiseaseControl, DiseaseElimination, DiseaseEradication, Smallpox, PublicHealth, Epidemiology, CommunityMedicine]
+tags: []
 subject: Community medicine - kpark
 topic: Concept Of Health And Disease
 up: 13
 ---
 
-# [[Concept Of Health And Disease]] > Concept of Control, Elimination and Eradication
+# Concept of Control, Elimination and Eradication
 
 ### **Concepts of Disease Control, Elimination, and Eradication**
 
-In [[Community Medicine]], the approach to managing infectious diseases follows a hierarchy of objectives ranging from reduction of burden to total extinction of the pathogen.
+In Community Medicine, the approach to managing infectious diseases follows a hierarchy of objectives ranging from reduction of burden to total extinction of the pathogen.
 
 ---
 
@@ -18,9 +18,9 @@ In [[Community Medicine]], the approach to managing infectious diseases follows 
 
 *   **Definition:** Disease control describes operations aimed at reducing the incidence, duration, effects of infection, and financial burden to the community to a level where it is **no longer a public health problem**.
 *   **Concept:** The disease agent is permitted to persist in the community.
-*   **Mechanism:** A state of [[equilibrium]] is established between the disease agent, host, and environmental components.
+*   **Mechanism:** A state of equilibrium is established between the disease agent, host, and environmental components.
 *   **Intervention:** Continued intervention measures are required to maintain the reduction.
-*   **Example:** [[Malaria Control]]. The vector and parasite remain, but measures are taken to keep cases low.
+*   **Example:** Malaria Control. The vector and parasite remain, but measures are taken to keep cases low.
 
 ### **2. Disease Elimination**
 
@@ -29,8 +29,8 @@ In [[Community Medicine]], the approach to managing infectious diseases follows 
 *   **Risk:** There is a risk of re-introduction from other areas.
 *   **Intervention:** Continued measures are required to prevent re-establishment of transmission.
 *   **Specific Examples & Criteria:**
-    *   **[[Leprosy Elimination]]:** Defined as a prevalence rate of **<1 case per 10,000 population**. India achieved this at the national level in Dec 2005.
-    *   **[[Neonatal Tetanus Elimination]]:** Defined as <1 case per 1,000 live births in every district.
+    *   **Leprosy Elimination:** Defined as a prevalence rate of **<1 case per 10,000 population**. India achieved this at the national level in Dec 2005.
+    *   **Neonatal Tetanus Elimination:** Defined as <1 case per 1,000 live births in every district.
     *   **Measles:** Regional elimination goals (e.g., in the Americas).
 
 ### **3. Disease Eradication**
@@ -39,7 +39,6 @@ In [[Community Medicine]], the approach to managing infectious diseases follows 
 *   **Scope:** It is a **global term**. It is an **"All or None"** phenomenon.
 *   **Status:** Intervention measures are **no longer needed** once eradication is achieved.
 *   **Achieved Status:** To date, **[[Smallpox]]** is the *only* human disease eradicated globally (Declared by WHO on **8th May 1980**).
-*   **Next Candidates:** [[Poliomyelitis]], [[Dracunculiasis]] (Guinea worm), and Measles.
 
 ---
 
@@ -68,10 +67,10 @@ Smallpox is the classic example used to teach the criteria necessary for a disea
 
 > **Mnemonic for Eradicable Diseases Candidates:**
 > **P**lease **M**ove **G**uinea **S**mall
-> *   **P** - [[Poliomyelitis]]
+> *   **P** - Poliomyelitis
 > *   **M** - [[Measles]]
-> *   **G** - [[Guinea worm]] (Dracunculiasis)
-> *   **S** - [[Smallpox]] (Already Done)
+> *   **G** - Guinea worm (Dracunculiasis)
+> *   **S** - Smallpox (Already Done)
 
 ---
 
@@ -79,4 +78,41 @@ Smallpox is the classic example used to teach the criteria necessary for a disea
 > Flowchart showing the steps from Disease Control -> Regional Elimination -> Global Eradication -> Cessation of Intervention,,,,,,,,,
 
 ---
-**Previous:** [[Iceberg Concept of Disease]]  **Next:** [[Levels of Prevention]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

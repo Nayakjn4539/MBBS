@@ -5,9 +5,6 @@ subject: ENT
 topic: Larynx
 up: 139
 ---
-
-# [[Larynx]] > Laryngotracheal trauma
-
 # Laryngotracheal Trauma
 
 Laryngotracheal trauma is a rare but potentially life-threatening condition due to the critical role of the larynx in airway protection, respiration, and phonation. Injuries can range from minor mucosal edema to devastating cartilaginous fractures and laryngotracheal separation.
@@ -24,7 +21,7 @@ The causes of laryngotracheal trauma are broadly classified based on the mechani
     *   **Strangulation/Hanging:** Manual compression or ligature.
 *   **Penetrating Trauma:**
     *   **Gunshot wounds:** Often associated with extensive soft tissue loss and comminuted fractures.
-    *   **Stab wounds:** "Cut-throat" injuries (suicide attempts or assault). Knife blades often slide off the thyroid cartilage to injure the [[thyrohyoid membrane]] or [[cricothyroid membrane]].
+    *   **Stab wounds:** "Cut-throat" injuries (suicide attempts or assault). Knife blades often slide off the thyroid cartilage to injure the thyrohyoid membrane or cricothyroid membrane.
 
 ### 2. Internal (Iatrogenic/Inhalational) Trauma
 *   **Intubation Injury:** Prolonged endotracheal intubation, use of large tubes, or traumatic intubation (blind attempts).
@@ -54,8 +51,8 @@ The clinical presentation varies based on the severity. The "Golden Rule" is tha
 
 ### Symptoms
 *   **Respiratory Distress:** [[Stridor]], dyspnea (may be immediate or delayed due to edema).
-*   **Voice Change:** [[Dysphonia]], hoarseness, or aphonia (suggests vocal cord pathology or recurrent laryngeal nerve injury).
-*   **Pain:** Tenderness over the larynx, [[odynophagia]], or pain on speaking.
+*   **Voice Change:** Dysphonia, hoarseness, or aphonia (suggests vocal cord pathology or recurrent laryngeal nerve injury).
+*   **Pain:** Tenderness over the larynx, odynophagia, or pain on speaking.
 *   **Hemoptysis:** Indicates mucosal tears.
 *   **Cough:** Irritating cough.
 
@@ -118,17 +115,17 @@ Indicated for Grade I and minor Grade II injuries.
 *   **Voice Rest:** Essential to prevent strain.
 *   **Humidification:** Moist air keeps secretions thin.
 *   **Systemic Steroids:** (e.g., Dexamethasone/Hydrocortisone) To reduce mucosal edema and prevent fibrosis.
-*   **Antibiotics:** To prevent [[perichondritis]] and infection of hematomas.
+*   **Antibiotics:** To prevent perichondritis and infection of hematomas.
 *   **Anti-reflux medication (PPIs):** To prevent acid irritation of the injured mucosa.
 
 ### C. Surgical Management
 *   **Timing:** Ideally performed within **3–5 days** (once edema settles but before fibrosis sets in). Repair after 10-14 days yields poor functional results.
 *   **Procedure:**
     *   **Approach:** Apron incision or collar incision.
-    *   **Exploration:** [[Laryngofissure]] (midline thyrotomy) to inspect the interior.
+    *   **Exploration:** Laryngofissure (midline thyrotomy) to inspect the interior.
     *   **Mucosal Repair:** Careful suturing of mucosal tears (using absorbable sutures like Vicryl) to cover exposed cartilage and prevent granulation tissue.
     *   **Fracture Reduction:** Open reduction and internal fixation (ORIF) of thyroid/cricoid fractures using wires, non-absorbable sutures, or titanium mini-plates.
-    *   **Stenting:** An endolaryngeal stent (e.g., [[Montgomery T-tube]] or silastic stent) is placed if there is:
+    *   **Stenting:** An endolaryngeal stent (e.g., Montgomery T-tube or silastic stent) is placed if there is:
         *   Anterior commissure disruption (to prevent webbing).
         *   Extensive mucosal loss.
         *   Comminuted fractures needing internal support.
@@ -137,7 +134,7 @@ Indicated for Grade I and minor Grade II injuries.
 
 ## Complications
 
-*   **Airway:** [[Laryngotracheal stenosis]] (subglottic stenosis is most difficult to treat), aspiration.
+*   **Airway:** Laryngotracheal stenosis (subglottic stenosis is most difficult to treat), aspiration.
 *   **Voice:** Chronic hoarseness, vocal cord palsy (RLN injury), cricoarytenoid joint fixation.
 *   **Infection:** Perichondritis, laryngeal abscess.
 *   **Others:** Pharyngocutaneous fistula, webbing (anterior commissure web).
@@ -150,8 +147,43 @@ Indicated for Grade I and minor Grade II injuries.
 **P** - Pre-operative CT (if stable)
 **S** - Steroids & Surgery (fix fractures, suture mucosa)
 
----
-tags: #LaryngotrachealTrauma #Larynx #ENTTrauma #Tracheostomy #Stridor #SchaeferClassification #AirwayManagement #MedicalStudentNotes #ThyroidCartilageFracture
 
 ---
-**Previous:** [[Laryngeal Stenosis]]  **Next:** [[Radiology]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

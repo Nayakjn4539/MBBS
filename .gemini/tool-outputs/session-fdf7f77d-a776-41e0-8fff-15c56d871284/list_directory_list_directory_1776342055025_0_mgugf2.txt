@@ -1,0 +1,3 @@
+{
+  "output": "Directory listing for D:\\Anomaly-Website\\MBBS\\Ghostlinks:\nBiochemistry_Ghostlinks.md (1226932 bytes)\nCommunity medicine - kpark_Ghostlinks.md (41511 bytes)\nCommunity Medicine_Ghostlinks.md (254347 bytes)\nDermatology_Ghostlinks.md (604974 bytes)\nENT_Ghostlinks.md (120640 bytes)\nForensic Medicine_Ghostlinks.md (67247 bytes)\nGynaecology_Ghostlinks.md (295943 bytes)\nMicrobiology_Ghostlinks.md (593783 bytes)\nObstetrics_Ghostlinks.md (337778 bytes)\nOphthalmology_Ghostlinks.md (133891 bytes)\nOrthopaedics_Ghostlinks.md (89620 bytes)\nPathology_Ghostlinks.md (585450 bytes)\nPediatrics_Ghostlinks.md (282071 bytes)\nPharmacology_Ghostlinks.md (513534 bytes)\nPhysiology_Ghostlinks.md (296969 bytes)\nSurgery_Ghostlinks.md (80502 bytes)"
+}

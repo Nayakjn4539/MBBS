@@ -1,16 +1,15 @@
 ---
 status: pending
-tags: [Hypertension, IschemicHeartDisease, RuleOfHalves, PrudentDiet, WHOSTEPS, NCDs, Epidemiology]
+tags: []
 subject: Community medicine - kpark
 topic: Chronic Non-Communicable Diseases
 up: 90
 ---
 
-# [[Chronic Non-Communicable Diseases]] > Cardiovascular Diseases
 
 # Cardiovascular Diseases (Hypertension and IHD)
 
-Cardiovascular diseases (CVDs) comprise a group of diseases of the heart and vascular system. They are the leading cause of death globally, representing a major public health challenge due to the **[[Epidemiological Transition]]** (shift from communicable to non-communicable diseases).
+Cardiovascular diseases (CVDs) comprise a group of diseases of the heart and vascular system. They are the leading cause of death globally, representing a major public health challenge due to the **Epidemiological Transition** (shift from communicable to non-communicable diseases).
 
 ## 1. Hypertension (The Silent Killer)
 
@@ -38,6 +37,28 @@ This concept highlights the gap in detection and control of hypertension in the 
 
 > [!warning] Diagram Alert
 > Rule of Halves concentric circles diagram
+```mermaid
+flowchart TB
+    subgraph Community ["The Whole Community"]
+        direction TB
+        subgraph Hypertensive ["Hypertensive Subjects (1/2)"]
+            direction TB
+            subgraph Diagnosed ["Diagnosed Hypertensive (1/2)"]
+                direction TB
+                subgraph Treated ["Diagnosed and Treated (1/2)"]
+                    direction TB
+                    Adequate(("Adequately Treated (1/2)"))
+                end
+            end
+        end
+    end
+    
+    style Community fill:none,stroke-width:2px
+    style Hypertensive fill:none,stroke-width:2px
+    style Diagnosed fill:none,stroke-width:2px
+    style Treated fill:none,stroke-width:2px
+    style Adequate fill:none,stroke-width:2px
+```
 
 **B. Tracking of Blood Pressure**
 If BP is monitored from childhood into adulthood, individuals tend to stay in the same "track" or percentile.
@@ -67,7 +88,7 @@ The etiology is multifactorial (polygenic inheritance + environment).
 ### Prevention and Control
 
 *   **Population Strategy (Primary Prevention):** Aim is to shift the community distribution of BP towards lower levels ("biological normality").
-    *   **[[DASH Diet]]** (Dietary Approaches to Stop Hypertension): Rich in fruits, vegetables, low-fat dairy.
+    *   **DASH Diet** (Dietary Approaches to Stop Hypertension): Rich in fruits, vegetables, low-fat dairy.
     *   Reduce salt intake to < 5g/day.
     *   Weight reduction.
     *   Promotion of physical activity.
@@ -102,7 +123,7 @@ Impairment of heart function due to inadequate blood flow to the heart compared 
 
 **Key Lipid Indicators:**
 *   High Risk: Total Cholesterol > 200 mg/dl.
-*   **[[Prudent Diet]] Goal:** Cholesterol / HDL ratio should be **< 3.5**.
+*   **[[Balanced Diet and RDA|Prudent Diet]] Goal:** Cholesterol / HDL ratio should be **< 3.5**.
 *   Protective: HDL > 40 mg/dl.
 
 ### Prevention Strategies
@@ -113,7 +134,7 @@ Impairment of heart function due to inadequate blood flow to the heart compared 
 
 **2. Primary Prevention**
 *   **Population Strategy:**
-    *   **[[Prudent Diet]]:**
+    *   **Prudent Diet:**
         *   Fat intake: 20-30% of total energy.
         *   Saturated fats: < 10% (some sources say <7%).
         *   Dietary cholesterol: < 100 mg/1000 kcal.
@@ -130,10 +151,47 @@ Impairment of heart function due to inadequate blood flow to the heart compared 
 *   Control of diabetes and hypertension.
 
 ### Surveillance
-**[[WHO STEPS]] Approach:** A standardized method for collecting data on NCDs.
+**WHO STEPS Approach:** A standardized method for collecting data on NCDs.
 *   **Step 1:** Questionnaire (Behavioral risk factors).
 *   **Step 2:** Physical Measurements (BP, Height, Weight).
 *   **Step 3:** Biochemical Measurements (Blood glucose, Lipids).
 
 ---
-**Previous:** [[Yaws]]  **Next:** [[Stroke and Rheumatic Heart Disease]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

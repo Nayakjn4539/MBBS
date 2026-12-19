@@ -6,12 +6,12 @@ topic: Identification
 up: 28
 ---
 
-# [[Identification]] > Bite Marks
+# Bite Marks
 
 ### Definition
-A **Bite mark** is a pattern injury produced by the dental structures of an animal or human in an object or tissue. It is a vital form of [[trace evidence]] in forensic investigations.
+A **Bite mark** is a pattern injury produced by the dental structures of an animal or human in an object or tissue. It is a vital form of trace evidence in forensic investigations.
 
-The study of bite marks to identify the assailant falls under the domain of **[[Forensic Odontology]]**.
+The study of bite marks to identify the assailant falls under the domain of **Forensic Odontology**.
 
 ### Mechanism of Injury
 Bite marks are a combination of two forces:
@@ -37,10 +37,48 @@ Bite marks are a combination of two forces:
 
 ### Sites of Occurrence
 The location of the bite mark often indicates the type of crime or intent:
-| Context | Common Sites | Significance |
-| :--- | :--- | :--- |
-| **Sexual Offences** | Breasts (nipples), Neck, Thighs, Pubic area, Buttocks | Usually "Love bites" or sadistic components of [[sexual assault]]. |
-| **Defense Wounds** | Forearms, Hands, Fingers
+
+| Context             | Common Sites                                          | Significance                                                                         |
+| :------------------ | :---------------------------------------------------- | :----------------------------------------------------------------------------------- |
+| **Sexual Offences** | Breasts (nipples), Neck, Thighs, Pubic area, Buttocks | Usually "Love bites" or sadistic components of [[Indecent Assault\|sexual assault]]. |
+| **Defense Wounds**  | Forearms, Hands, Fingers                              | Can be used to differentiate between homicide ans suicidal cases                     |
 
 ---
-**Previous:** [[Dental Age Estimation]]  **Next:** [[x- Ray based Age Estimation from Orthopantomogram]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

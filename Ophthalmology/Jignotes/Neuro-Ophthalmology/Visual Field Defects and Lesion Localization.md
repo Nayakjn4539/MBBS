@@ -1,14 +1,13 @@
 ---
 status: pending
-tags: [Visual_Field_Defects, Neuro-ophthalmology, Optic_Pathway, Hemianopia, Quadrantanopia]
+tags: []
 subject: Ophthalmology
 topic: Neuro-Ophthalmology
 up: 181
 ---
 
-# [[Neuro-Ophthalmology]] > Visual Field Defects and Lesion Localization
+# Neuro-Ophthalmology > Visual Field Defects and Lesion Localization
 
-# Visual Field Defects and Lesion Localization
 
 > [!warning] Diagram Alert
 > Visual Pathway diagram showing the retina, optic nerve, chiasm, tract, LGN, radiations, and cortex with corresponding field cuts
@@ -25,11 +24,11 @@ The localization of lesions within the [[visual pathway]] relies on the specific
 
 ### 2. Optic Nerve Lesions
 Lesions here affect only one eye (unless bilateral).
-*   **Pathology:** [[Optic Neuritis]], Trauma, [[Ischemic Optic Neuropathy]].
+*   **Pathology:** [[Optic Neuritis]], Trauma, Ischemic Optic Neuropathy.
 *   **Visual Field Defect (VFD):**
     *   **Ipsilateral Blindness:** Complete transection leads to total loss of vision in that eye.
     *   **Central Scotoma:** Loss of central vision. This is the earliest defect in optic neuritis.
-    *   **Centrocaecal Scotoma:** Defect extending from the fixation point to the blind spot (seen in [[Toxic Amblyopia]]).
+    *   **Centrocaecal Scotoma:** Defect extending from the fixation point to the blind spot (seen in Toxic Amblyopia).
 
 ### 3. Optic Chiasm Lesions
 The [[Optic Chiasm]] is where the nasal retinal fibers (temporal visual field) decussate (cross over).
@@ -40,7 +39,7 @@ The [[Optic Chiasm]] is where the nasal retinal fibers (temporal visual field) d
     *   Initially may present as Bitemporal Superior Quadrantanopia (compression from below) or Bitemporal Inferior Quadrantanopia (compression from above).
 *   **Causes:**
     *   **Compression from below:** [[Pituitary Adenoma]] (Most common).
-    *   **Compression from above:** [[Craniopharyngioma]], 3rd Ventricle Glioma.
+    *   **Compression from above:** [[Pituitary Gland#Craniopharyngioma|Craniopharyngioma]], 3rd Ventricle Glioma.
     *   **Anterior Communicating Artery Aneurysm**.
 
 **B. Lateral Chiasmal Lesion**
@@ -83,7 +82,7 @@ The fibers fan out into the parietal and temporal lobes.
 *   **Mnemonic:** **"Pie in the Sky"**.
 *   **Associated signs:** Temporal lobe seizures, hallucinations, uncinate fits.
 
-**B. Parietal Lobe Lesions (Baum’s Loop)**
+**B. Parietal Lobe Lesions**
 *   **Anatomy:** Superior fibers pass through the parietal lobe.
 *   **VFD:** **Contralateral Homonymous Inferior Quadrantanopia**.
 *   **Mnemonic:** **"Pie on the Floor"**.
@@ -95,7 +94,7 @@ The fibers fan out into the parietal and temporal lobes.
 | **Parietal Lobe** | Inferior Quadrantanopia | Incongruous | Normal | Pie on the Floor |
 
 ### 7. Visual Cortex (Occipital Lobe) Lesions
-The [[Visual Cortex]] (Area 17) is located in the occipital lobe around the calcarine fissure.
+The Visual Cortex (Area 17) is located in the occipital lobe around the calcarine fissure.
 *   **VFD:** **Contralateral Homonymous Hemianopia**.
 *   **Characteristics:**
     *   **Congruous:** Defects are perfectly symmetrical in both eyes.
@@ -105,7 +104,7 @@ The [[Visual Cortex]] (Area 17) is located in the occipital lobe around the calc
 
 **Specific Occipital Defects:**
 1.  **Tip of Cortex Lesion:** Contralateral Homonymous Macular Defect (Cookie center defect).
-2.  **Bilateral Occipital Lesions:** [[Cortical Blindness]] (Anton’s Syndrome - denial of blindness) with normal pupillary reflexes.
+2.  **Bilateral Occipital Lesions:** Cortical Blindness (Anton’s Syndrome - denial of blindness) with normal pupillary reflexes.
 
 ### Summary of Lesion Localization
 
@@ -125,4 +124,41 @@ The [[Visual Cortex]] (Area 17) is located in the occipital lobe around the calc
 *   **3PC & 4 AC:** Causes of Bitemporal Hemianopia: **3**rd Ventricle glioma, **P**ituitary adenoma, **C**raniopharyngioma, **4**th (Anterior) **C**ommunicating Artery aneurysm.
 
 ---
-**Previous:** [[Cavernous Sinus Thrombosis]]  **Next:** [[Cortical Blindness and Agnosia]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

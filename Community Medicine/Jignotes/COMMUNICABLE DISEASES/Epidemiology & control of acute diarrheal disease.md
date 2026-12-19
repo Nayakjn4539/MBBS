@@ -1,22 +1,20 @@
 ---
 status: pending
-tags: [acute_diarrheal_disease, ORS, dehydration, epidemiology, communicable_diseases, public_health, rotavirus, zinc]
+tags: []
 subject: Community Medicine
 topic: COMMUNICABLE DISEASES
 up: 64
 ---
 
-# [[COMMUNICABLE DISEASES]] > Epidemiology & control of acute diarrheal disease
-
 # Epidemiology and Control of Acute Diarrheal Disease
 
 ### Definition
-[[Diarrhea]] is defined as the passage of loose, liquid, or watery stools, usually **more than three times a day**. However, the recent change in **consistency and character** of stools is more important than the mere number of stools.
+[[Acute Diarrhoeal Diseases|Diarrhea]] is defined as the passage of loose, liquid, or watery stools, usually **more than three times a day**. However, the recent change in **consistency and character** of stools is more important than the mere number of stools.
 
 ### Clinical Types
 It is practical to base treatment on the clinical type of illness:
-1.  **Acute Watery Diarrhea:** Lasts hours to days. Main danger is **dehydration**. Common pathogens: [[Vibrio cholerae]], [[E. coli]], [[Rotavirus]].
-2.  **Acute Bloody Diarrhea ([[Dysentery]]):** Visible blood in stools. Main dangers: Mucosal damage, sepsis, malnutrition. Common pathogen: *Shigella*.
+1.  **Acute Watery Diarrhea:** Lasts hours to days. Main danger is **dehydration**. Common pathogens: [[Vibrio cholerae]], [[E. coli]], Rotavirus.
+2.  **Acute Bloody Diarrhea (Dysentery):** Visible blood in stools. Main dangers: Mucosal damage, sepsis, malnutrition. Common pathogen: *Shigella*.
 3.  **Persistent Diarrhea:** Lasts **14 days or longer**. Main danger: Malnutrition and non-intestinal infection.
 4.  **Diarrhea with Severe Malnutrition:** Associated with Marasmus/Kwashiorkor. Dangers: Severe systemic infection, heart failure, vitamin deficiency.
 
@@ -29,10 +27,10 @@ In developing countries, the cause is almost universally infectious.
 
 | Agent Type | Common Organisms | Notes |
 | :--- | :--- | :--- |
-| **Viruses** | [[Rotavirus]] | Leading cause of severe dehydrating diarrhea in children <5 years. |
+| **Viruses** | Rotavirus | Leading cause of severe dehydrating diarrhea in children <5 years. |
 | | Astrovirus, Adenovirus | |
-| **Bacteria** | [[Enterotoxigenic E. coli]] (ETEC) | Major cause of **Traveler's diarrhea**. |
-| | [[Vibrio cholerae]] | Causes explosive epidemics. |
+| **Bacteria** | Enterotoxigenic E. coli (ETEC) | Major cause of **Traveler's diarrhea**. |
+| | Vibrio cholerae | Causes explosive epidemics. |
 | | *Shigella*, *Salmonella*, *Campylobacter* | |
 | **Protozoa** | *E. histolytica*, *Giardia*, *Cryptosporidium* | *Giardia* flourishes in duodenum/jejunum. |
 | **Non-infectious** | Malnutrition, Parenteral infections | e.g., Otitis media, Measles. |
@@ -44,7 +42,7 @@ In developing countries, the cause is almost universally infectious.
 
 #### 3. Environmental Factors
 *   **Season:** **Rotavirus** peaks in winter; **Bacterial diarrheas** peak in warmer/rainy seasons.
-*   **Transmission:** Primarily by the [[Fecal-Oral Route]].
+*   **Transmission:** Primarily by the Fecal-Oral Route.
 
 **Mnemonic for Transmission (The 5 F's):**
 *   **F**luids (Water)
@@ -118,7 +116,7 @@ Zinc is used as an adjunct to ORS.
 
 #### 2. Immunization
 *   [[Rotavirus Vaccine]]: Included in the National Immunization Schedule to prevent severe diarrhea.
-*   [[Measles Vaccine]]: Prevents up to 25% of diarrheal deaths (diarrhea is a major complication of measles).
+*   [[Management of Complicated SAM in hospital|Measles Vaccine]]: Prevents up to 25% of diarrheal deaths (diarrhea is a major complication of measles).
 
 #### 3. Child Health Practices
 *   **Exclusive Breastfeeding** for the first 6 months.
@@ -126,4 +124,41 @@ Zinc is used as an adjunct to ORS.
 *   Vitamin A supplementation.
 
 ---
-**Previous:** [[Epidemiology, prevention and control of Hep B]]  **Next:** [[Epidemiology and prevention of Typhoid fever]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

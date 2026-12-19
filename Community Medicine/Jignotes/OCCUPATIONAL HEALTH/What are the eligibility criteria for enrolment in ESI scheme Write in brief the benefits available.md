@@ -1,16 +1,16 @@
 ---
 status: pending
-tags: [ESI_Act, Occupational_Health, Social_Security, Medical_Benefits, Sickness_Benefit, Maternity_Benefit, Disablement_Benefit]
+tags: []
 subject: Community Medicine
 topic: OCCUPATIONAL HEALTH
 up: 355
 ---
 
-# [[OCCUPATIONAL HEALTH]] > What are the eligibility criteria for enrolment in ESI scheme? Write in brief the benefits available under ESI scheme during and after working tenure. What are the services available under medical benefits?
+# What are the eligibility criteria for enrolment in ESI scheme? Write in brief the benefits available under ESI scheme during and after working tenure. What are the services available under medical benefits?
 
-### [[Employees State Insurance Act]], 1948
+### [[ESI Act\|Employees State Insurance Act]], 1948
 
-The **Employees' State Insurance (ESI) Act, 1948** is a pioneering piece of social legislation in India aimed at providing social security to workers against health-related contingencies. It is administered by the [[Employees State Insurance Corporation]] (ESIC).
+The **Employees' State Insurance (ESI) Act, 1948** is a pioneering piece of social legislation in India aimed at providing social security to workers against health-related contingencies. It is administered by the Employees State Insurance Corporation (ESIC).
 
 ### 1. Eligibility Criteria for Enrolment
 
@@ -43,11 +43,11 @@ The Act provides social protection through the following **7 major benefits**:
 
 | Benefit Type | Description & Scale of Benefit |
 | :--- | :--- |
-| **1. [[Medical Benefit]]** | • **Full medical care** is provided to the insured person and their family members from day one of entering insurable employment.<br>• There is **no ceiling** on expenditure on the treatment of an insured person. |
-| **2. [[Sickness Benefit]]** | • **Standard:** Cash payment at **70% of wages** for up to **91 days** in a year during certified illness.<br>• **Extended:** For 34 specified long-term diseases (e.g., TB, Cancer), cash benefit at **80% of wages** for up to **2 years**.<br>• **Enhanced:** Full wages (**100%**) for sterilization operations: **7 days** for Vasectomy and **14 days** for Tubectomy. |
-| **3. [[Maternity Benefit]]** | • Paid at **100% of wages** (full average daily wages).<br>• Duration: **26 weeks** for confinement (delivery), **6 weeks** for miscarriage, and **4 weeks** for sickness arising from pregnancy. |
-| **4. [[Disablement Benefit]]** | • **Temporary:** **90% of wages** as long as the disability lasts.<br>• **Permanent:** Life pension at **90% of wages** (or proportional to loss of earning capacity) determined by a Medical Board. |
-| **5. [[Dependant's Benefit]]** | • Monthly pension to dependents (widow, children, parents) if the insured person dies due to employment injury.<br>• Rate: **90% of wages** shared among dependents. |
+| **1. Medical Benefit** | • **Full medical care** is provided to the insured person and their family members from day one of entering insurable employment.<br>• There is **no ceiling** on expenditure on the treatment of an insured person. |
+| **2. Sickness Benefit** | • **Standard:** Cash payment at **70% of wages** for up to **91 days** in a year during certified illness.<br>• **Extended:** For 34 specified long-term diseases (e.g., TB, Cancer), cash benefit at **80% of wages** for up to **2 years**.<br>• **Enhanced:** Full wages (**100%**) for sterilization operations: **7 days** for Vasectomy and **14 days** for Tubectomy. |
+| **3. Maternity Benefit** | • Paid at **100% of wages** (full average daily wages).<br>• Duration: **26 weeks** for confinement (delivery), **6 weeks** for miscarriage, and **4 weeks** for sickness arising from pregnancy. |
+| **4. Disablement Benefit** | • **Temporary:** **90% of wages** as long as the disability lasts.<br>• **Permanent:** Life pension at **90% of wages** (or proportional to loss of earning capacity) determined by a Medical Board. |
+| **5. Dependant's Benefit** | • Monthly pension to dependents (widow, children, parents) if the insured person dies due to employment injury.<br>• Rate: **90% of wages** shared among dependents. |
 | **6. Funeral Expenses** | • A lump sum not exceeding **Rs. 15,000/-** is paid to the eldest surviving member or the person performing the last rites. |
 | **7. Rehabilitation** | • Allowance granted for visiting Artificial Limb Centres for fitting aids/appliances. Rate is equal to Sickness Benefit rate. |
 
@@ -92,12 +92,48 @@ Medical benefit is the only benefit provided in **kind** (services) rather than 
 
 *Note: Medical care is provided via two systems:*
 1.  **Direct System:** Through ESI hospitals and dispensaries run by the corporation/state.
-2.  **Indirect (Panel) System:** Through registered private medical practitioners designated as [[Insurance Medical Practitioners]] (IMPs).
+2.  **Indirect (Panel) System:** Through registered private medical practitioners designated as Insurance Medical Practitioners (IMPs).
 
 ### Clinical Relevance
 Doctors working in industrial areas must be aware of the **Notifiable Occupational Diseases** under the Factories Act and ESI Act. If a worker presents with conditions like **Silicosis**, **Lead Poisoning**, or **Occupational Dermatitis**, they are entitled to Disablement Benefits. Accurate medical certification by the treating physician is crucial for the worker to claim Sickness and Disablement benefits.
 
----
 
 ---
-**Previous:** [[In an accident in a factory, a male worker lost his left lower limb below thigh. Enumerate the benef]]  **Next:** [[Define Factory under Indian Factories Act 1948. Write in brief the provisions recommended in Indian]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

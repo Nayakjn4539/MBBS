@@ -1,18 +1,18 @@
 ---
 status: pending
-tags: [BiomedicalWasteManagement, BMWRules2016, ColorCoding, InfectionControl, HospitalWaste, Segregation]
+tags: []
 subject: Community Medicine
 topic: HOSPITAL WASTE MANAGEMENT
 up: 335
 ---
 
-# [[HOSPITAL WASTE MANAGEMENT]] > There are 4 types of colour coding bags as per biomedical waste management rule 2016, amended in 2018.
+# There are 4 types of colour coding bags as per biomedical waste management rule 2016, amended in 2018.
 
 # Biomedical Waste Management Color Coding
 
 According to the **Biomedical Waste Management Rules 2016** (amended in 2018), segregation of waste at the point of generation is the most critical step. The rules prescribe **4 categories** of color-coded bags/containers to ensure safe disposal and prevent the spread of infection.
 
-[[Biomedical Waste Management]] involves the segregation of waste into **Yellow**, **Red**, **White**, and **Blue** categories.
+[[Biomedical Waste Management Rules|Biomedical Waste Management]] involves the segregation of waste into **Yellow**, **Red**, **White**, and **Blue** categories.
 
 ### 1. Yellow Category
 This category is primarily for waste that requires **incineration** or deep burial. These bags must be **non-chlorinated** plastic bags.
@@ -84,7 +84,7 @@ This category is for **glassware** and metallic implants. The container is usual
 | **White** | Puncture-proof, Leak-proof, Translucent container | **Waste Sharps**: Needles, Syringes with fixed needles, Scalpels, Blades | **Autoclaving** / Dry Heat $\rightarrow$ Shredding / Encapsulation |
 | **Blue** | Cardboard box with blue marking | **Glassware** (Broken/Discarded), **Metallic Body Implants** | Disinfection (Sodium Hypochlorite) / Autoclaving $\rightarrow$ Recycling |
 
-*(Note: [[General Waste]] like food waste, fruit peels, and packaging material goes into the **Black** bag/bin for municipal landfill disposal, though it is not technically a "biomedical" category under the strict 4-color BMW classification)*.
+*(Note: General Waste like food waste, fruit peels, and packaging material goes into the **Black** bag/bin for municipal landfill disposal, though it is not technically a "biomedical" category under the strict 4-color BMW classification)*.
 
 ---
 
@@ -98,14 +98,50 @@ This category is for **glassware** and metallic implants. The container is usual
 ---
 
 ### Clinical Relevance
-*   **Safety:** Proper segregation prevents [[Needle Stick Injuries]] and transmission of blood-borne pathogens like HIV and Hepatitis B among healthcare workers and waste handlers.
+*   **Safety:** Proper segregation prevents [[Hospital Infection Control\|Needle Stick Injuries]] and transmission of blood-borne pathogens like HIV and Hepatitis B among healthcare workers and waste handlers.
 *   **Environmental Protection:** Preventing the incineration of chlorinated plastics (Red bag items) stops the release of carcinogenic dioxins and furans into the atmosphere.
 *   **Infection Control:** Ensures that highly infectious waste (Yellow) is incinerated and removed from the ecosystem completely.
 
 > [!warning] Diagram Alert
 > 4 colored bins (Yellow, Red, White, Blue) with representative waste items falling into each
 
----
 
 ---
-**Previous:** [[Biomedical waste should be segregated at source]]  **Next:** [[Injection safety is important for the recipient, provider, and community]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

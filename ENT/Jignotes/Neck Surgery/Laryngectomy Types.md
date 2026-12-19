@@ -5,9 +5,6 @@ subject: ENT
 topic: Neck Surgery
 up: 182
 ---
-
-# [[Neck Surgery]] > Laryngectomy Types
-
 # Laryngectomy Types
 
 **Laryngectomy** involves the partial or complete surgical resection of the [[larynx]]. The extent of surgery depends on the tumor stage, site (supraglottic, glottic, subglottic), and the patient's pulmonary status. The primary goal is oncological cure, with secondary goals of preserving respiration, swallowing, and phonation.
@@ -20,7 +17,7 @@ up: 182
 ### 1. Total Laryngectomy
 
 **Definition:**
-The complete removal of the [[larynx]], including the [[hyoid bone]], [[thyroid cartilage]], [[cricoid cartilage]], strap muscles, and one or more rings of the [[trachea]]. The pharyngeal wall is closed primarily, and the lower tracheal stump is sutured to the skin to form a permanent [[tracheostoma]].
+The complete removal of the larynx, including the hyoid bone, thyroid cartilage, cricoid cartilage, strap muscles, and one or more rings of the [[trachea]]. The pharyngeal wall is closed primarily, and the lower tracheal stump is sutured to the skin to form a permanent tracheostoma.
 
 **Indications:**
 *   **T3 Lesions:** Transglottic tumors causing vocal cord fixation.
@@ -31,7 +28,7 @@ The complete removal of the [[larynx]], including the [[hyoid bone]], [[thyroid 
 **Physiological Changes:**
 *   **Respiration:** Breathing occurs solely through the permanent tracheostoma. The connection between the nose/mouth and the lungs is disconnected.
 *   **Swallowing:** The air and food passages are completely separated. Aspiration is theoretically impossible unless a fistula develops.
-*   **Phonation:** Natural laryngeal voice is lost. Rehabilitation is required via [[esophageal speech]], [[electrolarynx]], or [[tracheoesophageal puncture]] (TEP).
+*   **Phonation:** Natural laryngeal voice is lost. Rehabilitation is required via esophageal speech, electrolarynx, or tracheoesophageal puncture (TEP).
 *   **Olfaction:** Loss of smell (anosmia) occurs due to lack of nasal airflow.
 
 **Clinical Implication:**
@@ -44,23 +41,23 @@ The complete removal of the [[larynx]], including the [[hyoid bone]], [[thyroid 
 These procedures aim to preserve voice, swallowing, and airway function without a permanent stoma. They are categorized into **Open Partial Laryngectomy** and **Transoral Laser Microsurgery (TLM)**.
 
 #### A. Vertical Partial Laryngectomy (Hemilaryngectomy)
-*   **Procedure:** Removal of one-half of the [[thyroid cartilage]], the ipsilateral [[false vocal cord]], [[true vocal cord]], and a portion of the [[subglottis]].
-*   **Indication:** T1 or T2 [[glottic carcinoma]] involving only one vocal cord, not extending beyond the anterior commissure.
+*   **Procedure:** Removal of one-half of the thyroid cartilage, the ipsilateral false vocal cord, true vocal cord, and a portion of the subglottis.
+*   **Indication:** T1 or T2 glottic carcinoma involving only one vocal cord, not extending beyond the anterior commissure.
 *   **Reconstruction:** Often uses strap muscles or cartilage to rebuild the glottic competence.
 
 #### B. Horizontal Partial Laryngectomy (Supraglottic Laryngectomy)
-*   **Procedure:** Excision of the [[supraglottis]] (epiglottis, aryepiglottic folds, false cords, and upper half of thyroid cartilage). The true vocal cords and arytenoids are preserved.
+*   **Procedure:** Excision of the supraglottis (epiglottis, aryepiglottic folds, false cords, and upper half of thyroid cartilage). The true vocal cords and arytenoids are preserved.
 *   **Indication:** T1, T2, or early T3 supraglottic tumors that do not involve the glottis or postcricoid region.
 *   **Functional Outcome:** Voice is usually good.
 *   **Clinical Implication:** Since the protective mechanism (epiglottis/false cords) is removed, **aspiration** is a significant risk. Patients must have good pulmonary reserve to tolerate minor aspiration during the healing phase.
 
 #### C. Supracricoid Laryngectomy
-*   **Procedure:** Removal of the thyroid cartilage, paraglottic space, and both true and false cords. The [[cricoid cartilage]] and at least one [[arytenoid]] are preserved.
+*   **Procedure:** Removal of the thyroid cartilage, paraglottic space, and both true and false cords. The cricoid cartilage and at least one arytenoid are preserved.
 *   **Reconstruction:** **Cricohyoidopexy** (suturing cricoid to hyoid) or **Cricoepiglottopexy**.
 *   **Indication:** T2 and early T3 tumors.
 
 #### D. Near-Total Laryngectomy
-*   **Procedure:** Removal of the entire larynx *except* for one uninvolved [[arytenoid cartilage]] and a strip of healthy tissue to create a biological shunt between the trachea and pharynx.
+*   **Procedure:** Removal of the entire larynx *except* for one uninvolved arytenoid cartilage and a strip of healthy tissue to create a biological shunt between the trachea and pharynx.
 *   **Indication:** Advanced T3 or T4a lesions where one arytenoid is uninvolved, but the patient cannot undergo chemoradiation.
 *   **Outcome:** Preserves lung-powered phonation (better speech than total laryngectomy) but still requires a permanent tracheostoma.
 
@@ -75,8 +72,8 @@ This is a minimally invasive endoscopic resection, usually using a **CO2 laser**
 | Type | Name | Structures Resected |
 | :--- | :--- | :--- |
 | **Type I** | Subepithelial | Epithelium only (stripping) |
-| **Type II** | Subligamental | Epithelium + [[Reinke's space]] + [[vocal ligament]] |
-| **Type III** | Transmuscular | Through the [[vocalis muscle]] |
+| **Type II** | Subligamental | Epithelium + Reinke's space + vocal ligament |
+| **Type III** | Transmuscular | Through the vocalis muscle |
 | **Type IV** | Total Cordectomy | Complete resection of the vocal fold from anterior commissure to vocal process |
 | **Type V** | Extended | Extended into contralateral cord, arytenoid, or false cord |
 | **Type VI** | Anterior Commissure | Resection of anterior commissure with bilateral anterior cordectomy |
@@ -111,8 +108,43 @@ This is a minimally invasive endoscopic resection, usually using a **CO2 laser**
 *   **E**xtensive T3 with fixed cords
 *   **D**estroyed/Dysfunctional larynx (trauma/aspiration)
 
----
-tags: #Laryngectomy #HeadAndNeckOncology #TotalLaryngectomy #ConservationLaryngectomy #Cordectomy #Otorhinolaryngology #NeckSurgery #ENT
 
 ---
-**Previous:** [[Oesophagoscopy]]  **Next:** [[Radical and Modified Radical Neck Dissection]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

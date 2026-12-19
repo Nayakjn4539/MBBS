@@ -1,15 +1,15 @@
 ---
 status: pending
-tags: [MedicalNegligence, CivilVsCriminalNegligence, Section304AIPC, ResIpsaLoquitur, ForensicMedicine, MedicalLawAndEthics, ProfessionalMisconduct, GrossNegligence]
+tags: []
 subject: Forensic Medicine
 topic: Medical Law And Ethics
 up: 12
 ---
 
-# [[Medical Law And Ethics]] > Medical Negligence
+# Medical Negligence
 
 ### Definition
-[[Medical Negligence]] (Malpraxis) is defined as the absence of reasonable care and skill, or willful negligence of a medical practitioner in the treatment of a patient, which causes bodily injury or death of the patient. It essentially means doing something that one is not supposed to do (Act of Commission) or failing to do something that one is supposed to do (Act of Omission).
+Medical Negligence (Malpraxis) is defined as the absence of reasonable care and skill, or willful negligence of a medical practitioner in the treatment of a patient, which causes bodily injury or death of the patient. It essentially means doing something that one is not supposed to do (Act of Commission) or failing to do something that one is supposed to do (Act of Omission).
 
 ### Essential Components of Negligence (The 4 D's)
 For a doctor to be held liable for negligence, the prosecution/plaintiff must prove the following four elements:
@@ -27,13 +27,13 @@ This arises when a patient (or relatives) files a suit in a Civil Court or Consu
 *   **Nature:** It involves a simple absence of skill or care. It is a tort (a civil wrong).
 *   **Objective:** The aim is to seek compensation (Damages) for the injury or loss suffered.
 *   **Burden of Proof:** Lies on the **plaintiff** (patient). The case is decided on the "preponderance of probability" (i.e., it is more likely than not >51% probability that negligence occurred).
-*   **Jurisdiction:** Civil Courts or Consumer Disputes Redressal Forums ([[Consumer Protection Act]]).
+*   **Jurisdiction:** Civil Courts or Consumer Disputes Redressal Forums (Consumer Protection Act).
 *   **Liability:** The doctor is liable to pay monetary compensation.
 *   **Example:** Failure to take an X-ray in a fracture case, plaster sore development, shortening of a limb after surgery.
 
 **Sub-types of Civil Liability:**
-*   **[[Vicarious Liability]] (Respondeat Superior):** The employer (hospital/senior doctor) is responsible for the negligent acts of the employees (nurses/junior doctors) committed during the course of employment.
-*   **[[Res Ipsa Loquitur]]:** "The thing speaks for itself." In cases of gross negligence where the error is obvious to a layperson (e.g., leaving scissors in the abdomen), the burden of proof shifts *from* the patient *to* the doctor to prove innocence.
+*   **Vicarious Liability (Respondeat Superior):** The employer (hospital/senior doctor) is responsible for the negligent acts of the employees (nurses/junior doctors) committed during the course of employment.
+*   **Res Ipsa Loquitur:** "The thing speaks for itself." In cases of gross negligence where the error is obvious to a layperson (e.g., leaving scissors in the abdomen), the burden of proof shifts *from* the patient *to* the doctor to prove innocence.
 
 ---
 
@@ -47,7 +47,7 @@ This arises when a doctor shows a gross lack of competence or gross inattention/
 *   **Jurisdiction:** Criminal Courts.
 *   **Liability:** Punishable by imprisonment, fine, or both.
 *   **Legal Section:**
-    *   **Section [[304A IPC]]** (Indian Penal Code): Causing death by rash or negligent act not amounting to culpable homicide. Punishment: Imprisonment up to 2 years, or fine, or both.
+    *   **Section 304A IPC** (Indian Penal Code): Causing death by rash or negligent act not amounting to culpable homicide. Punishment: Imprisonment up to 2 years, or fine, or both.
     *   *Note regarding new laws:* Under the **Bharatiya Nyaya Sanhita (BNS)**, this corresponds to **Section 106**.
 *   **Example:** Amputation of the wrong limb, performing illegal abortion resulting in death, a drunken doctor performing surgery leading to death.
 
@@ -82,7 +82,8 @@ This arises when a doctor shows a gross lack of competence or gross inattention/
 
 **Autopsy Findings (Specific Examples):**
 *   **Anesthetic Deaths:** Look for laryngeal spasm, pulmonary edema, or aspiration of gastric contents. **Viscera Preservation:** Brain, Liver, Kidney, Blood, and Urine must be preserved for chemical analysis to detect drug overdose or wrong drug administration.
-*   **Surgical Mishaps:** Look for ligatures on incorrect vessels, perforation of intestines, or swabs left in the peritoneal cavity (gossypiboma). > [!warning] Diagram Alert
+*   **Surgical Mishaps:** Look for ligatures on incorrect vessels, perforation of intestines, or swabs left in the peritoneal cavity (gossypiboma). 
+>[!warning] Diagram Alert
 > Sketch of the surgical site showing the anomaly.
 *   **Mismatch Blood Transfusion:** Look for renal tubular necrosis (kidneys) and hemoglobinuria.
 
@@ -95,4 +96,41 @@ To remember the **4 D's** of Negligence:
 *   **D**amage
 
 ---
-**Previous:** [[Professional Misconduct]]  **Next:** [[Vicarious Liability and Res Ipsa Loquitur]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

@@ -1,16 +1,15 @@
 ---
 status: pending
-tags: [Tonometry, Intraocular_pressure, Glaucoma, Goldmann_applanation_tonometer, Schiotz_tonometer, Ophthalmology_Clinical_Methods, Corneal_thickness]
+tags: []
 subject: Ophthalmology
 topic: Clinical Methods
 up: 21
 ---
 
-# [[Clinical Methods]] > Measurement of Intraocular Pressure
 
 # Measurement of Intraocular Pressure (Tonometry)
 
-**[[Tonometry]]** is the clinical procedure used to measure the [[intraocular pressure]] (IOP). IOP is the pressure exerted by the intraocular fluids (aqueous humour) on the coats of the eyeball.
+**Tonometry** is the clinical procedure used to measure the intraocular pressure (IOP). IOP is the pressure exerted by the intraocular fluids (aqueous humour) on the coats of the eyeball.
 
 ### Normal Values and Physiology
 *   **Normal IOP Range:** 10–21 mmHg.
@@ -28,24 +27,24 @@ The methods can be broadly classified into subjective (Digital) and objective (I
 
 #### 1. Digital Tonometry
 This is a rough, subjective assessment used when instruments are unavailable.
-*   **Method:** The patient looks down. The examiner places two index fingers on the upper eyelid above the [[tarsal plate]]. One finger stabilizes while the other gently indents the globe to feel fluctuation.
+*   **Method:** The patient looks down. The examiner places two index fingers on the upper eyelid above the tarsal plate. One finger stabilizes while the other gently indents the globe to feel fluctuation.
 *   **Interpretation:**
-    *   **Soft:** Indicates [[hypotony]] (e.g., in [[diabetic ketoacidosis]]).
+    *   **Soft:** Indicates hypotony (e.g., in [[diabetic ketoacidosis]]).
     *   **Firm:** Normal pressure.
-    *   **Hard (Stony Hard):** High pressure (e.g., [[absolute glaucoma]]).
+    *   **Hard (Stony Hard):** High pressure (e.g., absolute glaucoma).
 
 #### 2. Indentation Tonometry (Schiotz Tonometry)
 Based on the principle that a plunger will indent a soft eye more than a hard eye.
-*   **Instrument:** [[Schiotz tonometer]].
+*   **Instrument:** Schiotz tonometer.
 *   **Principle:** Measures the depth of corneal indentation produced by a known weight. The indentation is inversely proportional to the IOP.
 *   **Procedure:**
-    1.  Patient lies supine; cornea is anaesthetized (e.g., [[Proparacaine]] 0.5%).
+    1.  Patient lies supine; cornea is anaesthetized (e.g., Proparacaine 0.5%).
     2.  Instrument placed vertically on the center of the cornea.
     3.  A weighted plunger (5.5 g initially) indents the cornea.
     4.  The reading on the scale is converted to mmHg using a conversion table (Friedenwald nomogram).
     5.  If the scale reading is < 3, heavier weights (7.5 g, 10 g, or 15 g) are added.
 *   **Sources of Error:**
-    *   **[[Scleral Rigidity]] (Ocular Rigidity):** The resistance of the coats of the eye to stretching.
+    *   **Scleral Rigidity (Ocular Rigidity):** The resistance of the coats of the eye to stretching.
         *   **Low Scleral Rigidity:** (e.g., High [[myopia]], Miotics, Cholinesterase inhibitors, retinal detachment surgery). Result: **False Low IOP**.
         *   **High Scleral Rigidity:** (e.g., High [[hypermetropia]], scleral buckling). Result: **False High IOP**.
 
@@ -53,7 +52,7 @@ Based on the principle that a plunger will indent a soft eye more than a hard ey
 > Image of Schiotz tonometer placed on the cornea showing the plunger and scale
 
 #### 3. Applanation Tonometry
-This is the most accurate method. It is based on the **[[Imbert-Fick law]]**.
+This is the most accurate method. It is based on the **Imbert-Fick law**.
 *   **Principle:** $P = F/A$
     *   **P** = Pressure inside the sphere.
     *   **F** = Force required to flatten the surface.
@@ -65,7 +64,7 @@ This is the most accurate method. It is based on the **[[Imbert-Fick law]]**.
 
 | Type | Examples | Key Features |
 | :--- | :--- | :--- |
-| **Variable Force** (Fixed Area) | **[[Goldmann Applanation Tonometer]] (GAT)**, Perkins | The force required to flatten a fixed area (3.06 mm) is measured. **This is the Gold Standard.** |
+| **Variable Force** (Fixed Area) | **Goldmann Applanation Tonometer (GAT)**, Perkins | The force required to flatten a fixed area (3.06 mm) is measured. **This is the Gold Standard.** |
 | **Variable Area** (Fixed Force) | Maklakov | The area flattened by a fixed weight is measured (Obsolete). |
 
 ---
@@ -73,9 +72,9 @@ This is the most accurate method. It is based on the **[[Imbert-Fick law]]**.
 ### Goldmann Applanation Tonometer (GAT)
 This is the **Gold Standard** for IOP measurement.
 
-*   **Components:** Mounted on a [[slit lamp]]. Consists of a double prism (biprism) tip.
+*   **Components:** Mounted on a slit lamp. Consists of a double prism (biprism) tip.
 *   **Procedure:**
-    1.  Anaesthetize cornea and stain tear film with **[[fluorescein]]** strip.
+    1.  Anaesthetize cornea and stain tear film with **fluorescein** strip.
     2.  Use **Cobalt Blue filter** on the slit lamp.
     3.  The biprism touches the apex of the cornea.
     4.  The prism splits the view into two semi-circles (mires).
@@ -91,9 +90,9 @@ This is the **Gold Standard** for IOP measurement.
 > Illustration of Goldmann Mires. 1. Correct alignment (inner edges touching). 2. Too much pressure (overlap). 3. Too little pressure (gap between mires)
 
 **Sources of Error in GAT:**
-*   **[[Central Corneal Thickness]] (CCT):**
+*   **Central Corneal Thickness (CCT):**
     *   **Thick Cornea:** False **High** IOP (e.g., Corneal edema, scarring).
-    *   **Thin Cornea:** False **Low** IOP (e.g., Post-[[LASIK]], PRK, Keratoconus).
+    *   **Thin Cornea:** False **Low** IOP (e.g., Post-LASIK, PRK, Keratoconus).
     *   *Correction:* 1 mmHg correction roughly for every 10 microns deviation from normal CCT (approx 540-550 microns).
 *   **Astigmatism:** If > 3 Diopters, the biprism must be rotated.
 *   **Breath holding/Valsalva:** Increases venous pressure $\rightarrow$ False High IOP.
@@ -135,19 +134,56 @@ This is the **Gold Standard** for IOP measurement.
 
 | Clinical Scenario | Preferred Tonometer |
 | :--- | :--- |
-| **Gold Standard / Routine** | **[[Goldmann Applanation Tonometer]]** |
-| **Bedridden / Anesthesia / Children** | [[Perkins tonometer]] |
-| **Mass Screening / Camps** | [[Non-contact tonometer]] (Air-puff) |
+| **Gold Standard / Routine** | **Goldmann Applanation Tonometer** |
+| **Bedridden / Anesthesia / Children** | Perkins tonometer |
+| **Mass Screening / Camps** | Non-contact tonometer (Air-puff) |
 | **Irregular / Scarred Cornea** | Mackay-Marg or Tono-Pen |
-| **Post-Refractive Surgery (LASIK)** | Pascal [[Dynamic Contour Tonometer]] |
-| **Self-monitoring / Home use** | [[Rebound tonometer]] (Icare) |
+| **Post-Refractive Surgery (LASIK)** | Pascal Dynamic Contour Tonometer |
+| **Self-monitoring / Home use** | Rebound tonometer (Icare) |
 
 ### Clinical Implications of CCT (Pachymetry)
-*   **[[Pachymetry]]** is the measurement of corneal thickness.
+*   **Pachymetry** is the measurement of corneal thickness.
 *   **Normal CCT:** ~540 microns.
 *   **Glaucoma Assessment:** CCT is an independent risk factor for glaucoma progression.
     *   A patient with **thin corneas** may have a "normal" GAT reading (e.g., 16 mmHg) but actual pressure might be higher (e.g., 20 mmHg), risking under-diagnosis of glaucoma.
-    *   A patient with **thick corneas** may have a "high" GAT reading (e.g., 24 mmHg) but actual pressure is normal, leading to a diagnosis of [[Ocular Hypertension]].
+    *   A patient with **thick corneas** may have a "high" GAT reading (e.g., 24 mmHg) but actual pressure is normal, leading to a diagnosis of Ocular Hypertension.
 
 ---
-**Previous:** [[Examination of Angle of Anterior Chamber]]  **Next:** [[Examination of Lacrimal System]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

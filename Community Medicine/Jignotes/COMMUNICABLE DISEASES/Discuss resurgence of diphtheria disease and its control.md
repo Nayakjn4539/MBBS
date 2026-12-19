@@ -1,12 +1,12 @@
 ---
 status: pending
-tags: [diphtheria, communicable_diseases, DPT_vaccine, epidemiology, disease_control]
+tags: []
 subject: Community Medicine
 topic: COMMUNICABLE DISEASES
 up: 145
 ---
 
-# [[COMMUNICABLE DISEASES]] > Discuss resurgence of diphtheria disease and its control
+# Discuss resurgence of diphtheria disease and its control
 
 ### Resurgence of Diphtheria
 
@@ -21,13 +21,13 @@ The resurgence of diphtheria, particularly the shift in age distribution to olde
 4.  **Migration:** Movement of large groups of people (migration/displacement) facilitates the spread of infection.
 5.  **Reduced Natural Immunity:** Improved socio-economic conditions lead to fewer skin infections (cutaneous diphtheria), which previously helped maintain natural herd immunity.
 
-> **Clinical Relevance:** A **[[Herd Immunity]]** of over 70% is required to prevent epidemic spread of diphtheria.
+> **Clinical Relevance:** A **[[Tetanus (General and Neonatal)|Herd Immunity]]** of over 70% is required to prevent epidemic spread of diphtheria.
 
 ---
 
 ### Control of Diphtheria
 
-Control measures must be targeted at the **[[Reservoir of Infection]]** (Cases and Carriers), interrupting transmission, and protecting the susceptible population.
+Control measures must be targeted at the **Reservoir of Infection** (Cases and Carriers), interrupting transmission, and protecting the susceptible population.
 
 #### 1. Management of Cases and Carriers
 
@@ -37,22 +37,22 @@ Control measures must be targeted at the **[[Reservoir of Infection]]** (Cases a
 
 **B. Isolation**
 *   **Strict Isolation:** Cases and suspected cases must be isolated, preferably in a hospital.
-*   **Duration:** Isolation should continue for at least **14 days** OR until **[[Two consecutive negative cultures]]** are obtained from nose and throat swabs taken 24 hours apart,.
+*   **Duration:** Isolation should continue for at least **14 days** OR until **Two consecutive negative cultures** are obtained from nose and throat swabs taken 24 hours apart.
 
 **C. Treatment**
 Treatment must not be delayed for laboratory confirmation.
 
 | Modality | Agent | Dose/Duration | Purpose |
 | :--- | :--- | :--- | :--- |
-| **Neutralization** | **[[Diphtheria Antitoxin]] (ADS)** | 20,000 – 100,000 Units (IM/IV) | Neutralize unbound toxin circulating in blood. **Crucial step.** |
-| **Antibiotics** | **[[Penicillin]]** (Procaine) | 600,000 units IM daily x 10 days | Eliminate organism, stop toxin production, prevent carrier state. |
+| **Neutralization** | **Diphtheria Antitoxin (ADS)** | 20,000 – 100,000 Units (IM/IV) | Neutralize unbound toxin circulating in blood. **Crucial step.** |
+| **Antibiotics** | **[[Antibacterials that Inhibit Cell Wall Synthesis\|Penicillin]]** (Procaine) | 600,000 units IM daily x 10 days | Eliminate organism, stop toxin production, prevent carrier state. |
 | **Alternative** | **[[Erythromycin]]** | 40 mg/kg/day x 10 days | For penicillin-allergic patients; highly effective for carriers. |
 
 > *Note: Before giving Antitoxin, always perform a sensitivity test (conjunctival or intradermal) to rule out hypersensitivity to horse serum.*
 
 **D. Management of Carriers**
 *   Carriers are a major source of infection.
-*   **Treatment:** 10-day course of oral **[[Erythromycin]]** is the drug of choice.
+*   **Treatment:** 10-day course of oral **Erythromycin** is the drug of choice.
 
 ---
 
@@ -74,7 +74,7 @@ Contacts are persons who have been in close association with a case. Management 
 
 #### 3. Community Control (Immunization)
 
-The only effective method for long-term control is **[[Active Immunization]]**.
+The only effective method for long-term control is **[[principles of immmunization|Active Immunization]]**.
 
 *   **Vaccine:** Diphtheria Toxoid (usually as DPT, Pentavalent, or Td).
 *   **National Immunization Schedule (India):**
@@ -96,4 +96,41 @@ The only effective method for long-term control is **[[Active Immunization]]**.
 *   **D** - **D**isinfection (Concurrent) / **D**PT Vaccine (Prevention)
 
 ---
-**Previous:** [[Universal precautions to prevent HIV]]  **Next:** [[Community Medicine/Jignotes/COMMUNICABLE DISEASES/Amoebiasis]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

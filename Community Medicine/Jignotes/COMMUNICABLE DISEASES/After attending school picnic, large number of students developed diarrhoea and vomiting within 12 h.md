@@ -1,16 +1,16 @@
 ---
 status: pending
-tags: [FoodPoisoning, EpidemicInvestigation, CommunicableDiseases, PointSourceEpidemic, AttackRate, CommunityMedicine]
+tags: []
 subject: Community Medicine
 topic: COMMUNICABLE DISEASES
 up: 190
 ---
 
-# [[COMMUNICABLE DISEASES]] > After attending school picnic, large number of students developed diarrhoea and vomiting within 12 hours. How will you investigate the problem?
+# After attending school picnic, large number of students developed diarrhoea and vomiting within 12 hours. How will you investigate the problem?
 
 ### Investigation of Food Poisoning Outbreak
 
-This scenario represents a **Common Source, Single Exposure Epidemic** (also known as a [[Point Source Epidemic]]), typically characteristic of **Food Poisoning**. Since the incubation period is short (within 12 hours), the likely agents are *Staphylococcus aureus*, *Bacillus cereus*, or *Clostridium perfringens*.
+This scenario represents a **Common Source, Single Exposure Epidemic** (also known as a Point Source Epidemic), typically characteristic of **Food Poisoning**. Since the incubation period is short (within 12 hours), the likely agents are *Staphylococcus aureus*, *Bacillus cereus*, or *Clostridium perfringens*.
 
 As a medical expert, I will investigate this outbreak using the standard 10 steps of epidemiological investigation, tailored to this specific event.
 
@@ -24,7 +24,7 @@ As a medical expert, I will investigate this outbreak using the standard 10 step
     *   **Food Samples:** Secure remnants of food served at the picnic. Send them in an ice box for bacteriological and chemical examination.
 
 ### **2. Confirmation of the Existence of an Epidemic**
-*   An [[epidemic]] is defined as the occurrence of cases clearly in excess of normal expectancy.
+*   An epidemic is defined as the occurrence of cases clearly in excess of normal expectancy.
 *   Since a "large number" of students are affected simultaneously after a common event (picnic) compared to the usual absence of such cases, the existence of an epidemic is **confirmed**.
 
 ### **3. Defining the Population at Risk**
@@ -42,7 +42,7 @@ As a medical expert, I will investigate this outbreak using the standard 10 step
 Describe the epidemic in terms of **Time, Place, and Person**.
 
 *   **Time (Epidemic Curve):**
-    *   Construct an [[Epidemic Curve]].
+    *   Construct an [[Investigation of an Epidemic|Epidemic Curve]].
     *   In this case, it will show a **sharp rise and sharp fall** within a narrow time interval, indicating a **Point Source Epidemic**.
     *   Determine the **Median Incubation Period** to narrow down the causative agent.
 
@@ -57,7 +57,7 @@ Describe the epidemic in terms of **Time, Place, and Person**.
 *In the table above (example), the sandwich has the highest difference in attack rates, making it the suspect vehicle.*
 
 *   **Place:**
-    *   Prepare a [[Spot Map]] showing the distribution of cases (e.g., did students from one specific bus or class get sick?).
+    *   Prepare a [[Presentation of Data|Spot Map]] showing the distribution of cases (e.g., did students from one specific bus or class get sick?).
 
 ### **6. Formulation of Hypothesis**
 Based on the analysis, formulate a hypothesis regarding:
@@ -114,7 +114,43 @@ The short incubation period (<12 hours) is the key clinical clue here.
 *   **F**urther investigation
 *   **R**eport writing
 
----
 
 ---
-**Previous:** [[Vaccination campaign against Measles and Rubella is going to start in a block. Prepare appropriate h]]  **Next:** [[Enumerate diseases under National Vector Borne Disease Control Programme (NVBDCP). Write down a brie]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

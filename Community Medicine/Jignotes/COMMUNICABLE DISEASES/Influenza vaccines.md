@@ -1,16 +1,14 @@
 ---
 status: pending
-tags: [Influenza, Vaccines, CommunicableDiseases, PreventiveMedicine, Immunization]
+tags: []
 subject: Community Medicine
 topic: COMMUNICABLE DISEASES
 up: 88
 ---
 
-# [[COMMUNICABLE DISEASES]] > Influenza vaccines
-
 ### Influenza Vaccines
 
-[[Influenza]] is an acute respiratory tract infection caused by the Influenza virus. Vaccination is the primary strategy for prevention during inter-pandemic periods and a key pillar of pandemic preparedness. Due to the unique ability of the virus to undergo [[Antigenic Drift]] (minor changes) and [[Antigenic Shift]] (major changes), vaccines must be updated annually.
+[[Influenza]] is an acute respiratory tract infection caused by the Influenza virus. Vaccination is the primary strategy for prevention during inter-pandemic periods and a key pillar of pandemic preparedness. Due to the unique ability of the virus to undergo Antigenic Drift (minor changes) and Antigenic Shift (major changes), vaccines must be updated annually.
 
 ### 1. Classification of Influenza Vaccines
 
@@ -62,7 +60,7 @@ WHO recommends vaccination for high-risk groups to prevent severe disease and de
 *   **Common (IIV):** Local soreness, redness, swelling at injection site (lasts 1–2 days). Mild fever, myalgia.
 *   **Common (LAIV):** Runny nose, nasal congestion, sore throat, cough (flu-like symptoms).
 *   **Serious (Rare):**
-    *   **[[Guillain-Barre Syndrome]] (GBS):** Very rare association with killed vaccines (approx. 1 excess case per million vaccinated).
+    *   **[[Poliomyelitis|Guillain-Barre Syndrome]] (GBS):** Very rare association with killed vaccines (approx. 1 excess case per million vaccinated).
     *   **Anaphylaxis:** Usually due to egg protein hypersensitivity.
 
 ### 6. Contraindications
@@ -70,7 +68,7 @@ WHO recommends vaccination for high-risk groups to prevent severe disease and de
 | Vaccine Type | Contraindications |
 | :--- | :--- |
 | **Inactivated (IIV)** | • Severe allergy to **Chicken Eggs** (Ovalbumin)<br>• History of severe reaction/anaphylaxis to previous dose<br>• History of **Guillain-Barre Syndrome (GBS)** within 6 weeks of previous flu vaccine<br>• Infants **< 6 months** of age<br>• Moderate-to-severe acute febrile illness (Defer vaccination) |
-| **Live Attenuated (LAIV)** | • **All contraindications of IIV** PLUS:<br>• **Immunocompromised** status (e.g., HIV, cancer)<br>• **Pregnancy**<br>• Children **< 2 years** and Adults **> 50 years**<br>• Children on long-term **Aspirin** therapy (Risk of [[Reye's Syndrome]])<br>• History of Asthma/Wheezing in children |
+| **Live Attenuated (LAIV)** | • **All contraindications of IIV** PLUS:<br>• **Immunocompromised** status (e.g., HIV, cancer)<br>• **Pregnancy**<br>• Children **< 2 years** and Adults **> 50 years**<br>• Children on long-term **Aspirin** therapy (Risk of [[Influenza\|Reye's Syndrome]])<br>• History of Asthma/Wheezing in children |
 
 **Clinical Relevance:**
 *   **Egg Allergy:** Most modern vaccines have very low egg protein. However, if a patient has a history of *severe* anaphylaxis to eggs, they should receive **Recombinant Influenza Vaccine** (which is egg-free) or be vaccinated in a medical setting equipped to manage anaphylaxis.
@@ -90,4 +88,41 @@ WHO recommends vaccination for high-risk groups to prevent severe disease and de
 > flowchart showing the classification of influenza vaccines into Inactivated (Whole, Split, Subunit) and Live Attenuated
 
 ---
-**Previous:** [[Congenital Rubella syndrome]]  **Next:** [[Diagnosis and prevention of Swine flu]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

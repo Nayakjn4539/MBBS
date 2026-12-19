@@ -6,37 +6,35 @@ topic: Communicable Diseases - Arthropod-Borne Infections
 up: 70
 ---
 
-# [[Communicable Diseases - Arthropod-Borne Infections]] > Kyasanur Forest Disease
-
 # Kyasanur Forest Disease (KFD)
 
-**Synonyms:** [[Monkey Fever]], Monkey Disease.
+**Synonyms:** Monkey Fever, Monkey Disease.
 
 **Definition:** KFD is a tick-borne viral hemorrhagic fever endemic to the Karnataka state in India. It was first identified in 1957 in the Kyasanur Forest of Shimoga district.
 
 ### 1. Epidemiological Determinants
 
 **A. Agent Factors**
-*   **Agent:** [[KFD virus]] (KFDV).
+*   **Agent:** KFD virus (KFDV).
 *   **Family:** Flaviviridae (Genus: *Flavivirus*). Formerly classified as Group B Arbovirus/Togavirus.
 *   **Group:** It belongs to the Russian Spring-Summer Encephalitis (RSSE) complex.
 *   **Biosafety Level:** It is a Biosafety Level 4 pathogen.
 
 **B. Host Factors**
-*   **Reservoir Hosts:** Small mammals like [[rats]], [[squirrels]] (porcupines), and shrews. They maintain the virus in nature.
-*   **Amplifying Hosts:** [[Monkeys]] (specifically the Black-faced Langur and Red-faced Bonnet monkey).
+*   **Reservoir Hosts:** Small mammals like rats, squirrels (porcupines), and shrews. They maintain the virus in nature.
+*   **Amplifying Hosts:** Monkeys (specifically the Black-faced Langur and Red-faced Bonnet monkey).
     *   *Clinical Relevance:* Monkey deaths are often the first sign of an outbreak (Sentinels). Hence, it is called "Monkey Disease".
 *   **Maintenance Host for Vectors:** Cattle. They provide blood meals for ticks causing a population explosion of vectors but play *no part* in virus maintenance.
 *   **Accidental/Dead-end Host:** Man. Humans do not play a role in transmission (No human-to-human spread).
 *   **Risk Group:** Forest workers, cultivators, and those gathering firewood (Occupational hazard).
 
 **C. Environmental Factors**
-*   **Season:** Epidemics usually coincide with the dry months (January to June) which correlates with human activity in forests and peak [[nymphal activity]] of ticks.
+*   **Season:** Epidemics usually coincide with the dry months (January to June) which correlates with human activity in forests and peak nymphal activity of ticks.
 *   **Location:** Endemic in districts of Karnataka (Shimoga, North/South Kannada, Chikamagaluru) and adjoining areas.
 
 ### 2. Vector and Transmission
 
-*   **Vector:** Hard Ticks of the genus **[[Haemaphysalis]]**.
+*   **Vector:** Hard Ticks of the genus **Haemaphysalis**.
     *   **Specific Species:** *Haemaphysalis spinigera* (Main vector), *H. turtura*.
 *   **Infective Stage:** Nymphal stage of the tick (most active human biters).
 *   **Mode of Transmission:**
@@ -62,7 +60,7 @@ up: 70
 
 **Phase II: Meningoencephalitic Phase**
 *   Return of fever.
-*   Signs of [[meningoencephalitis]]: Severe headache, neck rigidity, mental disturbance, coarse tremors, and abnormal reflexes.
+*   Signs of [[Acute Bacterial Meningitis|meningoencephalitis]]: Severe headache, neck rigidity, mental disturbance, coarse tremors, and abnormal reflexes.
 *   **Case Fatality Rate:** 5% to 10%.
 
 ### 5. Diagnosis
@@ -107,8 +105,43 @@ up: 70
 **Vector:**
 *   **H**aemaphysalis **S**pinigera = **H**igh **S**peed tick (Rapid spread in monkeys)
 
----
-tags: #KyasanurForestDisease #Arbovirus #Zoonosis #Haemaphysalis #CommunicableDiseases #PublicHealth #MonkeyFever #Flavivirus
 
 ---
-**Previous:** [[Japanese Encephalitis]]  **Next:** [[Leishmaniasis]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

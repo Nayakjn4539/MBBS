@@ -1,22 +1,20 @@
 ---
 status: pending
-tags: [Siderosis, Chalcosis, Ocular_Trauma, Intraocular_Foreign_Body, Sunflower_Cataract, Kayser_Fleischer_Ring, Ophthalmology]
+tags: []
 subject: Ophthalmology
 topic: Ocular Injuries
 up: 234
 ---
 
-# [[Ocular Injuries]] > Siderosis and Chalcosis Bulbi
-
 # Siderosis and Chalcosis Bulbi
 
-When an **[[Intraocular Foreign Body]] (IOFB)** is retained within the eye, the tissue reaction depends largely on the chemical nature of the foreign body. While inert substances (glass, plastic, gold) may cause no reaction, metallic foreign bodies undergo specific chemical reactions causing ocular toxicity.
+When an **Intraocular Foreign Body (IOFB)** is retained within the eye, the tissue reaction depends largely on the chemical nature of the foreign body. While inert substances (glass, plastic, gold) may cause no reaction, metallic foreign bodies undergo specific chemical reactions causing ocular toxicity.
 
 ---
 
 ## 1. Siderosis Bulbi (Iron Toxicity)
 
-**Definition:** [[Siderosis Bulbi]] refers to the degenerative changes produced by an iron or steel foreign body retained inside the eyeball.
+**Definition:** [[Perforating and Penetrating Injuries#Siderosis Bulbi|Siderosis Bulbi]] refers to the degenerative changes produced by an iron or steel foreign body retained inside the eyeball.
 
 ### Pathophysiology
 *   **Dissociation:** The iron particle undergoes **electrolytic dissociation** by the current of rest.
@@ -32,24 +30,24 @@ When an **[[Intraocular Foreign Body]] (IOFB)** is retained within the eye, the 
 
 **2. Iris (Heterochromia)**
 *   **Discoloration:** The iris is first stained greenish and later turns **reddish-brown**.
-*   **[[Heterochromia Iridis]]:** This leads to hyperpigmentation of the affected eye (unlike Fuch’s uveitis where the affected eye is hypochromic).
+*   **Heterochromia Iridis:** This leads to hyperpigmentation of the affected eye (unlike Fuch’s uveitis where the affected eye is hypochromic).
 
 **3. Retina**
-*   **Pigmentary Degeneration:** The retina develops pigmentary degeneration resembling **[[Retinitis Pigmentosa]]**.
+*   **Pigmentary Degeneration:** The retina develops pigmentary degeneration resembling **[[Retinitis Pigmentosa and Night Blindness|Retinitis Pigmentosa]]**.
 *   **Vascular Changes:** There may be sclerosis of retinal vessels.
 
 **4. Glaucoma**
 *   **Secondary Open-Angle Glaucoma:** Occurs due to degenerative changes and iron deposition in the **trabecular meshwork**.
 
 ### Diagnosis
-*   **[[Electroretinography]] (ERG):** Shows progressive **attenuation of the b-wave** over time. This indicates retinal toxicity.
+*   **Electroretinography (ERG):** Shows progressive **attenuation of the b-wave** over time. This indicates retinal toxicity.
 *   **Staining:** **Prussian Blue reaction** is used to stain iron deposits.
 
 ---
 
 ## 2. Chalcosis Bulbi (Copper Toxicity)
 
-**Definition:** [[Chalcosis]] refers to specific ocular changes produced by a **copper alloy** (e.g., brass or bronze) foreign body.
+**Definition:** Chalcosis refers to specific ocular changes produced by a **copper alloy** (e.g., brass or bronze) foreign body.
 
 > **Clinical Note:** **Pure copper** causes a violent **suppurative reaction** (endophthalmitis/panophthalmitis) leading to shrinkage of the globe. Only copper **alloys** (<85% copper) cause Chalcosis.
 
@@ -60,11 +58,11 @@ When an **[[Intraocular Foreign Body]] (IOFB)** is retained within the eye, the 
 
 ### Clinical Features
 **1. Cornea**
-*   **[[Kayser-Fleischer Ring]] (K-F Ring):** A golden-brown ring formed due to deposition of copper in the peripheral parts of **Descemet’s membrane**.
+*   **Kayser-Fleischer Ring (K-F Ring):** A golden-brown ring formed due to deposition of copper in the peripheral parts of **Descemet’s membrane**.
 *   *Note:* This is clinically identical to the ring seen in [[Wilson's Disease]] (Hepatolenticular degeneration).
 
 **2. Lens**
-*   **[[Sunflower Cataract]]:** Deposition of copper under the **posterior capsule** of the lens.
+*   **Sunflower Cataract:** Deposition of copper under the **posterior capsule** of the lens.
 *   **Appearance:** It appears brilliant golden-green and is arranged like the petals of a sunflower.
 
 > [!warning] Diagram Alert
@@ -107,4 +105,41 @@ When an **[[Intraocular Foreign Body]] (IOFB)** is retained within the eye, the 
         *   **Non-Magnetic FB (Copper):** Removed via Pars Plana Vitrectomy (PPV) using forceps.
 
 ---
-**Previous:** [[Intraocular Foreign Bodies]]  **Next:** [[Chemical Injuries]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

@@ -1,27 +1,26 @@
 ---
 status: pending
-tags: [OralRehydrationTherapy, ORS, Diarrhea, Dehydration, PublicHealth, CommunicableDiseases, Pediatrics]
+tags: []
 subject: Community Medicine
 topic: COMMUNICABLE DISEASES
 up: 103
 ---
 
-# [[COMMUNICABLE DISEASES]] > Oral Rehydration Therapy
 
 # Oral Rehydration Therapy (ORT)
 
-[[Oral Rehydration Therapy]] (ORT) is the administration of fluid by mouth to prevent or treat dehydration caused by diarrhea. It is considered one of the major public health breakthroughs of the 20th century because it is simple, inexpensive, and highly effective.
+Oral Rehydration Therapy (ORT) is the administration of fluid by mouth to prevent or treat dehydration caused by diarrhea. It is considered one of the major public health breakthroughs of the 20th century because it is simple, inexpensive, and highly effective.
 
 ### **Physiological Basis (Mechanism)**
 ORT is based on the principle of **Coupled Transport of Sodium and Glucose**.
 *   Absorption of sodium across the intestinal mucosa is greatly enhanced if administered with glucose (2% concentration).
-*   Water follows passively due to the osmotic gradient created by the absorption of sodium and glucose, thus correcting the fluid deficit,.
+*   Water follows passively due to the osmotic gradient created by the absorption of sodium and glucose, thus correcting the fluid deficit.
 
 ---
 
 ### **Composition of WHO Oral Rehydration Salts (ORS)**
 
-The current standard is the **[[Low Osmolarity ORS]] (Reduced Osmolarity ORS)**. The older formula (Standard ORS) had a total osmolarity of 311 mmol/L, but the new formula (245 mmol/L) reduces stool output by 20% and vomiting by 30%,.
+The current standard is the **[[Low Osmolarity ORS]] (Reduced Osmolarity ORS)**. The older formula (Standard ORS) had a total osmolarity of 311 mmol/L, but the new formula (245 mmol/L) reduces stool output by 20% and vomiting by 30%.
 
 | Component | Quantity (grams/Liter) | Molar Concentration (mmol/Liter) |
 | :--- | :--- | :--- |
@@ -34,14 +33,14 @@ The current standard is the **[[Low Osmolarity ORS]] (Reduced Osmolarity ORS)**.
 
 **Why Citrate instead of Bicarbonate?**
 Earlier formulas used Sodium Bicarbonate. Trisodium Citrate is now used because:
-1.  It makes the product **more stable** (longer shelf life),.
+1.  It makes the product **more stable** (longer shelf life).
 2.  It reduces stool output (direct effect on intestinal absorption).
 3.  It corrects metabolic acidosis.
 
 **Preparation:**
 *   Dissolve the contents of one packet in **1 Liter** of clean drinking water.
 *   Do not boil the solution after preparation.
-*   Use within **24 hours**; discard any remaining solution,.
+*   Use within **24 hours**; discard any remaining solution.
 
 **> [!warning] Diagram Alert
 > Flowchart showing the steps of mixing ORS powder in 1 liter of water and stirring**
@@ -57,9 +56,9 @@ Earlier formulas used Sodium Bicarbonate. Trisodium Citrate is now used because:
 
 2.  **ReSoMal (Rehydration Solution for Malnourished):**
     *   Used specifically for children with **Severe Acute Malnutrition (SAM)**.
-    *   Has **lower sodium** (45 mmol/L) and higher potassium (40 mmol/L) compared to standard ORS to prevent sodium overload and heart failure in malnourished children,.
+    *   Has **lower sodium** (45 mmol/L) and higher potassium (40 mmol/L) compared to standard ORS to prevent sodium overload and heart failure in malnourished children.
 
-3.  **[[Super ORS]]:**
+3.  **Super ORS:**
     *   Uses complex substrates like **rice powder/starch**, glycine, or alanine instead of glucose.
     *   **Benefit:** Provides more calories and further reduces stool volume by 25%.
 
@@ -93,7 +92,7 @@ The treatment is based on the degree of dehydration, classified into three plans
 
 **2. Plan B: Treat Some Dehydration (at Health Facility)**
 *   **Goal:** Correct dehydration using ORS.
-*   **Dose:** **75 ml/kg** of ORS given over **4 hours**,.
+*   **Dose:** **75 ml/kg** of ORS given over **4 hours**.
 *   If weight is unknown, use age-based estimates.
 *   Reassess after 4 hours. If signs of severe dehydration appear, shift to Plan C. If no signs, shift to Plan A.
 
@@ -103,18 +102,18 @@ The treatment is based on the degree of dehydration, classified into three plans
 *   **Fluid of Choice:** **Ringer’s Lactate** (preferred) or Normal Saline.
 *   **Dosage:** Total **100 ml/kg**.
     *   *Infants (<12 months):* Give 30 ml/kg in 1 hour + 70 ml/kg in 5 hours (Total 6 hours).
-    *   *Older Children:* Give 30 ml/kg in 30 mins + 70 ml/kg in 2.5 hours (Total 3 hours),.
+    *   *Older Children:* Give 30 ml/kg in 30 mins + 70 ml/kg in 2.5 hours (Total 3 hours).
 *   *Note:* Start ORS (5 ml/kg/hr) as soon as the patient can drink.
 
 ---
 
 ### **Adjuncts to ORT**
 
-*   **[[Zinc Supplementation]]:**
+*   **[[Acute Diarrhoeal Diseases|Zinc Supplementation]]:**
     *   Recommended for all children with diarrhea > 2 months old.
     *   **Dose:** 20 mg/day for children > 6 months; 10 mg/day for infants 2–6 months.
     *   **Duration:** 14 days.
-    *   **Benefit:** Reduces duration/severity of episode and prevents recurrence for 2-3 months,.
+    *   **Benefit:** Reduces duration/severity of episode and prevents recurrence for 2-3 months.
 *   **Antibiotics:** Not routine. Only for Cholera, Shigella dysentery, Amoebiasis, or Giardiasis.
 
 ### **Mnemonics**
@@ -131,4 +130,41 @@ The treatment is based on the degree of dehydration, classified into three plans
     *   **S**kin pinch (Slow/Very slow)
 
 ---
-**Previous:** [[Guidelines for assessing dehydration following diarrhoea]]  **Next:** [[Primary prevention in Diarrheal diseases]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

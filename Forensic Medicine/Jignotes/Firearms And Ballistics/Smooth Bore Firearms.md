@@ -1,16 +1,16 @@
 ---
 status: pending
-tags: [smooth_bore_firearms, shotgun, ballistics, choking, paradox_gun, balling_of_shot, forensic_ballistics, wound_ballistics, medicolegal_autopsy, range_of_fire]
+tags: []
 subject: Forensic Medicine
 topic: Firearms And Ballistics
 up: 92
 ---
 
-# [[Firearms And Ballistics]] > Smooth Bore Firearms
+# Smooth Bore Firearms
 
 ### Smooth Bore Firearms (Shotguns)
 
-Smooth bore firearms are weapons where the interior of the barrel (bore) is smooth and lacks rifling grooves. The most common example is the [[Shotgun]]. These weapons are designed to fire multiple small projectiles (pellets/shots) or a single large lead projectile (slug) at relatively low velocities compared to rifles.
+Smooth bore firearms are weapons where the interior of the barrel (bore) is smooth and lacks rifling grooves. The most common example is the Shotgun. These weapons are designed to fire multiple small projectiles (pellets/shots) or a single large lead projectile (slug) at relatively low velocities compared to rifles.
 
 #### Classification
 1.  **Mechanism of Loading:**
@@ -24,7 +24,7 @@ Smooth bore firearms are weapons where the interior of the barrel (bore) is smoo
     *   Pump action (Slide action).
     *   Bolt action.
     *   Semi-automatic (Autoloading).
-4.  **Improvised Weapons:** [[Country-made firearms]] (Katta) or Zip guns. Usually smooth bore, made from water pipes or steering columns.
+4.  **Improvised Weapons:** Country-made firearms (Katta) or Zip guns. Usually smooth bore, made from water pipes or steering columns.
 
 ---
 
@@ -47,7 +47,7 @@ A typical shotgun cartridge consists of:
 1.  **Case:** Paper or plastic tube with a brass base.
 2.  **Primer:** Center-fire percussion cap containing impact-sensitive explosive.
 3.  **Propellant:** Gunpowder (Black powder or Smokeless powder).
-4.  **[[Wad]]:** A disc of felt, cardboard, or plastic.
+4.  **Wad:** A disc of felt, cardboard, or plastic.
     *   **Functions:**
         *   Separates powder from pellets.
         *   Acts as a piston to seal gas behind the shot (Obturation).
@@ -119,7 +119,7 @@ The appearance of the wound depends heavily on the **Range of Firing**.
 
 *   **External:**
     *   Measure the diameter of the spread of pellets.
-    *   Check for [[Blackening]] (smoke) and [[Tattooing]] (unburnt powder).
+    *   Check for Blackening (smoke) and Tattooing (unburnt powder).
     *   Look for wad abrasions or wads stuck in the wound.
 *   **Internal:**
     *   **Lead Snowstorm:** X-ray finding showing multiple small radio-opaque shadows (pellets) scattered in the tissue.
@@ -128,4 +128,41 @@ The appearance of the wound depends heavily on the **Range of Firing**.
     *   **Pellets:** Recover as many as possible (but they cannot be matched to the barrel).
 
 ---
-**Previous:** [[Rifled Firearms]]  **Next:** [[Choking in Firearms]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

@@ -1,16 +1,13 @@
 ---
 status: pending
-tags: [organophosphates, toxicology, acetylcholinesterase, atropine, oximes, poisoning, forensic_medicine, autopsy, DUMBELS]
+tags: []
 subject: Forensic Medicine
 topic: Agricultural Poisons
 up: 239
 ---
 
-# [[Agricultural Poisons]] > Organophosphorus Compounds
-
-### **Organophosphorus Compounds (OPC)**
-
-[[Organophosphorus Compounds]] are the most common cause of suicidal and accidental poisoning in developing countries like India. They are widely used as insecticides and pesticides in agriculture. They are powerful inhibitors of the enzyme cholinesterase.
+# Organophosphorus Compounds
+Organophosphorus Compounds are the most common cause of suicidal and accidental poisoning in developing countries like India. They are widely used as insecticides and pesticides in agriculture. They are powerful inhibitors of the enzyme cholinesterase.
 
 ### **1. Classification**
 
@@ -24,7 +21,7 @@ They are classified based on their chemical structure and toxicity.
 
 ### **2. Mode of Action**
 
-*   **Mechanism:** OPs act by inhibiting the enzyme **[[Acetylcholinesterase]] (AChE)**.
+*   **Mechanism:** OPs act by inhibiting the enzyme **Acetylcholinesterase (AChE)**.
 *   **Pathophysiology:**
     1.  Normally, AChE breaks down [[Acetylcholine]] (ACh) into choline and acetic area at the synapse.
     2.  OP compounds phosphorylate the active site of AChE, forming a stable complex.
@@ -87,7 +84,7 @@ These occur due to accumulation at neuromuscular junctions and autonomic ganglia
 2.  **Smell:** Characteristic **Garlic-like smell** (due to Alkyl phosphates) or **Kerosene-like smell** (due to aromax solvent in Aryl phosphates).
 3.  **Biochemical Tests:**
     *   **Serum Cholinesterase (Pseudocholinesterase):** Decreased levels (sensitive but less specific).
-    *   **[[RBC Cholinesterase]] (True Cholinesterase):** Decreased levels (Specific indicator of nerve ending AChE).
+    *   **RBC Cholinesterase (True Cholinesterase):** Decreased levels (Specific indicator of nerve ending AChE).
 4.  **Atropine Challenge Test:**
     *   Administer **1-2 mg Atropine IV**.
     *   If signs of atropinization (dilated pupils, tachycardia, dry mouth) *do not* appear, it indicates OP poisoning.
@@ -106,7 +103,7 @@ These occur due to accumulation at neuromuscular junctions and autonomic ganglia
     *   **Endpoint of Atropinization:** Drying of bronchial secretions (Chest becomes clear), Dry mouth, Tachycardia (>110/min). *Note: Dilated pupils are NOT the primary endpoint.*
     *   **Maintenance:** Continue for 24-48 hours.
 
-2.  **[[Oximes]] (Specific Antidote / Reactivators):**
+2.  **Oximes (Specific Antidote / Reactivators):**
     *   **Examples:** Pralidoxime (PAM), Obidoxime.
     *   **Action:** They reactivate the phosphorylated cholinesterase enzyme.
     *   **Timing:** Must be given **early (within 24-36 hours)** before the enzyme undergoes "Aging".
@@ -139,4 +136,41 @@ These occur due to accumulation at neuromuscular junctions and autonomic ganglia
 *   **Cattle Poisoning:** Often used to kill cattle.
 
 ---
-**Previous:** [[Carbon Dioxide and Sewer Gas]]  **Next:** [[Carbamates and Organochlorines]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

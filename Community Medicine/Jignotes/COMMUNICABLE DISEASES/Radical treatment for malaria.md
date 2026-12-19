@@ -1,21 +1,19 @@
 ---
 status: pending
-tags: [malaria, radical_treatment, primaquine, communicable_diseases, NVBDCP, pharmacology, PSM]
+tags: []
 subject: Community Medicine
 topic: COMMUNICABLE DISEASES
 up: 111
 ---
-
-# [[COMMUNICABLE DISEASES]] > Radical treatment for malaria
 
 # Radical Treatment for Malaria
 
 ### **Concept and Definition**
 Radical treatment refers to the **complete elimination** of the malaria parasite from the body to achieve a total cure. It involves two simultaneous goals:
 1.  **Clinical Cure:** Elimination of erythrocytic (blood) stages to stop fever and symptoms.
-2.  **Radical Cure:** Elimination of **exo-erythrocytic** (liver) stages, specifically the dormant [[hypnozoites]] in *P. vivax* and *P. ovale*, to prevent **relapses**. It also includes gametocytocidal action to interrupt transmission,.
+2.  **Radical Cure:** Elimination of **exo-erythrocytic** (liver) stages, specifically the dormant hypnozoites in *P. vivax* and *P. ovale*, to prevent **relapses**. It also includes gametocytocidal action to interrupt transmission.
 
-> **Note:** Relapses are specific to [[Plasmodium vivax]] and [[Plasmodium ovale]] due to the persistence of hypnozoites in the liver,.
+> **Note:** Relapses are specific to [[Malaria|Plasmodium vivax]] and Plasmodium ovale due to the persistence of hypnozoites in the liver.
 
 ---
 
@@ -38,8 +36,8 @@ While *P. falciparum* does not have a relapse phase (no hypnozoites), radical tr
 
 | Drug | Dosage | Duration | Purpose |
 | :--- | :--- | :--- | :--- |
-| **[[Artemisinin-based Combination Therapy (ACT)]]** | **ACT-AL** (North East India) <br> **ACT-SP** (Rest of India) | 3 Days | Rapidly clears blood parasites, |
-| **[[Primaquine]]** | **0.75 mg/kg** body weight | **Single Dose** on Day 2 | Gametocytocidal action (Breaks transmission chain), |
+| **Artemisinin-based Combination Therapy (ACT)** | **ACT-AL** (North East India) <br> **ACT-SP** (Rest of India) | 3 Days | Rapidly clears blood parasites, |
+| **Primaquine** | **0.75 mg/kg** body weight | **Single Dose** on Day 2 | Gametocytocidal action (Breaks transmission chain), |
 
 *   **ACT-AL:** Artemether + Lumefantrine.
 *   **ACT-SP:** Artesunate + Sulfadoxine-Pyrimethamine.
@@ -51,32 +49,32 @@ While *P. falciparum* does not have a relapse phase (no hypnozoites), radical tr
 
 ### **3. Mixed Infections (_P. vivax_ + _P. falciparum_)**
 These cases should be treated as **Falciparum malaria** with full course of ACT, **PLUS** the 14-day course of Primaquine to clear *P. vivax* hypnozoites.
-*   **Regimen:** ACT (3 days) + Primaquine (0.25 mg/kg daily for **14 days**),.
+*   **Regimen:** ACT (3 days) + Primaquine (0.25 mg/kg daily for **14 days**).
 
 ---
 
 ### **Clinical Relevance & Contraindications**
 
-**[[Primaquine]]** is the game-changer for radical cure, but it comes with strict warnings:
+**Primaquine** is the game-changer for radical cure, but it comes with strict warnings:
 
 *   **Contraindications (Do NOT give Primaquine to):**
-    1.  **Pregnant Women:** Can cause hemolysis in the fetus,.
-    2.  **Infants:** Children under 1 year of age,.
-    3.  **G6PD Deficiency:** Patients with Glucose-6-Phosphate Dehydrogenase deficiency are at high risk of severe hemolysis (destruction of RBCs),.
+    1.  **Pregnant Women:** Can cause hemolysis in the fetus.
+    2.  **Infants:** Children under 1 year of age.
+    3.  **G6PD Deficiency:** Patients with Glucose-6-Phosphate Dehydrogenase deficiency are at high risk of severe hemolysis (destruction of RBCs).
 
 *   **Stop Signs:** Instruct patients to stop Primaquine immediately if they notice:
     *   Dark colored urine (Coca-cola colored).
     *   Yellow conjunctiva (Jaundice).
-    *   Bluish discoloration of lips (Cyanosis),.
+    *   Bluish discoloration of lips (Cyanosis).
 
 ---
 
 ### **Treatment in Pregnancy**
 Since Primaquine is contraindicated:
-*   **P. vivax:** Treat with **Chloroquine** only. Weekly chemoprophylaxis (suppressive treatment) with Chloroquine may be continued until delivery, after which radical cure with Primaquine can be given,.
+*   **P. vivax:** Treat with **Chloroquine** only. Weekly chemoprophylaxis (suppressive treatment) with Chloroquine may be continued until delivery, after which radical cure with Primaquine can be given.
 *   **P. falciparum:**
-    *   *1st Trimester:* **Quinine** salt,.
-    *   *2nd & 3rd Trimester:* **ACT** (Note: Primaquine is omitted),.
+    *   *1st Trimester:* **Quinine** salt.
+    *   *2nd & 3rd Trimester:* **ACT** (Note: Primaquine is omitted).
 
 ---
 
@@ -94,4 +92,41 @@ Since Primaquine is contraindicated:
 *   Prevents the **Return** (Relapse) of the fever.
 
 ---
-**Previous:** [[Surveillance in malaria]]  **Next:** [[Malaria Metric Measures]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

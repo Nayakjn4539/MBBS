@@ -1,12 +1,12 @@
 ---
 status: pending
-tags: [professional_secrecy, privileged_communication, medical_ethics, professional_misconduct, medical_negligence, notifiable_diseases, HIV_ethics, legal_procedure]
+tags: []
 subject: Forensic Medicine
 topic: Medical Law And Ethics
 up: 16
 ---
 
-# [[Medical Law And Ethics]] > Privileged Communication and Professional Secrecy
+# Privileged Communication and Professional Secrecy
 
 ### Professional Secrecy (Medical Confidentiality)
 
@@ -48,14 +48,14 @@ It is the *exception* to the rule of Professional Secrecy. Here, the doctor disc
 A doctor can (or must) disclose confidential information under the following circumstances:
 
 #### 1. Statutory Requirements (Compulsory by Law)
-*   **Notifiable Diseases:** The doctor is bound to inform [[Public Health Authorities]] about cases of infectious diseases (e.g., Cholera, Plague, Smallpox, HIV, COVID-19) to prevent epidemics.
+*   **Notifiable Diseases:** The doctor is bound to inform Public Health Authorities about cases of infectious diseases (e.g., Cholera, Plague, Smallpox, HIV, COVID-19) to prevent epidemics.
 *   **Vital Statistics:** Notification of births and deaths (Registration of Births and Deaths Act).
 *   **Suspected Crime:** Under **Section 39 CrPC**, a person (including a doctor) aware of specific serious crimes (e.g., murder, dacoity) is legally bound to inform the police/magistrate. Failure to do so is punishable under **Section 176 IPC**.
 *   **Food Poisoning:** Must be reported to health authorities.
 
 #### 2. Public Interest / Safety of Others
 *   **Unfit Personnel:** If a person holding a job involving public safety (e.g., bus driver, pilot, train engine driver) suffers from a condition making them unfit (e.g., epilepsy, color blindness, severe hypertension, drug addiction), the doctor must inform the employer if the patient refuses to stop working.
-*   **Venereal/Communicable Diseases:** If a patient with a sexually transmitted disease (e.g., Syphilis, [[HIV]]) intends to marry or infect an ignorant partner, the doctor may inform the partner/parents to prevent the spread of infection. (Supreme Court of India has ruled that "Right to Life" of the partner overrides "Right to Confidentiality" of the patient).
+*   **Venereal/Communicable Diseases:** If a patient with a sexually transmitted disease (e.g., Syphilis, [[HIV  AIDS|HIV]]) intends to marry or infect an ignorant partner, the doctor may inform the partner/parents to prevent the spread of infection. (Supreme Court of India has ruled that "Right to Life" of the partner overrides "Right to Confidentiality" of the patient).
 
 #### 3. Interest of the Patient
 *   **Mentally Ill/Minors:** If a patient is a minor or suffering from insanity/suicidal tendencies, the doctor should inform parents/guardians to ensure proper care and prevent self-harm.
@@ -91,7 +91,7 @@ A doctor can (or must) disclose confidential information under the following cir
 
 1.  **Witness Immunity:** A doctor is immune from lawsuits for libel or slander (defamation) regarding statements made in the witness box in a court of law.
 2.  **Section 202 IPC:** Intentional omission to give information of an offense by a person bound to inform is punishable (e.g., hiding a homicidal poisoning case).
-3.  **HIV/AIDS:** The [[Medical Council of India]] and courts permit disclosure to the spouse/partner if there is a risk of infection, provided the patient has been counseled and refuses to inform the partner themselves.
+3.  **HIV/AIDS:** The Medical Council of India and courts permit disclosure to the spouse/partner if there is a risk of infection, provided the patient has been counseled and refuses to inform the partner themselves.
 4.  **Negligence:** Failure to warn a third party of a dangerous patient (e.g., psychiatric patient threatening violence) can lead to liability for negligence (Tarasoff Rule principles).
 
 ---
@@ -110,4 +110,41 @@ A doctor can (or must) disclose confidential information under the following cir
 *   **D**iseases (Venereal diseases to spouse)
 
 ---
-**Previous:** [[Consent in Medical Practice]]  **Next:** [[Euthanasia and Physician Assisted Suicide]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

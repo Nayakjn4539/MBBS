@@ -1,14 +1,11 @@
 ---
 status: pending
-tags: [Vitamins, Nutrition, Xerophthalmia, Rickets, VitaminA, VitaminD, Micronutrients, PublicHealth]
+tags: []
 subject: Community medicine - kpark
 topic: Nutrition And Health
 up: 126
 ---
-
-# [[Nutrition And Health]] > Vitamins (Fat Soluble - A, D, E, K)
-
-### Vitamins (Fat Soluble - A, D, E, K)
+# Vitamins (Fat Soluble - A, D, E, K)
 
 Vitamins are organic compounds required by the body in very small amounts (micronutrients) for growth and maintenance of good health. They do not yield energy but enable the body to use other nutrients. They are broadly classified into **Fat Soluble** (A, D, E, K) and **Water Soluble** (B group and C).
 
@@ -20,7 +17,7 @@ Vitamins are organic compounds required by the body in very small amounts (micro
 
 #### Forms and Sources
 *   **Retinol (Pre-formed):** Found in animal foods.
-    *   *Sources:* Liver, eggs, butter, cheese, whole milk, fish and meat. **[[Fish liver oils]]** (Halibut, Cod, Shark) are the richest natural sources.
+    *   *Sources:* Liver, eggs, butter, cheese, whole milk, fish and meat. **Fish liver oils** (Halibut, Cod, Shark) are the richest natural sources.
 *   **Beta-Carotene (Pro-vitamin):** Found in plant foods; converted to retinol in the intestinal wall.
     *   *Sources:* Green leafy vegetables (Spinach, Amaranths), yellow/orange fruits and vegetables (Papaya, Mango, Pumpkin, Carrots).
 *   **Fortified Foods:** Vanaspati, milk.
@@ -109,7 +106,7 @@ Known as the **"Sunshin Vitamin"**, it acts more like a hormone than a vitamin.
 ### 3. Vitamin E (Tocopherol)
 
 #### Functions
-*   Potent **[[Antioxidant]]**: Prevents oxidation of Polyunsaturated Fatty Acids (PUFA) in cell membranes.
+*   Potent **Antioxidant**: Prevents oxidation of Polyunsaturated Fatty Acids (PUFA) in cell membranes.
 *   Maintains cell membrane integrity.
 *   Role in reproduction (anti-sterility factor in animals).
 
@@ -125,13 +122,10 @@ Known as the **"Sunshin Vitamin"**, it acts more like a hormone than a vitamin.
 ---
 
 ### 4. Vitamin K
-
 The "Coagulation" Vitamin (from German *Koagulation*).
-
 #### Forms
 *   **K1 (Phylloquinone):** Plants (Green leafy vegetables).
 *   **K2 (Menaquinone):** Synthesized by intestinal bacteria.
-
 #### Functions
 *   Essential cofactor for the synthesis of **[[Clotting Factors]]**:
     *   Factor II (Prothrombin)
@@ -139,15 +133,12 @@ The "Coagulation" Vitamin (from German *Koagulation*).
     *   Factor IX
     *   Factor X
 *   Stimulates production of these factors in the liver.
-
 #### Sources
 *   **Diet:** Fresh green vegetables (Spinach, Cabbage), cow's milk (richer than human milk).
 *   **Endogenous:** Synthesis by gut flora.
-
 #### Deficiency
 *   **Manifestation:** Prolonged prothrombin time, bleeding tendencies (hemorrhage).
 *   **Newborns:** High risk due to sterile gut (no bacteria), poor placental transfer, and low content in breast milk. causes **Hemorrhagic Disease of the Newborn**.
-
 #### Clinical Relevance: Prophylaxis
 *   **Newborns:** Single IM dose of Vitamin K (0.5 mg - 1.0 mg) is given at birth to prevent hemorrhagic disease.
 
@@ -163,4 +154,41 @@ The "Coagulation" Vitamin (from German *Koagulation*).
 | **K** | Phylloquinone | Green Leafy Veg | Blood Clotting | Hemorrhagic disease, Bleeding |
 
 ---
-**Previous:** [[Carbohydrates and Dietary Fiber]]  **Next:** [[Vitamins (Water Soluble - B Complex, C)]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

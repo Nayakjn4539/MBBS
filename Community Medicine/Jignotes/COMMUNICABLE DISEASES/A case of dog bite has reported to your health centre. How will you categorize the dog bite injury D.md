@@ -1,16 +1,16 @@
 ---
 status: pending
-tags: [Rabies, CommunicableDiseases, PreventiveMedicine, DogBiteManagement, VaccinationSchedules]
+tags: []
 subject: Community Medicine
 topic: COMMUNICABLE DISEASES
 up: 186
 ---
 
-# [[COMMUNICABLE DISEASES]] > A case of dog bite has reported to your health centre. How will you categorize the dog bite injury? Describe the local treatment of the wound. Discuss the various available schedules of anti-rabies treatment.
+# A case of dog bite has reported to your health centre. How will you categorize the dog bite injury? Describe the local treatment of the wound. Discuss the various available schedules of anti-rabies treatment.
 
 ### **Categorization of Dog Bite Injury**
 
-The management of a dog bite depends entirely on the **risk assessment**. The World Health Organization (WHO) and National Guidelines classify exposures into three categories based on the nature of contact with the suspect animal [[Rabies Exposure Categories]].
+The management of a dog bite depends entirely on the **risk assessment**. The World Health Organization (WHO) and National Guidelines classify exposures into three categories based on the nature of contact with the suspect animal Rabies Exposure Categories.
 
 | **Category** | **Type of Contact/Exposure** | **Risk Level** | **Recommended Post-Exposure Prophylaxis (PEP)** |
 | :--- | :--- | :--- | :--- |
@@ -40,7 +40,7 @@ Prompt local treatment is the **first line of defense** and can reduce the viral
 3.  **Suturing:**
     *   **Avoid suturing** immediately. Sutures can drive the virus deeper into tissues and nerves.
     *   If suturing is unavoidable (e.g., severe facial bleeding), it should be done **24–48 hours later**.
-    *   If suturing must be done immediately for cosmetic reasons, **infiltrate [[Rabies Immunoglobulin]] (RIG)** around the wound *before* applying loose sutures.
+    *   If suturing must be done immediately for cosmetic reasons, **infiltrate [[Rabies|Rabies Immunoglobulin]] (RIG)** around the wound *before* applying loose sutures.
 
 4.  **Additional Measures:**
     *   Administer **Tetanus Toxoid (TT)** if the patient is not fully immunized.
@@ -56,7 +56,7 @@ Prompt local treatment is the **first line of defense** and can reduce the viral
 
 ### **Schedules of Anti-Rabies Treatment (Vaccination)**
 
-[[Anti-Rabies Vaccine]] (ARV) stimulates the body to produce antibodies. Modern **Cell Culture Vaccines (CCV)** like Human Diploid Cell Vaccine (HDCV) or Purified Chick Embryo Cell Vaccine (PCECV) are used.
+Anti-Rabies Vaccine (ARV) stimulates the body to produce antibodies. Modern **Cell Culture Vaccines (CCV)** like Human Diploid Cell Vaccine (HDCV) or Purified Chick Embryo Cell Vaccine (PCECV) are used.
 
 #### **1. Intramuscular (IM) Regimens**
 The vaccine is injected into the **deltoid muscle** (adults) or anterolateral thigh (infants/children). *Never* give in the gluteal region (buttocks) as fat absorption is poor.
@@ -99,12 +99,48 @@ If a person has a documented history of complete pre-exposure or post-exposure v
 ### **Passive Immunization (For Category III)**
 For Category III bites, the vaccine takes 7-14 days to produce antibodies. To cover this "gap period," ready-made antibodies are needed.
 
-*   **[[Rabies Immunoglobulin]] (RIG):**
+*   **Rabies Immunoglobulin (RIG):**
     *   **Human RIG (HRIG):** Dose **20 IU/kg**. Safer but expensive.
     *   **Equine RIG (ERIG):** Dose **40 IU/kg**. Must test for sensitivity first.
     *   **Administration:** Infiltrate **as much as possible** locally into and around the wound. Inject any remainder IM at a site distant from the vaccine (gluteal region).
 
----
 
 ---
-**Previous:** [[Mention the objectives of RNTCP. Discuss the new protocol for diagnosing a case of pulmonary tubercu]]  **Next:** [[What are the cardinal signs of leprosy How will you classify & treat a case of leprosy according to]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

@@ -1,16 +1,16 @@
 ---
 status: pending
-tags: [thanatology, somatic_death, bichats_tripod, immediate_changes_after_death, forensic_medicine, primary_flaccidity, magnus_test]
+tags: []
 subject: Forensic Medicine
 topic: Thanatology
 up: 50
 ---
 
-# [[Thanatology]] > immmediate changes after death
+# immmediate changes after death
 
 ### **Immediate Changes After Death**
 
-The **immediate changes** appearing after death indicate [[somatic death]] (clinical death). These are signs produced by the complete and irreversible cessation of the vital functions of the body, often referred to as **Bichat's Tripod of Life**.
+The **immediate changes** appearing after death indicate somatic death (clinical death). These are signs produced by the complete and irreversible cessation of the vital functions of the body, often referred to as **Bichat's Tripod of Life**.
 
 The three components of the **Tripod of Life** are:
 1.  **Coma:** Cessation of brain function.
@@ -74,7 +74,7 @@ Immediately after somatic death, the muscles lose their tone.
 *   **Jaw Drop:** The lower jaw falls due to gravity.
 *   **Contact Flattening:** The muscles flatten over the areas of contact with the surface the body rests on.
 *   **Sphincter Relaxation:** May result in the voiding of urine and feces or emission of semen (especially in hanging).
-*   **Note:** During this stage, muscles may still respond to electrical or mechanical stimuli (molecular life persists). This stage lasts for **1–2 hours** until [[Rigor Mortis]] sets in.
+*   **Note:** During this stage, muscles may still respond to electrical or mechanical stimuli (molecular life persists). This stage lasts for **1–2 hours** until Rigor Mortis sets in.
 
 ---
 
@@ -97,10 +97,10 @@ Immediately after somatic death, the muscles lose their tone.
 ### **Medicolegal Importance**
 1.  **Certification of Death:** Physicians rely on these signs (no pulse, no breath, fixed pupils, flat ECG) to legally declare a person dead.
 2.  **Organ Transplantation:**
-    *   **Kidneys, Liver, Heart:** Must be harvested immediately after circulation stops (or during [[Brainstem death]] with ventilation support) before [[Molecular death]] sets in.
+    *   **Kidneys, Liver, Heart:** Must be harvested immediately after circulation stops (or during Brainstem death with ventilation support) before Molecular death sets in.
     *   **Cornea:** Can be removed up to **6 hours** after death.
     *   **Skin/Bone:** Can be removed up to **24-48 hours** after death.
-3.  **Prevention of Premature Burial:** Careful examination prevents misdiagnosis in cases of [[Suspended Animation]].
+3.  **Prevention of Premature Burial:** Careful examination prevents misdiagnosis in cases of Suspended Animation.
 
 ### **Mnemonic**
 **"3 C's"** of Immediate Changes:
@@ -114,4 +114,41 @@ Tests for Circulation: **"MID"** Night
 *   **D**iaphanous test.
 
 ---
-**Previous:** [[sudden death]]  **Next:** [[early changes after death]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

@@ -1,24 +1,23 @@
 ---
 status: pending
-tags: [SudecksOsteodystrophy, CRPS, ReflexSympatheticDystrophy, Orthopaedics, TraumaComplications, SpottyOsteoporosis, PainManagement]
+tags: []
 subject: Orthopaedics
 topic: General Orthopaedics
 up: 16
 ---
 
-# [[General Orthopaedics]] > Sudeck's Osteodystrophy
 
 # Sudeck's Osteodystrophy (Complex Regional Pain Syndrome)
 
 **Sudeck's Osteodystrophy**, commonly known today as **Complex Regional Pain Syndrome (CRPS)** Type 1, is a chronic, painful, and disabling condition characterized by pain out of proportion to the initial injury, accompanied by sensory, autonomic, and motor disturbances. It is a state of autonomic dysfunction.
 
 ### Synonyms
-*   [[Reflex Sympathetic Dystrophy]] (RSD)
-*   [[Complex Regional Pain Syndrome]] (CRPS) Type 1
-*   [[Causalgia]] (CRPS Type 2 - associated with nerve injury)
-*   [[Shoulder-Hand Syndrome]]
-*   [[Algodystrophy]]
-*   [[Sudeck's Atrophy]]
+*   Reflex Sympathetic Dystrophy (RSD)
+*   Complex Regional Pain Syndrome (CRPS) Type 1
+*   Causalgia (CRPS Type 2 - associated with nerve injury)
+*   Shoulder-Hand Syndrome
+*   Algodystrophy
+*   Sudeck's Atrophy
 
 ---
 
@@ -26,10 +25,10 @@ up: 16
 The condition is usually triggered by a noxious event, though the severity of the syndrome does not correlate with the severity of the trauma.
 
 *   **Trauma:** Often minor injuries, sprains, or crush injuries.
-*   **Fractures:** Most commonly associated with [[Colles' fracture]] (Distal radius fracture) and [[Fractures of the foot/ankle]].
+*   **Fractures:** Most commonly associated with Colles' fracture (Distal radius fracture) and Fractures of the foot/ankle.
 *   **Immobilization:** Tight casts or prolonged immobilization without active finger movements.
 *   **Surgery:** Post-operative complication (e.g., Carpal tunnel release).
-*   **Other causes:** [[Myocardial Infarction]], Stroke (CVA), Nerve injuries.
+*   **Other causes:** Myocardial Infarction, Stroke (CVA), Nerve injuries.
 *   **Psychological factors:** Anxiety and depression may predispose or exacerbate the condition.
 
 ### Pathogenesis
@@ -52,7 +51,7 @@ The clinical presentation typically evolves through three stages. The hallmark f
 *   **Pain:** Burning, throbbing, or aching. Often aggravated by movement or dependency.
 *   **Stiffness:** Progressive loss of joint motion.
 *   **Swelling:** Diffuse edema.
-*   **Sensory Changes:** [[Hyperesthesia]] (increased sensitivity) or [[Allodynia]] (pain from non-painful stimuli).
+*   **Sensory Changes:** Hyperesthesia (increased sensitivity) or Allodynia (pain from non-painful stimuli).
 
 #### Clinical Stages (Steinbrocker Classification)
 
@@ -79,7 +78,7 @@ Diagnosis is primarily **clinical**, based on history and physical examination.
 > [!warning] Diagram Alert
 > X-ray of hand showing Sudeck's atrophy - Note the patchy/spotty radiolucency in the carpal bones and meta-carpal heads
 
-#### 2. Bone Scan ([[Technetium-99m]])
+#### 2. Bone Scan (Technetium-99m)
 *   Shows **increased uptake** (hot spots) in the affected region due to increased blood flow and metabolic activity in the early phase.
 *   Highly sensitive for early diagnosis.
 
@@ -109,7 +108,7 @@ Treatment is prolonged and requires a multidisciplinary approach. **"Patience"**
 *   **Wax Baths:** For stiffness.
 
 #### 2. Pharmacological Therapy
-*   **Analgesics:** [[NSAIDs]], Opioids (limited use).
+*   **Analgesics:** NSAIDs, Opioids (limited use).
 *   **Corticosteroids:** Systemic steroids (e.g., Prednisolone) may help in acute inflammatory phases.
 *   **Anticonvulsants:** [[Gabapentin]] or Pregabalin for neuropathic pain.
 *   **Antidepressants:** Amitriptyline (Tricyclic antidepressants).
@@ -121,7 +120,7 @@ Treatment is prolonged and requires a multidisciplinary approach. **"Patience"**
 Used if conservative measures fail.
 *   **Stellate Ganglion Block:** For upper limb CRPS.
 *   **Lumbar Sympathetic Block:** For lower limb CRPS.
-*   **Regional Intravenous Block:** Using [[Guanethidine]] or Reserpine (Bier's block technique).
+*   **Regional Intravenous Block:** Using Guanethidine or Reserpine (Bier's block technique).
 
 #### 4. Surgical Intervention
 *   **Sympathectomy:** Surgical removal of sympathetic ganglia (rarely indicated now).
@@ -138,4 +137,41 @@ Features of CRPS:
 *   **P**ain (Burning, out of proportion)
 
 ---
-**Previous:** [[Myositis Ossificans]]  **Next:** [[Non-union of Fractures]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

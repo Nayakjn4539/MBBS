@@ -1,12 +1,10 @@
 ---
 status: pending
-tags: [Vitreous_Humour, Posterior_Vitreous_Detachment, Synchysis, Syneresis, Retinal_Detachment, Ophthalmology, Vitrectomy]
+tags: []
 subject: Ophthalmology
 topic: Diseases Of Vitreous
 up: 134
 ---
-
-# [[Diseases Of Vitreous]] > Dynamics of the vitreous humour
 
 # Dynamics of the Vitreous Humour
 
@@ -33,7 +31,7 @@ The vitreous is not uniformly attached to the surrounding structures. The streng
 
 | Site of Attachment | Strength | Clinical Significance |
 | :--- | :--- | :--- |
-| **[[Vitreous Base]]** | **Strongest** | 4mm zone straddling the [[Ora Serrata]]. Vitreous cannot be separated here without tearing the retina. |
+| **Vitreous Base** | **Strongest** | 4mm zone straddling the Ora Serrata. Vitreous cannot be separated here without tearing the retina. |
 | **Ligament of Weigert** | Strong (in youth) | Circular attachment to the posterior lens capsule. Weakens with age. |
 | **Optic Disc Margin** | Moderate/Weak | Separation causes **Weiss Ring** (a floater). |
 | **Macula/Fovea** | Weak | Traction here causes macular holes or edema. |
@@ -59,7 +57,7 @@ The vitreous is not uniformly attached to the surrounding structures. The streng
 ---
 
 ### 4. Pathological Dynamics: Aging and Degeneration
-The most significant dynamic process in the vitreous is **Syneresis** (collapse) and **Synchysis** (liquefaction), leading to [[Posterior Vitreous Detachment]] (PVD).
+The most significant dynamic process in the vitreous is **Syneresis** (collapse) and **Synchysis** (liquefaction), leading to Posterior Vitreous Detachment (PVD).
 
 #### A. Vitreous Liquefaction (Synchysis)
 *   **Mechanism:** With age, the delicate collagen-hyaluronic acid association breaks down.
@@ -72,7 +70,7 @@ The most significant dynamic process in the vitreous is **Syneresis** (collapse)
 *   This reduces the structural support provided to the posterior hyaloid membrane.
 
 #### C. Posterior Vitreous Detachment (PVD)
-*   **Definition:** Separation of the cortical vitreous (posterior hyaloid membrane) from the [[Internal Limiting Membrane]] (ILM) of the retina.
+*   **Definition:** Separation of the cortical vitreous (posterior hyaloid membrane) from the Internal Limiting Membrane (ILM) of the retina.
 *   **Mechanism:** Fluid from liquefied vitreous lacunae seeps through holes in the posterior hyaloid membrane or due to loss of retinal adherence, dissecting the interface between the vitreous cortex and the retina.
 *   **Sequence:** Usually begins in the perifoveal area and spreads to the optic disc.
 *   **Incidence:** Common > 65 years, high myopes, aphakics, and diabetics.
@@ -90,7 +88,7 @@ The most significant dynamic process in the vitreous is **Syneresis** (collapse)
 ### 5. Vitreoretinal Traction Dynamics
 The dynamics of the vitreous are crucial in the pathogenesis of retinal tears.
 *   **Dynamic Traction:** Saccadic eye movements create dynamic forces exerted by the vitreous gel on the retina at sites of strong adhesion (e.g., lattice degeneration, cystic tufts).
-*   **Static Traction:** Caused by contraction of membranes (e.g., in [[Proliferative Diabetic Retinopathy]]) independent of eye movement.
+*   **Static Traction:** Caused by contraction of membranes (e.g., in Proliferative Diabetic Retinopathy) independent of eye movement.
 *   **Consequence:** If the adhesion is stronger than the retina, the dynamic force causes a **Retinal Tear** (Rhegmatogenous), potentially leading to [[Retinal Detachment]].
 
 ---
@@ -111,4 +109,41 @@ In vitreoretinal surgery (Vitrectomy), the vitreous is replaced by substances th
 *   **Vitreous Hemorrhage:** Blood in the vitreous clots rapidly and organizes due to the collagen network, taking 4-8 weeks to absorb.
 
 ---
-**Previous:** [[Glaucoma Types table]]  **Next:** [[Vitreous Detachment]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

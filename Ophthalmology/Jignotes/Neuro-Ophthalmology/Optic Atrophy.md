@@ -1,21 +1,20 @@
 ---
 status: pending
-tags: [OpticAtrophy, NeuroOphthalmology, Glaucoma, RetinitisPigmentosa, OpticDisc, Papilledema]
+tags: []
 subject: Ophthalmology
 topic: Neuro-Ophthalmology
 up: 169
 ---
 
-# [[Neuro-Ophthalmology]] > Optic Atrophy
+# Neuro-Ophthalmology > Optic Atrophy
 
-# Optic Atrophy
 
-[[Optic Atrophy]] refers to the degeneration of the [[optic nerve]] fibers (axons), which occurs as an end result of any pathologic process that damages axons in the anterior visual system, i.e., from [[retinal ganglion cells]] to the [[lateral geniculate body]]. Although the nerve appears pale, the pallor is not due to the atrophy of nerve fibers themselves but due to the loss of vascularity (obliteration of capillaries).
+Optic Atrophy refers to the degeneration of the [[optic nerve]] fibers (axons), which occurs as an end result of any pathologic process that damages axons in the anterior visual system, i.e., from retinal ganglion cells to the [[lateral geniculate body]]. Although the nerve appears pale, the pallor is not due to the atrophy of nerve fibers themselves but due to the loss of vascularity (obliteration of capillaries).
 
 ### Clinical Features
 The ophthalmoscopic signs cannot always be correlated with the amount of vision loss, as a pale disc may still retain some vision.
 *   **Visual Loss:** Varies from slight impairment to total blindness.
-*   **Pupil:** Semi-dilated; direct light reflex is sluggish or absent. In unilateral cases, a [[Relative Afferent Pupillary Defect]] (RAPD) or [[Marcus Gunn Pupil]] is present.
+*   **Pupil:** Semi-dilated; direct light reflex is sluggish or absent. In unilateral cases, a Relative Afferent Pupillary Defect (RAPD) or Marcus Gunn Pupil is present.
 *   **Visual Fields:** Concentric contraction, sector defects, or scotomas depending on the cause.
 *   **Colour Vision:** Impairment is common; Red-Green defects are seen in optic nerve lesions, while Blue-Yellow defects are seen in retinal lesions.
 *   **Kestenbaum Index:** There is a decrease in the number of small blood vessels on the disc. The normal ratio of large to small vessels (4:10) is reduced (e.g., <7 small vessels).
@@ -30,14 +29,14 @@ Optic atrophy is classified based on ophthalmoscopic appearance into four main t
 4.  **Glaucomatous (Cavernous) Optic Atrophy**
 
 #### 1. Primary (Simple) Optic Atrophy
-This results from lesions proximal to the optic disc without antecedent [[papilledema]] or papillitis. The degeneration is orderly, with columnar gliosis replacing nerve fibers.
+This results from lesions proximal to the optic disc without antecedent [[Papilledema]] or papillitis. The degeneration is orderly, with columnar gliosis replacing nerve fibers.
 
 *   **Etiology:**
     *   **Demyelinating diseases:** [[Multiple Sclerosis]] (most common cause).
-    *   **Compressive lesions:** [[Pituitary tumors]], [[Craniopharyngioma]], Meningiomas.
+    *   **Compressive lesions:** Pituitary tumors, [[Pituitary Gland#Craniopharyngioma|Craniopharyngioma]], Meningiomas.
     *   **Trauma:** Avulsion or severance of the optic nerve.
     *   **Toxic/Nutritional:** Tobacco-alcohol amblyopia, Methyl alcohol, Ethambutol.
-    *   **Hereditary:** [[Leber's Hereditary Optic Neuropathy]] (LHON).
+    *   **Hereditary:** [[Mitochondrial DNA|Leber's Hereditary Optic Neuropathy]] (LHON).
     *   **Infections:** Tabes dorsalis (Neurosyphilis).
 
 *   **Ophthalmoscopic Features:**
@@ -49,12 +48,12 @@ This results from lesions proximal to the optic disc without antecedent [[papill
     *   **Surrounding Retina:** Normal.
 
 #### 2. Secondary (Post-Neuritic) Optic Atrophy
-This develops as a sequela to long-standing [[papilledema]] or [[papillitis]] (inflammation of the optic nerve head). The degeneration is associated with excessive gliosis.
+This develops as a sequela to long-standing Papilledema or papillitis (inflammation of the optic nerve head). The degeneration is associated with excessive gliosis.
 
 *   **Etiology:**
     *   Chronic Papilledema.
     *   Papillitis (Optic Neuritis affecting the disc).
-    *   Anterior Ischemic Optic Neuropathy ([[AION]]).
+    *   Anterior Ischemic Optic Neuropathy ([[Anterior Ischemic Optic Neuropathy|AION]]).
 
 *   **Ophthalmoscopic Features:**
     *   **Colour:** Dirty grey-white or dirty white.
@@ -65,10 +64,10 @@ This develops as a sequela to long-standing [[papilledema]] or [[papillitis]] (i
     *   **Surrounding Retina:** May show pigmentary changes (Macula may show pigmentary disturbance).
 
 #### 3. Consecutive Optic Atrophy
-This occurs following the destruction of ganglion cells secondary to degenerative or inflammatory lesions of the [[choroid]] or [[retina]] (Ascending optic atrophy).
+This occurs following the destruction of ganglion cells secondary to degenerative or inflammatory lesions of the choroid or [[Retina|retina]] (Ascending optic atrophy).
 
 *   **Etiology:**
-    *   [[Retinitis Pigmentosa]].
+    *   [[Retinitis Pigmentosa and Night Blindness|Retinitis Pigmentosa]].
     *   Diffuse Chorioretinitis.
     *   [[Central Retinal Artery Occlusion]] (CRAO).
     *   Pathological Myopia.
@@ -81,7 +80,7 @@ This occurs following the destruction of ganglion cells secondary to degenerativ
     *   **Surrounding Retina:** Shows pathology (e.g., bony spicules in Retinitis Pigmentosa).
 
 #### 4. Glaucomatous (Cavernous) Optic Atrophy
-This is caused by long-standing raised [[intraocular pressure]] (IOP). It is also known as **Schnabel's cavernous atrophy**.
+This is caused by long-standing raised intraocular pressure (IOP). It is also known as **Schnabel's cavernous atrophy**.
 
 *   **Pathology:** Degeneration of nerve fibers with negligible gliosis. Mucoid degeneration of glial cells leads to the formation of large caverns or lacunae filled with hyaluronic acid.
 *   **Ophthalmoscopic Features:**
@@ -117,8 +116,8 @@ Resulting from disc ischemia (other than glaucoma), such as in [[Giant Cell Arte
 2.  **Unilateral vs. Bilateral:**
     *   **Unilateral:** Suggests optic neuritis, trauma, or compressive lesions.
     *   **Bilateral:** Suggests toxic/nutritional causes, hereditary conditions (Leber's), or secondary to papilledema.
-3.  **[[Foster-Kennedy Syndrome]]:** Unilateral optic atrophy (due to direct tumor pressure, e.g., frontal lobe tumor) with contralateral papilledema (due to raised ICP).
-4.  **[[Pseudo-Foster Kennedy Syndrome]]:** Unilateral optic atrophy with contralateral disc edema due to Ischemic Optic Neuropathy (AION), not a tumor.
+3.  **Foster-Kennedy Syndrome:** Unilateral optic atrophy (due to direct tumor pressure, e.g., frontal lobe tumor) with contralateral papilledema (due to raised ICP).
+4.  **Pseudo-Foster Kennedy Syndrome:** Unilateral optic atrophy with contralateral disc edema due to Ischemic Optic Neuropathy (AION), not a tumor.
 
 ---
 ### Mnemonics
@@ -131,4 +130,41 @@ Resulting from disc ischemia (other than glaucoma), such as in [[Giant Cell Arte
     *   **C**onsecutive (RP)
 
 ---
-**Previous:** [[Papilledema]]  **Next:** [[Optic Nerve Tumours]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

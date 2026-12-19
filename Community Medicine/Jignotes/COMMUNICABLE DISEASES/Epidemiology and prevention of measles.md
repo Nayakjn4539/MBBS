@@ -1,12 +1,10 @@
 ---
 status: pending
-tags: [Measles, Rubeola, Immunization, KoplikSpots, ColdChain, CommunicableDiseases, SSPE, VitaminA]
+tags: []
 subject: Community Medicine
 topic: COMMUNICABLE DISEASES
 up: 58
 ---
-
-# [[COMMUNICABLE DISEASES]] > Epidemiology and prevention of measles
 
 # Epidemiology and Prevention of Measles
 
@@ -15,7 +13,7 @@ up: 58
 ### 1. Epidemiological Determinants
 
 #### A. Agent Factors
-*   **Agent:** RNA [[Paramyxovirus]] (Genus: Morbillivirus).
+*   **Agent:** RNA [[Measles|Paramyxovirus]] (Genus: Morbillivirus).
 *   **Source of Infection:** A case of measles. **Carriers are not known to occur**.
 *   **Infective Material:** Secretions of the nose, throat, and respiratory tract.
 *   **Communicability:** Highly infectious. The period of communicability is **4 days before and 5 days after** the appearance of the rash.
@@ -49,7 +47,7 @@ The natural history is divided into three stages:
 **1. Prodromal (Pre-eruptive) Stage:**
 *   Lasts until day 14.
 *   Characterized by **Fever**, **Coryza**, **Sneezing**, **Cough**, **Redness of eyes** (Conjunctivitis), and **Photophobia**.
-*   **[[Koplik's Spots]]:** Pathognomonic sign. Small bluish-white spots on a red base (like table salt crystals) appearing on the buccal mucosa opposite the first and second lower molars a day or two before the rash.
+*   **[[Measles\|Koplik's Spots]]:** Pathognomonic sign. Small bluish-white spots on a red base (like table salt crystals) appearing on the buccal mucosa opposite the first and second lower molars a day or two before the rash.
 
 **2. Eruptive Phase:**
 *   Typical dusky-red, **maculo-papular rash**.
@@ -60,7 +58,7 @@ The natural history is divided into three stages:
 *   Child loses weight and remains weak (anergy/loss of immunity).
 *   Reactivation of pulmonary tuberculosis may occur.
 
-> **Clinical Relevance:** Diagnosis is based on the typical rash and [[Koplik's spots]]. In febrile exanthem where cough and red eyes are absent, measles is unlikely.
+> **Clinical Relevance:** Diagnosis is based on the typical rash and Koplik's spots. In febrile exanthem where cough and red eyes are absent, measles is unlikely.
 
 ---
 
@@ -71,7 +69,7 @@ Complications occur in ~30% of cases.
 | :--- | :--- |
 | **Respiratory** | **[[Otitis media]]** (Most common in young children), Pneumonia (Most common cause of death), Laryngotracheobronchitis (Croup). |
 | **Gastrointestinal** | **Diarrhea** (Common in developing countries), Cancrum oris. |
-| **Neurological** | Febrile convulsions, Encephalitis, **[[Subacute Sclerosing Panencephalitis]] (SSPE)**. |
+| **Neurological** | Febrile convulsions, Encephalitis, **Subacute Sclerosing Panencephalitis (SSPE)**. |
 
 *Note: SSPE is a rare, fatal degenerative CNS disease developing 7–10 years after infection.*
 
@@ -79,7 +77,7 @@ Complications occur in ~30% of cases.
 
 ### 5. Prevention: Immunization
 
-Measles is best prevented by active immunization using the **[[Measles Vaccine]]**.
+Measles is best prevented by active immunization using the **[[Management of Complicated SAM in hospital|Measles Vaccine]]**.
 
 #### The Vaccine Profile
 | Feature | Description |
@@ -100,7 +98,7 @@ Measles is best prevented by active immunization using the **[[Measles Vaccine]]
 
 #### Adverse Events Following Immunization (AEFI)
 *   Mild "measles-like" illness (fever/rash) 5–10 days after vaccination.
-*   **[[Toxic Shock Syndrome]] (TSS):** Severe diarrhea, vomiting, and shock if non-sterile/outdated reconstituted vaccine is used.
+*   **Toxic Shock Syndrome (TSS):** Severe diarrhea, vomiting, and shock if non-sterile/outdated reconstituted vaccine is used.
 
 #### Contraindications
 *   Pregnancy.
@@ -123,7 +121,7 @@ Vitamin A deficiency is a risk factor for severe measles. WHO recommends Vitamin
 ### 7. Outbreak Control Measures
 1.  **Isolation:** For 7 days after the onset of rash.
 2.  **Immunization of Contacts:** Vaccinate eligible contacts within **2 days** of exposure (Incubation period of vaccine is shorter ~7 days vs natural disease ~10 days).
-3.  **[[Immunoglobulin]]:** Give to susceptible contacts (like pregnant women) within **3–4 days** of exposure. Dose: 0.25 ml/kg.
+3.  **Immunoglobulin:** Give to susceptible contacts (like pregnant women) within **3–4 days** of exposure. Dose: 0.25 ml/kg.
 4.  **Catch-up Campaigns:** Rapid immunization of all children 9 months to 10 years.
 
 ---
@@ -147,4 +145,41 @@ Vitamin A deficiency is a risk factor for severe measles. WHO recommends Vitamin
 > Flowchart of Measles Natural History showing Timeline of Infection, Prodrome, Rash, and Communicability Period relative to Antibody rise
 
 ---
-**Previous:** [[Sentinel surveillance of disease is better than periodic mass screening]]  **Next:** [[Epidemiology, prevention, control of TB. Add a note on RNTCP]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

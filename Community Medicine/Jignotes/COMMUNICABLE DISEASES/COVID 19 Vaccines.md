@@ -1,17 +1,17 @@
 ---
 status: pending
-tags: [COVID19, Vaccines, Covishield, Covaxin, SputnikV, CommunityMedicine, Epidemiology, NTEP]
+tags: []
 subject: Community Medicine
 topic: COMMUNICABLE DISEASES
 up: 180
 ---
 
-# [[COMMUNICABLE DISEASES]] > COVID 19 Vaccines
+# COVID 19 Vaccines
 
 # COVID-19 VACCINES
 
 ### **Overview**
-Vaccination against [[SARS-CoV-2]] is the most effective public health intervention to control the pandemic. India launched one of the world’s largest vaccination drives on **January 16, 2021**. The vaccines aim to provide specific protection by inducing humoral and cellular immunity against the spike protein of the virus.
+Vaccination against [[COVID-19|SARS-CoV-2]] is the most effective public health intervention to control the pandemic. India launched one of the world’s largest vaccination drives on **January 16, 2021**. The vaccines aim to provide specific protection by inducing humoral and cellular immunity against the spike protein of the virus.
 
 ---
 
@@ -20,8 +20,8 @@ Based on the technology used, the vaccines approved/used are classified as follo
 
 | **Type of Vaccine** | **Mechanism** | **Examples** |
 | :--- | :--- | :--- |
-| **Viral Vector (Adenovirus)** | Uses a non-replicating virus to deliver genetic material coding for spike protein. | • [[Covishield]] (ChAdOx1)<br>• [[Sputnik V]]<br>• Janssen (Johnson & Johnson) |
-| **Whole Virion Inactivated** | Uses killed coronavirus to elicit immune response. | • [[Covaxin]] (BBV-152)<br>• Sinovac/CoronaVac |
+| **Viral Vector (Adenovirus)** | Uses a non-replicating virus to deliver genetic material coding for spike protein. | • [[COVID-19\|Covishield]] (ChAdOx1)<br>• Sputnik V<br>• Janssen (Johnson & Johnson) |
+| **Whole Virion Inactivated** | Uses killed coronavirus to elicit immune response. | • Covaxin (BBV-152)<br>• Sinovac/CoronaVac |
 | **Protein Subunit** | Contains specific isolated proteins (e.g., Receptor Binding Domain). | • **Corbevax** (BECOV2D)<br>• **Novavax** |
 | **mRNA Vaccine** | Messenger RNA codes for the spike protein. | • **Moderna** (mRNA-1273)<br>• **Pfizer-BioNTech** (BNT162b2) |
 | **DNA Vaccine** | Plasmid DNA based. | • **ZyCoV-D** (Zydus Cadila) |
@@ -47,7 +47,7 @@ Based on the technology used, the vaccines approved/used are classified as follo
 
 1.  **INCOVACC (BBV154):**
     *   **Type:** Intranasal, Recombinant replication-deficient adenovirus vectored vaccine.
-    *   **Significance:** World's first approved [[nasal vaccine]] for COVID-19.
+    *   **Significance:** World's first approved nasal vaccine for COVID-19.
     *   **Schedule:** 2 doses, 4 weeks apart.
     *   **Producer:** Bharat Biotech.
 
@@ -68,7 +68,7 @@ Based on the technology used, the vaccines approved/used are classified as follo
 
 ### **Operational Guidelines**
 
-*   **[[Co-WIN]] Platform:** Digital platform for registration, appointment scheduling, and certification.
+*   **Co-WIN Platform:** Digital platform for registration, appointment scheduling, and certification.
 *   **Registration:** Mandatory via Photo ID (Aadhar, PAN, Voter ID, Passport, etc.).
 *   **Interchangeability:** Vaccines are **NOT** interchangeable. The entire schedule must be completed with the same vaccine type.
 *   **Gap with other vaccines:** Generally, a gap of **14 days** (or 2-4 weeks) is recommended between COVID-19 vaccines and other vaccines.
@@ -105,9 +105,9 @@ Based on the technology used, the vaccines approved/used are classified as follo
 ---
 
 ### **Clinical Relevance**
-> **Clinical Tip:** The **[[Covishield]]** vaccine is based on the ChAdOx1 platform. It is crucial to remember the dosing interval was extended to **12-16 weeks** in India to maximize efficacy based on real-world data.
+> **Clinical Tip:** The **Covishield** vaccine is based on the ChAdOx1 platform. It is crucial to remember the dosing interval was extended to **12-16 weeks** in India to maximize efficacy based on real-world data.
 >
-> **Important:** **[[Covaxin]]** contains the whole virion; therefore, it theoretically exposes the immune system to multiple viral antigens, not just the spike protein. It uses **Algel-IMDG** (Chemosorbed) as an adjuvant.
+> **Important:** **Covaxin** contains the whole virion; therefore, it theoretically exposes the immune system to multiple viral antigens, not just the spike protein. It uses **Algel-IMDG** (Chemosorbed) as an adjuvant.
 
 > [!warning] Diagram Alert
 > Flowchart of Co-WIN registration process and Vaccination steps
@@ -122,4 +122,41 @@ Based on the technology used, the vaccines approved/used are classified as follo
 *   **O**thers -> mRNA (Moderna), DNA (ZyCoV-D)
 
 ---
-**Previous:** [[Testing criteria for HIV infection under Integrated Counselling and Testing Strategy]]  **Next:** [[One adult man has attended your hospital with complaints of fever, emaciation, abdominal swelling an]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

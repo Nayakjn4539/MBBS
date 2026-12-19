@@ -1,14 +1,12 @@
 ---
-status: pending
-tags: [PoisonsAct1919, NDPSAct1985, ForensicToxicology, IPC284, IPC328, MedicolegalDuties, NarcoticDrugs, PsychotropicSubstances, LegalMedicine]
+status: Done
+tags:
 subject: Forensic Medicine
 topic: General Toxicology
 up: 183
 ---
 
-# [[General Toxicology]] > Law regarding Poisons
-
-# Laws Regarding Poisons
+# Law regarding Poisons
 
 The legal framework governing poisons in India is primarily constituted by specific Acts regulating the possession and sale of substances, and the Indian Penal Code (IPC) which deals with the criminal liabilities arising from their misuse.
 
@@ -20,7 +18,7 @@ This Act was passed to consolidate the laws regulating the importation, possessi
     *   Grant of license to possess or sell poisons.
     *   Classes of persons to whom licenses may be granted.
     *   Maximum quantity of poison sold to a person.
-    *   Maintenance of a register of sales [[Poison Register]] by the vendor.
+    *   Maintenance of a register of sales Poison Register by the vendor.
     *   Safe custody of poisons and labeling of vessels/packages.
     *   Inspection and examination of poisons by authorized officers.
 *   **Power of Central Government:** It regulates the importation of poisons into India.
@@ -43,7 +41,7 @@ This is the most critical legislation regarding drugs of abuse. It repealed the 
 
 ### Objectives
 *   To consolidate and amend the law relating to narcotic drugs.
-*   To make stringent provisions for the control and regulation of operations relating to [[Narcotic Drugs]] and [[Psychotropic Substances]].
+*   To make stringent provisions for the control and regulation of operations relating to Narcotic Drugs and Psychotropic Substances.
 *   To establish the **Narcotic Control Bureau (NCB)**.
 
 ### Important Definitions
@@ -116,4 +114,41 @@ In cases of suspected poisoning, the doctor has specific legal obligations:
 3.  **Preservation of Evidence:** The doctor must preserve gastric lavage, vomitus, urine, and contaminated clothes/food. Intentional omission to do so is punishable under **Section 201 IPC** (Causing disappearance of evidence).
 
 ---
-**Previous:** [[Restraint of the Mentally ill]]  **Next:** [[poisons]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

@@ -1,12 +1,12 @@
 ---
 status: pending
-tags: [Maxillary_Sinus_Carcinoma, Inverted_Papilloma, Osteoma, Ohngrens_Line, Paranasal_Sinus_Tumours, ENT_Oncology]
+tags: []
 subject: ENT
 topic: Nose
 up: 74
 ---
 
-# [[Nose]] > Tumours of Sinuses
+# Tumours of Sinuses
 
 ### Classification of Sinonasal Tumours
 
@@ -14,11 +14,11 @@ Tumours of the paranasal sinuses are less common than nasal cavity tumours but a
 
 | Category | Tumour Type |
 | :--- | :--- |
-| **Benign Epithelial** | [[Squamous Papilloma]], [[Inverted Papilloma]] (Ringertz Tumour), [[Pleomorphic Adenoma]] |
-| **Benign Mesenchymal** | [[Osteoma]], [[Fibrous Dysplasia]], [[Ossifying Fibroma]], [[Chondroma]], [[Hemangioma]] |
-| **Malignant Epithelial** | [[Squamous Cell Carcinoma]] (Most Common), [[Adenocarcinoma]], [[Adenoid Cystic Carcinoma]], [[Olfactory Neuroblastoma]] |
+| **Benign Epithelial** | Squamous Papilloma, Inverted Papilloma (Ringertz Tumour), [[Pleomorphic Adenoma]] |
+| **Benign Mesenchymal** | Osteoma, [[Fibrous Dysplasia]], Ossifying Fibroma, [[Chondroma]], [[Hemangioma]] |
+| **Malignant Epithelial** | [[Squamous Cell Carcinoma]] (Most Common), [[Adenocarcinoma]], [[Adenoid Cystic Carcinoma]], Olfactory Neuroblastoma |
 | **Malignant Mesenchymal** | [[Osteogenic Sarcoma]], [[Chondrosarcoma]], [[Rhabdomyosarcoma]], [[Lymphoma]] |
-| **Odontogenic** | [[Ameloblastoma]] |
+| **Odontogenic** | Ameloblastoma |
 
 ---
 
@@ -27,7 +27,7 @@ Tumours of the paranasal sinuses are less common than nasal cavity tumours but a
 #### 1. Osteoma
 *   **Definition:** Benign, slow-growing osteogenic tumour composed of mature bone.
 *   **Incidence:** Most common benign tumour of paranasal sinuses.
-*   **Site:** [[Frontal Sinus]] (Most common) > Ethmoid > Maxillary > Sphenoid.
+*   **Site:** Frontal Sinus (Most common) > Ethmoid > Maxillary > Sphenoid.
 *   **Pathology:**
     *   **Ivory Osteoma:** Hard, dense, compact bone.
     *   **Cancellous Osteoma:** Spongy bone.
@@ -51,37 +51,37 @@ Tumours of the paranasal sinuses are less common than nasal cavity tumours but a
 
 #### 3. Inverted Papilloma (Ringertz Tumour)
 *   **Definition:** A benign neoplastic proliferation of epithelium that grows *inward* into the stroma (endophytic) rather than outward.
-*   **Site:** Lateral wall of nose (Middle meatus) extending into [[Maxillary Sinus]] and [[Ethmoid Sinus]].
+*   **Site:** Lateral wall of nose (Middle meatus) extending into Maxillary Sinus and Ethmoid Sinus.
 *   **Clinical Features:**
     *   Unilateral nasal obstruction.
     *   Epistaxis (blood-stained discharge).
     *   Appears as a red/grey, friable, polypoidal mass resembling a nasal polyp.
 *   **Clinical Implications:**
     *   **Recurrence:** High rate of recurrence after removal.
-    *   **Malignancy:** Associated with [[Squamous Cell Carcinoma]] in 10–15% of cases.
-*   **Treatment:** Medial [[Maxillectomy]] (via lateral rhinotomy or endoscopic approach). Simple polypectomy is insufficient.
+    *   **Malignancy:** Associated with Squamous Cell Carcinoma in 10–15% of cases.
+*   **Treatment:** Medial Maxillectomy (via lateral rhinotomy or endoscopic approach). Simple polypectomy is insufficient.
 
 ---
 
 ### Malignant Tumours of Sinuses
 
 **General Etiology:**
-*   **Nickel and Chromium:** Associated with [[Squamous Cell Carcinoma]].
-*   **Wood Dust:** Strongly associated with [[Adenocarcinoma]] (Ethmoid sinus) in furniture workers.
+*   **Nickel and Chromium:** Associated with Squamous Cell Carcinoma.
+*   **Wood Dust:** Strongly associated with Adenocarcinoma (Ethmoid sinus) in furniture workers.
 *   **Leather Industry:** Shoemakers.
 *   **Chemicals:** Isopropyl oil, mustard gas.
 *   **Habits:** Smoking, snuff usage.
 
 #### 1. Carcinoma of Maxillary Sinus
 This is the most common malignancy of the paranasal sinuses (approx. 80%).
-*   **Histology:** [[Squamous Cell Carcinoma]] (most common), followed by [[Adenocarcinoma]] and [[Adenoid Cystic Carcinoma]].
+*   **Histology:** Squamous Cell Carcinoma (most common), followed by Adenocarcinoma and Adenoid Cystic Carcinoma.
 
 **Clinical Features (Based on Direction of Spread):**
 1.  **Medial Spread (Nasal Cavity):** Nasal obstruction, epistaxis, blood-stained discharge, epiphora (NLD obstruction).
 2.  **Anterior Spread (Cheek):** Swelling of cheek, invasion of facial skin, infraorbital paresthesia.
 3.  **Inferior Spread (Alveolus/Palate):** Loosening of teeth, dental pain, swelling in hard palate, ill-fitting dentures.
 4.  **Superior Spread (Orbit):** Proptosis, diplopia, ophthalmoplegia.
-5.  **Posterior Spread (Pterygopalatine Fossa):** [[Trismus]] (involvement of pterygoid muscles).
+5.  **Posterior Spread (Pterygopalatine Fossa):** [[Tetanus (General and Neonatal)|Trismus]] (involvement of pterygoid muscles).
 
 **Classification Systems:**
 *   **Ohngren's Classification:** An imaginary line drawn from the **medial canthus** of the eye to the **angle of the mandible**.
@@ -109,12 +109,12 @@ This is the most common malignancy of the paranasal sinuses (approx. 80%).
     *   **Partial Maxillectomy:** For limited infrastructure tumours.
     *   **Extended Maxillectomy:** Including orbital exenteration if the orbital contents are involved.
 *   **Surgical Approaches:**
-    *   [[Weber-Fergusson Incision]] (Lateral rhinotomy with lip split).
+    *   Weber-Fergusson Incision (Lateral rhinotomy with lip split).
     *   Midfacial degloving (sublabial approach, no external scar).
 
 #### 2. Carcinoma of Ethmoid Sinus
 *   **Associations:** Often occupational (woodworkers).
-*   **Histology:** [[Adenocarcinoma]] is common here.
+*   **Histology:** Adenocarcinoma is common here.
 *   **Features:** Nasal obstruction, epistaxis, broadening of nasal root, lateral displacement of the eye.
 *   **Treatment:** Surgery (Craniofacial resection if cribriform plate involved) + Radiotherapy.
 
@@ -151,4 +151,41 @@ This is the most common malignancy of the paranasal sinuses (approx. 80%).
 *   **Ohngren's Line:** **M**edial canthus to **M**andible angle (**M** to **M**).
 
 ---
-**Previous:** [[Tumors of Nasal Cavity]]  **Next:** [[fistulas]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

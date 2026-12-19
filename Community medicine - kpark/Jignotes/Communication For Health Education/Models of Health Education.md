@@ -1,23 +1,21 @@
 ---
-status: pending
-tags: [HealthEducation, PublicHealth, Communication, BehavioralScience, CommunityMedicine]
+status: Exam
+tags: []
 subject: Community medicine - kpark
 topic: Communication For Health Education
 up: 177
 ---
 
-# [[Communication For Health Education]] > Models of Health Education
-
 # Models of Health Education
 
-During the past few decades, several models of [[Health Education]] have been developed to explain human behavior and facilitate health promotion.
+During the past few decades, several models of [[Approaches to Health Education|Health Education]] have been developed to explain human behavior and facilitate health promotion.
 
 ### 1. Medical Model
 This was the earliest model developed along the lines of bio-medical views of health and disease.
 *   **Focus:** Recognition and treatment of disease (curing) and technological advances.
 *   **Mechanism:** Relies on the dissemination of health information based on scientific facts.
 *   **Assumption:** It assumes that people will act on the information supplied by health professionals to improve their health.
-*   **Limitation:** This model ignores **social, cultural, and psychological factors**. It failed to bridge the gap between [[knowledge]] and [[behavior]].
+*   **Limitation:** This model ignores **social, cultural, and psychological factors**. It failed to bridge the gap between knowledge and behavior.
 
 ### 2. Motivation Model
 When mere information transfer failed to produce action, this model emphasized **motivation** as the main force to translate health information into desired health action.
@@ -44,4 +42,41 @@ This model addresses the limitations of the motivation model by recognizing that
 *   **Requirement:** Effective application requires knowledge of human ecology and the interaction between cultural, biological, and physical environmental factors.
 
 ---
-**Previous:** [[Approaches to Health Education]]  **Next:** [[Methods of Communication]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

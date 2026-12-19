@@ -1,22 +1,22 @@
 ---
 status: pending
-tags: [IDD, IodizedSalt, NIDDCP, PublicHealthNutrition, PreventiveMedicine]
+tags: []
 subject: Community Medicine
 topic: NUTRITION AND HEALTH
 up: 291
 ---
 
-# [[NUTRITION AND HEALTH]] > Prevention of IDD
+# Prevention of IDD
 
 # Prevention of Iodine Deficiency Disorders (IDD)
 
 [[Iodine Deficiency Disorders]] (IDD) constitute a major public health problem leading to a spectrum of disabilities including goiter, hypothyroidism, impaired mental function, and cretinism. Prevention is primarily based on correcting the deficiency through nutritional intervention.
 
 ### 1. Iodized Salt (The Main Strategy)
-[[Iodized Salt]] is the most widely used, most economical, convenient, and effective means of mass prophylaxis in endemic areas.
+Iodized Salt is the most widely used, most economical, convenient, and effective means of mass prophylaxis in endemic areas.
 
 *   **Universal Salt Iodization:** The policy involves the fortification of all edible salt with iodine.
-*   **Chemical Used:** In India, salt is fortified with **[[Potassium Iodate]] ($KIO_3$)** because it is more stable than potassium iodide in hot and humid climates.
+*   **Chemical Used:** In India, salt is fortified with **Potassium Iodate ($KIO_3$)** because it is more stable than potassium iodide in hot and humid climates.
 *   **Recommended Levels of Iodization:**
     *   **At Production Level:** Not less than **30 ppm** (parts per million).
     *   **At Consumer Level:** Not less than **15 ppm**.
@@ -52,13 +52,13 @@ This is an alternative method used for **specific target groups** (severe endemi
 
 ---
 
-### National Iodine Deficiency Disorders Control Programme ([[NIDDCP]])
+### National Iodine Deficiency Disorders Control Programme ([[Iodine Deficiency Disorders\|NIDDCP]])
 The prevention strategies are implemented under the NIDDCP (formerly National Goitre Control Programme launched in 1962). The core objectives are:
 
 1.  **Surveys:** To assess the magnitude of IDD in districts.
 2.  **Supply:** To ensure the supply of iodized salt in place of common salt.
 3.  **Resurveys:** To assess the impact of iodized salt every 5 years.
-4.  **Laboratory Monitoring:** Monitoring of iodized salt quality and [[Urinary Iodine Excretion]] (UIE).
+4.  **Laboratory Monitoring:** Monitoring of iodized salt quality and Urinary Iodine Excretion (UIE).
 5.  **Health Education:** Mass publicity and public awareness.
 
 ---
@@ -69,9 +69,9 @@ Surveillance is crucial to ensure the program is working. The indicators are cla
 | Type of Indicator | Parameter | Goal/Cut-off |
 | :--- | :--- | :--- |
 | **Process Indicator** | Households using adequately iodized salt | **> 90%** |
-| **Impact Indicator** | **[[Urinary Iodine Excretion]] (UIE)** <br> *(Principal Impact Indicator)* | Proportion < 100 mcg/L should be **< 50%** <br> Proportion < 50 mcg/L should be **< 20%** |
+| **Impact Indicator** | **Urinary Iodine Excretion (UIE)** <br> *(Principal Impact Indicator)* | Proportion < 100 mcg/L should be **< 50%** <br> Proportion < 50 mcg/L should be **< 20%** |
 | | **Prevalence of Goiter** (6-12 years) | **< 5%** indicates elimination as a public health problem |
-| | **Neonatal [[Hypothyroidism]]** | Sensitive indicator of environmental iodine deficiency. |
+| | **Neonatal [[Physiology/Jignotes/Thyroid Gland/Hypothyroidism]]** | Sensitive indicator of environmental iodine deficiency. |
 
 **Spot Testing of Salt:**
 Field workers use **Salt Testing Kits**.
@@ -97,4 +97,41 @@ To remember the **Components of IDD Prevention Strategy**: **"SALT"**
 *   **T** - **T**argeted Supply (Universal Iodized Salt - 30/15 ppm)
 
 ---
-**Previous:** [[Foods additives]]  **Next:** [[Endemic fluorosis]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

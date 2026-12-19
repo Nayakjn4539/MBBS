@@ -1,12 +1,12 @@
 ---
 status: pending
-tags: [Hyperbaric_Oxygen_Therapy, Sudden_Sensorineural_Hearing_Loss, Malignant_Otitis_Externa, Osteoradionecrosis, Recent_Advances_ENT]
+tags: []
 subject: ENT
 topic: Recent Advances
 up: 185
 ---
 
-# [[Recent Advances]] > Hyper Baric oxygen therapy
+# Hyper Baric oxygen therapy
 
 # Hyperbaric Oxygen Therapy (HBOT) in ENT
 
@@ -14,7 +14,7 @@ up: 185
 
 ### Principle and Physics
 *   **Definition:** Administration of 100% oxygen at a pressure greater than sea level pressure (1 ATA = 760 mm Hg).
-*   **Method:** The patient is placed in a hyperbaric chamber where the pressure is raised to **2.0–2.5 ATA**,.
+*   **Method:** The patient is placed in a hyperbaric chamber where the pressure is raised to **2.0–2.5 ATA**.
 *   **Physiological Basis:**
     *   Normally, hemoglobin is saturated (97%) at atmospheric pressure.
     *   Under hyperbaric conditions, a significant amount of oxygen dissolves directly into the **plasma** (Henry's Law), bypassing the hemoglobin limit.
@@ -22,12 +22,12 @@ up: 185
 ### Mechanism of Action
 HBOT exerts its therapeutic effects through multiple pathways:
 1.  **Increases Oxygen Tension:**
-    *   It raises the partial pressure of oxygen ($pO_2$) in the [[perilymph]] and [[endolymph]] by up to **460%**.
+    *   It raises the partial pressure of oxygen ($pO_2$) in the perilymph and endolymph by up to **460%**.
     *   This oxygen supplies the **inner hair cells** and stria vascularis via diffusion.
     *   Elevated $pO_2$ levels remain 60% above normal for up to 1 hour after therapy termination.
 2.  **Hemorheological Effect:**
-    *   Reduces **hematocrit** and decreases **blood viscosity**,.
-    *   Improves microcirculation and diffusion of oxygen to ischemic cells,.
+    *   Reduces **hematocrit** and decreases **blood viscosity**.
+    *   Improves microcirculation and diffusion of oxygen to ischemic cells.
 3.  **Radiosensitization:**
     *   Hypoxic cells are radioresistant. HBOT increases the oxygenation of the tumor core, making malignant cells more sensitive to **ionizing radiation**.
     *   It promotes neovascularization in hypoxic areas.
@@ -40,20 +40,20 @@ HBOT exerts its therapeutic effects through multiple pathways:
 The **Undersea & Hyperbaric Medicine Society (UHMS)** has approved several indications relevant to ENT,:
 
 #### 1. Otology
-*   **Sudden Sensorineural Hearing Loss ([[SSNHL]]):**
+*   **Sudden Sensorineural Hearing Loss (SSNHL):**
     *   HBOT is used as an adjunctive therapy to steroids and vasodilators.
     *   **Rationale:** Activates cell metabolism and restores ionic balance in the cochlea.
     *   **Patient Selection:** Patients with moderate to profound loss ($\geq$ 41 dB) presenting within **14 days** of symptom onset benefit the most.
-*   **Malignant Otitis Externa ([[MOE]]):**
-    *   Used as an adjuvant to antimicrobials, particularly in refractory cases involving necrotizing soft tissue damage,,.
+*   **Malignant Otitis Externa (MOE):**
+    *   Used as an adjuvant to antimicrobials, particularly in refractory cases involving necrotizing soft tissue damage.
 *   **Acute Acoustic Trauma:**
     *   Used for noise-induced hearing loss to mitigate temporary or permanent threshold shifts.
 *   **Decompression Sickness:**
-    *   Treats inner ear barotrauma or "staggers" caused by nitrogen bubbles in the inner ear or brainstem,.
+    *   Treats inner ear barotrauma or "staggers" caused by nitrogen bubbles in the inner ear or brainstem.
 
 #### 2. Head and Neck Oncology
 *   **Osteoradionecrosis:**
-    *   Used for the treatment of radiation-induced tissue damage, particularly in the mandible or temporal bone,.
+    *   Used for the treatment of radiation-induced tissue damage, particularly in the mandible or temporal bone.
 *   **Radiosensitizer:**
     *   Administered prior to radiation therapy to improve tumor kill rates in head and neck cancers.
 *   **Compromised Flaps/Grafts:**
@@ -98,4 +98,41 @@ While generally safe, placing a patient in a pressurized chamber carries risks:
 *   **S**udden Sensorineural Hearing Loss
 
 ---
-**Previous:** [[Surgical equipments in neck surgery and their uses]]  **Next:** [[HIV infectionAIDS and ENT manifestations]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

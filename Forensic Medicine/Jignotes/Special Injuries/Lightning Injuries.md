@@ -1,18 +1,16 @@
 ---
 status: pending
-tags: [lightning_injuries, keraunomedicine, lichtenberg_flowers, filigree_burns, high_voltage_DC, forensic_traumatology, autopsy_findings]
+tags: []
 subject: Forensic Medicine
 topic: Special Injuries
 up: 120
 ---
 
-# [[Special Injuries]] > Lightning Injuries
+# Lightning Injuries
 
-### Lightning Injuries
+**Lightning** is a massive, natural electrical discharge from the atmosphere to the earth. It involves High Voltage Direct Current (DC), often exceeding 1,000 million volts and 20,000 to 100,000 amperes, acting for a very short duration (1/1000 to 1/10,000 of a second).
 
-**Lightning** is a massive, natural electrical discharge from the atmosphere to the earth. It involves [[High Voltage Direct Current]] (DC), often exceeding 1,000 million volts and 20,000 to 100,000 amperes, acting for a very short duration (1/1000 to 1/10,000 of a second).
-
-The study of medical aspects of lightning is known as **[[Keraunomedicine]]**.
+The study of medical aspects of lightning is known as **Keraunomedicine**.
 
 ### Mechanisms of Injury
 A person can be struck by lightning in four primary ways:
@@ -28,7 +26,7 @@ A person can be struck by lightning in four primary ways:
 #### A. External Findings
 **1. Burns (Electro-thermal injuries)**
 These differ from standard high-voltage electrical burns.
-*   **[[Lichtenberg flowers]] (Arborescent markings/Filigree burns/Feathering):** 
+*   **Lichtenberg flowers (Arborescent markings/Filigree burns/Feathering):** 
     *   **Pathognomonic** sign of lightning strike.
     *   **Appearance:** Superficial, thin, irregular, tortuous, fern-like or dendritic red marks on the skin.
     *   **Mechanism:** Vasoparalysis and hemolysis of RBCs in superficial capillaries due to the electromagnetic field, or electron showers tracking skin moisture.
@@ -42,7 +40,7 @@ These differ from standard high-voltage electrical burns.
 *   **Punctate Burns:** Multiple small, circular, full-thickness burns (tip-toe signs), often seen where current exits through soles.
 *   **Surface Burns:** Caused by heated metallic objects worn by the victim (chains, zippers).
 
-| Feature | [[Filigree Burns]] (Lightning) | [[Marbling]] (Decomposition) |
+| Feature | Filigree Burns (Lightning) | Marbling (Decomposition) |
 | :--- | :--- | :--- |
 | **Cause** | Electrical discharge/vasoparalysis | Decomposition (bacterial spread) |
 | **Pattern** | Fern-like/Branching tree | Reticular/Net-like (vein pattern) |
@@ -69,7 +67,7 @@ These differ from standard high-voltage electrical burns.
 ---
 
 ### Cause of Death
-1.  **Immediate:** [[Cardiac Asystole]] or Ventricular Fibrillation (primary cause).
+1.  **Immediate:** Cardiac Asystole or Ventricular Fibrillation (primary cause).
 2.  **Delayed:** Paralysis of the respiratory center (Medulla). While the heart may restart due to its automaticity, the respiratory center remains paralyzed for a longer duration, leading to secondary hypoxic cardiac arrest.
 3.  **Blast Injuries:** Severe mechanical trauma.
 
@@ -95,4 +93,41 @@ These differ from standard high-voltage electrical burns.
 *   **H** - **H**igh voltage DC current
 
 ---
-**Previous:** [[Electrocution and Joule Burns]]  **Next:** [[Chemical Burns]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

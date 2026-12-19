@@ -1,16 +1,12 @@
 ---
 status: pending
-tags: [IMNCI, ChildHealth, PreventiveMedicine, Pediatrics, PublicHealth, RCH, NRHM]
+tags: []
 subject: Community medicine - kpark
 topic: Preventive Medicine In Obstetrics, Paediatrics And Geriatrics
 up: 117
 ---
-
-# [[Preventive Medicine In Obstetrics, Paediatrics And Geriatrics]] > Integrated Management of Neonatal and Childhood Illnesses
-
-### [[Integrated Management of Neonatal and Childhood Illnesses]] (IMNCI)
-
-IMNCI is a major strategy under the [[National Rural Health Mission]] (NRHM) and [[RCH]] Phase II programme. It is the Indian adaptation of the WHO/UNICEF strategy known as IMCI. The core philosophy is that children often present with overlapping signs and symptoms of diseases, requiring a holistic/integrated approach rather than a vertical disease-specific one.
+# Integrated Management of Neonatal and Childhood Illnesses
+IMNCI is a major strategy under the [[National Health Mission\|National Rural Health Mission]] (NRHM) and [[Fertility Indicators|RCH]] Phase II programme. It is the Indian adaptation of the WHO/UNICEF strategy known as IMCI. The core philosophy is that children often present with overlapping signs and symptoms of diseases, requiring a holistic/integrated approach rather than a vertical disease-specific one.
 
 ### Objectives
 1.  Reduce mortality and morbidity associated with major causes of childhood illness.
@@ -30,7 +26,7 @@ The strategy stands on three pillars to ensure effectiveness:
 
 ---
 
-### Difference between Global [[IMCI]] and Indian [[IMNCI]]
+### Difference between Global IMCI and Indian [[Acute Respiratory Infections Control Program|IMNCI]]
 India adapted the global model to suit local epidemiological needs.
 
 | Feature | Global IMCI | Indian IMNCI |
@@ -45,10 +41,10 @@ India adapted the global model to suit local epidemiological needs.
 ### Diseases Covered
 The strategy focuses on the "Big Killers" of children under 5:
 *   Acute Respiratory Infections ([[Pneumonia]])
-*   [[Diarrhea]]
+*   [[Acute Diarrhoeal Diseases|Diarrhea]]
 *   [[Measles]]
 *   [[Malaria]]
-*   [[Malnutrition]] and Anemia
+*   [[Integrated Child Development Services|Malnutrition]] and Anemia
 
 ---
 
@@ -129,4 +125,41 @@ Effective IMNCI relies heavily on counseling the mother. The mother must be taug
 3.  **Follow-up:** When to return immediately (Danger signs) and when to come for routine follow-up.
 
 ---
-**Previous:** [[School Health Services]]  **Next:** [[Universal Immunization Program and NIS]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

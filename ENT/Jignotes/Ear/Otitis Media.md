@@ -1,12 +1,10 @@
 ---
 status: pending
-tags: [OtitisMedia, CSOM, Cholesteatoma, Mastoiditis, Tympanoplasty, Myringotomy, GlueEar, ENT, MedicalStudentNotes]
+tags: []
 subject: ENT
 topic: Ear
 up: 27
 ---
-
-# [[Ear]] > Otitis Media
 
 # Otitis Media
 
@@ -14,9 +12,10 @@ up: 27
 **Otitis Media (OM)** refers to the inflammation of the mucoperiosteal lining of the middle ear cleft, which includes the Eustachian tube, tympanic cavity, attic, aditus, antrum, and mastoid air cells.
 
 **Classification:**
-*   **[[Acute Otitis Media]] (AOM):** Rapid onset of signs and symptoms of inflammation in the middle ear.
+*   **[[#Acute Suppurative Otitis Media (ASOM)|Acute Otits Media]] (AOM):** Rapid onset of signs and symptoms of inflammation in the middle ear.
 *   **Otitis Media with Effusion (OME):** Accumulation of non-purulent fluid in the middle ear with an intact tympanic membrane.
-*   **[[Chronic Suppurative Otitis Media]] (CSOM):** Chronic inflammation (>3 months) with a permanent perforation of the tympanic membrane and otorrhea.
+*   **[[#Chronic Suppurative Otitis Media (CSOM)|Chronic Suppurative Otitis Media]] (CSOM):** Chronic inflammation (>3 months) with a permanent perforation of the tympanic membrane and otorrhea.
+* [[Serous Otitis Media]]
 
 ---
 
@@ -36,7 +35,7 @@ The disease progresses through distinct pathological stages:
 1.  **Stage of Tubal Occlusion:** Edema of the Eustachian tube causes negative intratympanic pressure. **TM:** Retracted. **Symptoms:** Blocked ear, mild pain.
 2.  **Stage of Hyperemia (Presuppuration):** Infection invades the middle ear. **TM:** Cartwheel appearance (radial vessels congested). **Symptoms:** Severe earache, fever.
 3.  **Stage of Suppuration:** Pus formation in the middle ear under tension. **TM:** Red and bulging (yellow spot may be seen). **Symptoms:** Excruciating pain, high fever.
-4.  **Stage of Resolution:** TM ruptures, pus drains. **Symptoms:** Pain and fever subside immediately. **Signs:** [[Lighthouse Sign]] (pulsatile otorrhea) may be seen.
+4.  **Stage of Resolution:** TM ruptures, pus drains. **Symptoms:** Pain and fever subside immediately. **Signs:** Lighthouse Sign (pulsatile otorrhea) may be seen.
 5.  **Stage of Complication:** If virulence is high or resistance low, infection spreads beyond the middle ear (e.g., Mastoiditis).
 
 > [!warning] Diagram Alert
@@ -44,7 +43,7 @@ The disease progresses through distinct pathological stages:
 
 ### Treatment
 *   **Medical:** Antibiotics (Amoxicillin is 1st line), nasal decongestants, analgesics.
-*   **Surgical ([[Myringotomy]]):** Incision of the TM to drain pus.
+*   **Surgical (Myringotomy):** Incision of the TM to drain pus.
     *   **Indication:** Bulging TM with severe pain, facial palsy, or incomplete resolution.
     *   **Incision:** Curvilinear (J-shaped) in the **Postero-Inferior Quadrant**.
 
@@ -105,7 +104,7 @@ CSOM is classically divided into two types:
 *   **Tubotympanic (Safe):**
     *   Aural toilet (dry mopping/suction).
     *   Antibiotic ear drops (ofloxacin, ciprofloxacin).
-    *   Surgery: **[[Myringoplasty]]** (repair of TM) or **[[Tympanoplasty]]** (TM repair + ossicular reconstruction) when the ear is dry.
+    *   Surgery: **Myringoplasty** (repair of TM) or **[[Tympanoplasty]]** (TM repair + ossicular reconstruction) when the ear is dry.
 *   **Atticoantral (Unsafe):**
     *   **Surgery is the mainstay** to render the ear "Safe, Dry, and Hearing".
     *   **Canal Wall Up (CWU):** Cortical mastoidectomy + Posterior Tympanotomy (Combined Approach). Higher recurrence rate.
@@ -117,19 +116,19 @@ CSOM is classically divided into two types:
 Complications occur due to bone erosion (cholesteatoma), venous thrombophlebitis, or preformed pathways. They are classified into Intratemporal and Intracranial.
 
 ### A. Intratemporal (Extracranial) Complications
-1.  **[[Mastoiditis]] (Acute):**
+1.  **Mastoiditis (Acute):**
     *   *Pathology:* Coalescence of mastoid air cells, pus under tension.
     *   *Signs:* **Ironed-out appearance** of mastoid (loss of skin creases), **Reservoir sign** (pus refills immediately after suctioning), Sagging of posterosuperior canal wall.
     *   *Abscesses:* Postauricular (MC), **Bezold’s** (Sternocleidomastoid), **Citelli’s** (Digastric/Occipital), **Luc’s** (Meatal).
     *   *Treatment:* Cortical Mastoidectomy (Schwartze operation).
-2.  **[[Petrositis]] (Gradenigo’s Syndrome):**
+2.  **Petrositis (Gradenigo’s Syndrome):**
     *   Infection of the petrous apex.
     *   **Triad:** Otorrhea + Retro-orbital pain (CN V) + Diplopia (CN VI palsy).
 3.  **Facial Nerve Palsy:** Due to dehiscence of the fallopian canal or bone erosion.
 4.  **Labyrinthitis:** Serous (reversible) or Suppurative (irreversible hearing loss/vertigo).
 
 ### B. Intracranial Complications
-1.  **[[Meningitis]]:** Most common intracranial complication.
+1.  **[[Acute Bacterial Meningitis|Meningitis]]:** Most common intracranial complication.
 2.  **Brain Abscess:** **Temporal lobe** (MC) > Cerebellar. Presents with fever, headache, vomiting, and localizing signs (e.g., nominal aphasia in temporal lobe).
 3.  **Lateral Sinus Thrombophlebitis:**
     *   Thrombosis of the sigmoid sinus.
@@ -146,9 +145,9 @@ Complications occur due to bone erosion (cholesteatoma), venous thrombophlebitis
 
 | Procedure | Indication | Definition |
 | :--- | :--- | :--- |
-| **[[Myringotomy]]** | AOM (bulging), OME | Incision of Pars Tensa. |
-| **[[Myringoplasty]]** | Inactive Mucosal CSOM | Repair of TM perforation only. |
-| **[[Tympanoplasty]]** | CSOM, Ossicular damage | TM repair + Ossicular reconstruction. |
+| **Myringotomy** | AOM (bulging), OME | Incision of Pars Tensa. |
+| **Myringoplasty** | Inactive Mucosal CSOM | Repair of TM perforation only. |
+| **Tympanoplasty** | CSOM, Ossicular damage | TM repair + Ossicular reconstruction. |
 | **Cortical Mastoidectomy** | Acute Mastoiditis | Exenteration of mastoid air cells; posterior wall intact. |
 | **Radical Mastoidectomy** | Unsafe CSOM (extensive) | Middle ear + Mastoid = Single cavity. TM/Ossicles removed (except stapes footplate). ET closed. |
 | **Modified Radical Mastoidectomy** | Unsafe CSOM (Cholesteatoma) | Disease removed, pars tensa/remnant ossicles preserved to restore hearing. |
@@ -166,4 +165,41 @@ Complications occur due to bone erosion (cholesteatoma), venous thrombophlebitis
 *   **Cholesteatoma:** "Skin in the wrong place."
 
 ---
-**Previous:** [[Acute Suppurative Otitis Media]]  **Next:** [[Chronic Suppurative Otitis Media Tubotympanic]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

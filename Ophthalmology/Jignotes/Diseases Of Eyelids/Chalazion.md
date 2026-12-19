@@ -1,20 +1,19 @@
 ---
 status: pending
-tags: [Chalazion, Eyelid_Disorders, Meibomian_Gland, Ophthalmology, Lipogranuloma, Sebaceous_Cell_Carcinoma]
+tags: []
 subject: Ophthalmology
 topic: Diseases Of Eyelids
 up: 209
 ---
 
-# [[Diseases Of Eyelids]] > Chalazion
 
 # Chalazion (Meibomian Cyst / Tarsal Cyst)
 
 ### Definition
-A **Chalazion** is a chronic, non-infective, **lipogranulomatous inflammation** of the [[Meibomian gland]]. It is the most common of all lid lumps.
+A **Chalazion** is a chronic, non-infective, **lipogranulomatous inflammation** of the Meibomian gland. It is the most common of all lid lumps.
 
 ### Etiopathogenesis
-1.  **Predisposing Factors:** Similar to [[Hordeolum externum]]; often associated with [[Chronic blepharitis]], [[Acne rosacea]], and [[Seborrheic dermatitis]].
+1.  **Predisposing Factors:** Similar to Hordeolum externum; often associated with Chronic blepharitis, Acne rosacea, and [[Seborrheic dermatitis]].
 2.  **Mechanism:**
     *   Mild grade infection of the meibomian gland by organisms of low virulence.
     *   Proliferation of epithelium and infiltration of duct walls leads to blockage of the duct.
@@ -38,7 +37,7 @@ A **Chalazion** is a chronic, non-infective, **lipogranulomatous inflammation** 
 
 #### Signs
 *   **Location:** Nodule is situated slightly **away from the lid margin**.
-*   **Site:** More common in the **upper lid** (as the upper lid contains more [[Meibomian glands]] compared to the lower lid).
+*   **Site:** More common in the **upper lid** (as the upper lid contains more Meibomian glands compared to the lower lid).
 *   **Consistency:** Firm to hard.
 *   **Tenderness:** Non-tender (unlike a stye).
 *   **Mobility:** Overlying skin is usually freely mobile.
@@ -51,16 +50,16 @@ A **Chalazion** is a chronic, non-infective, **lipogranulomatous inflammation** 
 ### Clinical Course and Complications
 1.  **Spontaneous Resolution:** Rare; may disappear completely.
 2.  **Fungating Mass:** The lesion may burst on the conjunctival side, forming a fungating mass of granulation tissue.
-3.  **Secondary Infection:** Can convert into [[Hordeolum internum]] (infected chalazion).
+3.  **Secondary Infection:** Can convert into Hordeolum internum (infected chalazion).
 4.  **Calcification:** Rare occurrence.
 5.  **Mechanical Ptosis:** Large or multiple chalazia can weigh down the lid.
-6.  **Malignancy:** Malignant change into [[Sebaceous gland carcinoma]] (Meibomian gland carcinoma) may occur, especially in elderly patients.
+6.  **Malignancy:** Malignant change into Sebaceous gland carcinoma (Meibomian gland carcinoma) may occur, especially in elderly patients.
 
 ### Differential Diagnosis
 | Feature | Chalazion | Hordeolum Internum | Hordeolum Externum (Stye) |
 | :--- | :--- | :--- | :--- |
 | **Pathology** | Chronic Lipogranulomatous inflammation | Acute Suppurative inflammation | Acute Suppurative inflammation |
-| **Site** | [[Meibomian gland]] | [[Meibomian gland]] | Gland of [[Zeis]] or [[Moll]] |
+| **Site** | Meibomian gland | Meibomian gland | Gland of Zeis or Moll |
 | **Presentation** | Painless nodule | Painful swelling | Painful swelling at lid margin |
 | **Tenderness** | Absent | Present | Present |
 | **Location** | Away from lid margin | Tarsal plate area | Lid margin |
@@ -75,7 +74,7 @@ A **Chalazion** is a chronic, non-infective, **lipogranulomatous inflammation** 
 
 #### 2. Intralesional Injection
 *   Injection of long-acting steroid (**Triamcinolone acetonide**).
-*   Indicated for small/soft chalazia, those near the [[Punctum]] (where surgery risks damage), or if the patient refuses surgery.
+*   Indicated for small/soft chalazia, those near the Punctum (where surgery risks damage), or if the patient refuses surgery.
 *   Resolution occurs in ~50% of cases.
 
 #### 3. Surgical Management: Incision and Curettage (I&C)
@@ -88,7 +87,7 @@ This is the conventional treatment for established chalazia.
     *   Plate side on the skin surface.
     *   *Note:* If the chalazion points towards the skin, the incision is made on the skin; otherwise, it is conjunctival.
 3.  **Incision:**
-    *   **Conjunctival side:** **Vertical incision** is made to avoid injury to adjacent parallel [[Meibomian gland]] ducts.
+    *   **Conjunctival side:** **Vertical incision** is made to avoid injury to adjacent parallel Meibomian gland ducts.
     *   **Skin side:** **Horizontal incision** is made (parallel to skin creases/Langer’s lines) to minimize scarring.
 4.  **Curettage:** Contents are scooped out using a **Chalazion scoop**.
 5.  **Cautery:** The cavity is cauterized with **Carbolic acid** followed by neutralization with methylated spirit to destroy the epithelial lining and prevent recurrence.
@@ -98,11 +97,48 @@ This is the conventional treatment for established chalazia.
 *   Treatment of choice for **Marginal Chalazion**.
 
 #### 5. Systemic Prophylaxis
-*   **Oral Tetracycline/Doxycycline:** Prescribed for recurrent chalazia, especially if associated with [[Acne rosacea]] or [[Seborrheic dermatitis]], to alter glandular secretions.
+*   **Oral Tetracycline/Doxycycline:** Prescribed for recurrent chalazia, especially if associated with Acne rosacea or Seborrheic dermatitis, to alter glandular secretions.
 
 ### Clinical Implications
-*   **Recurrent Chalazion:** Any recurrent chalazion, especially in an elderly patient, **must be biopsied** to rule out **[[Sebaceous cell carcinoma]]** (Meibomian gland carcinoma).
-*   **Refractive Error:** A large chalazion can induce **mechanical [[Astigmatism]]**, leading to blurred vision.
+*   **Recurrent Chalazion:** Any recurrent chalazion, especially in an elderly patient, **must be biopsied** to rule out **Sebaceous cell carcinoma** (Meibomian gland carcinoma).
+*   **Refractive Error:** A large chalazion can induce **mechanical Astigmatism**, leading to blurred vision.
 
 ---
-**Previous:** [[Hordeolum Internum vs Hordeolum Externum]]  **Next:** [[Trichiasis and Distichiasis]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

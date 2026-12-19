@@ -1,17 +1,17 @@
 ---
-status: pending
-tags: [Furunculosis, OtitisExterna, StaphylococcusAureus, ENT, EarDiseases]
+status: Done
+tags: []
 subject: ENT
 topic: Ear
 up: 17
 ---
 
-# [[Ear]] > Furunculosis
+# Furunculosis
 
 ### **Furunculosis of the External Ear**
 
 **Definition**
-**Furunculosis** is a localized form of **acute otitis externa** characterized by a staphylococcal infection of the hair follicle. It is restricted to the **cartilaginous part** of the [[External Auditory Canal]] (outer one-third), as the bony part (inner two-thirds) is devoid of hair follicles.
+**Furunculosis** is a localized form of **acute otitis externa** characterized by a staphylococcal infection of the hair follicle. It is restricted to the **cartilaginous part** of the External Auditory Canal (outer one-third), as the bony part (inner two-thirds) is devoid of hair follicles.
 
 **Etiology**
 *   **Causative Organism:** *[[Staphylococcus aureus]]* is the most common causative agent.
@@ -45,7 +45,7 @@ up: 17
 
 ### **Differential Diagnosis**
 
-The most important differential diagnosis is **[[Acute Mastoiditis]]**.
+The most important differential diagnosis is **[[Acute Suppurative Otitis Media|Acute Mastoiditis]]**.
 
 | Feature | Furunculosis | Acute Mastoiditis |
 | :--- | :--- | :--- |
@@ -67,7 +67,7 @@ The most important differential diagnosis is **[[Acute Mastoiditis]]**.
 *   **Systemic Antibiotics:** Anti-staphylococcal antibiotics (e.g., Cloxacillin, Fluoroquinolones).
 *   **Analgesics:** To control severe pain.
 *   **Local Heat:** Warm compresses to soothe pain.
-*   **Ear Pack:** An ear pack soaked in **10% [[Ichthammol Glycerine]]** is inserted into the canal.
+*   **Ear Pack:** An ear pack soaked in **10% Ichthammol Glycerine** is inserted into the canal.
     *   *Glycerine:* Hygroscopic action reduces edema.
     *   *Ichthammol:* Acts as a mild antiseptic and local irritant to increase vascularity.
     *   Provides splintage to the canal to reduce pain on jaw movement.
@@ -85,4 +85,41 @@ The most important differential diagnosis is **[[Acute Mastoiditis]]**.
 > Cross-section of the ear showing a localized swelling (furuncle) in the outer cartilaginous hair-bearing area, distinct from the deep bony canal
 
 ---
-**Previous:** [[Assessment of Vestibular Function]]  **Next:** [[Otitis Externa]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

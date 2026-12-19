@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Surface Infections Table</title>
+<script src="https://polyfill.io/v3/polyfill.min.js?features=es6"></script>
+<script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+<script>
+window.MathJax = {
+  tex: {
+    inlineMath: [["$", "$"], ["\\(", "\\)"]]
+  }
+};
+</script>
+<style>
+body { font-family: Arial, sans-serif; padding: 10px; }
+table { border-collapse: collapse; width: 100%; display: block; overflow-x: auto; }
+th, td { border: 1px solid #ccc; padding: 8px; text-align: left; vertical-align: top; min-width: 150px; }
+th { background-color: #f2f2f2; position: sticky; top: 0; z-index: 10; font-weight: bold; color: #333; }
+
+/* --- Column Colour Coding (Dark/Readable) --- */
+td:nth-child(1) { color: #000080; font-weight: bold; } /* Navy */
+td:nth-child(2) { color: #8B0000; } /* Dark Red */
+td:nth-child(3) { color: #006400; } /* Dark Green */
+td:nth-child(4) { color: #4B0082; } /* Indigo */
+td:nth-child(5) { color: #8B4513; } /* Saddle Brown */
+td:nth-child(6) { color: #2F4F4F; } /* Dark Slate Gray */
+td:nth-child(7) { color: #800000; } /* Maroon */
+td:nth-child(8) { color: #556B2F; } /* Dark Olive Green */
+td:nth-child(9) { color: #008B8B; } /* Dark Cyan */
+td:nth-child(10) { color: #00008B; } /* Dark Blue */
+td:nth-child(11) { color: #A52A2A; } /* Brown */
+td:nth-child(12) { color: #191970; } /* Midnight Blue */
+td:nth-child(13) { color: #800080; } /* Purple */
+td:nth-child(14) { color: #228B22; } /* Forest Green */
+td:nth-child(15) { color: #B22222; } /* Fire Brick */
+td:nth-child(16) { color: #483D8B; } /* Dark Slate Blue */
+td:nth-child(17) { color: #8B008B; } /* Dark Magenta */
+td:nth-child(18) { color: #000000; } /* Black */
+</style>
+</head>
+<body>
+<table>
+<thead><tr>
+<th>Disease name</th>
+<th>Causative organisms</th>
+<th>Agent/vector</th>
+<th>Agent factors</th>
+<th>Source of infection</th>
+<th>Infectivity</th>
+<th>Secondary attack rate</th>
+<th>Vector control measures</th>
+<th>Age of host</th>
+<th>Type of immunity</th>
+<th>Special Effects during pregnancy if any</th>
+<th>Environmental factors</th>
+<th>Transmission</th>
+<th>Incubation period</th>
+<th>Clinical features</th>
+<th>Complications</th>
+<th>Diagnosis(all methods)</th>
+<th>Prevention</th>
+</tr></thead>
+<tbody>
+<tr>
+<td>Leprosy</td>
+<td>Mycobacterium leprae  (Hansen&#x27;s bacillus)</td>
+<td>Acid-fast bacillus (intracellular/extracellular); insect vectors/tattooing needles (disputed)</td>
+<td>Acid-fast, gram-positive bacillus; slow multiplication (doubling time 12–14 days); affinity for Schwann cells and macrophages; survives in environment up to 1.5 months; low pathogenicity</td>
+<td>Human cases (especially multibacillary/lepromatous/borderline) and subclinical/inapparent infections; nasal secretions and broken nodules</td>
+<td>High infectivity but low pathogenicity; rendered non-infectious by treatment with Dapsone (90 days) or MDT (4 weeks)</td>
+<td>4.4% to 12% among household contacts of lepromatous cases</td>
+<td>Not applicable</td>
+<td>All ages; incidence peaks between 20–30 years; significant proportion of child cases (9.49%)</td>
+<td>Cell-mediated immunity (CMI) determines resistance and clinical type; humoral immunity present but not protective; HLA markers affect susceptibility</td>
+<td>Disease exacerbated during pregnancy; transplacental transmission possible; breast milk may transmit infection; MDT is considered safe</td>
+<td>Overcrowding, poor housing/ventilation, humidity (favors survival), poverty, social stigma, and rural migration</td>
+<td>Droplet infection (respiratory tract via aerosols/nose blowing); direct skin-to-skin contact (prolonged &gt;20 hours/week); indirect contact (soil/fomites)</td>
+<td>Average 3 to 5 years (range: weeks to 20 years)</td>
+<td>Hypopigmented/reddish skin patches with loss of sensation; thickened/tender peripheral nerves; nodules (leonine facies); muscle wasting/paralysis; Tuberculoid, Lepromatous, Indeterminate, Borderline types</td>
+<td>Nerve damage, lepra reactions (Type I/II), muscle paralysis (claw-hand, foot-drop, wrist-drop), lagophthalmos, plantar ulcers, facial disfigurement, blindness, social stigma</td>
+<td>Clinical examination (cardinal signs: lesions, sensory loss, nerve thickening); slit-and-scrape skin smears (Bacterial/Morphological Index); Lepromin test (prognostic/CMI status); Biopsy; Histamine test; Foot-pad culture; FLA-ABS, ELISA</td>
+<td>Early case detection (SET approach); Multi-Drug Therapy (MDT: Rifampicin, Dapsone, Clofazimine); BCG vaccination; Single-dose Rifampicin (SDR) prophylaxis for contacts; Mycobacterium Indicus Pranii (MIP) vaccine; disability prevention (DPMR/POD)</td>
+</tr>
+<tr>
+<td>Tetanus</td>
+<td>Clostridium tetani</td>
+<td>Soil-borne spores (No insect vector); gram-positive, anaerobic, spore-bearing bacillus</td>
+<td>Produces potent exotoxins (tetanospasmin, tetanolysin); spores are highly resistant to boiling, disinfectants, and environmental heat</td>
+<td>Soil, dust, and animal/human excreta (intestines of herbivores); infected middle ear discharge</td>
+<td>Non-communicable from person to person (high pathogenicity/virulence but zero communicability)</td>
+<td>0% (Not applicable)</td>
+<td>Not applicable</td>
+<td>All ages; newborns (neonatal tetanus); active ages 5–40 years (traumatic)</td>
+<td>No natural immunity from infection; antitoxin-mediated (active/artificial immunity via vaccination); passive immunity (IgG) transferred from mother to baby</td>
+<td>Puerperal/post-abortal tetanus (unsterile delivery); maternal immunization (TT/Td) protects both mother and newborn</td>
+<td>Hot, damp climate; soil contamination; man-made hazards; unhygienic customs (applying dung to wounds); unsterile delivery practices (unclean cord cutting)</td>
+<td>Direct inoculation of spores into skin/mucosa via contaminated wounds (pricks, burns, bites, unsterile surgery, umbilical stump)</td>
+<td>Usually 6 to 10 days (range: 1 day to several months)</td>
+<td>Muscle rigidity, painful paroxysmal spasms, trismus (lock-jaw), risus sardonicus, opisthotonos; neonates: initially flaccid, then stiffness/inability to suck</td>
+<td>High mortality (40–80%); respiratory failure, asphyxia, fractures, neonatal brain damage</td>
+<td>Clinical diagnosis (rigidity, spasms); history of injury/exposure; Spatula test</td>
+<td>Active immunization (DPT, Pentavalent, TT/Td); Passive immunization (TIG or ATS); five cleans for delivery; surgical toilet/cleaning of wounds; health education</td>
+</tr>
+<tr>
+<td>Trachoma</td>
+<td>Chlamydia trachomatis  (serotypes A, B, C; also D-K)</td>
+<td>Obligatory intracellular bacteria; mechanical vectors: Eye-seeking flies ( Musca sorbens ,  M. domestica )</td>
+<td>Resembles bacteria but reproduces only within living cells; Halberstaedter-Prowazek inclusion bodies</td>
+<td>Ocular and nasal discharges of infected persons (mostly children) and contaminated fomites</td>
+<td>Low infectivity; infectious as long as active lesions are present</td>
+<td>Not in source</td>
+<td>Fly control (environmental sanitation, elimination of breeding places, screening of houses)</td>
+<td>Primarily children (ages 2–5 years); visual impairment/sequelae seen in adults</td>
+<td>No natural/long-lasting immunity; reinfection is common; inflammation may undergo spontaneous resolution or progress to scarring</td>
+<td>Not in source</td>
+<td>Poverty, overcrowding, water scarcity (lack of face washing), dry winds, dust, smoke, seasonal fly epidemics</td>
+<td>Direct or indirect contact with ocular/nasal discharges via fingers or fomites (towels, kajal sticks); mechanical transmission by flies; venereal transmission (sporadic)</td>
+<td>5 to 12 days</td>
+<td>Chronic conjunctivitis, follicles on upper tarsal conjunctiva, limbal follicles (Herbert&#x27;s pits), vascular pannus, lacrymation, redness</td>
+<td>Conjunctival scarring, trichiasis (inward eyelashes), entropion, corneal ulceration, corneal opacity, irreversible blindness</td>
+<td>Clinical grading (WHO simplified system: TF, TI, TS, TT, CO); demonstration of inclusion bodies (Giemsa/IF stain); NAAT/PCR</td>
+<td>SAFE strategy (Surgery, Antibiotics - Tetracycline/Azithromycin, Facial cleanliness, Environmental improvement); health education; mass treatment campaigns</td>
+</tr>
+</tbody>
+</table>
+</body>
+</html>

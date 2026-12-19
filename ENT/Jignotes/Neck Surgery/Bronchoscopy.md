@@ -1,16 +1,14 @@
 ---
 status: pending
-tags: [Bronchoscopy, Rigid_Bronchoscopy, Flexible_Bronchoscopy, Foreign_Body_Airway, Tracheobronchial_Tree, ENT_Surgery, Boyce_Position, Jackson_Bronchoscope]
+tags: []
 subject: ENT
 topic: Neck Surgery
 up: 180
 ---
 
-# [[Neck Surgery]] > Bronchoscopy
+# Bronchoscopy
 
-### Bronchoscopy
-
-[[Bronchoscopy]] is an endoscopic technique of visualizing the inside of the airway for diagnostic and therapeutic purposes. It involves the insertion of a bronchoscope into the airways, usually through the nose or mouth, or occasionally through a tracheostomy.
+Bronchoscopy is an endoscopic technique of visualizing the inside of the airway for diagnostic and therapeutic purposes. It involves the insertion of a bronchoscope into the airways, usually through the nose or mouth, or occasionally through a tracheostomy.
 
 ---
 
@@ -19,13 +17,13 @@ up: 180
 Understanding the anatomy is crucial for navigation and identifying pathology.
 
 *   **[[Trachea]]:**
-    *   A membrano-cartilaginous tube extending from the lower border of the [[Cricoid cartilage]] (C6) to the [[Carina]] (T5).
+    *   A membrano-cartilaginous tube extending from the lower border of the Cricoid cartilage (C6) to the Carina (T5).
     *   Length: 10–12 cm in adults.
-    *   Structure: 16–20 incomplete hyaline cartilage rings (C-shaped), deficient posteriorly (membranous wall adjacent to the esophagus),.
+    *   Structure: 16–20 incomplete hyaline cartilage rings (C-shaped), deficient posteriorly (membranous wall adjacent to the esophagus).
 *   **Bronchi Differences:**
-    *   **Right Main Bronchus:** Shorter (2.5 cm), wider, and more vertical (in line with the trachea). *Clinical Implication:* [[Foreign body]] aspiration is more common on the right side,.
+    *   **Right Main Bronchus:** Shorter (2.5 cm), wider, and more vertical (in line with the trachea). *Clinical Implication:* Foreign body aspiration is more common on the right side.
     *   **Left Main Bronchus:** Longer (5 cm), narrower, and more angular.
-*   **[[Bronchopulmonary Segments]]:**
+*   **Bronchopulmonary Segments:**
     *   Right Lung: 10 segments (3 Upper, 2 Middle, 5 Lower).
     *   Left Lung: 9 segments (some sources say 8-10 depending on fusion) (Upper lobe includes lingula).
 
@@ -38,7 +36,7 @@ Understanding the anatomy is crucial for navigation and identifying pathology.
 
 There are two primary types: **Rigid** and **Flexible Fiberoptic**.
 
-| Feature | [[Rigid Bronchoscopy]] | [[Flexible Bronchoscopy]] |
+| Feature | [[Bronchoscopy#Rigid Bronchoscopy\|Rigid Bronchoscopy]] | [[Bronchoscopy#Flexible Bronchoscopy\|Flexible Bronchoscopy]] |
 | :--- | :--- | :--- |
 | **Anesthesia** | General Anesthesia (usually required) | Topical/Local (sedation optional) |
 | **Route** | Trans-oral only | Trans-nasal, Trans-oral, or via ET tube |
@@ -59,9 +57,9 @@ There are two primary types: **Rigid** and **Flexible Fiberoptic**.
 
 **1. Diagnostic Indications**,,
 *   Unexplained chronic cough or wheeze (localized).
-*   [[Hemoptysis]] (to localize bleeding site).
+*   [[Common Respiratory symptoms#Hemoptysis|Hemoptysis]] (to localize bleeding site).
 *   Abnormal chest X-ray (atelectasis, unresolved pneumonia, shadows).
-*   Suspected [[Lung cancer]] (tissue biopsy, washing).
+*   Suspected [[Cancer Epidemiology\|Lung cancer]] (tissue biopsy, washing).
 *   Stridor.
 *   Vocal cord palsy (to rule out mediastinal malignancy).
 *   Collection of secretions for culture (TB, fungus).
@@ -70,7 +68,7 @@ There are two primary types: **Rigid** and **Flexible Fiberoptic**.
 *   **Removal of Foreign Bodies** (Rigid is the gold standard).
 *   Aspiration of thick, retained secretions (mucus plugs) causing atelectasis.
 *   Dilatation of tracheal/bronchial stenosis.
-*   [[Stenting]] of the airway.
+*   Stenting of the airway.
 *   Laser ablation of tumors (e.g., papillomas).
 
 ---
@@ -95,8 +93,8 @@ There are two primary types: **Rigid** and **Flexible Fiberoptic**.
 *   Selection of bronchoscope size is critical (e.g., 3.5-4.0 mm for infants, 8.5 mm for adult males).
 
 **2. Positioning:**
-*   **[[Boyce Position]]** (also called "Barking Dog" or "Sniffing the Morning Air" position).
-*   Flexion of the cervical spine and extension at the atlanto-occipital joint,.
+*   **Boyce Position** (also called "Barking Dog" or "Sniffing the Morning Air" position).
+*   Flexion of the cervical spine and extension at the atlanto-occipital joint.
 
 **3. Anesthesia:**
 *   General anesthesia. Muscle relaxants are used to prevent laryngospasm. Ventilation is maintained via the side port of the bronchoscope or jet ventilation.
@@ -164,4 +162,41 @@ There are two primary types: **Rigid** and **Flexible Fiberoptic**.
 *   **H**ypoxia / **H**emorrhage
 
 ---
-**Previous:** [[Direct Laryngoscopy]]  **Next:** [[Oesophagoscopy]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

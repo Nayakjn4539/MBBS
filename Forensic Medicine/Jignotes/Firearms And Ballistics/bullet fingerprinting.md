@@ -1,19 +1,19 @@
 ---
 status: pending
-tags: [forensic_ballistics, bullet_fingerprinting, firearms, identification, striations, comparison_microscope]
+tags: []
 subject: Forensic Medicine
 topic: Firearms And Ballistics
 up: 105
 ---
 
-# [[Firearms And Ballistics]] > bullet fingerprinting
+# bullet fingerprinting
 
 ### **Bullet Fingerprinting (Ballistic Fingerprinting)**
 
-**Bullet Fingerprinting** refers to the technique of identifying a specific [[firearm]] to the exclusion of all others by examining the unique markings (striations) left on a bullet after it has been fired through a rifled barrel. Just as no two humans have the same fingerprints, no two gun barrels produce the exact same markings on a bullet.
+**Bullet Fingerprinting** refers to the technique of identifying a specific firearm to the exclusion of all others by examining the unique markings (striations) left on a bullet after it has been fired through a rifled barrel. Just as no two humans have the same fingerprints, no two gun barrels produce the exact same markings on a bullet.
 
 ### **1. Principle**
-When a bullet is fired, it is forced through the barrel of a [[rifled firearm]]. Since the bullet is slightly larger than the bore diameter, the harder metal of the barrel scratches the softer metal of the bullet.
+When a bullet is fired, it is forced through the barrel of a rifled firearm. Since the bullet is slightly larger than the bore diameter, the harder metal of the barrel scratches the softer metal of the bullet.
 *   **Basis:** The inner surface of every gun barrel has minute irregularities due to manufacturing defects, wear and tear, rust, and **metallic fouling** (particles of previous bullets sticking to the bore).
 *   **Result:** These irregularities create unique scratches or **striations** on the bullet surface, which serve as the "fingerprint" of that specific weapon.
 
@@ -39,7 +39,7 @@ To perform bullet fingerprinting, the **Crime Bullet** (recovered from the victi
 #### **Step 1: Recovery of the Crime Bullet (Exhibit Bullet)**
 *   **At Autopsy:** Great care must be taken not to damage the striations on the bullet surface.
     *   Do **not** use toothed forceps or hemostats.
-    *   Use rubber-tipped forceps or bare fingers to remove the bullet,.
+    *   Use rubber-tipped forceps or bare fingers to remove the bullet.
     *   The bullet should be dried, wrapped in cotton, and packed in a cardboard box (not glass/metal containers to avoid scratching).
 *   **Marking:** The doctor should mark the bullet for identification on the **base** (or ogive), never on the rifling marks or the nose.
 
@@ -51,7 +51,7 @@ The ballistic expert fires the suspected weapon using similar ammunition into a 
 *   Blocks of ice.
 
 #### **Step 3: Comparison**
-The **Crime Bullet** and the **Test Bullet** are placed side-by-side under a [[Comparison Microscope]].
+The **Crime Bullet** and the **Test Bullet** are placed side-by-side under a Comparison Microscope.
 *   This device consists of two microscopes joined by an optical bridge.
 *   The expert rotates the bullets to align the **striations**.
 *   If the patterns of fine lines (secondary markings) match continuously across the dividing line of the microscope, it confirms that both bullets were fired from the same gun.
@@ -79,4 +79,41 @@ The **Crime Bullet** and the **Test Bullet** are placed side-by-side under a [[C
 *   **X-Ray:** Always take an X-ray before autopsy to locate the bullet and avoid accidental damage by surgical instruments.
 
 ---
-**Previous:** [[Rifled Firearm Wounds]]  **Next:** [[Gunshot Residue Analysis]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

@@ -1,16 +1,14 @@
 ---
 status: pending
-tags: [Sialadenitis, Mumps, Sialolithiasis, Parotid_gland, Submandibular_gland, Sjogren_syndrome]
+tags: []
 subject: ENT
 topic: Oral Cavity
 up: 92
 ---
 
-# [[Oral Cavity]] > Sialadenitis
-
 # Sialadenitis
 
-[[Sialadenitis]] is the inflammation of the salivary glands. It can be acute, chronic, or recurrent and may affect the major ([[Parotid gland]], [[Submandibular gland]], [[Sublingual gland]]) or minor salivary glands. The parotid gland is the most frequently involved gland in inflammation.
+Sialadenitis is the inflammation of the salivary glands. It can be acute, chronic, or recurrent and may affect the major (Parotid gland, Submandibular gland, Sublingual gland) or minor salivary glands. The parotid gland is the most frequently involved gland in inflammation.
 
 ### Classification of Sialadenitis
 
@@ -26,13 +24,13 @@ up: 92
         *   [[Sialolithiasis]] (Calculi)
         *   Strictures
     *   **Autoimmune:**
-        *   [[Sjögren’s syndrome]]
+        *   Sjögren’s syndrome
 
 ---
 
 ### 1. Acute Viral Sialadenitis (Mumps)
 
-[[Mumps]] is an acute viral parotitis caused by the **Paramyxovirus** (RNA virus). It is the most common cause of non-suppurative acute sialadenitis.
+Mumps is an acute viral parotitis caused by the **Paramyxovirus** (RNA virus). It is the most common cause of non-suppurative acute sialadenitis.
 
 *   **Epidemiology:** Mostly affects children (5–15 years); highly contagious. Spread by droplet infection and fomites.
 *   **Incubation Period:** 2–3 weeks (average 17–18 days).
@@ -41,13 +39,13 @@ up: 92
     *   **Parotid Swelling:** Tense, firm, and tender swelling obliterating the retroauricular sulcus. Displacement of the pinna outwards and upwards.
     *   **Bilaterality:** Usually starts on one side; the other gland enlarges within 1–5 days in 75% of cases.
     *   **Pain:** Exacerbated by chewing or tasting sour liquids.
-    *   **Orifice:** The opening of [[Stensen's duct]] may be congested.
+    *   **Orifice:** The opening of Stensen's duct may be congested.
 
 *   **Complications:**
     *   [[Orchitis]] and Oophoritis (may lead to sterility, though rare).
-    *   Aseptic [[Meningitis]] / Encephalitis.
-    *   [[Pancreatitis]].
-    *   Unilateral Sensorineural Hearing Loss ([[SNHL]]).
+    *   Aseptic [[Acute Bacterial Meningitis|Meningitis]] / Encephalitis.
+    *   [[Acute Pancreatitis|Pancreatitis]].
+    *   Unilateral Sensorineural Hearing Loss (SNHL).
     *   Thyroiditis, Myocarditis, Nephritis.
 
 *   **Treatment:** Symptomatic and supportive (bed rest, hydration, analgesics). Antibiotics are not effective.
@@ -56,7 +54,7 @@ up: 92
 
 ### 2. Acute Suppurative Sialadenitis
 
-This is an acute bacterial infection, most commonly involving the **[[Parotid gland]]**. Unlike the submandibular gland, parotid saliva is serous and deficient in mucins (glycoproteins) that inhibit bacterial attachment, making it more prone to ascending infection.
+This is an acute bacterial infection, most commonly involving the **Parotid gland**. Unlike the submandibular gland, parotid saliva is serous and deficient in mucins (glycoproteins) that inhibit bacterial attachment, making it more prone to ascending infection.
 
 **Etiology & Risk Factors:**
 *   **Organisms:** **[[Staphylococcus aureus]]** (most common), *Streptococcus pneumoniae*, *H. influenzae*, Anaerobes.
@@ -87,7 +85,7 @@ This is an acute bacterial infection, most commonly involving the **[[Parotid gl
     *   **Technique:** Hilton’s method. A modification of the Blair incision (preauricular) is used. Skin flap raised, and abscess drained by blunt dissection horizontally (parallel to facial nerve branches) to avoid nerve injury.
 
 **Clinical Implications:**
-> Never wait for fluctuation to appear in parotid abscess because the thick parotid fascia (parotido-masseteric fascia) prevents palpable fluctuation until very late. Delay can lead to rupture into the external auditory canal or spread to the [[Parapharyngeal space]].
+> Never wait for fluctuation to appear in parotid abscess because the thick parotid fascia (parotido-masseteric fascia) prevents palpable fluctuation until very late. Delay can lead to rupture into the external auditory canal or spread to the Parapharyngeal space.
 
 ---
 
@@ -96,7 +94,7 @@ This is an acute bacterial infection, most commonly involving the **[[Parotid gl
 Chronic inflammation usually resulting from salivary stasis due to obstruction.
 
 **Etiology:**
-*   **[[Sialolithiasis]]** (Stones) - most common cause.
+*   **Sialolithiasis** (Stones) - most common cause.
 *   Strictures of the duct.
 *   Scarring from previous injury or surgery.
 
@@ -125,7 +123,7 @@ Chronic inflammation usually resulting from salivary stasis due to obstruction.
 Formation of stones within the salivary duct or gland parenchyma.
 
 **Distribution:**
-*   **[[Submandibular Gland]]:** 80–90% (Most Common).
+*   **Submandibular Gland:** 80–90% (Most Common).
 *   **Parotid Gland:** 10–20%.
 *   **Sublingual:** ~1%.
 
@@ -173,7 +171,7 @@ Formation of stones within the salivary duct or gland parenchyma.
 *   **Types:**
     *   **Primary:** Sicca complex alone (Xerostomia + Xerophthalmia).
     *   **Secondary:** Sicca complex + Connective tissue disorder (e.g., Rheumatoid Arthritis, SLE).
-*   **Clinical:** Dry mouth ([[Xerostomia]]), Dry eyes (Keratoconjunctivitis sicca), Bilateral parotid enlargement.
+*   **Clinical:** Dry mouth (Xerostomia), Dry eyes (Keratoconjunctivitis sicca), Bilateral parotid enlargement.
 *   **Risk:** Increased risk of B-cell **Lymphoma** (MALT type).
 *   **Diagnosis:**
     *   **Biopsy:** Labial (minor salivary gland) biopsy showing lymphocytic infiltration.
@@ -202,4 +200,41 @@ Formation of stones within the salivary duct or gland parenchyma.
 | **Commonest Tumor** | [[Pleomorphic Adenoma]] | Pleomorphic Adenoma |
 
 ---
-**Previous:** [[Salivary Glands]]  **Next:** [[Sialolithiasis]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

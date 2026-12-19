@@ -1,16 +1,14 @@
 ---
 status: pending
-tags: [Ventilation, EnvironmentalHealth, AirConditioning, PublicHealth, NaturalVentilation]
+tags: []
 subject: Community Medicine
 topic: ENVIRONMENT & HEALTH
 up: 319
 ---
 
-# [[ENVIRONMENT & HEALTH]] > Types of ventilation
-
 ### **Types of Ventilation**
 
-Ventilation is defined as the replacement of [[vitiated air]] inside a room with fresh outdoor air, along with the control of the quality of incoming air regarding temperature, humidity, and purity.
+Ventilation is defined as the replacement of vitiated air inside a room with fresh outdoor air, along with the control of the quality of incoming air regarding temperature, humidity, and purity.
 
 It is broadly classified into two main types:
 1.  **Natural Ventilation**
@@ -23,8 +21,8 @@ This is the simplest system used in small dwellings, schools, and offices. It re
 
 **A. Wind**
 Wind is an active force in ventilation. It acts through two mechanisms:
-*   **Perflation:** When wind blows *through* a room, it is called [[perflation]]. If there are windows and doors facing each other, it provides **Cross-Ventilation**. Back-to-back houses are banned because they do not permit cross-ventilation.
-*   **Aspiration:** When wind bypasses an obstruction (like a building), it exerts a suction action at its tail end, extracting air from the room. This is called [[aspiration]].
+*   **Perflation:** When wind blows *through* a room, it is called perflation. If there are windows and doors facing each other, it provides **Cross-Ventilation**. Back-to-back houses are banned because they do not permit cross-ventilation.
+*   **Aspiration:** When wind bypasses an obstruction (like a building), it exerts a suction action at its tail end, extracting air from the room. This is called aspiration.
 
 **B. Diffusion**
 *   Air passes through the smallest openings, crevices, or spaces by diffusion.
@@ -111,9 +109,46 @@ Used when natural ventilation is insufficient or needs specific control.
 ---
 
 ### **Clinical Relevance**
-*   **[[Droplet Infection]]:** Poor ventilation increases the risk of respiratory infections like Tuberculosis, Influenza, and COVID-19.
+*   **[[Diphtheria|Droplet Infection]]:** Poor ventilation increases the risk of respiratory infections like Tuberculosis, Influenza, and COVID-19.
 *   **Sick Building Syndrome:** Caused by poor mechanical ventilation systems recirculating pathogens or allergens.
 *   **Discomfort:** Physical changes in air (heat stagnation) cause discomfort in ill-ventilated rooms, not just lack of oxygen (Leonard Hill’s experiment).
 
 ---
-**Previous:** [[Water borne diseases]]  **Next:** [[Bacterial indicators of drinking water quality]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

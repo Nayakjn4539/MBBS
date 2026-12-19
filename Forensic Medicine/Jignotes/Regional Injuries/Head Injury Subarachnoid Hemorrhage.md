@@ -1,12 +1,12 @@
 ---
 status: pending
-tags: [forensic_pathology, head_injury, regional_injuries, subarachnoid_hemorrhage, berry_aneurysm, vertebral_artery]
+tags: []
 subject: Forensic Medicine
 topic: Regional Injuries
 up: 110
 ---
 
-# [[Regional Injuries]] > Head Injury Subarachnoid Hemorrhage
+# Head Injury Subarachnoid Hemorrhage
 
 ### **Subarachnoid Hemorrhage (SAH)**
 
@@ -23,7 +23,7 @@ This is the most common type of SAH encountered in forensic practice.
 *   **Direct Trauma:** Laceration of cortical vessels due to depressed skull fractures or penetrating injuries.
 *   **Contusion:** Bleeding from cerebral contusions (coup or contrecoup) tracking into the subarachnoid space.
 *   **Rotational/Shearing Forces:** Tearing of bridging veins or vessels in the pia-arachnoid.
-*   **Basal SAH (Traumatic):** Often due to rupture of the [[vertebral artery]] (intracranial segment) resulting from a blow to the side of the neck, jaw, or face causing sudden hyperextension or rotation of the head.
+*   **Basal SAH (Traumatic):** Often due to rupture of the vertebral artery (intracranial segment) resulting from a blow to the side of the neck, jaw, or face causing sudden hyperextension or rotation of the head.
 
 #### **2. Spontaneous (Non-Traumatic) SAH**
 *   **Rupture of Berry Aneurysm:** Accounts for 75-80% of spontaneous SAH.
@@ -47,7 +47,7 @@ This is the most common type of SAH encountered in forensic practice.
 *   **Meningism:** Neck stiffness (nuchal rigidity), photophobia, and positive Kernig's/Brudzinski's signs due to blood irritating the meninges.
 *   **Consciousness:** Rapid deterioration of consciousness, confusion, or coma.
 *   **Vomiting:** Projectile vomiting is common.
-*   **Ocular signs:** Retinal hemorrhages (Terson’s syndrome) or papilledema (late sign).
+*   **Ocular signs:** Retinal hemorrhages (==Terson’s syndrome==) or papilledema (late sign).
 
 ---
 
@@ -98,7 +98,7 @@ This is the most common type of SAH encountered in forensic practice.
 ### **Medicolegal Aspects**
 
 1.  **Homicide vs. Natural Death:**
-    *   A minor trauma (e.g., a slap or punch) during an altercation causes a physiological stress response (rise in BP), leading to the rupture of a pre-existing [[Berry aneurysm]].
+    *   A minor trauma (e.g., a slap or punch) during an altercation causes a physiological stress response (rise in BP), leading to the rupture of a pre-existing Berry aneurysm.
     *   **Legal Stance:** The assailant is usually liable for the death (Culpable Homicide), as the act accelerated the death of the victim, even if the victim had a pre-existing condition (Section 299 IPC, Explanation 1).
 2.  **Vertebral Artery Trauma:**
     *   A blow to the side of the upper neck (e.g., karate chop) can rupture the vertebral artery, leading to fatal massive basal SAH. This is a common method of homicide where external marks are minimal.
@@ -110,4 +110,41 @@ This is the most common type of SAH encountered in forensic practice.
     *   Decomposition can cause lysis of blood cells and leakage into the subarachnoid space (false positive).
 
 ---
-**Previous:** [[Head Injury Subdural Hemorrhage]]  **Next:** [[Head Injury Cerebral Contusion and Concussion]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

@@ -1,14 +1,14 @@
 ---
 status: pending
-tags: [health_economics, cost_benefit_analysis, cost_effectiveness_analysis, health_planning, public_health_management]
+tags: []
 subject: Community Medicine
 topic: HEALTH PLANNING & MANAGEMENT
 up: 433
 ---
 
-# [[HEALTH PLANNING & MANAGEMENT]] > Cost effective analysis and cost benefit analysis are not synonymous
+# Cost effective analysis and cost benefit analysis are not synonymous
 
-The statement "Cost effective analysis and cost benefit analysis are synonymous" is **false**. While both are [[quantitative management techniques]] used in health economics to assist decision-making, they differ fundamentally in how they measure **outcomes** (benefits).
+The statement "Cost effective analysis and cost benefit analysis are synonymous" is **false**. While both are quantitative management techniques used in health economics to assist decision-making, they differ fundamentally in how they measure **outcomes** (benefits).
 
 ### 1. Cost-Benefit Analysis (CBA)
 
@@ -25,11 +25,11 @@ The statement "Cost effective analysis and cost benefit analysis are synonymous"
 
 *   **Definition:** A technique where **costs** are measured in monetary terms, but **benefits** (outcomes) are expressed in **natural health units** or physical units.
 *   **Units of Outcome:** Examples include:
-    *   Number of [[lives saved]].
+    *   Number of lives saved.
     *   Number of cases prevented.
     *   Years of life gained.
     *   Days free from disease.
-    *   [[Quality Adjusted Life Years]] (QALYs).
+    *   Quality Adjusted Life Years (QALYs).
 *   **Objective:** To determine which strategy achieves the **desired health goal** at the lowest cost, or which strategy produces the maximum health benefit for a fixed budget.
 *   **Advantage:** It avoids the controversy of placing a price tag on human life. It is easier to perform and is the **preferred tool** in the health sector compared to CBA.
 
@@ -46,7 +46,7 @@ The statement "Cost effective analysis and cost benefit analysis are synonymous"
 | **Limitations** | Hard to value life financially; decision-maker bias. | Cannot compare interventions with totally different outcomes (e.g., Blindness prevention vs. Malaria control). |
 
 ### Clinical Relevance
-In public health planning, **[[Cost-Effectiveness Analysis]]** is predominantly used.
+In public health planning, **[[Economics and Health|Cost-Effectiveness Analysis]]** is predominantly used.
 *   **Example:** Comparing the cost per case cured of Tuberculosis using **DOTS** vs. conventional therapy. If DOTS cures more patients for the same amount of money, it is more cost-effective.
 *   **Example:** Comparing the cost per immunization delivered via **Mobile Clinics** vs. **Static Centers**.
 
@@ -55,4 +55,41 @@ In public health planning, **[[Cost-Effectiveness Analysis]]** is predominantly 
 *   **E**ffectiveness = **E**ffect (**E**fficacy) $\rightarrow$ Results in **Health Outcomes** (Lives/Cures).
 
 ---
-**Previous:** [[Feedback is very important in health planning]]  **Next:** [[What is Primary Health Centre Enumerate elements of Primary Health Care. Describe the principles of]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

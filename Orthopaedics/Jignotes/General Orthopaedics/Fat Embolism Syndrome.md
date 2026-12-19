@@ -1,22 +1,22 @@
 ---
 status: pending
-tags: [FatEmbolismSyndrome, GurdsCriteria, OrthopaedicTrauma, FemurFracture, ARDS, SnowStormAppearance, GeneralOrthopaedics, ComplicationsofFractures, EmergencyMedicine]
+tags: []
 subject: Orthopaedics
 topic: General Orthopaedics
 up: 11
 ---
 
-# [[General Orthopaedics]] > Fat Embolism Syndrome
+# Fat Embolism Syndrome
 
 ### Fat Embolism Syndrome (FES)
 
-[[Fat Embolism Syndrome]] is a serious, potentially fatal complication of fractures characterized by the occlusion of small blood vessels by fat globules. It typically manifests as a triad of respiratory distress, cerebral abnormalities, and petechial rash.
+Fat Embolism Syndrome is a serious, potentially fatal complication of fractures characterized by the occlusion of small blood vessels by fat globules. It typically manifests as a triad of respiratory distress, cerebral abnormalities, and petechial rash.
 
 ---
 
 ### Etiology and Epidemiology
 FES is most commonly associated with **polytrauma** and fractures of long bones.
-*   **Common Sites:** [[Femur]] (most common), [[Tibia]], [[Pelvis]].
+*   **Common Sites:** Femur (most common), Tibia, Pelvis.
 *   **Incidence:**
     *   More common in **young adults** with multiple fractures.
     *   Rare in children.
@@ -69,10 +69,10 @@ Diagnosis requires at least **1 Major** and **4 Minor** criteria.
 *   **T**hrombocytopenia (< 2 lakhs)
 
 ### Investigations
-1.  **Arterial Blood Gas ([[ABG]]):**
+1.  **Arterial Blood Gas ([[Etiology and management of respiratory acidosis|ABG]]):**
     *   **Hypoxia:** PaO2 < 60 mmHg (First detectable sign).
     *   Decreased arterial oxygen saturation.
-2.  **Chest X-ray ([[CXR]]):**
+2.  **Chest X-ray (Chest X-ray):**
     *   **Snow-storm appearance:** Bilateral patchy pulmonary infiltrates (pulmonary edema/hemorrhage). usually appears late.
 3.  **Urine Examination:**
     *   **Sizzling Test:** Detection of fat globules in urine (Lipuria).
@@ -115,8 +115,45 @@ The goal is to support the respiratory system until the body clears the fat load
 
 ### Prognosis
 *   FES is generally self-limiting.
-*   Mortality rate is approximately 10–15%, usually due to progressive respiratory failure ([[ARDS]]).
+*   Mortality rate is approximately 10–15%, usually due to progressive respiratory failure ([[Respiratory distress syndrome|ARDS]]).
 *   With modern intensive care and early fracture fixation, prognosis has significantly improved.
 
 ---
-**Previous:** [[Compartment Syndrome]]  **Next:** [[Crush Syndrome]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

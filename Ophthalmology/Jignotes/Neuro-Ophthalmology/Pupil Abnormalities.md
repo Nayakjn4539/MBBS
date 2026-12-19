@@ -1,20 +1,20 @@
 ---
 status: pending
-tags: [RAPD, MarcusGunnPupil, OpticNerve, NeuroOphthalmology, PupillaryReflex, SwingingFlashlightTest, CRAO, CRVO]
+tags: []
 subject: Ophthalmology
 topic: Neuro-Ophthalmology
 up: 174
 ---
 
-# [[Neuro-Ophthalmology]] > Pupil Abnormalities
+# Neuro-Ophthalmology > Pupil Abnormalities
 
 # Pupil Abnormalities: Relative Afferent Pupillary Defect (RAPD)
 
 ## Introduction: The Marcus Gunn Pupil
-**Relative Afferent Pupillary Defect (RAPD)**, classically known as the **[[Marcus Gunn Pupil]]**, is a critical objective sign in neuro-ophthalmology. It indicates an asymmetrical defect in the afferent pathway of the [[Pupillary Light Reflex]] (PLR), typically localized to the **[[Optic Nerve]]** or extensive retinal pathology. It is considered the earliest indication of optic nerve disease, even when visual acuity appears normal.
+**Relative Afferent Pupillary Defect (RAPD)**, classically known as the **Marcus Gunn Pupil**, is a critical objective sign in neuro-ophthalmology. It indicates an asymmetrical defect in the afferent pathway of the [[Pupillary Light Reflex]] (PLR), typically localized to the **[[Optic Nerve]]** or extensive retinal pathology. It is considered the earliest indication of optic nerve disease, even when visual acuity appears normal.
 
 ### Pathophysiology
-The PLR pathway involves the optic nerve (afferent) transmitting signals to the midbrain ([[Pretectal Nucleus]] and **[[Edinger-Westphal Nucleus]]**), which then sends efferent signals via the **[[Oculomotor Nerve]]** (CN III) to the sphincter pupillae to constrict the pupil.
+The PLR pathway involves the optic nerve (afferent) transmitting signals to the midbrain (Pretectal Nucleus and **Edinger-Westphal Nucleus**), which then sends efferent signals via the **Oculomotor Nerve** (CN III) to the sphincter pupillae to constrict the pupil.
 *   In RAPD, there is a **conduction defect** in the optic nerve of the affected eye.
 *   The brain perceives light shone into the affected eye as "dimmer" compared to the healthy eye.
 *   Consequently, the drive to constrict the pupil is weaker when stimulating the affected eye compared to the healthy eye.
@@ -44,7 +44,7 @@ When the light is moved from the normal eye to the affected eye, the afferent im
 > Flowchart showing the Swinging Flashlight Test steps and the pupillary response in a patient with Left RAPD
 
 ### Grading of RAPD
-While often noted simply as present or absent, it can be quantified using **[[Neutral Density Filters]]**. Filters of increasing density are placed over the normal eye until the pupillary response is balanced (no RAPD is noted). The density of the filter required represents the magnitude of the defect (measured in log units).
+While often noted simply as present or absent, it can be quantified using **Neutral Density Filters**. Filters of increasing density are placed over the normal eye until the pupillary response is balanced (no RAPD is noted). The density of the filter required represents the magnitude of the defect (measured in log units).
 
 ---
 
@@ -53,8 +53,8 @@ RAPD is caused by **unilateral** or **asymmetric** disease. Symmetrical bilatera
 
 ### 1. Optic Nerve Causes (Most Common)
 *   **[[Optic Neuritis]]** (e.g., Multiple Sclerosis): RAPD is a hallmark sign.
-*   **[[Ischemic Optic Neuropathy]]**:
-    *   **[[AION]]** (Anterior Ischemic Optic Neuropathy).
+*   **Ischemic Optic Neuropathy**:
+    *   **[[Anterior Ischemic Optic Neuropathy|AION]]** (Anterior Ischemic Optic Neuropathy).
     *   **Traumatic Optic Neuropathy**.
 *   **Compressive Optic Neuropathy:** Tumors (e.g., Glioma, Meningioma) compressing the nerve.
 *   **Glaucoma:** Only if there is significant asymmetry between the two eyes.
@@ -83,13 +83,13 @@ This occurs in a **completely blind eye** (No Perception of Light - PL negative)
 *   **Near Reflex:** Present in both eyes (pupils constrict on accommodation).
 
 ### 2. Wernicke's Hemianopic Pupil
-Seen in **[[Optic Tract]] lesions**.
+Seen in **Optic Tract lesions**.
 *   Light stimulation of the blind hemiretina (e.g., temporal retina of affected side) causes *no* constriction.
 *   Light stimulation of the seeing hemiretina causes constriction.
 *   *Note:* Difficult to elicit clinically without a slit lamp due to light scatter.
 
 ### 3. Efferent Pathway Defects
-Lesions of the **[[Oculomotor Nerve]]** (CN III) or iris sphincter muscle (e.g., trauma, pharmacological mydriasis).
+Lesions of the **Oculomotor Nerve** (CN III) or iris sphincter muscle (e.g., trauma, pharmacological mydriasis).
 *   **Anisocoria** (unequal pupil size) is the hallmark (RAPD does *not* cause anisocoria).
 *   The affected pupil does not constrict to light (direct or consensual), but the *other* eye will constrict when light is shown in the affected eye (intact afferent, broken efferent).
 
@@ -111,4 +111,41 @@ Lesions of the **[[Oculomotor Nerve]]** (CN III) or iris sphincter muscle (e.g.,
 *   **D**eep Retinal Vascular Occlusion (CRAO, Ischemic CRVO)
 
 ---
-**Previous:** [[Nutritional Optic Neuropathies]]  **Next:** [[Horner's Syndrome]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

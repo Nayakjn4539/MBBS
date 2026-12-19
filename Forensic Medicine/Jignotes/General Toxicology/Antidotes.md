@@ -1,22 +1,22 @@
 ---
 status: pending
-tags: [antidotes, general_toxicology, chelating_agents, activated_charcoal, medical_negligence, forensic_medicine, exam_prep]
+tags: []
 subject: Forensic Medicine
 topic: General Toxicology
 up: 188
 ---
 
-# [[General Toxicology]] > Antidotes
+# Antidotes
 
 ### Definition
-**[[Antidote]]** is a substance which counteracts or neutralizes the effects of a poison.
+**Antidote** is a substance which counteracts or neutralizes the effects of a poison.
 
 ### Classification of Antidotes
 Antidotes are broadly classified based on their **mechanism of action**:
 
 #### 1. Mechanical or Physical Antidotes
 These agents impede the absorption of the poison by mechanical action (adsorption, coating, or dissolving).
-*   **[[Activated Charcoal]]**: 
+*   **Activated Charcoal**: 
     *   **Mechanism:** Adsorbs the poison and retains it within its pores, preventing absorption from the stomach.
     *   **Dose:** 1 g/kg body weight (Adults: 50–100 g; Children: 15–30 g).
     *   **Method:** Mixed with water to form a slurry (soup-like consistency).
@@ -32,7 +32,7 @@ These agents impede the absorption of the poison by mechanical action (adsorptio
 
 #### 2. Chemical Antidotes
 These counteract the poison by forming harmless or insoluble compounds or by oxidizing the poison.
-*   **[[Potassium Permanganate]] (KMnO₄)**:
+*   **Potassium Permanganate (KMnO₄)**:
     *   **Mechanism:** Oxidizing agent.
     *   **Use:** [[Gastric Lavage]] (1:5000 solution) for oxidizable poisons like Opium, Strychnine, Cyanide, Phosphorus.
     *   **Sign:** Solution turns from pink to colorless when reacting with poison.
@@ -52,13 +52,13 @@ These counteract the poison by forming harmless or insoluble compounds or by oxi
 
 #### 3. Physiological (Pharmacological) Antidotes
 These act on body tissues/receptors to produce effects opposite to those caused by the poison (Antagonism).
-*   **Atropine:** Blocks muscarinic effects of [[Organophosphates]].
+*   **Atropine:** Blocks muscarinic effects of Organophosphates.
 *   **Naloxone:** Blocks opioid receptors in [[Morphine]]/Heroin overdose.
 *   **Flumazenil:** Competitive antagonist for [[Benzodiazepines]].
 
 #### 4. Metabolic Antidotes (Reduced Toxic Conversion)
 These alter the metabolism of the toxin to prevent the formation of toxic metabolites.
-*   **Ethanol / [[Fomepizole]]**: Compete with alcohol dehydrogenase to prevent conversion of [[Methanol]] to Formic acid and [[Ethylene Glycol]] to Oxalic acid.
+*   **Ethanol / Fomepizole**: Compete with alcohol dehydrogenase to prevent conversion of Methanol to Formic acid and Ethylene Glycol to Oxalic acid.
 
 ---
 
@@ -78,24 +78,24 @@ This is a high-yield table for exams.
 | Poison / Toxin | Specific Antidote | Mechanism of Action |
 | :--- | :--- | :--- |
 | **[[Acetaminophen]] (Paracetamol)** | **N-Acetylcysteine (NAC)** | Replenishes Glutathione; prevents hepatic necrosis. |
-| **[[Organophosphates]] / Carbamates** | **Atropine** | Physiological antagonist (blocks muscarinic effects). |
+| **Organophosphates / Carbamates** | **Atropine** | Physiological antagonist (blocks muscarinic effects). |
 | **Organophosphates** | **Pralidoxime (2-PAM) / Obidoxime** | Reactivates Cholinesterase enzyme (removes phosphate group). |
-| **[[Opioids]] (Morphine, Heroin)** | **Naloxone** | Competitive antagonist at opioid receptors. |
-| **[[Benzodiazepines]]** | **Flumazenil** | Competitive antagonist at GABA-A receptor. |
-| **[[Cyanide]]** | **Amyl Nitrite + Sodium Thiosulfate** | Forms Methemoglobin (binds CN) $\rightarrow$ converts to Thiocyanate (excreted). |
+| **Opioids (Morphine, Heroin)** | **Naloxone** | Competitive antagonist at opioid receptors. |
+| **Benzodiazepines** | **Flumazenil** | Competitive antagonist at GABA-A receptor. |
+| **[[Cyanide Poisoning\|Cyanide]]** | **Amyl Nitrite + Sodium Thiosulfate** | Forms Methemoglobin (binds CN) $\rightarrow$ converts to Thiocyanate (excreted). |
 | **Cyanide** (Newer) | **Hydroxocobalamin (Vit B12a)** | Forms Cyanocobalamin (Vit B12). |
 | **[[Carbon Monoxide]]** | **100% Oxygen / Hyperbaric Oxygen** | Displaces CO from Hemoglobin (shortens half-life). |
-| **[[Methanol]] / Ethylene Glycol** | **Fomepizole (4-MP) / Ethanol** | Inhibits Alcohol Dehydrogenase (prevents toxic metabolite formation). |
-| **[[Iron]]** | **Desferrioxamine** | Chelation (forms Ferrioxamine). |
-| **[[Lead]]** | **Ca-Disodium EDTA / BAL / DMSA** | Chelation. |
-| **[[Arsenic]] / [[Mercury]]** | **BAL (Dimercaprol)** | Chelation (British Anti-Lewisite). |
+| **Methanol / Ethylene Glycol** | **Fomepizole (4-MP) / Ethanol** | Inhibits Alcohol Dehydrogenase (prevents toxic metabolite formation). |
+| **Iron** | **Desferrioxamine** | Chelation (forms Ferrioxamine). |
+| **Lead** | **Ca-Disodium EDTA / BAL / DMSA** | Chelation. |
+| **Arsenic / Mercury** | **BAL (Dimercaprol)** | Chelation (British Anti-Lewisite). |
 | **[[Copper]]** | **D-Penicillamine** | Chelation. |
-| **[[Thallium]]** | **Prussian Blue** | Increases fecal elimination. |
+| **Thallium** | **Prussian Blue** | Increases fecal elimination. |
 | **[[Digoxin]]** | **Digibind (Fab Fragments)** | Antigen-antibody complex formation. |
 | **Beta-Blockers** | **Glucagon** | Increases cAMP (bypassing beta receptors). |
 | **Isoniazid (INH)** | **Pyridoxine (Vit B6)** | Replenishes GABA synthesis cofactor. |
 | **Methemoglobinemia** (Nitrites) | **Methylene Blue** | Accelerates enzymatic reduction of MetHb. |
-| **[[Warfarin]] / Coumarins** | **Vitamin K1 (Phytomenadione)** | Restores clotting factors. |
+| **Warfarin / Coumarins** | **Vitamin K1 (Phytomenadione)** | Restores clotting factors. |
 | **[[Heparin]]** | **Protamine Sulfate** | Chemical antagonism. |
 | **Snake Venom** | **Polyvalent Anti-Snake Venom (ASV)** | Neutralizes venom toxins. |
 | **Scorpion Sting** | **Prazosin** | Alpha-blocker (physiologic antidote for autonomic storm). |
@@ -116,9 +116,46 @@ Used empirically for comatose patients with unknown etiology (though current pra
 
 ### Medicolegal Aspects
 *   **Duty to Treat:** The doctor has a legal and ethical duty to administer the specific antidote if available.
-*   **Negligence:** Failure to give a known specific antidote, using an [[Obsolete Antidote]] (like universal antidote), or giving the wrong dose causing harm amounts to **[[Medical Negligence]]** (Malpraxis).
+*   **Negligence:** Failure to give a known specific antidote, using an Obsolete Antidote (like universal antidote), or giving the wrong dose causing harm amounts to **[[Medical Negligence]]** (Malpraxis).
 *   **Therapeutic Misadventure:** Excessive dose of an antidote causing death (e.g., Atropine toxicity during OPC treatment) may be labelled as therapeutic misadventure.
 *   **Preservation:** In fatal cases, if the patient was treated, the chemical analysis of viscera might reveal the antidote or its metabolites, confirming that treatment was attempted.
 
 ---
-**Previous:** [[Treatment of a case of Poisoning]]  **Next:** [[Gastric Lavage]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

@@ -1,22 +1,20 @@
 ---
 status: pending
-tags: [genetic_counselling, preventive_medicine, eugenics, thalassemia, prenatal_diagnosis]
+tags: []
 subject: Community Medicine
 topic: GENETICS & HEALTH & MENTAL HEALTH
 up: 477
 ---
 
-# [[GENETICS & HEALTH & MENTAL HEALTH]] > Importance of genetic counselling in preventing the genetic disorders
-
 ### Importance of Genetic Counselling in Preventing Genetic Disorders
 
-[[Genetic counselling]] is the most immediate and practical service that genetics can render to medicine and surgery. It is a communication process that deals with the human problems associated with the occurrence, or the risk of occurrence, of a genetic disorder in a family.
+Genetic counselling is the most immediate and practical service that genetics can render to medicine and surgery. It is a communication process that deals with the human problems associated with the occurrence, or the risk of occurrence, of a genetic disorder in a family.
 
 Its importance in prevention is categorized into two main approaches:
 
 ### 1. Prospective Genetic Counselling (True Prevention)
 This approach allows for the **true prevention** of disease before it occurs in the offspring.
-*   **Identification of Carriers:** It requires identifying [[heterozygous]] individuals for any particular defect by screening procedures.
+*   **Identification of Carriers:** It requires identifying heterozygous individuals for any particular defect by screening procedures.
 *   **Preventing High-Risk Marriages:** Explaining to the carriers (heterozygotes) the risk of having affected children if they marry another heterozygote for the same gene.
 *   **Mechanism:** By preventing or reducing heterozygous marriages, the prospects of giving birth to affected children diminish significantly.
 *   **Clinical Examples:** This is effectively applied in **Sickle cell anemia** and **Thalassemia**.
@@ -25,7 +23,7 @@ This approach allows for the **true prevention** of disease before it occurs in 
 
 ### 2. Retrospective Genetic Counselling
 This is the most common form of counselling currently practiced. It occurs *after* a hereditary disorder has already manifested within the family.
-*   **Target Group:** Families where a child has been born with a congenital abnormality, [[mental retardation]], or an inborn error of metabolism.
+*   **Target Group:** Families where a child has been born with a congenital abnormality, mental retardation, or an inborn error of metabolism.
 *   **Objective:** To explain the risk of recurrence in subsequent pregnancies.
 *   **Methods Suggested:** Depending on the cultural environment and couple's attitude, the following preventive measures are suggested:
     1.  **Contraception** (Family planning)
@@ -50,12 +48,49 @@ To remember the components of Genetic Counselling:
 
 ### 4. Supporting Preventive Measures
 Genetic counselling is often supported by other specific protective measures to enhance prevention:
-*   **Prenatal Diagnosis:** Using techniques like [[amniocentesis]] (after 14 weeks) or chorionic villus sampling (9–11 weeks) to detect chromosomal anomalies (e.g., Down's syndrome) or metabolic defects. This offers the option of therapeutic abortion.
+*   **Prenatal Diagnosis:** Using techniques like amniocentesis (after 14 weeks) or chorionic villus sampling (9–11 weeks) to detect chromosomal anomalies (e.g., Down's syndrome) or metabolic defects. This offers the option of therapeutic abortion.
 *   **Avoidance of Consanguineous Marriages:** Counselling against marriage between blood relatives reduces the risk of illness controlled by recessive genes (e.g., Albinism, Phenylketonuria).
-*   **Late Marriages/Maternal Age:** Counselling regarding the risks of [[Down's syndrome]] (Trisomy 21) which increases sharply with maternal age (Risk is 1:3000 at age 20 vs 1:40 at age 40).
+*   **Late Marriages/Maternal Age:** Counselling regarding the risks of [[Down Syndrome|Down's syndrome]] (Trisomy 21) which increases sharply with maternal age (Risk is 1:3000 at age 20 vs 1:40 at age 40).
 
 > [!warning] Diagram Alert
 > Flowchart showing the steps of Genetic Counselling: 1. Assessment (History/Pedigree) -> 2. Diagnosis (Tests) -> 3. Risk Calculation -> 4. Communication (Counselling) -> 5. Decision Making -> 6. Follow up
 
 ---
-**Previous:** [[Mental Health Services are coming forefront]]  
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

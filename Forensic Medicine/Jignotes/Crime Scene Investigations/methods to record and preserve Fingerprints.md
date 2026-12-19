@@ -1,19 +1,19 @@
 ---
 status: pending
-tags: [dactylography, fingerprints, forensic_science, crime_scene_investigation, latent_prints, autopsy_procedures, AFIS, identity, human_identification]
+tags: []
 subject: Forensic Medicine
 topic: Crime Scene Investigations
 up: 256
 ---
 
-# [[Crime Scene Investigations]] > methods to record and preserve Fingerprints
+# methods to record and preserve Fingerprints
 
 ### Classification of Fingerprints at Crime Scenes
 
 Before recording, the type of fingerprint must be identified:
-1.  **Visible ([[Patent fingerprints]]):** Visible to the naked eye. Made by fingers contaminated with coloured substances like blood, ink, grease, dirt, or paint transferred to a surface.
-2.  **Plastic ([[Impression fingerprints]]):** Three-dimensional indentations made in soft, pliable materials like wax, soap, butter, putty, or fresh paint.
-3.  **[[Latent fingerprints]]:** Invisible or barely visible impressions caused by the transfer of body perspiration (sweat) or oils (sebum) present on finger ridges to a surface. These require **development** techniques to be visualized.
+1.  **Visible (Patent fingerprints):** Visible to the naked eye. Made by fingers contaminated with coloured substances like blood, ink, grease, dirt, or paint transferred to a surface.
+2.  **Plastic (Impression fingerprints):** Three-dimensional indentations made in soft, pliable materials like wax, soap, butter, putty, or fresh paint.
+3.  **Latent fingerprints:** Invisible or barely visible impressions caused by the transfer of body perspiration (sweat) or oils (sebum) present on finger ridges to a surface. These require **development** techniques to be visualized.
 
 ---
 
@@ -64,10 +64,10 @@ The standard method for creating a permanent record (e.g., for police databases 
 *   Glass slab and rubber roller (to spread ink thinly and evenly).
 
 **Techniques:**
-1.  **[[Plain Impression]]:**
+1.  **Plain Impression:**
     *   The bulb of the finger is inked and pressed directly down on the paper without any rolling motion.
     *   Shows the central pattern but not the complete ridge characteristics.
-2.  **[[Rolled Impression]]:**
+2.  **Rolled Impression:**
     *   The finger is inked and rolled from **nail edge to nail edge** (one side to the other) on the paper.
     *   This provides a complete rectangular impression of the ridge pattern (delta to delta).
     *   Crucial for classification and counting ridge details.
@@ -112,9 +112,46 @@ Forensic pathologists often need to record prints from dead bodies for identific
 
 ### Automated Identification Systems
 
-*   **[[AFIS]] (Automated Fingerprint Identification System):** Computerized system that scans and digitizes fingerprints, creating a spatial map of ridge details (minutiae). It allows rapid comparison against a massive database of known prints.
+*   **AFIS (Automated Fingerprint Identification System):** Computerized system that scans and digitizes fingerprints, creating a spatial map of ridge details (minutiae). It allows rapid comparison against a massive database of known prints.
 *   **FACT (Fingerprint Analysis and Criminal Tracing):** System used in India.
-*   **[[Live Scan]]:** Inkless electronic capture of fingerprints directly into a computer database.
+*   **Live Scan:** Inkless electronic capture of fingerprints directly into a computer database.
 
 ---
-**Previous:** [[tests for hair]]  
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

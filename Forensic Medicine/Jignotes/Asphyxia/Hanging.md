@@ -1,15 +1,15 @@
 ---
 status: pending
-tags: [asphyxia, hanging, forensic_pathology, ligature_mark, medicolegal_autopsy, hyoid_bone, simons_hemorrhage, amussats_sign, judicial_hanging]
+tags: []
 subject: Forensic Medicine
 topic: Asphyxia
 up: 129
 ---
 
-# [[Asphyxia]] > Hanging
+# Hanging
 
 ### Definition
-[[Hanging]] is a form of violent asphyxial death caused by the suspension of the body by a ligature which encircles the neck, the constricting force being the **weight of the body**.
+Hanging is a form of violent asphyxial death caused by the suspension of the body by a ligature which encircles the neck, the constricting force being the **weight of the body**.
 
 ### Classification
 
@@ -27,7 +27,7 @@ Death is rarely due to a single factor but rather a combination:
 1.  **Asphyxia:** Occlusion of the airway (larynx/trachea) by the upward displacement of the root of the tongue against the posterior pharyngeal wall. **Tension required: 15 kg**.
 2.  **Venous Congestion:** Blockage of jugular veins leads to cerebral congestion and unconsciousness. **Tension required: 2 kg**.
 3.  **Cerebral Ischemia (Cerebral Anemia):** Occlusion of carotid arteries cuts off blood supply to the brain. **Tension required: 3-5 kg** (Carotids), **30 kg** (Vertebral arteries).
-4.  **Reflex Vagal Inhibition:** Pressure on the vagal sheath or [[carotid body]] causes sudden cardiac arrest.
+4.  **Reflex Vagal Inhibition:** Pressure on the vagal sheath or carotid body causes sudden cardiac arrest.
 5.  **Fracture-Dislocation of Cervical Vertebrae:** Specifically seen in **Judicial Hanging** (long drop). Typically involves fracture of C2-C3 ([[Hangman's Fracture]]) with transection of the spinal cord.
 
 *   **Most Common Cause:** Combined Asphyxia and Venous Congestion.
@@ -51,8 +51,8 @@ Death is rarely due to a single factor but rather a combination:
 *   **Color:** Usually **pale** in complete hanging (due to rapid arterial compression). Can be congested/cyanosed in partial hanging or strangulation.
 *   **Eyes:** Pupils usually dilated.
 *   **Tongue:** Often swollen, blue, and protruded (forced out by ligature pressure).
-*   **[[Saliva Dribbling]]:** Saliva dribbling from the angle of the mouth *opposite* to the knot. This is a **surest sign of antemortem hanging**. It indicates vital function (salivary secretion) stimulated by ligature pressure.
-*   **[[Le Facies Sympathique]]:** Rare sign. One eye remains open with a dilated pupil, while the other is closed. Caused by pressure on the cervical sympathetic chain on the side of the knot.
+*   **Saliva Dribbling:** Saliva dribbling from the angle of the mouth ==*opposite* to the knot==. This is a **surest sign of antemortem hanging**. It indicates vital function (salivary secretion) stimulated by ligature pressure.
+*   **Le Facies Sympathique:** Rare sign. One eye remains open with a dilated pupil, while the other is closed. Caused by pressure on the cervical sympathetic chain on the side of the knot.
 
 **3. Postmortem Hypostasis (Lividity)**
 *   If suspended for >4 hours: **Glove and Stocking distribution** (hypostasis in lower limbs, hands, and forearms) due to gravity.
@@ -61,17 +61,17 @@ Death is rarely due to a single factor but rather a combination:
 #### B. Internal Findings
 *   **Neck Tissues:** Subcutaneous tissue under the ligature mark is dry, white, and glistening.
 *   **Muscles:** Sternomastoid muscle may show rupture or hemorrhage (sternomastoid ecchymosis).
-*   **Arteries:** **[[Amussat’s Sign]]**: Transverse intimal tears in the carotid arteries (intima and media rupture due to stretching).
+*   **Arteries:** **Amussat’s Sign**: Transverse intimal tears in the carotid arteries (intima and media rupture due to stretching).
 *   **Hyoid Bone:** Fracture may occur (15-20% cases), usually in the elderly due to ossification.
     *   *Direction of Fracture:* **Anteroposterior compression** causes outward displacement of fragments.
-*   **[[Simon's Hemorrhage]]:** Hemorrhage into the intervertebral discs of lumbar vertebrae due to traction and stretching of the body.
+*   **Simon's Hemorrhage:** Hemorrhage into the intervertebral discs of <u>lumbar vertebrae</u> due to traction and stretching of the body.
 
 ### Medicolegal Aspects
 
 1.  **Suicide:** Hanging is the most common method of suicide.
     *   *Features:* Accessible point of suspension, absence of struggle marks, presence of suicide note, inverted 'V' pattern of ligature mark.
-2.  **Homicide ([[Lynching]]):** Rare. Usually involves multiple assailants. Victim is rendered unconscious first or overpowered. Signs of struggle/drag marks present.
-3.  **Accident:** Rare. Usually seen in children playing or in **sexual asphyxia** ([[Autoerotic asphyxia]]) where partial hypoxia is induced for sexual gratification.
+2.  **Homicide (Lynching):** Rare. Usually involves multiple assailants. Victim is rendered unconscious first or overpowered. Signs of struggle/drag marks present.
+3.  **Accident:** Rare. Usually seen in children playing or in **sexual asphyxia** (Autoerotic asphyxia) where partial hypoxia is induced for sexual gratification.
 4.  **Judicial Hanging:** Legal mode of execution in India. Death is instantaneous due to dislocation of C2-C3 vertebrae.
 5.  **Postmortem Hanging:** A person is killed by other means, and the body is suspended to simulate suicide.
     *   *Key Clue:* Absence of vital reactions (no dribbling of saliva, no hemorrhage in neck layers). Ligature mark looks pale or yellow but lacks vital reaction features.
@@ -91,9 +91,6 @@ Death is rarely due to a single factor but rather a combination:
 | **Signs of Asphyxia** | Less marked (Face pale) | Very marked (Face congested) |
 | **Thyroid Cartilage** | Injury rare | Injury common |
 | **Manner** | Mostly **Suicidal** | Mostly **Homicidal** |
-
-[Table compiled from Sources 211, 1184]
-
 ### Mnemonics
 
 *   **VACCA** (Causes of Death):
@@ -112,4 +109,41 @@ Death is rarely due to a single factor but rather a combination:
 2.  **Hangman's Fracture:** Diagram of C2 vertebra showing fracture of pedicles.
 
 ---
-**Previous:** [[Physiology of Asphyxia]]  **Next:** [[Judicial Hanging]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

@@ -5,12 +5,9 @@ subject: Forensic Medicine
 topic: Thanatology
 up: 61
 ---
+# Forensic Entomology
 
-# [[Thanatology]] > Forensic Entomology
-
-### Forensic Entomology
-
-**Forensic Entomology** is the branch of science dealing with the study of insects and other arthropods found on dead bodies to aid in legal investigations, primarily to determine the [[Time Since Death (TSD)]] or Post-Mortem Interval (PMI).
+**Forensic Entomology** is the branch of science dealing with the study of insects and other arthropods found on dead bodies to aid in legal investigations, primarily to determine the Time Since Death (TSD) or Post-Mortem Interval (PMI).
 
 ### Classification of Cadaveric Insects
 Insects arrive at a dead body in a predictable sequence known as **Insect Succession**.
@@ -52,7 +49,7 @@ The age of the insect developmental stages present on the body is the primary me
 ---
 
 ### Estimation of Time Since Death (PMI)
-Entomology provides the most accurate TSD estimate after the onset of [[Putrefaction]], when standard parameters like rigor mortis and algor mortis are no longer valid.
+Entomology provides the most accurate TSD estimate after the onset of Putrefaction, when standard parameters like rigor mortis and algor mortis are no longer valid.
 
 **1. Developmental Analysis (Early PMI):**
 *   Based on the oldest immature insect stage found on the body.
@@ -120,12 +117,47 @@ Insects can alter the body, mimicking injuries or pathology.
     *   Finding a rural insect species on a body found in an urban apartment suggests the body was moved (**Translocation**).
 3.  **P**oison (Entomotoxicology): Detection of drugs/poisons in larvae when tissues are liquefied.
 4.  **P**osture/Manner:
-    *   Presence of maggots in the anogenital region in a fresh body may suggest [[Sexual Offences]] (attracted to semen/blood).
-    *   Heavy infestation on the hands/forearms may indicate [[Defense Wounds]].
+    *   Presence of maggots in the anogenital region in a fresh body may suggest Sexual Offences (attracted to semen/blood).
+    *   Heavy infestation on the hands/forearms may indicate Defense Wounds.
 5.  **Neglect:** Presence of maggots in the wounds or natural orifices of a living person (Myiasis) indicates severe neglect (e.g., in elderly or infants).
 
----
-tags: #forensic_entomology #time_since_death #thanatology #entomotoxicology #postmortem_interval #maggots #autopsy_artifacts
 
 ---
-**Previous:** [[Estimation of Time Since Death]]  **Next:** [[Time since death estimation]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

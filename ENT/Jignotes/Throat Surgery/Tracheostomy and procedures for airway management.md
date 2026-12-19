@@ -1,12 +1,12 @@
 ---
 status: pending
-tags: [tracheostomy, airway_management, throat_surgery, cricothyrotomy, respiratory_obstruction, surgical_procedure, medical_student_notes]
+tags: []
 subject: ENT
 topic: Throat Surgery
 up: 176
 ---
 
-# [[Throat Surgery]] > Tracheostomy and procedures for airway management
+# Tracheostomy and procedures for airway management
 
 ### Definition
 *   **Tracheotomy:** The surgical act of making an opening into the trachea.
@@ -15,7 +15,7 @@ up: 176
 ### Functions of Tracheostomy
 1.  **Bypass Obstruction:** Circumvents upper airway obstruction (from lips to the tracheostome).
 2.  **Improve Alveolar Ventilation:**
-    *   Decreases **[[Dead Space]]** by 30–50% (normal is 150 mL).
+    *   Decreases **Dead Space** by 30–50% (normal is 150 mL).
     *   Reduces airway resistance, decreasing the work of breathing.
 3.  **Protect the Airway:** A cuffed tube protects the tracheobronchial tree against aspiration of blood (e.g., maxillofacial trauma) or pharyngeal secretions (e.g., bulbar paralysis).
 4.  **Removal of Secretions:** Facilitates tracheobronchial toilet (suctioning) in patients unable to cough effectively (e.g., coma, chest injuries, tetanus).
@@ -28,7 +28,7 @@ up: 176
 
 | Category | Specific Conditions |
 | :--- | :--- |
-| **Respiratory Obstruction** | • **Infections:** [[Ludwig's angina]], [[Acute epiglottitis]], [[Laryngotracheobronchitis]], Diphtheria.<br>• **Trauma:** Maxillofacial injuries, laryngeal injury.<br>• **Tumors:** Carcinoma of larynx/pharynx/thyroid.<br>• **Foreign Body:** Impacted in larynx.<br>• **Vocal Cord Palsy:** Bilateral abductor palsy.<br>• **Others:** Angioneurotic edema, laryngeal stenosis. |
+| **Respiratory Obstruction** | • **Infections:** [[Ludwig's angina]], [[Acute epiglottitis]], Laryngotracheobronchitis, Diphtheria.<br>• **Trauma:** Maxillofacial injuries, laryngeal injury.<br>• **Tumors:** Carcinoma of larynx/pharynx/thyroid.<br>• **Foreign Body:** Impacted in larynx.<br>• **Vocal Cord Palsy:** Bilateral abductor palsy.<br>• **Others:** Angioneurotic edema, laryngeal stenosis. |
 | **Retained Secretions** | • **Inability to cough:** Coma, head injury, cerebrovascular stroke.<br>• **Painful cough:** Chest injuries, multiple rib fractures.<br>• **Spasm of respiratory muscles:** Tetanus, eclampsia. |
 | **Respiratory Insufficiency** | • **Prolonged Mechanical Ventilation:** Guillain-Barre syndrome, Myasthenia gravis, Polio, COPD exacerbation. |
 | **Prophylactic/Elective** | • Major head and neck surgeries (e.g., commando operation) to secure airway and prevent aspiration. |
@@ -36,7 +36,7 @@ up: 176
 ### Types of Tracheostomy
 1.  **Emergency Tracheostomy:** Performed when airway obstruction is complete/near-complete and intubation fails. Vertical incision is preferred.
 2.  **Elective (Therapeutic/Prophylactic):** Planned procedure with full surgical facilities. Transverse incision often used.
-3.  **Permanent Tracheostomy:** Lower tracheal stump stitched to skin following [[Laryngectomy]].
+3.  **Permanent Tracheostomy:** Lower tracheal stump stitched to skin following Laryngectomy.
 4.  **Percutaneous Dilational Tracheostomy (PDT):** Bedside procedure in ICU using Seldinger technique.
 5.  **Minitracheostomy ([[Cricothyrotomy]]):** Opening through cricothyroid membrane.
 
@@ -49,7 +49,7 @@ up: 176
 **Anaesthesia:** General (preferred) or Local (1% lignocaine with adrenaline).
 
 **Positioning:**
-*   **[[Rose Position]]:** Patient supine with sandbag under shoulders.
+*   **Rose Position:** Patient supine with sandbag under shoulders.
 *   Neck extended at cervicothoracic joint and head extended at atlanto-occipital joint to bring trachea forward.
 *   *Note:* Too much extension in children may pull thoracic structures (pleura, innominate artery) into the neck.
 
@@ -60,7 +60,7 @@ up: 176
 1.  **Incision:**
     *   **Vertical:** Midline from cricoid to suprasternal notch. Better for emergencies; less bleeding.
     *   **Transverse:** 2 fingers breadth above sternal notch (midpoint between cricoid and sternal notch). Better cosmetic scar.
-2.  **Dissection:** Divide deep fascia. Separate strap muscles ([[Sternohyoid]] and [[Sternothyroid]]) in the midline and retract laterally.
+2.  **Dissection:** Divide deep fascia. Separate strap muscles (Sternohyoid and Sternothyroid) in the midline and retract laterally.
 3.  **Thyroid Isthmus:** Identify isthmus (overlies 2nd–4th rings). Retract it upwards/downwards or clamp, divide, and suture ligate.
 4.  **Tracheal Opening:**
     *   Secure cricoid with a **cricoid hook** to stabilize trachea.
@@ -87,7 +87,7 @@ up: 176
 *   **Contraindications:** Children <12 years, obscure anatomy (obese/short neck), emergency airway need, coagulopathy.
 
 ### Cricothyrotomy (Minitracheostomy)
-*   **Site:** [[Cricothyroid membrane]] (between thyroid and cricoid cartilages).
+*   **Site:** Cricothyroid membrane (between thyroid and cricoid cartilages).
 *   **Indication:** Dire emergency ("Can't intubate, Can't ventilate").
 *   **Procedure:** Stab incision through membrane, insert small tube (or whatever is available).
 *   **Risk:** Subglottic stenosis if left long-term. Convert to formal tracheostomy ASAP.
@@ -133,4 +133,41 @@ up: 176
 | | **Granulations** | At stoma site or tip of tube. |
 
 ---
-**Previous:** [[Adenoidectomy]]  **Next:** [[Cricothyrotomy]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

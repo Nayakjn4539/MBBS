@@ -1,0 +1,3 @@
+{
+  "output": "Output: \nC:\\Users\\bsail\\.gemini\\tmp\\mbbs\\valid_notes_v4.txt:123:Adenosine Triphosphate\nProcess Group PGID: 6504"
+}

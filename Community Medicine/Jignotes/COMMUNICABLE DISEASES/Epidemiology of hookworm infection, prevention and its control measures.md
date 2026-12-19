@@ -1,12 +1,12 @@
 ---
 status: pending
-tags: [Hookworm, Ancylostomiasis, ChandlersIndex, CommunicableDiseases, PublicHealth, Helminthiasis, IronDeficiencyAnemia]
+tags: []
 subject: Community Medicine
 topic: COMMUNICABLE DISEASES
 up: 67
 ---
 
-# [[COMMUNICABLE DISEASES]] > Epidemiology of hookworm infection, prevention and its control measures
+# Epidemiology of hookworm infection, prevention and its control measures
 
 ### **Epidemiology of Hookworm Infection**
 
@@ -19,7 +19,7 @@ up: 67
 #### **A. Agent Factors**
 *   **Causative Agents:**
     1.  *[[Ancylostoma duodenale]]* (Old World Hookworm).
-    2.  *[[Necator americanus]]* (New World Hookworm).
+    2.  *[[Hookworm Infection\|Necator americanus]]* (New World Hookworm).
 *   **Reservoir:** **Man** is the only important reservoir of infection.
 *   **Infective Material:** Soil contaminated with **infective larvae** (not fresh feces).
 *   **Infective Stage:** Filariform larva (3rd stage larva).
@@ -49,7 +49,7 @@ The environment acts as a "incubator" for the eggs to develop into larvae.
 ### **2. Mode of Transmission**
 
 1.  **Percutaneous (Major Route):** Infective **filariform larvae** in the soil penetrate the skin, usually of the feet (via barefoot walking) or hands.
-2.  **Oral Route:** Infection can occur by ingestion of infective larvae via contaminated food/water/vegetables (Specific to *[[Ancylostoma duodenale]]*).
+2.  **Oral Route:** Infection can occur by ingestion of infective larvae via contaminated food/water/vegetables (Specific to *Ancylostoma duodenale*).
 
 > [!warning] Diagram Alert
 > Life cycle of Hookworm showing skin penetration, lung migration, swallowing, and maturation in intestine
@@ -75,7 +75,7 @@ The environment acts as a "incubator" for the eggs to develop into larvae.
 
 ---
 
-### **4. Assessment of Burden: [[Chandler's Index]]**
+### **4. Assessment of Burden: [[Hookworm Infection|Chandler's Index]]**
 
 This is the standard epidemiological index to measure the intensity of hookworm infection in a community. It calculates the **average number of eggs per gram of feces** for the entire community.
 
@@ -119,4 +119,41 @@ The strategy involves a multi-pronged approach:
     *   Dietary improvement (Protein and Vitamin C rich diet).
 
 ---
-**Previous:** [[Epidemiology, prevention and control of Ancylostomiasis]]  **Next:** [[Classify Arbo Viral diseases. Epidemiology, control of Dengue fever]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

@@ -1,16 +1,13 @@
 ---
 status: pending
-tags: [UIP, NIS, Vaccines, ColdChain, PreventiveMedicine, PublicHealth, MissionIndradhanush]
+tags: []
 subject: Community medicine - kpark
 topic: Preventive Medicine In Obstetrics, Paediatrics And Geriatrics
 up: 118
 ---
-
-# [[Preventive Medicine In Obstetrics, Paediatrics And Geriatrics]] > Universal Immunization Program and NIS
-
 # **Universal Immunization Program (UIP)**
 
-The [[Universal Immunization Program]] (UIP) is one of the largest public health interventions in the world. It was launched in India in **1985** (renamed from the Expanded Program on Immunization - EPI, started in 1978) to reduce mortality and morbidity due to **Vaccine Preventable Diseases (VPDs)**. It is currently a key component of the [[National Health Mission]] (NHM) under the RMNCH+A strategy.
+The Universal Immunization Program(UIP) is one of the largest public health interventions in the world. It was launched in India in **1985** (renamed from the Expanded Program on Immunization - EPI, started in 1978) to reduce mortality and morbidity due to **Vaccine Preventable Diseases (VPDs)**. It is currently a key component of the [[National Health Mission]] (NHM) under the RMNCH+A strategy.
 
 ### **Objectives of UIP**
 1.  Rapidly increase immunization coverage.
@@ -23,8 +20,8 @@ The [[Universal Immunization Program]] (UIP) is one of the largest public health
 
 ### **Diseases Covered Under UIP**
 Currently, the program provides free vaccines against **12 life-threatening diseases**:
-*   **Nationally:** [[Diphtheria]], [[Pertussis]], [[Tetanus]], [[Poliomyelitis]], [[Measles]], [[Rubella]], severe form of Childhood [[Tuberculosis]], [[Hepatitis B]], [[Meningitis]] & Pneumonia caused by *Haemophilus influenzae* type B.
-*   **Sub-nationally (Selected States/Districts):** [[Rotavirus Diarrhea]], [[Pneumococcal Pneumonia]], [[Japanese Encephalitis]] (JE).
+*   **Nationally:** [[Diphtheria]], [[Pertussis]], [[Microbiology/Jignotes/Cns/Tetanus|Tetanus]], [[Poliomyelitis]], [[Measles]], [[Rubella]], severe form of Childhood [[Tuberculosis]], [[Hepatitis B]], [[Acute Bacterial Meningitis\|Meningitis]] & Pneumonia caused by *Haemophilus influenzae* type B.
+*   **Sub-nationally (Selected States/Districts):** Rotavirus Diarrhea, [[Pneumococcal Pneumonia]], [[Japanese Encephalitis]] (JE).
 
 ---
 
@@ -63,7 +60,7 @@ Currently, the program provides free vaccines against **12 life-threatening dise
     *   **Benefit:** Reduces the number of pricks for the child.
     *   **Storage:** Freeze sensitive (Do not freeze).
 
-2.  **[[Inactivated Polio Vaccine]] (IPV):**
+2.  **[[Poliomyelitis vaccine\|Inactivated Polio Vaccine]] (IPV):**
     *   **Reason:** Part of the Polio Endgame Strategy to mitigate risks of Vaccine-Derived Polio Virus (VDPV) after the switch from Trivalent OPV to Bivalent OPV.
     *   **Dose:** Fractional dose (0.1 ml) is used intradermally (fIPV) because it provides better immunogenicity than a single intramuscular dose. A **3rd dose** of fIPV has been introduced at 9 months.
 
@@ -76,7 +73,7 @@ Currently, the program provides free vaccines against **12 life-threatening dise
     *   **Administration:** 5 drops orally (Liquid) or 2.5 ml (Lyophilized).
     *   **Caution:** Risk of intussusception (rare).
 
-5.  **[[Mission Indradhanush]]:**
+5.  **Mission Indradhanush:**
     *   Launched in Dec 2014.
     *   **Goal:** To cover all children and pregnant women who are either unvaccinated or partially vaccinated ("Catch-up" campaign).
     *   **Target:** Full immunization coverage >90%.
@@ -89,10 +86,10 @@ The system of storing and transporting vaccines at recommended temperatures from
 
 *   **Standard Temperature in India:** **+2°C to +8°C**.
 *   **Key Equipment:**
-    *   **[[Walk-In Coolers]] (WIC):** Regional/State level. Storage for 3 months.
-    *   **[[Ice Lined Refrigerator]] (ILR):** District and PHC level. Maintains temperature for long durations even without electricity (hold-over time). **Most important component**.
-    *   **[[Deep Freezer]]:** Used for making ice packs and storing Polio vaccine at district level.
-    *   **[[Vaccine Carrier]]:** For carrying vaccines to outreach sessions (Sub-centers/Villages). Contains 4 conditioned ice packs. Holdover time: 12 hours.
+    *   **Walk-In Coolers (WIC):** Regional/State level. Storage for 3 months.
+    *   **[[Cold Chain Equipment and Maintenance\|Ice Lined Refrigerator]] (ILR):** District and PHC level. Maintains temperature for long durations even without electricity (hold-over time). **Most important component**.
+    *   **Deep Freezer:** Used for making ice packs and storing Polio vaccine at district level.
+    *   **[[Cold Chain Equipment and Maintenance|Vaccine Carrier]]:** For carrying vaccines to outreach sessions (Sub-centers/Villages). Contains 4 conditioned ice packs. Holdover time: 12 hours.
 
 > [!warning] Diagram Alert
 > Draw a cross-section of an ILR showing vaccine placement. Top/Basket: Freeze-sensitive vaccines (Hep B, Penta, DPT, IPV). Bottom: Heat-sensitive vaccines (OPV, Measles, BCG, JE, Rota)
@@ -125,9 +122,46 @@ Allows the use of opened multi-dose vials for up to **28 days** in subsequent se
 2.  **HIV Positive Child:**
     *   Asymptomatic: Give all vaccines as per schedule.
     *   Symptomatic: **Do not** give BCG or Yellow Fever. Measles can be given.
-3.  **Adverse Events Following Immunization ([[AEFI]]):**
+3.  **Adverse Events Following Immunization ([[Adverse events following immnunization|AEFI]]):**
     *   **Anaphylaxis:** Rare but severe. Treat with Adrenaline (1:1000) IM.
     *   **Abscess:** Due to non-sterile technique (Program error).
 
 ---
-**Previous:** [[Integrated Management of Neonatal and Childhood Illnesses]]  **Next:** [[Cold Chain Equipment and Maintenance]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

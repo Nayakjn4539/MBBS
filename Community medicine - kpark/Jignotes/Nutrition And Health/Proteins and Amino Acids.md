@@ -1,23 +1,25 @@
 ---
+id: 543aa9a6-3158-4350-9b0f-821c7fb8b547
 status: pending
-tags: [PEM, Kwashiorkor, Marasmus, Nutrition, CommunityMedicine, Proteins, AminoAcids, GrowthMonitoring, SAM, Malnutrition]
+tags:
 subject: Community medicine - kpark
 topic: Nutrition And Health
 up: 123
+Date: 2026-06-21
+Time: 09:35
+video link:
 ---
+# Proteins and Amino Acids
 
-# [[Nutrition And Health]] > Proteins and Amino Acids
-
-### Proteins and Amino Acids
-
-**Proteins** are complex organic nitrogenous compounds composed of Carbon, Hydrogen, Oxygen, Nitrogen, and Sulphur. Nitrogen content is approximately **16%**. They are the building blocks of the body necessary for growth, repair, and maintenance of osmotic pressure [[Proteins]].
+**Proteins** are complex organic nitrogenous compounds composed of Carbon, Hydrogen, Oxygen, Nitrogen, and Sulphur. Nitrogen content is approximately **16%**. They are the building blocks of the body necessary for growth, repair, and maintenance of osmotic pressure [[Protein|Proteins]].
 
 #### **Amino Acids**
 Proteins are made of smaller units called [[Amino Acids]].
 *   **Essential (Indispensable) Amino Acids (EAA):** Cannot be synthesized by the body and must be obtained from the diet.
 *   **Non-Essential Amino Acids:** Can be synthesized by the body.
+*   **Semi-Essential Amino Acids:** Histidine, Arginine
 
-**Mnemonic for Essential Amino Acids: PVT TIM HALL**
+**Mnemonic for Essential Amino Acids:** PVT TIM HALL ^sjxpph
 *   **P**henylalanine
 *   **V**aline
 *   **T**hreonine
@@ -35,12 +37,13 @@ Proteins are made of smaller units called [[Amino Acids]].
 2.  **Net Protein Utilization (NPU):** The product of Biological Value and Digestibility Coefficient. It is the best indicator for determining dietary protein requirements.
     *   $NPU = \frac{\text{Nitrogen Retained}}{\text{Nitrogen Intake}} \times 100$
 3.  **Protein Efficiency Ratio (PER):** Weight gain per gram of protein consumed. Used for growing infants.
+     $\frac{\text{Weight gain (g)}}{\text{Protein intake (g)}}$
 4.  **DIAAS (Digestible Indispensable Amino Acid Score):** Currently recommended by FAO as the preferred method, replacing PDCAAS.
-
-**Clinical Relevance: Supplementary Action of Proteins**
+    $$\text{DIAAS \%} = 100 \times \left( \frac{\text{mg of digestible indispensable amino acid in 1 g of test protein}}{\text{mg of the same amino acid in 1 g of reference protein}} \right) $$
+**Clinical Relevance: Supplementary Action of Proteins** ^nzirea
 *   **Cereals** are deficient in **Lysine** and Threonine.
 *   **Pulses** are deficient in **Methionine** and Cysteine.
-*   **Solution:** Eating Cereals and Pulses together (e.g., Dal-Rice or Khichdi) complements the amino acid profile, creating a balanced protein intake [[Balanced Diet]].
+*   **Solution:** Eating Cereals and Pulses together (e.g., Dal-Rice or Khichdi) complements the amino acid profile, creating a balanced protein intake [[Balanced Diet and RDA|Balanced Diet]].
 
 ---
 
@@ -131,7 +134,7 @@ Used to differentiate clinical types based on **Weight for Age** and **Edema**.
 ### **Management and Prevention**
 
 **Treatment of Severe PEM (SAM)**
-Managed at [[Nutritional Rehabilitation Centres]] (NRCs). Follows 3 phases:
+Managed at Nutritional Rehabilitation Centres (NRCs). Follows 3 phases:
 1.  **Stabilization Phase (Days 1-2):** Treat life-threatening complications.
     *   **Hypoglycemia:** 10% Glucose.
     *   **Hypothermia:** Keep warm (Kangaroo Mother Care).
@@ -156,9 +159,60 @@ Managed at [[Nutritional Rehabilitation Centres]] (NRCs). Follows 3 phases:
     10. Prepare for discharge & follow-up (**Bye**).
 
 **Prevention:**
-*   **Health Promotion:** Promotion of [[Breastfeeding]] (exclusive for 6 months), proper weaning foods (complementary feeding), nutrition education, family planning.
+*   **Health Promotion:** Promotion of Breastfeeding (exclusive for 6 months), proper weaning foods (complementary feeding), nutrition education, family planning.
 *   **Specific Protection:** Immunization (Measles vaccine is crucial as measles precipitates PEM), Vitamin A prophylaxis, deworming.
 *   **Early Diagnosis:** Using **Growth Charts** (Road to Health Chart) at Anganwadi centers (ICDS) to detect growth faltering early.
 
 ---
-**Previous:** [[Classification of Foods and Nutrients]]  **Next:** [[Fats and Essential Fatty Acids]]
+```dataviewjs
+const current = dv.current();
+
+// 1. TEMPLATE PROTECTION
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+
+    // 2. CHECK FOR VALID NUMBER
+    if (!isNaN(upValue)) {
+        
+        // 3. GET SUBJECT FOLDER
+        const subjectFolder = current.file.folder.split("/")[0];
+
+        // 4. FETCH AND SORT NOTES
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        // 5. FIND NEIGHBORS
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        // 6. RENDER CLICKABLE LINKS (Pure Markdown)
+        let nav = "---\n**";
+        
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+
+        // Add spacing and a divider between the links
+        nav += "** &emsp; | &emsp; **";
+
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+
+        nav += "**";
+        dv.paragraph(nav);
+
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```

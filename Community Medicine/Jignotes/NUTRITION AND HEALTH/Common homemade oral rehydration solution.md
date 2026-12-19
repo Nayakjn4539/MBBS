@@ -1,16 +1,14 @@
 ---
 status: pending
-tags: [ORS, Oral_Rehydration_Therapy, Diarrhea_Management, Home_Available_Fluids, Dehydration, Community_Medicine, IMNCI, Child_Health]
+tags: []
 subject: Community Medicine
 topic: NUTRITION AND HEALTH
 up: 297
 ---
 
-# [[NUTRITION AND HEALTH]] > Common homemade oral rehydration solution
-
 ### Common Homemade Oral Rehydration Solution
 
-When standard [[Oral Rehydration Salts (ORS)]] packets are not immediately available, homemade solutions and **Home Available Fluids (HAF)** are critical first-line interventions to prevent [[dehydration]] caused by diarrhea. These fluids must be administered at the onset of diarrhea.
+When standard Oral Rehydration Salts (ORS) packets are not immediately available, homemade solutions and **Home Available Fluids (HAF)** are critical first-line interventions to prevent dehydration caused by diarrhea. These fluids must be administered at the onset of diarrhea.
 
 #### 1. The Standard Sugar-Salt Solution
 This is the most common substitute when commercial ORS is unavailable. It is vital to maintain the correct proportions to ensure the solution is isotonic and effective.
@@ -19,7 +17,7 @@ This is the most common substitute when commercial ORS is unavailable. It is vit
 | Ingredient | Quantity | Function |
 | :--- | :--- | :--- |
 | **Clean Drinking Water** | 1 Liter (approx. 5 cupfuls) | Solvent/Vehicle for rehydration |
-| **Sugar (Sucrose)** | **6 Level Teaspoons** | Provides energy and facilitates Sodium absorption via [[Sodium-Glucose Co-transport]] |
+| **Sugar (Sucrose)** | **6 Level Teaspoons** | Provides energy and facilitates Sodium absorption via [[Oral Rehydration\|Sodium-Glucose Co-transport]] |
 | **Common Salt (NaCl)** | **1 Level Teaspoon** | Replaces electrolyte loss (Sodium and Chloride) |
 
 *   **Note:** If 1 liter is too much to measure, the ratio is **1 pinch of salt + 1 scoop (fistful) of sugar + 1 glass of water** (Rough estimation for field conditions).
@@ -48,7 +46,7 @@ Certain fluids are dangerous during diarrhea as they can worsen dehydration due 
 *   **Alcohol:** Diuretic and dehydrating.
 
 #### Clinical Relevance
-*   **Plan A Management:** Homemade solutions are the cornerstone of *Plan A* (Home management of diarrhea) in the [[IMNCI]] guidelines. The goal is to **prevent** dehydration, not to treat severe dehydration (which requires IV fluids or Standard ORS).
+*   **Plan A Management:** Homemade solutions are the cornerstone of *Plan A* (Home management of diarrhea) in the [[Acute Respiratory Infections Control Program|IMNCI]] guidelines. The goal is to **prevent** dehydration, not to treat severe dehydration (which requires IV fluids or Standard ORS).
 *   **Continued Feeding:** These fluids must be accompanied by continued feeding (including breastfeeding) to prevent malnutrition.
 *   **Limitations:** Homemade solutions (especially sugar-salt) may lack Potassium and Bicarbonate/Citrate (which corrects acidosis), unlike the WHO standard ORS formula. Therefore, they are "stop-gap" measures until standard ORS is obtained.
 
@@ -58,4 +56,41 @@ To remember the Sugar-Salt Ratio:
 *(**6** teaspoons of Sugar + **1** teaspoon of Salt)*
 
 ---
-**Previous:** [[Spectrum of iodine deficiency disorders]]  **Next:** [[Dietary fibre has protective role in individual diet]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

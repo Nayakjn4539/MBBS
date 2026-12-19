@@ -1,20 +1,28 @@
 ---
-status: pending
-tags: [Sodomy, Sexual_Jurisprudence, Forensic_Medicine, Anal_Intercourse, Section_377_IPC, Habitual_Sodomy, Funnel_Shaped_Anus, Lateral_Traction_Test]
+status: Done
+tags: []
 subject: Forensic Medicine
 topic: Sexual Jurisprudence
 up: 157
 ---
 
-# [[Sexual Jurisprudence]] > Sodomy
+# Sodomy
 
 ### Definition and Terminology
-**[[Sodomy]]** is defined as sexual intercourse per anum (anal intercourse) between two human beings (usually male-male, but can be male-female).
+**Sodomy** is defined as sexual intercourse per anum (anal intercourse) between two human beings (usually male-male, but can be male-female).
 
 *   **Synonyms:**
     *   **Buggery:** Often used interchangeably in law; historically implies anal intercourse with man, woman, or animal.
     *   **Greek Love:** Historical term referring to homosexuality.
     *   **Pederasty:** Anal intercourse specifically with a young boy.
+
+### Variations of Sodomy
+1. **Pedophile:** sex with children
+2. **Hebephile:** sexual interest in pre-pubescent children(11-14)
+3. **Ephebophilia:** sexual interest in post-pubescent adolescents(15-19)
+4. **Gerontophilia:** sexual interest in old aged
+5. **Zenanas:** male prostitutes with intact genitalia but live in female dress and practice sodomy
+6. **Hijras:** Castrated males
 
 ### Classification of Participants
 In the act of sodomy, two individuals are involved:
@@ -28,7 +36,8 @@ The examination aims to find evidence of anal penetration and force. The finding
 
 **Requirements:**
 *   **Consent:** Written informed consent is mandatory.
-*   **Position:** [[Lithotomy position]] or **Genu-pectoral position** (Knee-Elbow position) is best for examination. > [!warning] Diagram Alert
+*   **Position:** Lithotomy position or **Genu-pectoral position** (Knee-Elbow position) is best for examination. 
+>[!warning] Diagram Alert
 > patient in knee-elbow position for anal examination
 
 #### 1. Signs in Acute / Recent / Non-Habitual Sodomy
@@ -47,7 +56,8 @@ These signs are seen in victims of forcible sodomy or first-time indulgence.
 These signs develop over time due to repeated anal intercourse.
 *   **Anal Sphincter:**
     *   **Loss of Tone:** The sphincter is relaxed, hypotonic, and patulous (gaping).
-    *   **Lateral Traction Test:** When buttocks are pulled laterally, the anal sphincter **opens/gapes** instead of contracting, and the rectal mucosa may become visible. > [!warning] Diagram Alert
+    *   **Lateral Traction Test:** When buttocks are pulled laterally, the anal sphincter **opens/gapes** instead of contracting, and the rectal mucosa may become visible. 
+    >[!warning] Diagram Alert
 > Lateral traction test showing gaping anus
 *   **Funnel-Shaped Anus:** The anus appears deeply set, forming a funnel-shaped depression (infundibulum) due to the absorption of perianal fat and hypertrophy of the glutei.
 *   **Anal Mucosa:**
@@ -91,11 +101,13 @@ Specimens must be collected, labeled, and sealed for Forensic Science Laboratory
 3.  **Clothing:** Undergarments of both victim and accused for seminal stains, blood, or fecal stains.
 4.  **Hair:** Combing of pubic hair for foreign hair; cutting of matted hair.
 5.  **Blood & Urine:** For alcohol/drug analysis (if facilitated sexual assault is suspected) and DNA profiling.
+>[!Note]
+>The only absolute proof of sodomy is presence of semen in anus
 
 ---
 
 ### Medico-Legal Aspects (India)
-1.  **Legal Section:** [[Section 377 IPC]] (Unnatural Offences):
+1.  **Legal Section:** Indian Penal Code (Unnatural Offences):
     *   Defined as "carnal intercourse against the order of nature with any man, woman or animal."
     *   **Current Status:** Consensual sex between adults of the same sex was decriminalized (Navtej Singh Johar case), but **non-consensual sodomy** and sodomy with **minors** remain punishable offenses.
 2.  **Penetration:** Penetration is sufficient to constitute the carnal intercourse necessary to the offense described in this section. Ejaculation is **not** essential.
@@ -111,4 +123,41 @@ Specimens must be collected, labeled, and sealed for Forensic Science Laboratory
 *   **H** - **H**ealed scars / Hemorrhoids
 
 ---
-**Previous:** [[Examination of Accused in Rape]]  **Next:** [[Unnatural Sexual Offenses]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

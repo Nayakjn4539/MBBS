@@ -1,12 +1,10 @@
 ---
 status: pending
-tags: [VasomotorRhinitis, NonAllergicRhinitis, NasalObstruction, VidianNeurectomy, ENTNotes, Rhinology, AutonomicNervousSystem]
+tags: []
 subject: ENT
 topic: Nose
 up: 64
 ---
-
-# [[Nose]] > Vasomotor Rhinitis
 
 # Vasomotor Rhinitis
 
@@ -67,7 +65,7 @@ Symptoms are perennial (persist throughout the year) and often mimic [[Allergic 
 ### Clinical Examination (Signs)
 *   **Anterior Rhinoscopy:**
     *   **Mucosa:** Usually **congested and hypertrophic** (deep red). This is a key differentiator from allergic rhinitis where mucosa is pale/boggy. However, sometimes it may appear normal.
-    *   **Turbinates:** Hypertrophied, especially the [[Inferior Turbinate]].
+    *   **Turbinates:** Hypertrophied, especially the Inferior Turbinate.
 *   **Posterior Rhinoscopy:**
     *   May show **Mulberry Hypertrophy** of the posterior end of the inferior turbinate.
 
@@ -80,7 +78,7 @@ Diagnosis is primarily by **exclusion** of allergy and infection.
 *   **History:** Absence of specific allergen exposure history.
 *   **Skin Prick Test/Intradermal Test:** Negative.
 *   **IgE Levels (RAST):** Normal.
-*   **Nasal Smear:** Does *not* show eosinophilia (distinguishes from [[Allergic Rhinitis]] and NARES).
+*   **Nasal Smear:** Does *not* show eosinophilia (distinguishes from Allergic Rhinitis and NARES).
 *   **Nasal Endoscopy:** To rule out polyps or structural abnormalities.
 
 ### Differential Diagnosis: Allergic vs. Vasomotor Rhinitis
@@ -127,7 +125,7 @@ Indicated when medical treatment fails.
     *   Submucosal diathermy.
     *   Cryosurgery.
     *   Laser turbinoplasty.
-    *   Partial [[Turbinectomy]].
+    *   Partial Turbinectomy.
     *   Submucous resection of turbinate bone.
 
 2.  **Vidian Neurectomy:** For "Runners" (Intractable Rhinorrhea).
@@ -142,4 +140,41 @@ Indicated when medical treatment fails.
 *   **R**hinorrhea and alternating block.
 
 ---
-**Previous:** [[Allergic Rhinitis]]  **Next:** [[Rhinosporidiosis and Rhinoscleroma]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

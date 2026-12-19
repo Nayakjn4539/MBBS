@@ -1,12 +1,12 @@
 ---
 status: pending
-tags: [disastermanagement, vaccination, epidemiology, measles, tetanus, cholera, publichealth]
+tags: []
 subject: Community Medicine
 topic: DISASTER MANAGEMENT
 up: 343
 ---
 
-# [[DISASTER MANAGEMENT]] > Vaccination in disaster
+# Vaccination in disaster
 
 ### General Principles of Vaccination in Disasters
 
@@ -22,19 +22,19 @@ Contrary to popular belief and public/media pressure, **mass vaccination** is us
 
 ### Recommendations for Specific Diseases
 
-#### 1. [[Typhoid]] and [[Cholera]]
+#### 1. [[Enteric Fever|Typhoid]] and [[Cholera]]
 *   **Recommendation:** WHO **does not recommend** the routine use of typhoid and cholera vaccines in endemic areas after a disaster.
 *   **Reasons:**
     *   Newer vaccines have increased efficacy but require multiple doses (compliance issues).
     *   They have not yet been proven effective as a large-scale public health measure in disaster settings.
     *   **Best Strategy:** Sanitation and Safe Water supply.
 
-#### 2. [[Tetanus]]
+#### 2. [[Microbiology/Jignotes/Cns/Tetanus|Tetanus]]
 *   **Recommendation:** Mass vaccination of the general population is **usually unnecessary** as significant increases in tetanus incidence do not typically occur after natural disasters.
 *   **Management:**
     *   **Primary Prevention:** Maintenance of high immunity levels through routine immunization *before* the disaster.
     *   **Wounded patients:** Adequate wound cleaning and surgical toilet are paramount.
-    *   **Booster:** If the last dose was >5 years ago, a [[Tetanus Toxoid]] (TT) booster is effective.
+    *   **Booster:** If the last dose was >5 years ago, a [[Tetanus (General and Neonatal)|Tetanus Toxoid]] (TT) booster is effective.
     *   **Unimmunized injured:** Tetanus Toxoid + Tetanus Immunoglobulin (TIG) at the discretion of the physician.
 
 #### 3. [[Measles]]
@@ -42,7 +42,7 @@ Contrary to popular belief and public/media pressure, **mass vaccination** is us
 *   **Reason:** Measles can spread rapidly in overcrowded camps and depletes [[Vitamin A]] stores in children, increasing mortality.
 *   **Action:** Immediate vaccination campaigns for children (usually 9 months to 15 years) along with Vitamin A supplementation.
 
-#### 4. [[Orthopaedics/Jignotes/Pediatric Orthopaedics/Poliomyelitis]]
+#### 4. [[Orthopaedics/Jignotes/Pediatric Orthopaedics/Poliomyelitis|Poliomyelitis]]
 *   Disasters may disrupt ongoing eradication programs.
 *   If cold-chain facilities are inadequate, they must be requested alongside vaccines.
 *   Routine immunization programs should be re-established as soon as possible in relief camps.
@@ -63,7 +63,7 @@ In the event of a biological disaster (e.g., Anthrax, Smallpox), emergency immun
 
 | Disease | Passive Immunization / Prophylaxis | Active Immunization |
 | :--- | :--- | :--- |
-| **[[Botulism]]** | Trivalent botulinal antitoxin (types A, B, E). Check for horse serum sensitivity. | Not applicable in acute phase. |
+| **Botulism** | Trivalent botulinal antitoxin (types A, B, E). Check for horse serum sensitivity. | Not applicable in acute phase. |
 | **[[Anthrax]]** | Antibiotics (Ciprofloxacin/Doxycycline). | Anthrax vaccine (for at-risk groups/troops). |
 | **[[Smallpox]]** | Vaccinia Immune Globulin (VIG). | Smallpox vaccine (Ring vaccination strategy). |
 | **[[Rabies]]** | Rabies Immunoglobulin (RIG) locally + IM. | Anti-rabies vaccine (Post-exposure prophylaxis). |
@@ -85,7 +85,7 @@ In the event of a biological disaster (e.g., Anthrax, Smallpox), emergency immun
 
 ### Clinical Relevance
 *   **Vitamin A & Measles:** In disaster camps, if a child gets measles, the risk of blindness (Xerophthalmia) and death increases significantly. Therefore, **Vitamin A supplementation** is mandatory alongside measles vaccination.
-*   **[[Cold Chain]] Failure:** In disasters, electricity is often disrupted. Use **Vaccine Vial Monitors (VVM)** strictly to assess potency before administration.
+*   **[[Cold Chain Equipment and Maintenance|Cold Chain]] Failure:** In disasters, electricity is often disrupted. Use **Vaccine Vial Monitors (VVM)** strictly to assess potency before administration.
 
 ### Mnemonic
 To remember diseases where mass vaccination is **NOT** recommended immediately in natural disasters:
@@ -98,4 +98,41 @@ To remember diseases where mass vaccination is **NOT** recommended immediately i
 > Flowchart showing the Triage system in disaster management, separating patients into Red, Yellow, Green, and Black categories to prioritize care
 
 ---
-**Previous:** [[Disaster preparedness]]  **Next:** [[Triage]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

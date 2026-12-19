@@ -1,23 +1,23 @@
 ---
 status: pending
-tags: [ScatterDiagram, Correlation, Biostatistics, Variables, DataPresentation]
+tags: []
 subject: Community Medicine
 topic: HEALTH INFORMATION & BASIC MEDICAL STATISTICS
 up: 397
 ---
 
-# [[HEALTH INFORMATION & BASIC MEDICAL STATISTICS]] > Illustrate with examples the best graph to depict the relationship between 2 variables
+# Illustrate with examples the best graph to depict the relationship between 2 variables
 
-### The Best Graph for Two Variables: [[Scatter Diagram]]
+### The Best Graph for Two Variables: [[Presentation of Data|Scatter Diagram]]
 
-The best graph to depict the relationship (correlation) between two quantitative (continuous) variables is the **[[Scatter Diagram]]**, also known as a **Dot Diagram** or **Correlation Diagram**.
+The best graph to depict the relationship (correlation) between two quantitative (continuous) variables is the **Scatter Diagram**, also known as a **Dot Diagram** or **Correlation Diagram**.
 
 It is a graphical presentation where varying frequencies of two characters are cross-classified.
 
 #### **How to Construct**
 *   **Axes:**
     *   **X-axis (Abscissa):** Represents the **Independent** variable (the cause).
-    *   **Y-axis (Ordinate):** Represents the **Dependent** or outcome variable (the effect),.
+    *   **Y-axis (Ordinate):** Represents the **Dependent** or outcome variable (the effect).
 *   **Plotting:** Perpendiculars drawn from the X and Y readings meet to form a single **point or dot**. The collection of these dots shows the "scatter" or trend.
 
 > [!warning] Diagram Alert
@@ -66,8 +66,45 @@ The pattern of the dots indicates the nature and strength of the correlation bet
     *   **$r$ near +1:** Strong positive association.
     *   **$r$ near -1:** Strong negative association.
     *   **$r$ near 0:** No association.
-*   **Regression:** If a relationship exists, a **[[Regression Line]]** (line of best fit) can be drawn through the scatter points to predict the value of one variable based on the other.
+*   **Regression:** If a relationship exists, a **Regression Line** (line of best fit) can be drawn through the scatter points to predict the value of one variable based on the other.
 *   **Caution:** Correlation does not necessarily imply causation. A scatter diagram shows association, but further epidemiological studies are needed to prove cause and effect.
 
 ---
-**Previous:** [[Record linkage]]  **Next:** [[Pie-chart]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

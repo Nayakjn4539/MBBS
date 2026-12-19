@@ -1,12 +1,12 @@
 ---
 status: pending
-tags: [poisoning, medicolegal_duties, gastric_lavage, dying_declaration, section_39_CrPC, toxicology, autopsy, preservation_of_evidence, professional_secrecy]
+tags: []
 subject: Forensic Medicine
 topic: General Toxicology
 up: 191
 ---
 
-# [[General Toxicology]] > Duties of Doctor in Poisoning Case
+# Duties of Doctor in Poisoning Case
 
 ### **Duties of a Doctor in a Case of Poisoning**
 
@@ -26,8 +26,8 @@ The primary duty of the doctor is to save the life of the patient. Treatment tak
     *   Induction of emesis or [[gastric lavage]] (stomach wash).
     *   Gastric lavage is crucial but must be performed with specific precautions (e.g., airway protection in comatose patients).
 3.  **Administration of Antidotes:**
-    *   Use specific [[antidote]] if the poison is identified (e.g., Atropine for Organophosphates).
-    *   Use **Universal Antidote** or [[Activated Charcoal]] if the poison is unknown.
+    *   Use specific antidote if the poison is identified (e.g., Atropine for Organophosphates).
+    *   Use **Universal Antidote** or Activated Charcoal if the poison is unknown.
 4.  **Elimination of Absorbed Poison:**
     *   Techniques like forced diuresis, dialysis, or haemoperfusion may be required.
 
@@ -56,12 +56,12 @@ The obligation to report depends on the nature of the case and the employment st
 | :--- | :--- | :--- |
 | **Accidental** | Must report to police. | Not strictly bound, but advisable. |
 | **Suicidal** | Must report to police. | Not legally bound to report (Sec 309 IPC is not covered under Sec 39 CrPC). However, if the patient dies, police *must* be informed. |
-| **Homicidal** | **Mandatory** to report. | **Mandatory** to report under **[[Section 39 CrPC]]**. |
+| **Homicidal** | **Mandatory** to report. | **Mandatory** to report under **Section 39 CrPC**. |
 
-*   **Failure to Report:** If a doctor intentionally omits to inform the police in homicidal cases, they are punishable under **[[Section 176 IPC]]**.
+*   **Failure to Report:** If a doctor intentionally omits to inform the police in homicidal cases, they are punishable under **Section 176 IPC**.
 
 #### **D. Collection and Preservation of Evidence**
-The doctor must collect and preserve any material that helps in the investigation. Failure to do so with the intention of screening the offender is punishable under **[[Section 201 IPC]]** (Causing disappearance of evidence).
+The doctor must collect and preserve any material that helps in the investigation. Failure to do so with the intention of screening the offender is punishable under **Section 201 IPC** (Causing disappearance of evidence).
 
 *   **Samples to Collect:**
     1.  **Stomach Wash:** The *first* portion of the wash is most concentrated and important.
@@ -72,7 +72,7 @@ The doctor must collect and preserve any material that helps in the investigatio
 
 #### **E. Dying Declaration**
 If the patient's condition is serious and death is imminent:
-*   The doctor should arrange for a **Magistrate** to record the [[Dying Declaration]].
+*   The doctor should arrange for a **Magistrate** to record the [[Dying Declaration and Dying Deposition#Dying Declaration|Dying Declaration]].
 *   If there is no time to call a Magistrate, the **doctor should record it** personally in the presence of two witnesses.
 *   The doctor must certify that the patient is **conscious and mentally sound (Compos Mentis)** to give the statement.
 
@@ -83,7 +83,7 @@ If the patient's condition is serious and death is imminent:
 *   Any opinion on the poison should be reserved until the Forensic Science Laboratory (FSL) report is received.
 
 #### **G. Professional Secrecy in Court**
-*   If summoned by the investigating officer or court (under **Section 175 CrPC**), the doctor **cannot** claim [[Professional Secrecy]].
+*   If summoned by the investigating officer or court (under **Section 175 CrPC**), the doctor **cannot** claim Professional Secrecy.
 *   They are bound to divulge all information regarding the patient.
 *   **Concealing information:** Punishable under **Section 202 IPC**.
 *   **Giving false information:** Punishable under **Section 193 IPC**.
@@ -107,4 +107,41 @@ If the patient's condition is serious and death is imminent:
 > Flowchart showing the sequence of duties: Resuscitation -> History/Examination -> Collection of Samples -> Notification to Police -> Documentation
 
 ---
-**Previous:** [[post-mortem examination in Poisoning]]  **Next:** [[Chemcial Warfare]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

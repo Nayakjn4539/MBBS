@@ -5,8 +5,7 @@ subject: ENT
 topic: Ear Surgery
 up: 165
 ---
-
-# [[Ear Surgery]] > Surgical Equipments for ear and their Uses
+# Surgical Equipments for ear and their Uses
 
 # Surgical Instruments for Ear Surgery
 
@@ -16,12 +15,12 @@ These instruments are essential for examination, diagnosis, and minor OPD proced
 
 #### A. Head Mirror and Bull's Eye Lamp
 *   **Structure:** A concave mirror with a central hole of **19 mm** diameter and a focal length of approximately **25 cm**.
-*   **Use:** Reflects light from the [[Bull's Eye Lamp]] (placed at the level of the patient's left shoulder) to the part being examined.
+*   **Use:** Reflects light from the Bull's Eye Lamp (placed at the level of the patient's left shoulder) to the part being examined.
 *   **Clinical Implication:** It provides **hands-free illumination** and allows binocular vision, essential for depth perception in the narrow ear canal.
 
 #### B. Otoscope
 *   **Structure:** An electric/battery-operated device with a magnifying lens and a light source.
-*   **Use:** Detailed examination of the [[External Auditory Canal]] (EAC) and [[Tympanic Membrane]].
+*   **Use:** Detailed examination of the External Auditory Canal (EAC) and [[Tympanic Membrane]].
 *   **Clinical Implication:** Essential for examining infants, children, or bedridden patients where a head mirror is difficult to use.
 
 #### C. Siegel’s Pneumatic Speculum
@@ -52,7 +51,7 @@ These instruments are essential for examination, diagnosis, and minor OPD proced
 
 | Instrument | Features | Primary Uses |
 | :--- | :--- | :--- |
-| **Mollison’s Self-retaining Retractor** | Curved/angled self-retaining retractor with 4x4 sharp prongs. **Haemostatic** by pressure. | [[Cortical Mastoidectomy]], elevating flaps, holding soft tissue apart. |
+| **Mollison’s Self-retaining Retractor** | Curved/angled self-retaining retractor with 4x4 sharp prongs. **Haemostatic** by pressure. | Cortical Mastoidectomy, elevating flaps, holding soft tissue apart. |
 | **Jansen’s Mastoid Retractor** | Similar to Mollison's but usually has 3x3 prongs. | Mastoidectomy. |
 | **Lempert’s Endaural Retractor** | Has **3 blades**: two lateral blades for skin flaps and a **central blade** (adjustable) to retract the temporalis muscle. | **Endaural approach** surgeries (e.g., limited mastoidectomy, stapes surgery). |
 
@@ -65,12 +64,12 @@ Modern ear surgery relies heavily on electrical drills, but manual instruments r
 #### A. Mastoid Gouges and Chisels
 *   **Structure:** **Gouges** have a concave cutting edge (grooved); **Chisels** have a straight/beveled cutting edge. They are hammered with a **Mallet**.
 *   **Use:** Removing the mastoid cortex and air cells (mostly replaced by drills now).
-*   **Clinical Implication:** Still useful for harvesting bone dust/chips or in [[Caldwell-Luc Operation]].
+*   **Clinical Implication:** Still useful for harvesting bone dust/chips or in [[Caldwell-Luc and Antral Washout|Caldwell-Luc Operation]].
 
 #### B. Curettes and Scoops
 *   **Lempert’s Scoop:** Oval/elongated scoop for removing bony septa and granulations.
 *   **Macewen’s Curette and Cell Seeker:** Double-ended. One end (probe) **seeks** the antrum/aditus; the other (scoop) removes diseased cells.
-    *   *Warning:* Careful use required near the aditus to prevent [[Incus]] dislocation.
+    *   *Warning:* Careful use required near the aditus to prevent Incus dislocation.
 
 #### C. Rongeurs (Bone Nibblers)
 *   **Types:** **Lempert's**, **Beyer's**, **Kerrison's**.
@@ -116,10 +115,10 @@ These instruments are delicate, usually held like a pen, and used under an opera
 
 #### A. Myringotomy
 *   **Myringotome:** A sharp, lance-shaped or sickle knife.
-    *   **Use:** Incising the [[Tympanic Membrane]] (postero-inferior quadrant for ASOM; antero-inferior for SOM).
+    *   **Use:** Incising the Tympanic Membrane (postero-inferior quadrant for ASOM; antero-inferior for SOM).
 *   **Grommet (Ventilation Tube):**
     *   **Material:** Teflon, Silicone, Titanium. Shape: Bobbin/Reel.
-    *   **Use:** Inserted after myringotomy in **Serous Otitis Media** ([[Glue Ear]]) to aerate the middle ear.
+    *   **Use:** Inserted after myringotomy in **Serous Otitis Media** (Glue Ear) to aerate the middle ear.
 
 #### B. Tympanoplasty
 *   **Periosteal Elevators (Farabeuf’s):** Used to elevate periosteum from the mastoid cortex.
@@ -149,8 +148,43 @@ These instruments are delicate, usually held like a pen, and used under an opera
     *   **Hartmann’s:** Screw joint, fine serrations.
     *   **Wilde’s:** Spring action.
 
----
-tags: #Ear_Surgery #Surgical_Instruments #Mastoidectomy #Tympanoplasty #Stapedectomy #ENT_Instruments #Otorhinolaryngology
 
 ---
-**Previous:** [[Stapedectomy and Stapedotomy]]  **Next:** [[Submucous Resection]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

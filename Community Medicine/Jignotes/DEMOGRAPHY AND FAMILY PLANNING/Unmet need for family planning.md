@@ -1,15 +1,15 @@
 ---
 status: pending
-tags: [UnmetNeed, FamilyPlanning, Contraception, Demography, NFHS5]
+tags: []
 subject: Community Medicine
 topic: DEMOGRAPHY AND FAMILY PLANNING
 up: 240
 ---
 
-# [[DEMOGRAPHY AND FAMILY PLANNING]] > Unmet need for family planning
+# Unmet need for family planning
 
 ### Definition
-[[Unmet need for family planning]] refers to the percentage of currently married women of reproductive age (15–49 years) who are **fecund** (able to produce children) and **sexually active** but are **not using any method of contraception**, despite wanting to either:
+Unmet need for family planning refers to the percentage of currently married women of reproductive age (15–49 years) who are **fecund** (able to produce children) and **sexually active** but are **not using any method of contraception**, despite wanting to either:
 1.  **Delay** the next child (for at least 2 years).
 2.  **Stop** childbearing entirely.
 
@@ -53,7 +53,7 @@ Barriers that prevent women from using contraception despite not wanting a child
 *   **Little Perceived Risk:** Wrong perception that they cannot get pregnant (e.g., during breastfeeding or irregular cycles).
 
 ### Clinical Relevance & Management
-1.  **Population Stabilization:** Addressing unmet need is a primary objective of the [[National Population Policy 2000]] to achieve the replacement level of fertility (TFR = 2.1).
+1.  **Population Stabilization:** Addressing unmet need is a primary objective of the [[Demography And Family Planning\|National Population Policy 2000]] to achieve the replacement level of fertility (TFR = 2.1).
 2.  **Maternal Health:** Reducing unmet need prevents unintended pregnancies, thereby reducing maternal mortality and unsafe abortions.
 3.  **Counseling Strategy:** Use the **cafeteria approach** (offering a wide basket of choices) and effective counseling techniques like the **GATHER approach** to address fears and misconceptions.
 
@@ -65,4 +65,41 @@ Barriers that prevent women from using contraception despite not wanting a child
 *   **K** - **K**nowledge gap (Perceived low risk of pregnancy).
 
 ---
-**Previous:** [[Family physician]]  **Next:** [[Acculturation has both merits & demerits]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

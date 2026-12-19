@@ -1,25 +1,25 @@
 ---
 status: pending
-tags: [Proptosis, Orbital_Cellulitis, Sinusitis_Complications, Mucocele, Cavernous_Sinus_Thrombosis, Nasopharyngeal_Angiofibroma]
+tags: []
 subject: ENT
 topic: Nose
 up: 68
 ---
 
-# [[Nose]] > Proptosis
+# Proptosis
 
 ### **Definition and Terminology**
 
-*   **[[Proptosis]]:** Defined as the forward displacement of the globe (eyeball) due to any disease process within or adjacent to the orbit (e.g., retrobulbar mass, sinonasal pathology).
-*   **[[Exophthalmos]]:** Specifically refers to abnormal protrusion of the eye, typically reserved for dysthyroid eye disease (Graves' disease).
-*   **[[Pseudoproptosis]]:** Apparent protrusion of the eyeball when it is actually normal in position. Causes include contralateral [[enophthalmos]] (e.g., blowout fracture), lid retraction, high [[myopia]], or facial asymmetry.
+*   **Proptosis:** Defined as the forward displacement of the globe (eyeball) due to any disease process within or adjacent to the orbit (e.g., retrobulbar mass, sinonasal pathology).
+*   **Exophthalmos:** Specifically refers to abnormal protrusion of the eye, typically reserved for dysthyroid eye disease (Graves' disease).
+*   **Pseudoproptosis:** Apparent protrusion of the eyeball when it is actually normal in position. Causes include contralateral enophthalmos (e.g., blowout fracture), lid retraction, high [[myopia]], or facial asymmetry.
 
 ### **Anatomical Basis of Sinonasal Proptosis**
 The orbit is closely related to the paranasal sinuses, separated only by thin bony partitions. Pathologies often breach these barriers to displace the eye:
-*   **Superiorly:** [[Frontal sinus]].
-*   **Inferiorly:** [[Maxillary sinus]].
-*   **Medially:** [[Ethmoid sinus]] (separated by the thin [[Lamina Papyracea]]).
-*   **Posteriorly:** [[Sphenoid sinus]].
+*   **Superiorly:** Frontal sinus.
+*   **Inferiorly:** Maxillary sinus.
+*   **Medially:** Ethmoid sinus (separated by the thin Lamina Papyracea).
+*   **Posteriorly:** Sphenoid sinus.
 
 The average orbital volume is 30 ml; an increase of just 4 ml can produce 6 mm of proptosis.
 
@@ -32,7 +32,7 @@ Sinonasal causes can be broadly classified using the mnemonic **VEIN** (Vascular
 #### **1. Inflammatory and Infective Causes**
 Infections originating in the sinuses are the most common cause of unilateral proptosis in children.
 
-*   **Complications of [[Rhinosinusitis]]:**
+*   **Complications of Rhinosinusitis:**
     *   Bacterial infection spreads directly through bone (e.g., lamina papyracea) or via valveless thrombophlebitis veins.
     *   **Chandler's Classification** of orbital complications:
         1.  **Preseptal cellulitis:** Edema of eyelid, globe normal.
@@ -47,21 +47,21 @@ Infections originating in the sinuses are the most common cause of unilateral pr
     *   Cystic, slowly expanding lesion caused by obstruction of the sinus ostium.
     *   Most common in Frontal and Ethmoid sinuses.
     *   Causes displacement of the eye (See Table below).
-*   **[[Pott's Puffy Tumor]]:** Osteomyelitis of the frontal bone with a subperiosteal abscess, often associated with intracranial spread.
+*   **Pott's Puffy Tumor:** Osteomyelitis of the frontal bone with a subperiosteal abscess, often associated with intracranial spread.
 
 #### **2. Neoplastic Causes (Tumors)**
 Tumors can cause proptosis by direct extension or bony erosion.
 
 *   **Benign Tumors:**
-    *   **[[Osteoma]]:** Dense bony tumor, most common in Frontal/Ethmoid sinuses. Causes displacement of the globe.
+    *   **Osteoma:** Dense bony tumor, most common in Frontal/Ethmoid sinuses. Causes displacement of the globe.
     *   **[[Juvenile Nasopharyngeal Angiofibroma]] (JNA):** Occurs in adolescent males. Spreads through the inferior orbital fissure to cause proptosis.
         *   **Clinical Sign:** **Frog Face Deformity** (widening of the nasal bridge and proptosis).
-    *   **[[Inverted Papilloma]]:** Can erode medial orbital wall.
+    *   **Inverted Papilloma:** Can erode medial orbital wall.
     *   **Fibrous Dysplasia:** Replaces bone with fibrous tissue, causing facial disfigurement and eye displacement.
 *   **Malignant Tumors:**
     *   **[[Squamous Cell Carcinoma]]:** Most common malignancy of maxillary/ethmoid sinuses invading the orbit.
     *   **[[Adenocarcinoma]]:** Common in woodworkers (Ethmoid origin).
-    *   **[[Olfactory Neuroblastoma]]:** Arises from the roof of the nose, invading the orbit and cribriform plate.
+    *   **Olfactory Neuroblastoma:** Arises from the roof of the nose, invading the orbit and cribriform plate.
     *   **Rhabdomyosarcoma:** Commonest soft tissue sarcoma in children.
 
 ---
@@ -79,10 +79,10 @@ Tumors can cause proptosis by direct extension or bony erosion.
 
 | Sinus Origin | Direction of Proptosis/Displacement |
 | :--- | :--- |
-| **[[Frontal Sinus]]** (e.g., Mucocele) | Downwards and Outwards (Lateral) |
-| **[[Ethmoid Sinus]]** (e.g., Abscess/Tumor) | Laterally (Outwards) |
-| **[[Maxillary Sinus]]** (e.g., Carcinoma) | Upwards |
-| **[[Sphenoid Sinus]]** | Axial (Straight forward) |
+| **Frontal Sinus** (e.g., Mucocele) | Downwards and Outwards (Lateral) |
+| **Ethmoid Sinus** (e.g., Abscess/Tumor) | Laterally (Outwards) |
+| **Maxillary Sinus** (e.g., Carcinoma) | Upwards |
+| **Sphenoid Sinus** | Axial (Straight forward) |
 
 *   **Palpation:**
     *   Check for compressibility (Hemangioma), pulsation (Neurofibromatosis/fistula), or reducibility (Encephalocele).
@@ -98,7 +98,7 @@ Tumors can cause proptosis by direct extension or bony erosion.
 
 Distinguishing these two complications of sinusitis is critical.
 
-| Feature | **[[Orbital Cellulitis]]** | **[[Cavernous Sinus Thrombosis]]** |
+| Feature | **[[Orbital Cellulitis]]** | **Cavernous Sinus Thrombosis** |
 | :--- | :--- | :--- |
 | **Laterality** | Unilateral | Bilateral (usually starts unilateral, becomes bilateral) |
 | **Onset** | Gradual | Abrupt/Rapid |
@@ -114,10 +114,10 @@ Distinguishing these two complications of sinusitis is critical.
 ### **Investigations**
 
 1.  **Imaging (Gold Standard):**
-    *   **[[CT Scan]] (Contrast-enhanced):** Best for bony detail. Shows bone erosion, expansion (mucocele), and calcification.
+    *   **[[Computed Tomographyscan|CT Scan]] (Contrast-enhanced):** Best for bony detail. Shows bone erosion, expansion (mucocele), and calcification.
         *   **Ring enhancement:** Suggests abscess.
         *   **"Delta Sign":** Seen in contrast CT/MRI for sinus thrombosis.
-    *   **[[MRI]]:** Better for soft tissue delineation (e.g., fungal invasion, intracranial spread).
+    *   **[[Magnetic Resonance Imaging#Magnetic Resonance Imaging|Magnetic Resonance Imaging]]:** Better for soft tissue delineation (e.g., fungal invasion, intracranial spread).
 2.  **Biopsy:**
     *   Required for tumors. Endoscopic biopsy is preferred over external approaches to avoid breaching tumor margins.
     *   **Caution:** Do not biopsy vascular lesions (JNA) or suspected encephaloceles without imaging.
@@ -154,4 +154,41 @@ A proptosis that is **painful** usually indicates **infection** (cellulitis/absc
 *   **N**eoplasm (Angiofibroma, Osteoma, Carcinoma)
 
 ---
-**Previous:** [[Nasal polyps]]  **Next:** [[Foreign Bodies in Nose and Rhinolith]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

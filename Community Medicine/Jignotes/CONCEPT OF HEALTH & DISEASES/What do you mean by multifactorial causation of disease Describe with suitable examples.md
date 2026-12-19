@@ -1,21 +1,20 @@
 ---
 status: pending
-tags: [MultifactorialCausation, WebOfCausation, Epidemiology, RiskFactors, Pettenkofer, SocialMedicine]
+tags: []
 subject: Community Medicine
 topic: CONCEPT OF HEALTH & DISEASES
 up: 8
 ---
 
-# [[CONCEPT OF HEALTH & DISEASES]] > What do you mean by multifactorial causation of disease Describe with suitable examples
+# What do you mean by multifactorial causation of disease Describe with suitable examples
 
-# Multifactorial Causation of Disease
 
 ### **1. Concept and Definition**
 
 The concept of **multifactorial causation** states that disease is rarely caused by a single agent alone but is the outcome of the interaction of multiple factors.
 
 *   **Historical Shift:**
-    *   In the 19th century, the **[[Germ Theory of Disease]]** (proposed by Pasteur and Koch) dominated, suggesting a "one-to-one" relationship (Single Agent $\rightarrow$ Disease).
+    *   In the 19th century, the **Germ Theory of Disease** (proposed by Pasteur and Koch) dominated, suggesting a "one-to-one" relationship (Single Agent $\rightarrow$ Disease).
     *   However, this theory could not explain **non-communicable diseases** (like cancer, heart disease) or why not everyone exposed to a germ gets sick (e.g., Tuberculosis).
     *   **Pettenkofer of Munich** (1819–1901) was an early proponent of the concept that disease is due to multiple factors, a view revived by modern epidemiology to explain "diseases of civilization".
 
@@ -39,7 +38,7 @@ In multifactorial causation, factors may act in two primary ways:
 To understand these complex relationships, epidemiologists use specific models:
 
 #### **A. Web of Causation**
-*   **Proposed by:** [[MacMahon and Pugh]].
+*   **Proposed by:** MacMahon and Pugh.
 *   **Concept:** Ideally suited for chronic diseases where the specific agent is unknown. It visualizes disease as the result of a complex network of predisposing factors and their interrelationships.
 *   **Application:** It does not imply that *all* causes must be removed to control the disease. Breaking **one critical link** or chain may be sufficient to control the disease.
 
@@ -48,7 +47,7 @@ To understand these complex relationships, epidemiologists use specific models:
 
 #### **B. Advanced Epidemiological Triangle**
 *   The traditional triangle (Agent-Host-Environment) is modified for modern diseases.
-*   **Agent** is replaced by **[[Causative Factors]]**, implying the need to identify multiple causes.
+*   **Agent** is replaced by **Causative Factors**, implying the need to identify multiple causes.
 
 ---
 
@@ -81,7 +80,7 @@ Even infectious diseases follow multifactorial causation. The Tubercle bacillus 
 
 ### **5. Clinical Relevance**
 
-*   **Identification of [[Risk Factors]]:** Since the specific "agent" is often unknown in chronic diseases, identifying multifactorial "risk factors" allows for early intervention.
+*   **Identification of Risk Factors:** Since the specific "agent" is often unknown in chronic diseases, identifying multifactorial "risk factors" allows for early intervention.
 *   **Prevention Strategy:** We do not need to know the *entire* web of causation to treat a patient. Eliminating the **weakest link** (e.g., stopping smoking, reducing salt) can prevent the disease outcome.
 
 ---
@@ -96,4 +95,41 @@ Even infectious diseases follow multifactorial causation. The Tubercle bacillus 
 *   **H** - **H**ypertension / **H**eredity
 
 ---
-**Previous:** [[Describe the natural history of disease, briefly discuss the different levels of prevention and mode]]  **Next:** [[Human development Index]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

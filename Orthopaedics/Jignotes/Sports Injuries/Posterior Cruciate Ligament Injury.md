@@ -1,22 +1,22 @@
 ---
 status: pending
-tags: [PosteriorCruciateLigament, PCLinjury, KneeInjuries, SportsMedicine, Orthopedics, PosteriorDrawerTest, GodfreySagTest, DialTest]
+tags: []
 subject: Orthopaedics
 topic: Sports Injuries
 up: 169
 ---
 
-# [[Sports Injuries]] > Posterior Cruciate Ligament Injury
+# Posterior Cruciate Ligament Injury
 
 # Posterior Cruciate Ligament (PCL) Injury
 
 ### Introduction and Anatomy
-The [[Posterior Cruciate Ligament]] (PCL) is the primary stabilizer of the knee against posterior movement of the tibia. It is stronger and thicker than the [[Anterior Cruciate Ligament]] (ACL) and is consequently injured less frequently.
+The Posterior Cruciate Ligament (PCL) is the primary stabilizer of the knee against posterior movement of the tibia. It is stronger and thicker than the Anterior Cruciate Ligament (ACL) and is consequently injured less frequently.
 
-*   **Anatomy:** It arises from the posterior intercondylar area of the [[tibia]] and attaches to the lateral surface of the medial femoral condyle.
+*   **Anatomy:** It arises from the posterior intercondylar area of the tibia and attaches to the lateral surface of the medial femoral condyle.
 *   **Function:**
     *   Prevents posterior translation of the tibia relative to the femur.
-    *   Prevents [[Hyperflexion]] of the knee.
+    *   Prevents Hyperflexion of the knee.
     *   Acts as a central pivot for rotation.
 
 ### Mechanism of Injury
@@ -35,7 +35,7 @@ Unlike ACL injuries, PCL injuries may present more subtly, and patients might co
 
 *   **Symptoms:**
     *   History of trauma (e.g., dashboard injury or fall).
-    *   [[Hemarthrosis]] (swelling due to blood in the joint) may be mild or moderate.
+    *   Hemarthrosis (swelling due to blood in the joint) may be mild or moderate.
     *   Posterior knee pain.
     *   Instability or a sense of "wobbling" when walking.
     *   **Specific Symptom:** Difficulty going **upstairs** (in contrast to ACL injuries where difficulty is often going downstairs).
@@ -46,7 +46,7 @@ Unlike ACL injuries, PCL injuries may present more subtly, and patients might co
 
 **1. Posterior Lag/Sag Sign (Godfrey Sag Test)**
 *   **Technique:** Patient lies supine with hip and knee flexed to 90°. The examiner supports the heel/ankle.
-*   **Observation:** In a PCL tear, the tibia "sags" or drops backward due to gravity compared to the normal side. The prominence of the [[tibial tuberosity]] is lost.
+*   **Observation:** In a PCL tear, the tibia "sags" or drops backward due to gravity compared to the normal side. The prominence of the tibial tuberosity is lost.
 
 **2. Posterior Drawer Test**
 *   **Technique:** Patient supine, knee flexed to 90°, foot stabilized. The examiner pushes the proximal tibia posteriorly.
@@ -54,10 +54,10 @@ Unlike ACL injuries, PCL injuries may present more subtly, and patients might co
 *   *Note:* A fixed posterior sag can sometimes mimic a positive *Anterior Drawer Test* (pseudolaxity) because the tibia starts in a subluxated posterior position and is pulled "forward" to neutral. Always check the neutral starting position first.
 
 **3. Dial Test (For Posterolateral Corner Injury)**
-*   **Purpose:** Differentiates isolated PCL injury from combined PCL and [[Posterior Lateral Corner]] (PLC) injury.
+*   **Purpose:** Differentiates isolated PCL injury from combined PCL and Posterior Lateral Corner (PLC) injury.
 *   **Technique:** Patient prone or supine. External rotation of the tibia is measured at 30° and 90° of knee flexion.
 *   **Interpretation:**
-    *   Increased rotation at **30° only**: Isolated [[Posterolateral Corner]] injury.
+    *   Increased rotation at **30° only**: Isolated Posterolateral Corner injury.
     *   Increased rotation at **30° and 90°**: Combined PCL and Posterolateral Corner injury.
 
 ### Investigations
@@ -86,14 +86,14 @@ The management depends on the severity (Grade), presence of avulsion fractures, 
         *   **RICE Protocol:** Rest, Ice, Compression, Elevation.
         *   **Bracing:** Knee brace in extension to prevent posterior tibial sag.
         *   **Rehabilitation:** Focus on **Quadriceps strengthening**. A strong quadriceps muscle acts as a dynamic stabilizer, pulling the tibia forward and compensating for the PCL deficiency.
-        *   Avoid [[Hamstring]] strengthening initially (as hamstrings pull the tibia backwards).
+        *   Avoid Hamstring strengthening initially (as hamstrings pull the tibia backwards).
 
 *   **Grade III (Complete tear/Symptomatic instability):**
     *   Operative reconstruction is considered, especially in high-demand athletes.
 
 #### 3. Combined Injuries (PCL + PLC or Multi-ligament)
 *   **Management:** Surgical Reconstruction.
-*   **Technique:** PCL Reconstruction using grafts (e.g., [[Hamstring graft]] - Semitendinosus/Gracilis, or Bone-Patellar Tendon-Bone graft).
+*   **Technique:** PCL Reconstruction using grafts (e.g., Hamstring graft - Semitendinosus/Gracilis, or Bone-Patellar Tendon-Bone graft).
 *   **Approach:** Arthroscopic (single bundle or double bundle reconstruction).
 
 ### Summary of Key Differences: ACL vs PCL
@@ -107,4 +107,41 @@ The management depends on the severity (Grade), presence of avulsion fractures, 
 | **Rehab Focus** | Hamstring strengthening | Quadriceps strengthening |
 
 ---
-**Previous:** [[Anterior Cruciate Ligament Injury]]  **Next:** [[Collateral Ligament Injuries of Knee]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

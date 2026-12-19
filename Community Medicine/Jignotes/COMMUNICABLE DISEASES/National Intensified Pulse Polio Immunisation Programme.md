@@ -1,19 +1,19 @@
 ---
 status: pending
-tags: [Pulse_Polio, IPPI, National_Immunization_Days, Polio_Eradication, OPV, Community_Medicine, Vaccines]
+tags: []
 subject: Community Medicine
 topic: COMMUNICABLE DISEASES
 up: 99
 ---
 
-# [[COMMUNICABLE DISEASES]] > National Intensified Pulse Polio Immunisation Programme
+# National Intensified Pulse Polio Immunisation Programme
 
-### [[National Intensified Pulse Polio Immunisation Programme]] (IPPI)
+### National Intensified Pulse Polio Immunisation Programme (IPPI)
 
 The **Intensified Pulse Polio Immunization (IPPI)** programme represents a strategic shift from the original Pulse Polio Immunization (PPI) initiative to ensure 100% coverage by reaching every child, specifically those missed during booth-based activities.
 
 ### **1. Concept and Definition**
-*   **Pulse Polio:** The term "Pulse" refers to the **sudden, simultaneous, mass administration** of [[Oral Polio Vaccine]] (OPV) on a single day to all children in the 0–5 age group, regardless of their previous immunization status.
+*   **Pulse Polio:** The term "Pulse" refers to the **sudden, simultaneous, mass administration** of [[Poliomyelitis|Oral Polio Vaccine]] (OPV) on a single day to all children in the 0–5 age group, regardless of their previous immunization status.
 *   **Why "Pulse"?** This method aims to flood the community with the attenuated vaccine virus, which replaces the wild poliovirus in the environment and interrupts transmission.
 *   **Intensified PPI (IPPI):** The "Intensification" involves adding a **"house-to-house search-and-vaccinate"** component immediately following the fixed booth days to trace and vaccinate children who were missed.
 
@@ -45,7 +45,7 @@ The IPPI operates on a rigorous schedule to ensure no child is left behind.
 
 ### **5. Key Features**
 *   **Supplementary Doses:** The OPV doses given during IPPI are **extra doses**. They **do not replace** the doses received during routine immunization services. There is no minimum interval required between a PPI dose and a routine scheduled dose.
-*   **Cold Chain Maintenance:** Strict maintenance of the cold chain is critical. The **[[Vaccine Vial Monitor]] (VVM)** is a mandatory heat-sensitive label on OPV vials to ensure potency at the point of administration.
+*   **Cold Chain Maintenance:** Strict maintenance of the cold chain is critical. The **[[Cold Chain Equipment and Maintenance|Vaccine Vial Monitor]] (VVM)** is a mandatory heat-sensitive label on OPV vials to ensure potency at the point of administration.
 *   **Sub-National Immunization Days (SNIDs):** Apart from NIDs (covering the whole country), SNIDs are conducted in high-risk states or pockets (like UP, Bihar) to maintain high immunity levels.
 
 ### **6. Important Milestones and Status**
@@ -57,7 +57,7 @@ The IPPI operates on a rigorous schedule to ensure no child is left behind.
 ### Clinical Relevance: Why IPPI matters?
 Even after certification, IPPI rounds continue (though less frequently) because:
 1.  **Risk of Importation:** Wild virus exists in neighboring endemic countries (Afghanistan, Pakistan).
-2.  **VDPV Risk:** To maintain high herd immunity and prevent **[[Vaccine Derived Polio Virus]] (VDPV)** emergence, which occurs in populations with low immunity.
+2.  **VDPV Risk:** To maintain high herd immunity and prevent **Vaccine Derived Polio Virus (VDPV)** emergence, which occurs in populations with low immunity.
 3.  **Surveillance:** It supports the **Acute Flaccid Paralysis (AFP)** surveillance network by keeping the machinery active.
 
 ---
@@ -70,4 +70,41 @@ Even after certification, IPPI rounds continue (though less frequently) because:
 *   **P** - **P**ulse Polio (House-to-House/Intensified)
 
 ---
-**Previous:** [[OPV]]  **Next:** [[Prevention of Hep B]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

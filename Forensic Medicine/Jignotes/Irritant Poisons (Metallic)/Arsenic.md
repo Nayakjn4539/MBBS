@@ -1,12 +1,11 @@
 ---
 status: pending
-tags: [Arsenic, IrritantPoisons, Toxicology, ForensicMedicine, HeavyMetalPoisoning, RedVelvetyStomach, AldrichMeesLines, BlackfootDisease, BAL, CholeraDifferential]
+tags: []
 subject: Forensic Medicine
 topic: Irritant Poisons (Metallic)
 up: 201
 ---
 
-# [[Irritant Poisons (Metallic)]] > Arsenic
 
 # Arsenic Poisoning
 
@@ -17,14 +16,13 @@ The most common toxic compound is [[Arsenic Trioxide]] (As₂O₃), also known a
 ---
 
 ### Mechanism of Action
-1.  **Enzyme Inhibition:** Arsenic combines with the **sulfhydryl (-SH) groups** of mitochondrial enzymes (specifically pyruvate oxidase), interfering with cellular respiration and metabolism,.
-2.  **Capillary Paralysis:** It causes paralysis of the capillaries, leading to dilatation, increased permeability, and transudation of plasma. This results in shock and "rice-water" stools.
+1.  **Enzyme Inhibition:** Arsenic combines with the **sulfhydryl (-SH) groups** of mitochondrial enzymes (specifically pyruvate oxidase), interfering with cellular respiration and metabolism.
+2.  **Capillary Paralysis:** It causes paralysis of the capillaries, leading to dilatation, increased permeability, and transudation of plasma. This results in shock and "rice-water" stools. #pg 
 3.  **Uncoupling:** Arsenate uncouples mitochondrial oxidative phosphorylation.
 
 ---
 
 ### Acute Arsenic Poisoning
-
 Acute poisoning manifests in three clinical forms:
 
 #### 1. Gastro-enteric Type (Most Common)
@@ -59,11 +57,9 @@ This is a classic exam question.
 | **Voice** | Hoarse | Weak/whispering |
 | **Lab Findings** | Arsenic in urine/vomit | *Vibrio cholerae* in stool |
 
-*(Table derived from Source)*
-
 ---
 
-### Chronic Arsenic Poisoning ([[Arsenicosis]])
+### Chronic Arsenic Poisoning (Arsenicosis)
 
 Caused by repeated small doses (homicidal) or environmental exposure (contaminated groundwater). The classical presentation involves four stages:
 
@@ -72,7 +68,7 @@ Caused by repeated small doses (homicidal) or environmental exposure (contaminat
 3.  **Cutaneous (Skin) Stage:**
     *   **Raindrop Pigmentation:** Mottled brown pigmentation (melanosis) typically on the temples, eyelids, and neck.
     *   **Hyperkeratosis:** Thickening of skin on palms and soles (cracked/warty appearance).
-    *   **[[Aldrich-Mees Lines]]:** Transverse white bands on fingernails. They appear 3–6 weeks after exposure and move distally with nail growth.
+    *   **Aldrich-Mees Lines:** Transverse white bands on fingernails. They appear 3–6 weeks after exposure and move distally with nail growth. #pg
 4.  **Nervous Stage:**
     *   **Polyneuropathy:** Tingling, numbness, and "pins and needles" sensation (paresthesia) in hands and feet.
     *   **Motor paralysis:** Wrist drop or foot drop (less common than in Lead poisoning).
@@ -80,31 +76,23 @@ Caused by repeated small doses (homicidal) or environmental exposure (contaminat
 **Other Chronic Effects:**
 *   **Blackfoot Disease:** Peripheral vascular disease leading to gangrene of the extremities (specifically toes/feet).
 *   **Carcinogenicity:** Chronic exposure is linked to skin, lung, and bladder cancers.
-
-> **Mnemonic for Chronic Arsenic:** **"Rain drops on the Road, Lines on the Nail"**
-> *   **Rain drops:** Raindrop pigmentation on skin.
-> *   **Road:** Hyperkeratosis (rough skin like a road).
-> *   **Lines:** Aldrich-Mees lines on nails.
-
 ---
-
 ### Fatal Dose and Period
-*   **Fatal Dose:** **0.1 to 0.2 gm** (100–200 mg) of Arsenic Trioxide,.
+*   **Fatal Dose:** **0.1 to 0.2 gm** (100–200 mg) of Arsenic Trioxide.
 *   **Fatal Period:** **1 to 2 days** (24–48 hours).
 
 ---
-
 ### Treatment
 
 **1. Decontamination:**
 *   **Emesis:** Can be induced if the patient is alert.
 *   **[[Gastric Lavage]]:** Thorough wash with warm water.
-*   **Chemical Antidote:** **Freshly precipitated hydrated ferric oxide**. It converts toxic arsenious acid into insoluble ferric arsenite,. If unavailable, use charcoal.
+*   **Chemical Antidote:** **Freshly precipitated hydrated ferric oxide**. It converts toxic arsenious acid into insoluble ferric arsenite. If unavailable, use charcoal.
 
 **2. Chelation Therapy (Specific Antidotes):**
-*   **[[BAL]] (British Anti-Lewisite/Dimercaprol):** The traditional antidote. Dose: 3–5 mg/kg IM every 4 hours for 2 days, then tapered. It has a foul smell and is painful.
+*   **BAL (British Anti-Lewisite/Dimercaprol):** The traditional antidote. Dose: 3–5 mg/kg IM every 4 hours for 2 days, then tapered. It has a foul smell and is painful.
 *   **D-Penicillamine:** Oral chelating agent.
-*   **[[DMSA]] (Succimer):** An oral analogue of BAL; effective and less toxic than BAL.
+*   **DMSA (Succimer):** An oral analogue of BAL; effective and less toxic than BAL.
 
 **3. Symptomatic:**
 *   IV fluids for shock and dehydration (crucial).
@@ -122,8 +110,8 @@ Caused by repeated small doses (homicidal) or environmental exposure (contaminat
 **Internal:**
 *   **Stomach:** The most characteristic finding is the **"Red Velvety Mucosa"**. The gastric mucosa is swollen, edematous, and deep crimson red.
 *   **Hemorrhage:** Submucosal petechial hemorrhages are seen.
-*   **Particles:** White or yellow particles of arsenic may be found embedded in the sticky mucus covering the stomach wall,.
-*   **Heart:** **[[Subendocardial Hemorrhages]]** (flame-shaped) in the left ventricle are a consistent finding.
+*   **Particles:** White or yellow particles of arsenic may be found embedded in the sticky mucus covering the stomach wall.
+*   **Heart:** **Subendocardial Hemorrhages** (flame-shaped) in the left ventricle are a consistent finding.
 *   **Putrefaction:** Arsenic delays decomposition (it acts as a preservative), so the body may be surprisingly well-preserved.
 
 > [!warning] Diagram Alert
@@ -132,7 +120,6 @@ Caused by repeated small doses (homicidal) or environmental exposure (contaminat
 ---
 
 ### Medico-Legal Aspects
-
 1.  **Ideal Homicidal Poison:**
     *   It is cheap, easily available, tasteless, and odorless.
     *   Small fatal dose.
@@ -143,4 +130,41 @@ Caused by repeated small doses (homicidal) or environmental exposure (contaminat
 4.  **Samples:** In chronic cases or exhumation, **Hair** (plucked with roots), **Nails**, and **Long Bones** (femur) must be preserved for analysis as arsenic deposits in keratinized tissue.
 
 ---
-**Previous:** [[Chlorine and Halogens]]  **Next:** [[Lead]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

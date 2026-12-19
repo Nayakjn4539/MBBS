@@ -5,38 +5,35 @@ subject: ENT
 topic: Pharynx
 up: 114
 ---
-
-# [[Pharynx]] > Tumors of Hypopharynx
-
 # Tumors of Hypopharynx
 
 ## Anatomy of the Hypopharynx
 ### Structure and Extent
-The [[Hypopharynx]] (or Laryngopharynx) is the lowest part of the [[Pharynx]], situated behind and partly to the sides of the [[Larynx]].
-*   **Extent:** It extends from the superior level of the [[Hyoid bone]] (or floor of the [[Vallecula]]) to the lower border of the [[Cricoid cartilage]] (Level C3/C4 to C6 vertebrae), where it becomes continuous with the [[Esophagus]].
+The Hypopharynx (or Laryngopharynx) is the lowest part of the Pharynx, situated behind and partly to the sides of the [[Larynx]].
+*   **Extent:** It extends from the superior level of the Hyoid bone (or floor of the Vallecula) to the lower border of the Cricoid cartilage (Level C3/C4 to C6 vertebrae), where it becomes continuous with the Esophagus.
 *   **Shape:** It is a funnel-shaped structure.
 
 ### Subsites of Hypopharynx
 The hypopharynx is anatomically divided into three distinct regions:
-1.  **[[Pyriform Sinus]] (Fossa):** A pear-shaped trough lateral to the aryepiglottic folds. It extends from the pharyngoepiglottic fold to the upper end of the esophagus. It is bounded laterally by the thyroid cartilage and medially by the cricoid and arytenoid cartilages.
-2.  **[[Post-cricoid Region]]:** The anterior wall of the hypopharynx, extending from the level of the arytenoid cartilages to the inferior border of the cricoid cartilage.
-3.  **[[Posterior Pharyngeal Wall]]:** Extends from the level of the hyoid bone to the inferior border of the cricoid cartilage.
+1.  **Pyriform Sinus (Fossa):** A pear-shaped trough lateral to the aryepiglottic folds. It extends from the pharyngoepiglottic fold to the upper end of the esophagus. It is bounded laterally by the thyroid cartilage and medially by the cricoid and arytenoid cartilages.
+2.  **Post-cricoid Region:** The anterior wall of the hypopharynx, extending from the level of the arytenoid cartilages to the inferior border of the cricoid cartilage.
+3.  **Posterior Pharyngeal Wall:** Extends from the level of the hyoid bone to the inferior border of the cricoid cartilage.
 
 ### Blood and Nerve Supply
 *   **Nerve Supply:**
-    *   **Sensory:** The upper part (Pyriform fossa) is supplied by the **[[Internal Laryngeal Nerve]]** (branch of [[Vagus nerve]]). It runs submucosally in the lateral wall of the sinus.
-    *   **Motor/Sensory (Lower):** Supplied by the **[[Recurrent Laryngeal Nerve]]**.
+    *   **Sensory:** The upper part (Pyriform fossa) is supplied by the **Internal Laryngeal Nerve** (branch of Vagus nerve). It runs submucosally in the lateral wall of the sinus.
+    *   **Motor/Sensory (Lower):** Supplied by the **Recurrent Laryngeal Nerve**.
 *   **Arterial Supply:** Branches from the superior thyroid, lingual, and ascending pharyngeal arteries.
 
 ### Lymphatic Drainage
 The hypopharynx has a rich lymphatic network, particularly the **pyriform fossa**.
 *   **Pyriform Fossa:** Drains to upper deep cervical nodes (Level II), middle (Level III), and lower (Level IV) nodes.
-*   **Posterior Wall:** Drains to [[Retropharyngeal lymph nodes]] (Nodes of Rouviere) and parapharyngeal nodes.
+*   **Posterior Wall:** Drains to Retropharyngeal lymph nodes (Nodes of Rouviere) and parapharyngeal nodes.
 *   **Post-cricoid:** Drains to parapharyngeal, supraclavicular, and paratracheal nodes.
 
 ### Clinical Anatomy & Implications
 *   **Foreign Bodies:** The pyriform fossa forms a lateral channel for food and is the most common site for foreign body lodgment.
-*   **Referred Pain:** Since the Internal Laryngeal Nerve (Branch of Vagus) supplies the pyriform fossa and the Vagus also supplies the ear (Arnold's nerve), malignancy here often presents with referred **[[Otalgia]]**.
+*   **Referred Pain:** Since the Internal Laryngeal Nerve (Branch of Vagus) supplies the pyriform fossa and the Vagus also supplies the ear (Arnold's nerve), malignancy here often presents with referred **Otalgia**.
 *   **Anesthesia:** The internal laryngeal nerve is easily accessible for local anesthesia in the lateral wall of the pyriform sinus.
 *   **Silent Area:** The pyriform sinus is large, so tumors can grow significantly before causing obstruction, often presenting late with neck nodes.
 
@@ -52,7 +49,7 @@ The hypopharynx has a rich lymphatic network, particularly the **pyriform fossa*
 *   **Age/Sex:** Commonly affects males >40 years, except for **post-cricoid carcinoma**, which is more common in females.
 *   **Predisposing Factors:**
     *   **Smoking & Alcohol:** Most important factors; synergistic effect increases risk significantly.
-    *   **[[Plummer-Vinson Syndrome]]** (Paterson-Brown-Kelly Syndrome): Iron deficiency anemia, dysphagia, and post-cricoid webs. Associated with post-cricoid carcinoma in females.
+    *   **Plummer-Vinson Syndrome** (Paterson-Brown-Kelly Syndrome): Iron deficiency anemia, dysphagia, and post-cricoid webs. Associated with post-cricoid carcinoma in females.
     *   **Nutritional Deficiencies:** Vitamin C and iron deficiency.
     *   **Previous Radiation:** Can induce malignancy.
 
@@ -69,7 +66,7 @@ Patients often present with late-stage disease.
 
 **Symptoms:**
 *   **[[Dysphagia]]:** Progressive (solids to liquids). Most common symptom.
-*   **[[Odynophagia]]:** Pain on swallowing.
+*   **Odynophagia:** Pain on swallowing.
 *   **Referred Otalgia:** Ear pain with normal ear examination (Red Flag).
 *   **Neck Mass:** Metastatic lymphadenopathy is often the *presenting* symptom (esp. pyriform fossa tumors).
 *   **Hoarseness:** Indicates extension to the larynx (fixation of vocal cord) or recurrent laryngeal nerve involvement.
@@ -98,11 +95,11 @@ Patients often present with late-stage disease.
 
 | Investigation | Findings / Purpose |
 | :--- | :--- |
-| **[[Flexible Laryngoscopy]]** | Initial evaluation to visualize ulcerative or exophytic mass and pooling of saliva. |
-| **[[Biopsy]]** | **Mandatory.** Done via Direct Laryngoscopy (Panendoscopy) to confirm histology. |
-| **[[CT Scan]] (CECT)** | Assessment of tumor extent, cartilage invasion (thyroid/cricoid), and nodal status. Distinguishes tumor from abscess. |
-| **[[MRI]]** | Better soft tissue delineation; sensitive for early cartilage invasion. |
-| **[[Barium Swallow]]** | Shows filling defects (rat-tail appearance), pharyngeal webs, or aspiration. Useful for post-cricoid lesions. |
+| **Flexible Laryngoscopy** | Initial evaluation to visualize ulcerative or exophytic mass and pooling of saliva. |
+| **Biopsy** | **Mandatory.** Done via Direct Laryngoscopy (Panendoscopy) to confirm histology. |
+| **[[Computed Tomographyscan\|CT Scan]] (CECT)** | Assessment of tumor extent, cartilage invasion (thyroid/cricoid), and nodal status. Distinguishes tumor from abscess. |
+| **[[Magnetic Resonance Imaging\|MRI]]** | Better soft tissue delineation; sensitive for early cartilage invasion. |
+| **Barium Swallow** | Shows filling defects (rat-tail appearance), pharyngeal webs, or aspiration. Useful for post-cricoid lesions. |
 | **Chest X-ray/CT Chest** | To rule out pulmonary metastasis or second primary. |
 
 ---
@@ -127,18 +124,18 @@ Patients often present with late-stage disease.
 Management is complex and involves a multidisciplinary team. It aims to cure the disease while preserving speech and swallowing functions.
 
 ### 1. Early Stage (T1, T2)
-*   **[[Radiotherapy]] (RT):** Curative intent. Preserves laryngeal function.
+*   **[[Breast - Radiotherapy|Radiotherapy]] (RT):** Curative intent. Preserves laryngeal function.
 *   **Surgery:** Conservative surgery (Partial Pharyngectomy) is an option but less common due to functional morbidity.
 
 ### 2. Advanced Stage (T3, T4)
 Requires **Combined Modality Treatment**.
-*   **Surgery:** **[[Total Laryngectomy]] with Partial Pharyngectomy**.
+*   **Surgery:** **Total Laryngectomy with Partial Pharyngectomy**.
     *   Often includes **Neck Dissection** (Level II-IV).
     *   If the esophagus is involved: **Total Laryngo-Pharyngo-Esophagectomy (TLPE)**.
 *   **Reconstruction:**
     *   Defects require reconstruction using **Pectoralis Major Myocutaneous Flap** (PMMC) or **Free Jejunal Flap** or **Gastric Pull-up** (for TLPE).
 *   **Post-operative Radiotherapy:** Almost always indicated for advanced disease.
-*   **[[Chemoradiotherapy]] (Organ Preservation):** Concurrent Cisplatin + RT is an alternative to radical surgery for organ preservation, though toxicity is higher.
+*   **Chemoradiotherapy (Organ Preservation):** Concurrent Cisplatin + RT is an alternative to radical surgery for organ preservation, though toxicity is higher.
 
 ### 3. Palliative Care
 For unresectable disease (T4b) or poor general condition.
@@ -163,8 +160,43 @@ For unresectable disease (T4b) or poor general condition.
 | **Spread** | Rich lymphatics $\rightarrow$ Early & massive nodal metastasis. | Annular spread $\rightarrow$ Esophageal stenosis. | Spreads to pre-vertebral fascia/muscles. |
 | **Prognosis** | Poor due to silent growth and early metastasis. | Poor. | Poor (19% 5-yr survival). |
 
----
-tags: #Hypopharynx #Pyriform_Sinus #Post-cricoid_Carcinoma #Plummer-Vinson_Syndrome #Squamous_Cell_Carcinoma #Laryngectomy #Dysphagia #Neck_Mass #Head_and_Neck_Oncology #ENT
 
 ---
-**Previous:** [[Tumors of Oropharynx]]  **Next:** [[Pharyngeal Pouch and Zenker's Diverticulum]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

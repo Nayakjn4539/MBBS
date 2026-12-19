@@ -1,0 +1,3 @@
+{
+  "output": "Output: \nC:\\Users\\bsail\\.gemini\\tmp\\mbbs\\valid_notes_v4.tx\nt:2826:Hepatitis C\nC:\\Users\\bsail\\.gemini\\tmp\\mbbs\\valid_notes_v4.tx\nt:5586:Hepatitis C\nC:\\Users\\bsail\\.gemini\\tmp\\mbbs\\valid_notes_v4.tx\nt:6488:Anti Hepatitis C Drugs\nC:\\Users\\bsail\\.gemini\\tmp\\mbbs\\valid_notes_v4.tx\nt:6512:Regimen for Treatment of Chronic \nHepatitis C\nProcess Group PGID: 4300"
+}

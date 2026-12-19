@@ -5,13 +5,12 @@ subject: Forensic Medicine
 topic: Irritant Poisons (Organic)
 up: 205
 ---
-
-# [[Irritant Poisons (Organic)]] > Castor Oil and Croton
+# Castor Oil and Croton
 
 ### **Ricinus Communis (Castor)**
 
 **Common Names:** Castor oil plant, Arandi, Palma Christi.
-**Classification:** Organic Vegetable Irritant [[Toxalbumin]].
+**Classification:** Organic Vegetable Irritant Toxalbumin.
 
 #### **1. Physical Appearance**
 *   **Plant:** Large shrub/small tree with greenish-red palmate leaves.
@@ -25,19 +24,19 @@ up: 205
 
 #### **2. Active Principles**
 The toxicity depends on the part of the seed consumed.
-1.  **[[Ricin]]:**
+1.  **Ricin:**
     *   A **Toxalbumin** (Phytotoxin).
     *   Present in the **seed pulp** (mash/cake) left after oil extraction.
     *   It is **Super Toxic** (comparable to cobra venom/anthrax).
     *   It is heat labile (destroyed by cooking).
-2.  **[[Ricinoleic acid]]:**
+2.  **Ricinoleic acid:**
     *   Present in the **Castor Oil**.
     *   It is a mild irritant/purgative but **Non-Toxic** (does not cause fatal poisoning) because Ricin does not pass into the oil during extraction.
 
 #### **3. Mechanism of Action**
 *   **Ricin:** It is a protoplasmic poison.
-    *   Inhibits **protein synthesis** by interfering with [[RNA polymerase]]/Ribosomes.
-    *   Causes agglutination and lysis of red blood cells ([[Hemolysis]]).
+    *   Inhibits **protein synthesis** by interfering with [[Inhibitors of RNA Synthesis|RNA polymerase]]/Ribosomes.
+    *   Causes agglutination and lysis of red blood cells (Hemolysis).
     *   Acts as an antigen (induces antibody formation - anti-ricin).
 *   **Castor Oil:** Acts as a purgative due to irritation of the bowel.
 
@@ -77,10 +76,10 @@ Symptoms usually appear after a **latent period** of several hours.
     *   **Resemblance:** Slightly resembles castor seeds but lacks the shine and mosaic pattern.
 
 #### **2. Active Principles**
-1.  **[[Crotin]]:**
+1.  **Crotin:**
     *   A **Toxalbumin**.
     *   Present in the seed kernel.
-2.  **[[Croton Oil]]:**
+2.  **Croton Oil:**
     *   Contains **Crotonoleic acid**.
     *   Unlike castor oil, **Croton oil is highly poisonous**.
     *   It is a **Drastic Purgative** and a powerful **Vesicant** (blister forming).
@@ -162,8 +161,43 @@ Unlike Castor, symptoms appear **immediately** or very rapidly.
 *   **I** - Intestinal Hemorrhage (Bloody diarrhea)
 *   **N** - Necrosis of Kidneys
 
----
-tags: #Toxicology #OrganicIrritants #RicinusCommunis #CrotonTiglium #ForensicMedicine
 
 ---
-**Previous:** [[Copper and Thallium]]  **Next:** [[Abrus Precatorius (Sui)]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

@@ -1,12 +1,12 @@
 ---
 status: pending
-tags: [Adenoids, Waldeyers_Ring, Adenoidectomy, Nasopharynx, Grisels_Syndrome, Serous_Otitis_Media, ENT_Surgery]
+tags: []
 subject: ENT
 topic: Pharynx
 up: 104
 ---
 
-# [[Pharynx]] > Adenoids
+# Adenoids
 
 ### **Adenoids (Nasopharyngeal Tonsil)**
 
@@ -18,23 +18,23 @@ up: 104
 
 | Feature | Description |
 | :--- | :--- |
-| **Location** | Midline, junction of roof and posterior wall of [[nasopharynx]]. |
-| **Histology** | composed of vertical ridges of lymphoid tissue separated by deep clefts. <br> **Key Exam Point:** Unlike [[palatine tonsils]], adenoids have **NO Capsule** and **NO Crypts**. |
+| **Location** | Midline, junction of roof and posterior wall of nasopharynx. |
+| **Histology** | composed of vertical ridges of lymphoid tissue separated by deep clefts. <br> **Key Exam Point:** Unlike palatine tonsils, adenoids have **NO Capsule** and **NO Crypts**. |
 | **Epithelium** | Ciliated pseudostratified columnar epithelium (respiratory epithelium). may show stratified squamous/transitional areas. |
 | **Development** | Present at birth. Shows **physiological hypertrophy** between **3–7 years** (due to active immunity). <br> **Regression/Atrophy** begins at puberty and usually disappears by age 20. |
 | **Immunology** | Produces B-cells (IgG, IgA). Acts as a "sentinel" at the portal of the aerodigestive tract. |
 
 #### **Blood and Nerve Supply**
 *   **Arterial Supply:**
-    1.  Ascending palatine branch of [[facial artery]].
-    2.  Ascending pharyngeal branch of [[external carotid artery]].
-    3.  Pharyngeal branch of [[maxillary artery]].
-    4.  Ascending cervical branch of [[inferior thyroid artery]].
+    1.  Ascending palatine branch of facial artery.
+    2.  Ascending pharyngeal branch of external carotid artery.
+    3.  Pharyngeal branch of maxillary artery.
+    4.  Ascending cervical branch of inferior thyroid artery.
 *   **Venous Drainage:** Pharyngeal plexus.
-*   **Nerve Supply:** CN IX ([[Glossopharyngeal nerve]]) and CN X ([[Vagus nerve]]).
+*   **Nerve Supply:** CN IX ([[Glossopharyngeal nerve]]) and CN X (Vagus nerve).
 *   **Lymphatic Drainage:**
     *   **Retropharyngeal lymph nodes** (Nodes of Rouviere).
-    *   Upper deep cervical nodes ([[Jugulodigastric nodes]]).
+    *   Upper deep cervical nodes (Jugulodigastric nodes).
 
 **> [!warning] Diagram Alert
 > Waldeyer's Ring showing Adenoids, Tubal tonsils, Palatine tonsils, and Lingual tonsils**
@@ -51,7 +51,7 @@ Symptoms arise due to the obstruction of the nasopharynx and Eustachian tube.
 **A. Nasal Symptoms**
 *   **Nasal Obstruction:** Commonest symptom. Leads to mouth breathing.
 *   **Nasal Discharge:** Wet, bubbly nose due to choanal obstruction preventing clearance.
-*   **Voice Change:** [[Rhinolalia clausa]] (Hyponasal speech/Denasal voice) due to loss of nasal resonance.
+*   **Voice Change:** Rhinolalia clausa (Hyponasal speech/Denasal voice) due to loss of nasal resonance.
 *   **Epistaxis:** Rare, may occur with acute inflammation.
 
 **B. Aural Symptoms (Ear)**
@@ -65,7 +65,7 @@ Symptoms arise due to the obstruction of the nasopharynx and Eustachian tube.
 *   **[[Sleep Apnea]]:** Snoring, restless sleep, apneic spells (OSAS).
 *   **Aprosexia:** Lack of concentration (due to hearing loss and sleep disturbance).
 *   **Failure to thrive:** Difficulty feeding (infants cannot breathe and suckle simultaneously).
-*   **[[Adenoid Facies]]:** Characteristic appearance due to long-standing nasal obstruction.
+*   **Adenoid Facies:** Characteristic appearance due to long-standing nasal obstruction.
 
 #### **Adenoid Facies (Long Face Syndrome)**
 *   **Appearance:** Dull, idiotic expression.
@@ -94,7 +94,7 @@ Symptoms arise due to the obstruction of the nasopharynx and Eustachian tube.
 3.  **Radiology:**
     *   **X-ray Nasopharynx (Lateral View):** Shows soft tissue shadow in the postnasal space.
     *   **Fujioka Method:** Calculates **A/N Ratio** (Adenoid depth / Nasopharyngeal depth). Ratio > 0.75 indicates significant hypertrophy.
-    *   **Dodd Sign:** Crescent of air between the mass and posterior pharyngeal wall (seen in [[Antrochoanal polyp]], *absent* in Adenoids/Angiofibroma).
+    *   **Dodd Sign:** Crescent of air between the mass and posterior pharyngeal wall (seen in [[Nasal polyps|Antrochoanal polyp]], *absent* in Adenoids/Angiofibroma).
 
 ---
 
@@ -116,12 +116,12 @@ Symptoms arise due to the obstruction of the nasopharynx and Eustachian tube.
     *   Recurrent rhinosinusitis.
     *   Chronic adenoiditis unresponsive to medical therapy.
 3.  **Otological:**
-    *   Chronic [[Serous Otitis Media]] (Glue ear) – Adenoidectomy + Grommet insertion.
+    *   Chronic Serous Otitis Media (Glue ear) – Adenoidectomy + Grommet insertion.
     *   Recurrent AOM.
 4.  **Dental:** Malocclusion.
 
 #### **Contraindications**
-*   **[[Cleft Palate]]:** (Overt or Submucous). Removal worsens the gap, leading to **[[Velopharyngeal Insufficiency]] (VPI)** causing hypernasality ([[Rhinolalia Aperta]]) and nasal regurgitation.
+*   **Cleft Palate:** (Overt or Submucous). Removal worsens the gap, leading to **Velopharyngeal Insufficiency (VPI)** causing hypernasality (Rhinolalia Aperta) and nasal regurgitation.
 *   Acute infection (risk of hemorrhage).
 *   Bleeding diathesis.
 
@@ -144,12 +144,12 @@ Symptoms arise due to the obstruction of the nasopharynx and Eustachian tube.
 3.  **Aspiration:** Of blood or tissue (Coroner's clot).
 
 **B. Delayed**
-1.  **[[Grisel's Syndrome]]:**
+1.  **Grisel's Syndrome:**
     *   Non-traumatic subluxation of the **Atlanto-axial joint**.
     *   Caused by spread of inflammation from nasopharynx to prevertebral fascia causing laxity of transverse ligament of atlas.
     *   *Signs:* Torticollis (wry neck), pain, fever.
 2.  **Velopharyngeal Insufficiency (VPI):**
-    *   Causes **Hypernasality** ([[Rhinolalia Aperta]]).
+    *   Causes **Hypernasality** (Rhinolalia Aperta).
     *   Occurs if submucous cleft palate was missed pre-operatively.
 3.  **Nasopharyngeal Stenosis:** Due to scarring.
 4.  **Recurrence:** Due to incomplete removal (no capsule to define limits).
@@ -158,7 +158,7 @@ Symptoms arise due to the obstruction of the nasopharynx and Eustachian tube.
 
 ### **Clinical Implications & High Yield Points**
 
-*   **HIV in Adults:** Significant adenoid hypertrophy in an *adult* should raise suspicion of **[[HIV]]** infection or **[[Lymphoma]]** / **[[Nasopharyngeal Carcinoma]]**.
+*   **HIV in Adults:** Significant adenoid hypertrophy in an *adult* should raise suspicion of **[[HIV  AIDS|HIV]]** infection or **[[Lymphoma]]** / **[[Nasopharyngeal Carcinoma]]**.
 *   **Thornwaldt’s Cyst:** A cyst in the nasopharyngeal bursa (remnant of notochord) located within the adenoid mass. Presents with crusting and occipital headache.
 *   **Submucous Cleft Palate:** Always palpate the hard palate for a notch and look for a bifid uvula before surgery to prevent VPI.
 *   **Mnemonic for Adenoid Facies:** **"LACK"**
@@ -168,4 +168,41 @@ Symptoms arise due to the obstruction of the nasopharynx and Eustachian tube.
     *   **K**ept open mouth (Mouth breathing)
 
 ---
-**Previous:** [[Waldeyer's ring]]  **Next:** [[Adenoiditis]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

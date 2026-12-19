@@ -1,16 +1,16 @@
 ---
 status: pending
-tags: [Infant_Mortality_Rate, Maternal_Child_Health, Preventive_Medicine, RCH_Programme, Neonatal_Care, IMNCI, Janani_Suraksha_Yojana]
+tags: []
 subject: Community Medicine
 topic: HEALTH PLANNING & MANAGEMENT
 up: 424
 ---
 
-# [[HEALTH PLANNING & MANAGEMENT]] > There is sudden rise of infant mortality rate in a block. What are the measures you would like to adopt to reduce the IMR in block?
+# There is sudden rise of infant mortality rate in a block. What are the measures you would like to adopt to reduce the IMR in block?
 
 ### Approach to Sudden Rise in Infant Mortality Rate (IMR)
 
-A sudden rise in [[Infant Mortality Rate (IMR)]] in a block suggests an acute breakdown in health services, an outbreak of disease, or a specific environmental disaster. As the Block Medical Officer (BMO), the approach involves an immediate investigation followed by specific intervention measures.
+A sudden rise in [[Indicators of Health\|Infant Mortality Rate (IMR)]] in a block suggests an acute breakdown in health services, an outbreak of disease, or a specific environmental disaster. As the Block Medical Officer (BMO), the approach involves an immediate investigation followed by specific intervention measures.
 
 #### 1. Immediate Investigation (Situation Analysis)
 Before implementing measures, the cause of the sudden spike must be identified.
@@ -30,13 +30,13 @@ Measures are categorized based on the phase of infancy and the level of preventi
 **A. Antenatal Care (Prenatal Measures)**
 *Target: To prevent Low Birth Weight (LBW) and congenital issues.*
 *   **Early Registration:** Ensure 100% registration of pregnancies within the first trimester (12 weeks).
-*   **Nutrition:** Supplementation with **Iron and Folic Acid (IFA)** and Calcium. Treat maternal anemia aggressively as it correlates directly with [[Low Birth Weight (LBW)]].
+*   **Nutrition:** Supplementation with **Iron and Folic Acid (IFA)** and Calcium. Treat maternal anemia aggressively as it correlates directly with [[Perinatal Mortality Rate and Causes|Low Birth Weight (LBW)]].
 *   **High-Risk Screening:** Identification and line-listing of high-risk pregnancies (e.g., pre-eclampsia, severe anemia, malpresentations) and referral to **First Referral Units (FRUs)**.
-*   **Tetanus Prevention:** Ensure 2 doses of [[Tetanus Toxoid]] to prevent Neonatal Tetanus.
+*   **Tetanus Prevention:** Ensure 2 doses of [[Tetanus (General and Neonatal)|Tetanus Toxoid]] to prevent Neonatal Tetanus.
 
 **B. Intranatal Care (During Delivery)**
 *Target: To prevent Birth Asphyxia and Sepsis.*
-*   **Institutional Delivery:** Promote deliveries in health facilities using incentives like [[Janani Suraksha Yojana (JSY)]].
+*   **Institutional Delivery:** Promote deliveries in health facilities using incentives like [[National Family Welfare Program|Janani Suraksha Yojana (JSY)]].
 *   **Skill Birth Attendance:** Ensure deliveries are conducted by Skilled Birth Attendants (SBA).
 *   **The 5 Cleans:** For home deliveries, strictly enforce the 5 Cleans:
     1.  Clean hands
@@ -44,16 +44,16 @@ Measures are categorized based on the phase of infancy and the level of preventi
     3.  Clean blade
     4.  Clean cord tie
     5.  Clean cord stump (No application of cow dung/oil)
-*   **Resuscitation:** Implementation of [[Navjat Shishu Suraksha Karyakram (NSSK)]] protocols to manage birth asphyxia immediately.
+*   **Resuscitation:** Implementation of Navjat Shishu Suraksha Karyakram (NSSK) protocols to manage birth asphyxia immediately.
 
 **C. Neonatal Care (First 28 Days)**
 *Target: To manage LBW, Hypothermia, and Infection.*
-*   **Home Based Newborn Care (HBNC):** [[ASHA]] workers must visit homes on days 1, 3, 7, 14, 21, 28, and 42 to screen for danger signs.
+*   **Home Based Newborn Care (HBNC):** [[Accredited Social Health Activist|ASHA]] workers must visit homes on days 1, 3, 7, 14, 21, 28, and 42 to screen for danger signs.
 *   **Thermal Control:**
     *   **Kangaroo Mother Care (KMC):** For LBW babies (<2.5 kg) to prevent hypothermia.
     *   **Warm Chain:** Delayed bathing (after 7 days), proper wrapping.
-*   **Facility Based Care:** Strengthening [[Newborn Stabilization Units (NBSU)]] and [[Special Newborn Care Units (SNCU)]] for sick neonates.
-*   **Zero Expense Treatment:** Utilize [[Janani Shishu Suraksha Karyakram (JSSK)]] to provide free drugs, diagnostics, and transport for sick newborns.
+*   **Facility Based Care:** Strengthening Newborn Stabilization Units (NBSU) and Special Newborn Care Units (SNCU) for sick neonates.
+*   **Zero Expense Treatment:** Utilize [[Janani Shishu Suraksha Karyakram\|Janani Shishu Suraksha Karyakram (JSSK)]] to provide free drugs, diagnostics, and transport for sick newborns.
 
 **D. Post-Neonatal Care (1 month to 1 year)**
 *Target: To prevent Diarrhea, Pneumonia, and Malnutrition.*
@@ -61,7 +61,7 @@ Measures are categorized based on the phase of infancy and the level of preventi
     *   Initiation within **1 hour** of birth.
     *   **Exclusive Breastfeeding** for 6 months (No water/honey/ghutti).
 *   **Infection Control:**
-    *   **Diarrhea:** Promotion of [[Oral Rehydration Solution (ORS)]] and Zinc supplementation.
+    *   **Diarrhea:** Promotion of Oral Rehydration Solution (ORS) and Zinc supplementation.
     *   **ARI:** Early diagnosis and treatment of Pneumonia using Cotrimoxazole/Amoxicillin.
     *   **Immunization:** 100% coverage under **Universal Immunization Programme (UIP)** (Measles, Pentavalent, PCV, Rotavirus).
 *   **Growth Monitoring:** Monthly weighing at Anganwadis to detect growth faltering early.
@@ -96,7 +96,43 @@ Measures are categorized based on the phase of infancy and the level of preventi
 > [!warning] Diagram Alert
 > Draw a flowchart showing the "Continuum of Care" from Pre-conception -> Pregnancy -> Birth -> Newborn -> Childhood, listing specific interventions at each stage (e.g., IFA, SBA, KMC, Immunization).
 
----
 
 ---
-**Previous:** [[Maternal mortality ratio in a block is found to be persistently high. As a BMOH outline the Investig]]  **Next:** [[Percentage of fully immunized children is very low while left out & drop rates are unacceptably high]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

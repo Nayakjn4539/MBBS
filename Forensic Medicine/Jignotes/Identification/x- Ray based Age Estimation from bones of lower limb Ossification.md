@@ -1,12 +1,12 @@
 ---
 status: pending
-tags: [forensic_identification, age_estimation, radiology, ossification_centers, medicolegal_autopsy, fetal_viability, femur, tibia, pelvis, forensic_medicine]
+tags: []
 subject: Forensic Medicine
 topic: Identification
 up: 32
 ---
 
-# [[Identification]] > x- Ray based Age Estimation from bones of lower limb Ossification
+# x- Ray based Age Estimation from bones of lower limb Ossification
 
 ### X-Ray Based Age Estimation: Lower Limb
 
@@ -18,7 +18,7 @@ Determination of age from the lower limb relies heavily on the **Appearance** of
 > X-ray of the Pelvis showing iliac crest and triradiate cartilage
 
 ### 1. The Hip Bone and Pelvis
-The [[Hip Bone]] (Innominate bone) consists of Ilium, Ischium, and Pubis.
+The Hip Bone (Innominate bone) consists of Ilium, Ischium, and Pubis.
 
 *   **Triradiate Cartilage:** The meeting point of Ilium, Ischium, and Pubis in the acetabulum.
     *   **Appearance of separate centers:** 13 years.
@@ -33,7 +33,7 @@ The [[Hip Bone]] (Innominate bone) consists of Ilium, Ischium, and Pubis.
 > **Note:** Fusion of the Iliac Crest is a crucial marker for confirming the age of **21 years**.
 
 ### 2. The Femur (Thigh Bone)
-The [[Femur]] has ossification centers at the proximal end (Head, Greater/Lesser Trochanter) and the distal end.
+The Femur has ossification centers at the proximal end (Head, Greater/Lesser Trochanter) and the distal end.
 
 **A. Proximal End (Hip Joint)**
 *   **Head of Femur:**
@@ -53,7 +53,7 @@ The [[Femur]] has ossification centers at the proximal end (Head, Greater/Lesser
     *   **Fusion:** **18–19 years**.
 
 ### 3. The Tibia and Fibula (Leg Bones)
-The [[Tibia]] and [[Fibula]] form the knee joint proximally and the ankle joint distally.
+The Tibia and Fibula form the knee joint proximally and the ankle joint distally.
 
 **A. Proximal End (Knee Joint)**
 *   **Upper End of Tibia:**
@@ -117,18 +117,55 @@ Ossification of tarsal bones is primarily used for **fetal age estimation**.
 ### Medicolegal Aspects of Lower Limb Ossification
 
 1.  **Viability of Fetus:**
-    *   The presence of the ossification center for the **lower end of the femur** is the most reliable radiological sign of [[viability]].
+    *   The presence of the ossification center for the **lower end of the femur** is the most reliable radiological sign of viability.
     *   If the center for the **upper end of tibia** and **cuboid** is also present, the child is undoubtedly full term.
 
 2.  **Age of Majority (18 Years):**
     *   Fusion of the **knee joint** (Lower Femur + Upper Tibia) is a critical marker for establishing the age of 18 years. If fused, the individual is likely >18 years.
 
 3.  **Identification of Skeletal Remains:**
-    *   In mutilated bodies or skeletal remains, the [[Ischial Tuberosity]] and [[Iliac Crest]] are useful to determine if the age is above 20-21 years.
+    *   In mutilated bodies or skeletal remains, the Ischial Tuberosity and Iliac Crest are useful to determine if the age is above 20-21 years.
 
 4.  **Factors Affecting Ossification:**
     *   **Females:** Generally, ossification and fusion occur **1–2 years earlier** in females than in males.
     *   **Climate/Geography:** Fusion may occur earlier in tropical climates compared to temperate ones.
 
 ---
-**Previous:** [[x- Ray based Age Estimation from bones of upper limb Ossification]]  **Next:** [[x- Ray based Age Estimation from bones of pelvis Ossification]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

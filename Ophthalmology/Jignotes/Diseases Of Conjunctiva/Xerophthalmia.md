@@ -5,19 +5,16 @@ subject: Ophthalmology
 topic: Diseases Of Conjunctiva
 up: 60
 ---
+# Xerophthalmia
 
-# [[Diseases Of Conjunctiva]] > Xerophthalmia
-
-### Xerophthalmia
-
-**Xerophthalmia** is the term reserved by the WHO to cover all ocular manifestations of [[Vitamin A deficiency]], including structural changes affecting the conjunctiva, cornea, and retina, as well as biophysical disorders of retinal rod and cone function. It is a major cause of preventable childhood blindness in developing countries.
+**Xerophthalmia** is the term reserved by the WHO to cover all ocular manifestations of [[Vitamin A#Vitamin A Deficiency|Vitamin A deficiency]], including structural changes affecting the conjunctiva, cornea, and retina, as well as biophysical disorders of retinal rod and cone function. It is a major cause of preventable childhood blindness in developing countries.
 
 #### Etiology and Pathophysiology
 *   **Primary Cause:** Dietary deficiency of [[Vitamin A]] (Retinol) or defective absorption from the gut.
 *   **Associations:** It is rarely an isolated problem; it is almost always accompanied by **Protein-Energy Malnutrition (PEM)** and infections (e.g., Measles, Diarrhea).
 *   **Pathology:**
-    *   Vitamin A is essential for the maintenance of epithelial tissues (especially mucus-secreting goblet cells) and the synthesis of [[rhodopsin]] (visual purple) in the retina.
-    *   Deficiency leads to **squamous metaplasia** of the epithelium (keratinization) and atrophy of [[goblet cells]], leading to loss of mucin and surface dryness.
+    *   Vitamin A is essential for the maintenance of epithelial tissues (especially mucus-secreting goblet cells) and the synthesis of [[Photopigments and Rhodopsin|rhodopsin]] (visual purple) in the retina.
+    *   Deficiency leads to **squamous metaplasia** of the epithelium (keratinization) and atrophy of goblet cells, leading to loss of mucin and surface dryness.
 
 ---
 
@@ -53,7 +50,7 @@ This classification is crucial for grading the severity of the disease.
 #### 1. Night Blindness (XN)
 *   The earliest symptom.
 *   The child cannot see in dim light (e.g., stumbles at dusk).
-*   Caused by a deficiency in the regeneration of [[rhodopsin]].
+*   Caused by a deficiency in the regeneration of rhodopsin.
 
 #### 2. Conjunctival Xerosis (X1A)
 *   Patches of dry, lustreless, non-wettable conjunctiva.
@@ -65,7 +62,7 @@ This classification is crucial for grading the severity of the disease.
 > Triangular, foamy white patch lateral to limbus
 *   **Appearance:** Raised, silvery-white, foamy, triangular patch of keratinized epithelium.
 *   **Location:** Usually on the **bulbar conjunctiva** near the limbus, mostly **temporal**.
-*   **Pathogenesis:** The foamy appearance is due to gas production by **[[Corynebacterium xerosis]]** which infests the keratinized epithelium.
+*   **Pathogenesis:** The foamy appearance is due to gas production by **Corynebacterium xerosis** which infests the keratinized epithelium.
 
 #### 4. Corneal Xerosis (X2)
 *   The cornea becomes dull, dry, and lustreless (loss of sheen).
@@ -73,7 +70,7 @@ This classification is crucial for grading the severity of the disease.
 *   The surface appears granular or pebbly.
 
 #### 5. Keratomalacia (X3A and X3B)
-*   **Pathology:** **[[Colliquative necrosis]]**. The cornea becomes dull, insensitive, and essentially "melts away" within hours.
+*   **Pathology:** **Colliquative necrosis**. The cornea becomes dull, insensitive, and essentially "melts away" within hours.
 *   **Clinical Characteristic:** It is a **non-inflammatory** condition (white eye).
 *   **X3A:** Ulceration involving < 1/3 of the cornea. May heal with some useful vision.
 *   **X3B:** Ulceration involving > 1/3 of the cornea. Usually results in total blindness/perforation.
@@ -135,8 +132,43 @@ The "National Programme for Control of Blindness" in India includes Vitamin A pr
 **Clinical Implication:**
 Keratomalacia is a "quiet" necrosis. The eye may look relatively white (non-inflamed) while the cornea is melting. Do not mistake the lack of redness for a benign condition; it requires urgent Vitamin A therapy to save the eye.
 
----
-tags: #xerophthalmia #vitamin_a_deficiency #bitot_spots #keratomalacia #who_classification #community_ophthalmology #night_blindness
 
 ---
-**Previous:** [[Conjunctival Tumors]]  **Next:** [[Conjunctival Disorders table]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

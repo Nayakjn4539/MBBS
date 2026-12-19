@@ -1,12 +1,10 @@
 ---
 status: pending
-tags: [forensic_toxicology, autopsy, poisoning, viscera_preservation, postmortem_staining, medicolegal_autopsy]
+tags: []
 subject: Forensic Medicine
 topic: General Toxicology
 up: 190
 ---
-
-# [[General Toxicology]] > post-mortem examination in Poisoning
 
 ### Post-Mortem Examination in Poisoning
 
@@ -14,9 +12,9 @@ The medicolegal autopsy in a suspected case of poisoning involves a meticulous s
 
 #### Objectives of Autopsy in Poisoning
 1.  Confirm the cause of death.
-2.  Identify the specific [[Poison/Toxin]].
+2.  Identify the specific Poison/Toxin.
 3.  Determine the manner of death (Suicidal, Homicidal, or Accidental).
-4.  Collect relevant samples for [[Chemical Analysis]] to serve as evidentiary proof.
+4.  Collect relevant samples for Chemical Analysis to serve as evidentiary proof.
 
 ---
 
@@ -32,15 +30,15 @@ A thorough inspection of the clothing and body surface provides vital initial cl
 *   **Smell:** Note any peculiar odor on the clothes.
 
 **2. Postmortem Staining (Hypostasis)**
-The color of [[Postmortem Lividity]] can be diagnostic for certain poisons,,.
+The color of Postmortem Lividity can be diagnostic for certain poisons.
 
 | Color of Hypostasis | Suspected Poison |
 | :--- | :--- |
 | **Cherry Red** | [[Carbon Monoxide]] (Carboxyhemoglobin) |
-| **Bright Red / Brick Red** | [[Cyanide]] (Cyanmethemoglobin), Cold exposure |
+| **Bright Red / Brick Red** | [[Cyanide Poisoning\|Cyanide]] (Cyanmethemoglobin), Cold exposure |
 | **Chocolate / Brown** | Nitrites, Aniline, Potassium Chlorate, Nitrobenzene (Methemoglobinemia) |
 | **Dark Brown / Yellow** | Phosphorus, Copper |
-| **Blue-Green** | [[Hydrogen Sulfide]] (Sulfmethemoglobin) |
+| **Blue-Green** | Hydrogen Sulfide (Sulfmethemoglobin) |
 | **Deep Blue** | Asphyxiants (CO2) |
 
 **3. Smell / Odor**
@@ -48,11 +46,11 @@ Perceived near the mouth and nose.
 
 | Odor | Suspected Poison |
 | :--- | :--- |
-| **Bitter Almonds** | [[Cyanide]] |
+| **Bitter Almonds** | Cyanide |
 | **Garlic** | Phosphorus, [[Arsenic]], [[Organophosphorus Compounds]], Aluminum Phosphide |
 | **Burnt Rope** | [[Cannabis]] |
 | **Kerosene / Petrol** | Kerosene, Organophosphates (due to aromax solvent) |
-| **Fruity / Sweet** | [[Ethanol]], Chloroform, Diabetic Ketoacidosis |
+| **Fruity / Sweet** | [[Effects of Alcohol\|Ethanol]], Chloroform, Diabetic Ketoacidosis |
 | **Rotten Eggs** | Hydrogen Sulfide (H2S), Mercaptans |
 | **Shoe Polish** | Nitrobenzene |
 | **Acrid / Pungent** | Chloral hydrate, Paraldehyde |
@@ -66,33 +64,34 @@ Perceived near the mouth and nose.
 
 **4. Natural Orifices**
 *   **Mouth:** Look for corrosion, whitening (phenols), or chalky white teeth (sulfuric acid).
-*   **Froth:** Presence of froth at mouth/nose indicates pulmonary edema (common in [[Opioids]] and [[Organophosphorus Compounds]]),.
+*   **Froth:** Presence of froth at mouth/nose indicates pulmonary edema (common in Opioids and Organophosphorus Compounds).
 
 **5. Skin Findings**
-*   **Injection Marks:** Especially in drug addicts. Look at antecubital fossae, webs of fingers, or concealed areas (under tongue, scrotum). Examine for inflammation, abscesses, or track marks ("Turkey skin"),.
+*   **Injection Marks:** Especially in drug addicts. Look at antecubital fossae, webs of fingers, or concealed areas (under tongue, scrotum). Examine for inflammation, abscesses, or track marks ("Turkey skin").
 *   **Color Changes:** Jaundice (Yellow) in Phosphorus or delayed arsenic poisoning.
-*   **Blisters/Bullae:** Seen in [[Barbiturate]] poisoning and Carbon Monoxide poisoning,.
-*   **Hyperkeratosis:** Thickening of palms/soles in chronic [[Arsenic]] poisoning.
+*   **Blisters/Bullae:** Seen in Barbiturate poisoning and Carbon Monoxide poisoning.
+*   **Hyperkeratosis:** Thickening of palms/soles in chronic Arsenic poisoning.
 
 ---
 
 ### II. Internal Examination
 
-**Important Rule:** The **Cranial Cavity** should be opened **FIRST**,.
+**Important Rule:** The **Cranial Cavity** should be opened **FIRST**.
 *   **Reason:** Faint odors (like cyanide or alcohol) concentrated in the brain may be masked by the strong smell of decomposition or fecal matter once the abdominal cavity is opened.
 
 **1. Gastrointestinal Tract (GIT)**
 *   **Mouth/Throat:** Inspect for corrosion, bleaching, or staining of mucosa.
 *   **Esophagus:** Corrosive alkalis produce marked softening and desquamation (soap-like eschar).
 *   **Stomach:**
-    *   **Incision:** Opened along the greater curvature. > [!warning] Diagram Alert
-> Illustration of stomach incision along greater curvature
+    *   **Incision:** Opened along the greater curvature. 
+    >[!warning] Diagram Alert
+    > Illustration of stomach incision along greater curvature
     *   **Contents:** Note volume, color, consistency, and smell. Look for tablets, capsules, leaves, or crystals.
     *   **Mucosa:**
         *   **Hyperemia/Redness:** Simple irritants.
-        *   **Velvety Red:** [[Arsenic]].
-        *   **Leathery Hard/White:** [[Formaldehyde]] (Formalin).
-        *   **Wet Blotting Paper:** [[Sulfuric Acid]].
+        *   **Velvety Red:** Arsenic.
+        *   **Leathery Hard/White:** [[Cleaning Agents|Formaldehyde]] (Formalin).
+        *   **Wet Blotting Paper:** Sulfuric Acid.
         *   **Black/Charred:** Concentrated acids.
     *   **Perforation:** May be seen with strong acids (Sulfuric acid).
 
@@ -103,23 +102,23 @@ Perceived near the mouth and nose.
 *   **Paraquat:** Fibrosis (in delayed deaths).
 
 **3. Heart**
-*   **Subendocardial Hemorrhages:** Flame-shaped hemorrhages in the left ventricle are characteristic (but not pathognomonic) of acute [[Arsenic]] poisoning,.
+*   **Subendocardial Hemorrhages:** Flame-shaped hemorrhages in the left ventricle are characteristic (but not pathognomonic) of acute Arsenic poisoning.
 *   **Myocarditis/Necrosis:** Seen in Phosphorus and Aluminum phosphide poisoning.
 
 **4. Liver and Kidneys**
-*   **Liver:** Fatty degeneration or acute yellow atrophy in Phosphorus, Arsenic, and Alcohol poisoning,.
-*   **Kidneys:** Acute tubular necrosis (Mercury, Oxalic acid). Oxalate crystals may be seen in tubules in Ethylene glycol poisoning,.
+*   **Liver:** Fatty degeneration or acute yellow atrophy in Phosphorus, Arsenic, and Alcohol poisoning.
+*   **Kidneys:** Acute tubular necrosis (Mercury, Oxalic acid). Oxalate crystals may be seen in tubules in Ethylene glycol poisoning.
 
 **5. Brain**
 *   Congestion and edema are common nonspecific findings.
-*   **Basal Ganglia Necrosis:** Bilateral symmetrical necrosis of globus pallidus is seen in delayed [[Carbon Monoxide]] deaths.
+*   **Basal Ganglia Necrosis:** Bilateral symmetrical necrosis of globus pallidus is seen in delayed Carbon Monoxide deaths.
 *   **Hemorrhagic Encephalitis:** Seen in Arsenic and heavy metal poisoning.
 
 ---
 
 ### III. Preservation of Viscera (The Viscera Box)
 
-In all cases of suspected poisoning, routine viscera must be preserved for [[Chemical Analysis]] at the Forensic Science Laboratory (FSL).
+In all cases of suspected poisoning, routine viscera must be preserved for Chemical Analysis at the Forensic Science Laboratory (FSL).
 
 #### A. Routine Viscera
 The following must be preserved in **ALL** cases:
@@ -165,8 +164,45 @@ The choice of preservative is critical to prevent degradation of the sample or c
 
 1.  **Labeling:** All bottles must be labeled with the name of deceased, type of organ, P.M. number, date, police station, and doctor's signature.
 2.  **Sealing:** Bottles must be sealed with a unique seal (departmental seal).
-3.  **Chain of Custody:** The sealed box, along with a copy of the seal impression, P.M. report, and inquest report, is handed over to the police constable. A receipt must be obtained to maintain the [[Chain of Custody]],.
+3.  **Chain of Custody:** The sealed box, along with a copy of the seal impression, P.M. report, and inquest report, is handed over to the police constable. A receipt must be obtained to maintain the Chain of Custody.
 4.  **Negative Autopsy:** In 2-5% of cases, no cause of death is found even after toxicological analysis. This is termed a **Negative Autopsy**. Common in poisons that are rapidly metabolized (e.g., Insulin), gases, or plant poisons.
 
 ---
-**Previous:** [[Gastric Lavage]]  **Next:** [[Duties of Doctor in Poisoning Case]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

@@ -1,20 +1,18 @@
 ---
 status: pending
-tags: [Color_Vision, Ophthalmology, Ishihara, Nagel_Anomaloscope, Farnsworth_Munsell, Optic_Neuritis, Maculopathy, Clinical_Methods]
+tags: []
 subject: Ophthalmology
 topic: Clinical Methods
 up: 16
 ---
 
-# [[Clinical Methods]] > Assessment of Color Vision
-
 # Assessment of Color Vision
 
 ## Physiological Basis of Color Vision
-Color vision is a function of the [[cones]] found in the retina, primarily concentrated at the [[fovea centralis]]. It is better appreciated in photopic vision (bright light).
+Color vision is a function of the cones found in the retina, primarily concentrated at the fovea centralis. It is better appreciated in photopic vision (bright light).
 
 ### Theories of Color Vision
-1.  **Trichromatic Theory (Young-Helmholtz):** Postulates the existence of three types of photosensitive pigments in the cones,.
+1.  **Trichromatic Theory (Young-Helmholtz):** Postulates the existence of three types of photosensitive pigments in the cones.
     *   **Erythrolabe:** Red sensitive (Long wavelength - 565 nm).
     *   **Chlorolabe:** Green sensitive (Medium wavelength - 535 nm).
     *   **Cyanolabe:** Blue sensitive (Short wavelength - 440 nm).
@@ -26,17 +24,17 @@ Color vision is a function of the [[cones]] found in the retina, primarily conce
 Defects are broadly classified into Congenital and Acquired.
 
 ### 1. Congenital Defects
-*   **Inheritance:** Usually X-linked recessive (affects 3-8% of males, <0.4% of females). Females are carriers,.
+*   **Inheritance:** Usually X-linked recessive (affects 3-8% of males, <0.4% of females). Females are carriers.
 *   **Characteristics:** Bilateral, symmetrical, non-progressive, and usually involve red-green confusion.
 *   **Classification based on severity:**
     *   **Anomalous Trichromacy:** All 3 pigments present but one is defective/weak.
         *   **Protanomaly:** Red weakness.
         *   **Deuteranomaly:** Green weakness (Most common type).
-        *   **Tritanomaly:** Blue weakness (Rare),.
+        *   **Tritanomaly:** Blue weakness (Rare).
     *   **Dichromacy:** Only 2 pigments present; one is completely absent.
         *   **Protanopia:** Red absent (Red-blind).
         *   **Deuteranopia:** Green absent (Green-blind).
-        *   **Tritanopia:** Blue absent (Blue-blind),.
+        *   **Tritanopia:** Blue absent (Blue-blind).
     *   **Monochromacy:** Total color blindness (Achromatopsia). Only rods present or only one cone type.
 
 ### 2. Acquired Defects
@@ -44,7 +42,7 @@ Defects are broadly classified into Congenital and Acquired.
 *   **Characteristics:** Unilateral or asymmetrical, progressive, associated with decreased visual acuity or visual field defects.
 *   **Kollner’s Rule:**
     *   **Red-Green Defects:** Lesions of the [[Optic Nerve]] and visual pathway (e.g., [[Optic Neuritis]], Leber's Hereditary Optic Neuropathy).
-    *   **Blue-Yellow Defects:** Lesions of the Outer Retina/[[Macula]] (e.g., [[Central Serous Retinopathy]], ARMD),.
+    *   **Blue-Yellow Defects:** Lesions of the Outer Retina/[[Macula]] (e.g., Central Serous Retinopathy, ARMD).
     *   *Exceptions:* [[Glaucoma]] and Autosomal Dominant Optic Atrophy cause Blue-Yellow defects despite being optic neuropathies.
 
 ### Comparison: Congenital vs. Acquired Color Defects
@@ -67,7 +65,7 @@ Tests are designed for screening, qualitative classification, or quantitative an
 These are the most commonly used tests for clinical screening. They utilize the principle of "confusion colors" where dots of primary colors are set against a background of confusion colors.
 
 #### A. Ishihara Charts
-*   **Usage:** Most common screening test for **Red-Green** defects,.
+*   **Usage:** Most common screening test for **Red-Green** defects.
 *   **Limitation:** **Cannot** detect Tritan (Blue-Yellow) defects.
 *   **Configuration:** Plates containing numbers or winding paths (for illiterates/children) formed by colored dots.
 *   **Lighting:** Must be performed in daylight or standard illuminant C.
@@ -81,14 +79,14 @@ These are the most commonly used tests for clinical screening. They utilize the 
 
 #### B. Hardy-Rand-Rittler (HRR) Plates
 *   **Advantage:** More sensitive than Ishihara.
-*   **Capabilities:** Can detect **all three** congenital defects (Protan, Deutan, and Tritan),.
+*   **Capabilities:** Can detect **all three** congenital defects (Protan, Deutan, and Tritan).
 *   **Structure:** Uses geometric shapes (circles, triangles, crosses). Can also grade the severity of the defect.
 
 ### 2. Arrangement Tests (Hue Discrimination)
 These tests require the patient to arrange colored caps in a specific spectral order (hue sequence). They are sensitive for quantitative assessment.
 
 #### A. Farnsworth-Munsell 100 Hue Test
-*   **Components:** 85 colored caps (not 100) divided into 4 boxes,.
+*   **Components:** 85 colored caps (not 100) divided into 4 boxes.
 *   **Utility:** Most sensitive test.
 *   **Function:**
     *   Differentiates congenital vs. acquired defects.
@@ -121,7 +119,7 @@ These tests require the patient to arrange colored caps in a specific spectral o
 Used primarily for vocational/occupational testing (e.g., railways, aviation, marine services) to test the ability to recognize signals.
 
 #### Edridge-Green Lantern
-*   **Procedure:** Patient names the colors of lights shown through varying aperture sizes (simulating distance) and through filters (simulating fog/rain),.
+*   **Procedure:** Patient names the colors of lights shown through varying aperture sizes (simulating distance) and through filters (simulating fog/rain).
 *   **Utility:** Judges if the candidate is "safe" or "unsafe" for the profession.
 
 ### 5. Other Tests
@@ -149,4 +147,41 @@ Used primarily for vocational/occupational testing (e.g., railways, aviation, ma
     *   **Sildenafil:** Blue-tinged vision (Cyanopsia).
 
 ---
-**Previous:** [[Assessment of Visual Acuity]]  **Next:** [[Assessment of Contrast Sensitivity]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

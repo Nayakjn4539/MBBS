@@ -1,16 +1,15 @@
 ---
 status: pending
-tags: [malaria, epidemiology, NVBDCP, plasmodium, anopheles, communicable_diseases, public_health]
+tags: []
 subject: Community Medicine
 topic: COMMUNICABLE DISEASES
 up: 70
 ---
 
-# [[COMMUNICABLE DISEASES]] > Epidemiology of malaria. Add a note on Nation Programme on Malaria
+# Epidemiology of malaria. Add a note on Nation Programme on Malaria
 
-# Epidemiology of Malaria
 
-Malaria is a protozoal disease caused by infection with parasites of the genus [[Plasmodium]] and transmitted to man by certain species of infected female [[Anopheles mosquito]]. It remains a major public health problem in India, characterized by fever with paroxysms.
+Malaria is a protozoal disease caused by infection with parasites of the genus [[Plasmodium]] and transmitted to man by certain species of infected female Anopheles mosquito. It remains a major public health problem in India, characterized by fever with paroxysms.
 
 ## Epidemiological Determinants (The Triad)
 
@@ -63,28 +62,28 @@ Malaria is a protozoal disease caused by infection with parasites of the genus [
 
 ## Malaria Indicators (Metrics)
 Epidemiological assessment relies on specific indices:
-*   **[[Annual Parasite Incidence]] (API):** (Confirmed cases ÷ Population) × 1000. It is the sophisticated measure of incidence. **Target for elimination is API < 1**.
-*   **[[Annual Blood Examination Rate]] (ABER):** Index of operational efficiency. Target should be **>10%** of the population.
-*   **[[Slide Positivity Rate]] (SPR):** Percentage of slides found positive. High SPR indicates an outbreak trend.
+*   **Annual Parasite Incidence (API):** (Confirmed cases ÷ Population) × 1000. It is the sophisticated measure of incidence. **Target for elimination is API < 1**.
+*   **Annual Blood Examination Rate (ABER):** Index of operational efficiency. Target should be **>10%** of the population.
+*   **[[Malaria Metric Measures|Slide Positivity Rate]] (SPR):** Percentage of slides found positive. High SPR indicates an outbreak trend.
 *   **Infant Parasite Rate (IPR):** Most sensitive index of *recent transmission* in a locality. Zero IFR for 3 consecutive years suggests absence of transmission.
 
 ---
 
 # National Programme on Malaria
 
-Currently, malaria control activities in India are under the umbrella of the **[[National Vector Borne Disease Control Programme]] (NVBDCP)**.
+Currently, malaria control activities in India are under the umbrella of the **[[National Vector Borne Disease Control Program - Malaria\|National Vector Borne Disease Control Programme]] (NVBDCP)**.
 
 ### Evolution of the Programme
 *   **1953:** National Malaria Control Programme (NMCP).
 *   **1958:** National Malaria Eradication Programme (NMEP).
-*   **1977:** **[[Modified Plan of Operation]] (MPO)** (Shifted from eradication to control due to resurgence).
+*   **1977:** **Modified Plan of Operation (MPO)** (Shifted from eradication to control due to resurgence).
 *   **1999:** National Anti-Malaria Programme (NAMP).
 *   **2002:** Integrated into **NVBDCP**.
 
 ### Goal and Vision
 The vision has shifted from control to **Elimination**.
 *   **Goal:** Eliminate malaria (Zero indigenous cases) throughout India by **2030**.
-*   **Framework:** **[[National Framework for Malaria Elimination]] (NFME) 2016–2030**.
+*   **Framework:** **National Framework for Malaria Elimination (NFME) 2016–2030**.
 
 ### Classification of States for Elimination
 Under NFME, states are categorized based on API:
@@ -96,14 +95,14 @@ Under NFME, states are categorized based on API:
 ### Key Strategies
 
 #### 1. Early Diagnosis and Complete Treatment (EDPT)
-*   **Diagnosis:** Microscopy (Gold Standard) or **[[Rapid Diagnostic Tests]] (RDTs)** (Bivalent for *Pv* and *Pf*).
+*   **Diagnosis:** Microscopy (Gold Standard) or **[[Malaria|Rapid Diagnostic Tests]] (RDTs)** (Bivalent for *Pv* and *Pf*).
 *   **Treatment:**
     *   **P. vivax:** Chloroquine (3 days) + Primaquine (14 days) (to prevent relapse). *Caution: Primaquine is contraindicated in pregnancy and G6PD deficiency*.
-    *   **P. falciparum:** **[[Artemisinin-based Combination Therapy]] (ACT)** (Artesunate + Sulfadoxine-Pyrimethamine or AL) + Single dose Primaquine (to kill gametocytes).
+    *   **P. falciparum:** **Artemisinin-based Combination Therapy (ACT)** (Artesunate + Sulfadoxine-Pyrimethamine or AL) + Single dose Primaquine (to kill gametocytes).
 
 #### 2. Integrated Vector Management (IVM)
 *   **Indoor Residual Spraying (IRS):** DDT, Malathion, or Synthetic Pyrethroids (in areas with API > 2).
-*   **[[Long-Lasting Insecticidal Nets]] (LLINs):** Promotion of bed nets treated with insecticide.
+*   **Long-Lasting Insecticidal Nets (LLINs):** Promotion of bed nets treated with insecticide.
 *   **Biological Control:** Use of Larvivorous fish like *Gambusia* and *Poecilia* (Guppy).
 *   **Chemical Larvicides:** Temephos (Abate) in potable water.
 
@@ -121,4 +120,41 @@ Under NFME, states are categorized based on API:
 **Cerebral Malaria:** A severe complication of *P. falciparum* infection characterized by unarousable coma, convulsions, and neurological signs. It is a medical emergency requiring parenteral Artemisinin derivatives.
 
 ---
-**Previous:** [[Management of Dengue Haemorrhagic fever]]  **Next:** [[Epidemiology, types, features, mode of transmission of Malaria]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

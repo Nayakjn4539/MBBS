@@ -1,17 +1,17 @@
 ---
 status: pending
-tags: [forensic_medicine, mechanical_injuries, laceration, blunt_force_trauma, wound_ballistics, injury_report, tissue_bridges]
+tags: []
 subject: Forensic Medicine
 topic: Mechanical Injuries
 up: 75
 ---
 
-# [[Mechanical Injuries]] > Lacerations
+# Lacerations
 
 ### **Lacerations (Mechanical Injuries)**
 
 **Definition**
-A [[Laceration]] is a mechanical injury caused by the tearing, splitting, or bursting of tissues (skin, mucous membranes, muscles, or internal organs) due to the application of **blunt force**. It is produced when the stretching force exceeds the elasticity of the tissue.
+A Laceration is a mechanical injury caused by the tearing, splitting, or bursting of tissues (skin, mucous membranes, muscles, or internal organs) due to the application of **blunt force**. It is produced when the stretching force exceeds the elasticity of the tissue.
 
 > **Note:** Clinicians often incorrectly refer to any skin wound as a "laceration." In Forensic Medicine, a laceration specifically implies blunt trauma, whereas a cut implies sharp force.
 
@@ -28,7 +28,7 @@ The following features distinguish a laceration from an incised wound:
 
 1.  **Margins/Edges:** They are **irregular**, ragged, serrated, and uneven.
 2.  **Surroundings:** The margins are often **contused** (bruised) and **abraded** due to the blunt impact.
-3.  **[[Tissue Bridges]]:** This is the **pathognomonic feature**. Nerves, blood vessels, and elastic connective tissues differ in tensile strength; stronger tissues remain intact across the depth of the wound, forming "bridges" between the two walls.
+3.  **Tissue Bridges:** This is the **pathognomonic feature**. Nerves, blood vessels, and elastic connective tissues differ in tensile strength; stronger tissues remain intact across the depth of the wound, forming "bridges" between the two walls.
 4.  **Hair Bulbs:** Hair bulbs are **crushed** rather than cut. Hair may be driven deep into the wound.
 5.  **Bleeding:** Usually **less profuse** than incised wounds.
     *   *Reason:* The crushing force damages the intima of arteries, promoting thrombosis and retraction of vessel walls.
@@ -82,7 +82,7 @@ The following features distinguish a laceration from an incised wound:
 | **Cause** | Blunt object | Sharp-edged object |
 | **Margins** | Irregular, ragged, serrated | Clean-cut, smooth, regular |
 | **Abrasion/Bruising** | Present at margins | Absent |
-| **[[Tissue Bridges]]** | **Present** (Pathognomonic) | Absent |
+| **Tissue Bridges** | **Present** (Pathognomonic) | Absent |
 | **Hair Bulbs** | Crushed | Cut cleanly |
 | **Bleeding** | Less (vessels crushed) | Profuse (vessels cut open) |
 | **Depth** | Variable | Usually constant |
@@ -108,4 +108,41 @@ The following features distinguish a laceration from an incised wound:
 6.  **Simulation:** Split lacerations on the scalp must be carefully differentiated from incised wounds to prevent misinterpretation of the weapon used.
 
 ---
-**Previous:** [[Age of woundinjury]]  **Next:** [[Incised Wounds]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

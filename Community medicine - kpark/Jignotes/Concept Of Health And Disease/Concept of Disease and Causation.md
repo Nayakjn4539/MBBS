@@ -1,15 +1,13 @@
 ---
 status: pending
-tags: [ConceptOfDisease, GermTheory, EpidemiologicalTriad, MultifactorialCausation, WebOfCausation, RiskFactors, Epidemiology]
+tags: []
 subject: Community medicine - kpark
 topic: Concept Of Health And Disease
 up: 9
 ---
+# Concept of Disease and Causation
 
-# [[Concept Of Health And Disease]] > Concept of Disease and Causation
-
-### **Concept of Disease**
-
+### Concept of Disease
 The term "disease" literally means "without ease" (uneasiness). It is the opposite of ease, indicating that something is wrong with bodily function.
 
 **Distinction between Disease, Illness, and Sickness:**
@@ -17,11 +15,11 @@ The term "disease" literally means "without ease" (uneasiness). It is the opposi
 *   **Illness:** A **subjective state** of the person who feels aware of not being well. It refers to the experience of pain, discomfort, or suffering. A person can have a disease (e.g., early hypertension) without feeling ill.
 *   **Sickness:** A state of **social dysfunction**. It refers to the role the individual assumes when ill (the "sick role").
 
-### **Evolution of Disease Causation**
+### Evolution of Disease Causation
 
 The concept of how diseases occur has evolved significantly over centuries, moving from supernatural beliefs to scientific theories.
 
-#### **1. Germ Theory of Disease (Monofactorial Causation)**
+#### 1. Germ Theory of Disease (Monofactorial Causation)
 This theory dominated medical thought in the late 19th and early 20th centuries.
 *   **Proponents:** Proposed by [[Louis Pasteur]] (1873) and confirmed by [[Robert Koch]] (1877).
 *   **Core Concept:** There is a **one-to-one relationship** between a causal agent and a disease. A specific disease is caused by a specific microorganism.
@@ -34,11 +32,11 @@ This theory dominated medical thought in the late 19th and early 20th centuries.
     *   **Insufficient for Chronic Diseases:** It cannot explain non-communicable diseases (NCDs) like cancer or heart disease which have no specific microbial agent.
     *   **Exceptions:** Even in infectious diseases (e.g., Tuberculosis), not everyone exposed develops the disease, proving the agent is "necessary" but not always "sufficient".
 
-#### **2. The Epidemiological Triad**
+#### 2. The Epidemiological Triad
 As the limitations of the Germ Theory became apparent, a broader concept was needed to explain why some exposed individuals get sick while others do not.
 *   **Concept:** Disease is the result of an interaction between three factors: **Agent, Host, and Environment**.
 *   **Mechanism:** The mere presence of an agent is not enough. Disease occurs when there is an interaction/imbalance between these three components.
-*   **Application:** This model is highly effective for [[Infectious Disease Epidemiology]].
+*   **Application:** This model is highly effective for Infectious Disease Epidemiology.
 
 > [!warning] Diagram Alert
 > Draw a triangle with Agent at the top, Host at one corner, and Environment at the other corner. Arrows should indicate interaction between all three.
@@ -49,11 +47,11 @@ As the limitations of the Germ Theory became apparent, a broader concept was nee
 | **Host** | The human or animal that affords subsistence or lodgment to an infectious agent. | Age, Sex, Genetics, Immunity, Lifestyle, Nutrition. |
 | **Environment** | All external factors (Physical, Biological, Social) surrounding the host. | Climate, Housing, Sanitation, Vectors, Socio-economic status. |
 
-#### **3. Multifactorial Causation**
+#### 3. Multifactorial Causation
 With the decline of infectious diseases and the rise of "modern" diseases (e.g., Coronary Heart Disease, Cancer), the single-cause theory became obsolete.
 *   **Proponent:** Originally mooted by **Pettenkoffer** of Munich (1819–1901) but overshadowed by the germ theory at the time.
 *   **Core Concept:** Disease is rarely caused by a single agent. It is the outcome of **multiple factors** (social, economic, cultural, genetic, psychological) interacting together.
-*   **Risk Factors:** In the absence of a single specific agent, these multiple contributing factors are termed [[Risk Factors]].
+*   **Risk Factors:** In the absence of a single specific agent, these multiple contributing factors are termed Risk Factors.
 *   **Models of Multifactorial Causation:**
     1.  **Web of Causation:**
         *   Proposed by **MacMahon and Pugh**.
@@ -72,7 +70,7 @@ With the decline of infectious diseases and the rise of "modern" diseases (e.g.,
 > [!warning] Diagram Alert
 > Draw a "Web of Causation" for Myocardial Infarction. Central circle: MI. Radiating lines connecting factors like Stress, Smoking, Obesity, Hypertension, High Cholesterol, Heredity, Lack of Exercise.
 
-### **BEINGS Model of Disease Causation**
+### BEINGS Model of Disease Causation
 A useful mnemonic to remember the major categories of risk factors in multifactorial causation:
 
 *   **B** - **B**iological and Behavioral factors (Bacteria, viruses, smoking, habits).
@@ -84,11 +82,48 @@ A useful mnemonic to remember the major categories of risk factors in multifacto
 
 ### **Summary of Transitions**
 
-| Theory | Focus | Key Limitation |
-| :--- | :--- | :--- |
-| **Germ Theory** | Single Agent $\rightarrow$ Disease | Cannot explain NCDs or host resistance. |
-| **Epidemiological Triad** | Agent + Host + Environment | Primarily for communicable diseases. |
-| **Multifactorial** | Multiple Risk Factors | Complex; requires understanding of webs/networks. |
+| Theory                    | Focus                              | Key Limitation                                    |
+| :------------------------ | :--------------------------------- | :------------------------------------------------ |
+| **Germ Theory**           | Single Agent $\rightarrow$ Disease | Cannot explain NCDs or host resistance.           |
+| **Epidemiological Triad** | Agent + Host + Environment         | Primarily for communicable diseases.              |
+| **Multifactorial**        | Multiple Risk Factors              | Complex; requires understanding of webs/networks. |
 
 ---
-**Previous:** [[Human Development Index and PQLI]]  **Next:** [[Natural History of Disease]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

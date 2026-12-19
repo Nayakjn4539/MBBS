@@ -1,16 +1,14 @@
 ---
 status: pending
-tags: [traumatic_asphyxia, crush_asphyxia, masque_ecchymotique, burking, forensic_pathology, mechanical_asphyxia]
+tags: []
 subject: Forensic Medicine
 topic: Asphyxia
 up: 143
 ---
 
-# [[Asphyxia]] > Traumatic Asphyxia
+# Traumatic Asphyxia
 
-### **Traumatic Asphyxia**
-
-**Synonyms:** [[Crush Asphyxia]], Compression Asphyxia.
+**Synonyms:** Crush Asphyxia, Compression Asphyxia.
 
 **Definition**
 Traumatic asphyxia is a form of mechanical asphyxia caused by the **mechanical fixation of the chest wall** (and often the abdomen) by external pressure, preventing respiratory movements (inspiration and expiration). Consequently, gas exchange is halted despite the airway remaining patent.
@@ -28,7 +26,7 @@ This condition usually arises from accidents involving heavy weights or massive 
 The unique physical signs of traumatic asphyxia are due to a specific hemodynamic mechanism:
 1.  **Chest Compression:** Sudden, severe compression of the chest wall prevents respiratory movement.
 2.  **"Fear" Response:** The victim often takes a deep breath and closes the glottis just before impact (Valsalva maneuver).
-3.  **Differential Heart Compression:** The compression squeezes the thinner/weaker **Right Heart**, pushing blood back into the **[[Superior Vena Cava]]**. However, the stronger Left Heart continues to pump arterial blood into the head and neck for a short time.
+3.  **Differential Heart Compression:** The compression squeezes the thinner/weaker **Right Heart**, pushing blood back into the **Superior Vena Cava**. However, the stronger Left Heart continues to pump arterial blood into the head and neck for a short time.
 4.  **Retrograde Venous Flow:** The huge hydrostatic pressure forces blood backward from the SVC into the veins of the head and neck.
 5.  **Valveless Veins:** Since the veins of the head and neck are **valveless**, there is nothing to stop this retrograde column of blood.
 6.  **Capillary Rupture:** This causes massive engorgement and rupture of venules and capillaries in the face, neck, and upper chest.
@@ -44,7 +42,7 @@ The unique physical signs of traumatic asphyxia are due to a specific hemodynami
     *   **Nature:** This discoloration is due to diffuse petechiae and venous engorgement, *not* true soft tissue bruising from direct trauma.
 *   **Tardieu Spots:** Numerous petechial hemorrhages are seen in the skin of the face, eyelids, and scalp.
 *   **Ocular Signs:**
-    *   Gross congestion and hemorrhage of the **[[conjunctiva]]**.
+    *   Gross congestion and hemorrhage of the **conjunctiva**.
     *   Subconjunctival hemorrhages are prominent (blood-red eyes).
     *   Retinal hemorrhages may be present.
     *   Bulging of eyes (Proptosis).
@@ -63,7 +61,7 @@ The unique physical signs of traumatic asphyxia are due to a specific hemodynami
 ---
 
 ### **Specific Medicolegal Entity: Burking**
-This is a historical method of homicide that combines **Traumatic Asphyxia** and **[[Smothering]]**.
+This is a historical method of homicide that combines **Traumatic Asphyxia** and **Smothering**.
 
 *   **Origin:** Named after William Burke and William Hare (Edinburgh, 19th Century) who killed victims to sell bodies to anatomists.
 *   **Method:**
@@ -76,7 +74,7 @@ This is a historical method of homicide that combines **Traumatic Asphyxia** and
 
 ### **Medicolegal Aspects**
 *   **Manner of Death:** Almost exclusively **Accidental** (stampedes, collapses).
-*   **Homicide:** Rare, except in cases of **[[Burking]]**.
+*   **Homicide:** Rare, except in cases of **Burking**.
 *   **Prognosis:** If the victim survives the initial compression, the discoloration (Masque Ecchymotique) usually fades in 10–14 days without the color changes seen in typical bruises (as the blood is intravascular, simply deoxygenated and static, rather than extravascular).
 
 ### **Mnemonic for Findings**
@@ -88,4 +86,41 @@ This is a historical method of homicide that combines **Traumatic Asphyxia** and
 *   **H**eart mechanism (Backflow due to right heart compression)
 
 ---
-**Previous:** [[Choking and Café Coronary]]  **Next:** [[Sexual Asphyxia]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

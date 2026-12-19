@@ -1,16 +1,16 @@
 ---
 status: pending
-tags: [contraception, familyplanning, DMPA, Antara, publichealth]
+tags: []
 subject: Community Medicine
 topic: DEMOGRAPHY AND FAMILY PLANNING
 up: 235
 ---
 
-# [[DEMOGRAPHY AND FAMILY PLANNING]] > Injectable contraceptives
+# Injectable contraceptives
 
 ### Injectable Contraceptives (Depot Formulations)
 
-**Injectable contraceptives** are long-acting, reversible hormonal contraceptives that provide protection against pregnancy for several months following a single injection. They are highly effective [[spacing methods]] suitable for women who desire privacy or cannot take daily pills.
+**Injectable contraceptives** are long-acting, reversible hormonal contraceptives that provide protection against pregnancy for several months following a single injection. They are highly effective spacing methods suitable for women who desire privacy or cannot take daily pills.
 
 ### Classification
 
@@ -25,7 +25,7 @@ They are broadly classified into two types:
  These are the most widely used injectable contraceptives in national family planning programs.
 
 #### A. DMPA (Depot Medroxyprogesterone Acetate)
-*   **Brand Names:** [[Depo-Provera]], **Antara** (Govt. of India supply).
+*   **Brand Names:** Depo-Provera, **Antara** (Govt. of India supply).
 *   **Dose:** **150 mg**.
 *   **Route:** Deep Intramuscular (IM) injection (Gluteal or Deltoid muscle).
 *   **Schedule:** Given every **3 months** (90 days).
@@ -69,7 +69,7 @@ The primary mechanism is the suppression of the hypothalamic-pituitary-ovarian a
 *   **Privacy:** It is discrete; no one else needs to know.
 *   **Lactation:** Does **not** suppress lactation (Safe for breastfeeding mothers after 6 weeks).
 *   **Non-contraceptive Benefits:**
-    *   Reduces menstrual blood loss (helps in [[Anaemia]]).
+    *   Reduces menstrual blood loss (helps in [[Definition and Classification of Anemia|Anaemia]]).
     *   Protects against Endometrial and Ovarian cancer.
     *   Protects against Pelvic Inflammatory Disease (PID).
     *   Can reduce crises in Sickle Cell Disease.
@@ -131,4 +131,41 @@ The side effects are mainly menstrual and metabolic.
 4.  **Counseling:** Patients must be counseled about **amenorrhea** (stopping of periods) so they do not confuse it with pregnancy or accumulation of "bad blood".
 
 ---
-**Previous:** [[In a block of Nadia district CPR is less in comparison to neighbouring blocks. What are the social c]]  **Next:** [[Merits of a joint family]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

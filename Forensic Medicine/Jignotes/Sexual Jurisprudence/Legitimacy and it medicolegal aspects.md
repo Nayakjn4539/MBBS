@@ -1,17 +1,12 @@
 ---
 status: pending
-tags: [Legitimacy, Paternity, Section_112_IEA, DNA_Profiling, Artificial_Insemination, Sexual_Jurisprudence, Medicolegal_Aspects, Supposititious_Child]
+tags: []
 subject: Forensic Medicine
 topic: Sexual Jurisprudence
 up: 150
 ---
-
-# [[Sexual Jurisprudence]] > Legitimacy and it medicolegal aspects
-
-### **Legitimacy**
-
-**Definition**
-[[Legitimacy]] is the legal status of a child born to a married couple. A child is considered legitimate if they are born in lawful wedlock. This status confers certain civil rights, such as inheritance and maintenance, upon the child,.
+# Legitimacy and it medicolegal aspects
+Legitimacy is the legal status of a child born to a married couple. A child is considered legitimate if they are born in lawful wedlock. This status confers certain civil rights, such as inheritance and maintenance, upon the child.
 
 A child born out of wedlock is termed illegitimate (or a bastard/filus nullius).
 
@@ -23,9 +18,7 @@ According to **Section 112 of the Indian Evidence Act**, the fact that any perso
 1.  During the continuance of a valid marriage between their mother and any man, **OR**
 2.  Within **280 days** after its dissolution, the mother remaining unmarried.
 
-...shall be **conclusive proof** that they are the legitimate child of that man, unless it can be shown that the parties to the marriage had **no access** to each other at any time when the child could have been begotten,.
-
-**Summary Table: Presumption of Legitimacy**
+...shall be **conclusive proof** that they are the legitimate child of that man, unless it can be shown that the parties to the marriage had **no access** to each other at any time when the child could have been begotten.
 
 | Condition | Legal Status |
 | :--- | :--- |
@@ -56,7 +49,7 @@ The question of legitimacy arises in civil and criminal courts under the followi
 
 **2. Maintenance and Support**
 *   Parents are legally bound to support legitimate children.
-*   **Affiliation Cases:** An unmarried woman may allege a specific man is the father of her illegitimate child to claim maintenance. The court may order a medical exam/DNA test to establish [[Paternity]].
+*   **Affiliation Cases:** An unmarried woman may allege a specific man is the father of her illegitimate child to claim maintenance. The court may order a medical exam/DNA test to establish Paternity.
 
 **3. Divorce and Nullity of Marriage**
 *   **Adultery:** If a woman gives birth to a child when the husband had no access, it serves as proof of adultery, which is a ground for divorce.
@@ -64,7 +57,7 @@ The question of legitimacy arises in civil and criminal courts under the followi
 
 **4. Supposititious Child**
 *   A woman may feign pregnancy and delivery, then produce a child (often adopted or stolen) claiming it is her own to extort money, blackmail, or divert inheritance.
-*   Medical examination of the woman for [[Signs of Remote Delivery]] is crucial here.
+*   Medical examination of the woman for Signs of Remote Delivery is crucial here.
 
 **5. Artificial Insemination (AI) & Surrogacy**
 *   **AIH (Artificial Insemination by Husband):** Child is legitimate.
@@ -79,11 +72,11 @@ The question of legitimacy arises in civil and criminal courts under the followi
 *   This is the most conclusive method.
 *   DNA is extracted from blood, saliva, or other tissues.
 *   It compares the genetic profile of the child with the mother and the alleged father.
-*   **Accuracy:** It provides positive proof of paternity with >99.9% certainty,.
+*   **Accuracy:** It provides positive proof of paternity with >99.9% certainty.
 
 **2. Blood Grouping (ABO, Rh, MN systems)**
 *   **Principle:** A child cannot possess an antigen/blood group factor not present in one or both parents.
-*   **Limitation:** It can only **exclude** paternity (prove a man is *not* the father) but cannot positively prove he *is* the father (since many men share the same blood group),.
+*   **Limitation:** It can only **exclude** paternity (prove a man is *not* the father) but cannot positively prove he *is* the father (since many men share the same blood group).
 
 **3. Assessment of Sterility/Impotence**
 *   Examination of the putative father for potency and semen analysis (sperm count, motility).
@@ -108,4 +101,41 @@ The question of legitimacy arises in civil and criminal courts under the followi
 > Timeline of 280 days rule under Section 112 IEA showing valid marriage period and dissolution period
 
 ---
-**Previous:** [[medicolegal aspects of Pregnancy]]  **Next:** [[Abortion]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

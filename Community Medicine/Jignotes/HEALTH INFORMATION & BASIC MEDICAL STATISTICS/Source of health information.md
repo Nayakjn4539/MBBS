@@ -1,16 +1,16 @@
 ---
-status: pending
-tags: [health_information_system, census, sample_registration_system, vital_statistics, surveillance, biostatistics, community_medicine]
+status: exam
+tags: []
 subject: Community Medicine
 topic: HEALTH INFORMATION & BASIC MEDICAL STATISTICS
 up: 407
 ---
 
-# [[HEALTH INFORMATION & BASIC MEDICAL STATISTICS]] > Source of health information
+# Source of health information
 
 ### Sources of Health Information
 
-A [[Health Information System]] is a mechanism for the collection, processing, analysis, and transmission of information required for organizing and operating health services, and also for research and training. The information requirements vary according to the level of administration (e.g., PHC vs. Ministry of Health).
+A [[Sources of health information\|Health Information System]] is a mechanism for the collection, processing, analysis, and transmission of information required for organizing and operating health services, and also for research and training. The information requirements vary according to the level of administration (e.g., PHC vs. Ministry of Health).
 
 The primary sources of health information are listed below:
 
@@ -24,14 +24,14 @@ The census is an important source of health information, taken in most countries
 *   **Current Status:** The first regular census in India was taken in 1881. The last census was held in **2011**. The census moment (Census Stop) in India is 00:00 hours on 1st March of the census year.
 
 #### 2. Registration of Vital Events (Civil Registration System)
-This refers to the legal registration, statistical recording, and reporting of vital events like [[Live Births]], [[Deaths]], Fetal deaths, and Marriages.
+This refers to the legal registration, statistical recording, and reporting of vital events like Live Births, Deaths, Fetal deaths, and Marriages.
 *   **Legal Basis:** In India, this is governed by the **Registration of Births and Deaths Act, 1969**.
 *   **Time Limit:** Births and deaths must be registered within **21 days** of occurrence.
 *   **Limitation:** In many developing countries (including parts of India), civil registration is incomplete and inaccurate due to illiteracy and lack of motivation.
 
 #### 3. Sample Registration System (SRS)
 Due to the deficiency in the Civil Registration System, the SRS was initiated to provide reliable estimates of birth and death rates at the National and State levels.
-*   **Methodology:** It is a **[[Dual Record System]]** consisting of:
+*   **Methodology:** It is a **Dual Record System** consisting of:
     1.  **Continuous enumeration** by a resident part-time enumerator.
     2.  **Independent retrospective survey** every 6 months by a supervisor.
 *   **Significance:** Currently, SRS is the most reliable source of information for **Infant Mortality Rate (IMR)**, Birth Rate, and Death Rate in India.
@@ -56,7 +56,7 @@ A register implies a permanent record established for follow-up and statistical 
 
 #### 7. Epidemiological Surveillance
 In endemic countries, specific control programs maintain surveillance systems.
-*   **Examples:** [[National Vector Borne Disease Control Programme]] (Malaria), [[Revised National Tuberculosis Control Programme]] (RNTCP), and HIV Sentinel Surveillance.
+*   **Examples:** [[National Vector Borne Disease Control Program - Malaria\|National Vector Borne Disease Control Programme]] (Malaria), [[National Tuberculosis Elimination Program|Revised National Tuberculosis Control Programme]] (RNTCP), and HIV Sentinel Surveillance.
 *   **Sentinel Surveillance:** Identifying missing cases and supplementing notified cases by using specific sites (e.g., ANC clinics for HIV).
 
 #### 8. Population Surveys
@@ -65,7 +65,7 @@ Surveys supplement routine statistics by collecting data on parameters not usual
     *   **Health Interview Survey:** Face-to-face (e.g., NSSO).
     *   **Health Examination Survey:** Includes clinical/lab tests.
 *   **Major Surveys in India:**
-    *   **[[National Family Health Survey (NFHS)]]:** Provides essential data on fertility, family planning, mortality, and maternal/child health.
+    *   **[[Sources of Health Information|National Family Health Survey (NFHS)]]:** Provides essential data on fertility, family planning, mortality, and maternal/child health.
     *   **District Level Household Survey (DLHS):** Reproductive and child health data.
 
 #### 9. Other Health Service Records
@@ -109,4 +109,41 @@ Surveys supplement routine statistics by collecting data on parameters not usual
 > Flowchart showing the Dual Record System of SRS: Enumerator (Continuous) + Supervisor (Every 6 months) -> Matching of Data -> Verification of Unmatched Events -> Final Count
 
 ---
-**Previous:** [[What is sampling What are the different types of sampling Describe them briefly with their advantage]]  **Next:** [[Simple random sampling]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

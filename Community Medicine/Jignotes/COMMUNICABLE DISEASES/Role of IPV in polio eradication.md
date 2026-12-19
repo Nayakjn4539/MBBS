@@ -1,25 +1,25 @@
 ---
 status: pending
-tags: [IPV, PolioEradication, EndgameStrategy, fIPV, CommunicableDiseases, PSM, Vaccines]
+tags: []
 subject: Community Medicine
 topic: COMMUNICABLE DISEASES
 up: 211
 ---
 
-# [[COMMUNICABLE DISEASES]] > Role of IPV in polio eradication
+# Role of IPV in polio eradication
 
 # Role of Inactivated Polio Vaccine (IPV) in Polio Eradication
 
-[[Inactivated Polio Vaccine]] (IPV), also known as the **Salk Vaccine**, plays a pivotal and strategic role in the final stages of the global polio eradication initiative. Unlike [[Oral Polio Vaccine]] (OPV), which is live-attenuated, IPV consists of killed polioviruses (Types 1, 2, and 3).
+[[Poliomyelitis vaccine\|Inactivated Polio Vaccine]] (IPV), also known as the **Salk Vaccine**, plays a pivotal and strategic role in the final stages of the global polio eradication initiative. Unlike [[Poliomyelitis|Oral Polio Vaccine]] (OPV), which is live-attenuated, IPV consists of killed polioviruses (Types 1, 2, and 3).
 
 ### 1. The "Polio Endgame" Strategy
 The most critical role of IPV is facilitating the **Polio Eradication and Endgame Strategic Plan**.
-*   **The "Switch":** The global eradication program switched from **trivalent OPV (tOPV)** to **bivalent OPV (bOPV)** in April 2016. This involved removing the Type 2 component from OPV because Wild Poliovirus Type 2 has been eradicated, and the Type 2 vaccine strain was the primary cause of [[Vaccine Derived Poliovirus]] (VDPV).
+*   **The "Switch":** The global eradication program switched from **trivalent OPV (tOPV)** to **bivalent OPV (bOPV)** in April 2016. This involved removing the Type 2 component from OPV because Wild Poliovirus Type 2 has been eradicated, and the Type 2 vaccine strain was the primary cause of Vaccine Derived Poliovirus (VDPV).
 *   **Risk Mitigation:** IPV was introduced into routine immunization to maintain population immunity against **Type 2 poliovirus** after the withdrawal of tOPV. It acts as an insurance policy to protect the population in case of a Type 2 outbreak (e.g., from a laboratory leak or cVDPV).
 *   **Priming:** A single dose of IPV "primes" the immune system. If a child previously vaccinated with IPV is later exposed to the virus (or monovalent OPV during an outbreak), they mount a rapid and massive immune response.
 
 ### 2. Prevention of VAPP and VDPV
-*   **Zero Risk of Paralysis:** Being a killed vaccine, IPV carries **zero risk** of causing [[Vaccine Associated Paralytic Poliomyelitis]] (VAPP). In contrast, OPV causes VAPP in approximately 1 per 2.7 million doses.
+*   **Zero Risk of Paralysis:** Being a killed vaccine, IPV carries **zero risk** of causing Vaccine Associated Paralytic Poliomyelitis (VAPP). In contrast, OPV causes VAPP in approximately 1 per 2.7 million doses.
 *   **Halting VDPV:** The ultimate long-term goal of eradication is to stop all OPV use because the live virus in OPV can mutate and circulate (cVDPV). IPV allows for continued protection against paralysis without reintroducing live virus into the environment.
 
 ### 3. Mechanism of Immunity
@@ -74,4 +74,41 @@ To manage global vaccine shortages and cost, India introduced **Fractional IPV (
 *   **Pregnancy:** IPV is safe to administer during pregnancy if protection is required.
 
 ---
-**Previous:** [[Role pre-test counselling for HIVAIDS is useful]]  **Next:** [[A 2-year-old male child presented at the immunisation clinic with weight between 2SD and -3SD for hi]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

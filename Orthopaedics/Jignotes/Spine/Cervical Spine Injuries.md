@@ -1,16 +1,14 @@
 ---
 status: pending
-tags: [Cervical_Spine, Spinal_Fractures, Jefferson_Fracture, Hangmans_Fracture, Odontoid_Fracture, Spinal_Cord_Injury, Trauma, Orthopedics]
+tags: []
 subject: Orthopaedics
 topic: Spine
 up: 60
 ---
 
-# [[Spine]] > Cervical Spine Injuries
+# Cervical Spine Injuries
 
-### Cervical Spine Injuries
-
-Injuries to the [[cervical spine]] are potentially life-threatening and disabling due to the proximity of the [[spinal cord]] and the [[vertebral arteries]]. A high index of suspicion is essential in all trauma patients, especially those with head injuries or unconsciousness.
+Injuries to the [[Examination of Spine#Cervical Spine|cervical spine]] are potentially life-threatening and disabling due to the proximity of the spinal cord and the vertebral arteries. A high index of suspicion is essential in all trauma patients, especially those with head injuries or unconsciousness.
 
 ---
 
@@ -20,7 +18,7 @@ The cervical spine consists of 7 vertebrae. It is divided into two distinct func
 1.  **Upper Cervical Spine (C1-C2):** The Atlas (C1) and Axis (C2). Specialized for rotation.
 2.  **Subaxial Spine (C3-C7):** Similar to thoracic/lumbar vertebrae but smaller with transverse foramina.
 
-**Stability:** Depends on the integrity of the [[anterior column]], [[middle column]], and [[posterior column]] (Denis Concept).
+**Stability:** Depends on the integrity of the anterior column, middle column, and posterior column (Denis Concept).
 *   **Mechanisms of Injury:** Usually indirect force.
     *   **Flexion:** Most common.
     *   **Extension:** e.g., Whiplash.
@@ -40,11 +38,11 @@ The cervical spine consists of 7 vertebrae. It is divided into two distinct func
 #### Physical Examination
 *   **Pre-requisite:** Immobilize the neck (manual in-line stabilization or collar) before touching the patient. Do not extend the neck.
 *   **Look:** Deformity, bruising, open wounds.
-*   **Feel:** Palpate spinous processes for tenderness, steps/gaps (indicating ligament rupture), or muscle spasm,.
+*   **Feel:** Palpate spinous processes for tenderness, steps/gaps (indicating ligament rupture), or muscle spasm.
 *   **Move:** **Contraindicated** until fracture is excluded radiologically.
 
 #### Neurological Examination
-A complete assessment is mandatory to detect [[spinal cord injury]] or [[nerve root]] damage.
+A complete assessment is mandatory to detect spinal cord injury or nerve root damage.
 *   **Motor:** Test myotomes (C5-T1).
 *   **Sensory:** Test dermatomes.
 *   **Reflexes:** Deep tendon reflexes and superficial reflexes (bulbocavernosus, anal wink).
@@ -74,8 +72,8 @@ Mandatory for all trauma patients with neck pain or unconsciousness.
     *   *Note:* C7-T1 junction must be visible. If obscured by shoulders, use Swimmer's view or CT.
 
 #### Advanced Imaging
-*   **[[Computed Tomography]] (CT):** Gold standard for bony architecture. Indicated if X-rays are inadequate or fracture is suspected.
-*   **[[Magnetic Resonance Imaging]] (MRI):** Best for soft tissues (ligaments, discs) and [[spinal cord]] evaluation (edema, hemorrhage, compression).
+*   **[[Computed Tomographyscan|Computed Tomography]] (CT):** Gold standard for bony architecture. Indicated if X-rays are inadequate or fracture is suspected.
+*   **[[Magnetic Resonance Imaging#Magnetic Resonance Imaging|Magnetic Resonance Imaging]] (MRI):** Best for soft tissues (ligaments, discs) and spinal cord evaluation (edema, hemorrhage, compression).
 
 ---
 
@@ -83,7 +81,7 @@ Mandatory for all trauma patients with neck pain or unconsciousness.
 
 #### A. Jefferson Fracture (C1 Burst Fracture)
 *   **Mechanism:** Vertical compression (Axial loading) e.g., heavy object falling on head or diving.
-*   **Pathology:** "Bursting" of the ring of the [[atlas]] (C1). The lateral masses spread outward,.
+*   **Pathology:** "Bursting" of the ring of the atlas (C1). The lateral masses spread outward.
 *   **Neurology:** Usually intact because the canal widens, sparing the cord.
 *   **Diagnosis:** Open-mouth X-ray shows lateral overhang of C1 masses over C2.
 *   **Treatment:**
@@ -94,17 +92,17 @@ Mandatory for all trauma patients with neck pain or unconsciousness.
 > Jefferson fracture showing 4-part fracture of the atlas ring
 
 #### B. Odontoid Fractures (Fracture of Dens)
-Fractures of the [[odontoid process]] of the [[axis]] (C2).
+Fractures of the odontoid process of the axis (C2).
 *   **Classification (Anderson and D'Alonzo):**
     *   **Type I:** Avulsion of the tip (Rare, Stable).
-    *   **Type II:** Fracture at the junction of the dens and body (Most common, Unstable, High risk of [[non-union]] due to poor blood supply).
-    *   **Type III:** Fracture extends into the body of C2 (Stable, heals well due to cancellous bone),.
+    *   **Type II:** Fracture at the junction of the dens and body (Most common, Unstable, High risk of non-union due to poor blood supply).
+    *   **Type III:** Fracture extends into the body of C2 (Stable, heals well due to cancellous bone).
 *   **Treatment:**
     *   Type I & III: Halo vest/Collar.
     *   Type II: Anterior screw fixation or Posterior C1-C2 fusion.
 
 #### C. Hangman's Fracture (Traumatic Spondylolisthesis of C2)
-*   **Definition:** Bilateral fracture of the [[pars interarticularis]] (pedicles) of C2.
+*   **Definition:** Bilateral fracture of the pars interarticularis (pedicles) of C2.
 *   **Mechanism:** Hyperextension + Distraction (e.g., hanging, chin hitting dashboard in RTA).
 *   **Pathology:** The body of C2 displaces anteriorly over C3.
 *   **Neurology:** Paradoxically, cord damage is rare because the canal widens.
@@ -138,7 +136,7 @@ Fractures of the [[odontoid process]] of the [[axis]] (C2).
     *   **Treatment:** Reduction (traction) followed by stabilization.
 
 #### D. Clay Shoveler’s Fracture
-*   **Definition:** Avulsion fracture of the [[spinous process]] (usually C7 or T1).
+*   **Definition:** Avulsion fracture of the spinous process (usually C7 or T1).
 *   **Mechanism:** Sudden muscle contraction (shoveling) or direct blow.
 *   **Stability:** Stable.
 *   **Treatment:** Symptomatic (Collar, analgesics).
@@ -164,14 +162,14 @@ Fractures of the [[odontoid process]] of the [[axis]] (C2).
     *   **Traction:** Skull traction (Crutchfield or Gardner-Wells tongs) to reduce dislocations.
     *   **Halo Vest:** Provides rigid external immobilization allows patient mobility.
 *   **Surgical:**
-    *   **Indications:** Unstable fractures, progressive neurological deficit, irreducible dislocations, spinal cord compression,.
+    *   **Indications:** Unstable fractures, progressive neurological deficit, irreducible dislocations, spinal cord compression.
     *   **Approaches:** Anterior (decompression/fusion/plating) or Posterior (wiring/screws/rods).
 
 ---
 
 ### 7. Complications
 
-1.  **Neurological Deficit:** [[Quadriplegia]] (Tetraplegia) or incomplete cord syndromes.
+1.  **Neurological Deficit:** Quadriplegia (Tetraplegia) or incomplete cord syndromes.
 2.  **Respiratory Failure:** Injury above C4 affects the phrenic nerve (diaphragm).
 3.  **Spinal Shock:** Temporary loss of all reflex activity below the injury.
 4.  **Pressure Sores:** Due to immobility and sensory loss.
@@ -184,4 +182,41 @@ Fractures of the [[odontoid process]] of the [[axis]] (C2).
 (Injury above C3 causes respiratory arrest due to phrenic nerve paralysis).
 
 ---
-**Previous:** [[Spinal Shock vs Neurogenic Shock]]  **Next:** [[Jefferson Fracture]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

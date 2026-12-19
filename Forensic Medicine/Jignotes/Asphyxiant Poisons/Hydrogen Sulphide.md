@@ -1,12 +1,12 @@
 ---
 status: pending
-tags: [hydrogen_sulphide, asphyxiants, toxicology, sewer_gas, forensic_medicine, autopsy, antidotes, cytochrome_oxidase]
+tags: []
 subject: Forensic Medicine
 topic: Asphyxiant Poisons
 up: 236
 ---
 
-# [[Asphyxiant Poisons]] > Hydrogen Sulphide
+# Hydrogen Sulphide
 
 ### Hydrogen Sulphide ($H_2S$)
 
@@ -26,9 +26,9 @@ up: 236
 5.  **Detergent Suicide:** Mixing household chemicals (bath sulfur + toilet bowl cleaner/acid) in enclosed spaces (cars/closets).
 
 ### Mechanism of Action
-Hydrogen sulphide acts as a **Chemical [[Asphyxiant]]** (Systemic Asphyxiant) and an Irritant.
+Hydrogen sulphide acts as a **Chemical Asphyxiant** (Systemic Asphyxiant) and an Irritant.
 
-1.  **Cytochrome Oxidase Inhibition:** It inhibits [[cytochrome oxidase]] (specifically cytochrome $aa_3$) in the mitochondrial electron transport chain. This stops cellular respiration and prevents tissues from using oxygen (Histotoxic Hypoxia). This mechanism is identical to [[Cyanide]] poisoning.,
+1.  **Cytochrome Oxidase Inhibition:** It inhibits cytochrome oxidase (specifically cytochrome $aa_3$) in the mitochondrial electron transport chain. This stops cellular respiration and prevents tissues from using oxygen (Histotoxic Hypoxia). This mechanism is identical to [[Cyanide Poisoning|Cyanide]] poisoning.,
 2.  **Irritant Action:** On contact with moisture in the respiratory tract, it forms alkali (sodium sulfide), causing severe irritation, pulmonary edema, and conjunctivitis.
 3.  **CNS Depression:** High concentrations cause direct paralysis of the respiratory center.
 
@@ -61,9 +61,9 @@ The clinical presentation depends heavily on the concentration of the gas.
 Treatment must be rapid as death occurs quickly. **Rescuers must use self-contained breathing apparatus (SCBA)** to avoid becoming victims themselves.
 
 **1. Removal:** Move victim to fresh air immediately.
-**2. Artificial Respiration:** High flow 100% [[Oxygen]] is crucial.
+**2. Artificial Respiration:** High flow 100% Oxygen is crucial.
 **3. Antidotes (Nitrites):**
-    *   **Mechanism:** Nitrites convert Hemoglobin to [[Methemoglobin]]. H2S has a higher affinity for methemoglobin than for cytochrome oxidase. It leaves the tissues to bind with methemoglobin, forming **Sulfmethemoglobin** (non-toxic), reactivating the enzyme.
+    *   **Mechanism:** Nitrites convert Hemoglobin to [[Methemoglobinemia|Methemoglobin]]. H2S has a higher affinity for methemoglobin than for cytochrome oxidase. It leaves the tissues to bind with methemoglobin, forming **Sulfmethemoglobin** (non-toxic), reactivating the enzyme.
     *   **Protocol (Similar to Cyanide Kit):**
         *   **Amyl Nitrite:** Inhalation (perles broken into gauze) for 30 seconds every minute.
         *   **Sodium Nitrite:** 3% solution, 10 ml IV over 3-4 minutes.
@@ -74,12 +74,12 @@ Treatment must be rapid as death occurs quickly. **Rescuers must use self-contai
 ### Autopsy Findings
 **External Findings:**
 *   **Smell:** Offensive rotten egg odor from the body (if fresh).
-*   **Color:** [[Hypostasis]] (postmortem staining) produces a **bluish-green** or greenish-purple discoloration.
+*   **Color:** Hypostasis (postmortem staining) produces a **bluish-green** or greenish-purple discoloration.
 *   **Eyes:** Congested conjunctiva.
 *   **Oral:** Blood-stained froth from mouth/nose (due to pulmonary edema).
 
 **Internal Findings:**
-*   **Respiratory:** Mucosa of trachea/bronchi is congested and red. Intense [[pulmonary edema]].
+*   **Respiratory:** Mucosa of trachea/bronchi is congested and red. Intense [[Hemodynamic Pulmonary Edema|pulmonary edema]].
 *   **Viscera:** **Greenish discoloration** of the gray matter of the brain, viscera, and bronchial secretions due to the formation of sulfhemoglobin.
 *   **Blood:** Dark, fluid, and greenish-purple.
 
@@ -101,4 +101,57 @@ Treatment must be rapid as death occurs quickly. **Rescuers must use self-contai
 *   **K**nock-down effect (Sudden collapse)
 
 ---
-**Previous:** [[Cyanides]]  **Next:** [[Methyl Isocyanate]]
+
+```dataviewjs
+const current = dv.current();
+
+// 1. TEMPLATE PROTECTION
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+
+    // 2. CHECK FOR VALID NUMBER
+    if (!isNaN(upValue)) {
+        
+        // 3. GET SUBJECT FOLDER
+        const subjectFolder = current.file.folder.split("/")[0];
+
+        // 4. FETCH AND SORT NOTES
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        // 5. FIND NEIGHBORS
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        // 6. RENDER CLICKABLE LINKS (Pure Markdown)
+        let nav = "---\n**";
+        
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+
+        // Add spacing and a divider between the links
+        nav += "** &emsp; | &emsp; **";
+
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+
+        nav += "**";
+        dv.paragraph(nav);
+
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

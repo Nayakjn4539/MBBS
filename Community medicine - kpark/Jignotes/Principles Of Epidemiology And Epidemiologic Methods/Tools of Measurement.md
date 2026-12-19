@@ -1,12 +1,12 @@
 ---
 status: pending
-tags: [epidemiology, biostatistics, rates, ratios, proportions, incidence, prevalence, public_health]
+tags: []
 subject: Community medicine - kpark
 topic: Principles Of Epidemiology And Epidemiologic Methods
 up: 17
 ---
 
-# [[Principles Of Epidemiology And Epidemiologic Methods]] > Tools of Measurement
+# Tools of Measurement
 
 The epidemiologist usually expresses disease magnitude as a rate, ratio, or proportion. A clear understanding of these terms is required for the proper interpretation of epidemiological data.
 
@@ -29,9 +29,9 @@ A rate measures the occurrence of some particular event (development of disease 
     $$ \text{Rate} = \frac{\text{Number of events in a specified period}}{\text{Population at risk during the same period}} \times 1000 $$
 
 *   **Examples:**
-    *   [[Crude Death Rate]]
-    *   [[Incidence Rate]]
-    *   [[Infant Mortality Rate]] (Note: Though called a rate, technically the denominator [live births] is not exactly the population at risk [infants], but it is accepted as a rate in public health).
+    *   [[Indicators of Health|Crude Death Rate]]
+    *   [[Tools of Measurement\|Incidence Rate]]
+    *   [[Indicators of Health\|Infant Mortality Rate]] (Note: Though called a rate, technically the denominator [live births] is not exactly the population at risk [infants], but it is accepted as a rate in public health).
 
 *   **Categories of Rates:**
     *   **Crude Rates:** Actual observed rates (e.g., Birth rate).
@@ -52,8 +52,8 @@ A ratio expresses a relation in size between two random quantities. It is the re
     $$ x : y \quad \text{or} \quad \frac{x}{y} $$
 
 *   **Examples:**
-    *   [[Sex Ratio]]: $\frac{\text{Females}}{\text{Males}} \times 1000$ (Here females are not part of males).
-    *   [[Maternal Mortality Ratio]] (MMR): $\frac{\text{Maternal Deaths}}{\text{Live Births}}$ (Mothers dying are not part of the live births).
+    *   [[Fertility Indicators|Sex Ratio]]: $\frac{\text{Females}}{\text{Males}} \times 1000$ (Here females are not part of males).
+    *   Maternal Mortality Ratio (MMR): $\frac{\text{Maternal Deaths}}{\text{Live Births}}$ (Mothers dying are not part of the live births).
     *   Doctor-Population Ratio.
 
 > **Mnemonic for MMR:**
@@ -75,8 +75,8 @@ A proportion is a ratio which indicates the relation in magnitude of a part of t
     $$ \text{Proportion} = \frac{a}{a+b} \times 100 $$
 
 *   **Examples:**
-    *   [[Prevalence]] (e.g., number of diabetics in a population at a specific time).
-    *   [[Case Fatality Rate]] (Total deaths / Total cases $\times$ 100). *Note: Despite the name "Rate", CFR is mathematically a proportion.*
+    *   Prevalence (e.g., number of diabetics in a population at a specific time).
+    *   Case Fatality Rate (Total deaths / Total cases $\times$ 100). *Note: Despite the name "Rate", CFR is mathematically a proportion.*
     *   Proportional Mortality Rate.
 
 > **Mnemonic:**
@@ -92,11 +92,29 @@ A proportion is a ratio which indicates the relation in magnitude of a part of t
 | **Relationship** | Measures **Risk** / Speed of occurrence | Comparison of two independent entities | Measures **Burden** / Distribution |
 | **Time Dimension** | Essential | Not essential | Not essential (usually point in time) |
 | **Multiplier** | 1,000; 10,000; 1,00,000 | Can be 1 or 1000 | Always **100** (%) |
-| **Classic Example** | [[Incidence]] | [[Sex Ratio]] | [[Prevalence]] |
+| **Classic Example** | Incidence | Sex Ratio | Prevalence |
 
 > [!warning] Diagram Alert
 > A Venn diagram showing 'Rate' and 'Proportion' sets where the Numerator is inside the Denominator circle, versus 'Ratio' where Numerator and Denominator are two separate non-overlapping circles.
+```mermaid
+flowchart TD
+    subgraph Rate_Proportion ["Rate & Proportion"]
+        direction TB
+        subgraph Denominator_Group ["Denominator Circle"]
+            N1(((Numerator Circle)))
+        end
+    end
 
+    subgraph Ratio_Group [" "]
+        direction LR
+        N2(((Numerator Circle))) ~~~ D2(((Denominator Circle)))
+    end
+
+    style Denominator_Group fill:#f9f9f9,stroke:#333,stroke-width:2px,stroke-dasharray: 5 5
+    style N1 fill:#d3e4ff,stroke:#333,stroke-width:2px
+    style N2 fill:#d3e4ff,stroke:#333,stroke-width:2px
+    style D2 fill:#ffdfba,stroke:#333,stroke-width:2px
+```
 ### **Important Concepts Regarding Denominators**
 
 1.  **Mid-year Population:** Since population changes daily (births, deaths, migration), the population estimated as of **1st July** of a year is used as the denominator for annual rates.
@@ -105,4 +123,41 @@ A proportion is a ratio which indicates the relation in magnitude of a part of t
 3.  **Person-Time:** Used in cohort studies where individuals are observed for varying durations. The denominator becomes a sum of time each person was observed (e.g., person-years).
 
 ---
-**Previous:** [[Definition and Aims of Epidemiology]]  **Next:** [[Measurement of Mortality]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

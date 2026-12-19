@@ -1,16 +1,14 @@
 ---
 status: pending
-tags: [fracture, orthopaedics, trauma, classification, Gustilo-Anderson, Salter-Harris, bone]
+tags: []
 subject: Orthopaedics
 topic: General Orthopaedics
 up: 7
 ---
 
-# [[General Orthopaedics]] > Classification of Fractures
-
 # Classification of Fractures
 
-A [[fracture]] is defined as a break in the structural continuity of [[bone]]. It may range from a simple crack to a complex shattering of the cortex. Proper classification is essential for communication between medical professionals, planning treatment, and predicting prognosis.
+A fracture is defined as a break in the structural continuity of bone. It may range from a simple crack to a complex shattering of the cortex. Proper classification is essential for communication between medical professionals, planning treatment, and predicting prognosis.
 
 Fractures are classified based on several parameters:
 
@@ -18,18 +16,18 @@ Fractures are classified based on several parameters:
 This classification is based on the cause or the force required to produce the fracture.
 
 *   **Traumatic Fracture:** A fracture sustained due to significant force (e.g., road traffic accident, fall from height) acting on a normal bone.
-*   **[[Pathological Fracture]]:** A fracture occurring in a bone weakened by underlying disease. It occurs with trivial trauma or even spontaneously.
-    *   **Generalized Causes:** [[Osteoporosis]] (commonest), [[Osteogenesis Imperfecta]], [[Paget's disease]].
-    *   **Local Causes:** [[Bone cyst]], [[Metastasis]], [[Osteomyelitis]].
-*   **[[Stress Fracture]] (Fatigue Fracture):** A hairline crack resulting from chronic, repetitive stress on a normal bone. Common in athletes and military recruits (e.g., [[March fracture]] of the 2nd metatarsal).
+*   **Pathological Fracture:** A fracture occurring in a bone weakened by underlying disease. It occurs with trivial trauma or even spontaneously.
+    *   **Generalized Causes:** [[Osteoporosis]] (commonest), [[Osteogenesis Imperfecta]], [[Paget's Disease of Bone|Paget's disease]].
+    *   **Local Causes:** Bone cyst, [[Metastasis]], Infections Of Bone.
+*   **Stress Fracture (Fatigue Fracture):** A hairline crack resulting from chronic, repetitive stress on a normal bone. Common in athletes and military recruits (e.g., [[March fracture]] of the 2nd metatarsal).
 
 ### 2. Relationship with External Environment
 This is the most critical distinction for immediate management and prognosis regarding infection.
 
-*   **Closed ([[Simple Fracture]]):** The overlying [[skin]] and [[soft tissue]] integument are intact. There is no communication between the fracture site and the external environment.
-*   **Open ([[Compound Fracture]]):** The skin or body cavity is breached, exposing the fracture site to the external environment. These are liable to contamination and [[infection]].
+*   **Closed (Simple Fracture):** The overlying skin and soft tissue integument are intact. There is no communication between the fracture site and the external environment.
+*   **Open (Compound Fracture):** The skin or body cavity is breached, exposing the fracture site to the external environment. These are liable to contamination and [[Hospital Infection Control|infection]].
 
-#### [[Gustilo-Anderson Classification]] for Open Fractures
+#### Gustilo-Anderson Classification for Open Fractures
 This is the standard system used to grade open fractures based on wound size, soft tissue damage, and contamination.
 
 | Type | Wound Size | Soft Tissue Injury | Bone Injury/Contamination |
@@ -40,13 +38,13 @@ This is the standard system used to grade open fractures based on wound size, so
 | **Type III B** | > 10 cm | Extensive periosteal stripping, requires flap coverage | Severe contamination |
 | **Type III C** | Any size | Associated arterial injury requiring repair | Critical condition |
 
-**Clinical Implication:** The risk of [[osteomyelitis]] and [[nonunion]] increases significantly from Type I to Type III C. Type III C injuries have a high risk of [[amputation]].
+**Clinical Implication:** The risk of osteomyelitis and nonunion increases significantly from Type I to Type III C. Type III C injuries have a high risk of [[amputation]].
 
 ### 3. Completeness of Fracture
 *   **Complete Fracture:** The bone is completely broken into two or more fragments.
 *   **Incomplete Fracture:** The cortex is not completely broken. These are common in the pediatric population due to the elasticity of children's bones.
-    *   **[[Greenstick Fracture]]:** The bone bends and breaks only on the convex side (tension side), while the concave side remains intact.
-    *   **[[Torus Fracture]] (Buckle):** A buckling of the cortex due to compression failure.
+    *   **Greenstick Fracture:** The bone bends and breaks only on the convex side (tension side), while the concave side remains intact.
+    *   **Torus Fracture (Buckle):** A buckling of the cortex due to compression failure.
 
 ### 4. Fracture Pattern (Morphology)
 The pattern often indicates the mechanism of injury (force applied).
@@ -80,7 +78,7 @@ Fractures are described based on the specific part of the bone involved:
 *   **Intra-articular:** The fracture line extends into the joint surface. These require perfect anatomical reduction to prevent [[osteoarthritis]].
 
 #### Physeal Injuries (Pediatric)
-Fractures involving the growth plate are classified using the **[[Salter-Harris Classification]]**.
+Fractures involving the growth plate are classified using the **Salter-Harris Classification**.
 
 | Type | Description | Prognosis |
 | :--- | :--- | :--- |
@@ -110,4 +108,57 @@ Used for precise documentation and research.
     *   **C:** Complex.
 
 ---
-**Previous:** [[Factors Affecting Fracture Healing]]  **Next:** [[Open Fractures]]
+
+```dataviewjs
+const current = dv.current();
+
+// 1. TEMPLATE PROTECTION
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+
+    // 2. CHECK FOR VALID NUMBER
+    if (!isNaN(upValue)) {
+        
+        // 3. GET SUBJECT FOLDER
+        const subjectFolder = current.file.folder.split("/")[0];
+
+        // 4. FETCH AND SORT NOTES
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        // 5. FIND NEIGHBORS
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        // 6. RENDER CLICKABLE LINKS (Pure Markdown)
+        let nav = "---\n**";
+        
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+
+        // Add spacing and a divider between the links
+        nav += "** &emsp; | &emsp; **";
+
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+
+        nav += "**";
+        dv.paragraph(nav);
+
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

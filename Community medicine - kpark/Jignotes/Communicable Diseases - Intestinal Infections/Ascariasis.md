@@ -1,22 +1,22 @@
 ---
 status: pending
-tags: [Ascariasis, Helminthiasis, Communicable_Diseases, National_Deworming_Day, Albendazole, Public_Health, Community_Medicine]
+tags: []
 subject: Community medicine - kpark
 topic: Communicable Diseases - Intestinal Infections
 up: 61
 ---
 
-# [[Communicable Diseases - Intestinal Infections]] > Ascariasis
+# Ascariasis
 
-### [[Ascariasis]] (Roundworm Infection)
+### Ascariasis (Roundworm Infection)
 
-**Ascariasis** is an infection of the intestinal tract caused by the adult nematode *Ascaris lumbricoides*. It is the most common helminthic infection worldwide and is a major cause of [[Malnutrition]] in children.
+**Ascariasis** is an infection of the intestinal tract caused by the adult nematode *Ascaris lumbricoides*. It is the most common helminthic infection worldwide and is a major cause of [[Integrated Child Development Services|Malnutrition]] in children.
 
 ### Epidemiological Determinants
 
 **1. Agent Factors**
 *   **Agent:** *Ascaris lumbricoides* (Roundworm). It is the largest intestinal nematode.
-*   **Habitat:** Lumen of the [[Small Intestine]] (jejunum).
+*   **Habitat:** Lumen of the [[Parts of GI System|Small Intestine]] (jejunum).
 *   **Morphology:**
     *   **Female:** 20–35 cm long; produces ~200,000 to 240,000 eggs/day.
     *   **Male:** 12–30 cm long.
@@ -28,7 +28,7 @@ up: 61
 **2. Host Factors**
 *   **Natural Host/Reservoir:** **Man** is the only reservoir.
 *   **Age:** High infection rates in children (3–8 years) due to habits of playing in mud/soil.
-*   **Host-Parasite Relation:** High degree of tolerance; worms "rob" the host of nutrition, leading to [[Growth Retardation]] and Vitamin A deficiency.
+*   **Host-Parasite Relation:** High degree of tolerance; worms "rob" the host of nutrition, leading to Growth Retardation and Vitamin A deficiency.
 
 **3. Environmental Factors**
 *   **Soil:** Clay soil is most favorable for egg development.
@@ -47,8 +47,10 @@ up: 61
 
 ---
 
-### Life Cycle > [!warning] Diagram Alert
+### Life Cycle 
+> [!warning] Diagram Alert
 > Life Cycle of Ascaris
+
 The cycle is completed in **one host (Man)**.
 1.  **Ingestion:** Man swallows infective (embryonated) eggs.
 2.  **Hatching:** Larvae hatch in the small intestine and penetrate the gut wall.
@@ -75,7 +77,7 @@ Clinical manifestations depend on the worm burden and stage.
 **2. Adult Worm Stage (Intestine)**
 *   **Light infection:** Often asymptomatic.
 *   **Heavy infection:**
-    *   **Nutritional:** Anorexia, weakness, weight loss, [[Vitamin A Deficiency]], protein-energy malnutrition.
+    *   **Nutritional:** Anorexia, weakness, weight loss, [[Vitamin A|Vitamin A Deficiency]], protein-energy malnutrition.
     *   **Mechanical:** Vague abdominal pain, nausea.
     *   **Allergic:** Urticaria, skin rash.
 
@@ -119,7 +121,7 @@ Clinical manifestations depend on the worm burden and stage.
     *   Prevalence >50%: Treat twice a year.
 
 **3. National Programme**
-*   **[[National Deworming Day]] (NDD):** Observed on **February 10th** and **August 10th** in India.
+*   **National Deworming Day (NDD):** Observed on **February 10th** and **August 10th** in India.
     *   **Beneficiaries:** Children 1–19 years.
     *   **Dose:**
         *   1–2 years: 200 mg Albendazole (half tablet).
@@ -139,4 +141,41 @@ Clinical manifestations depend on the worm burden and stage.
 > *   **S** - Soil-transmitted (Geohelminth)
 
 ---
-**Previous:** [[Amoebiasis]]  **Next:** [[Hookworm Infection]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

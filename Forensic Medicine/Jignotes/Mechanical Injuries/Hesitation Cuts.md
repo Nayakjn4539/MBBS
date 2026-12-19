@@ -5,19 +5,16 @@ subject: Forensic Medicine
 topic: Mechanical Injuries
 up: 77
 ---
-
-# [[Mechanical Injuries]] > Hesitation Cuts
-
-### **Hesitation Cuts**
+# Hesitation Cuts
 
 **Synonyms:** Tentative cuts, Trial cuts, Feeler's strokes, Preliminary cuts, Experimental cuts.
 
 #### **Definition**
-[[Hesitation cuts]] are multiple, small, superficial, and usually parallel [[incised wounds]] found in the vicinity of a fatal wound. They are produced by the victim on their own body before inflicting the final fatal injury.
+Hesitation cuts are multiple, small, superficial, and usually parallel [[incised wounds]] found in the vicinity of a fatal wound. They are produced by the victim on their own body before inflicting the final fatal injury.
 
 #### **Mechanism and Psychology**
 *   **Testing:** The victim inflicts these cuts to test the sharpness or edge of the weapon (e.g., knife, razor, blade).
-*   **Psychological Barrier:** They represent the initial hesitation or lack of courage to inflict the final lethal wound. The victim makes several attempts to build up the necessary mental resolve to commit [[suicide]].
+*   **Psychological Barrier:** They represent the initial hesitation or lack of courage to inflict the final lethal wound. The victim makes several attempts to build up the necessary mental resolve to commit suicide.
 *   **Pain Threshold:** The person may be testing their own tolerance to pain before the final act.
 
 #### **Characteristics**
@@ -35,11 +32,11 @@ up: 77
 
 #### **Common Sites (Sites of Election)**
 These are found on **accessible parts** of the body where the victim can easily apply the weapon:
-*   **Throat:** On the neck, usually at the beginning of a suicidal [[cut throat]] wound.
+*   **Throat:** On the neck, usually at the beginning of a suicidal cut throat wound.
     *   *Right-handed person:* Cuts found on the **left side** of the neck.
     *   *Left-handed person:* Cuts found on the **right side** of the neck.
 *   **Wrists:** Flexor aspect of the wrists (common in self-harm).
-*   **Chest:** Over the precordium (heart area), preceding a suicidal [[stab wound]].
+*   **Chest:** Over the precordium (heart area), preceding a suicidal stab wound.
 *   **Groin/Thighs:** Occasionally seen on the femoral arteries.
 
 #### **Medicolegal Importance**
@@ -49,7 +46,7 @@ These are found on **accessible parts** of the body where the victim can easily 
 
 #### **Differential Diagnosis: Hesitation Cuts vs. Defense Wounds**
 
-| Feature | Hesitation Cuts | [[Defense Wounds]] |
+| Feature | Hesitation Cuts | Defense Wounds |
 | :--- | :--- | :--- |
 | **Cause** | Self-inflicted | Inflicted by assailant |
 | **Intent** | To test weapon/gain courage (Suicidal) | To protect oneself (Homicidal attack) |
@@ -60,7 +57,7 @@ These are found on **accessible parts** of the body where the victim can easily 
 
 #### **Autopsy Findings**
 *   **External:** Look for multiple superficial cuts adjacent to the main wound. In a cut throat, look for the "tailing" of the wound to determine direction; hesitation cuts are usually at the "head" (start) of the wound.
-*   **Weapon:** The weapon (razor, knife) is often found firmly grasped in the hand of the deceased due to [[cadaveric spasm]] (another sign of suicide) or present nearby.
+*   **Weapon:** The weapon (razor, knife) is often found firmly grasped in the hand of the deceased due to cadaveric spasm (another sign of suicide) or present nearby.
 *   **Clothing:** In suicidal stab wounds to the chest, the clothing is often removed or lifted up; hesitation marks will be found directly on the skin.
 
 ---
@@ -71,8 +68,43 @@ To remember the features of Tentative Cuts:
 *   **N** - **N**ear the fatal wound (parallel)
 *   **T** - **T**ells it is Suicide (Medicolegal importance)
 
----
-tags: #hesitation_cuts #mechanical_injuries #suicide #incised_wound #forensic_pathology #defense_wounds
 
 ---
-**Previous:** [[Incised Wounds]]  **Next:** [[suicidal vs homicidal injuries]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

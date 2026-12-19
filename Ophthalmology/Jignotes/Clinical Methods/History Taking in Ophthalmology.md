@@ -1,12 +1,12 @@
 ---
 status: pending
-tags: [History_Taking, Ophthalmology_Clinical_Methods, Visual_Acuity, Red_Eye, Diplopia]
+tags: []
 subject: Ophthalmology
 topic: Clinical Methods
 up: 14
 ---
 
-# [[Clinical Methods]] > History Taking in Ophthalmology
+# History Taking in Ophthalmology
 
 # Clinical Case Proforma: Ophthalmology History Taking
 
@@ -17,9 +17,9 @@ This comprehensive guide outlines the standard proforma for taking an ophthalmic
 | Data Point | Clinical Implications / What it points towards |
 | :--- | :--- |
 | **Name** | Patient identification and record keeping. |
-| **Age** | **Infants:** [[Congenital cataract]], [[Congenital glaucoma]], [[Retinoblastoma]].<br>**Children/Young Adults:** [[Refractive error]], [[Squint]], [[Keratoconus]].<br>**Middle Age:** [[Presbyopia]], [[Angle-closure glaucoma]].<br>**Elderly (>60):** [[Senile cataract]], [[ARMD]], [[Diabetic retinopathy]]. |
-| **Sex** | **Males:** More prone to ocular trauma, [[Color blindness]] (X-linked), [[Eales disease]].<br>**Females:** [[Acute congestive glaucoma]], [[Chronic dacryocystitis]], [[Thyroid eye disease]]. |
-| **Occupation** | **Industrial workers/Welders:** Ocular trauma, [[Photo-ophthalmia]], Intraocular foreign bodies.<br>**Computer users:** [[Computer vision syndrome]], [[Asthenopia]].<br>**Farmers:** Fungal [[Corneal ulcer]] (trauma with vegetative matter). |
+| **Age** | **Infants:** [[Congenital cataract]], Congenital glaucoma, [[Retinoblastoma]].<br>**Children/Young Adults:** Refractive error, Squint, [[Corneal Diseases\|Keratoconus]].<br>**Middle Age:** [[Presbyopia]], Angle-closure glaucoma.<br>**Elderly (>60):** [[Senile cataract]], [[Age-Related Macular Degeneration\|ARMD]], [[Diabetic retinopathy]]. |
+| **Sex** | **Males:** More prone to ocular trauma, [[Color blindness]] (X-linked), Eales disease.<br>**Females:** [[Acute congestive glaucoma]], [[Chronic dacryocystitis]], Thyroid eye disease. |
+| **Occupation** | **Industrial workers/Welders:** Ocular trauma, Photo-ophthalmia, Intraocular foreign bodies.<br>**Computer users:** Computer vision syndrome, Asthenopia.<br>**Farmers:** Fungal [[Corneal ulcer]] (trauma with vegetative matter). |
 | **Residence** | Relevant for endemic diseases (e.g., [[Trachoma]] in certain belts, Nutritional deficiency in poor socio-economic areas). |
 
 ---
@@ -43,32 +43,32 @@ Establish the **Onset** (Sudden vs. Gradual), **Progression**, **Duration**, and
 *   **Methyl Alcohol Amblyopia.**
 
 #### 2. Sudden Painful Loss of Vision
-*   **[[Acute Congestive Glaucoma]]:** Severe pain, nausea, vomiting, colored halos.
-*   **[[Acute Iridocyclitis]]:** Photophobia, redness.
+*   **Acute Congestive Glaucoma:** Severe pain, nausea, vomiting, colored halos.
+*   **Acute Iridocyclitis:** Photophobia, redness.
 *   **Chemical/Mechanical Injuries.**
-*   **[[Corneal Ulcer]]:** Especially if central.
+*   **Corneal Ulcer:** Especially if central.
 
 #### 3. Gradual Painless Loss of Vision
 *   **[[Cataract]]:** Most common cause (Senile).
 *   **[[Refractive Errors]]:** Myopia, Hypermetropia, Astigmatism.
 *   **[[Primary Open Angle Glaucoma]] (POAG):** "Silent thief of sight".
 *   **[[Age-Related Macular Degeneration]] (ARMD).**
-*   **[[Diabetic Retinopathy]].**
+*   **Diabetic Retinopathy.**
 *   **[[Optic Atrophy]].**
 
 #### 4. Gradual Painful Loss of Vision
-*   **Chronic [[Iridocyclitis]].**
-*   **Chronic [[Corneal Ulcer]]/Keratitis.**
+*   **Chronic Iridocyclitis.**
+*   **Chronic Corneal Ulcer/Keratitis.**
 
-#### 5. Transient Loss of Vision ([[Amaurosis Fugax]])
+#### 5. Transient Loss of Vision (Amaurosis Fugax)
 *   **Carotid Artery Disease:** Emboli.
 *   **[[Papilledema]]:** Transient obscurations lasting seconds (usually on standing up).
 *   **Giant Cell Arteritis.**
 *   **Migraine.**
 
-#### 6. Night Blindness ([[Nyctalopia]])
+#### 6. Night Blindness (Nyctalopia)
 *   **Vitamin A Deficiency:** (Xerophthalmia).
-*   **[[Retinitis Pigmentosa]]:** Tunnel vision, family history.
+*   **[[Retinitis Pigmentosa and Night Blindness|Retinitis Pigmentosa]]:** Tunnel vision, family history.
 *   **Pathological Myopia.**
 *   **Peripheral Cortical Cataract.**
 
@@ -81,22 +81,22 @@ Establish the **Onset** (Sudden vs. Gradual), **Progression**, **Duration**, and
 ### B. Visual Phenomena
 
 #### 1. Colored Halos (Rainbows around lights)
-*   **[[Acute Congestive Glaucoma]]:** Due to corneal edema. Halos are **not** broken by a stenopaeic slit (Fincham's Test).,
-*   **[[Cataract]] (Early/Incipient):** Due to hydration of lens fibers. Halos are **broken** into segments by a stenopaeic slit.
+*   **Acute Congestive Glaucoma:** Due to corneal edema. Halos are **not** broken by a stenopaeic slit (Fincham's Test).,
+*   **Cataract (Early/Incipient):** Due to hydration of lens fibers. Halos are **broken** into segments by a stenopaeic slit.
 *   **Mucopurulent Conjunctivitis:** Due to mucus on the cornea. Halos disappear after washing the eye.
 
 #### 2. Floaters (Muscae Volitantes)
 *   Black spots moving with the eye.
-*   **Points to:** [[Vitreous Hemorrhage]], [[Posterior Vitreous Detachment]] (PVD), Vitreous degeneration (Myopia, Senile), or Exudates in vitreous (Uveitis).
+*   **Points to:** Vitreous Hemorrhage, Posterior Vitreous Detachment (PVD), Vitreous degeneration (Myopia, Senile), or Exudates in vitreous (Uveitis).
 
 #### 3. Flashes of Light (Photopsia)
-*   **Points to:** Traction on the retina (Prodromal symptom of [[Retinal Detachment]]), PVD, or Migraine.
+*   **Points to:** Traction on the retina (Prodromal symptom of Retinal Detachment), PVD, or Migraine.
 
 #### 4. Diplopia (Double Vision)
 *   **Uniocular Diplopia:** Persists even when the other eye is closed. Causes: Subluxated lens, incipient cataract (polyopia), keratoconus, double pupil.,
-*   **Binocular Diplopia:** Disappears when one eye is closed. Causes: [[Paralytic Squint]] (nerve palsy), Myasthenia gravis, Blow-out fracture.,
+*   **Binocular Diplopia:** Disappears when one eye is closed. Causes: Paralytic Squint (nerve palsy), Myasthenia gravis, Blow-out fracture.,
 
-#### 5. Distortion of Vision ([[Metamorphopsia]])
+#### 5. Distortion of Vision (Metamorphopsia)
 *   Straight lines appear wavy or objects appear smaller (micropsia)/larger (macropsia).
 *   **Points to:** Macular pathology like [[Central Serous Chorioretinopathy]] (CSCR) or ARMD.
 
@@ -110,7 +110,7 @@ Establish the **Onset** (Sudden vs. Gradual), **Progression**, **Duration**, and
 
 #### 1. Redness (Congestion)
 *   **Conjunctival Congestion:** Bright red, more in fornices, moves with conjunctiva, blanches with vasoconstrictors. Points to [[Conjunctivitis]].
-*   **Ciliary (Circumcorneal) Congestion:** Dusky red/violaceous, around the limbus, does not move, does not blanch. Points to [[Keratitis]], [[Iridocyclitis]].,
+*   **Ciliary (Circumcorneal) Congestion:** Dusky red/violaceous, around the limbus, does not move, does not blanch. Points to [[Keratitis]], Iridocyclitis.,
 *   **Subconjunctival Hemorrhage:** Bright red patch, homogenous. Points to trauma, hypertension, or bleeding disorders.
 
 #### 2. Pain
@@ -127,14 +127,14 @@ Establish the **Onset** (Sudden vs. Gradual), **Progression**, **Duration**, and
 *   **Purulent:** Bacterial corneal ulcer, Gonococcal conjunctivitis.
 *   **Mucopurulent:** Bacterial conjunctivitis.
 *   **Watery/Serous:** Viral conjunctivitis, allergic conjunctivitis.
-*   **Ropy:** [[Spring Catarrh]] (Vernal Keratoconjunctivitis).
+*   **Ropy:** Spring Catarrh (Vernal Keratoconjunctivitis).
 
 ---
 
 ## IV. History of Past Illness
 *   **Trauma:** Can lead to traumatic cataract, retinal detachment, or secondary glaucoma years later.
-*   **Ocular Surgery:** History of cataract surgery (risk of [[Aphakia]], [[Pseudophakia]], or [[After Cataract]]).
-*   **Similar Episodes:** Recurrent attacks suggest [[Herpes Simplex Keratitis]] or Recurrent [[Uveitis]].
+*   **Ocular Surgery:** History of cataract surgery (risk of [[Aphakia]], [[Pseudophakia]], or After Cataract).
+*   **Similar Episodes:** Recurrent attacks suggest Herpes Simplex Keratitis or Recurrent [[Anterior Uveitis|Uveitis]].
 *   **Amblyopia Therapy:** History of patching in childhood.
 
 ---
@@ -153,7 +153,7 @@ Many systemic diseases have ocular manifestations.
 ## VI. Family History
 *   **Glaucoma:** Strong familial tendency in POAG.
 *   **Refractive Errors:** High myopia.
-*   **Dystrophies:** [[Retinitis Pigmentosa]], Corneal dystrophies.
+*   **Dystrophies:** Retinitis Pigmentosa, Corneal dystrophies.
 *   **Congenital Cataract.**
 *   **Color Blindness.**
 
@@ -174,4 +174,41 @@ Many systemic diseases have ocular manifestations.
 **"AGUe"** (Acute Glaucoma, Ulcer (corneal), Uveitis) + **"TIC"** (Trauma, Infection, Chemical burn).
 
 ---
-**Previous:** [[Binocular Single Vision and Fusion]]  **Next:** [[Assessment of Visual Acuity]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

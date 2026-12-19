@@ -1,12 +1,12 @@
 ---
 status: pending
-tags: [EchinococcusGranulosus, HydatidDisease, Zoonosis, Parasitology, CasonisTest, PublicHealth, Albendazole]
+tags: []
 subject: Community Medicine
 topic: COMMUNICABLE DISEASES
 up: 127
 ---
 
-# [[COMMUNICABLE DISEASES]] > Echinococcus granulosis
+# Echinococcus granulosis
 
 # Echinococcus granulosus (Hydatid Disease)
 
@@ -24,9 +24,9 @@ The life cycle revolves around the "Dog-Sheep" cycle.
 
 | Host Type | Animal | Role |
 | :--- | :--- | :--- |
-| **[[Definitive Host]]** | **Dog** | Harbors the **adult** tapeworm in the intestine. Passes eggs in feces. |
-| **[[Intermediate Host]]** | **Sheep**, Cattle | Harbors the **larval stage** (Hydatid cyst) in viscera (liver/lungs) after eating contaminated grass. |
-| **[[Accidental Host]]** | **Man** | "Dead-end" host. Infected by ingesting eggs. The cycle stops here as humans are rarely eaten by dogs. |
+| **[[Life cycle of Parasites\|Definitive Host]]** | **Dog** | Harbors the **adult** tapeworm in the intestine. Passes eggs in feces. |
+| **Intermediate Host** | **Sheep**, Cattle | Harbors the **larval stage** (Hydatid cyst) in viscera (liver/lungs) after eating contaminated grass. |
+| **Accidental Host** | **Man** | "Dead-end" host. Infected by ingesting eggs. The cycle stops here as humans are rarely eaten by dogs. |
 
 *   **Mnemonic for Hosts:** 
     *   **D**og is **D**efinitive.
@@ -65,14 +65,14 @@ The incubation period is variable (months to years). The cysts grow slowly, ofte
 *   **Symptoms:**
     *   Often asymptomatic for years.
     *   Pressure symptoms: Hepatomegaly, obstructive jaundice (if in liver), chest pain/cough (if in lungs).
-    *   **[[Anaphylactic Shock]]:** If the cyst ruptures, the release of hydatid fluid can cause a severe, potentially fatal allergic reaction.
+    *   **[[Therapeutic uses of Adrenergics|Anaphylactic Shock]]:** If the cyst ruptures, the release of hydatid fluid can cause a severe, potentially fatal allergic reaction.
 
 ### 5. Diagnosis
 *   **Imaging:** **[[Ultrasonography]] (USG)**, MRI, and CT scans are used to locate the cyst and assess its nature.
 *   **Serology:** 
     *   **ELISA** and Indirect Hemagglutination (IHA) are highly sensitive.
     *   Double diffusion gel precipitation (DD5).
-*   **Intradermal Test:** **[[Casoni's Test]]**
+*   **Intradermal Test:** **[[Skin test to diagnose parasitic infections|Casoni's Test]]**
     *   **Procedure:** 0.2 cc of sterile hydatid fluid is injected intradermally.
     *   **Result:** A wheal up to 5mm within 20 minutes indicates a positive result.
     *   *Note:* It has low specificity but is still widely mentioned in older texts due to simplicity.
@@ -94,4 +94,41 @@ The incubation period is variable (months to years). The cysts grow slowly, ofte
 4.  **Health Education:** Educate the community, especially in sheep-rearing areas, about the dangers of feeding raw offal to dogs.
 
 ---
-**Previous:** [[Scrub typhus]]  **Next:** [[Community Medicine/Jignotes/COMMUNICABLE DISEASES/Trachoma]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

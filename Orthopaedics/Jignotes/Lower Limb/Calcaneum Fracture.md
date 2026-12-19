@@ -1,16 +1,13 @@
 ---
 status: pending
-tags: [Calcaneus_Fracture, Bohlers_Angle, Gissanes_Angle, Essex_Lopresti, Compartment_Syndrome, Lovers_Fracture, Lower_Limb_Trauma]
+tags: []
 subject: Orthopaedics
 topic: Lower Limb
 up: 86
 ---
-
-# [[Lower Limb]] > Calcaneum Fracture
-
 # Calcaneum Fracture
 
-[[Calcaneus]] (Os Calcis) is the most commonly fractured tarsal bone. It is often described as a "soft bone in a hard shell" doing the hard job of weight transmission.
+Calcaneus (Os Calcis) is the most commonly fractured tarsal bone. It is often described as a "soft bone in a hard shell" doing the hard job of weight transmission.
 
 ### Synonyms
 *   **Lover's Fracture**: Named because a suitor jumping from a balcony to escape a jealous spouse might sustain this injury.
@@ -24,7 +21,7 @@ The primary mechanism is **Axial Loading** (Vertical Compression).
 
 ### Associated Injuries
 Because the mechanism involves significant axial force, shock waves travel up the skeleton. Always screen for associated injuries ("Jumper's Triad"):
-1.  **Spine:** Compression fracture of the [[Thoracolumbar Spine]] (usually D12-L1) occurs in ~10% of cases.
+1.  **Spine:** Compression fracture of the [[Examination of Spine#Thoracolumbar Spine|Thoracolumbar Spine]] (usually D12-L1) occurs in ~10% of cases.
 2.  **Pelvis/Hip:** Fractures of the acetabulum or femoral neck.
 3.  **Other Limb:** Fracture of the plateau or calcaneus of the opposite side.
 
@@ -74,8 +71,8 @@ Based on the number of articular fragments seen on the coronal CT view at the wi
 
 | Angle | Normal Value | Pathological Change in Fracture | Significance |
 | :--- | :--- | :--- | :--- |
-| **[[Bohler's Angle]]** (Tuber-Joint Angle) | **20° – 40°** | **Decreases** (Can become flat 0° or negative) | Indicates collapse of the posterior facet. Prognostic for recovery. |
-| **[[Gissane's Angle]]** (Crucial Angle) | **95° – 105°** | **Increases** / Distorted | Indicates impaction of the talus into the calcaneus. |
+| **Bohler's Angle** (Tuber-Joint Angle) | **20° – 40°** | **Decreases** (Can become flat 0° or negative) | Indicates collapse of the posterior facet. Prognostic for recovery. |
+| **Gissane's Angle** (Crucial Angle) | **95° – 105°** | **Increases** / Distorted | Indicates impaction of the talus into the calcaneus. |
 
 > [!warning] Diagram Alert
 > Lateral X-ray drawing of Calcaneus. Line 1: Highest point of anterior process to highest point of posterior facet. Line 2: Highest point of posterior facet to superior edge of tuberosity. The angle between them is Bohler's Angle.
@@ -135,10 +132,47 @@ Based on the number of articular fragments seen on the coronal CT view at the wi
 #### Late
 1.  **Subtalar Arthritis:** Most common long-term complication causing chronic pain on inversion/eversion (walking on uneven ground). Treatment: Subtalar arthrodesis (fusion).
 2.  **Malunion (Heel Widening):**
-    *   Broadening of the heel causes impingement of the peroneal tendons against the lateral malleolus ([[Peroneal Tendonitis]] or Impingement).
+    *   Broadening of the heel causes impingement of the peroneal tendons against the lateral malleolus (Peroneal Tendonitis or Impingement).
     *   Difficulty wearing standard shoes.
 3.  **Heel Pad Pain:** Due to crushing of the fibro-fatty loculi of the heel pad.
 4.  **Exostosis:** Bony prominence causing pressure sores.
 
 ---
-**Previous:** [[Pilon Fracture]]  **Next:** [[Talus Fracture]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

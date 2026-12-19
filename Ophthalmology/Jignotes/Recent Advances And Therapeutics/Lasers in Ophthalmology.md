@@ -1,12 +1,12 @@
 ---
 status: pending
-tags: [Lasers, Ophthalmology, Photocoagulation, Photodisruption, LASIK, Cataract_Surgery, Diabetic_Retinopathy, Glaucoma]
+tags: []
 subject: Ophthalmology
 topic: Recent Advances And Therapeutics
 up: 242
 ---
 
-# [[Recent Advances And Therapeutics]] > Lasers in Ophthalmology
+# Lasers in Ophthalmology
 
 ### **General Principles of Lasers**
 
@@ -25,10 +25,10 @@ The effect of a laser on the eye depends on the wavelength, power density, and d
 
 | Mechanism | Principle | Laser Types | Clinical Effect |
 | :--- | :--- | :--- | :--- |
-| **Photocoagulation** | **Thermal Effect:** Light absorbed by pigments ([[Melanin]], [[Hemoglobin]], [[Xanthophyll]]) raises tissue temperature (10–20°C rise), causing protein denaturation and coagulation. | [[Argon Laser]], [[Diode Laser]], [[Krypton Laser]], Frequency-doubled [[Nd:YAG Laser]],. | • Scar formation (Retina)<br>• Vessel occlusion<br>• Tissue atrophy |
-| **Photodisruption** | **Mechanical/Ionizing Effect:** High power density creates a "Plasma" state $\rightarrow$ acoustic shock waves $\rightarrow$ mechanical tissue breakdown,. | [[Nd:YAG Laser]], [[Femtosecond Laser]],. | • Cutting tissues (Capsule, Iris)<br>• Creating planes (Cornea) |
-| **Photoablation** | **Chemical Effect:** High energy UV photons break molecular bonds directly without thermal damage,. | [[Excimer Laser]]. | • Sculpting corneal tissue (Refractive surgery) |
-| **Photochemical** | **Photoradiation:** Light activates a photosensitizer drug to produce cytotoxic free radicals. | Diode (689 nm) + [[Verteporfin]]. | • Treating [[Choroidal Neovascularization]] (CNVM) via [[Photodynamic Therapy]] (PDT) |
+| **Photocoagulation** | **Thermal Effect:** Light absorbed by pigments ([[Melanin]], [[Hemoglobin]], Xanthophyll) raises tissue temperature (10–20°C rise), causing protein denaturation and coagulation. | Argon Laser, Diode Laser, Krypton Laser, Frequency-doubled Nd:YAG Laser. | • Scar formation (Retina)<br>• Vessel occlusion<br>• Tissue atrophy |
+| **Photodisruption** | **Mechanical/Ionizing Effect:** High power density creates a "Plasma" state $\rightarrow$ acoustic shock waves $\rightarrow$ mechanical tissue breakdown. | Nd:YAG Laser, Femtosecond Laser. | • Cutting tissues (Capsule, Iris)<br>• Creating planes (Cornea) |
+| **Photoablation** | **Chemical Effect:** High energy UV photons break molecular bonds directly without thermal damage. | Excimer Laser. | • Sculpting corneal tissue (Refractive surgery) |
+| **Photochemical** | **Photoradiation:** Light activates a photosensitizer drug to produce cytotoxic free radicals. | Diode (689 nm) + Verteporfin. | • Treating Choroidal Neovascularization (CNVM) via Photodynamic Therapy (PDT) |
 
 **Clinical Implication:**
 *   **Melanin** absorbs broad spectrum (visible to infrared).
@@ -41,55 +41,55 @@ The effect of a laser on the eye depends on the wavelength, power density, and d
 
 #### **1. Argon Laser**
 *   **Medium:** Argon gas.
-*   **Wavelength:** Blue (488 nm) and Green (514 nm),.
-*   **Mechanism:** [[Photocoagulation]] (Thermal).
+*   **Wavelength:** Blue (488 nm) and Green (514 nm).
+*   **Mechanism:** Photocoagulation (Thermal).
 *   **Clinical Applications:**
-    *   **Retina:** [[Pan Retinal Photocoagulation]] (PRP) for [[Proliferative Diabetic Retinopathy]], [[Eales Disease]], and [[Central Retinal Vein Occlusion]],.
+    *   **Retina:** Pan Retinal Photocoagulation (PRP) for Proliferative Diabetic Retinopathy, Eales Disease, and [[Central Retinal Vein Occlusion]].
     *   **Macula:** Focal/Grid laser for [[Diabetic Macular Edema]].
-    *   **Glaucoma:** [[Argon Laser Trabeculoplasty]] (ALT) for [[Primary Open Angle Glaucoma]],.
-    *   **Iris:** [[Laser Iridotomy]] (though YAG is preferred), [[Laser Iridoplasty]].
+    *   **Glaucoma:** Argon Laser Trabeculoplasty (ALT) for [[Primary Open Angle Glaucoma]].
+    *   **Iris:** Laser Iridotomy (though YAG is preferred), Laser Iridoplasty.
     *   **Retinal Breaks:** Barrage laser to seal holes.
 
 #### **2. Nd:YAG Laser**
 *   **Full Name:** Neodymium-Doped Yttrium Aluminum Garnet.
-*   **Wavelength:** 1064 nm (Infrared/Invisible),.
-*   **Mechanism:** [[Photodisruption]].
+*   **Wavelength:** 1064 nm (Infrared/Invisible).
+*   **Mechanism:** Photodisruption.
 *   **Clinical Applications:**
-    *   **Lens:** [[Posterior Capsulotomy]] for [[Posterior Capsular Opacification]] (After-cataract),.
-    *   **Iris:** [[Peripheral Iridotomy]] (PI) for [[Angle Closure Glaucoma]],.
+    *   **Lens:** Posterior Capsulotomy for Posterior Capsular Opacification (After-cataract).
+    *   **Iris:** Peripheral Iridotomy (PI) for [[Angle Closure Glaucoma]].
     *   **Vitreous:** Vitreolysis (cutting vitreous bands).
     *   **Pupil:** Membranectomy for pupillary membranes.
 
-> **Note:** **Frequency-doubled Nd:YAG** emits at **532 nm (Green)**. It acts mainly by **photocoagulation** and is often used as a substitute for Argon Green laser,.
+> **Note:** **Frequency-doubled Nd:YAG** emits at **532 nm (Green)**. It acts mainly by **photocoagulation** and is often used as a substitute for Argon Green laser.
 
 #### **3. Diode Laser**
 *   **Medium:** Semiconductor Diode crystal.
-*   **Wavelength:** 810 nm (Infrared),.
-*   **Mechanism:** [[Photocoagulation]].
+*   **Wavelength:** 810 nm (Infrared).
+*   **Mechanism:** Photocoagulation.
 *   **Clinical Applications:**
     *   **Retina:** Preferred for [[Retinopathy of Prematurity]] (ROP) due to better penetration and less absorption by tunica vasculosa lentis.
-    *   **Glaucoma:** [[Cyclophotocoagulation]] (TSCPC) for [[Absolute Glaucoma]] or [[Neovascular Glaucoma]],.
-    *   **Tumors:** [[Transpupillary Thermotherapy]] (TTT) for [[Choroidal Melanoma]].
+    *   **Glaucoma:** [[Cyclophotocoagulation]] (TSCPC) for Absolute Glaucoma or [[Neovascular Glaucoma]].
+    *   **Tumors:** Transpupillary Thermotherapy (TTT) for Choroidal Melanoma.
     *   **Lacrimal:** Endonasal Laser [[Dacryocystorhinostomy]] (DCR).
 
 #### **4. Excimer Laser**
 *   **Name:** Derived from "Excited Dimer".
-*   **Medium:** Argon and Fluoride gas mixture,.
-*   **Wavelength:** 193 nm (Ultraviolet),.
-*   **Mechanism:** [[Photoablation]] (Tissue modeling without heat).
+*   **Medium:** Argon and Fluoride gas mixture.
+*   **Wavelength:** 193 nm (Ultraviolet).
+*   **Mechanism:** Photoablation (Tissue modeling without heat).
 *   **Clinical Applications:**
-    *   **Refractive Surgery:** [[Photorefractive Keratectomy]] (PRK) and [[LASIK]] (Laser-Assisted In Situ Keratomileusis),.
-    *   **Therapeutic:** [[Phototherapeutic Keratectomy]] (PTK) for superficial corneal pathologies like [[Band Shaped Keratopathy]] or [[Granular Dystrophy]].
+    *   **Refractive Surgery:** Photorefractive Keratectomy (PRK) and LASIK (Laser-Assisted In Situ Keratomileusis).
+    *   **Therapeutic:** Phototherapeutic Keratectomy (PTK) for superficial corneal pathologies like Band Shaped Keratopathy or Granular Dystrophy.
 
 #### **5. Femtosecond Laser**
-*   **Medium:** Nd:Glass,.
-*   **Wavelength:** 1053 nm (Infrared),.
+*   **Medium:** Nd:Glass.
+*   **Wavelength:** 1053 nm (Infrared).
 *   **Pulse Duration:** $10^{-15}$ seconds (one-quadrillionth of a second).
-*   **Mechanism:** [[Photodisruption]] (Creates plasma and micro-cavitation bubbles with extreme precision and minimal collateral damage).
+*   **Mechanism:** Photodisruption (Creates plasma and micro-cavitation bubbles with extreme precision and minimal collateral damage).
 *   **Clinical Applications:**
-    *   **Refractive:** [[Femto-LASIK]] (Flap creation), [[SMILE]] (Small Incision Lenticule Extraction),.
-    *   **Cataract:** [[Femtosecond Laser Assisted Cataract Surgery]] (FLACS) - used for corneal incisions, [[Capsulotomy]], and nuclear fragmentation,.
-    *   **Cornea:** Creating tunnels for [[Intracorneal Ring Segments]] (ICRS) and cuts for [[Keratoplasty]],.
+    *   **Refractive:** Femto-LASIK (Flap creation), SMILE (Small Incision Lenticule Extraction).
+    *   **Cataract:** Femtosecond Laser Assisted Cataract Surgery (FLACS) - used for corneal incisions, Capsulotomy, and nuclear fragmentation.
+    *   **Cornea:** Creating tunnels for Intracorneal Ring Segments (ICRS) and cuts for [[Keratoplasty]].
 
 ---
 
@@ -130,4 +130,41 @@ Most ophthalmic lasers fall into the high-risk category.
 *   **YAG** = **1**0**64** (10 to the power of something large)
 
 ---
-**Previous:** [[Eye Camps and Tele-ophthalmology]]  **Next:** [[Anti-VEGF Agents]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

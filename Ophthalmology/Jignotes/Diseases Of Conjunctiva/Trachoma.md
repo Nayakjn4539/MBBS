@@ -1,17 +1,16 @@
 ---
 status: pending
-tags: [Trachoma, Chlamydia_trachomatis, SAFE_strategy, Herberts_pits, Arlts_line, Ophthalmology, Preventable_Blindness]
+tags: []
 subject: Ophthalmology
 topic: Diseases Of Conjunctiva
 up: 46
 ---
 
-# [[Diseases Of Conjunctiva]] > Trachoma
 
 # Trachoma (Egyptian Ophthalmia)
 
 ### Definition
-[[Trachoma]] is a chronic granulomatous keratoconjunctivitis, primarily affecting the superficial epithelium of the conjunctiva and cornea simultaneously. It is the leading cause of **preventable blindness** worldwide.
+Trachoma is a chronic granulomatous keratoconjunctivitis, primarily affecting the superficial epithelium of the conjunctiva and cornea simultaneously. It is the leading cause of **preventable blindness** worldwide.
 
 ### Etiology
 *   **Causative Agent:** [[Chlamydia trachomatis]].
@@ -44,18 +43,18 @@ The disease is divided into a phase of **Active Trachoma** (childhood) and **Cic
 
 #### 1. Conjunctival Signs
 *   **Congestion:** Of upper tarsal and forniceal conjunctiva.
-*   **[[Papillary Hyperplasia]]:** Reddish, flat-topped raised areas giving a "velvety" appearance.
+*   **Papillary Hyperplasia:** Reddish, flat-topped raised areas giving a "velvety" appearance.
 *   **Follicles:**
     *   Look like **boiled sago grains**.
     *   Most prominent on the **upper tarsal conjunctiva** and fornix.
     *   Pathognomonic if seen on bulbar conjunctiva.
     *   Consist of central Leber cells and peripheral lymphocytes.
-*   **[[Arlt's Line]]:** Linear scarring in the sulcus subtarsalis (feature of cicatricial stage).
+*   **Arlt's Line:** Linear scarring in the sulcus subtarsalis (feature of cicatricial stage).
 
 #### 2. Corneal Signs
 *   **Superficial Keratitis:** Usually in the upper part.
-*   **[[Herbert's Pits]]:** Oval or circular pitted scars in the limbal area left after the healing of limbal follicles. **Pathognomonic** of past trachoma.
-*   **[[Trachomatous Pannus]]:** Infiltration of the cornea with vascularization, usually in the upper part.
+*   **Herbert's Pits:** Oval or circular pitted scars in the limbal area left after the healing of limbal follicles. **Pathognomonic** of past trachoma.
+*   **Trachomatous Pannus:** Infiltration of the cornea with vascularization, usually in the upper part.
     *   *Progressive Pannus:* Infiltration extends **beyond** the vessels.
     *   *Regressive Pannus:* Vessels extend **beyond** the infiltration.
 
@@ -97,7 +96,7 @@ This simplified grading is used for community assessment.
 
 ### Complications and Sequelae
 Chronic inflammation and scarring lead to blinding complications:
-*   **Lids:** [[Trichiasis]] (most blinding), [[Entropion]], Tylosis, Ptosis, Madarosis.
+*   **Lids:** Trichiasis (most blinding), Entropion, Tylosis, Ptosis, Madarosis.
 *   **Conjunctiva:** Concretions, Xerosis (dryness), Symblepharon.
 *   **Cornea:** Opacity (CO), Corneal xerosis, Secondary bacterial ulcers.
 *   **Lacrimal:** Chronic dacryocystitis.
@@ -117,7 +116,7 @@ Developed by WHO for the Global Elimination of Trachoma by 2020 (GET 2020).
 *   **Drug of Choice:** [[Azithromycin]] (Systemic).
     *   **Adults:** 1 gram single oral dose.
     *   **Children:** 20 mg/kg single oral dose.
-*   **Alternative:** Topical [[Tetracycline]] (1%) eye ointment BD for 6 weeks (used if Azithromycin is contraindicated or unavailable).
+*   **Alternative:** Topical [[Antibacterials that Cause misreading of m-RNA|Tetracycline]] (1%) eye ointment BD for 6 weeks (used if Azithromycin is contraindicated or unavailable).
 
 **WHO Guidelines for Mass Drug Administration (MDA):**
 *   **Prevalence of TF > 10% (in children 1-9 years):** Mass treatment of the **entire community** annually for 3 years.
@@ -134,4 +133,41 @@ Developed by WHO for the Global Elimination of Trachoma by 2020 (GET 2020).
 *   Proper waste disposal to reduce fly breeding sites.
 
 ---
-**Previous:** [[Ophthalmia Neonatorum]]  **Next:** [[Adenoviral Conjunctivitis]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

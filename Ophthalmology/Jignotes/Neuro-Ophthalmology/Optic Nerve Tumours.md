@@ -1,18 +1,17 @@
 ---
 status: pending
-tags: [OpticNerveGlioma, Meningioma, Neuroophthalmology, Proptosis, OpticAtrophy, Neurofibromatosis, OrbitalTumours]
+tags: []
 subject: Ophthalmology
 topic: Neuro-Ophthalmology
 up: 170
 ---
 
-# [[Neuro-Ophthalmology]] > Optic Nerve Tumours
+# Neuro-Ophthalmology > Optic Nerve Tumours
 
-# Optic Nerve Tumours
 
 Optic nerve tumours are significant neuro-ophthalmological entities that can compromise vision and cause proptosis. They are broadly classified into **primary tumours** (arising from the nerve parenchyma or sheath) and **secondary tumours** (extending from intracranial structures or metastases).
 
-The two most important primary tumours are [[Optic Nerve Glioma]] and [[Optic Nerve Sheath Meningioma]].
+The two most important primary tumours are Optic Nerve Glioma and Optic Nerve Sheath Meningioma.
 
 ---
 
@@ -35,7 +34,7 @@ This is a slow-growing tumour arising from the **astrocytes** (glial cells) of t
 
 #### Clinical Features
 *   **Visual Loss:** Gradual, painless progressive visual loss is the hallmark. Often noticed late in children.
-*   **Proptosis:** **Axial proptosis** (painless and non-pulsatile). Visual loss is often disproportionately severe compared to the degree of proptosis,.
+*   **Proptosis:** **Axial proptosis** (painless and non-pulsatile). Visual loss is often disproportionately severe compared to the degree of proptosis.
 *   **Optic Disc Changes:**
     *   [[Optic Atrophy]] (Primary): Most common presentation.
     *   [[Papilledema]]: If the tumour is anterior or raises ICP.
@@ -82,8 +81,8 @@ A benign but invasive tumour arising from the **meningothelial cells** of the ar
 #### Fundus Examination
 *   **Optic Disc:** May show edema initially, followed by atrophy.
 *   **Opticociliary Shunt Vessels (Hoyt-Spencer Sign):**
-    *   Pre-existing vessels that enlarge to shunt venous blood from the retinal circulation to the choroidal circulation because the central retinal vein is compressed by the tumour,.
-    *   *Note:* Also seen in [[CRVO]] and chronic [[glaucoma]], but classic for meningioma.
+    *   Pre-existing vessels that enlarge to shunt venous blood from the retinal circulation to the choroidal circulation because the central retinal vein is compressed by the tumour.
+    *   *Note:* Also seen in [[Central Retinal Vein Occlusion|CRVO]] and chronic [[glaucoma]], but classic for meningioma.
 
 #### Investigations
 *   **CT Scan:**
@@ -109,7 +108,7 @@ A benign but invasive tumour arising from the **meningothelial cells** of the ar
 | **Age** | Children (<10 years) | Adults (Middle-aged) |
 | **Sex** | F > M (slight) | Females >>> Males |
 | **Laterality** | Usually Unilateral (Bilateral in NF1) | Usually Unilateral |
-| **Systemic Assoc.** | [[Neurofibromatosis Type 1]] (NF1) | [[Neurofibromatosis Type 2]] (NF2) |
+| **Systemic Assoc.** | Neurofibromatosis Type 1 (NF1) | Neurofibromatosis Type 2 (NF2) |
 | **Proptosis** | Axial (can be eccentric) | Axial |
 | **Visual Loss** | Gradual, early | Gradual, early; Gaze-evoked amaurosis |
 | **Disc Signs** | Atrophy/Papilledema | **Opticociliary Shunts**, Atrophy |
@@ -128,8 +127,8 @@ The optic nerve can be involved secondarily by tumours arising from adjacent str
     *   Fullness in the temporal fossa.
     *   Proptosis (eccentric).
     *   **Foster-Kennedy Syndrome:** If the tumour is in the olfactory groove/frontal lobe, it causes:
-        1.  Ipsilateral [[Optic Atrophy]] (pressure on nerve).
-        2.  Contralateral [[Papilledema]] (raised ICP),.
+        1.  Ipsilateral Optic Atrophy (pressure on nerve).
+        2.  Contralateral Papilledema (raised ICP).
     *   **Hyperostosis:** Reactive thickening of the bone seen on X-ray/CT is characteristic.
 
 #### Metastasis
@@ -148,4 +147,41 @@ The optic nerve can be involved secondarily by tumours arising from adjacent str
     *   **C**RVO (Chronic).
 
 ---
-**Previous:** [[Optic Atrophy]]  **Next:** [[Anterior Ischemic Optic Neuropathy]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

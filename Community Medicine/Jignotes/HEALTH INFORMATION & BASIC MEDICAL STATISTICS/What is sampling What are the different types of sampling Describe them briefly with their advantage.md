@@ -1,16 +1,16 @@
 ---
 status: pending
-tags: [sampling, biostatistics, research_methodology, epidemiology, cluster_sampling, stratified_sampling]
+tags: []
 subject: Community Medicine
 topic: HEALTH INFORMATION & BASIC MEDICAL STATISTICS
 up: 406
 ---
 
-# [[HEALTH INFORMATION & BASIC MEDICAL STATISTICS]] > What is sampling? What are the different types of sampling? Describe them briefly with their advantages and limitations.
+# What is sampling? What are the different types of sampling? Describe them briefly with their advantages and limitations.
 
 ### Definition of Sampling
 
-[[Sampling]] is the process of selecting a part of the population (a subset) to represent the entire population (the universe). It is a statistical technique used because studying an entire population (Census) is often operationally impossible, time-consuming, and expensive. 
+[[Community medicine - kpark/Jignotes/Health Information And Basic Medical Statistics/Sampling Techniques|Sampling]] is the process of selecting a part of the population (a subset) to represent the entire population (the universe). It is a statistical technique used because studying an entire population (Census) is often operationally impossible, time-consuming, and expensive. 
 
 The selected group is called a **Sample**. If the sample is selected properly, the statistical results (Mean, Proportion, etc.) obtained from it—called **Statistics**—will be very close to the actual values of the population—called **Parameters**.
 
@@ -64,7 +64,7 @@ Sampling is done in **stages**. The sampling unit changes at each stage (e.g., C
 
 **5. Cluster Sampling**
 The population is divided into natural groups or **Clusters** (e.g., villages, wards, slums). Random clusters are selected, and *all* individuals within the selected clusters are surveyed.
-*   **Clinical Relevance:** The **WHO $30 \times 7$ technique** (30 clusters, 7 children each) used for evaluating [[Immunization Coverage]] is a classic example.
+*   **Clinical Relevance:** The **WHO $30 \times 7$ technique** (30 clusters, 7 children each) used for evaluating [[Community medicine - kpark/Jignotes/Health Information And Basic Medical Statistics/Sampling Techniques\|Immunization Coverage]] is a classic example.
 *   **Advantages:** 
     *   Cheaper, easier, and faster for field surveys.
     *   Does not require a list of individual households.
@@ -93,7 +93,7 @@ Similar to stratified sampling, but the selection within the strata (quotas) is 
 
 **3. Snowball Sampling**
 The initial subject recruits other subjects from their acquaintances. The sample grows like a rolling snowball.
-*   **Clinical Relevance:** Best for **Hidden Populations** or those with social stigma (e.g., [[Drug Abusers]], [[HIV]] patients, Commercial Sex Workers).
+*   **Clinical Relevance:** Best for **Hidden Populations** or those with social stigma (e.g., Drug Abusers, [[HIV  AIDS|HIV]] patients, Commercial Sex Workers).
 *   **Advantages:** Access to difficult-to-reach populations.
 *   **Limitations:** Selection bias (network bias).
 
@@ -127,7 +127,43 @@ The initial subject recruits other subjects from their acquaintances. The sample
 *   **C**onvenience
 *   **S**nowball
 
----
 
 ---
-**Previous:** [[Describe measures of central tendency with examples. Explain why median is a better measure of centr]]  **Next:** [[Source of health information]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

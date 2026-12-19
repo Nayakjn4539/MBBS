@@ -1,16 +1,14 @@
 ---
 status: pending
-tags: [malaria, surveillance, API, ABER, NVBDCP, community_medicine, epidemiology, vector_control]
+tags: []
 subject: Community Medicine
 topic: COMMUNICABLE DISEASES
 up: 110
 ---
 
-# [[COMMUNICABLE DISEASES]] > Surveillance in malaria
-
 # Surveillance in Malaria
 
-In the context of the [[National Vector Borne Disease Control Programme]] (NVBDCP), surveillance is the backbone of malaria control and elimination strategies. It implies the continuing scrutiny of all aspects of occurrence and spread of disease that are pertinent to effective control.
+In the context of the [[National Vector Borne Disease Control Program - Malaria\|National Vector Borne Disease Control Programme]] (NVBDCP), surveillance is the backbone of malaria control and elimination strategies. It implies the continuing scrutiny of all aspects of occurrence and spread of disease that are pertinent to effective control.
 
 ### 1. Types of Surveillance Mechanisms
 
@@ -18,14 +16,14 @@ The malaria surveillance system in India was established in the early 1960s and 
 
 **1. Active Case Detection (ACD)**
 *   **Definition:** The health system seeks out "actively" the collection of data by going out to the community.
-*   **Mechanism:** [[Multipurpose Worker]] (Male) or ANM performs domiciliary house-to-house visits every **fortnight** (every 14 days).
+*   **Mechanism:** [[Job Responsibilities of Health Workers\|Multipurpose Worker]] (Male) or ANM performs domiciliary house-to-house visits every **fortnight** (every 14 days).
 *   **Action:** They inquire about fever cases, collect blood smears (or perform RDTs), and administer presumptive treatment.
 *   **Scope:** Primarily carried out in rural areas.
 
 **2. Passive Case Detection (PCD)**
 *   **Definition:** Data is reported when patients visit health facilities on their own.
-*   **Mechanism:** Collection of blood slides from all fever cases reporting to sub-centres, [[Primary Health Centre]] (PHC), Community Health Centres (CHC), hospitals, and dispensaries.
-*   **Role of Volunteers:** [[ASHA]], Drug Distribution Centres (DDCs), and Fever Treatment Depots (FTDs) also contribute to PCD by providing diagnostic services (RDTs) and treatment.
+*   **Mechanism:** Collection of blood slides from all fever cases reporting to sub-centres, [[Levels of Health Care|Primary Health Centre]] (PHC), Community Health Centres (CHC), hospitals, and dispensaries.
+*   **Role of Volunteers:** [[Accredited Social Health Activist|ASHA]], Drug Distribution Centres (DDCs), and Fever Treatment Depots (FTDs) also contribute to PCD by providing diagnostic services (RDTs) and treatment.
 
 **3. Sentinel Surveillance**
 *   **Purpose:** To capture data not easily identified by the routine system, specifically **severe malaria cases** and **malaria-related deaths**.
@@ -72,7 +70,7 @@ A malaria survey is incomplete without vector indices to understand transmission
 
 ### 4. New Strategies in Surveillance (Elimination Era)
 
-Under the [[National Framework for Malaria Elimination]] (2016-2030), surveillance has shifted from control to elimination mode.
+Under the National Framework for Malaria Elimination (2016-2030), surveillance has shifted from control to elimination mode.
 
 *   **Notification:** Mandatory notification of every malaria case from private and public sectors.
 *   **Case-Based Surveillance:** Tracking every positive case to its source (investigation of foci) is required in elimination phase (Category 1 & 2 states).
@@ -92,4 +90,41 @@ Under the [[National Framework for Malaria Elimination]] (2016-2030), surveillan
 *   **Drug Resistance:** Surveillance also includes monitoring therapeutic efficacy to detect drug resistance (e.g., Chloroquine resistance in *P. falciparum*).
 
 ---
-**Previous:** [[Man-made malaria]]  **Next:** [[Radical treatment for malaria]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

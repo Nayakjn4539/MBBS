@@ -1,23 +1,21 @@
 ---
 status: pending
-tags: [supracondylar_fracture, humerus, pediatric_orthopedics, cubitus_varus, volkmann_ischemia, Gartland_classification, orthopedic_trauma]
+tags: []
 subject: Orthopaedics
 topic: Upper Limb
 up: 37
 ---
 
-# [[Upper Limb]] > Supracondylar Fracture of Humerus
+# Supracondylar Fracture of Humerus
 
-# [[Supracondylar Fracture of Humerus]]
-
-A [[Supracondylar fracture]] is a fracture of the distal humerus occurring just above the epicondyles. It is the **most common fracture in children** (peak age 5-10 years) but is relatively rare in adults.
+A Supracondylar fracture is a fracture of the distal humerus occurring just above the epicondyles. It is the **most common fracture in children** (peak age 5-10 years) but is relatively rare in adults.
 
 ### Relevant Anatomy & Pathophysiology
 *   **Location:** The supracondylar area is the weakest part of the humerus in children due to:
     *   Remodeling bone (metaphysis).
     *   Thin cortex and flattened shape.
-    *   Fossa anteriorly ([[coronoid fossa]]) and posteriorly ([[olecranon fossa]]) making the bone thin "wafer-like".
-*   **Three-Point Bony Relationship:** The relationship between the [[medial epicondyle]], [[lateral epicondyle]], and the tip of the [[olecranon]] forms an isosceles triangle in flexion and a straight line in extension.
+    *   Fossa anteriorly (coronoid fossa) and posteriorly (olecranon fossa) making the bone thin "wafer-like".
+*   **Three-Point Bony Relationship:** The relationship between the medial epicondyle, lateral epicondyle, and the tip of the olecranon forms an isosceles triangle in flexion and a straight line in extension.
     *   **Key Clinical Point:** In supracondylar fractures, this relationship is **MAINTAINED** (unlike in [[elbow dislocation]] where it is disturbed).
 
 ---
@@ -64,9 +62,9 @@ This is used specifically for **Extension type** fractures.
 
 1.  **Fat Pad Sign (Sail Sign):**
     *   In undisplaced fractures (Type I), the fracture line may not be visible.
-    *   Elevation of the anterior and posterior fat pads due to [[hemarthrosis]] creates a lucency resembling a sail.
+    *   Elevation of the anterior and posterior fat pads due to hemarthrosis creates a lucency resembling a sail.
 2.  **Anterior Humeral Line:**
-    *   On a lateral view, a line drawn down the anterior shaft of the humerus should pass through the middle third of the [[capitulum]]. In extension fractures, it passes anterior to the capitulum.
+    *   On a lateral view, a line drawn down the anterior shaft of the humerus should pass through the middle third of the capitulum. In extension fractures, it passes anterior to the capitulum.
 3.  **Baumann’s Angle:**
     *   Angle between the long axis of the humerus and the physeal line of the lateral condyle on AP view.
     *   Normal: **70–75 degrees**.
@@ -99,7 +97,7 @@ This is used specifically for **Extension type** fractures.
 
 #### A. Immediate (Neurovascular)
 1.  **Vascular Injury:**
-    *   The [[brachial artery]] is vulnerable to injury by the sharp anterior spike of the proximal fragment.
+    *   The brachial artery is vulnerable to injury by the sharp anterior spike of the proximal fragment.
     *   Incidence: 0.5–1%.
     *   Management of **Pink Pulseless Hand**: Emergent reduction of the fracture usually restores the pulse. If the hand is white and pulseless, exploration is needed.
 2.  **Nerve Injury (Neuropraxia):**
@@ -125,7 +123,7 @@ This is used specifically for **Extension type** fractures.
     *   **Clinical:** Cosmetic deformity; carrying angle is reversed. Elbow function is usually normal.
     *   **Treatment:** **Modified French Osteotomy** (Lateral closing wedge osteotomy) is done for cosmetic correction.
 2.  **Myositis Ossificans:**
-    *   Heterotopic bone formation in muscles (commonly [[brachialis]]).
+    *   Heterotopic bone formation in muscles (commonly brachialis).
     *   Caused by vigorous massage or passive stretching during rehabilitation.
     *   **Result:** Stiffness.
 
@@ -139,4 +137,41 @@ This is used specifically for **Extension type** fractures.
 *   **Signs of Compartment Syndrome:** **5 P's** (Pain, Pallor, Paresthesia, Paralysis, Pulselessness).
 
 ---
-**Previous:** [[Shaft of Humerus Fracture]]  **Next:** [[Complications of Supracondylar Fracture]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

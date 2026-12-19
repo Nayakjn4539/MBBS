@@ -1,16 +1,15 @@
 ---
 status: pending
-tags: [CTEV, Clubfoot, PonsetiMethod, PediatricOrthopaedics, TalipesEquinovarus, Orthopaedics, CAVE, Tendoachilles]
+tags: []
 subject: Orthopaedics
 topic: Pediatric Orthopaedics
 up: 141
 ---
 
-# [[Pediatric Orthopaedics]] > Congenital Talipes Equinovarus
 
 # Congenital Talipes Equinovarus (CTEV) - Clubfoot
 
-[[Congenital Talipes Equinovarus]] (CTEV), commonly known as **Clubfoot**, is one of the most common and complex congenital deformities of the lower limb. It is characterized by a triad of deformities: the entire foot is inverted, the heel is drawn up, and the forefoot is adducted.
+Congenital Talipes Equinovarus (CTEV), commonly known as **Clubfoot**, is one of the most common and complex congenital deformities of the lower limb. It is characterized by a triad of deformities: the entire foot is inverted, the heel is drawn up, and the forefoot is adducted.
 
 ### Nomenclature and Definition
 The term is derived from:
@@ -40,8 +39,8 @@ The exact cause is often unknown (idiopathic), but several theories exist.
 | Type | Characteristics |
 | :--- | :--- |
 | **Idiopathic (Primary)** | Most common. No other associated anomalies. Grade ranges from supple to rigid. |
-| **Secondary (Teratologic)** | Associated with underlying disorders like [[Spina Bifida]], [[Arthrogryposis Multiplex Congenita]], or [[Meningomyelocele]]. These are usually more rigid and resistant to conservative treatment. |
-| **Syndromic** | Associated with syndromes like [[Larsen's Syndrome]] or [[Diastrophic Dwarfism]]. |
+| **Secondary (Teratologic)** | Associated with underlying disorders like [[Neural Tube defects\|Spina Bifida]], Arthrogryposis Multiplex Congenita, or Meningomyelocele. These are usually more rigid and resistant to conservative treatment. |
+| **Syndromic** | Associated with syndromes like Larsen's Syndrome or Diastrophic Dwarfism. |
 | **Postural** | Positional deformity; foot is normal size and fully correctable passively. |
 
 ---
@@ -63,9 +62,9 @@ Structures on the **medial** and **posterior** aspects are shortened and fibroti
 
 | Location | Contracted Structures |
 | :--- | :--- |
-| **Posterior** | [[Tendoachilles]], Posterior capsule of the ankle, Talocalcaneal capsule. |
-| **Medial** | [[Tibialis Posterior]] (key deforming force), [[Flexor Digitorum Longus]], [[Flexor Hallucis Longus]], Deltoid ligament, Spring ligament, Talonavicular capsule. |
-| **Plantar** | [[Plantar Fascia]], Abductor Hallucis. |
+| **Posterior** | Tendoachilles, Posterior capsule of the ankle, Talocalcaneal capsule. |
+| **Medial** | Tibialis Posterior (key deforming force), Flexor Digitorum Longus, Flexor Hallucis Longus, Deltoid ligament, Spring ligament, Talonavicular capsule. |
+| **Plantar** | Plantar Fascia, Abductor Hallucis. |
 
 ---
 
@@ -82,7 +81,7 @@ The diagnosis is essentially clinical. The deformity consists of four components
 *   **Size:** The foot is smaller and shorter than the normal side.
 *   **Calf Wasting:** The calf muscles are atrophic/wasted (a persistent feature even after correction).
 *   **Creases:** Deep skin creases are present on the medial and posterior aspects.
-*   **Bony Prominence:** The head of the [[Talus]] can be felt on the dorsolateral aspect of the foot (this is the fulcrum for correction).
+*   **Bony Prominence:** The head of the Talus can be felt on the dorsolateral aspect of the foot (this is the fulcrum for correction).
 *   **Heel:** The heel is small and high ("empty heel").
 
 ### Clinical Tests
@@ -90,7 +89,7 @@ The diagnosis is essentially clinical. The deformity consists of four components
 2.  **Scratch Test:** Scratching the sole causes muscle contraction; helpful to assess muscle imbalance.
 3.  **Plumbline Test:** To detect tibial torsion.
 
-> **Clinical Implication:** Always examine the hips and spine to rule out [[Developmental Dysplasia of the Hip]] (DDH) and [[Spina Bifida]], which are commonly associated with clubfoot.
+> **Clinical Implication:** Always examine the hips and spine to rule out [[Developmental Dysplasia of Hip|Developmental Dysplasia of the Hip]] (DDH) and Spina Bifida, which are commonly associated with clubfoot.
 
 ---
 
@@ -111,7 +110,7 @@ This is the **Gold Standard** for treatment worldwide. It relies on serial manip
 
 **Technique:**
 *   **Weekly Casting:** Above-knee casts (to control tibial rotation) are changed weekly.
-*   **Fulcrum:** The head of the [[Talus]] is used as the fulcrum for manipulation. **Never** touch the Calcaneus.
+*   **Fulcrum:** The head of the Talus is used as the fulcrum for manipulation. **Never** touch the Calcaneus.
 *   **Order of Correction (CAVE mnemonic):**
     1.  **C**avus is corrected first by supination of the forefoot (aligning the forefoot with the hindfoot).
     2.  **A**dduction and **V**arus are corrected simultaneously by abducting the foot around the talar head.
@@ -119,12 +118,12 @@ This is the **Gold Standard** for treatment worldwide. It relies on serial manip
 
 **Percutaneous Tendoachilles Tenotomy:**
 *   Correcting equinus by casting alone often fails or causes a "rocker-bottom" deformity.
-*   A minor surgical cut (tenotomy) of the [[Tendoachilles]] is performed in ~90% of cases once Cavus, Adduction, and Varus are corrected, but ankle dorsiflexion remains <10 degrees.
+*   A minor surgical cut (tenotomy) of the Tendoachilles is performed in ~90% of cases once Cavus, Adduction, and Varus are corrected, but ankle dorsiflexion remains <10 degrees.
 *   A final cast is applied for 3 weeks after tenotomy.
 
 #### 2. Maintenance Phase (Bracing)
 To prevent recurrence (which is common due to the elastic nature of tissues), a brace is used after the final cast is removed.
-*   **Device:** **Foot Abduction Orthosis** (e.g., [[Dennis Browne Splint]] or Steenbeek brace).
+*   **Device:** **Foot Abduction Orthosis** (e.g., Dennis Browne Splint or Steenbeek brace).
 *   **Protocol:**
     *   **23 hours/day** for the first 3 months.
     *   **Night-time only** (while sleeping) until the age of 3–4 years.
@@ -164,4 +163,41 @@ Used for older children (usually > 4-5 years) or neglected cases where soft tiss
 4.  **Under-correction / Over-correction.**
 
 ---
-**Previous:** [[Fluorosis]]  **Next:** [[Ponseti Method for CTEV]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

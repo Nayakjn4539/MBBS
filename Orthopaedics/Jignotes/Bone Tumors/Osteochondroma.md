@@ -1,17 +1,16 @@
 ---
 status: pending
-tags: [osteochondroma, exostosis, benign_bone_tumor, diaphyseal_aclasis, orthopedic_oncology, metaphysis]
+tags: []
 subject: Orthopaedics
 topic: Bone Tumors
 up: 132
 ---
 
-# [[Bone Tumors]] > Osteochondroma
 
-# [[Osteochondroma]] (Exostosis)
+# Osteochondroma (Exostosis)
 
 ### Introduction and Definition
-*   **Definition:** [[Osteochondroma]] is a cartilage-capped bony projection arising on the external surface of a bone containing a marrow cavity that is continuous with that of the underlying bone.
+*   **Definition:** Osteochondroma is a cartilage-capped bony projection arising on the external surface of a bone containing a marrow cavity that is continuous with that of the underlying bone.
 *   **Nature:** It is the **most common benign bone tumor**.
 *   **Hamartoma:** It is not considered a true neoplasm but rather a **developmental malformation** (hamartoma) of the growth plate.
 *   **Growth Pattern:** It grows via endochondral ossification and stops growing once skeletal maturity is reached (closure of epiphysis).
@@ -27,7 +26,7 @@ up: 132
 *   **Sex:** Males are affected more than females (M:F ratio ~ 2:1).
 
 ### Anatomical Distribution
-*   **Site:** Occurs in the **[[Metaphysis]]** of long bones.
+*   **Site:** Occurs in the **Metaphysis** of long bones.
 *   **Specific Locations:** Most common around the knee.
     *   Distal Femur (Most common).
     *   Proximal Tibia.
@@ -39,7 +38,7 @@ up: 132
 *   **Types:**
     1.  **Pedunculated:** Has a narrow stalk/pedicle.
     2.  **Sessile:** Has a broad base without a stalk.
-*   **Structure:** It is a bony projection covered by a **[[cartilaginous cap]]**.
+*   **Structure:** It is a bony projection covered by a **cartilaginous cap**.
 *   **Continuity:** The cortex and the medullary cavity (marrow) of the tumor are continuous with the cortex and marrow of the parent bone.
 
 #### Microscopic Appearance
@@ -62,7 +61,7 @@ up: 132
 > X-ray showing a pedunculated osteochondroma on the distal femur pointing away from the knee joint**
 
 #### MRI
-*   **Utility:** Best modality to measure the thickness of the **[[cartilaginous cap]]**.
+*   **Utility:** Best modality to measure the thickness of the **cartilaginous cap**.
 *   **Malignancy Risk:** A cap thickness **> 2 cm** (or > 1 cm in adults according to some sources) is suspicious for malignant transformation.
 
 ### Complications
@@ -95,13 +94,50 @@ up: 132
     *   **Timing:** Ideally done after skeletal maturity to minimize risk of recurrence or damage to the growth plate.
 
 ### Hereditary Multiple Exostosis (HME)
-*   **Synonyms:** [[Diaphyseal Aclasis]], Multiple Osteochondromas.
+*   **Synonyms:** Diaphyseal Aclasis, Multiple Osteochondromas.
 *   **Genetics:** **Autosomal Dominant** disorder (EXT 1 gene mutation).
 *   **Features:**
     *   Multiple osteochondromas affecting long and flat bones.
     *   **"Trumpet-shaped" Metaphysis:** Due to failure of remodeling (metaphysis is broad).
-    *   Short stature and deformities are common (e.g., **[[Madelung deformity]]** of wrist, Valgus knee).
+    *   Short stature and deformities are common (e.g., **Madelung deformity** of wrist, Valgus knee).
 *   **Malignancy Risk:** Higher than solitary form (approx. 5-10% risk of Chondrosarcoma).
 
 ---
-**Previous:** [[Fibrous Dysplasia]]  **Next:** [[Rickets]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

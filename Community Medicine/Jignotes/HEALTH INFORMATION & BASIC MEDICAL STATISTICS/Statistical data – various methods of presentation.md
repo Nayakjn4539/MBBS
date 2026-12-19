@@ -1,12 +1,10 @@
 ---
 status: pending
-tags: [Biostatistics, DataPresentation, Histogram, BarChart, PieChart, ScatterDiagram, JohnSnow, MedicalResearch]
+tags: []
 subject: Community Medicine
 topic: HEALTH INFORMATION & BASIC MEDICAL STATISTICS
 up: 368
 ---
-
-# [[HEALTH INFORMATION & BASIC MEDICAL STATISTICS]] > Statistical data – various methods of presentation
 
 # Statistical Data: Various Methods of Presentation
 
@@ -25,7 +23,7 @@ This is the first step before data is used for analysis. It involves the systema
 *   **Types of Tables**:
     1.  **Simple Table**: Presents measurement of a single set of items.
     2.  **Complex Table**: Presents multiple sets of items.
-    3.  **[[Frequency Distribution Table]]**: Data is split into convenient groups (class intervals) and the number of items (frequency) occurring in each group is shown. This is essential for summarizing large datasets.
+    3.  **[[Presentation of Data|Frequency Distribution Table]]**: Data is split into convenient groups (class intervals) and the number of items (frequency) occurring in each group is shown. This is essential for summarizing large datasets.
     4.  **Master Table**: A large table where all original data is entered; used as a source to draw specific subsidiary tables.
 
 ---
@@ -33,11 +31,11 @@ This is the first step before data is used for analysis. It involves the systema
 ### 2. Charts and Diagrams
 Visual presentation is often more impactful than tables. The choice of diagram depends on the nature of the data: **Quantitative** (Continuous) or **Qualitative** (Discrete).
 
-#### A. Presentation of [[Quantitative Data]] (Continuous Variables)
+#### A. Presentation of Quantitative Data (Continuous Variables)
 These are used for variables like height, weight, blood pressure, or age, which have a continuous range.
 
 1.  **Histogram**:
-    *   **Description**: A graphical presentation of a [[Frequency distribution]]. It consists of a series of blocks.
+    *   **Description**: A graphical presentation of a Frequency distribution. It consists of a series of blocks.
     *   **Structure**: Class intervals are on the horizontal axis (X-axis) and frequencies on the vertical axis (Y-axis).
     *   **Key Feature**: It is an **Area Diagram**. The *area* of the rectangle is proportional to the frequency. There are **no gaps** between the blocks (unlike bar charts).
     *   > [!warning] Diagram Alert
@@ -49,7 +47,7 @@ These are used for variables like height, weight, blood pressure, or age, which 
 
 3.  **Frequency Curve**:
     *   **Description**: When the number of observations is very large and class intervals are very small, the frequency polygon loses its angulation and becomes a smooth curve.
-    *   **Example**: The **[[Normal Curve]]** (Gaussian distribution).
+    *   **Example**: The **Normal Curve** (Gaussian distribution).
 
 4.  **Line Chart (Line Diagram)**:
     *   **Description**: Shows the trend of events with the passage of **time**.
@@ -57,10 +55,10 @@ These are used for variables like height, weight, blood pressure, or age, which 
 
 5.  **Cumulative Frequency Diagram (Ogive)**:
     *   **Description**: A graph of the cumulative relative frequency distribution.
-    *   **Clinical Relevance**: Used to determine **[[Percentiles]]** and **[[Median]]** graphically. The curve usually has an 'S' shape.
+    *   **Clinical Relevance**: Used to determine **Percentiles** and **Median** graphically. The curve usually has an 'S' shape.
 
 6.  **Scatter Diagram (Dot Diagram)**:
-    *   **Description**: Used to show the relationship (**[[Correlation]]**) between two quantitative variables (e.g., Height vs. Weight).
+    *   **Description**: Used to show the relationship (**Correlation**) between two quantitative variables (e.g., Height vs. Weight).
     *   **Interpretation**:
         *   *Positive correlation*: Dots go upward from left to right.
         *   *Negative correlation*: Dots go downward.
@@ -68,7 +66,7 @@ These are used for variables like height, weight, blood pressure, or age, which 
 
 ---
 
-#### B. Presentation of [[Qualitative Data]] (Discrete Variables)
+#### B. Presentation of Qualitative Data (Discrete Variables)
 These are used for counts, attributes, or categories (e.g., sex, religion, blood group, death rates).
 
 1.  **Bar Diagram**:
@@ -90,7 +88,7 @@ These are used for counts, attributes, or categories (e.g., sex, religion, blood
 
 4.  **Map Diagram (Spot Map)**:
     *   **Description**: Shows the geographic distribution of frequencies.
-    *   **Clinical Relevance**: Famous use by **[[John Snow]]** to identify the Broad Street Pump as the source of the **Cholera epidemic** in London (1854). It shows the clustering of cases.
+    *   **Clinical Relevance**: Famous use by **[[Presentation of Data\|John Snow]]** to identify the Broad Street Pump as the source of the **Cholera epidemic** in London (1854). It shows the clustering of cases.
 
 ---
 
@@ -101,10 +99,10 @@ These are used for counts, attributes, or categories (e.g., sex, religion, blood
 | **Quantitative** (Continuous) | **[[Histogram]]** | Area diagram; No gaps between blocks. |
 | | **Frequency Polygon** | Mid-points of histogram joined. |
 | | **Line Chart** | Trends over time. |
-| | **[[Ogive]]** | Cumulative frequency; Finds Median/Percentiles. |
+| | **Ogive** | Cumulative frequency; Finds Median/Percentiles. |
 | | **Scatter Diagram** | Correlation between two variables. |
 | **Qualitative** (Discrete) | **Bar Diagram** | Length proportional; Gaps between bars. |
-| | **[[Pie Chart]]** | Sectoral (360°); Comparison of parts to whole. |
+| | **Pie Chart** | Sectoral (360°); Comparison of parts to whole. |
 | | **Pictogram** | Uses symbols/pictures. |
 | | **Spot Map** | Geographic distribution/Epidemics. |
 
@@ -117,4 +115,41 @@ To remember the graphs for **Quantitative** data:
 *   **S** - Scatter Diagram
 
 ---
-**Previous:** [[Radiation has its short term and long-term side effects]]  **Next:** [[What is sampling Random sampling methods with suitable examples]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

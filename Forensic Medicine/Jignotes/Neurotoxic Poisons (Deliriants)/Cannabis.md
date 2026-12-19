@@ -1,12 +1,12 @@
 ---
 status: pending
-tags: [cannabis, THC, bhang, ganja, charas, run_amok, amotivational_syndrome, forensic_toxicology, deliriants, NDPS_act]
+tags: []
 subject: Forensic Medicine
 topic: Neurotoxic Poisons (Deliriants)
 up: 224
 ---
 
-# [[Neurotoxic Poisons (Deliriants)]] > Cannabis
+# Cannabis
 
 ### Cannabis (*Cannabis sativa*)
 
@@ -16,7 +16,7 @@ up: 224
 *   **Plant:** *Cannabis sativa* (or *Cannabis indica*). It is an annual herb, 5–15 feet tall.
 *   **Leaves:** Palmate compound leaves with an odd number of leaflets (5–7), having serrated margins.
 *   **Active Principle:**
-    *   **[[Delta-9-Tetrahydrocannabinol]] (THC):** This is the main psychoactive component.
+    *   **Delta-9-Tetrahydrocannabinol (THC):** This is the main psychoactive component.
     *   It is **not** an alkaloid but a fat-soluble oleoresin (cannabinol).
     *   Concentration is highest in the resin/flowering tops, lesser in leaves, and negligible in seeds/stems.
 
@@ -49,7 +49,7 @@ Symptoms appear within minutes if smoked, and 30 minutes to 1 hour if ingested.
 *   **Synesthesia:** Confusion of senses (e.g., seeing sounds, hearing colors).
 
 **2. Physical Symptoms:**
-*   **[[Conjunctival Congestion]]:** **Bloodshot eyes** (Hallmark sign).
+*   **Conjunctival Congestion:** **Bloodshot eyes** (Hallmark sign).
 *   **Appetite:** Increased appetite (The "**Munchies**") and thirst.
 *   **Mouth:** Dryness of mouth (**Xerostomia**) and throat.
 *   **Cardiovascular:** Tachycardia and orthostatic hypotension.
@@ -71,7 +71,7 @@ Symptoms appear within minutes if smoked, and 30 minutes to 1 hour if ingested.
 #### **Chronic Poisoning (Chronic Abuse)**
 Long-term heavy use leads to distinct syndromes:
 
-**1. [[Amotivational Syndrome]]:**
+**1. Amotivational Syndrome:**
 *   Apathy, lethargy, loss of interest in work/studies, social withdrawal, and neglect of personal hygiene.
 *   The person becomes "lazy" and lacks ambition.
 
@@ -109,7 +109,7 @@ Long-term heavy use leads to distinct syndromes:
 #### **Treatment**
 Treatment is essentially **symptomatic and supportive**:
 1.  **Stomach Wash:** If ingested (within a few hours).
-2.  **Sedation:** **[[Diazepam]]** (Benzodiazepines) for agitation, anxiety, or "bad trips".
+2.  **Sedation:** **[[Anticonvulsants|Diazepam]]** (Benzodiazepines) for agitation, anxiety, or "bad trips".
 3.  **Reassurance:** "Talk down" the patient (calm environment) for panic attacks.
 4.  **Fluids:** For dehydration.
 
@@ -127,10 +127,47 @@ Treatment is essentially **symptomatic and supportive**:
 #### **Medicolegal Aspects**
 1.  **Accidental Poisoning:** Overdose is common but rarely fatal. Can occur in children eating laced sweets.
 2.  **Stupefying Agent:** Used to facilitate robbery or sexual assault (Date Rape Drug potential due to sedation/confusion).
-3.  **[[NDPS Act]] (Narcotic Drugs and Psychotropic Substances Act, 1985):**
+3.  **NDPS Act (Narcotic Drugs and Psychotropic Substances Act, 1985):**
     *   Cultivation, possession, sale, transport, and consumption are illegal in India.
     *   *Exception:* The Act technically prohibits the resin and flowering tops (Charas/Ganja) but leaves (Bhang) are regulated differently by states.
 4.  **Traffic Accidents:** Impairs driving skills (time/distance distortion).
 
 ---
-**Previous:** [[Datura and Atropa Belladonna]]  **Next:** [[Cocaine]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

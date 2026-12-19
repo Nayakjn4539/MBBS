@@ -1,22 +1,20 @@
 ---
 status: pending
-tags: [sinusitis, ent, orbital_cellulitis, cavernous_sinus_thrombosis, potts_puffy_tumor, complications, fess, medical_student_notes]
+tags: []
 subject: ENT
 topic: Sinus
 up: 81
 ---
 
-# [[Sinus]] > Complications of Sinusitis
-
 # Complications of Sinusitis
 
-Complications of [[rhinosinusitis]] occur when the infection spreads beyond the mucosal lining of the paranasal sinuses into the surrounding structures. While the incidence has decreased with antibiotics, these complications remain potentially life-threatening and require prompt diagnosis and aggressive management.
+Complications of rhinosinusitis occur when the infection spreads beyond the mucosal lining of the paranasal sinuses into the surrounding structures. While the incidence has decreased with antibiotics, these complications remain potentially life-threatening and require prompt diagnosis and aggressive management.
 
 ## Pathophysiology and Routes of Spread
 
 Infection spreads from the sinuses to surrounding structures via three main pathways:
 
-1.  **Direct Extension (Bony Erosion):** The virus or bacteria erode the thin bony walls separating the sinuses from the orbit or cranium (e.g., [[lamina papyracea]] of the ethmoid, posterior table of the frontal sinus).
+1.  **Direct Extension (Bony Erosion):** The virus or bacteria erode the thin bony walls separating the sinuses from the orbit or cranium (e.g., lamina papyracea of the ethmoid, posterior table of the frontal sinus).
 2.  **Venous Thrombophlebitis:** The most common route for intracranial complications. The veins of the nasal mucosa communicate with the veins of the face, orbit, and intracranial cavity via the valveless **diploic veins of Breschet**. Septic thrombi can travel retrograde to the cavernous sinus or meninges.
 3.  **Perineural/Perivascular:** Spread along the olfactory nerve sheaths through the cribriform plate.
 
@@ -33,17 +31,17 @@ Complications are broadly classified based on the anatomical area involved:
 
 ### 1. Orbital Complications
 
-Orbital complications are the most frequent, particularly in children. They most commonly arise from [[acute ethmoiditis]] due to the thin separation provided by the [[lamina papyracea]].
+Orbital complications are the most frequent, particularly in children. They most commonly arise from acute ethmoiditis due to the thin separation provided by the lamina papyracea.
 
 **Chandler’s Classification of Orbital Complications**
 
 | Stage | Condition | Pathophysiology & Features |
 | :--- | :--- | :--- |
-| **I** | **Preseptal Cellulitis** | • Inflammation anterior to the [[orbital septum]].<br>• **Features:** Eyelid edema and erythema.<br>• **Key:** Normal vision and ocular movements. |
+| **I** | **Preseptal Cellulitis** | • Inflammation anterior to the orbital septum.<br>• **Features:** Eyelid edema and erythema.<br>• **Key:** Normal vision and ocular movements. |
 | **II** | **Orbital Cellulitis** | • Inflammation spreads *behind* the orbital septum into orbital tissues.<br>• **Features:** Chemosis (conjunctival edema), [[proptosis]], painful/restricted eye movements (ophthalmoplegia).<br>• Vision is usually preserved initially. |
 | **III** | **Subperiosteal Abscess** | • Pus collects between the periorbita (periosteum) and the bony wall (usually medial wall).<br>• **Features:** Displacement of the globe (downward and lateral for ethmoid origin). Proptosis and chemosis are marked. |
 | **IV** | **Orbital Abscess** | • Pus collects *within* the orbital fat/muscle cone.<br>• **Features:** Severe proptosis, complete ophthalmoplegia, and risk of severe visual loss due to optic nerve compression. |
-| **V** | **Cavernous Sinus Thrombosis** | • Extension of infection posteriorly into the [[cavernous sinus]].<br>• **Features:** Bilateral involvement, cranial nerve palsies. |
+| **V** | **Cavernous Sinus Thrombosis** | • Extension of infection posteriorly into the cavernous sinus.<br>• **Features:** Bilateral involvement, cranial nerve palsies. |
 
 > [!warning] Diagram Alert
 > Chandler's classification stages showing coronal view of the orbit and ethmoid sinus
@@ -54,21 +52,21 @@ Orbital complications are the most frequent, particularly in children. They most
 
 ### 2. Intracranial Complications
 
-These are more common in adolescents and adults, often arising from [[frontal sinusitis]] or [[sphenoid sinusitis]].
+These are more common in adolescents and adults, often arising from frontal sinusitis or sphenoid sinusitis.
 
 #### A. Meningitis
 *   **Definition:** Inflammation of the leptomeninges.
 *   **Incidence:** Most common intracranial complication.
-*   **Clinical Features:** Fever, headache, neck rigidity (nuchal rigidity), photophobia, positive [[Kernig’s sign]] and [[Brudzinski’s sign]].
+*   **Clinical Features:** Fever, headache, neck rigidity (nuchal rigidity), photophobia, positive Kernig’s sign and Brudzinski’s sign.
 *   **Diagnosis:** Lumbar puncture (after ruling out raised ICT).
 
 #### B. Intracranial Abscesses
 1.  **Subdural Empyema:** Collection of pus between the dura and arachnoid. It is a surgical emergency with high mortality. Features include rapid deterioration, seizures, and focal neurological deficits.
-2.  **Extradural (Epidural) Abscess:** Collection of pus between the bone and dura. Often "silent" or presents with a dull headache or [[Pott's puffy tumor]].
+2.  **Extradural (Epidural) Abscess:** Collection of pus between the bone and dura. Often "silent" or presents with a dull headache or Pott's puffy tumor.
 3.  **Brain Abscess:** Most commonly in the **frontal lobe** (direct spread from frontal sinus). Can be silent in the early stages ("latent phase") before presenting with raised intracranial pressure signs.
 
 #### C. Cavernous Sinus Thrombosis (CST)
-*   **Pathology:** Thrombophlebitis spreads from the dangerous area of the face, ethmoid, or sphenoid sinuses via valveless ophthalmic veins to the [[cavernous sinus]].
+*   **Pathology:** Thrombophlebitis spreads from the dangerous area of the face, ethmoid, or sphenoid sinuses via valveless ophthalmic veins to the cavernous sinus.
 *   **Clinical Features:**
     *   Abrupt onset with high spiking fever ("picket-fence fever") and chills.
     *   **Eye Signs:** Severe chemosis, proptosis, and eyelid edema. Crucially, symptoms become **bilateral** within 24–48 hours due to intercavernous sinuses.
@@ -91,7 +89,7 @@ These are more common in adolescents and adults, often arising from [[frontal si
 ### 3. Osseous (Bony) Complications
 
 #### Osteomyelitis of the Frontal Bone
-*   **Also known as:** [[Pott's Puffy Tumor]].
+*   **Also known as:** Pott's Puffy Tumor.
 *   **Pathophysiology:** Infection spreads from the frontal sinus via the diploic veins (thrombophlebitis) to the marrow of the frontal bone.
 *   **Clinical Appearance:** A soft, doughy, fluctuant, tender swelling on the forehead (subperiosteal abscess).
 *   **Treatment:** Intravenous antibiotics and surgical drainage (trephination or osteoplastic flap) to remove sequestered bone.
@@ -144,4 +142,41 @@ These are more common in adolescents and adults, often arising from [[frontal si
 *   **D**escending/Bone (Pharyngitis, Osteomyelitis)
 
 ---
-**Previous:** [[Fungal Sinusitis]]  **Next:** [[fistulas]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

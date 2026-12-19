@@ -1,18 +1,18 @@
 ---
 status: pending
-tags: [wet_drowning, asphyxia, forensic_pathology, diatoms, paltaufs_hemorrhage, fresh_water_drowning, salt_water_drowning, emphysema_aquosum]
+tags: []
 subject: Forensic Medicine
 topic: Asphyxia
 up: 134
 ---
 
-# [[Asphyxia]] > Wet Drowning
+# Wet Drowning
 
 ### Definition
-[[Wet Drowning]], also known as typical or primary drowning, is the form of [[asphyxia]] caused by the **aspiration of fluid** into the lungs. This implies that a liquid-air interface is present at the entrance of the victim's airway, preventing the breathing of oxygen. It occurs when the reflex laryngospasm (seen in dry drowning) relaxes due to cerebral hypoxia, allowing water to flood the respiratory tree.
+Wet Drowning, also known as typical or primary drowning, is the form of asphyxia caused by the **aspiration of fluid** into the lungs. This implies that a liquid-air interface is present at the entrance of the victim's airway, preventing the breathing of oxygen. It occurs when the reflex laryngospasm (seen in dry drowning) relaxes due to cerebral hypoxia, allowing water to flood the respiratory tree.
 
 ### Classification and Pathophysiology
-The mechanism of death depends heavily on the tonicity of the fluid inhaled (Fresh water vs. Sea water). In both types, the primary problem is **surfactant destruction** leading to alveolar collapse and [[Ventilation-Perfusion Mismatch]].
+The mechanism of death depends heavily on the tonicity of the fluid inhaled (Fresh water vs. Sea water). In both types, the primary problem is **surfactant destruction** leading to alveolar collapse and Ventilation-Perfusion Mismatch.
 
 #### 1. Fresh Water Drowning
 *   **Mechanism:** Fresh water is **hypotonic** to blood.
@@ -21,7 +21,7 @@ The mechanism of death depends heavily on the tonicity of the fluid inhaled (Fre
     *   **Haemodilution:** Blood volume increases (hypervolemia) by up to 50% within a few minutes.
     *   **Haemolysis:** Red blood cells swell and rupture, releasing potassium.
     *   **Electrolyte Imbalance:** Leads to **Hyponatremia** (low sodium), **Hypocalcemia**, and **Hyperkalemia** (high potassium).
-*   **Cause of Death:** The massive release of potassium and hypoxia leads to **[[Ventricular Fibrillation]]**.
+*   **Cause of Death:** The massive release of potassium and hypoxia leads to **Ventricular Fibrillation**.
 
 #### 2. Sea Water (Salt Water) Drowning
 *   **Mechanism:** Sea water is **hypertonic** to blood.
@@ -50,18 +50,18 @@ The mechanism of death depends heavily on the tonicity of the fluid inhaled (Fre
 
 **A. External Findings**
 1.  **Froth:** Presence of **fine, white, lathery froth** at the mouth and nostrils. This is the most characteristic sign. It is produced by the churning of water, air, and mucus during violent respiratory efforts (vital reaction).
-2.  **[[Cutis Anserina]] (Gooseflesh):** Due to spasm of erector pilae muscles caused by cold water.
-3.  **[[Washerwoman's Hands]]:** Bleached, sodden, and wrinkled skin on palms and soles. Appears in 12–24 hours.
-4.  **[[Cadaveric Spasm]]:** Firm grasping of weeds, mud, or grass in the hands. This is a sure sign that the victim was **alive** when entering the water.
+2.  **Cutis Anserina (Gooseflesh):** Due to spasm of erector pilae muscles caused by cold water.
+3.  **Washerwoman's Hands:** Bleached, sodden, and wrinkled skin on palms and soles. Appears in 12–24 hours.
+4.  **Cadaveric Spasm:** Firm grasping of weeds, mud, or grass in the hands. This is a sure sign that the victim was **alive** when entering the water.
 5.  **Hypostasis:** Usually found on the face, upper chest, and extremities (head-down position due to gravity while floating). Can be pinkish due to oxygenated moist air or dissolution of oxygen in cold water.
 
 **B. Internal Findings**
-1.  **Lungs ([[Emphysema Aquosum]]):**
+1.  **Lungs (Emphysema Aquosum):**
     *   **Ballooning:** Lungs are voluminous, cover the pericardium, and bulge out of the chest cavity upon opening.
     *   **Rib Markings:** Indentations of ribs are seen on the lung surface due to over-distension.
     *   **Weight:** Increased (especially in salt water).
     *   **Cut Section:** Exudes copious frothy fluid (edema) and blood.
-2.  **[[Paltauf's Haemorrhages]]:** Large, pale bluish-red subpleural hemorrhages (ecchymoses) usually seen on the lower lobes. Caused by the rupture of alveolar partitions due to increased pressure.
+2.  **Paltauf's Haemorrhages:** Large, pale bluish-red subpleural hemorrhages (ecchymoses) usually seen on the lower lobes. Caused by the rupture of alveolar partitions due to increased pressure.
 3.  **Respiratory Tract:** Trachea and bronchi filled with froth, sand, silt, or aquatic weeds.
 4.  **Stomach:** Presence of water, mud, or vegetation in the stomach is common (swallowed during struggle).
 5.  **Middle Ear:** Hemorrhage in the middle ear and mastoid air cells is a frequent finding (though not specific).
@@ -73,7 +73,7 @@ The mechanism of death depends heavily on the tonicity of the fluid inhaled (Fre
 
 ### Diagnostic Tests
 
-1.  **[[Diatom Test]]:**
+1.  **Diatom Test:**
     *   Diatoms are microscopic unicellular algae with silica shells.
     *   If a person inhales water while alive, diatoms penetrate alveolar walls, enter the circulation, and lodge in distant organs like the **bone marrow** (femur/sternum), brain, and kidneys.
     *   Finding diatoms in the bone marrow is strong evidence of **antemortem drowning**.
@@ -104,4 +104,41 @@ To remember the pathophysiology of **Fresh** vs. **Salt** water:
 **SALT** water makes the lungs **S**odden, **S**tuffed (Pulmonary edema), and the heart **S**tops (Asystole).
 
 ---
-**Previous:** [[Drowning]]  **Next:** [[Dry Drowning]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

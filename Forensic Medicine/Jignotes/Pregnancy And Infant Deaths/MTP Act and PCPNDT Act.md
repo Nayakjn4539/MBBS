@@ -1,16 +1,16 @@
 ---
 status: pending
-tags: [MTP_Act, PCPNDT_Act, Forensic_Medicine, Abortion_Laws, Female_Foeticide, Medical_Ethics, Toxicology_Laws]
+tags: []
 subject: Forensic Medicine
 topic: Pregnancy And Infant Deaths
 up: 167
 ---
 
-# [[Pregnancy And Infant Deaths]] > MTP Act and PCPNDT Act
+# MTP Act and PCPNDT Act
 
 # MEDICAL TERMINATION OF PREGNANCY (MTP) ACT
 
-The [[MTP Act]] was enacted in 1971 and implemented in April 1972 (except J&K) to legalize abortion under specific conditions, primarily to reduce maternal mortality from [[Criminal Abortion]]. It has been significantly amended in **2021**.
+The [[National Family Welfare Program|MTP Act]] was enacted in 1971 and implemented in April 1972 (except J&K) to legalize abortion under specific conditions, primarily to reduce maternal mortality from [[Criminal Abortion]]. It has been significantly amended in **2021**.
 
 ### 1. Indications for MTP
 Pregnancy can be terminated only if the medical practitioner acts in good faith and the case falls under the following grounds.
@@ -57,7 +57,7 @@ According to the MTP Rules, a Registered Medical Practitioner (RMP) must have on
 
 # PRE-CONCEPTION AND PRE-NATAL DIAGNOSTIC TECHNIQUES (PCPNDT) ACT, 1994
 
-**Objective:** To prohibit sex selection before or after conception and to regulate prenatal diagnostic techniques to prevent [[Female Foeticide]].
+**Objective:** To prohibit sex selection before or after conception and to regulate prenatal diagnostic techniques to prevent Female Foeticide.
 
 ### 1. Regulation of Prenatal Diagnostic Techniques
 The Act does not ban ultrasound but regulates it. Prenatal diagnostic techniques (USG, Amniocentesis, Chorionic Villus Sampling) can be conducted **ONLY** for the detection of:
@@ -101,12 +101,12 @@ Offences under this Act are **Cognizable, Non-bailable, and Non-compoundable**.
 
 ### Medicolegal Aspects & Comparison
 
-| Feature | [[MTP Act]] | [[PCPNDT Act]] |
+| Feature | MTP Act | [[National Family Welfare Program\|PCPNDT Act]] |
 | :--- | :--- | :--- |
 | **Primary Goal** | Legalize abortion, reduce maternal mortality. | Prevent sex selection and female foeticide. |
 | **Consent** | Patient (Guardian if minor/mentally ill). Spouse not needed. | Patient's written consent mandatory before procedure. |
 | **Record Keeping** | Kept for **5 years**. | Kept for **2 years**. |
-| **Violation** | Performing illegal abortion ([[Criminal Abortion]]) falls under IPC 312-316. | Violation leads to imprisonment, fine, and erasure of medical registration. |
+| **Violation** | Performing illegal abortion (Criminal Abortion) falls under IPC 312-316. | Violation leads to imprisonment, fine, and erasure of medical registration. |
 | **Professional Misconduct** | Breach of secrecy is misconduct. | Revealing sex of fetus is misconduct. |
 
 **Important Note for Exams:**
@@ -114,4 +114,41 @@ Offences under this Act are **Cognizable, Non-bailable, and Non-compoundable**.
 *   Under PCPNDT, the burden of proof lies on the **accused** (doctor) to prove innocence (that they did not determine the sex).
 
 ---
-**Previous:** [[Abortion (Methods and Complications)]]  **Next:** [[Infanticide]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

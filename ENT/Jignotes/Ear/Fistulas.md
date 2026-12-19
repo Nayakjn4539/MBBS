@@ -1,12 +1,12 @@
 ---
 status: pending
-tags: [Fistula, CSF_Rhinorrhea, Cholesteatoma, Oroantral_Fistula, Branchial_Anomalies, ENT_Emergencies]
+tags: []
 subject: ENT
 topic: Ear
 up: 43
 ---
 
-# [[Ear]] > Fistulas
+# Fistulas
 
 ### **Fistulas in Otorhinolaryngology**
 
@@ -16,31 +16,32 @@ A fistula is an abnormal communication between two epithelialized surfaces. In t
 
 ### **1. Oro-Antral Fistula (OAF)**
 
-An abnormal communication between the [[maxillary sinus]] (antrum) and the [[oral cavity]].
+An abnormal communication between the maxillary sinus (antrum) and the [[oral cavity]].
 
 **Etiology**
 *   **Dental Extraction (Most Common):** Especially of the **upper second premolar or first molar**, as their roots are closely related to the floor of the maxillary sinus.
 *   **Infection:** Apical dental abscess, osteomyelitis of the maxilla.
 *   **Trauma:** Maxillofacial injuries, penetrating wounds.
 *   **Neoplasm:** Malignant tumors of the maxilla eroding the floor.
-*   **Iatrogenic:** Complication of [[Caldwell-Luc operation]] (sublabial incision failure).
+*   **Iatrogenic:** Complication of [[Caldwell-Luc and Antral Washout|Caldwell-Luc operation]] (sublabial incision failure).
 
 **Clinical Features**
 *   **Regurgitation:** Liquids entering the nose while drinking.
-*   **Discharge:** Foul-smelling, purulent discharge (due to secondary [[maxillary sinusitis]]).
+*   **Discharge:** Foul-smelling, purulent discharge (due to secondary maxillary sinusitis).
 *   **Voice Change:** Hyponasality or inability to blow cheeks/play wind instruments (air escapes into the nose).
 *   **Pain:** Over the cheek due to sinusitis.
 *   **Examination:** A probe can be passed from the oral opening into the antrum.
 
 **Treatment**
-| Condition | Management |
-| :--- | :--- |
-| **Recent/Small Fistula** | **Conservative:** Antibiotics, suturing gum margins, avoid nose blowing. |
+
+| Condition                 | Management                                                                                                                                                                                                                   |
+| :------------------------ | :--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **Recent/Small Fistula**  | **Conservative:** Antibiotics, suturing gum margins, avoid nose blowing.                                                                                                                                                     |
 | **Chronic/Large Fistula** | **Surgical Repair:** <br>1. **Buccal flap** or **Palatal flap** advancement.<br>2. **Caldwell-Luc operation:** Often required to remove diseased mucosa/foreign body/tooth root and create a nasoantral window for drainage. |
-| **Malignancy** | **Dental Obturator:** Used to close the defect and allow observation of the cavity. |
+| **Malignancy**            | **Dental Obturator:** Used to close the defect and allow observation of the cavity.                                                                                                                                          |
 
 **Clinical Implication:**
-If an [[oroantral fistula]] is present, the patient cannot generate negative pressure in the mouth (difficulty drinking through a straw) or positive pressure (difficulty blowing balloons).
+If an oroantral fistula is present, the patient cannot generate negative pressure in the mouth (difficulty drinking through a straw) or positive pressure (difficulty blowing balloons).
 
 ---
 
@@ -50,11 +51,11 @@ A fistula between the subarachnoid space and the nasal cavity/paranasal sinuses.
 
 **Classification & Etiology**
 1.  **Traumatic (Most Common):**
-    *   **Accidental:** Head injuries, [[temporal bone fracture]].
+    *   **Accidental:** Head injuries, temporal bone fracture.
     *   **Iatrogenic:** [[Functional Endoscopic Sinus Surgery]] (FESS), hypophysectomy, skull base surgery.
 2.  **Non-Traumatic:**
     *   **Tumors:** Locally destructive tumors.
-    *   **Congenital:** [[Encephalocele]].
+    *   **Congenital:** Encephalocele.
     *   **Idiopathic:** Benign intracranial hypertension.
 
 **Common Sites of Leak**
@@ -86,15 +87,15 @@ A fistula between the subarachnoid space and the nasal cavity/paranasal sinuses.
 *   **Site:** Most commonly the **Horizontal (Lateral) Semicircular Canal**.
 *   **Cause:** Erosion by [[cholesteatoma]] (Chronic Otitis Media - Squamous type).
 *   **Symptoms:** Transient vertigo induced by pressure changes (e.g., cleaning the ear, tragal pressure).
-*   **Diagnosis:** **Positive [[Fistula Test]]** (nystagmus and vertigo induced by pneumatic otoscopy).
+*   **Diagnosis:** **Positive Fistula Test** (nystagmus and vertigo induced by pneumatic otoscopy).
 *   **Treatment:** Mastoidectomy (Matrix of cholesteatoma over the fistula is carefully managed).
 
 **B. Perilymph Fistula**
 *   **Definition:** Abnormal communication between the [[inner ear]] fluids (perilymph) and the [[middle ear]].
-*   **Sites:** [[Oval window]] or [[Round window]].
+*   **Sites:** Oval window or Round window.
 *   **Causes:**
     *   **Trauma:** Barotrauma (diving/flying), head injury, acoustic trauma.
-    *   **Iatrogenic:** Complication of [[stapedectomy]].
+    *   **Iatrogenic:** Complication of stapedectomy.
     *   **Congenital:** Hyrtl's fissure (tympanomeningeal hiatus).
 *   **Clinical Features:** Fluctuating SNHL and vertigo.
 *   **Hennebert’s Sign:** Positive fistula test *without* a bony fistula (seen in syphilis or adhesions).
@@ -106,9 +107,9 @@ A fistula between the subarachnoid space and the nasal cavity/paranasal sinuses.
 | Type | Pathogenesis | Clinical Features |
 | :--- | :--- | :--- |
 | **Preauricular Sinus/Fistula** | Imperfect fusion of auricular hillocks (1st and 2nd arch). | Pit usually near the root of the helix/tragus. May get infected. Lined by squamous epithelium. |
-| **Collaural Fistula** | 1st Branchial Cleft anomaly. | Track connects the neck (angle of mandible) to the [[external auditory canal]]. Passes through the [[parotid gland]] near the facial nerve. |
-| **Branchial Fistula** | 2nd Branchial Cleft anomaly (most common). | External opening at the anterior border of the [[sternocleidomastoid muscle]]. Tract runs between internal and external carotid arteries. |
-| **Thyroglossal Fistula** | Rupture/Infection of a [[thyroglossal cyst]]. | Midline neck opening. Tract moves up with swallowing and tongue protrusion. |
+| **Collaural Fistula** | 1st Branchial Cleft anomaly. | Track connects the neck (angle of mandible) to the external auditory canal. Passes through the parotid gland near the facial nerve. |
+| **Branchial Fistula** | 2nd Branchial Cleft anomaly (most common). | External opening at the anterior border of the sternocleidomastoid muscle. Tract runs between internal and external carotid arteries. |
+| **Thyroglossal Fistula** | Rupture/Infection of a thyroglossal cyst. | Midline neck opening. Tract moves up with swallowing and tongue protrusion. |
 
 > [!warning] Diagram Alert
 > Draw a diagram of the neck showing locations of preauricular (ear), branchial (lateral neck), and thyroglossal (midline) fistulas.
@@ -131,7 +132,7 @@ A fistula between the subarachnoid space and the nasal cavity/paranasal sinuses.
 
 ### **6. Other Specific Fistulas**
 
-*   **Frontocutaneous Fistula:** Complication of acute [[frontal sinusitis]] or osteomyelitis ([[Pott's puffy tumor]]). Pus discharges through a fistula in the upper eyelid or forehead.
+*   **Frontocutaneous Fistula:** Complication of acute frontal sinusitis or osteomyelitis (Pott's puffy tumor). Pus discharges through a fistula in the upper eyelid or forehead.
 *   **Tracheocutaneous Fistula:** A persistent opening between the trachea and skin following decannulation of a long-standing tracheostomy.
 
 ---
@@ -147,4 +148,41 @@ A fistula between the subarachnoid space and the nasal cavity/paranasal sinuses.
     *   **3rd:** Pyriform sinus.
 
 ---
-**Previous:** [[Acoustic Neuroma and CPA Tumors]]  **Next:** [[Hearing Aids and Cochlear Implants]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

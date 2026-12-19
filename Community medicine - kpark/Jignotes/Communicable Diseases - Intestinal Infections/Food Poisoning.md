@@ -1,12 +1,10 @@
 ---
 status: pending
-tags: [FoodPoisoning, Salmonella, Staphylococcus, Botulism, PublicHealth, CommunicableDiseases, Gastroenteritis]
+tags: []
 subject: Community medicine - kpark
 topic: Communicable Diseases - Intestinal Infections
 up: 59
 ---
-
-# [[Communicable Diseases - Intestinal Infections]] > Food Poisoning
 
 # Food Poisoning
 
@@ -14,14 +12,14 @@ up: 59
 Food poisoning is an acute gastroenteritis caused by the ingestion of food or drink contaminated with either living bacteria or their toxins, or inorganic chemical substances and poisons derived from plants and animals. It is characterized by:
 1.  History of ingestion of a common food.
 2.  Attack of many persons at the same time.
-3.  Similarity of signs and symptoms in the majority of cases [[epidemic]].,
+3.  Similarity of signs and symptoms in the majority of cases epidemic.,
 
 ---
 
 ### Classification
 1.  **Non-bacterial:** Chemical poisoning (fertilizers, pesticides, heavy metals), Mushroom poisoning (Amanita phylloides), Solanine (sprouting potatoes).
 2.  **Bacterial:**
-    *   **Infective:** Multiplication of organisms in the host (e.g., [[Salmonella]]).
+    *   **Infective:** Multiplication of organisms in the host (e.g., [[Enteric Fever|Salmonella]]).
     *   **Toxic:** Ingestion of preformed toxin (e.g., [[Staphylococcus aureus]], [[Clostridium botulinum]]).
 
 ---
@@ -62,8 +60,8 @@ Food poisoning is an acute gastroenteritis caused by the ingestion of food or dr
 4.  **Environmental Study:** Inspection of kitchen, food handlers (for boils, nasal discharge, carrier state).
 5.  **Data Analysis:** Calculate **Food-Specific Attack Rates** to identify the vehicle of transmission.
 
-**> [!warning] Diagram Alert
-> Epidemic Curve**
+> [!warning] Diagram Alert
+> Epidemic Curve
 *Draw a "Point Source Epidemic Curve" (Steep rise, sharp peak, rapid decline within one incubation period).*
 
 ---
@@ -80,12 +78,12 @@ Food poisoning is an acute gastroenteritis caused by the ingestion of food or dr
 ---
 
 ### Treatment
-1.  **Rehydration:** The mainstay is fluid replacement using [[Oral Rehydration Solution]] (ORS) or IV fluids if dehydration is severe.
+1.  **Rehydration:** The mainstay is fluid replacement using [[Acute Diarrhoeal Diseases|Oral Rehydration Solution]] (ORS) or IV fluids if dehydration is severe.
 2.  **Symptomatic:** Antiemetics for vomiting.
 3.  **Antibiotics:** generally **not** required for self-limiting cases (Staph, B. cereus). Used in severe Salmonella or Shigella infections.
 4.  **Botulism Specific:**
     *   **Polyvalent Antitoxin** (50,000 – 100,000 units IV) immediately.
-    *   [[Guanidine hydrochloride]] (oral) to reverse neuromuscular block.
+    *   Guanidine hydrochloride (oral) to reverse neuromuscular block.
     *   Respiratory support (ventilator).
 
 ---
@@ -110,4 +108,41 @@ Food poisoning is an acute gastroenteritis caused by the ingestion of food or dr
 **4. Surveillance:** Periodic sampling of food establishments.
 
 ---
-**Previous:** [[Typhoid and Paratyphoid Fever]]  **Next:** [[Amoebiasis]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

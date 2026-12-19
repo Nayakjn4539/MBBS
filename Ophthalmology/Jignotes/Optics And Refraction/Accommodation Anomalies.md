@@ -1,16 +1,14 @@
 ---
 status: pending
-tags: [Accommodation, Presbyopia, Cycloplegia, Pseudomyopia, Refraction, Ophthalmology, Ciliary_Muscle, Optics]
+tags: []
 subject: Ophthalmology
 topic: Optics And Refraction
 up: 34
 ---
 
-# [[Optics And Refraction]] > Accommodation Anomalies
-
 # Accommodation Anomalies
 
-[[Accommodation]] is the mechanism by which the eye changes its refractive power to focus on near objects. This process primarily involves the contraction of the [[Ciliary Muscle]], relaxation of the [[Zonules]], and an increase in the curvature of the [[Crystalline Lens]] (Helmholtz theory).
+[[Accommodation]] is the mechanism by which the eye changes its refractive power to focus on near objects. This process primarily involves the contraction of the [[Uveal Tract#Ciliary Muscle|Ciliary Muscle]], relaxation of the Zonules, and an increase in the curvature of the Crystalline Lens (Helmholtz theory).
 
 Anomalies of accommodation can be classified into physiological (Presbyopia) and pathological conditions (Insufficiency, Paralysis, and Spasm).
 
@@ -24,7 +22,7 @@ Anomalies of accommodation can be classified into physiological (Presbyopia) and
 
 **Pathophysiology:**
 *   **Lens Sclerosis:** Progressive increase in size and hardness (sclerosis) of the lens substance, making it less moldable.
-*   **Capsular Changes:** Decrease in the elasticity of the [[Lens Capsule]].
+*   **Capsular Changes:** Decrease in the elasticity of the Lens Capsule.
 *   **Muscle Weakness:** Age-related decline in ciliary muscle power.
 
 **Clinical Features:**
@@ -32,7 +30,7 @@ Anomalies of accommodation can be classified into physiological (Presbyopia) and
 *   **Symptoms:**
     *   Difficulty reading small print (threading a needle), initially worse in dim light.
     *   **Asthenopia:** Eye strain, frontal headache, and fatigue after near work.
-    *   **Intermittent Diplopia:** Due to disturbed relationship between accommodation and [[Convergence]].
+    *   **Intermittent Diplopia:** Due to disturbed relationship between accommodation and Convergence.
     *   Receding Near Point: The patient tends to hold reading material farther away.
 
 **Treatment:**
@@ -85,13 +83,13 @@ Anomalies of accommodation can be classified into physiological (Presbyopia) and
     *   Neurosyphilis, Diabetes, Alcoholism.
     *   Cerebral or meningeal diseases.
 3.  **Neurological:**
-    *   [[Third Nerve Palsy]] (Oculomotor nerve): Lesions affecting the Edinger-Westphal nucleus or nerve trunk.
+    *   Third Nerve Palsy (Oculomotor nerve): Lesions affecting the Edinger-Westphal nucleus or nerve trunk.
     *   Trauma to the ciliary ganglion.
     *   **Adie's Tonic Pupil:** Segmental palsy with light-near dissociation.
 
 **Clinical Features:**
-*   **Blurring of Near Vision:** Most marked in [[Emmetropia]] and [[Hypermetropia]]. Myopes may notice less difficulty.
-*   **Photophobia (Glare):** Due to associated pupil dilation ([[Mydriasis]]).
+*   **Blurring of Near Vision:** Most marked in Emmetropia and Hypermetropia. Myopes may notice less difficulty.
+*   **Photophobia (Glare):** Due to associated pupil dilation (Mydriasis).
 *   **Micropsia:** Objects appear smaller.
 *   Receding near point and loss of accommodation range.
 
@@ -103,11 +101,11 @@ Anomalies of accommodation can be classified into physiological (Presbyopia) and
 ---
 
 ### 4. Spasm of Accommodation
-**Definition:** Exertion of abnormally excessive accommodation by the ciliary muscle. Also referred to as **[[Pseudomyopia]]**.
+**Definition:** Exertion of abnormally excessive accommodation by the ciliary muscle. Also referred to as **Pseudomyopia**.
 
 **Etiology:**
 1.  **Drug-Induced:**
-    *   Strong **[[Miotics]]** (e.g., Echothiophate, Pilocarpine, Physostigmine).
+    *   Strong **Miotics** (e.g., Echothiophate, Pilocarpine, Physostigmine).
     *   Excessive use of cholinergic agents.
 2.  **Spontaneous/Functional:**
     *   Excessive near work in unfavorable conditions (bad lighting, poor posture).
@@ -115,13 +113,13 @@ Anomalies of accommodation can be classified into physiological (Presbyopia) and
     *   Anxiety, hysteria, or mental stress.
 
 **Clinical Features:**
-*   **Defective Distant Vision:** The eye is locked in a focused state for near, mimicking [[Myopia]] (Pseudomyopia).
+*   **Defective Distant Vision:** The eye is locked in a focused state for near, mimicking Myopia (Pseudomyopia).
 *   **Asthenopia:** Severe frontal headache and eye pain.
 *   **Macropsia:** Objects appear larger.
 *   **Miosis:** Pupil constriction is often associated.
 
 **Diagnosis:**
-*   **Cycloplegic Refraction:** Essential to differentiate from true myopia. Under [[Atropine]], the spasm relaxes, revealing the true refractive state (often emmetropia or hypermetropia).
+*   **Cycloplegic Refraction:** Essential to differentiate from true myopia. Under Atropine, the spasm relaxes, revealing the true refractive state (often emmetropia or hypermetropia).
 
 **Treatment:**
 *   **Cycloplegics:** Relax the ciliary muscle (e.g., Atropine ointment or drops for a few weeks).
@@ -144,4 +142,41 @@ Anomalies of accommodation can be classified into physiological (Presbyopia) and
 "**M**iotics **M**ake **M**yopia" (Miotics cause spasm $\rightarrow$ Pseudomyopia).
 
 ---
-**Previous:** [[Anisometropia]]  **Next:** [[Contact Lenses]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

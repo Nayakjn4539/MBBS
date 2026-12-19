@@ -1,26 +1,24 @@
 ---
 status: pending
-tags: [yellow_fever, zoonoses, arbovirus, 17D_vaccine, international_health_regulations, aedes_aegypti, communicable_diseases]
+tags: []
 subject: Community medicine - kpark
 topic: Communicable Diseases - Zoonoses
 up: 73
 ---
 
-# [[Communicable Diseases - Zoonoses]] > Yellow Fever
-
-# **Yellow Fever**
+# Yellow Fever
 
 ### **1. Epidemiological Determinants**
 
 *   **Definition:** It is an acute viral hemorrhagic zoonotic disease caused by a Group B arbovirus.
 *   **Agent Factor:**
-    *   **Agent:** [[Flavivirus fibricus]] (family Togaviridae/Flaviviridae).
+    *   **Agent:** Flavivirus fibricus (family Togaviridae/Flaviviridae).
     *   **Characteristics:** It is an RNA virus. It is pantropic (affects multiple tissues) and viscerotropic (affects organs).
 *   **Reservoir of Infection:**
     *   **Forest Areas:** Monkeys and forest mosquitoes.
     *   **Urban Areas:** Man and *Aedes aegypti* mosquitoes.
 *   **Vector:**
-    *   **Urban:** [[Aedes aegypti]].
+    *   **Urban:** [[Medical Entomology Mosquitoes|Aedes aegypti]].
     *   **Jungle/Forest:** *Aedes africanus* (Africa), *Haemagogus* (Americas).
     *   **Extrinsic Incubation Period:** 8–12 days in the mosquito.
     *   **Infectivity:** Once infected, the mosquito remains infective for life. Transovarial transmission occurs in mosquitoes.
@@ -41,7 +39,7 @@ up: 73
 *   **Clinical Spectrum:** varies from subclinical to severe.
 *   **Severe Cases:**
     *   **Onset:** Sudden onset of fever, chills, headache, backache, and nausea.
-    *   **Hemorrhagic Manifestations:** Epistaxis, melena, and the characteristic [[Black Vomit]] (hematemesis).
+    *   **Hemorrhagic Manifestations:** Epistaxis, melena, and the characteristic Black Vomit (hematemesis).
     *   **Organ Failure:** Jaundice (hepatic involvement) and Albuminuria/Anuria (renal failure).
     *   **Case Fatality Rate:** Can reach **80%** in severe cases.
 
@@ -64,7 +62,7 @@ Immunization is the most effective control strategy.
 
 | Feature | Description |
 | :--- | :--- |
-| **Type** | [[Live Attenuated Vaccine]] (Freeze-dried). |
+| **Type** | Live Attenuated Vaccine (Freeze-dried). |
 | **Strain** | **17D Strain** (grown in chick embryo). |
 | **Dose** | **0.5 ml**. |
 | **Route** | **Subcutaneous** (Insertion of Deltoid). |
@@ -118,4 +116,41 @@ Yellow fever is a notifiable disease under IHR.
 > Flowchart showing the Jungle cycle (Monkey-Mosquito) vs Urban Cycle (Man-Mosquito) transmission
 
 ---
-**Previous:** [[Rabies]]  **Next:** [[Japanese Encephalitis (Zoonotic aspect)]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

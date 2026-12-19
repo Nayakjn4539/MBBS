@@ -5,20 +5,19 @@ subject: ENT
 topic: Larynx
 up: 134
 ---
-
-# [[Larynx]] > Vocal Cord Palsies
+# Vocal Cord Palsies
 
 # Vocal Cord Paralysis
 
-[[Vocal cord paralysis]] refers to the immobility of the true vocal cord resulting from the disruption of motor innervation to the laryngeal musculature. It is a sign of an underlying disease rather than a diagnosis in itself.
+[[Vocal Cord Palsies#Vocal Cord Paralysis|Vocal cord paralysis]] refers to the immobility of the true vocal cord resulting from the disruption of motor innervation to the laryngeal musculature. It is a sign of an underlying disease rather than a diagnosis in itself.
 
 ## Relevant Anatomy and Physiology
 
-The [[larynx]] is innervated by the [[vagus nerve]] (CN X) through two main branches:
+The larynx is innervated by the vagus nerve (CN X) through two main branches:
 
 1.  **Superior Laryngeal Nerve (SLN):**
     *   **Internal branch:** Sensory supply to the supraglottis (above vocal cords).
-    *   **External branch:** Motor supply to the [[cricothyroid muscle]] (tensor of the vocal cord).
+    *   **External branch:** Motor supply to the cricothyroid muscle (tensor of the vocal cord).
 2.  **Recurrent Laryngeal Nerve (RLN):**
     *   Supplies all intrinsic muscles of the larynx **except** the cricothyroid.
     *   Provides sensory supply to the glottis and subglottis.
@@ -34,8 +33,8 @@ The resting position of the paralyzed cord aids in localizing the lesion:
 
 | Position | Distance from Midline | Clinical Significance |
 | :--- | :--- | :--- |
-| **Median** | Midline | Phonation; also seen in [[Recurrent Laryngeal Nerve Paralysis]] |
-| **Paramedian** | 1.5 mm | Strong whisper; seen in [[Recurrent Laryngeal Nerve Paralysis]] |
+| **Median** | Midline | Phonation; also seen in Recurrent Laryngeal Nerve Paralysis |
+| **Paramedian** | 1.5 mm | Strong whisper; seen in Recurrent Laryngeal Nerve Paralysis |
 | **Intermediate (Cadaveric)** | 3.5 mm | Neutral position; seen in **Combined (Complete) Paralysis** (RLN + SLN) |
 | **Gentle Abduction** | 7 mm | Quiet respiration |
 | **Full Abduction** | 9.5 mm | Deep inspiration |
@@ -55,7 +54,7 @@ The causes can be Supranuclear, Nuclear, or Peripheral (High Vagal or Low Vagal)
 *   **Iatrogenic/Surgical:** Thyroidectomy (most common for bilateral), anterior cervical spine surgery, cardiac surgery, skull base surgery.
 *   **Idiopathic:** Often viral etiology (HSV, EBV); diagnosis of exclusion.
 *   **Trauma:** Intubation, neck trauma.
-*   **Neurological:** Stroke, [[Arnold-Chiari malformation]] (in children), [[Amyotrophic Lateral Sclerosis]].
+*   **Neurological:** Stroke, [[Hydrocephalus|Arnold-Chiari malformation]] (in children), [[Amyotrophic Lateral Sclerosis]].
 
 > **Clinical Implication:** **Ortner’s Syndrome (Cardiovocal Syndrome):** Left RLN palsy caused by left atrial enlargement (e.g., in mitral stenosis) compressing the nerve against the aorta.
 
@@ -75,7 +74,7 @@ This is the most common form of vocal cord palsy.
 *   **Management:**
     *   **Conservative:** Wait and watch for 6–12 months for spontaneous recovery or compensation by the healthy cord.
     *   **Speech Therapy:** To optimize voice production.
-    *   **Surgery (if no recovery):** [[Thyroplasty Type I]] (Medialization) or injection laryngoplasty.
+    *   **Surgery (if no recovery):** Thyroplasty Type I (Medialization) or injection laryngoplasty.
 
 ### 2. Bilateral Recurrent Laryngeal Nerve Paralysis (Bilateral Abductor Palsy)
 This is a life-threatening condition due to airway compromise.
@@ -88,13 +87,13 @@ This is a life-threatening condition due to airway compromise.
 *   **Management:**
     *   **Emergency:** [[Tracheostomy]] to secure the airway.
     *   **Definitive (to improve airway):**
-        *   **Lateralization procedures:** [[Cordectomy]] (laser), [[Arytenoidectomy]], or [[Thyroplasty Type II]] (Lateralization).
+        *   **Lateralization procedures:** Cordectomy (laser), Arytenoidectomy, or Thyroplasty Type II (Lateralization).
         *   *Note:* Improving the airway usually worsens the voice.
 
 ### 3. Superior Laryngeal Nerve (SLN) Paralysis
 Usually occurs with high vagal lesions. Isolated lesions are rare.
 
-*   **Defect:** Paralysis of [[cricothyroid muscle]] (loss of tension) and anesthesia of supraglottis.
+*   **Defect:** Paralysis of cricothyroid muscle (loss of tension) and anesthesia of supraglottis.
 *   **Signs:**
     *   **Askew Glottis:** Posterior commissure deviates to the *paralyzed* side; anterior commissure rotates to the *healthy* side.
     *   **Wavy Cord:** The paralyzed cord appears bowed or wavy due to loss of tension.
@@ -106,7 +105,7 @@ Usually occurs with high vagal lesions. Isolated lesions are rare.
 ### 4. Combined (Complete) Paralysis
 Involves both RLN and SLN (High Vagal Palsy).
 
-*   **Etiology:** Skull base tumors (e.g., [[Glomus jugulare]], [[Nasopharyngeal carcinoma]]), brainstem lesions.
+*   **Etiology:** Skull base tumors (e.g., Glomus jugulare, [[Nasopharyngeal carcinoma]]), brainstem lesions.
 *   **Cord Position:** **Cadaveric (Intermediate)** position (3.5 mm from midline).
 *   **Symptoms:**
     *   **Voice:** **Aphonia** or severe breathiness (severe glottic incompetence).
@@ -114,7 +113,7 @@ Involves both RLN and SLN (High Vagal Palsy).
     *   **Cough:** Ineffective (bovine cough).
 *   **Management:**
     *   **Unilateral:** Medialization procedures (Thyroplasty Type I).
-    *   **Bilateral:** Tracheostomy (for airway) + [[Epiglottopexy]] or vocal cord plication (to prevent aspiration), or [[Tracheoesophageal diversion]].
+    *   **Bilateral:** Tracheostomy (for airway) + Epiglottopexy or vocal cord plication (to prevent aspiration), or Tracheoesophageal diversion.
 
 ---
 
@@ -145,8 +144,8 @@ Surgical intervention is generally termed **Phonosurgery** or **Laryngeal Framew
 | :--- | :--- | :--- |
 | **Type I** | **Medialization** (inward displacement) | Unilateral vocal cord paralysis (Adductor palsy) to improve voice. |
 | **Type II** | **Lateralization** (outward displacement) | Bilateral abductor paralysis (to improve airway). |
-| **Type III** | **Shortening** (Relaxation) | To lower pitch (e.g., [[Puberphonia]], Gender reassignment female-to-male). |
-| **Type IV** | **Lengthening** (Tensioning) | To raise pitch (e.g., [[Androphonia]], Gender reassignment male-to-female). |
+| **Type III** | **Shortening** (Relaxation) | To lower pitch (e.g., Puberphonia, Gender reassignment female-to-male). |
+| **Type IV** | **Lengthening** (Tensioning) | To raise pitch (e.g., Androphonia, Gender reassignment male-to-female). |
 
 ### Mnemonic for Thyroplasty
 *   **M**edialization (Type I)
@@ -160,9 +159,42 @@ Surgical intervention is generally termed **Phonosurgery** or **Laryngeal Framew
 *   **Arytenoid Adduction:** Used with Type I thyroplasty to close the posterior glottic gap.
 *   **Kashima’s Operation:** Endoscopic posterior cordectomy (laser) for bilateral abductor palsy to widen the airway.
 *   **Woodman's Operation:** External arytenoidectomy for bilateral abductor palsy.
-
 ---
-tags: #Vocal cord paralysis #Recurrent Laryngeal Nerve #Superior Laryngeal Nerve #Thyroplasty #Larynx #ENT #Stridor #Hoarseness
 
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
 ---
-**Previous:** [[Reinke's Edema and Contact Ulcers]]  **Next:** [[Benign Tumors and Papillomatosis]]

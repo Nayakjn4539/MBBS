@@ -1,12 +1,13 @@
 ---
 status: pending
-tags: [Cost_Effectiveness_Analysis, Health_Economics, Health_Planning, QALY, DALY, DOTS, Cost_Benefit_Analysis]
+tags:
+  - shifttomain
 subject: Community Medicine
 topic: CONCEPT OF HEALTH & DISEASES
 up: 14
 ---
 
-# [[CONCEPT OF HEALTH & DISEASES]] > Cost effectiveness analysis in health
+# Cost effectiveness analysis in health
 
 # Cost Effectiveness Analysis (CEA) in Health
 
@@ -18,16 +19,16 @@ It answers the question: *"Which programme among several alternatives will be mo
 ### Key Features
 *   **Input Measurement:** Costs are measured in monetary terms (Rupees, Dollars, etc.).
 *   **Output Measurement:** Benefits/Outcomes are measured in **natural units** or physical units, such as:
-    *   Number of [[lives saved]].
+    *   Number of lives saved.
     *   Number of cases prevented/cured.
     *   Years of life gained.
     *   Number of days free from disease.
 *   **Goal:** To identify the intervention that achieves the desired objective at the lowest cost, or achieves the maximum benefit for a fixed budget.
 
 ### Unit of Measurement
-Unlike [[Cost Benefit Analysis]], where the outcome is money, CEA uses specific health indicators. The most comprehensive indicators used in CEA are:
-*   **[[QALY]]** (Quality Adjusted Life Years) gained.
-*   **[[DALY]]** (Disability Adjusted Life Years) averted.
+Unlike Cost Benefit Analysis, where the outcome is money, CEA uses specific health indicators. The most comprehensive indicators used in CEA are:
+*   **[[Human Development Index and PQLI|QALY]]** (Quality Adjusted Life Years) gained.
+*   **[[Indicators of Health|DALY]]** (Disability Adjusted Life Years) averted.
 
 ### The Cost-Effectiveness Ratio (CER)
 The efficiency of a program is often expressed as a ratio:
@@ -64,11 +65,11 @@ $$ \text{Cost Effectiveness Ratio} = \frac{\text{Cost of Alternative (Monetary)}
 
 ### Clinical Relevance & Examples
 
-*   **[[Tuberculosis Control]]:**
+*   **Tuberculosis Control:**
     A classic example of CEA is the comparison between **[[DOTS]]** (Directly Observed Treatment, Short-course) and conventional TB treatment. Studies showed that DOTS was 2.4 to 4.2 times more cost-effective than conventional treatment. It was cheaper for the health system and the patient while producing higher cure rates.
 
 *   **Child Survival Strategies:**
-    Comparing **[[Immunization]]** vs. Curative treatment.
+    Comparing **Immunization** vs. Curative treatment.
     *   *Alternative A (Immunization):* Rs. 25,000 spent saves 100 lives -> Cost per life saved = **Rs. 250**.
     *   *Alternative B (Curative):* Rs. 25,000 spent saves 15 lives -> Cost per life saved = **Rs. 1667**.
     *   *Conclusion:* Immunization is more cost-effective.
@@ -84,4 +85,41 @@ To remember the difference between **CBA** and **CEA**:
 *   **C**ost **E**ffectiveness Analysis = Output is the **Effect** on health (Lives/Cures).
 
 ---
-**Previous:** [[Healthy lifestyles]]  **Next:** [[Community diagnosis is the first step towards community health action]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

@@ -1,12 +1,12 @@
 ---
 status: pending
-tags: [health_statistics, census, vital_registration, sample_registration_system, SRS, disease_notification, hospital_records, community_medicine]
+tags: []
 subject: Community Medicine
 topic: HEALTH INFORMATION & BASIC MEDICAL STATISTICS
 up: 371
 ---
 
-# [[HEALTH INFORMATION & BASIC MEDICAL STATISTICS]] > Sources & uses of statistical health information
+# Sources & uses of statistical health information
 
 ### Uses of Health Information (Statistics)
 
@@ -28,26 +28,26 @@ The major uses include,,:
 The requirements vary by administrative level, but the following are the primary sources of statistical data,:
 
 #### 1. [[Census]]
-*   **Definition:** The total process of collecting, compiling, and publishing demographic, economic, and social data pertaining to all persons in a country at a specified time,.
+*   **Definition:** The total process of collecting, compiling, and publishing demographic, economic, and social data pertaining to all persons in a country at a specified time.
 *   **Frequency:** Conducted every **10 years** in India.
 *   **Key Data:** Total population, age and sex distribution, literacy, social/economic characteristics.
 *   **Legal Basis:** The Census Act of 1948.
 *   **Limitation:** Full results are usually not available quickly.
 
 #### 2. [[Registration of Vital Events]]
-*   **Concept:** Unlike the intermittent census, this keeps a continuous check on demographic changes (births, deaths, marriages),.
+*   **Concept:** Unlike the intermittent census, this keeps a continuous check on demographic changes (births, deaths, marriages).
 *   **Legal Framework:** **The Central Births and Deaths Registration Act, 1969** makes registration compulsory. Time limit is usually **21 days** for births and deaths.
 *   **Challenges:** In developing countries, civil registration is often defective or incomplete.
 
-#### 3. [[Sample Registration System (SRS)]]
-*   **Purpose:** To provide reliable estimates of birth and death rates at state and national levels since civil registration is often deficient,.
+#### 3. [[Sources of Health Information|Sample Registration System (SRS)]]
+*   **Purpose:** To provide reliable estimates of birth and death rates at state and national levels since civil registration is often deficient.
 *   **Mechanism:** It is a **dual-record system**:
     1.  Continuous enumeration by a part-time enumerator.
     2.  Independent survey every 6 months by a supervisor.
     *   The results are matched and verified to minimize errors.
 
 #### 4. Notification of Diseases
-*   **Purpose:** Primary purpose is the prevention and/or control of disease. It provides early warning of outbreaks,.
+*   **Purpose:** Primary purpose is the prevention and/or control of disease. It provides early warning of outbreaks.
 *   **Coverage:** Lists vary by country. Under **International Health Regulations (IHR)**, diseases like Cholera, Plague, and Yellow Fever are notifiable to WHO.
 *   **Limitation:** suffers from under-reporting; covers only a small part of total sickness (mostly acute); atypical/subclinical cases are missed.
 
@@ -71,9 +71,9 @@ The requirements vary by administrative level, but the following are the primary
 *   Surveillance systems provide data on the occurrence and distribution of disease, often using **sentinel surveillance** to identify missing cases and supplement notified cases.
 
 #### 9. Population Surveys
-*   Used when routine statistics are inadequate. They can evaluate health status, investigate factors affecting health, or assess administration of services,.
+*   Used when routine statistics are inadequate. They can evaluate health status, investigate factors affecting health, or assess administration of services.
 *   **Types:** Health interview (face-to-face) survey, Health examination survey, Health records survey, Mailed questionnaire.
-*   **Example:** [[National Family Health Survey (NFHS)]].
+*   **Example:** National Family Health Survey (NFHS).
 
 #### 10. Other Sources
 *   **Environmental Health Data:** Pollution, water, housing.
@@ -105,4 +105,41 @@ The requirements vary by administrative level, but the following are the primary
 *(A diagram showing a floating iceberg where the tip represents "Diagnosed/Hospitalized cases" (Hospital Records) and the submerged portion represents "Undiagnosed/Subclinical cases" (Detected via Surveys), emphasizing the limitations of hospital data)*
 
 ---
-**Previous:** [[Chi Square test & Uses]]  **Next:** [[Census]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

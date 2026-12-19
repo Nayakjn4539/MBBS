@@ -1,12 +1,12 @@
 ---
 status: pending
-tags: [health_care_delivery_system, three_tier_system, primary_health_centre, community_health_centre, national_health_mission, ayushman_bharat, public_private_partnership, ASHA, IPHS]
+tags: []
 subject: Community Medicine
 topic: HEALTH CARE OF THE COMMUNITY
 up: 439
 ---
 
-# [[HEALTH CARE OF THE COMMUNITY]] > Discuss the three-tier system of Health Care Delivery of your state. What are the reforms made to give better service to people? Discuss the role of Private Partner Partnership (PPP) in efficient delivery of health services.
+# Discuss the three-tier system of Health Care Delivery of your state. What are the reforms made to give better service to people? Discuss the role of Private Partner Partnership (PPP) in efficient delivery of health services.
 
 ### Three-Tier System of Health Care Delivery
 
@@ -17,14 +17,14 @@ In India, the health care delivery system is organized based on the recommendati
 
 #### 1. Primary Level of Health Care
 This is the **first level of contact** between the individual/community and the health system. It brings health care as close as possible to where people live and work.
-*   **Focus:** [[Primary Health Care]] (preventive, promotive, and basic curative services).
+*   **Focus:** [[Primary Health Care#Primary Health Care|Primary Health Care]] (preventive, promotive, and basic curative services).
 *   **Infrastructure:**
-    *   **[[Sub-Centre]] (SC):** The most peripheral outpost.
+    *   **[[Levels of Health Care|Sub-Centre]] (SC):** The most peripheral outpost.
         *   **Population Norm:** 1 per 5,000 (Plains); 1 per 3,000 (Hilly/Tribal areas).
         *   **Staff:** 3 (Health Worker Female/ANM, Health Worker Male, Voluntary worker).
         *   **Function:** MCH, Family planning, Immunization, Disease surveillance.
         *   *Update:* Now being upgraded to **Health and Wellness Centres (HWCs)**.
-    *   **[[Primary Health Centre]] (PHC):** The first contact point with a qualified Medical Officer.
+    *   **Primary Health Centre (PHC):** The first contact point with a qualified Medical Officer.
         *   **Population Norm:** 1 per 30,000 (Plains); 1 per 20,000 (Hilly/Tribal areas).
         *   **Staff:** Minimum 15 (includes Medical Officer, Lab Tech, Pharmacist).
         *   **Beds:** 4–6 beds.
@@ -33,11 +33,11 @@ This is the **first level of contact** between the individual/community and the 
 #### 2. Secondary Level of Health Care
 This is the **First Referral Level**. It deals with more complex health problems that cannot be handled at the primary level.
 *   **Infrastructure:**
-    *   **[[Community Health Centre]] (CHC):**
+    *   **Community Health Centre (CHC):**
         *   **Population Norm:** 1 per 1,20,000 (Plains); 1 per 80,000 (Hilly/Tribal areas).
         *   **Staff:** 30–31 (includes 4 Specialists: Surgeon, Physician, OBG, Paediatrician).
         *   **Beds:** 30 beds.
-        *   **Function:** Acts as a referral center for 4 PHCs. Provides specialist care, X-ray, Lab, and Emergency services. Function as [[First Referral Units]] (FRUs).
+        *   **Function:** Acts as a referral center for 4 PHCs. Provides specialist care, X-ray, Lab, and Emergency services. Function as [[Levels of Health Care\|First Referral Units]] (FRUs).
     *   **District Hospitals (DH):** Provide comprehensive secondary care at the district level.
 
 #### 3. Tertiary Level of Health Care
@@ -60,15 +60,15 @@ To bridge the gaps in the healthcare system and achieve "Health for All," the go
    *   Includes **NRHM** (Rural) and **NUHM** (Urban).
    *   **Focus:** Decentralized planning (District Action Plans), flexible financing, and reducing out-of-pocket expenditure.
 
-**2. [[Ayushman Bharat Programme]]**
+**2. [[Ayushman Bharat|Ayushman Bharat Programme]]**
    *   **Pillar 1: Health and Wellness Centres (HWCs):** Transforming 1.5 lakh SCs and PHCs into HWCs to provide **Comprehensive Primary Health Care (CPHC)** covering NCDs, mental health, and geriatrics, not just MCH.
-   *   **Pillar 2: [[Pradhan Mantri Jan Arogya Yojana]] (PM-JAY):** Provides health insurance cover of Rs. 5 Lakhs per family/year for secondary and tertiary care hospitalization to vulnerable families.
+   *   **Pillar 2: Pradhan Mantri Jan Arogya Yojana (PM-JAY):** Provides health insurance cover of Rs. 5 Lakhs per family/year for secondary and tertiary care hospitalization to vulnerable families.
 
-**3. Creation of [[ASHA]] (Accredited Social Health Activist)**
+**3. Creation of [[Accredited Social Health Activist|ASHA]] (Accredited Social Health Activist)**
    *   A trained female community health activist selected from the village itself (1 per 1000 population).
    *   Acts as a bridge/interface between the community and the public health system.
 
-**4. [[Indian Public Health Standards]] (IPHS)**
+**4. [[Health Care Delivery System\|Indian Public Health Standards]] (IPHS)**
    *   Codified standards for infrastructure, manpower, drugs, and equipment for SCs, PHCs, CHCs, and District Hospitals to ensure quality of care.
 
 **5. Rogi Kalyan Samitis (RKS) / Hospital Management Societies**
@@ -77,7 +77,7 @@ To bridge the gaps in the healthcare system and achieve "Health for All," the go
 **6. [[Janani Shishu Suraksha Karyakram]] (JSSK)**
    *   Ensures **zero out-of-pocket expense** for pregnant women and sick infants (up to 1 year) in public health facilities (Free drugs, diet, diagnostics, and transport).
 
-**7. Mainstreaming of [[AYUSH]]**
+**7. Mainstreaming of [[Family physician|AYUSH]]**
    *   Co-location of AYUSH facilities at PHCs, CHCs, and District Hospitals to provide a choice of treatment systems to patients.
 
 ---
@@ -95,7 +95,7 @@ Given the resource constraints of the public sector and the wide reach of the pr
 | **Outsourcing Support Services** | Government hospitals outsource non-clinical services like laundry, diet/kitchen, security, and bio-medical waste management to private agencies to improve efficiency. |
 | **Diagnostic Services** | contracting private labs for CT scans, MRI, or advanced pathology where government facilities are lacking (e.g., **Tele-radiology**). |
 | **Emergency Transport** | The **"Dial 108"** ambulance service in many states is a classic PPP model (Govt funds, Private partner manages operations). |
-| **National Health Programs** | Involvement of private doctors in [[RNTCP]]/[[NTEP]] (TB control) for DOTS provision and in [[NLEP]] (Leprosy) for reconstructive surgeries. |
+| **National Health Programs** | Involvement of private doctors in [[National Tuberculosis Elimination Program\|RNTCP]]/NTEP (TB control) for DOTS provision and in [[National Leprosy Eradication Programme\|NLEP]] (Leprosy) for reconstructive surgeries. |
 | **Social Marketing** | Selling health products (Condoms, OCPs, ORS) at subsidized rates through private retail outlets to increase reach. |
 | **Mobile Health Units (MMUs)** | NGOs or private partners run MMUs in tribal/remote areas with government funding to reach the unreached. |
 | **Super-Specialty Care** | Government provides land/concessions; private partner builds and runs the hospital, providing a % of beds/services free to poor patients (e.g., Apollo, Fortis models in some states). |
@@ -114,7 +114,43 @@ Given the resource constraints of the public sector and the wide reach of the pr
 *   **A** - AYUSH Mainstreaming
 *   **I** - Indian Public Health Standards (IPHS)
 
----
 
 ---
-**Previous:** [[What are the functions of Block Primary Health Centre Mention the National Programs under a BPHC. Wh]]  **Next:** [[Enumerate the principles of PHC. How is it delivered in rural area]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

@@ -1,17 +1,15 @@
 ---
 status: pending
-tags: [occupational_health, pre_placement_examination, ergonomics, medical_measures, preventive_medicine]
+tags: []
 subject: Community Medicine
 topic: OCCUPATIONAL HEALTH
 up: 360
 ---
 
-# [[OCCUPATIONAL HEALTH]] > Pre-placement examination
-
 # Pre-placement Examination
 
 ### Definition and Importance
-**Pre-placement examination** (also known as pre-employment examination) is the **foundation** of an efficient [[occupational health service]]. It is a medical examination conducted at the time of employment before the worker commences their specific duty.
+**Pre-placement examination** (also known as pre-employment examination) is the **foundation** of an efficient occupational health service. It is a medical examination conducted at the time of employment before the worker commences their specific duty.
 
 ### Objectives
 The primary purpose is based on the principle of **Ergonomics**: *"Fitting the job to the worker"*.
@@ -67,4 +65,41 @@ It is risky to employ persons suffering from certain diseases in specific hazard
 In developing countries like India, many workers in small-scale industries, mines, and agriculture often start employment without the benefit of a pre-employment medical examination. This leads to early development of occupational diseases which could have been prevented by proper screening and job placement.
 
 ---
-**Previous:** [[Define Ergonomics. Discuss the importance of preplacement examination with suitable example]]  **Next:** [[Hazards of radiation]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

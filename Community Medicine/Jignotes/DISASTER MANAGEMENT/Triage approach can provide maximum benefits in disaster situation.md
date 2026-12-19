@@ -1,12 +1,12 @@
 ---
 status: pending
-tags: [Triage, DisasterManagement, EmergencyMedicine, STARTprotocol, MassCasualtyIncident]
+tags: []
 subject: Community Medicine
 topic: DISASTER MANAGEMENT
 up: 347
 ---
 
-# [[DISASTER MANAGEMENT]] > Triage approach can provide maximum benefits in disaster situation
+# Triage approach can provide maximum benefits in disaster situation
 
 ### Triage in Disaster Management
 
@@ -51,7 +51,7 @@ Triage is an ongoing process, not a one-time event. It is best carried out at th
 ### Clinical Relevance
 *   **Ethical Shift:** Clinicians must shift their mindset from "doing everything for one patient" to utilitarianism ("saving the most lives possible").
 *   **Dynamic Nature:** A patient tagged "Yellow" may deteriorate to "Red," requiring constant reassessment.
-*   **Disaster Site Management:** The [[Medical Coordinator]] works closely with the Triage Officer to manage the flow of patients to mobilization areas.
+*   **Disaster Site Management:** The Medical Coordinator works closely with the Triage Officer to manage the flow of patients to mobilization areas.
 
 ### Mnemonics for Triage Colors
 *   **R**ed = **R**equires Resuscitation (Immediate)
@@ -60,4 +60,41 @@ Triage is an ongoing process, not a one-time event. It is best carried out at th
 *   **B**lack = **B**locked airway/Breathless (Dead)
 
 ---
-**Previous:** [[Human factor is more important than environmental factor in causing accidents]]  **Next:** [[Discuss the different types of occupational hazards with example. As a safety inspector on a visit t]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

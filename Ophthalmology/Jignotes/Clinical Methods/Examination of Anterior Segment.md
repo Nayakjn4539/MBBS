@@ -1,22 +1,20 @@
 ---
 status: pending
-tags: [Ophthalmology, Clinical_Methods, Cornea, Anterior_Segment, Slit_Lamp, Cataract, Uveitis, Glaucoma]
+tags: []
 subject: Ophthalmology
 topic: Clinical Methods
 up: 18
 ---
 
-# [[Clinical Methods]] > Examination of Anterior Segment
-
 # Examination of Anterior Segment
 
-The examination of the anterior segment includes the assessment of structures from the [[eyelids]] down to the [[crystalline lens]] and anterior vitreous face. This is fundamental for diagnosing conditions ranging from [[conjunctivitis]] to [[cataract]] and [[glaucoma]].
+The examination of the anterior segment includes the assessment of structures from the eyelids down to the crystalline lens and anterior vitreous face. This is fundamental for diagnosing conditions ranging from [[conjunctivitis]] to [[cataract]] and [[glaucoma]].
 
 ### I. Methods of Examination
 
 #### 1. Diffuse Illumination
 *   **Technique:** Examination under general room light or daylight.
-*   **Purpose:** To observe gross lesions of the eyelids, [[conjunctiva]], and [[cornea]].
+*   **Purpose:** To observe gross lesions of the eyelids, conjunctiva, and [[cornea]].
 *   **Method:** The upper and lower lids are retracted digitally to inspect the bulbar conjunctiva. Eversion of the upper lid is required to inspect the upper tarsal conjunctiva (for follicles, papillae, or foreign bodies).
 
 #### 2. Focal (Oblique) Illumination
@@ -36,19 +34,19 @@ This is the gold standard for anterior segment examination. It offers stereoscop
     *   **Direct Focal Illumination:** Focusing the beam and microscope on the same area (e.g., corneal layers).
     *   **Retroillumination:** Light is reflected off the iris or fundus to view corneal edema or lens vacuoles (they appear dark against a bright background).
     *   **Sclerotic Scatter:** Beam focused on the limbus to check corneal transparency (total internal reflection).
-    *   **Specular Reflection:** To view the corneal [[endothelium]] mosaic.
+    *   **Specular Reflection:** To view the corneal [[Mechanisms maintining Fluidity of Blood|endothelium]] mosaic.
 
 ---
 
 ### II. Systematic Examination of Structures
 
 #### 1. Eyelids and Eyelashes
-*   **Position:** Check for [[ptosis]] (drooping) or [[lid retraction]] (seen in thyroid eye disease).
+*   **Position:** Check for [[ptosis]] (drooping) or lid retraction (seen in thyroid eye disease).
 *   **Movements:** Check for blinking (normal rate 12–16/min) and lagophthalmos (inability to close eyes).
 *   **Lid Margin:**
     *   **Entropion/Ectropion:** Inward or outward turning of margins.
     *   **Tylosis:** Thickening of lid margins.
-    *   **Inflammation:** [[Blepharitis]] (scales/crusts), [[Stye]] (hordeolum), [[Chalazion]].
+    *   **Inflammation:** [[Blepharitis]] (scales/crusts), Stye (hordeolum), [[Chalazion]].
 *   **Eyelashes:**
     *   **Trichiasis:** Misdirected lashes rubbing the cornea.
     *   **Distichiasis:** Extra row of lashes.
@@ -65,7 +63,7 @@ This is the gold standard for anterior segment examination. It offers stereoscop
 | **Vessels** | Superficial, branching | Deep, radiating |
 | **Moveability** | Moves with conjunctiva | Does not move |
 | **Blanching** | Blanches with adrenaline | Does not blanch |
-| **Significance** | [[Conjunctivitis]] | [[Uveitis]], [[Keratitis]], Acute [[Glaucoma]] |
+| **Significance** | Conjunctivitis | [[Anterior Uveitis\|Uveitis]], [[Keratitis]], Acute Glaucoma |
 
 *   **Discoloration:** Pallor (anemia), yellow (jaundice), congestion (red).
 *   **Surface:**
@@ -84,7 +82,7 @@ This is the gold standard for anterior segment examination. It offers stereoscop
     *   **Microcornea:** < 10 mm.
     *   **Megalocornea:** > 13 mm (seen in [[Buphthalmos]]).
 *   **Curvature:**
-    *   Check for [[Keratoconus]] (cone-shaped protrusion).
+    *   Check for [[Corneal Diseases|Keratoconus]] (cone-shaped protrusion).
     *   **Placido’s Disc:** Used to assess surface regularity. Irregular rings indicate astigmatism or keratoconus.
 *   **Transparency/Opacities:**
     *   **Nebula:** Faint opacity (iris details visible).
@@ -93,7 +91,7 @@ This is the gold standard for anterior segment examination. It offers stereoscop
 *   **Vascularization:**
     *   **Superficial:** Continuous with conjunctival vessels, branching pattern (e.g., Pannus).
     *   **Deep:** From anterior ciliary arteries, parallel/radial pattern (e.g., Interstitial keratitis).
-*   **Sensations:** Tested with a cotton wisp touching the cornea. Loss of sensation indicates [[Herpes Simplex]] keratitis or neurotrophic keratopathy.
+*   **Sensations:** Tested with a cotton wisp touching the cornea. Loss of sensation indicates [[HSV Infection|Herpes Simplex]] keratitis or neurotrophic keratopathy.
 *   **Deposits:** **Keratic Precipitates (KPs)** on the endothelium (sign of uveitis).
     *   **Mutton Fat KPs:** Granulomatous uveitis.
     *   **Fine KPs:** Non-granulomatous uveitis.
@@ -112,7 +110,7 @@ This is the gold standard for anterior segment examination. It offers stereoscop
     *   **Hyphema:** Blood in AC.
 
 #### 6. Iris
-*   **Color:** [[Heterochromia]] (difference in color). Muddy iris seen in acute [[iridocyclitis]].
+*   **Color:** Heterochromia (difference in color). Muddy iris seen in acute iridocyclitis.
 *   **Pattern:** Loss of crypts and collarette pattern in atrophy or inflammation.
 *   **Synechiae:** Adhesions.
     *   **Anterior Synechia:** Iris to cornea (adherent leucoma).
@@ -157,8 +155,8 @@ This is the gold standard for anterior segment examination. It offers stereoscop
 *   **Structures Viewed (Posterior to Anterior):**
     1.  Root of Iris.
     2.  Ciliary Body Band.
-    3.  [[Scleral Spur]].
-    4.  [[Trabecular Meshwork]].
+    3.  Scleral Spur.
+    4.  Trabecular Meshwork.
     5.  Schwalbe’s Line.
 *   **Mnemonic:** **"I Can See The Schwalbe's"** (Iris, Ciliary body, Scleral spur, Trabecular meshwork, Schwalbe's line).
 
@@ -170,4 +168,41 @@ This is the gold standard for anterior segment examination. It offers stereoscop
 *   **Rose Bengal:** Stains devitalized cells and mucus (Dry eye, Herpes).
 
 ---
-**Previous:** [[Assessment of Contrast Sensitivity]]  **Next:** [[Examination of Posterior Segment]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

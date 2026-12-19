@@ -1,14 +1,13 @@
 ---
-status: pending
-tags: [Meningococcal_Meningitis, Neisseria_meningitidis, Chemoprophylaxis, Rifampicin, Vaccination, Communicable_Diseases, PSM, Waterhouse_Friderichsen_Syndrome, Epidemiology]
+status: Done
+tags: []
 subject: Community medicine - kpark
 topic: Communicable Diseases - Respiratory Infections
 up: 47
 ---
 
-# [[Communicable Diseases - Respiratory Infections]] > Meningococcal Meningitis
 
-# [[Meningococcal Meningitis]] (Cerebrospinal Fever)
+# Meningococcal Meningitis (Cerebrospinal Fever)
 
 An acute communicable disease caused by *N. meningitidis*, characterized by inflammation of the meninges. It is a medical emergency with high case fatality if untreated. It occurs sporadically and in epidemics, notably in the "African Meningitis Belt."
 
@@ -37,14 +36,36 @@ An acute communicable disease caused by *N. meningitidis*, characterized by infl
 
 **4. Environmental Factors**
 *   **Season:** More common in dry and cold months (December to June in endemic zones).
-*   **Overcrowding:** High risk in barracks, refugee camps, hostels, and schools,.
+*   **Overcrowding:** High risk in barracks, refugee camps, hostels, and schools.
+---
+
+## Endemicity Classification of Meningococcal Meningitis
+Meningococcal meningitis occurs worldwide, presenting as sporadic cases, localized outbreaks, or devastating epidemics. The World Health Organization (WHO) classifies the endemicity of invasive meningococcal disease based on the **annual incidence rate**.
+
+### The WHO Endemicity Scale
+
+|Endemicity Level|Annual Incidence Rate (per 100,000 population)|Percentage Equivalent of Population|
+|:--|:--|:--|
+|**Low Endemicity**|\(< 2\) cases per year|\(< 0.002%\)|
+|**Moderate Endemicity**|\(2\) to \(10\) cases per year|\(0.002%\) to \(0.01%\)|
+|**High Endemicity**|\(> 10\) cases per year|\(> 0.01%\)|
+|**Epidemic Threshold** (e.g., African Meningitis Belt)|\(> 100\) cases per year|\(> 0.1%\)|
+
+## Mnemonic for Endemicity Limits
+
+To easily recall the thresholds in your exams, use the mnemonic: **"Let's Meet High Epidemics"**
+
+- **L**ow: **\(< 2\)** cases/100,000/year
+- **M**erate: **\(2\) to \(10\)** cases/100,000/year
+- **H**igh: **\(> 10\)** cases/100,000/year
+- **E**pidemic: **\(> 100\)** cases/100,000/year
 
 ---
 
 ### Transmission
 *   **Mode:** **Droplet infection** (direct person-to-person contact).
 *   **Portal of Entry:** Nasopharynx.
-*   **Incubation Period (IP):** Usually **3 to 4 days** (Range: 2–10 days),.
+*   **Incubation Period (IP):** Usually **3 to 4 days** (Range: 2–10 days).
 *   **Period of Communicability:** Until meningococci are no longer present in discharges. Cases become non-infectious within **24 hours** of starting specific antibiotic treatment.
 
 ---
@@ -53,13 +74,13 @@ An acute communicable disease caused by *N. meningitidis*, characterized by infl
 The disease spectrum includes three variants:
 1.  **Nasopharyngitis:** Mild, often missed (acts as carrier).
 2.  **Meningococcemia:** Acute septicemia, fever, and **petechial rash** (hemorrhagic spots).
-3.  **Meningitis:** The classical presentation,.
+3.  **Meningitis:** The classical presentation.
 
 **Key Symptoms:**
 *   Sudden onset of high fever ($38^{\circ}\text{C} - 40^{\circ}\text{C}$).
 *   Intense headache (bursting type).
 *   Projectile vomiting.
-*   [[Nuchal rigidity]] (Stiff neck).
+*   Nuchal rigidity (Stiff neck).
 *   Photophobia.
 
 **Physical Signs:**
@@ -87,9 +108,9 @@ The disease spectrum includes three variants:
 
 #### 1. Treatment of Cases
 *   **Early treatment** saves 95% of lives.
-*   **Drug of Choice (DOC):** **[[Penicillin G]]** (crystalline).
+*   **Drug of Choice (DOC):** **[[Antibacterials that Inhibit Cell Wall Synthesis|Penicillin G]]** (crystalline).
     *   *Dose:* 3-5 million units IV every 6 hours.
-*   **Alternatives:** [[Ceftriaxone]] or Chloramphenicol (for Penicillin allergy).
+*   **Alternatives:** Ceftriaxone or Chloramphenicol (for Penicillin allergy).
 *   **Note:** Treatment of the active case does *not* significantly alter the spread of the epidemic because carriers outnumber cases.
 
 #### 2. Management of Contacts (Chemoprophylaxis)
@@ -134,4 +155,41 @@ Used for high-risk groups (military, travelers to Hajj/endemic zones) and outbre
 > Flowchart showing transmission dynamics from carriers to susceptible hosts via droplets in overcrowded settings
 
 ---
-**Previous:** [[Tetanus (General and Neonatal)]]  **Next:** [[Acute Respiratory Infections Control Program]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

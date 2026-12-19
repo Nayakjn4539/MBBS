@@ -5,8 +5,7 @@ subject: Forensic Medicine
 topic: Recent Advances
 up: 247
 ---
-
-# [[Recent Advances]] > Narcoanalysis and Brain Mapping
+# Narcoanalysis and Brain Mapping
 
 ### Recent Advances in Forensic Investigation
 
@@ -35,7 +34,7 @@ These are central nervous system depressants.
 
 **Procedure:**
 1.  **Consent:** Informed written consent is mandatory before the procedure.
-2.  **Team:** A team comprising an [[Anesthetist]], a [[Forensic Psychiatrist]]/Psychologist, and an audio-videographer is required.
+2.  **Team:** A team comprising an Anesthetist, a Forensic Psychiatrist/Psychologist, and an audio-videographer is required.
 3.  **Technique:**
     *   The drug (e.g., Sodium Pentothal 2.5% to 5%) is injected intravenously very slowly.
     *   The rate is titrated to induce a state of "hypnotic trance" or semiconsciousness.
@@ -48,9 +47,9 @@ These are central nervous system depressants.
 *   **Fantasy vs Fact:** The subject may mix fact with fantasy (confabulation), making it difficult to separate truth from imagination.
 
 **Medicolegal Aspects:**
-*   **Article 20(3) Constitution of India:** "No person accused of any offence shall be compelled to be a witness against himself." Forcible administration violates this right against [[Self-Incrimination]].
+*   **Article 20(3) Constitution of India:** "No person accused of any offence shall be compelled to be a witness against himself." Forcible administration violates this right against Self-Incrimination.
 *   **Supreme Court Ruling (2010):** In *Selvi vs State of Karnataka*, the Supreme Court held that narcoanalysis, polygraph, and brain mapping cannot be conducted without the subject's **consent**.
-*   **Admissibility:** The statement given during narcoanalysis is **not admissible** as primary evidence in court. However, any **material evidence** discovered subsequently based on the information revealed during the test (e.g., location of a weapon) is admissible under **Section 27 of the [[Indian Evidence Act]]**.
+*   **Admissibility:** The statement given during narcoanalysis is **not admissible** as primary evidence in court. However, any **material evidence** discovered subsequently based on the information revealed during the test (e.g., location of a weapon) is admissible under **Section 27 of the Indian Evidence Act**.
 
 ---
 
@@ -65,7 +64,7 @@ It is based on the theory that the brain stores details of an event (like a crim
 *   **MERMER:** Memory and Encoding Related Multifaceted Electroencephalographic Response (a more complex pattern containing P300).
 
 **Procedure:**
-1.  **Setup:** The suspect wears a headband equipped with EEG sensors ([[Electro-Cap]]).
+1.  **Setup:** The suspect wears a headband equipped with EEG sensors (Electro-Cap).
 2.  **Stimuli Presentation:** The subject is shown a series of visuals or words on a computer screen. These are classified into:
     *   **Targets:** Familiar information (known to everyone).
     *   **Irrelevants:** Information unrelated to the crime.
@@ -96,9 +95,43 @@ It is based on the theory that the brain stores details of an event (like a crim
 | **Requires Oral Answer**| Yes (Yes/No) | Yes (Detailed answers) | No (Silent observation) |
 | **Legal Status** | Need Consent; Corroborative only | Need Consent; Corroborative only | Need Consent; Corroborative only |
 
----
-
-tags: #Narcoanalysis #BrainMapping #BrainFingerprinting #P300 #TruthSerum #ForensicPsychiatry #SelfIncrimination
 
 ---
-**Previous:** [[X-ray in Ballistics and Foreign Bodies]]  **Next:** [[Polygraph]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

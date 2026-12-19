@@ -1,16 +1,15 @@
 ---
 status: pending
-tags: [Biostatistics, CentralTendency, Mean, Median, Mode, NormalDistribution, Skewness]
+tags:
+  - path
 subject: Community medicine - kpark
 topic: Health Information And Basic Medical Statistics
 up: 172
 ---
 
-# [[Health Information And Basic Medical Statistics]] > Measures of Central Tendency
+# Measures of Central Tendency
 
-### **Measures of Central Tendency**
-
-In [[Biostatistics]], a measure of central tendency is a single value that attempts to describe a set of data by identifying the central position within that set of data. It summarizes the data into a single figure that is representative of the whole distribution.
+In Biostatistics, a measure of central tendency is a single value that attempts to describe a set of data by identifying the central position within that set of data. It summarizes the data into a single figure that is representative of the whole distribution.
 
 The three most common measures are the **Mean**, **Median**, and **Mode**.
 
@@ -34,7 +33,7 @@ This is the most widely used measure in statistical analysis. It is the "mathema
 | :--- | :--- |
 | Easy to calculate and understand. | **Highly sensitive to outliers:** Unduly influenced by extreme values (e.g., one billionaire in a poor village skews the mean income). |
 | Utilizes **all** the observations in the data. | Can produce a value that does not exist in reality (e.g., 4.76 children per woman). |
-| Useful for further statistical analysis (e.g., [[Standard Deviation]], Tests of Significance). | Not suitable for skewed distributions. |
+| Useful for further statistical analysis (e.g., [[Community Medicine/Jignotes/HEALTH INFORMATION & BASIC MEDICAL STATISTICS/Standard deviation]], Tests of Significance). | Not suitable for skewed distributions. |
 
 ---
 
@@ -51,7 +50,7 @@ The median is a **positional average**. It represents the middle value of a seri
 | **Merits** | **Demerits** |
 | :--- | :--- |
 | **Robust against outliers:** Not affected by extreme values. | Does not utilize all observations (ignores the magnitude of values at the extremes). |
-| Better indicator for skewed data (e.g., [[Incubation Period]], Duration of hospital stay, Income). | Not suitable for further algebraic/statistical treatment. |
+| Better indicator for skewed data (e.g., Incubation Period, Duration of hospital stay, Income). | Not suitable for further algebraic/statistical treatment. |
 | Can be located graphically using an **Ogive** (Cumulative frequency diagram). | Requiring arrangement of data can be tedious for large datasets. |
 
 ---
@@ -73,7 +72,7 @@ The median is a **positional average**. It represents the middle value of a seri
 
 The relationship depends on the **distribution** of the data (See diagram alert below).
 
-#### **1. Normal Distribution ([[Gaussian Distribution]])**
+#### **1. Normal Distribution (Gaussian Distribution)**
 *   The curve is bilaterally symmetrical and bell-shaped.
 *   **Mean = Median = Mode** (They all coincide at the center).
 
@@ -111,4 +110,41 @@ $$Mode = 3(Median) - 2(Mean)$$.
 *   **Mode is "Most":** **MO**de = **MO**st frequent.
 
 ---
-**Previous:** [[Presentation of Data]]  **Next:** [[Measures of Dispersion]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

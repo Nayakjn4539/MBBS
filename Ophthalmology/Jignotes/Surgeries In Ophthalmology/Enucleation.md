@@ -1,17 +1,16 @@
 ---
 status: pending
-tags: [Enucleation, Ophthalmology_Surgery, Surgical_Instruments, Retinoblastoma, Sympathetic_Ophthalmitis, Optic_Nerve, Eye_Speculum, Orbital_Implants]
+tags: []
 subject: Ophthalmology
 topic: Surgeries In Ophthalmology
 up: 274
 ---
 
-# [[Surgeries In Ophthalmology]] > Enucleation
 
 # Enumerate: Enucleation of the Eyeball
 
 ### Definition
-**Enucleation** is the surgical removal of the entire [[eyeball]] (globe) along with a portion of the [[optic nerve]], while leaving the [[extraocular muscles]] and the remaining orbital contents (Tenon's capsule, orbital fat) intact.
+**Enucleation** is the surgical removal of the entire eyeball (globe) along with a portion of the [[optic nerve]], while leaving the [[extraocular muscles]] and the remaining orbital contents (Tenon's capsule, orbital fat) intact.
 
 ### Indications
 Enucleation is indicated when the eye is irreparable, painful, or poses a threat to the patient's life or the health of the other eye.
@@ -19,7 +18,7 @@ Enucleation is indicated when the eye is irreparable, painful, or poses a threat
 | Category | Conditions |
 | :--- | :--- |
 | **Absolute Indications** | 1. **Intraocular Malignancies:** [[Retinoblastoma]] and [[Malignant Melanoma]]. <br> 2. **Eye Donation:** Removal of eyes from a cadaver. |
-| **Relative Indications** | 1. **Painful Blind Eye:** e.g., [[Absolute Glaucoma]], [[Neovascular Glaucoma]]. <br> 2. **Severe Trauma:** Mutilating ocular injury where the globe cannot be salvaged. <br> 3. **Prevention of [[Sympathetic Ophthalmitis]]:** In severe penetrating trauma. <br> 4. **[[Phthisis Bulbi]]:** Atrophic, shrunken globe. <br> 5. **[[Anterior Staphyloma]]:** Severe cases. <br> 6. **[[Endophthalmitis]]/[[Panophthalmitis]]:** Only if there is a risk of intracranial spread or if the eye is destroyed (though [[evisceration]] is often preferred to avoid meningitis spread via the optic nerve sheath). |
+| **Relative Indications** | 1. **Painful Blind Eye:** e.g., Absolute Glaucoma, [[Neovascular Glaucoma]]. <br> 2. **Severe Trauma:** Mutilating ocular injury where the globe cannot be salvaged. <br> 3. **Prevention of [[Sympathetic Ophthalmitis]]:** In severe penetrating trauma. <br> 4. **Phthisis Bulbi:** Atrophic, shrunken globe. <br> 5. **Anterior Staphyloma:** Severe cases. <br> 6. **Endophthalmitis/Panophthalmitis:** Only if there is a risk of intracranial spread or if the eye is destroyed (though [[evisceration]] is often preferred to avoid meningitis spread via the optic nerve sheath). |
 
 ---
 
@@ -27,23 +26,23 @@ Enucleation is indicated when the eye is irreparable, painful, or poses a threat
 The following specific instruments are essential for performing an enucleation:
 
 #### 1. Eye Speculum
-*   **Type:** [[Universal Metallic Eye Speculum]] or Wire Speculum.
+*   **Type:** Universal Metallic Eye Speculum or Wire Speculum.
 *   **Function:** Used to retract the eyelids and keep the palpebral aperture open to provide exposure to the surgical field.
 *   **Mechanism:** It has a spring mechanism with a screw to adjust the width of the limb separation.
 
 #### 2. Scalpel Handle (Bard-Parker Handle)
 *   **Type:** Usually #3 handle with a #11 or #15 blade.
-*   **Function:** Sometimes used for the initial incision at the [[limbus]] to separate the conjunctiva (peritomy), though scissors are more commonly used for this step in enucleation.
+*   **Function:** Sometimes used for the initial incision at the [[Limbus]] to separate the conjunctiva (peritomy), though scissors are more commonly used for this step in enucleation.
 
 #### 3. Conjunctival Scissors
 *   **Type:** Plain curved scissors (ringed) or Spring scissors (Westcott’s).
 *   **Function:**
-    *   To perform **peritomy**: Incising the [[conjunctiva]] 360 degrees around the limbus.
-    *   To undermine the conjunctiva and [[Tenon's capsule]] to expose the extraocular muscles.
+    *   To perform **peritomy**: Incising the conjunctiva 360 degrees around the limbus.
+    *   To undermine the conjunctiva and Tenon's capsule to expose the extraocular muscles.
 
 #### 4. Strabismus Hook (Muscle Hook)
 *   **Appearance:** A flat metal handle with a blunt, knobbed hook at the end.
-*   **Function:** Used to engage and isolate the [[extraocular muscles]] (recti) before they are severed from the sclera.
+*   **Function:** Used to engage and isolate the extraocular muscles (recti) before they are severed from the sclera.
 
 #### 5. Plain Dissecting Forceps
 *   **Function:** Used to hold the conjunctiva and Tenon's capsule during dissection. It aids in lifting the tissues to allow scissors to undermine them.
@@ -56,18 +55,18 @@ The following specific instruments are essential for performing an enucleation:
     *   To hold gauze packs for compression hemostasis in the socket after the globe is removed.
 
 #### 7. Needle Holder
-*   **Type:** [[Silcock's needle holder]] or [[Castroviejo's needle holder]].
+*   **Type:** Silcock's needle holder or Castroviejo's needle holder.
 *   **Function:** Used for passing sutures through the muscle stumps (if an implant is used) and for closing the Tenon's capsule and conjunctiva at the end of the surgery.
 
 #### *Specialized Instrument: Enucleation Scissors*
 *   **Description:** Large, stout scissors with curved blades and blunt tips.
-*   **Function:** Specifically designed to be introduced deep into the orbit to cut the [[optic nerve]].
+*   **Function:** Specifically designed to be introduced deep into the orbit to cut the optic nerve.
 
 ---
 
 ### Surgical Technique (Steps)
 
-**Anaesthesia:** Usually General Anaesthesia (children/painful eyes) or Local Anaesthesia ([[Retrobulbar block]] + Facial block) in adults.
+**Anaesthesia:** Usually General Anaesthesia (children/painful eyes) or Local Anaesthesia (Retrobulbar block + Facial block) in adults.
 
 **1. Exposure and Peritomy**
 *   Lids are separated using the **Eye Speculum**.
@@ -81,16 +80,16 @@ The following specific instruments are essential for performing an enucleation:
 
 **3. Division of the Optic Nerve**
 *   The globe is prolapsed forward.
-*   **Enucleation Scissors** are introduced from the medial side. The [[optic nerve]] is felt as a taut cord.
+*   **Enucleation Scissors** are introduced from the medial side. The optic nerve is felt as a taut cord.
 *   The nerve is cut.
     *   *Note on Retinoblastoma:* A long stump of the optic nerve (>10mm) must be excised to ensure complete removal of the tumor. An **Optic Nerve Guide (Enucleation Spoon)** may be used to engage the nerve and protect surrounding tissues.
 
 **4. Removal and Haemostasis**
 *   The eyeball is removed.
-*   Socket is packed with hot, moist gauze held by **Artery Forceps** to control bleeding from the [[ophthalmic artery]] branches.
+*   Socket is packed with hot, moist gauze held by **Artery Forceps** to control bleeding from the ophthalmic artery branches.
 
 **5. Implant Insertion and Closure**
-*   An orbital implant (e.g., [[Hydroxyapatite]], PMMA) is inserted into the muscle cone to maintain orbital volume and motility.
+*   An orbital implant (e.g., Hydroxyapatite, PMMA) is inserted into the muscle cone to maintain orbital volume and motility.
 *   **Needle Holder** is used to suture the rectus muscles over the implant (or to each other).
 *   Tenon's capsule and conjunctiva are sutured in separate layers.
 
@@ -107,7 +106,44 @@ The following specific instruments are essential for performing an enucleation:
 ### Complications
 *   **Hemorrhage:** Retrobulbar hemorrhage during surgery.
 *   **Infection:** Orbital cellulitis or socket infection.
-*   **Socket Issues:** [[Contracted socket]] (if conformer/prosthesis is delayed), ptosis, or implant extrusion.
+*   **Socket Issues:** Contracted socket (if conformer/prosthesis is delayed), ptosis, or implant extrusion.
 
 ---
-**Previous:** [[Evisceration]]  **Next:** [[Amniotic Membrane Transplantation]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

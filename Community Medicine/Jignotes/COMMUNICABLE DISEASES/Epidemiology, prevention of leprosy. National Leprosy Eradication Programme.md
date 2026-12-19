@@ -1,16 +1,16 @@
 ---
 status: pending
-tags: [Leprosy, NLEP, MDT, Mycobacterium_leprae, CommunicableDiseases, PublicHealth]
+tags: []
 subject: Community Medicine
 topic: COMMUNICABLE DISEASES
 up: 78
 ---
 
-# [[COMMUNICABLE DISEASES]] > Epidemiology, prevention of leprosy. National Leprosy Eradication Programme
+# Epidemiology, prevention of leprosy. National Leprosy Eradication Programme
 
 # Epidemiology and Prevention of Leprosy
 
-Leprosy, also known as [[Hansen's Disease]], is a chronic infectious disease caused by *Mycobacterium leprae*. It primarily affects the peripheral nerves and skin, but can also involve muscles, eyes, bones, and internal organs. It is often termed a "Social Disease" due to the stigma associated with the deformities it causes.
+Leprosy, also known as [[Leprosy|Hansen's Disease]], is a chronic infectious disease caused by *Mycobacterium leprae*. It primarily affects the peripheral nerves and skin, but can also involve muscles, eyes, bones, and internal organs. It is often termed a "Social Disease" due to the stigma associated with the deformities it causes.
 
 ### **Epidemiological Determinants**
 
@@ -27,7 +27,7 @@ Leprosy, also known as [[Hansen's Disease]], is a chronic infectious disease cau
 #### **2. Host Factors**
 *   **Age:** Can affect all ages. In endemic areas, peak incidence is 10–14 years and 30–50 years.
 *   **Sex:** Males are affected more frequently than females (Ratio ~ 2:1).
-*   **Immunity:** [[Cell-Mediated Immunity]] (CMI) determines the type of leprosy:
+*   **Immunity:** [[Cell Mediated Immunity]] (CMI) determines the type of leprosy:
     *   **Strong CMI:** Results in Tuberculoid Leprosy (localized).
     *   **Absent/Low CMI:** Results in Lepromatous Leprosy (generalized).
     *   *Note:* The **Lepromin Test** is used to assess CMI status, **not** for diagnosis.
@@ -88,7 +88,7 @@ At least **ONE** of the following must be present to diagnose leprosy:
 Launched in **1983** (renamed from National Leprosy Control Programme of 1955).
 **Status:** India achieved "Elimination" (Prevalence Rate <1 per 10,000 population) at the national level in **December 2005**.
 
-**Current Vision:** [[Leprosy Mukt Bharat]] (Leprosy-free India).
+**Current Vision:** [[Elimination of Leprosy\|Leprosy Mukt Bharat]] (Leprosy-free India).
 
 #### **1. Goals and Targets**
 *   **Elimination:** Maintain Prevalence Rate (PR) <1/10,000 in all districts.
@@ -126,4 +126,41 @@ Launched in **1983** (renamed from National Leprosy Control Programme of 1955).
 *   **Operational:** Cure rate, Treatment completion rate.
 
 ---
-**Previous:** [[Epidemiology of tetanus]]  **Next:** [[Common disabilities seen in case of Leprosy. Various disabilities limiting and rehabilitate measures]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

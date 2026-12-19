@@ -1,16 +1,16 @@
 ---
 status: pending
-tags: [ESI_Act, Social_Security, Occupational_Health, Medical_Benefits, Sickness_Benefit, Maternity_Benefit, Community_Medicine]
+tags: []
 subject: Community Medicine
 topic: OCCUPATIONAL HEALTH
 up: 353
 ---
 
-# [[OCCUPATIONAL HEALTH]] > What are the eligibility criteria for enrolment in ESI Scheme Describe the benefits under ESI Scheme
+# What are the eligibility criteria for enrolment in ESI Scheme Describe the benefits under ESI Scheme
 
 ### Employees' State Insurance (ESI) Scheme
 
-The [[Employees' State Insurance Act, 1948]] is a pioneering measure of social security and health insurance in India. It provides protection to employees against loss of wages due to sickness, maternity, disability, and death due to employment injury.
+The Employees' State Insurance Act, 1948 is a pioneering measure of social security and health insurance in India. It provides protection to employees against loss of wages due to sickness, maternity, disability, and death due to employment injury.
 
 ---
 
@@ -22,7 +22,7 @@ The scheme applies to non-seasonal factories using power and employing 10 or mor
 | :--- | :--- |
 | **Wage Ceiling** | Employees drawing wages up to **Rs. 21,000/- per month** (excluding overtime remuneration). |
 | **Establishments Covered** | Factories, shops, hotels, restaurants, cinemas, road-motor transport, and newspaper establishments. |
-| **Exclusions** | The act generally excludes [[Mines]], [[Railways]], and [[Defence]] establishments. |
+| **Exclusions** | The act generally excludes Mines, Railways, and Defence establishments. |
 | **Exemption form Contribution** | Employees whose average daily wage is **below Rs. 176/-** are exempted from contributing their share, though the employer must still contribute. |
 
 **Finance and Contribution Rates (Revised w.e.f. 01.07.2019):**
@@ -103,7 +103,44 @@ Provided for injuries arising out of employment (including occupational diseases
 > Flowchart depicting the flow of contribution from Employee/Employer to ESIC and the distribution of Benefits (Cash vs Kind)
 
 ### Clinical Relevance
-Doctors working in industrial areas must be aware of [[Occupational Diseases]] covered under the ESI Act to issue proper certification, ensuring patients receive the **Extended Sickness Benefit** or **Disablement Benefit** they are entitled to.
+Doctors working in industrial areas must be aware of Occupational Diseases covered under the ESI Act to issue proper certification, ensuring patients receive the **Extended Sickness Benefit** or **Disablement Benefit** they are entitled to.
 
 ---
-**Previous:** [[Define social security. Mention different benefits available for the industrial worker under ESI Act]]  **Next:** [[In an accident in a factory, a male worker lost his left lower limb below thigh. Enumerate the benef]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

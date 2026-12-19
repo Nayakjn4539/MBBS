@@ -1,17 +1,15 @@
 ---
 status: pending
-tags: [LowOsmolarityORS, DiarrhealDiseases, OralRehydrationTherapy, PublicHealth, Pediatrics, ZincSupplementation]
+tags: []
 subject: Community Medicine
 topic: COMMUNICABLE DISEASES
 up: 154
 ---
 
-# [[COMMUNICABLE DISEASES]] > Low Osmolarity ORS
-
-# [[Low Osmolarity ORS]]
+# Low Osmolarity ORS
 
 ### 1. Introduction and Definition
-[[Low Osmolarity ORS]] is the **current WHO/UNICEF recommended formulation** for the treatment of diarrheal dehydration. It replaced the older "Standard ORS" (which had a higher osmolarity of 311 mOsm/L) to prevent potential adverse effects of hypertonicity, such as osmotic diarrhea.
+Low Osmolarity ORS is the **current WHO/UNICEF recommended formulation** for the treatment of diarrheal dehydration. It replaced the older "Standard ORS" (which had a higher osmolarity of 311 mOsm/L) to prevent potential adverse effects of hypertonicity, such as osmotic diarrhea.
 
 ### 2. Composition and Osmolarity (Exam High Yield)
 This is the most frequently asked table in exams. The total osmolarity is **245 mOsm/L**.
@@ -45,7 +43,7 @@ This is the most frequently asked table in exams. The total osmolarity is **245 
 The shift from the old standard ORS (311 mOsm/L) to the new Low Osmolarity ORS (245 mOsm/L) offers significant clinical advantages:
 *   **Reduced Stool Output:** It reduces stool output by approximately **20%**.
 *   **Reduced Vomiting:** Vomiting is reduced by about **30%**.
-*   **Reduced IV Therapy:** It decreases the need for unscheduled supplemental [[Intravenous therapy]] by **33%**.
+*   **Reduced IV Therapy:** It decreases the need for unscheduled supplemental Intravenous therapy by **33%**.
 *   **Safety:** It avoids the risk of **hypernatremia** (high blood sodium) and is safe for both children with non-cholera diarrhea and patients with cholera.
 
 ### 5. Role of Citrate
@@ -70,4 +68,41 @@ Under the national program, [[Zinc]] is used as an adjunct to ORS:
 > Flowchart showing the "Plan A, Plan B, and Plan C" regarding dehydration assessment and when to use ORS vs IV fluids
 
 ---
-**Previous:** [[Prevention of perinatal transmission of Hep B]]  **Next:** [[Composition of ORS]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

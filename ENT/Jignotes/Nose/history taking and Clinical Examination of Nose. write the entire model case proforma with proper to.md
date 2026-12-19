@@ -5,14 +5,13 @@ subject: ENT
 topic: Nose
 up: 54
 ---
-
-# [[Nose]] > history taking and Clinical Examination of Nose. write the entire model case proforma with proper to
+# history taking and Clinical Examination of Nose. write the entire model case proforma with proper to
 
 ### **CASE PROFORMA: NOSE AND PARANASAL SINUSES**
 
 ### **I. BIODATA**
 *   **Name, Age, Sex:**
-    *   *Clinical Implication:* [[Juvenile Nasopharyngeal Angiofibroma]] (JNA) is exclusive to adolescent males. [[Atrophic Rhinitis]] is common in females. [[Ethmoidal Polyps]] are common in adults, while [[Antrochoanal Polyps]] are seen in children/young adults.
+    *   *Clinical Implication:* [[Juvenile Nasopharyngeal Angiofibroma]] (JNA) is exclusive to adolescent males. [[Atrophic Rhinitis]] is common in females. Ethmoidal Polyps are common in adults, while Antrochoanal Polyps are seen in children/young adults.
 *   **Occupation:**
     *   *Clinical Implication:* Woodworkers (hardwood dust) are prone to [[Adenocarcinoma]] of ethmoids. Nickel/chromium workers are prone to [[Squamous Cell Carcinoma]].
 *   **Residence:**
@@ -37,8 +36,8 @@ Record in chronological order with duration. Common complaints include:
 
 #### **1. Nasal Obstruction**
 *   **Laterality:** Unilateral or Bilateral?
-    *   *Unilateral:* Foreign body (children), [[Antrochoanal Polyp]], Malignancy, Deviated Nasal Septum (DNS).
-    *   *Bilateral:* Allergic rhinitis, [[Ethmoidal Polyps]], Adenoids, Septal hematoma/abscess.
+    *   *Unilateral:* Foreign body (children), [[Nasal polyps|Antrochoanal Polyp]], Malignancy, Deviated Nasal Septum (DNS).
+    *   *Bilateral:* Allergic rhinitis, Ethmoidal Polyps, Adenoids, Septal hematoma/abscess.
 *   **Onset:** Sudden (Foreign body, Trauma) vs. Gradual (Polyps, Tumors).
 *   **Progression:** Progressive (Tumors, Polyps) vs. Stationary (DNS).
 *   **Duration/Periodicity:** Constant vs. Intermittent (Allergic rhinitis).
@@ -48,10 +47,10 @@ Record in chronological order with duration. Common complaints include:
 *   **Nature:**
     *   *Watery:* Viral rhinitis, Allergic rhinitis, [[CSF Rhinorrhea]].
     *   *Mucoid:* Chronic rhinitis, Hypertrophic rhinitis.
-    *   *Mucopurulent/Purulent:* Bacterial [[Rhinosinusitis]], Foreign body (unilateral foul-smelling in a child is a dictum for FB).
+    *   *Mucopurulent/Purulent:* Bacterial Rhinosinusitis, Foreign body (unilateral foul-smelling in a child is a dictum for FB).
     *   *Blood-stained:* Malignancy, Granulomatous lesions, Trauma.
 *   **Consistency:** Thick/viscid (Chronic sinusitis) vs. Thin (Allergy).
-*   **Smell:** Foul-smelling ([[Atrophic Rhinitis]] or Foreign body).
+*   **Smell:** Foul-smelling (Atrophic Rhinitis or Foreign body).
 
 #### **3. Epistaxis**
 *   **Spontaneous or Traumatic:** (Nose picking, road traffic accidents).
@@ -61,9 +60,9 @@ Record in chronological order with duration. Common complaints include:
 
 #### **4. Headache and Facial Pain**
 *   **Periodicity:**
-    *   *Office Headache:* Pain starts in the morning, peaks at noon, subsides by evening. Points to [[Frontal Sinusitis]].
+    *   *Office Headache:* Pain starts in the morning, peaks at noon, subsides by evening. Points to Frontal Sinusitis.
 *   **Site of Pain:**
-    *   *Cheek/Upper teeth:* [[Maxillary Sinusitis]].
+    *   *Cheek/Upper teeth:* Maxillary Sinusitis.
     *   *Between eyes/Retro-orbital:* Ethmoid sinusitis.
     *   *Vertex/Occiput:* Sphenoid sinusitis.
 
@@ -80,7 +79,7 @@ Record in chronological order with duration. Common complaints include:
 ### **IV. PAST HISTORY**
 *   History of Trauma (Nasal bone fracture, Septal hematoma).
 *   Previous surgeries (Septoplasty, FESS).
-*   History of Tuberculosis, Syphilis, Asthma ([[Samter’s Triad]]: Asthma + Aspirin sensitivity + Nasal Polyps).
+*   History of Tuberculosis, Syphilis, Asthma (Samter’s Triad: Asthma + Aspirin sensitivity + Nasal Polyps).
 
 ---
 
@@ -116,11 +115,11 @@ Record in chronological order with duration. Common complaints include:
 
 | Structure | Findings & Clinical Significance |
 | :--- | :--- |
-| **Nasal Mucosa** | **Pale/Boggy/Blue:** [[Allergic Rhinitis]].<br>**Red/Congested:** Acute Rhinitis/Sinusitis.<br>**Atrophic/Dry:** [[Atrophic Rhinitis]] (Roomy cavity). |
+| **Nasal Mucosa** | **Pale/Boggy/Blue:** Allergic Rhinitis.<br>**Red/Congested:** Acute Rhinitis/Sinusitis.<br>**Atrophic/Dry:** Atrophic Rhinitis (Roomy cavity). |
 | **Septum** | **Deviated Nasal Septum (DNS):** C-shaped, S-shaped, Spurs.<br>**Perforation:** Trauma, Syphilis (Bony part), TB/Lupus (Cartilaginous part).<br>**Little's Area:** Dilated vessels/crusts (Epistaxis). |
-| **Turbinates** | **Hypertrophy:** Mulberry appearance of [[Inferior Turbinate]].<br>**Atrophy:** Small turbinates (Atrophic Rhinitis).<br>**Concha Bullosa:** Pneumatized middle turbinate. |
-| **Meatus (Middle)** | **Discharge:** Sinusitis (Maxillary/Frontal/Ant. Ethmoid).<br>**Polyp:** Pale, glistening, insensitive, mobile mass ([[Nasal Polyp]]). |
-| **Masses** | **Bleeding Polyp:** [[Rhinosporidiosis]] (Strawberry mass).<br>**Pink/Fleshy:** Malignancy or Inverted Papilloma. |
+| **Turbinates** | **Hypertrophy:** Mulberry appearance of Inferior Turbinate.<br>**Atrophy:** Small turbinates (Atrophic Rhinitis).<br>**Concha Bullosa:** Pneumatized middle turbinate. |
+| **Meatus (Middle)** | **Discharge:** Sinusitis (Maxillary/Frontal/Ant. Ethmoid).<br>**Polyp:** Pale, glistening, insensitive, mobile mass (Nasal Polyp). |
+| **Masses** | **Bleeding Polyp:** Rhinosporidiosis (Strawberry mass).<br>**Pink/Fleshy:** Malignancy or Inverted Papilloma. |
 
 **4. Probe Test**
 *   Used to differentiate a **Polyp** from a **Turbinate**.
@@ -148,7 +147,7 @@ Record in chronological order with duration. Common complaints include:
 ### **VI. EXAMINATION OF PARANASAL SINUSES (PNS)**
 
 **1. Inspection**
-*   Swelling/Redness over cheek ([[Maxillary Sinusitis]]) or lid edema ([[Ethmoiditis]]).
+*   Swelling/Redness over cheek (Maxillary Sinusitis) or lid edema (Ethmoiditis).
 
 **2. Palpation for Tenderness**
 *   **Frontal:** Press on the floor of the sinus (supraorbital roof medially).
@@ -166,22 +165,56 @@ Record in chronological order with duration. Common complaints include:
 
 | **Patient Complaint/Sign** | **Points Towards Diagnosis** | **Key Characteristic** |
 | :--- | :--- | :--- |
-| **Watery Rhinorrhea + Sneezing** | [[Allergic Rhinitis]] | Pale/Boggy mucosa, "Allergic Salute" crease. |
-| **Watery discharge (Unilateral) + Tilted head** | [[CSF Rhinorrhea]] | Increases on bending forward (**Reservoir Sign**), does not stiffen handkerchief. |
+| **Watery Rhinorrhea + Sneezing** | Allergic Rhinitis | Pale/Boggy mucosa, "Allergic Salute" crease. |
+| **Watery discharge (Unilateral) + Tilted head** | CSF Rhinorrhea | Increases on bending forward (**Reservoir Sign**), does not stiffen handkerchief. |
 | **Unilateral foul-smelling discharge in child** | **Nasal Foreign Body** | **Dictum:** Unilateral foul discharge in a child is FB until proven otherwise. |
 | **Facial Pain (Bending forward increases pain)** | **Acute Sinusitis** | Periodicity of headache, tenderness over sinus. |
-| **Bilateral Nasal Obstruction + Grape-like masses** | [[Ethmoidal Polyps]] | Associated with Asthma/Aspirin sensitivity ([[Samter's Triad]]). |
-| **Unilateral Obstruction + Mass in Choana** | [[Antrochoanal Polyp]] | Arises from maxillary sinus, grows back into nasopharynx. |
-| **Profuse Epistaxis in Adolescent Male** | [[Juvenile Nasopharyngeal Angiofibroma]] | "Frog Face" deformity, mass in nasopharynx. **Do Not Biopsy**. |
-| **Strawberry-like mass (Bleeds on touch)** | [[Rhinosporidiosis]] | History of pond bathing, white dots on surface. |
+| **Bilateral Nasal Obstruction + Grape-like masses** | Ethmoidal Polyps | Associated with Asthma/Aspirin sensitivity (Samter's Triad). |
+| **Unilateral Obstruction + Mass in Choana** | Antrochoanal Polyp | Arises from maxillary sinus, grows back into nasopharynx. |
+| **Profuse Epistaxis in Adolescent Male** | Juvenile Nasopharyngeal Angiofibroma | "Frog Face" deformity, mass in nasopharynx. **Do Not Biopsy**. |
+| **Strawberry-like mass (Bleeds on touch)** | Rhinosporidiosis | History of pond bathing, white dots on surface. |
 | **Black Eschar on Turbinates/Palate** | **Invasive Fungal Sinusitis** ([[Mucormycosis]]) | Seen in Diabetics/Immunocompromised. Emergency!. |
-| **Hard/Woody External Nose** | [[Rhinoscleroma]] | Hebra nose, Tapir nose. Biopsy: **Mikulicz cells**. |
-| **Foul smell (Merciful Anosmia) + Crusts** | [[Atrophic Rhinitis]] | Roomy nasal cavity, atrophy of turbinates. |
+| **Hard/Woody External Nose** | Rhinoscleroma | Hebra nose, Tapir nose. Biopsy: **Mikulicz cells**. |
+| **Foul smell (Merciful Anosmia) + Crusts** | Atrophic Rhinitis | Roomy nasal cavity, atrophy of turbinates. |
 | **Saddle Nose Deformity** | **Septal Destruction** | Trauma, Syphilis, TB, Wegener’s Granulomatosis. |
 
----
-
-tags: #Nose #Rhinosinusitis #Epistaxis #ClinicalExamination #ENT #MedicalStudentNotes #HistoryTaking #NasalPolyps
 
 ---
-**Previous:** [[Physiology of Olfaction]]  **Next:** [[Congenital Deformities of nose]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

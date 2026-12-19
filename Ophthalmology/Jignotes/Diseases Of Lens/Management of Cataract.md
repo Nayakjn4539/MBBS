@@ -1,12 +1,10 @@
 ---
 status: pending
-tags: [Cataract, Phacoemulsification, IOL, Endophthalmitis, PCO, Ophthalmology, Biometry, SICS]
+tags: []
 subject: Ophthalmology
 topic: Diseases Of Lens
 up: 111
 ---
-
-# [[Diseases Of Lens]] > Management of Cataract
 
 # Management of Cataract
 
@@ -19,25 +17,25 @@ Before surgery, a comprehensive assessment is mandatory to determine the prognos
 *   **Visual Acuity:** Recorded for distance and near, with and without pinhole to assess potential vision.
 *   **Slit Lamp Biomicroscopy:** To assess:
     *   Morphology and depth of cataract.
-    *   Status of the cornea (e.g., guttata in [[Fuchs' Endothelial Dystrophy]]).
+    *   Status of the cornea (e.g., guttata in Fuchs' Endothelial Dystrophy).
     *   Anterior chamber depth and cellular reaction (uveitis).
 *   **Intraocular Pressure (IOP):** To rule out [[Glaucoma]] or ocular hypertension.
-*   **Regurgitation Test:** To rule out chronic [[Dacryocystitis]] (infection source).
-*   **Fundus Examination:** To rule out posterior segment pathologies (e.g., [[Diabetic Retinopathy]], [[ARMD]], Optic Atrophy).
+*   **Regurgitation Test:** To rule out chronic Dacryocystitis (infection source).
+*   **Fundus Examination:** To rule out posterior segment pathologies (e.g., [[Diabetic Retinopathy]], [[Age-Related Macular Degeneration|ARMD]], Optic Atrophy).
     *   If the cataract is dense (media hazy), perform **B-Scan Ultrasonography** to rule out [[Retinal Detachment]] or tumors.
 *   **Retinal Function Tests:** Specifically for dense cataracts:
     *   Perception of Light (PL).
     *   Projection of Rays (PR) to test peripheral retinal function.
-    *   [[Maddox Rod Test]] or Two-light discrimination test for macular function.
+    *   Maddox Rod Test or Two-light discrimination test for macular function.
     *   **Laser Interferometry** or **Potential Acuity Meter (PAM)**: To predict post-op visual potential.
 
 #### B. Systemic Examination
 *   Screening for **Diabetes Mellitus** (risk of infection/hemorrhage), **Hypertension** (risk of expulsive hemorrhage), and cardiac/respiratory disorders.
-*   Review of medications (e.g., Alpha-blockers for BPH cause [[Intraoperative Floppy Iris Syndrome]]).
+*   Review of medications (e.g., Alpha-blockers for BPH cause Intraoperative Floppy Iris Syndrome).
 
 #### C. Biometry (IOL Power Calculation)
-The process of calculating the power of the IOL is called [[Biometry]].
-1.  **Keratometry (K):** Measures corneal curvature.
+The process of calculating the power of the IOL is called Biometry.
+1.  **[[Keratometry]](K):** Measures corneal curvature.
 2.  **Axial Length (L):** Measured by **A-scan Ultrasound** or Optical Biometry (e.g., IOL Master). Normal axial length is approx. 24mm.
 3.  **Formula:** The SRK Formula (Sanders-Retzlaff-Kraff) is commonly used:
     $$P = A - 2.5L - 0.9K$$
@@ -53,10 +51,10 @@ Medical management (e.g., potassium iodide drops) has no proven efficacy in curi
 
 1.  **Visual Improvement:** When visual acuity reduction hinders daily activities or profession.
 2.  **Medical Indications:**
-    *   [[Phacomorphic Glaucoma]] (Intumescent cataract inducing angle closure).
-    *   [[Phacolytic Glaucoma]] (Lens protein leakage).
-    *   [[Phacoanaphylactic Uveitis]].
-    *   To allow view of fundus for managing [[Diabetic Retinopathy]].
+    *   Phacomorphic Glaucoma (Intumescent cataract inducing angle closure).
+    *   Phacolytic Glaucoma (Lens protein leakage).
+    *   Phacoanaphylactic Uveitis.
+    *   To allow view of fundus for managing Diabetic Retinopathy.
 3.  **Cosmetic:** To obtain a black pupil in a blind eye (e.g., mature cataract with optic atrophy).
 
 ---
@@ -67,11 +65,11 @@ Medical management (e.g., potassium iodide drops) has no proven efficacy in curi
 *   **Procedure:** Removal of the entire lens *with* its capsule.
 *   **Current Status:** Obsolete for routine cataracts.
 *   **Indications:** Subluxated/dislocated lens where zonules are broken.
-*   **Disadvantages:** Large incision, high astigmatism, loss of posterior capsule support (cannot use PCIOL), higher risk of vitreous loss, [[Cystoid Macular Edema]], and [[Retinal Detachment]].
+*   **Disadvantages:** Large incision, high astigmatism, loss of posterior capsule support (cannot use PCIOL), higher risk of vitreous loss, [[Cystoid Macular Edema]], and Retinal Detachment.
 
 #### B. Extracapsular Cataract Extraction (ECCE) - Conventional
 *   **Procedure:** Anterior capsule is opened (capsulotomy), nucleus expressed, and cortex aspirated. The posterior capsule is left intact.
-*   **Advantages:** Supports [[Posterior Chamber IOL]] (PCIOL), reduced risk of vitreous-related complications compared to ICCE.
+*   **Advantages:** Supports Posterior Chamber IOL (PCIOL), reduced risk of vitreous-related complications compared to ICCE.
 *   **Disadvantages:** Large incision (10-12mm), requires sutures, higher post-op astigmatism, slower visual rehabilitation.
 
 #### C. Manual Small Incision Cataract Surgery (SICS)
@@ -118,7 +116,7 @@ Medical management (e.g., potassium iodide drops) has no proven efficacy in curi
     *   **Posterior Chamber (PCIOL):** Placed in the capsular bag (ideal) or ciliary sulcus.
     *   **Anterior Chamber (ACIOL):** Used if posterior capsule support is lost. Requires peripheral iridotomy.
 *   **Material:**
-    *   **Rigid:** [[PMMA]] (Polymethyl methacrylate) - used in SICS/ECCE.
+    *   **Rigid:** PMMA (Polymethyl methacrylate) - used in SICS/ECCE.
     *   **Foldable:** Hydrophobic/Hydrophilic Acrylic, Silicone - used in Phaco.
 *   **Optics:**
     *   **Monofocal:** Fixed focus (usually for distance).
@@ -169,4 +167,41 @@ Medical management (e.g., potassium iodide drops) has no proven efficacy in curi
 *   **Visual Rehabilitation:** IOL implantation (if age > 2 years), Contact lenses (for unilateral aphakia), or Glasses (bilateral aphakia).
 
 ---
-**Previous:** [[Ectopia Lentis]]  **Next:** [[Surgical Techniques]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

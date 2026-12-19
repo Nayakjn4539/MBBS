@@ -5,8 +5,7 @@ subject: Community Medicine
 topic: COMMUNICABLE DISEASES
 up: 106
 ---
-
-# [[COMMUNICABLE DISEASES]] > Food poisoning – Investigations
+# Food poisoning – Investigations
 
 ### Investigation of Food Poisoning
 
@@ -23,8 +22,8 @@ The first step is to secure a complete list of all persons involved. This includ
 
 #### 2. Clinical Study
 Analyze the clinical picture to narrow down the differential diagnosis.
-*   **Incubation Period:** Note the time gap between ingestion and first symptom. A short incubation (1-6 hours) suggests **Staphylococcal** or *B. cereus* (emetic) poisoning, while a longer one (12-24 hours) suggests [[Salmonella]].
-*   **Symptom Pattern:** Note if the presentation is predominantly vomiting (suggests toxin) or diarrhea (suggests infection). Neurological symptoms (diplopia, dysphagia) point towards [[Botulism]].
+*   **Incubation Period:** Note the time gap between ingestion and first symptom. A short incubation (1-6 hours) suggests **Staphylococcal** or *B. cereus* (emetic) poisoning, while a longer one (12-24 hours) suggests [[Enteric Fever|Salmonella]].
+*   **Symptom Pattern:** Note if the presentation is predominantly vomiting (suggests toxin) or diarrhea (suggests infection). Neurological symptoms (diplopia, dysphagia) point towards Botulism.
 
 > **Clinical Relevance:** 
 > Differentiating between **Staphylococcal** poisoning (vomiting, no fever) and **Salmonella** (fever, diarrhea) is crucial for immediate management and tracing the source.
@@ -32,20 +31,20 @@ Analyze the clinical picture to narrow down the differential diagnosis.
 #### 3. Laboratory Investigations
 This is vital to incriminate the causative agent.
 *   **Sample Collection:**
-    *   **Human:** Vomit and stool samples from patients,.
+    *   **Human:** Vomit and stool samples from patients.
     *   **Food:** Remnants of the suspected food and empty containers.
-    *   **Staff:** Stool/urine samples from kitchen employees and food handlers to detect carriers,.
+    *   **Staff:** Stool/urine samples from kitchen employees and food handlers to detect carriers.
 *   **Transport:** Samples must be sent immediately in an **ice box** to the laboratory. Organs from post-mortem cases should be sent in 30% glycerine solution.
 *   **Tests Performed:**
     *   Aerobic and anaerobic cultures.
     *   Quantitative analysis: determining total bacterial count and relative numbers of specific pathogens.
-    *   **[[Phage typing]]:** Essential for tracing the specific strain of the organism.
+    *   **[[Klebsiella|Phage typing]]:** Essential for tracing the specific strain of the organism.
 
 #### 4. Environmental Study
 Inspect the location where the food was prepared and consumed.
 *   **Site Inspection:** Check the kitchen, dining hall, and food storage areas (refrigerators, hot cases).
-*   **Hygiene Check:** Look for evidence of rodents, flies, or dust. Assess the general cleanliness and ventilation,.
-*   **Food Handlers:** Interview cooks and servers regarding recent illness (diarrhea, boils, sore throat, septic wounds) which could be the source of Staphylococcal or Streptococcal contamination,.
+*   **Hygiene Check:** Look for evidence of rodents, flies, or dust. Assess the general cleanliness and ventilation.
+*   **Food Handlers:** Interview cooks and servers regarding recent illness (diarrhea, boils, sore throat, septic wounds) which could be the source of Staphylococcal or Streptococcal contamination.
 
 #### 5. Data Analysis
 Epidemiological analysis is conducted using time, place, and person distribution.
@@ -58,7 +57,7 @@ Epidemiological analysis is conducted using time, place, and person distribution
 > table showing calculation of food-specific attack rates comparing 'ate' vs 'did not eat' groups
 
 #### 6. Special Tests (Animal & Serological)
-*   **Animal Experiments:** Rhesus monkeys may be fed food remnants. For suspected [[Botulism]], a saline filtrate of the food is injected into mice (some protected with antitoxin, some not) to test for lethality (Mouse Protection Test).
+*   **Animal Experiments:** Rhesus monkeys may be fed food remnants. For suspected Botulism, a saline filtrate of the food is injected into mice (some protected with antitoxin, some not) to test for lethality (Mouse Protection Test).
 *   **Blood for Antibodies:** Serological tests on patient blood samples can be used for retrospective diagnosis.
 
 ---
@@ -71,8 +70,43 @@ Epidemiological analysis is conducted using time, place, and person distribution
 *   **E**nvironmental study (Kitchen, Handlers).
 *   **D**ata analysis (Attack rates).
 
----
-tags: #food_poisoning #epidemiological_investigation #communicable_diseases #public_health #attack_rate
 
 ---
-**Previous:** [[Detection of typhoid carrier]]  **Next:** [[Soil transmitted helminths]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

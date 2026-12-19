@@ -1,14 +1,14 @@
 ---
 status: pending
-tags: [identification, sex_determination, forensic_anthropology, medicolegal_autopsy, skeleton, barr_body]
+tags: []
 subject: Forensic Medicine
 topic: Identification
 up: 24
 ---
 
-# [[Identification]] > Methods of sex determination and medicolegal aspects
+# Methods of sex determination and medicolegal aspects
 
-**Sex determination** is a crucial aspect of [[Identification]] (fixation of partial identity) in both civil and criminal cases. It is the first step in the identification of skeletal remains.
+**Sex determination** is a crucial aspect of Identification (fixation of partial identity) in both civil and criminal cases. It is the first step in the identification of skeletal remains.
 
 ### I. Methods of Sex Determination
 
@@ -31,7 +31,7 @@ In living individuals or fresh corpses, sex is determined by inspecting the **se
     *   Voice: High pitched.
 
 #### 2. Examination of Decomposed/Mutilated Bodies (Internal)
-When external features are lost due to [[Putrefaction]] or mutilation, internal organs aid identification.
+When external features are lost due to Putrefaction or mutilation, internal organs aid identification.
 *   **Uterus:** In females, the non-gravid uterus is the **last organ to putrefy** (highly resistant). It can identify sex even in advanced decomposition.
 *   **Prostate:** In males, the prostate gland resists putrefaction for a long time.
 *   **Gonads:** Presence of ovaries or testes (confirmed by histopathology) gives positive identification.
@@ -114,7 +114,7 @@ Used when only tissues/blood are available or in ambiguous genitalia.
     *   Positive in Males.
 
 #### 5. Advanced Methods
-*   **[[DNA Profiling]]:** Analysis of the **Amelogenin gene** via PCR. This is definitive and can be used on fragmented remains, teeth, or fluid stains.
+*   **DNA Profiling:** Analysis of the **Amelogenin gene** via PCR. This is definitive and can be used on fragmented remains, teeth, or fluid stains.
 *   **Dental Methods:** Males generally have larger teeth than females (canine width is often used), but considerable overlap exists.
 
 ---
@@ -128,7 +128,7 @@ Sex determination is vital in both civil and criminal scenarios.
     *   In **Mass Disasters** (plane crashes, explosions), separating commingled remains relies heavily on sexing.
 
 2.  **Marriage and Divorce:**
-    *   Marriage is a contract between a male and a female. Concealment of sex (or [[Intersex]] conditions) can be grounds for annulment or divorce.
+    *   Marriage is a contract between a male and a female. Concealment of sex (or Intersex conditions) can be grounds for annulment or divorce.
 
 3.  **Legitimacy and Inheritance:**
     *   In cases of **Suppositious Child** (faking pregnancy and producing a borrowed child), sex determination of the child is required if the inheritance depends on gender (common in ancient laws or specific wills).
@@ -141,4 +141,41 @@ Sex determination is vital in both civil and criminal scenarios.
     *   Individuals may disguise themselves as the opposite sex for criminal purposes, escaping custody, or inheritance fraud.
 
 ---
-**Previous:** [[Sex from skeletal remains]]  **Next:** [[Disorders of sexual developmentdysgenesis]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

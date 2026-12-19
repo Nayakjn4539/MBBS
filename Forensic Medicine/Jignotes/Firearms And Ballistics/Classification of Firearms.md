@@ -1,16 +1,14 @@
 ---
 status: pending
-tags: [ForensicBallistics, Firearms, Rifling, Shotgun, Choking, MedicolegalAutopsy]
+tags: []
 subject: Forensic Medicine
 topic: Firearms And Ballistics
 up: 90
 ---
 
-# [[Firearms And Ballistics]] > Classification of Firearms
+# Classification of Firearms
 
-### Classification of Firearms
-
-A [[firearm]] is defined as any weapon which discharges a projectile by the expansive force of gases produced by the combustion of an explosive substance (gunpowder/propellant).
+A firearm is defined as any weapon which discharges a projectile by the expansive force of gases produced by the combustion of an explosive substance (gunpowder/propellant).
 
 Firearms are broadly classified based on the internal characteristics of the barrel, the method of handling, and the mechanism of action.
 
@@ -20,17 +18,17 @@ This is the most medicolegally significant classification.
 
 **A. Rifled Firearms**
 The inside of the barrel has spiral grooves cut into it.
-*   **Mechanism:** The spiral grooves (rifling) impart a spinning motion to the [[projectile]] (bullet) around its long axis.
+*   **Mechanism:** The spiral grooves (rifling) impart a spinning motion to the projectile (bullet) around its long axis.
 *   **Purpose:** To provide **Gyroscopic Stability**, preventing the bullet from tumbling or yawing, thereby increasing range, accuracy, and penetrating power.
 *   **Examples:**
-    *   **Handguns:** [[Revolver]], [[Pistol]] (Automatic/Semi-automatic).
-    *   **Shoulder Arms:** [[Rifle]]s (e.g., .303, AK-47, INSAS).
+    *   **Handguns:** Revolver, Pistol (Automatic/Semi-automatic).
+    *   **Shoulder Arms:** Rifles (e.g., .303, AK-47, INSAS).
 
 **B. Smooth-bore Firearms**
 The inside of the barrel is smooth without any grooves.
 *   **Mechanism:** Projects a mass of small lead pellets (shots) or a single lead slug.
 *   **Examples:**
-    *   **Shoulder Arms:** [[Shotgun]]s (Breech-loading), Muskets (Muzzle-loading).
+    *   **Shoulder Arms:** Shotguns (Breech-loading), Muskets (Muzzle-loading).
     *   **Improvised:** Country-made guns (*Katta*), Signal pistols.
 
 > [!warning] Diagram Alert
@@ -97,9 +95,9 @@ A hybrid firearm. It is essentially a shotgun (smooth-bore) but has **rifling** 
 
 | Feature | Rifled Firearm (Rifle/Pistol/Revolver) | Smooth-bore Firearm (Shotgun) |
 | :--- | :--- | :--- |
-| **Interior of Barrel** | Contains spiral Grooves and Lands ([[Rifling]]). | Smooth polished surface. |
+| **Interior of Barrel** | Contains spiral Grooves and Lands (Rifling). | Smooth polished surface. |
 | **Projectile** | Single Bullet (elongated). | Multiple Pellets (lead shots) or single Slug. |
-| **Ammunition** | [[Cartridge]] case usually brass/metal. No wad usually. | Cartridge case usually plastic/cardboard with brass base. Contains Wads. |
+| **Ammunition** | Cartridge case usually brass/metal. No wad usually. | Cartridge case usually plastic/cardboard with brass base. Contains Wads. |
 | **Calibre/Bore** | Measured as distance between opposite lands (e.g., .303, 9mm). | Measured by **Gauge** (number of lead balls of that diameter weighing 1 lb). |
 | **Range** | Long range (High velocity). | Short range (Low velocity). |
 | **Wound Profile** | Entry usually smaller than exit; abrasion collar present. | Entry depends on dispersion; scalloped margins at distance; wad injury possible. |
@@ -118,4 +116,41 @@ A hybrid firearm. It is essentially a shotgun (smooth-bore) but has **rifling** 
 4.  **Nature of Injury:** High velocity rifled bullets cause cavitation and extensive internal damage (hydrostatic shock) compared to low velocity shotgun pellets.
 
 ---
-**Previous:** [[skull Fractures]]  **Next:** [[Rifled Firearms]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

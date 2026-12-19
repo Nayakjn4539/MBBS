@@ -1,17 +1,15 @@
 ---
 status: pending
-tags: [RegistrationOfVitalEvents, RBDAct1969, SampleRegistrationSystem, SRS, CivilRegistrationSystem, CauseOfDeath, VitalStatistics, CommunityMedicine]
+tags: []
 subject: Community Medicine
 topic: HEALTH INFORMATION & BASIC MEDICAL STATISTICS
 up: 373
 ---
 
-# [[HEALTH INFORMATION & BASIC MEDICAL STATISTICS]] > Registration of vital events
-
 ### Registration of Vital Events
 
 **Definition**
-The United Nations defines a [[Vital Events Registration System]] as the "legal registration, statistical recording and reporting of the occurrence of, and the collection, compilation, presentation, analysis and distribution of statistics pertaining to vital events".
+The United Nations defines a Vital Events Registration System as the "legal registration, statistical recording and reporting of the occurrence of, and the collection, compilation, presentation, analysis and distribution of statistics pertaining to vital events".
 
 **Vital Events include:**
 *   Live births
@@ -31,7 +29,7 @@ In India, the registration of vital events was irregular until the central legis
 
 #### Organizational Structure
 The Act establishes a hierarchy for implementation:
-1.  **Centre:** [[Registrar General of India]] (New Delhi) coordinates at the national level.
+1.  **Centre:** Registrar General of India (New Delhi) coordinates at the national level.
 2.  **State:** **Chief Registrar** (usually Director of Health Services or Director of Economics & Statistics).
 3.  **District:** **District Registrar** (District Health Officer/District Collector).
 4.  **Local:** **Registrar** (Village Panchayat Secretary, Executive Officer of Municipality, or PHC Medical Officer).
@@ -49,7 +47,7 @@ A key exam topic is the timeline for registration under this Act:
 > **Mnemonic for Registration Time:** **"21 is the Key"** — Just like 21 is a common legal age, **21 days** is the legal limit for free registration of both births and deaths.
 
 ### Systems of Collection in India
-Due to deficiencies in the [[Civil Registration System]] (CRS), India utilizes other methods to gather vital statistics.
+Due to deficiencies in the Civil Registration System (CRS), India utilizes other methods to gather vital statistics.
 
 #### 1. Civil Registration System (CRS)
 *   Based on the 1969 Act.
@@ -57,7 +55,7 @@ Due to deficiencies in the [[Civil Registration System]] (CRS), India utilizes o
 *   **Use:** Provides legal documents (Birth/Death Certificates).
 
 #### 2. Sample Registration System (SRS)
-Since the CRS data is often incomplete, the SRS was initiated (Pilot 1964; Full scale 1969-70) to provide reliable estimates of [[Birth Rate]], [[Death Rate]], and [[Infant Mortality Rate]] (IMR) at the state and national levels.
+Since the CRS data is often incomplete, the SRS was initiated (Pilot 1964; Full scale 1969-70) to provide reliable estimates of Birth Rate, Death Rate, and [[Indicators of Health\|Infant Mortality Rate]] (IMR) at the state and national levels.
 
 *   **Methodology:** **Dual Record System**.
     1.  **Continuous Enumeration:** By a part-time local enumerator (e.g., a teacher).
@@ -71,11 +69,11 @@ Since the CRS data is often incomplete, the SRS was initiated (Pilot 1964; Full 
 #### 3. Survey of Causes of Death (Rural)
 *   Formerly known as the Model Registration Scheme.
 *   **Purpose:** To determine the cause of death in rural areas where doctors are unavailable to certify deaths.
-*   **Method:** **Lay Reporting**. Paramedical staff use a specific non-medical list of symptoms/conditions to assign a probable cause of death (verbal autopsy),.
+*   **Method:** **Lay Reporting**. Paramedical staff use a specific non-medical list of symptoms/conditions to assign a probable cause of death (verbal autopsy).
 
 ### Medical Certification of Cause of Death
 For statistical accuracy, deaths should be medically certified.
-*   **Format:** The [[International Form of Medical Certificate of Cause of Death]] is used.
+*   **Format:** The International Form of Medical Certificate of Cause of Death is used.
 *   **Structure:**
     *   **Part I:** Chain of events leading directly to death.
     *   **Part II:** Other significant conditions contributing to death but not related to the disease causing it.
@@ -93,4 +91,41 @@ For statistical accuracy, deaths should be medically certified.
 5.  **Research:** Into etiology and pathogenesis of diseases.
 
 ---
-**Previous:** [[Census]]  **Next:** [[International death certificate]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

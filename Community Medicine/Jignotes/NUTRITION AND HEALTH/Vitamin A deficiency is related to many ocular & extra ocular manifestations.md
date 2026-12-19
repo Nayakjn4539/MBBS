@@ -1,16 +1,16 @@
 ---
 status: pending
-tags: [VitaminA, Xerophthalmia, BitotSpots, Keratomalacia, Nutrition, PublicHealth, Ophthalmology]
+tags: []
 subject: Community Medicine
 topic: NUTRITION AND HEALTH
 up: 301
 ---
 
-# [[NUTRITION AND HEALTH]] > Vitamin A deficiency is related to many ocular & extra ocular manifestations
+# Vitamin A deficiency is related to many ocular & extra ocular manifestations
 
 ### Vitamin A Deficiency Manifestations
 
-[[Vitamin A deficiency]] (VAD) is a major public health problem leading to a spectrum of ocular and extra-ocular manifestations. The term **Xerophthalmia** ("Dry Eye") covers all ocular manifestations of VAD.
+[[Vitamin A#Vitamin A Deficiency|Vitamin A deficiency]] (VAD) is a major public health problem leading to a spectrum of ocular and extra-ocular manifestations. The term **Xerophthalmia** ("Dry Eye") covers all ocular manifestations of VAD.
 
 #### A. Ocular Manifestations (Xerophthalmia)
 
@@ -24,7 +24,7 @@ The ocular changes generally progress in severity if left untreated. They are cl
 
 **2. Conjunctival Xerosis - X1A**
 *   This is the **first clinical sign** of VAD.
-*   The [[conjunctiva]] becomes dry, thickened, wrinkled, and non-wettable.
+*   The conjunctiva becomes dry, thickened, wrinkled, and non-wettable.
 *   It loses its shiny luster and appears muddy or smoky.
 *   *Classic Description:* It looks like "sand banks at receding tide" when the child stops crying.
 
@@ -109,4 +109,41 @@ Vitamin A is essential for epithelial integrity and immunity. Deficiency leads t
 *   **Prevention:** Under the National Programme, a massive dose of Vitamin A (100,000 IU for <1yr; 200,000 IU for >1yr) is given prophylactically every 6 months to prevent nutritional blindness.
 
 ---
-**Previous:** [[Iodisation of salt is a good example of food fortification]]  **Next:** [[Combining rice and pulse in diet is a good practice]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

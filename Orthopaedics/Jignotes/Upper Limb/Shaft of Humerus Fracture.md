@@ -1,20 +1,20 @@
 ---
 status: pending
-tags: [humerus_fracture, radial_nerve_palsy, orthopedics, trauma, upper_limb_anatomy, holstein_lewis_fracture, fracture_management]
+tags: []
 subject: Orthopaedics
 topic: Upper Limb
 up: 36
 ---
 
-# [[Upper Limb]] > Shaft of Humerus Fracture
+# Shaft of Humerus Fracture
 
 ### Introduction and Anatomy
-The shaft of the [[humerus]] extends from the upper border of the pectoralis major insertion proximally to the supracondylar ridge distally.
+The shaft of the humerus extends from the upper border of the pectoralis major insertion proximally to the supracondylar ridge distally.
 *   **Shape:** The bone is cylindrical in the proximal half and becomes triangular (prismatic) in the distal half.
 *   **Compartments:** Two intermuscular septa (medial and lateral) divide the arm into:
-    *   **Anterior Compartment:** Contains biceps brachii, coracobrachialis, brachialis, and neurovascular bundle ([[brachial artery]], [[median nerve]], [[ulnar nerve]]).
-    *   **Posterior Compartment:** Contains triceps and the [[radial nerve]].
-*   **Radial Groove:** The [[radial nerve]] winds around the posterior aspect of the humerus in the spiral groove, making it highly susceptible to injury in mid-shaft and distal-third fractures.
+    *   **Anterior Compartment:** Contains biceps brachii, coracobrachialis, brachialis, and neurovascular bundle (brachial artery, median nerve, ulnar nerve).
+    *   **Posterior Compartment:** Contains triceps and the radial nerve.
+*   **Radial Groove:** The radial nerve winds around the posterior aspect of the humerus in the spiral groove, making it highly susceptible to injury in mid-shaft and distal-third fractures.
 
 ### Mechanism of Injury
 Fractures can occur due to direct or indirect trauma:
@@ -46,7 +46,7 @@ The displacement of fracture fragments depends on the level of the fracture rela
 
 ### Imaging
 *   **X-rays:** Anteroposterior (AP) and Lateral views of the entire humerus.
-*   **Rule of Twos:** Must include the joint above ([[shoulder joint]]) and the joint below ([[elbow joint]]) to rule out associated dislocations or fractures.
+*   **Rule of Twos:** Must include the joint above (shoulder joint) and the joint below (elbow joint) to rule out associated dislocations or fractures.
 
 ### Management
 The humerus has a rich blood supply and is surrounded by a thick muscle envelope, leading to high union rates. Therefore, **conservative management is the treatment of choice** for most isolated fractures.
@@ -70,7 +70,7 @@ Surgery is indicated when conservative methods fail or specific complications ex
     *   Open fractures.
     *   Vascular injury requiring repair.
     *   Brachial plexus injury.
-    *   [[Floating elbow]] (ipsilateral forearm and humerus fracture).
+    *   Floating elbow (ipsilateral forearm and humerus fracture).
     *   Compartment syndrome.
 *   **Relative:**
     *   Polytrauma (to facilitate nursing/mobilization).
@@ -98,13 +98,13 @@ Surgery is indicated when conservative methods fail or specific complications ex
 #### 1. Radial Nerve Injury (Wrist Drop)
 *   **Incidence:** Occurs in 10–18% of shaft fractures.
 *   **Mechanism:** Traction, entrapment, or laceration.
-*   **Holstein-Lewis Fracture:** A spiral fracture of the distal 1/3rd of the humerus where the [[radial nerve]] is entrapped by the lateral intermuscular septum.
+*   **Holstein-Lewis Fracture:** A spiral fracture of the distal 1/3rd of the humerus where the radial nerve is entrapped by the lateral intermuscular septum.
 *   **Management:**
     *   *Closed Fracture:* Expectant management. The nerve is usually neuropraxic (concussion). Monitor clinically and with EMG/NCV. Recovery takes 3–4 months. Use a **Cock-up splint** (dynamic or static) to prevent contractures.
     *   *Indications to Explore:* Open fractures, nerve palsy *after* manipulation, no recovery after 3–4 months.
 
 #### 2. Vascular Injury
-*   Injury to the [[brachial artery]] is rare but an emergency.
+*   Injury to the brachial artery is rare but an emergency.
 *   Signs: Absent pulse, expanding hematoma, ischemia.
 
 #### 3. Non-Union
@@ -125,4 +125,41 @@ Surgery is indicated when conservative methods fail or specific complications ex
 *   **T**umor (Pathological)
 
 ---
-**Previous:** [[Proximal Humerus Fractures]]  **Next:** [[Supracondylar Fracture of Humerus]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

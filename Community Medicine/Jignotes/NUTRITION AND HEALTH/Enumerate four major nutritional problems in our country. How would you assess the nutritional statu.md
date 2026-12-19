@@ -1,18 +1,18 @@
 ---
 status: pending
-tags: [PEM, NutritionalAnaemia, VitaminADeficiency, IDD, Anthropometry, GrowthMonitoring, ShakirsTape, CommunityMedicine]
+tags: []
 subject: Community Medicine
 topic: NUTRITION AND HEALTH
 up: 286
 ---
 
-# [[NUTRITION AND HEALTH]] > Enumerate four major nutritional problems in our country. How would you assess the nutritional status of the under five in a community?
+# Enumerate four major nutritional problems in our country. How would you assess the nutritional status of the under five in a community?
 
 ### Major Nutritional Problems in India
 
 From the nutritional point of view, the Indian society is a dual society, consisting of a small group of well-fed and a very large group of undernourished. The four major nutritional problems affecting vast segments of the population are:
 
-**1. [[Protein Energy Malnutrition]] (PEM)**
+**1. [[Integrated Child Development Services|Protein Energy Malnutrition]] (PEM)**
 *   **Cause:** Primarily due to the **"Food Gap"** (inadequate intake of food in both quantity and quality) rather than just a protein gap.
 *   **Vicious Cycle:** It is closely linked with infections (diarrhea, respiratory infections, measles). *Infection contributes to malnutrition and malnutrition contributes to infection.*
 *   **Magnitude:** It is a major cause of childhood morbidity and mortality. The spectrum ranges from **growth faltering** (mild/moderate) to florid clinical forms like **Kwashiorkor** and **Marasmus**.
@@ -23,7 +23,7 @@ From the nutritional point of view, the Indian society is a dual society, consis
 *   **Vulnerable Groups:** Women of reproductive age and young children.
 *   **Impact:** Leads to weakness, reduced work capacity, and increased maternal mortality (approx 20% of maternal deaths).
 
-**3. [[Vitamin A Deficiency]] (Nutritional Blindness)**
+**3. [[Vitamin A|Vitamin A Deficiency]] (Nutritional Blindness)**
 *   **Cause:** Inadequate intake of carotene-rich foods and frequent infections.
 *   **Impact:** It is the single most frequent cause of preventable blindness in children.
 *   **Manifestations:** Ranges from Night Blindness (earliest symptom) to **Bitot’s Spots** (epidemiological marker) and Keratomalacia (irreversible blindness).
@@ -41,12 +41,12 @@ Assessment of nutritional status involves various techniques to determine the he
 
 #### **A. Direct Methods (Mnemonic: ABCD)**
 
-**1. [[Anthropometry]] (Measurements of Physical Growth)**
+**1. Anthropometry (Measurements of Physical Growth)**
 This is the most practical and widely used method for community assessment of under-fives.
 
 *   **Weight-for-Age:**
     *   The most sensitive measure of growth.
-    *   Used in **[[Growth Charts]]** (Road-to-Health charts) at Anganwadis to detect growth faltering.
+    *   Used in **[[Assesment of Physical Growth|Growth Charts]]** (Road-to-Health charts) at Anganwadis to detect growth faltering.
     *   **Interpretation:** Detects *Underweight* (Acute + Chronic malnutrition).
 *   **Height-for-Age:**
     *   Measures linear growth.
@@ -113,7 +113,43 @@ Early detection of growth faltering using the **Growth Chart** allows for timely
 *   **C**linical
 *   **D**ietary / **D**emographic (Vital stats)
 
----
 
 ---
-**Previous:** [[Define malnutrition. How will you assess the quality of a protein Name the nutritional programme cur]]  **Next:** [[What is malnutrition Discuss its prevention strategies in terms of different levels of preventions]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

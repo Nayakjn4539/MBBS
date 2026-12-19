@@ -1,14 +1,12 @@
 ---
 status: pending
-tags: [Declaration_of_Death, Brain_Death, Thanatology, THOA_1994, Bichats_Tripod, Somatic_Death, Medicolegal_Autopsy, Apnea_Test]
+tags: []
 subject: Forensic Medicine
 topic: Thanatology
 up: 45
 ---
 
-# [[Thanatology]] > Declaration of Death
-
-### Declaration of Death
+# Declaration of Death
 
 **Definition**
 Scientifically, death is not a momentary event but a process. However, legally and socially, it requires a specific moment of declaration.
@@ -21,7 +19,7 @@ Scientifically, death is not a momentary event but a process. However, legally a
 #### Stages of Death
 Death occurs in two distinct stages. It is crucial to distinguish between them for the purpose of [[Organ Transplantation]].
 
-| Feature | [[Somatic Death]] (Systemic/Clinical Death) | [[Molecular Death]] (Cellular Death) |
+| Feature | Somatic Death (Systemic/Clinical Death) | Molecular Death (Cellular Death) |
 | :--- | :--- | :--- |
 | **Definition** | Complete and irreversible cessation of circulation, respiration, and brain function. | Death of individual tissues and cells after somatic death. |
 | **Timing** | Immediate. The person is legally dead. | Occurs 1-2 hours after somatic death. |
@@ -47,10 +45,10 @@ Known as **Bichat's Tripod of Life**. Death begins with the failure of one of th
 ---
 
 #### Brain Death (Brainstem Death)
-With the advent of ventilators and life-support systems, the traditional definition (cessation of heart/lungs) became insufficient. The concept of [[Brain Death]] is essential for cadaveric organ transplantation.
+With the advent of ventilators and life-support systems, the traditional definition (cessation of heart/lungs) became insufficient. The concept of Brain Death is essential for cadaveric organ transplantation.
 
 **Definition:**
-It is the irreversible cessation of all functions of the entire brain, including the brainstem. The [[Brainstem]] controls vital functions like respiration and consciousness (Reticular Activating System).
+It is the irreversible cessation of all functions of the entire brain, including the brainstem. The Brainstem controls vital functions like respiration and consciousness (Reticular Activating System).
 
 **Criteria for Diagnosis (The Harvard Criteria/UK Code):**
 Three essential preconditions must be met before testing:
@@ -68,7 +66,7 @@ These tests confirm the absence of brainstem reflexes. They must be performed by
 5.  **Cough Reflex:** Absent upon bronchial stimulation/suctioning (CN X).
 6.  **Motor Response:** No motor response to painful stimuli in cranial nerve distribution (e.g., supraorbital pressure).
 
-**The Confirmatory Test: [[Apnea Test]]**
+**The Confirmatory Test: Apnea Test**
 This is the ultimate test to check the integrity of the respiratory center in the medulla.
 *   **Procedure:**
     1.  Pre-oxygenate with 100% $O_2$ for 10 minutes.
@@ -82,7 +80,7 @@ This is the ultimate test to check the integrity of the respiratory center in th
 ---
 
 #### Legal Procedure for Declaration (THOA 1994)
-Under the **[[Transplantation of Human Organs Act]] (1994)**, a specific panel of experts is required to certify brainstem death.
+Under the **Transplantation of Human Organs Act (1994)**, a specific panel of experts is required to certify brainstem death.
 
 **The Medical Board ("HINT" Mnemonic):**
 1.  **H** - **H**ospital In-charge (Medical Superintendent/RMP in charge).
@@ -118,6 +116,7 @@ When brain death criteria are not applicable (routine cases), death is confirmed
 1.  **Circulation:** No pulse, no heart sounds (auscultate for 5 mins), flat ECG.
     *   *Magnus Test:* Ligature on finger -> No congestion/color change (obsolete).
     *   *Diaphanous Test:* Transillumination of web of fingers -> No red glow (obsolete).
+    *   _Icard Test:_ 
 2.  **Respiration:** Mirror test (no misting), Feather test (no movement).
 3.  **Eye Signs:** Segmentation of retinal vessels (**Kevorkian sign**), loss of corneal reflex, haziness of cornea.
 
@@ -130,4 +129,41 @@ When brain death criteria are not applicable (routine cases), death is confirmed
 4.  **"Switching Off" Support:** Doctors are legally protected when withdrawing life support after brain death certification under THOA.
 
 ---
-**Previous:** [[Definition, classification, types and modes of Death]]  **Next:** [[Brain Stem Death]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

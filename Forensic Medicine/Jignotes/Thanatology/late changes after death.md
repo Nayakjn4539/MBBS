@@ -1,18 +1,18 @@
 ---
 status: pending
-tags: [putrefaction, adipocere, mummification, forensic_entomology, thanatology, postmortem_changes, caspers_dictum, marbling, autolysis]
+tags: []
 subject: Forensic Medicine
 topic: Thanatology
 up: 52
 ---
 
-# [[Thanatology]] > late changes after death
+# late changes after death
 
 ### **Late Signs of Death (Decomposition and Modifications)**
 
 Following the early signs of death (algor, livor, and rigor mortis), the body undergoes progressive destruction. These changes are collectively termed **Late Signs of Death** and are primarily driven by two processes:
-1.  **[[Autolysis]]**: Self-digestion of tissues by intracellular enzymes (lysosomes) released after cellular death. It is aseptic and independent of bacteria.
-2.  **[[Putrefaction]]**: Breakdown of tissues by bacteria (mainly *Clostridium welchii*, *E. coli*, *B. proteus*) derived from the intestines and external environment.
+1.  **Autolysis**: Self-digestion of tissues by intracellular enzymes (lysosomes) released after cellular death. It is aseptic and independent of bacteria.
+2.  **Putrefaction**: Breakdown of tissues by bacteria (mainly *Clostridium welchii*, *E. coli*, *B. proteus*) derived from the intestines and external environment.
 
 ---
 
@@ -23,22 +23,22 @@ This is the final stage involving the destruction of soft tissues. The process t
 #### **A. Color Changes**
 *   **Greenish Discoloration**: The **first external sign** of putrefaction.
     *   **Site:** Right iliac fossa (over the caecum where bacteria are most abundant).
-    *   **Mechanism:** Bacteria produce Hydrogen Sulfide ($H_2S$), which reacts with Hemoglobin (Hb) to form **[[Sulfhaemoglobin]]** (green pigment).
+    *   **Mechanism:** Bacteria produce Hydrogen Sulfide ($H_2S$), which reacts with Hemoglobin (Hb) to form **Sulfhaemoglobin** (green pigment).
     *   **Progression:** Spreads to the whole abdomen, chest, and eventually the entire body, turning it blackish-green.
-*   **[[Marbling]] (Arborescent Markings):**
+*   **Marbling (Arborescent Markings):**
     *   **Appearance:** A spider-web-like linear branching pattern of greenish-blue discoloration on the skin.
     *   **Mechanism:** Bacteria enter blood vessels and decompose the blood. The stained vessel walls become visible through the skin against the pale background.
     *   **Common sites:** Shoulder, root of neck, thighs.
-    *   > [!warning] Diagram Alert
+> [!warning] Diagram Alert
 > Sketch of a body showing vein patterns on the shoulder and chest representing marbling
 
 #### **B. Gas Formation and Pressure Effects**
 Bacterial fermentation produces gases (mostly $H_2S$, methane, $CO_2$, ammonia). This leads to **"Gas Stiffness"** or rigidity.
 *   **Bloating:** Distension of the abdomen, scrotum, and breasts. The body looks obese ("Giant corpse appearance").
-*   **[[Postmortem Purge]]:** Pressure from gases pushes blood-stained frothy fluid out of the mouth and nostrils. **Caution:** Do not mistake this for antemortem hemorrhage or froth of drowning/poisoning.
+*   **Postmortem Purge:** Pressure from gases pushes blood-stained frothy fluid out of the mouth and nostrils. **Caution:** Do not mistake this for antemortem hemorrhage or froth of drowning/poisoning.
 *   **Faeculant Vomiting:** Gastric contents forced into the mouth/airway (agonal artifact).
 *   **Extrusion:** Rectum and uterus may prolapse. In rare cases, a fetus may be expelled from a pregnant uterus (**Coffin Birth** / **Postmortem Delivery**).
-*   **[[Foamy Liver]] (Honeycomb Liver):** The liver becomes spongy and full of air bubbles due to gas formation by *Clostridium welchii*.
+*   **Foamy Liver (Honeycomb Liver):** The liver becomes spongy and full of air bubbles due to gas formation by *Clostridium welchii*.
 
 #### **C. Liquefaction (Colliquative Putrefaction)**
 Tissues soften and turn into a semi-fluid mass.
@@ -117,7 +117,7 @@ Modification of putrefaction characterized by the dehydration or desiccation of 
 
 The final stage where soft tissues are removed, leaving only bones.
 *   **Time:** Highly variable. In open, accessible areas with animal activity, it can happen in weeks. Buried bodies take years.
-*   **Examination:** See [[Forensic Anthropology]] for bone identification.
+*   **Examination:** See Forensic Anthropology for bone identification.
 
 ---
 
@@ -128,7 +128,7 @@ Insects infest the body and aid in decomposition. This is crucial for estimating
 *   **Flies involved:** *Musca domestica*, *Calliphora* (Blowflies).
 *   **Sequence:**
     1.  **Eggs:** Laid in moist areas (eyes, nose, wounds) within **hours** of death.
-    2.  **Larvae ([[Maggots]]):** Hatch in **8–24 hours**. They produce proteolytic enzymes that destroy soft tissues.
+    2.  **Larvae (Maggots):** Hatch in **8–24 hours**. They produce proteolytic enzymes that destroy soft tissues.
     3.  **Pupae:** Form in **3–6 days**.
     4.  **Adult Flies:** Emerge in **3–6 days** after pupation.
 *   **Medicolegal Importance:**
@@ -149,4 +149,41 @@ Insects infest the body and aid in decomposition. This is crucial for estimating
 4.  **Place of Death:** Entomological evidence (species of fly) or soil on the body can indicate if the body was moved.
 
 ---
-**Previous:** [[early changes after death]]  **Next:** [[Algor Mortis]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

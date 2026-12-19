@@ -6,11 +6,9 @@ topic: Diseases Of Retina
 up: 146
 ---
 
-# [[Diseases Of Retina]] > Diabetic Macular Edema
-
 # Diabetic Macular Edema (DME)
 
-[[Diabetic Macular Edema]] (DME) is a specific manifestation of [[diabetic retinopathy]] characterized by the accumulation of fluid in the **outer plexiform layer (Henle’s layer)** and the **inner nuclear layer** of the retina, centered around the foveola. It is the most common cause of visual impairment in patients with [[diabetes mellitus]], particularly in [[Non-Proliferative Diabetic Retinopathy]] (NPDR).
+Diabetic Macular Edema (DME) is a specific manifestation of [[diabetic retinopathy]] characterized by the accumulation of fluid in the **outer plexiform layer (Henle’s layer)** and the **inner nuclear layer** of the retina, centered around the foveola. It is the most common cause of visual impairment in patients with [[diabetes mellitus]], particularly in Non-Proliferative Diabetic Retinopathy (NPDR).
 
 ### Pathogenesis
 The primary mechanism involves the breakdown of the **inner blood-retinal barrier** due to microangiopathy caused by chronic hyperglycemia.
@@ -37,12 +35,12 @@ Defined by the **ETDRS (Early Treatment Diabetic Retinopathy Study)** criteria. 
 | Criteria | Description |
 | :--- | :--- |
 | **Retinal Thickening** | Thickening of the retina at or within **500 microns** of the center of the [[macula]]. |
-| **Hard Exudates** | [[Hard exudates]] at or within **500 microns** of the center of the macula, *if associated with adjacent retinal thickening*. |
+| **Hard Exudates** | Hard exudates at or within **500 microns** of the center of the macula, *if associated with adjacent retinal thickening*. |
 | **Zone of Thickening** | A zone of retinal thickening **1 disc area (1500 microns)** or larger, if at least part of it is within **1 disc diameter** of the foveal center. |
 
 #### 2. Morphological/Angiographic Classification
 Based on [[Fundus Fluorescein Angiography]] (FFA) findings:
-*   **Focal Exudative Maculopathy:** Characterized by focal leakage from [[microaneurysms]] with adequate perfusion. Often associated with circinate rings of hard exudates.
+*   **Focal Exudative Maculopathy:** Characterized by focal leakage from microaneurysms with adequate perfusion. Often associated with circinate rings of hard exudates.
 *   **Diffuse Exudative Maculopathy:** Diffuse leakage and retinal thickening throughout the posterior pole.
 *   **Ischemic Maculopathy:** Characterized by marked visual loss with enlargement of the **Foveal Avascular Zone (FAZ)** and capillary dropouts. *Laser photocoagulation is contraindicated here.*
 *   **Mixed Maculopathy:** Features of both exudative and ischemic types.
@@ -55,7 +53,7 @@ Based on [[Optical Coherence Tomography]] findings:
     *   Neurosensory detachment.
 *   **Tractional DME:**
     *   Vitreofoveal traction (VFT).
-    *   Taut/thickened [[posterior hyaloid membrane]].
+    *   Taut/thickened posterior hyaloid membrane.
 
 ---
 
@@ -97,7 +95,7 @@ Based on [[Optical Coherence Tomography]] findings:
 #### 1. Pharmacotherapy (Intravitreal Injections)
 Currently the first-line treatment for center-involving DME.
 
-*   **Anti-VEGF Agents:** Neutralize [[Vascular Endothelial Growth Factor]], reducing leakage.
+*   **Anti-VEGF Agents:** Neutralize Vascular Endothelial Growth Factor, reducing leakage.
     *   Drugs: **Ranibizumab** (Lucentis), **Bevacizumab** (Avastin), **Aflibercept** (Eylea), **Brolucizumab**.
     *   *Regimen:* Monthly dosing initially, then PRN (Pro Re Nata) or Treat-and-Extend.
 
@@ -115,7 +113,7 @@ Previously the gold standard, now mostly used for non-center involving DME or as
 
 #### 3. Surgical Management (Pars Plana Vitrectomy)
 *   **Indications:** Tractional DME (vitreomacular traction), taut posterior hyaloid membrane, or non-resolving DME despite medical therapy.
-*   **Procedure:** [[Pars Plana Vitrectomy]] (PPV) with removal of the posterior hyaloid and sometimes peeling of the Internal Limiting Membrane (ILM).
+*   **Procedure:** Pars Plana Vitrectomy (PPV) with removal of the posterior hyaloid and sometimes peeling of the Internal Limiting Membrane (ILM).
 
 ### Summary of Treatment Hierarchy
 1.  **Systemic Control:** Sugar, BP, Lipids.
@@ -134,8 +132,43 @@ Previously the gold standard, now mostly used for non-center involving DME or as
 *   **L**ipids (Hyperlipidemia)
 *   **S**moking
 
----
-tags: #DiabeticMacularEdema #DME #Retina #DiabetesMellitus #CSME #AntiVEGF #Ophthalmology #OCT #FFA
 
 ---
-**Previous:** [[Diabetic Retinopathy]]  **Next:** [[Hypertensive Retinopathy]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

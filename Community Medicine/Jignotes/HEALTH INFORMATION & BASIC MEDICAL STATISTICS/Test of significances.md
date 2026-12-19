@@ -1,18 +1,18 @@
 ---
 status: pending
-tags: [Biostatistics, TestOfSignificance, PValue, TTest, ChiSquare, Ztest, NullHypothesis]
+tags: []
 subject: Community Medicine
 topic: HEALTH INFORMATION & BASIC MEDICAL STATISTICS
 up: 387
 ---
 
-# [[HEALTH INFORMATION & BASIC MEDICAL STATISTICS]] > Test of significances
+# Test of significances
 
 ### Test of Significance
 
 **Tests of Significance** are mathematical methods used to determine the probability ($p$) that an observed difference between two groups (e.g., sample vs. population, or experiment vs. control) occurred purely by chance. These tests help researchers decide whether to accept or reject a hypothesis.
 
-The ultimate goal is to rule out [[Sampling Error]] and establish if a result is statistically significant.
+The ultimate goal is to rule out [[Sampling error]] and establish if a result is statistically significant.
 
 ---
 
@@ -24,7 +24,7 @@ To perform a test of significance, the following standard steps are followed:
 2.  **State the Alternative Hypothesis ($H_1$):** This assumes there **is a significant difference** (e.g., Drug A is better than Drug B).
 3.  **Determine the Level of Significance ($\alpha$):** Usually fixed at **5%** (0.05) or **1%** (0.01). This is the "zone of rejection." If the result falls in this zone, we reject $H_0$.
 4.  **Calculate the Test Statistic:** Using specific formulas (e.g., $Z$, $t$, $\chi^2$) based on the data type.
-5.  **Find the [[P-value]]:** The probability of the result occurring by chance.
+5.  **Find the P-value:** The probability of the result occurring by chance.
     *   If **$P < 0.05$**: The difference is **Significant**. Reject $H_0$. (Chance is unlikely).
     *   If **$P > 0.05$**: The difference is **Not Significant**. Accept $H_0$. (Chance is likely).
 
@@ -55,7 +55,7 @@ When testing a hypothesis, two types of errors can occur:
 Statistical tests are broadly divided based on the distribution of data:
 
 #### A. Parametric Tests
-*   **Assumption:** Data follows a [[Normal Distribution]] (Gaussian curve).
+*   **Assumption:** Data follows a [[Presentation of Data\|Normal Distribution]] (Gaussian curve).
 *   **Data Type:** Quantitative (Numerical) data.
 *   **Parameters used:** Mean ($\bar{x}$) and Standard Deviation (SD).
 *   **Examples:** t-test, Z-test, ANOVA.
@@ -114,7 +114,44 @@ Statistical tests are broadly divided based on the distribution of data:
 
 ### Clinical Relevance
 *   **Drug Trials:** To prove a new drug is effective, we must reject the Null Hypothesis using these tests. If $P < 0.05$, the drug works better than chance.
-*   **Epidemiology:** To determine if a risk factor (like smoking) is significantly associated with a disease (like cancer) using the [[Chi-Square Test]].
+*   **Epidemiology:** To determine if a risk factor (like smoking) is significantly associated with a disease (like cancer) using the [[Chi Square test & Uses|Chi-Square Test]].
 
 ---
-**Previous:** [[Sampling error]]  **Next:** [[Sampling methods]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

@@ -1,12 +1,12 @@
 ---
-status: pending
-tags: [Tuberculosis, NTEP, Epidemiology, CommunicableDiseases, DOTS, MDRTB, PSM]
+status: Done
+tags: []
 subject: Community medicine - kpark
 topic: Communicable Diseases - Respiratory Infections
 up: 49
 ---
 
-# [[Communicable Diseases - Respiratory Infections]] > Tuberculosis
+# Tuberculosis
 
 ### **Tuberculosis: Epidemiology & Management**
 
@@ -27,7 +27,7 @@ up: 49
 #### **B. Host Factors**
 *   **Age:** Affects all ages. In developing countries, there is a sharp rise in infection rates from childhood to adolescence (15–24 years).
 *   **Sex:** More prevalent in **males** than females.
-*   **Immunity:** Man has no inherited immunity. Immunity is cell-mediated (T-cells) acquired via natural infection or [[BCG vaccination]].
+*   **Immunity:** Man has no inherited immunity. Immunity is cell-mediated (T-cells) acquired via natural infection or BCG vaccination.
 *   **Risk Factors:** 
     *   **Malnutrition:** Increases susceptibility and severity.
     *   **HIV:** Most potent risk factor for progression from latent infection to active disease.
@@ -64,7 +64,7 @@ up: 49
 
 ### **4. Diagnosis (NTEP Guidelines)**
 
-Under the **National Tuberculosis Elimination Programme ([[NTEP]])**, diagnosis has shifted from microscopy-centric to molecular-centric methods.
+Under the **National Tuberculosis Elimination Programme ([[National Tuberculosis Elimination Program|NTEP]])**, diagnosis has shifted from microscopy-centric to molecular-centric methods.
 
 #### **Diagnostic Algorithm**
 1.  **Presumptive TB Case:** Anyone with cough >2 weeks, fever >2 weeks, weight loss, or hemoptysis.
@@ -75,7 +75,7 @@ Under the **National Tuberculosis Elimination Programme ([[NTEP]])**, diagnosis 
         *   **Drug Resistance:** Detects Rifampicin resistance immediately.
         *   *NTEP Mandate:* Universal DST (Drug Susceptibility Testing) for all diagnosed cases to rule out drug resistance.
 3.  **Chest X-Ray:** Used as a screening tool or supportive diagnosis for smear-negative cases.
-4.  **Tuberculin Skin Test ([[Mantoux Test]]):**
+4.  **Tuberculin Skin Test ([[Tuberculosis|Mantoux Test]]):**
     *   Used for diagnosis in children and to detect latent infection.
     *   Dose: 1 TU of **PPD RT-23** with Tween-80.
     *   Reading: Induration measured after 72 hours.
@@ -117,7 +117,7 @@ Recent updates in classification and treatment:
 ### **6. Prevention and Control**
 
 1.  **BCG Vaccination:**
-    *   **Type:** Live Attenuated (Danish 1331 strain).
+    *   **Type:** Live Attenuated (<font color="#ff0000">Danish 1331 strain</font>).
     *   **Dose:** 0.1 ml (0.05 ml for neonates < 1 month). Intradermal at Left Upper Arm.
     *   **Efficacy:** 0-80%. Protects mainly against severe forms (Meningitis, Miliary TB) in children. Does not prevent transmission.
 
@@ -135,7 +135,7 @@ Recent updates in classification and treatment:
 
 ---
 
-### **7. National Tuberculosis Elimination Programme ([[NTEP]])**
+### **7. National Tuberculosis Elimination Programme (NTEP)**
 
 *   **Vision:** TB-Free India.
 *   **Goal:** End TB by **2025** (5 years ahead of global SDG targets).
@@ -144,7 +144,7 @@ Recent updates in classification and treatment:
     *   **T**reat: Daily regimen, 99-DOTS technology for adherence.
     *   **P**revent: TPT, airborne infection control.
     *   **B**uild: Health system strengthening.
-*   **[[Nikshay]]:** Web-based portal for case notification and patient management.
+*   **Nikshay:** Web-based portal for case notification and patient management.
 *   **Nikshay Poshan Yojana:** Financial incentive of **₹500/month** to all TB patients for nutrition support.
 
 ---
@@ -155,4 +155,41 @@ Recent updates in classification and treatment:
 3.  **Incidence of Disease:** Number of new cases (NOT infection) occurring in a year.
 
 ---
-**Previous:** [[Acute Respiratory Infections Control Program]]  **Next:** [[National Tuberculosis Elimination Program - Structure and Guidelines]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

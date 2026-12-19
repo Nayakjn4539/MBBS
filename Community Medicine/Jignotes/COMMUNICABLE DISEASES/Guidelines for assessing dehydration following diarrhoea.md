@@ -1,16 +1,16 @@
 ---
 status: pending
-tags: [DehydrationAssessment, IMNCI, DiarrhoeaManagement, OralRehydrationTherapy, CommunicableDiseases]
+tags: []
 subject: Community Medicine
 topic: COMMUNICABLE DISEASES
 up: 102
 ---
 
-# [[COMMUNICABLE DISEASES]] > Guidelines for assessing dehydration following diarrhoea
+# Guidelines for assessing dehydration following diarrhoea
 
 ### **Assessment of Dehydration in Diarrhoea**
 
-Assessment of dehydration is the most critical step in managing a patient with [[Acute Diarrhoeal Disease]]. The World Health Organization (WHO) and [[IMNCI]] (Integrated Management of Neonatal and Childhood Illness) guidelines classify patients into three categories based on clinical signs: **Severe Dehydration**, **Some Dehydration**, and **No Dehydration**.
+Assessment of dehydration is the most critical step in managing a patient with [[Acute Diarrhoeal Diseases|Acute Diarrhoeal Disease]]. The World Health Organization (WHO) and [[Acute Respiratory Infections Control Program\|IMNCI]] (Integrated Management of Neonatal and Childhood Illness) guidelines classify patients into three categories based on clinical signs: **Severe Dehydration**, **Some Dehydration**, and **No Dehydration**.
 
 ### **1. The "Look, Feel, and Decide" Approach**
 
@@ -52,17 +52,17 @@ Clinicians must look for specific signs and feel for skin elasticity to classify
 
 Once the classification is decided, the corresponding treatment plan is initiated immediately.
 
-*   **[[Plan A]] (No Dehydration):**
+*   **Plan A (No Dehydration):**
     *   **Focus:** Prevent dehydration.
     *   **Action:** Give extra fluids (Home Available Fluids like rice water, dal water) and continue feeding.
     *   **Zinc:** 20 mg/day for 14 days (>6 months age) to reduce severity and recurrence.
 
-*   **[[Plan B]] (Some Dehydration):**
+*   **Plan B (Some Dehydration):**
     *   **Focus:** Treat dehydration with [[Oral Rehydration Therapy]] (ORT).
     *   **Action:** Give **ORS** (Oral Rehydration Solution) over 4 hours in a health center.
     *   **Volume:** Approx. 75 ml/kg of body weight in the first 4 hours.
 
-*   **[[Plan C]] (Severe Dehydration):**
+*   **Plan C (Severe Dehydration):**
     *   **Focus:** Rapid intravenous rehydration.
     *   **Action:** **Ringer’s Lactate** (preferred) or Normal Saline IV infusion.
     *   **Volume:** 100 ml/kg (30 ml/kg rapidly + 70 ml/kg slower).
@@ -91,4 +91,41 @@ To remember the criteria for assessment:
 *   **E** - **E**yes (Sunken vs. Normal)
 
 ---
-**Previous:** [[Cultural factors in diarrheal disease]]  **Next:** [[Oral Rehydration Therapy]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

@@ -6,12 +6,10 @@ topic: Diseases Of Eyelids
 up: 211
 ---
 
-# [[Diseases Of Eyelids]] > Entropion and Ectropion
-
 # Diseases of the Eyelids: Entropion and Ectropion
 
 ## I. Entropion
-**Definition:** Entropion refers to the inward rolling or rotation of the eyelid margin towards the globe. This results in the eyelashes rubbing against the cornea and conjunctiva, a condition known as [[Pseudotrichiasis]].
+**Definition:** Entropion refers to the inward rolling or rotation of the eyelid margin towards the globe. This results in the eyelashes rubbing against the cornea and conjunctiva, a condition known as Pseudotrichiasis.
 
 ### Classification and Etiology
 Entropion is classified into four main types based on etiology:
@@ -19,24 +17,24 @@ Entropion is classified into four main types based on etiology:
 1.  **Involutional (Senile) Entropion**
     *   **Incidence:** Most common type; affects only the **lower lid** in elderly people.
     *   **Pathogenesis:** Caused by age-related degenerative changes:
-        *   **Horizontal Laxity:** Weakening of the [[Orbicularis Oculi]] and canthal tendons. Tested by *Snap-back test* and *Pinch test*.
+        *   **Horizontal Laxity:** Weakening of the Orbicularis Oculi and canthal tendons. Tested by *Snap-back test* and *Pinch test*.
         *   **Vertical Instability:** Attenuation, dehiscence, or disinsertion of lower lid retractors (capsulopalpebral fascia).
         *   **Preseptal Overriding:** The preseptal orbicularis muscle overrides the pretarsal orbicularis during lid closure due to degeneration of palpebral connective tissue.
         *   **Orbital Septum Laxity:** Prolapse of orbital fat.
 
 2.  **Cicatricial Entropion**
     *   **Incidence:** Affects both upper and lower lids.
-    *   **Pathogenesis:** Caused by scarring and contraction of the [[Palpebral Conjunctiva]] and distortion of the tarsal plate.
-    *   **Causes:** [[Trachoma]] (commonest), [[Stevens-Johnson Syndrome]], [[Chemical Burns]], [[Pemphigoid]].
+    *   **Pathogenesis:** Caused by scarring and contraction of the Palpebral Conjunctiva and distortion of the tarsal plate.
+    *   **Causes:** [[Trachoma]] (commonest), [[Stevens-Johnson Syndrome]], [[Chemical Burns]], Pemphigoid.
 
 3.  **Spastic (Acute) Entropion**
-    *   Affects the lower lid. Usually due to ocular irritation leading to [[Blepharospasm]] (sustained contraction of orbicularis). Common in patients with ocular inflammation or after tight bandaging.
+    *   Affects the lower lid. Usually due to ocular irritation leading to Blepharospasm (sustained contraction of orbicularis). Common in patients with ocular inflammation or after tight bandaging.
 
 4.  **Congenital Entropion**
     *   **Rare.** Usually affects the lower lid due to improper development of inferior retractor aponeurosis. Upper lid involvement is often secondary to microphthalmos.
 
 ### Clinical Features
-*   **Symptoms:** Foreign body sensation, irritation, lacrimation ([[Epiphora]]), photophobia.
+*   **Symptoms:** Foreign body sensation, irritation, lacrimation (Epiphora), photophobia.
 *   **Signs:**
     *   In-rolling of the lid margin.
     *   **Grade I:** Only posterior lid border is in-rolled.
@@ -90,13 +88,13 @@ Entropion is classified into four main types based on etiology:
 
 3.  **Paralytic Ectropion**
     *   Affects the lower lid.
-    *   **Cause:** [[Facial Nerve Palsy]] (CN VII) leading to loss of orbicularis oculi tone.
+    *   **Cause:** Facial Nerve Palsy (CN VII) leading to loss of orbicularis oculi tone.
 
 4.  **Mechanical Ectropion**
     *   Caused by the weight of a tumor (e.g., neurofibroma), large chalazion, or marked edema pushing the lid outward.
 
 5.  **Congenital Ectropion**
-    *   Rare. Usually associated with [[Blepharophimosis Syndrome]] or Down syndrome due to shortage of skin.
+    *   Rare. Usually associated with Blepharophimosis Syndrome or Down syndrome due to shortage of skin.
 
 ### Clinical Features
 *   **Symptoms:**
@@ -106,7 +104,7 @@ Entropion is classified into four main types based on etiology:
     *   **Grade I:** Only punctum is everted.
     *   **Grade II:** Lid margin everted, palpebral conjunctiva visible.
     *   **Grade III:** Fornix is visible.
-    *   **Complications:** Eczema of lower lid skin, conjunctival xerosis/keratinization, [[Exposure Keratitis]].
+    *   **Complications:** Eczema of lower lid skin, conjunctival xerosis/keratinization, Exposure Keratitis.
 
 > [!warning] Diagram Alert
 > Diagram showing grades of ectropion (Grade I, II, and III)
@@ -149,8 +147,43 @@ Entropion is classified into four main types based on etiology:
 
 **Clinical Implication:** Both conditions can lead to vision-threatening corneal complications. Entropion carries a higher immediate risk of corneal abrasion and infectious keratitis due to lashes rubbing the cornea. Ectropion primarily causes exposure keratopathy and troublesome epiphora.
 
----
-tags: #Entropion #Ectropion #Eyelid_Disorders #Ophthalmology #Trichiasis #Epiphora #Oculoplastic_Surgery
 
 ---
-**Previous:** [[Trichiasis and Distichiasis]]  **Next:** [[Ptosis]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

@@ -1,12 +1,10 @@
 ---
 status: pending
-tags: [Alcoholism, DrugDependence, PublicHealth, MentalHealth, NDPSAct, Deaddiction, SubstanceAbuse]
+tags: []
 subject: Community medicine - kpark
 topic: Mental Health
 up: 168
 ---
-
-# [[Mental Health]] > Alcoholism and Drug Dependence
 
 # Alcoholism and Drug Dependence
 
@@ -29,7 +27,7 @@ up: 168
 #### 1. Agent Factors (The Substances)
 According to ICD-10, the following are recognized as psychoactive substances capable of producing dependence:
 
-*   **[[Alcohol]]:**
+*   **Alcohol:**
     *   Pharmacologically a **sedative/depressant** (not a stimulant).
     *   Produces psychic dependence (mild to strong) and physical dependence (develops slowly).
     *   Acts as a "disease agent" causing cirrhosis, gastritis, cardiomyopathy, and peripheral neuropathy.
@@ -39,7 +37,7 @@ According to ICD-10, the following are recognized as psychoactive substances cap
 *   **Stimulants:**
     *   **Amphetamines:** Known as "Superman drugs" because they boost energy and self-confidence.
     *   **Cocaine:** Derived from coca leaves; causes intense excitement and hallucinations.
-*   **Hallucinogens:** [[LSD]] (Lysergic acid diethylamide). Produces psychic changes but no physical dependence.
+*   **Hallucinogens:** LSD (Lysergic acid diethylamide). Produces psychic changes but no physical dependence.
 *   **Volatile Solvents:** Glue, petrol, paint thinners (sniffing).
 *   **Tobacco:** Causes more deaths than all other psychoactive substances combined.
 
@@ -65,7 +63,7 @@ According to ICD-10, the following are recognized as psychoactive substances cap
 
 #### Alcoholism Specifics
 *   **Acute Intoxication:** Euphoria, impaired judgment, ataxia, slurred speech.
-*   **Chronic Alcoholism:** [[Cirrhosis of liver]], toxic psychosis, gastritis, pancreatitis, memory loss, and social disorganization (crime, domestic violence).
+*   **Chronic Alcoholism:** Cirrhosis of liver, toxic psychosis, gastritis, pancreatitis, memory loss, and social disorganization (crime, domestic violence).
 
 > [!warning] Diagram Alert
 > Web of Causation for Drug Abuse - Center circle "Drug Abuse" connected to nodes like "Peer Pressure", "Easy Availability", "Broken Family", "Unemployment", "Curiosity"
@@ -78,9 +76,9 @@ Approaches must be realistic, focusing on demand reduction, supply reduction, an
 
 #### 1. Primary Prevention (Prevention of Onset)
 *   **Legal Measures:**
-    *   Strict enforcement of the **[[Narcotic Drugs and Psychotropic Substances Act, 1985]]** (NDPS Act).
+    *   Strict enforcement of the **Narcotic Drugs and Psychotropic Substances Act, 1985** (NDPS Act).
     *   Regulation of alcohol manufacture, distribution, and age limits for purchase.
-    *   **[[COPTA]]** regarding tobacco control.
+    *   **COPTA** regarding tobacco control.
 *   **Educational Approach:**
     *   **Health Education:** Targeted at schools, colleges, and the general public via mass media to deglamorize drug use.
     *   Clarify misconceptions (e.g., that drugs solve problems).
@@ -92,14 +90,14 @@ Approaches must be realistic, focusing on demand reduction, supply reduction, an
 *   **Identification:** Early detection of addicts and motivating them for detoxification.
 *   **Detoxification:** Often requires hospitalization to manage withdrawal symptoms safely.
 *   **Treatment Settings:**
-    *   **[[Drug De-addiction Centres]] (DDCs):** Provide medical treatment, counseling, and yoga therapy.
+    *   **Drug De-addiction Centres (DDCs):** Provide medical treatment, counseling, and yoga therapy.
     *   **Brief Intervention:** For hazardous alcohol users in primary care.
 
 #### 3. Tertiary Prevention (Rehabilitation)
 *   **Psychotherapy:** To address underlying psychological causes.
 *   **Social Rehabilitation:** Restoring the individual to family and society; vocational training.
 *   **Support Groups:**
-    *   **[[Alcoholics Anonymous]] (AA)** and **Narcotics Anonymous (NA):** Peer support groups crucial for maintaining sobriety and preventing relapse.
+    *   **Alcoholics Anonymous (AA)** and **Narcotics Anonymous (NA):** Peer support groups crucial for maintaining sobriety and preventing relapse.
 *   **Harm Reduction:**
     *   Needle exchange programs (to prevent HIV/Hepatitis).
     *   Opioid Substitution Therapy (OST) using Methadone or Buprenorphine.
@@ -113,7 +111,7 @@ Approaches must be realistic, focusing on demand reduction, supply reduction, an
     *   **A**nnoyed (Have people annoyed you by criticizing your drinking?)
     *   **G**uilty (Have you felt guilty about drinking?)
     *   **E**ye-opener (Do you need a drink first thing in the morning?)
-*   **Dual Diagnosis:** Co-occurrence of mental illness (like depression or schizophrenia) and substance abuse requires integrated treatment under the **[[National Mental Health Programme]]**.
+*   **Dual Diagnosis:** Co-occurrence of mental illness (like depression or schizophrenia) and substance abuse requires integrated treatment under the **National Mental Health Programme**.
 
 ---
 
@@ -126,4 +124,41 @@ Approaches must be realistic, focusing on demand reduction, supply reduction, an
 *   **R** - **R**ejection (Broken homes/Family conflict)
 
 ---
-**Previous:** [[Types of Mental Illness]]  **Next:** [[National Mental Health Program]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

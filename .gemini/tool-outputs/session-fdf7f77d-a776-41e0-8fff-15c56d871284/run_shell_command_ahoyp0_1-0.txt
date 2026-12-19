@@ -1,0 +1,548 @@
+Output: Found 9305 files to check.
+Updated: D:\Anomaly-Website\MBBS\Biochemistry\Jignotes\Aliphatic Acid Metabolism\Cobalamin Deficiency.md
+Updated: D:\Anomaly-Website\MBBS\Biochemistry\Jignotes\Aliphatic Acid Metabolism\Cystathionine Beta Synthase Deficiency.md
+Updated: D:\Anomaly-Website\MBBS\Biochemistry\Jignotes\Aliphatic Acid Metabolism\Glutathione.md
+Updated: D:\Anomaly-Website\MBBS\Biochemistry\Jignotes\Aliphatic Acid Metabolism\Homocystinurias.md
+Updated: D:\Anomaly-Website\MBBS\Biochemistry\Jignotes\Aliphatic Acid Metabolism\Transmethylation Reactions.md
+Updated: D:\Anomaly-Website\MBBS\Biochemistry\Jignotes\Amino Acid Metabolism\One-Carbon Metabolism.md
+Updated: D:\Anomaly-Website\MBBS\Biochemistry\Jignotes\Amino Acids And Proteins\Glutamic acid.md
+Updated: D:\Anomaly-Website\MBBS\Biochemistry\Jignotes\Amino Acids And Proteins\Histidine.md
+Updated: D:\Anomaly-Website\MBBS\Biochemistry\Jignotes\Amino Acids And Proteins\Methionine.md
+Updated: D:\Anomaly-Website\MBBS\Biochemistry\Jignotes\Amino Acids And Proteins\Serine.md
+Updated: D:\Anomaly-Website\MBBS\Biochemistry\Jignotes\Aromatic And Heterocyclic Amino Acid Metabolism\FIGLU Excretion Test.md
+Updated: D:\Anomaly-Website\MBBS\Biochemistry\Jignotes\Aromatic And Heterocyclic Amino Acid Metabolism\Thyroxine.md
+Updated: D:\Anomaly-Website\MBBS\Biochemistry\Jignotes\Biomolecules\Enzymes.md
+Updated: D:\Anomaly-Website\MBBS\Biochemistry\Jignotes\Cell\Lysosomes.md
+Updated: D:\Anomaly-Website\MBBS\Biochemistry\Jignotes\Dna\Cell Cycle.md
+Updated: D:\Anomaly-Website\MBBS\Biochemistry\Jignotes\Dna\Introns.md
+Updated: D:\Anomaly-Website\MBBS\Biochemistry\Jignotes\Electron Transport Chain\NADPH.md
+Updated: D:\Anomaly-Website\MBBS\Biochemistry\Jignotes\Energy Metabolism And Nutrition\Basal Metabolic Rate.md
+Updated: D:\Anomaly-Website\MBBS\Biochemistry\Jignotes\Energy Metabolism And Nutrition\Biochemical Alterations in PEM.md
+Updated: D:\Anomaly-Website\MBBS\Biochemistry\Jignotes\Enzymology General Concepts\Co-enzymes.md    
+Updated: D:\Anomaly-Website\MBBS\Biochemistry\Jignotes\Enzymology General Concepts\Co-factors.md    
+Updated: D:\Anomaly-Website\MBBS\Biochemistry\Jignotes\Enzymology-Enzyme Kinetics\Competitive Inhibition.md
+Updated: D:\Anomaly-Website\MBBS\Biochemistry\Jignotes\Enzymology-Enzyme Kinetics\Mechanisms of enzyme Inhibition.md
+Updated: D:\Anomaly-Website\MBBS\Biochemistry\Jignotes\Enzymology-Enzyme Kinetics\Regulation of enzyme activity.md
+Updated: D:\Anomaly-Website\MBBS\Biochemistry\Jignotes\Free Radicals\Generation of free radicals.md 
+Updated: D:\Anomaly-Website\MBBS\Biochemistry\Jignotes\Free Radicals\Glutathione Reductase.md       
+Updated: D:\Anomaly-Website\MBBS\Biochemistry\Jignotes\Function Tests\Thyroid Function Tests.md     
+Updated: D:\Anomaly-Website\MBBS\Biochemistry\Jignotes\Heavy Metal Poisoning\Bisphenol Toxicity.md  
+Updated: D:\Anomaly-Website\MBBS\Biochemistry\Jignotes\Heavy Metal Poisoning\Dichlorodiphenyltrichloroethane.md
+Updated: D:\Anomaly-Website\MBBS\Biochemistry\Jignotes\Heavy Metal Poisoning\Lead Poisoning 1.md    
+Updated: D:\Anomaly-Website\MBBS\Biochemistry\Jignotes\Heme And Hemoglobin Metabolism\ALA Dehydratase.md
+Updated: D:\Anomaly-Website\MBBS\Biochemistry\Jignotes\Heme And Hemoglobin Metabolism\Hyperbillirubinemia.md
+Updated: D:\Anomaly-Website\MBBS\Biochemistry\Jignotes\Heme And Hemoglobin Metabolism\Jaundice.md   
+Updated: D:\Anomaly-Website\MBBS\Biochemistry\Jignotes\Heme And Hemoglobin Metabolism\Lead Poisoning.md
+Updated: D:\Anomaly-Website\MBBS\Biochemistry\Jignotes\Heme And Hemoglobin Metabolism\Methemoglobinemia.md
+Updated: D:\Anomaly-Website\MBBS\Biochemistry\Jignotes\Heme And Hemoglobin Metabolism\Porphyrin Complications.md
+Updated: D:\Anomaly-Website\MBBS\Biochemistry\Jignotes\Inheritance\Autosomal Recessive.md
+Updated: D:\Anomaly-Website\MBBS\Biochemistry\Jignotes\Inheritance\Cell Cycle 1.md
+Updated: D:\Anomaly-Website\MBBS\Biochemistry\Jignotes\Inheritance\Multifactorial Inheritance.md    
+Updated: D:\Anomaly-Website\MBBS\Biochemistry\Jignotes\Inheritance\X linked Recessive.md
+Updated: D:\Anomaly-Website\MBBS\Biochemistry\Jignotes\Inherited Metabolic Disorders\Methods of Newborn Screening.md
+Updated: D:\Anomaly-Website\MBBS\Biochemistry\Jignotes\Lipid Chemistry\Saturated fatty acids.md     
+Updated: D:\Anomaly-Website\MBBS\Biochemistry\Jignotes\Metabolic Pathways Of Glucose\2,3-bisphosphoglycerate.md
+Updated: D:\Anomaly-Website\MBBS\Biochemistry\Jignotes\Metabolic Pathways Of Glucose\Fructose metabolism.md
+Updated: D:\Anomaly-Website\MBBS\Biochemistry\Jignotes\Metabolic Pathways Of Glucose\Glucose-6-phosphate dehydrogenase.md
+Updated: D:\Anomaly-Website\MBBS\Biochemistry\Jignotes\Metabolic Pathways Of Glucose\Hexose Monophosphate Shunt.md
+Updated: D:\Anomaly-Website\MBBS\Biochemistry\Jignotes\Metabolic Pathways Of Glucose\Metabolism of Alcohol.md
+Updated: D:\Anomaly-Website\MBBS\Biochemistry\Jignotes\Metabolic Pathways Of Glucose\Oxidative phases of the Hexose Monophosphate Shunt.md
+Updated: D:\Anomaly-Website\MBBS\Biochemistry\Jignotes\Metabolic Pathways Of Glucose\Rapoport-Luebering cycle.md
+Updated: D:\Anomaly-Website\MBBS\Biochemistry\Jignotes\Metabolic Pathways Of Glucose\Significance of the Hexose Monophosphate Shunt.md
+Updated: D:\Anomaly-Website\MBBS\Biochemistry\Jignotes\Metabolism Of Fatty Acids\Fatty Liver.md     
+Updated: D:\Anomaly-Website\MBBS\Biochemistry\Jignotes\Minerals\Iodine.md
+Updated: D:\Anomaly-Website\MBBS\Biochemistry\Jignotes\Minerals\Molybdenum.md
+Updated: D:\Anomaly-Website\MBBS\Biochemistry\Jignotes\Minerals\Nickel.md
+Updated: D:\Anomaly-Website\MBBS\Biochemistry\Jignotes\Minerals\Phosphorus.md
+Updated: D:\Anomaly-Website\MBBS\Biochemistry\Jignotes\Minerals\Zinc.md
+Updated: D:\Anomaly-Website\MBBS\Biochemistry\Jignotes\Nucleotides Chemistry And Metabolism\Nucleoside Triphosphate.md
+Updated: D:\Anomaly-Website\MBBS\Biochemistry\Jignotes\Nucleotides Chemistry And Metabolism\Nucleotide.md
+Updated: D:\Anomaly-Website\MBBS\Biochemistry\Jignotes\Nucleotides Chemistry And Metabolism\Purine.md
+Updated: D:\Anomaly-Website\MBBS\Biochemistry\Jignotes\Nucleotides Chemistry And Metabolism\Pyrimidine.md
+Updated: D:\Anomaly-Website\MBBS\Biochemistry\Jignotes\Nutrition\Cobalamin.md
+Updated: D:\Anomaly-Website\MBBS\Biochemistry\Jignotes\Nutrition\Folate.md
+Updated: D:\Anomaly-Website\MBBS\Biochemistry\Jignotes\Nutrition\Vitamin C.md
+Updated: D:\Anomaly-Website\MBBS\Biochemistry\Jignotes\Polyunsaturated Fatty Acids\Linoleic.md      
+Updated: D:\Anomaly-Website\MBBS\Biochemistry\Jignotes\Regulation Of Blood Glucose\Epinephrine (Explain everything, special emphasis on how it regulated blood glucose).md
+Updated: D:\Anomaly-Website\MBBS\Biochemistry\Jignotes\Regulation Of Blood Glucose\Glucagon.md      
+Updated: D:\Anomaly-Website\MBBS\Biochemistry\Jignotes\Special Membrane Structures\Caveolae.md      
+Updated: D:\Anomaly-Website\MBBS\Biochemistry\Jignotes\Special Membrane Structures\Lipid rafts and microdomains.md
+Updated: D:\Anomaly-Website\MBBS\Biochemistry\Jignotes\Translation And Transcription\Alternate Splicing.md
+Updated: D:\Anomaly-Website\MBBS\Biochemistry\Jignotes\Translation And Transcription\siRNA.md       
+Updated: D:\Anomaly-Website\MBBS\Community Medicine\Jignotes\DEMOGRAPHY AND FAMILY PLANNING\Injectable contraceptives.md
+Updated: D:\Anomaly-Website\MBBS\Community Medicine\Jignotes\HEALTH INFORMATION & BASIC MEDICAL STATISTICS\Medical record linkage.md
+Updated: D:\Anomaly-Website\MBBS\Community Medicine\Jignotes\HEALTH INFORMATION & BASIC MEDICAL STATISTICS\Record linkage.md
+Updated: D:\Anomaly-Website\MBBS\Community Medicine\Jignotes\HEALTH PLANNING & MANAGEMENT\Maternal mortality ratio in a block is found to be persistently high. As a BMOH outline the Investig.md       
+Updated: D:\Anomaly-Website\MBBS\Community Medicine\Jignotes\Preventive Med (Obs_Ped_Ger)\Define perinatal mortality rate. Mention the different causes of perinatal mortality in India. What.md        
+Updated: D:\Anomaly-Website\MBBS\Community Medicine\Jignotes\Preventive Med (Obs_Ped_Ger)\Prepare an action plan to conduct an IEC campaign in your block to reduce anaemia among pregnant wom.md       
+Updated: D:\Anomaly-Website\MBBS\Community Medicine\Jignotes\Preventive Med (Obs_Ped_Ger)\What are the different maternal health problem in India. Explain antenatal care.md
+Updated: D:\Anomaly-Website\MBBS\Community medicine - kpark\Jignotes\Medicine And Social Sciences\Cultural Factors in Health and Disease.md
+Updated: D:\Anomaly-Website\MBBS\Community medicine - kpark\Jignotes\Preventive Medicine In Obstetrics, Paediatrics And Geriatrics\Antenatal Care.md  
+Updated: D:\Anomaly-Website\MBBS\Community medicine - kpark\Jignotes\Preventive Medicine In Obstetrics, Paediatrics And Geriatrics\Indicators of MCH.md
+Updated: D:\Anomaly-Website\MBBS\Community medicine - kpark\Jignotes\Screening For Disease\Iceberg Phenomenon.md
+Updated: D:\Anomaly-Website\MBBS\Dermatology\Jignotes\Apocrine Gland Disorders\Hidradenitis Suppurativa.md
+Updated: D:\Anomaly-Website\MBBS\Dermatology\Jignotes\Genetic Pigmentary Disorders\Chédiak-Higashi Syndrome.md
+Updated: D:\Anomaly-Website\MBBS\Dermatology\Jignotes\Granulomatous Disorders\Necrobiotic Xanthogranuloma.md
+Updated: D:\Anomaly-Website\MBBS\Dermatology\Jignotes\Histiocytoses\Sinus Histiocytosis.md
+Updated: D:\Anomaly-Website\MBBS\Dermatology\Jignotes\Medical Therapies\Immunosuppressants.md       
+Updated: D:\Anomaly-Website\MBBS\Dermatology\Jignotes\Oral Diseases\Cheilitis.md
+Updated: D:\Anomaly-Website\MBBS\Dermatology\Jignotes\Pigmentary Disorders\Vitiligo.md
+Updated: D:\Anomaly-Website\MBBS\Dermatology\Jignotes\Psychodermatoses\Delusions of Parasitosis.md  
+Updated: D:\Anomaly-Website\MBBS\Dermatology\Jignotes\Vascular Disorders\Livedo Reticularis.md      
+Updated: D:\Anomaly-Website\MBBS\Dermatology\Jignotes\Vasculitis\Giant Cell Arteritis.md
+Updated: D:\Anomaly-Website\MBBS\ENT\Jignotes\Ear\Tinnitus.md
+Updated: D:\Anomaly-Website\MBBS\Forensic Medicine\Jignotes\Irritant Poisons (Metallic)\Lead.md     
+Updated: D:\Anomaly-Website\MBBS\Gynaecology\Jignotes\Adenomyosis\Symptoms of Adenomyosis.md        
+Updated: D:\Anomaly-Website\MBBS\Gynaecology\Jignotes\Common Gynaecological Conditions\Management of Uterine infertility.md
+Updated: D:\Anomaly-Website\MBBS\Gynaecology\Jignotes\Disorders Of Menstruation\AUB in adolescents.md
+Updated: D:\Anomaly-Website\MBBS\Gynaecology\Jignotes\Disorders Of Menstruation\Heavy menstrual Bleeding.md
+Updated: D:\Anomaly-Website\MBBS\Gynaecology\Jignotes\Disorders Of Menstruation\Pre-menstrual syndrome.md
+Updated: D:\Anomaly-Website\MBBS\Gynaecology\Jignotes\Fibroid Uterus\Myemectomy.md
+Updated: D:\Anomaly-Website\MBBS\Gynaecology\Jignotes\Fibroid Uterus\Symptoms of Fibroid.md
+Updated: D:\Anomaly-Website\MBBS\Gynaecology\Jignotes\Fibroid Uterus\Total Abdominal hysterectomy.md
+Updated: D:\Anomaly-Website\MBBS\Gynaecology\Jignotes\Hormone Therapy In Gynaecology\GnRH.md        
+Updated: D:\Anomaly-Website\MBBS\Gynaecology\Jignotes\Tuberculosis Of Female Genital Tract\Investigations to diagnose TB of Female genital tract.md   
+Updated: D:\Anomaly-Website\MBBS\Microbiology\Jignotes\Antimicrobials\Antimicrobial action - Folic Acid Synthesis inhibitors.md
+Updated: D:\Anomaly-Website\MBBS\Microbiology\Jignotes\Cvs\Malaria.md
+Updated: D:\Anomaly-Website\MBBS\Microbiology\Jignotes\Hepatobiliary Infections\Human Echinococcosis.md
+Updated: D:\Anomaly-Website\MBBS\Microbiology\Jignotes\Hepatobiliary Infections\Toxocariasis.md     
+Updated: D:\Anomaly-Website\MBBS\Microbiology\Jignotes\Hepatobiliary Infections\Yellow Fever.md     
+Updated: D:\Anomaly-Website\MBBS\Microbiology\Jignotes\Hospital Infection Control\Cleaning Agents.md
+Updated: D:\Anomaly-Website\MBBS\Microbiology\Jignotes\Introduction To Parasitology\Types of Hosts.md
+Updated: D:\Anomaly-Website\MBBS\Microbiology\Jignotes\Introduction To Virology\Morphology of Virus.md
+Updated: D:\Anomaly-Website\MBBS\Microbiology\Jignotes\Miscellaneous\Ocular Toxoplasmosis.md        
+Updated: D:\Anomaly-Website\MBBS\Microbiology\Jignotes\Morphology Of Bacteria\Nutritional requirements for bacterial growth.md
+Updated: D:\Anomaly-Website\MBBS\Microbiology\Jignotes\Nematodes\Trichinella spiralis.md
+Updated: D:\Anomaly-Website\MBBS\Microbiology\Jignotes\Parasitic\Leishmania Donovani.md
+Updated: D:\Anomaly-Website\MBBS\Microbiology\Jignotes\Parasitic\Plasmodium.md
+Updated: D:\Anomaly-Website\MBBS\Microbiology\Jignotes\Trematodes\Fasciola Hepatica.md
+Updated: D:\Anomaly-Website\MBBS\Microbiology\Jignotes\Trematodes\Fasciolopsis Buski.md
+Updated: D:\Anomaly-Website\MBBS\Microbiology\Jignotes\Trematodes\Opisthorchis.md
+Updated: D:\Anomaly-Website\MBBS\Microbiology\Jignotes\Trematodes\Schistosoma Mansoni.md
+Updated: D:\Anomaly-Website\MBBS\Microbiology\Jignotes\Virology\Extra-hepatic manifestations of Hepatitis.md
+Updated: D:\Anomaly-Website\MBBS\Microbiology\Jignotes\Virology\Hepatitis virus.md
+Updated: D:\Anomaly-Website\MBBS\Microbiology\Jignotes\Virology\Japanese Encephalitis.md
+Updated: D:\Anomaly-Website\MBBS\Microbiology\Jignotes\Virology\Parvoviridae.md
+Updated: D:\Anomaly-Website\MBBS\Obstetrics\Jignotes\Abnormalities Of Placenta And Cord\Abnormalities of Placenta.md
+Updated: D:\Anomaly-Website\MBBS\Obstetrics\Jignotes\Abnormalities Of The Puerperium\Puerperal Psychiatric Disorders.md
+Updated: D:\Anomaly-Website\MBBS\Obstetrics\Jignotes\Abnormalities Of The Puerperium\Subinvolution.md
+Updated: D:\Anomaly-Website\MBBS\Obstetrics\Jignotes\Antenatal Care, Preconceptional Counseling And Care\Advice to the Patient.md
+Updated: D:\Anomaly-Website\MBBS\Obstetrics\Jignotes\Antenatal Care, Preconceptional Counseling And Care\Aims and Objectives of Antenatal Care.md     
+Updated: D:\Anomaly-Website\MBBS\Obstetrics\Jignotes\Antenatal Care, Preconceptional Counseling And Care\Antenatal Visits.md
+Updated: D:\Anomaly-Website\MBBS\Obstetrics\Jignotes\Antenatal Care, Preconceptional Counseling And Care\History Taking and Examination.md
+Updated: D:\Anomaly-Website\MBBS\Obstetrics\Jignotes\Antenatal Care, Preconceptional Counseling And Care\Preconceptional counselling and Care.md      
+Updated: D:\Anomaly-Website\MBBS\Obstetrics\Jignotes\Antenatal Care, Preconceptional Counseling And Care\Procedures at first Visits.md
+Updated: D:\Anomaly-Website\MBBS\Obstetrics\Jignotes\Antenatal Care, Preconceptional Counseling And Care\Procedures at subsequent Visits.md
+Updated: D:\Anomaly-Website\MBBS\Obstetrics\Jignotes\Complicated Pregnancy\Grand multipara.md       
+Updated: D:\Anomaly-Website\MBBS\Obstetrics\Jignotes\Current Topics In Obstetrics\Fetal Therapy.md  
+Updated: D:\Anomaly-Website\MBBS\Obstetrics\Jignotes\Diagnosis Of Pregnancy\First Trimester-diagnosis of Pregnancy.md
+Updated: D:\Anomaly-Website\MBBS\Obstetrics\Jignotes\Endocrinology In Relation To Reproduction\Thyroid Hormones.md
+Updated: D:\Anomaly-Website\MBBS\Obstetrics\Jignotes\Hemorrhage In Early Pregnancy\Incomplete Miscarriage.md
+Updated: D:\Anomaly-Website\MBBS\Obstetrics\Jignotes\Hemorrhage In Early Pregnancy\Medical Termination of Pregnancy (context hemorrhage in early pregnancy).md
+Updated: D:\Anomaly-Website\MBBS\Obstetrics\Jignotes\Hypertensive Disorders In Pregnancy\HELLP Syndrome.md
+Updated: D:\Anomaly-Website\MBBS\Obstetrics\Jignotes\Medical And Surgical Illnesses Complicating Pregnancy\Diabetes Mellitus in Pregnancy.md
+Updated: D:\Anomaly-Website\MBBS\Obstetrics\Jignotes\Medical And Surgical Illnesses Complicating Pregnancy\Heart Disease in Pregnancy.md
+Updated: D:\Anomaly-Website\MBBS\Obstetrics\Jignotes\Medical And Surgical Illnesses Complicating Pregnancy\Thyroid Disorders in Pregnancy.md
+Updated: D:\Anomaly-Website\MBBS\Obstetrics\Jignotes\Medical And Surgical Illnesses Complicating Pregnancy\Urinary Tract Infections in Pregnancy.md   
+Updated: D:\Anomaly-Website\MBBS\Obstetrics\Jignotes\Multiple Pregnancy\Complications of Multiple Pregnancy.md
+Updated: D:\Anomaly-Website\MBBS\Obstetrics\Jignotes\Multiple Pregnancy\Diagnosis of Multiple Pregnancy.md
+Updated: D:\Anomaly-Website\MBBS\Obstetrics\Jignotes\Multiple Pregnancy\Management During Pregnancy and Labor.md
+Updated: D:\Anomaly-Website\MBBS\Obstetrics\Jignotes\Multiple Pregnancy\Twins - types and Physiology.md
+Updated: D:\Anomaly-Website\MBBS\Obstetrics\Jignotes\Normal Labor\Active Management of Third Stage of Labor.md
+Updated: D:\Anomaly-Website\MBBS\Obstetrics\Jignotes\Normal Labor\Management of Normal Labor.md     
+Updated: D:\Anomaly-Website\MBBS\Obstetrics\Jignotes\Normal Puerperium\Management of Normal Puerperium.md
+Updated: D:\Anomaly-Website\MBBS\Obstetrics\Jignotes\Pharmacotherapeutics In Obstetrics\Anticonvulsants.md
+Updated: D:\Anomaly-Website\MBBS\Obstetrics\Jignotes\Pharmacotherapeutics In Obstetrics\Teratogenic Drugs.md
+Updated: D:\Anomaly-Website\MBBS\Obstetrics\Jignotes\Pharmacotherapeutics In Obstetrics\Teratology and prescribing in pregnancy.md
+Updated: D:\Anomaly-Website\MBBS\Obstetrics\Jignotes\Population Dynamics And Control Of Conception\Maternal Mortality.md
+Updated: D:\Anomaly-Website\MBBS\Obstetrics\Jignotes\Population Dynamics And Control Of Conception\Medical Termination of Pregnancy (context as a measure of population Control).md
+Updated: D:\Anomaly-Website\MBBS\Obstetrics\Jignotes\Prolonged Labor, Obstructed Labor, Dystocia Caused By Fetal Anomalies\Anencephaly.md
+Updated: D:\Anomaly-Website\MBBS\Obstetrics\Jignotes\Safe Motherhood, Epidemiology And Obstetrics In Developing Countries\maternal Morbidity.md       
+Updated: D:\Anomaly-Website\MBBS\Obstetrics\Jignotes\Safe Motherhood, Epidemiology And Obstetrics In Developing Countries\maternal Near Miss.md       
+Updated: D:\Anomaly-Website\MBBS\Obstetrics\Jignotes\Safe Motherhood, Epidemiology And Obstetrics In Developing Countries\Safe Motherhood Initiatives.md
+Updated: D:\Anomaly-Website\MBBS\Obstetrics\Jignotes\Safe Motherhood, Epidemiology And Obstetrics In Developing Countries\Still births and Neonatal deaths.md
+Updated: D:\Anomaly-Website\MBBS\Obstetrics\Jignotes\Special Topics In Obstetrics\Blood Transfusion in Obstetrics.md
+Updated: D:\Anomaly-Website\MBBS\Obstetrics\Jignotes\Special Topics In Obstetrics\High-risk Pregnancy.md
+Updated: D:\Anomaly-Website\MBBS\Obstetrics\Jignotes\The Term Newborn Infant\Examination of the Newborn.md
+Updated: D:\Anomaly-Website\MBBS\Ophthalmology\Jignotes\Diseases Of Conjunctiva\Adenoviral Conjunctivitis.md
+Updated: D:\Anomaly-Website\MBBS\Ophthalmology\Jignotes\Diseases Of Retina\Diabetic Retinopathy.md  
+Updated: D:\Anomaly-Website\MBBS\Ophthalmology\Jignotes\Diseases Of Sclera\Episcleritis.md
+Updated: D:\Anomaly-Website\MBBS\Ophthalmology\Jignotes\Diseases Of Sclera\Scleral Disorders table.md
+Updated: D:\Anomaly-Website\MBBS\Orthopaedics\Jignotes\Affections Of Soft Tissues\Bursitis.md       
+Updated: D:\Anomaly-Website\MBBS\Orthopaedics\Jignotes\Affections Of Soft Tissues\Carpal Tunnel Syndrome.md
+Updated: D:\Anomaly-Website\MBBS\Orthopaedics\Jignotes\Affections Of Soft Tissues\Trigger Finger.md 
+Updated: D:\Anomaly-Website\MBBS\Orthopaedics\Jignotes\Clinical Examination\History Taking in Orthopaedics.md
+Updated: D:\Anomaly-Website\MBBS\Orthopaedics\Jignotes\Joint Disorders\Gouty Arthritis.md
+Updated: D:\Anomaly-Website\MBBS\Orthopaedics\Jignotes\Joint Disorders\Pseudogout.md
+Updated: D:\Anomaly-Website\MBBS\Orthopaedics\Jignotes\Regional Conditions\Bunion.md
+Updated: D:\Anomaly-Website\MBBS\Orthopaedics\Jignotes\Regional Conditions\Hallux Rigidus.md        
+Updated: D:\Anomaly-Website\MBBS\Orthopaedics\Jignotes\Sports Injuries\Trigger Finger and Thumb.md  
+Updated: D:\Anomaly-Website\MBBS\Pathology\Jignotes\Bones, Joints, Soft Tissue Tumours\Crystal-Induced Arthritis.md
+Updated: D:\Anomaly-Website\MBBS\Pathology\Jignotes\Bones, Joints, Soft Tissue Tumours\Osteopenia and Osteoporosis.md
+Updated: D:\Anomaly-Website\MBBS\Pathology\Jignotes\Cell Injury\Atrophy.md
+Updated: D:\Anomaly-Website\MBBS\Pathology\Jignotes\Cell Injury\Causes of Cell Injury.md
+Updated: D:\Anomaly-Website\MBBS\Pathology\Jignotes\Central Nervous System\Forebrain Anomalies.md   
+Updated: D:\Anomaly-Website\MBBS\Pathology\Jignotes\Central Nervous System\Global Cerebral Hypoxia.md
+Updated: D:\Anomaly-Website\MBBS\Pathology\Jignotes\Central Nervous System\Vitamin B12 Deficiency.md
+Updated: D:\Anomaly-Website\MBBS\Pathology\Jignotes\Diseases Of Infancy And Childhood\Congenital Anomalies.md
+Updated: D:\Anomaly-Website\MBBS\Pathology\Jignotes\Diseases Of Infancy And Childhood\Fetal Growth Restriction.md
+Updated: D:\Anomaly-Website\MBBS\Pathology\Jignotes\Diseases Of The Immune System\Autoimmune Diseases.md
+Updated: D:\Anomaly-Website\MBBS\Pathology\Jignotes\Diseases Of The Immune System\Hypersensitivity.md
+Updated: D:\Anomaly-Website\MBBS\Pathology\Jignotes\Diseases Of The Immune System\Innate Immunity.md
+Updated: D:\Anomaly-Website\MBBS\Pathology\Jignotes\Diseases Of The Immune System\Mechanism of AutoImmunity.md
+Updated: D:\Anomaly-Website\MBBS\Pathology\Jignotes\Diseases Of The Immune System\Type II Hypersensitivity.md
+Updated: D:\Anomaly-Website\MBBS\Pathology\Jignotes\Diseases Of Wbc, Lymph Node, Spleen And Thymus\Acute Lymphoblastic Leukemia.md
+Updated: D:\Anomaly-Website\MBBS\Pathology\Jignotes\Diseases Of Wbc, Lymph Node, Spleen And Thymus\Acute Myeloid Leukemia.md
+Updated: D:\Anomaly-Website\MBBS\Pathology\Jignotes\Diseases Of Wbc, Lymph Node, Spleen And Thymus\Agranulocytosis.md
+Updated: D:\Anomaly-Website\MBBS\Pathology\Jignotes\Diseases Of Wbc, Lymph Node, Spleen And Thymus\Chronic Lymphocytic Leukemia.md
+Updated: D:\Anomaly-Website\MBBS\Pathology\Jignotes\Diseases Of Wbc, Lymph Node, Spleen And Thymus\Essential Thrombocytosis.md
+Updated: D:\Anomaly-Website\MBBS\Pathology\Jignotes\Diseases Of Wbc, Lymph Node, Spleen And Thymus\Large Granular Lymphocytic Leukemia.md
+Updated: D:\Anomaly-Website\MBBS\Pathology\Jignotes\Diseases Of Wbc, Lymph Node, Spleen And Thymus\Leukopenia.md
+Updated: D:\Anomaly-Website\MBBS\Pathology\Jignotes\Diseases Of Wbc, Lymph Node, Spleen And Thymus\Multiple Myeloma.md
+Updated: D:\Anomaly-Website\MBBS\Pathology\Jignotes\Diseases Of Wbc, Lymph Node, Spleen And Thymus\Myelodysplastic Syndrome.md
+Updated: D:\Anomaly-Website\MBBS\Pathology\Jignotes\Diseases Of Wbc, Lymph Node, Spleen And Thymus\Myelofibrosis.md
+Updated: D:\Anomaly-Website\MBBS\Pathology\Jignotes\Diseases Of Wbc, Lymph Node, Spleen And Thymus\Polycythemia Vera.md
+Updated: D:\Anomaly-Website\MBBS\Pathology\Jignotes\Diseases Of Wbc, Lymph Node, Spleen And Thymus\Precursor B cell Neoplasms.md
+Updated: D:\Anomaly-Website\MBBS\Pathology\Jignotes\Diseases Of Wbc, Lymph Node, Spleen And Thymus\Primary Myelofibrosis.md
+Updated: D:\Anomaly-Website\MBBS\Pathology\Jignotes\Diseases Of Wbc, Lymph Node, Spleen And Thymus\Thymic Hyperplasia.md
+Updated: D:\Anomaly-Website\MBBS\Pathology\Jignotes\Diseases Of Wbc, Lymph Node, Spleen And Thymus\Thymoma.md
+Updated: D:\Anomaly-Website\MBBS\Pathology\Jignotes\Diseases Of Wbc, Lymph Node, Spleen And Thymus\Thymus.md
+Updated: D:\Anomaly-Website\MBBS\Pathology\Jignotes\Endocrine System\Hyperthyroidism.md
+Updated: D:\Anomaly-Website\MBBS\Pathology\Jignotes\Endocrine System\Multinodular Goiter.md
+Updated: D:\Anomaly-Website\MBBS\Pathology\Jignotes\Endocrine System\Myxedema.md
+Updated: D:\Anomaly-Website\MBBS\Pathology\Jignotes\Endocrine System\Pathogenesis of Type 1 Diabetes.md
+Updated: D:\Anomaly-Website\MBBS\Pathology\Jignotes\Endocrine System\Thyroid Gland.md
+Updated: D:\Anomaly-Website\MBBS\Pathology\Jignotes\Environmental And Nutritional Diseases\Aspirin.md
+Updated: D:\Anomaly-Website\MBBS\Pathology\Jignotes\Environmental And Nutritional Diseases\Effects of Alcohol.md
+Updated: D:\Anomaly-Website\MBBS\Pathology\Jignotes\Environmental And Nutritional Diseases\Obseity.md
+Updated: D:\Anomaly-Website\MBBS\Pathology\Jignotes\Environmental And Nutritional Diseases\Vitamin C.md
+Updated: D:\Anomaly-Website\MBBS\Pathology\Jignotes\Eye\Thyroid Ophthalmopathy.md
+Updated: D:\Anomaly-Website\MBBS\Pathology\Jignotes\Gastro-Intestinal Diseases\Malabsorption Syndrome.md
+Updated: D:\Anomaly-Website\MBBS\Pathology\Jignotes\Genetic Disorders\Genetic Disorders.md
+Updated: D:\Anomaly-Website\MBBS\Pathology\Jignotes\Genetic Disorders\Mendelian Disorders.md        
+Updated: D:\Anomaly-Website\MBBS\Pathology\Jignotes\Genetic Disorders\RNA analysis.md
+Updated: D:\Anomaly-Website\MBBS\Pathology\Jignotes\Genetic Disorders\Single gene Disorders.md      
+Updated: D:\Anomaly-Website\MBBS\Pathology\Jignotes\Gram-Negative Bacterial Infections\Pertusis.md  
+Updated: D:\Anomaly-Website\MBBS\Pathology\Jignotes\Hemodynamic Disorders\Fat Embolism.md
+Updated: D:\Anomaly-Website\MBBS\Pathology\Jignotes\Hemodynamic Disorders\Infarction.md
+Updated: D:\Anomaly-Website\MBBS\Pathology\Jignotes\Inflammation And Repair\Acute Inflammation.md   
+Updated: D:\Anomaly-Website\MBBS\Pathology\Jignotes\Kidney\Atypical Hemolytic Uremic Syndrome.md    
+Updated: D:\Anomaly-Website\MBBS\Pathology\Jignotes\Kidney\Clinical Manifestations of Renal Disease.md
+Updated: D:\Anomaly-Website\MBBS\Pathology\Jignotes\Kidney\Light Chain Cast Nephropathy.md
+Updated: D:\Anomaly-Website\MBBS\Pathology\Jignotes\Kidney\Obstructive Uropathy.md
+Updated: D:\Anomaly-Website\MBBS\Pathology\Jignotes\Kidney\Typical Hemolytic Uremic Syndrome.md     
+Updated: D:\Anomaly-Website\MBBS\Pathology\Jignotes\Kidney\Urate Nephropathy.md
+Updated: D:\Anomaly-Website\MBBS\Pathology\Jignotes\Neoplasia\Clinical Aspects of Neoplasia.md      
+Updated: D:\Anomaly-Website\MBBS\Pathology\Jignotes\Neoplasia\Oncogenic DNA Virus - HBV and HCV.md  
+Updated: D:\Anomaly-Website\MBBS\Pathology\Jignotes\Neoplasia\Oncogenic RNA Viruses.md
+Updated: D:\Anomaly-Website\MBBS\Pathology\Jignotes\Neoplasia\Paraneoplastic Syndrome.md
+Updated: D:\Anomaly-Website\MBBS\Pathology\Jignotes\Peripheral Nerves And Skeletal Muscles\Duchenne Muscular Dystrophy.md
+Updated: D:\Anomaly-Website\MBBS\Pathology\Jignotes\Peripheral Nerves And Skeletal Muscles\Skeletal Muscle Atrophy.md
+Updated: D:\Anomaly-Website\MBBS\Pathology\Jignotes\Protozoal Infections\Babesiosis.md
+Updated: D:\Anomaly-Website\MBBS\Pathology\Jignotes\Protozoal Infections\Malaria.md
+Updated: D:\Anomaly-Website\MBBS\Pathology\Jignotes\Red Blood Cell And Bleeding Disorders\Anemia of Chronic Inflammation.md
+Updated: D:\Anomaly-Website\MBBS\Pathology\Jignotes\Red Blood Cell And Bleeding Disorders\Anemia of Folate Deficiency.md
+Updated: D:\Anomaly-Website\MBBS\Pathology\Jignotes\Red Blood Cell And Bleeding Disorders\Anemias).md
+Updated: D:\Anomaly-Website\MBBS\Pathology\Jignotes\Red Blood Cell And Bleeding Disorders\Aplastic Anemia.md
+Updated: D:\Anomaly-Website\MBBS\Pathology\Jignotes\Red Blood Cell And Bleeding Disorders\Cold antibody hemolytic anemia.md
+Updated: D:\Anomaly-Website\MBBS\Pathology\Jignotes\Red Blood Cell And Bleeding Disorders\Glucose-6-Phosphate dehydrogenase Deficiency.md
+Updated: D:\Anomaly-Website\MBBS\Pathology\Jignotes\Red Blood Cell And Bleeding Disorders\Hereditary Spherocytosis.md
+Updated: D:\Anomaly-Website\MBBS\Pathology\Jignotes\Red Blood Cell And Bleeding Disorders\HIV Associated Thrombocytopenia.md
+Updated: D:\Anomaly-Website\MBBS\Pathology\Jignotes\Red Blood Cell And Bleeding Disorders\Megaloblastic Anemia.md
+Updated: D:\Anomaly-Website\MBBS\Pathology\Jignotes\Red Blood Cell And Bleeding Disorders\Myelophthisic Anemia.md
+Updated: D:\Anomaly-Website\MBBS\Pathology\Jignotes\Red Blood Cell And Bleeding Disorders\Pernicious Anemia.md
+Updated: D:\Anomaly-Website\MBBS\Pathology\Jignotes\Red Blood Cell And Bleeding Disorders\Sickle Cell disease.md
+Updated: D:\Anomaly-Website\MBBS\Pathology\Jignotes\Red Blood Cell And Bleeding Disorders\Thrombotic Thrombocytopenic Purpura  (Concept chapterRed Blood cell and Bleeding disorders).md
+Updated: D:\Anomaly-Website\MBBS\Pediatrics\Jignotes\Chilhood Malignancies\Acute Myeloid leukemaia.md
+Updated: D:\Anomaly-Website\MBBS\Pediatrics\Jignotes\Chilhood Malignancies\Chronic Myeloid leukemia.md
+Updated: D:\Anomaly-Website\MBBS\Pediatrics\Jignotes\Chilhood Malignancies\haemophagocytic lymphohistiocytosis.md
+Updated: D:\Anomaly-Website\MBBS\Pediatrics\Jignotes\Chilhood Malignancies\Langerhans cell histiocytosis.md
+Updated: D:\Anomaly-Website\MBBS\Pediatrics\Jignotes\Chilhood Malignancies\Wilm's tumours.md        
+Updated: D:\Anomaly-Website\MBBS\Pediatrics\Jignotes\Cns Diseases\Congenital malformations in CNS.md
+Updated: D:\Anomaly-Website\MBBS\Pediatrics\Jignotes\Cns Diseases\Idiopathic intracrainal Hypertension.md
+Updated: D:\Anomaly-Website\MBBS\Pediatrics\Jignotes\Diseases Of Gastro-Intestinal System And Liver\Celaic Disease.md
+Updated: D:\Anomaly-Website\MBBS\Pediatrics\Jignotes\Diseases Of Gastro-Intestinal System And Liver\Chronic Diarrhoea.md
+Updated: D:\Anomaly-Website\MBBS\Pediatrics\Jignotes\Diseases Of Gastro-Intestinal System And Liver\Liver Abscess.md
+Updated: D:\Anomaly-Website\MBBS\Pediatrics\Jignotes\Diseases Of Gastro-Intestinal System And Liver\Liver Tumours.md
+Updated: D:\Anomaly-Website\MBBS\Pediatrics\Jignotes\Diseases Of Gastro-Intestinal System And Liver\Nutritional Management of diarrhoea.md
+Updated: D:\Anomaly-Website\MBBS\Pediatrics\Jignotes\Diseases Of Gastro-Intestinal System And Liver\Portal hypertension.md
+Updated: D:\Anomaly-Website\MBBS\Pediatrics\Jignotes\Endocrine And Metabolic Disorders\Goiter.md    
+Updated: D:\Anomaly-Website\MBBS\Pediatrics\Jignotes\Endocrine And Metabolic Disorders\hyperthyroidism.md
+Updated: D:\Anomaly-Website\MBBS\Pediatrics\Jignotes\Endocrine And Metabolic Disorders\PTH resistance.md
+Updated: D:\Anomaly-Website\MBBS\Pediatrics\Jignotes\Fluid And Electrolyte Disturbance\Respiratory Alkalosis.md
+Updated: D:\Anomaly-Website\MBBS\Pediatrics\Jignotes\Growth\Assesment of Physical Growth.md
+Updated: D:\Anomaly-Website\MBBS\Pediatrics\Jignotes\Growth\Growth Charts and growth criterias used.md
+Updated: D:\Anomaly-Website\MBBS\Pediatrics\Jignotes\Growth\Normal Growth.md
+Updated: D:\Anomaly-Website\MBBS\Pediatrics\Jignotes\Hematological Disorders\Abnormalities is Red cell glycolysis.md
+Updated: D:\Anomaly-Website\MBBS\Pediatrics\Jignotes\Hematological Disorders\Approach to anemia.md  
+Updated: D:\Anomaly-Website\MBBS\Pediatrics\Jignotes\Hematological Disorders\Auto-immune hemolytic anemia.md
+Updated: D:\Anomaly-Website\MBBS\Pediatrics\Jignotes\Hematological Disorders\Hereditary Spherocytosis.md
+Updated: D:\Anomaly-Website\MBBS\Pediatrics\Jignotes\Hematological Disorders\Megaloblastic anemia.md
+Updated: D:\Anomaly-Website\MBBS\Pediatrics\Jignotes\Hematological Disorders\Sickle cell disease.md 
+Updated: D:\Anomaly-Website\MBBS\Pediatrics\Jignotes\Hematological Disorders\Thalassemias.md        
+Updated: D:\Anomaly-Website\MBBS\Pediatrics\Jignotes\Important Medical Procedures\Liver biopsy.md   
+Updated: D:\Anomaly-Website\MBBS\Pediatrics\Jignotes\Important Medical Procedures\Nasogastric Tube insertion.md
+Updated: D:\Anomaly-Website\MBBS\Pediatrics\Jignotes\Important Medical Procedures\removal of aspirated foreign body.md
+Updated: D:\Anomaly-Website\MBBS\Pediatrics\Jignotes\Inborn Errors Of Metabolism\classic homocystinuria.md
+Updated: D:\Anomaly-Website\MBBS\Pediatrics\Jignotes\Inborn Errors Of Metabolism\laboratory investigations for inborn errors of metabolism.md
+Updated: D:\Anomaly-Website\MBBS\Pediatrics\Jignotes\Inborn Errors Of Metabolism\Lysosomal storage disorders.md
+Updated: D:\Anomaly-Website\MBBS\Pediatrics\Jignotes\Inborn Errors Of Metabolism\Niemann-Pick disease.md
+Updated: D:\Anomaly-Website\MBBS\Pediatrics\Jignotes\Infections And Infestations\Congenital Rubella.md
+Updated: D:\Anomaly-Website\MBBS\Pediatrics\Jignotes\Infections And Infestations\congenitalperinatal CMV.md
+Updated: D:\Anomaly-Website\MBBS\Pediatrics\Jignotes\Infections And Infestations\DISeases complicating HIV.md
+Updated: D:\Anomaly-Website\MBBS\Pediatrics\Jignotes\Infections And Infestations\HIV and AIDS.md    
+Updated: D:\Anomaly-Website\MBBS\Pediatrics\Jignotes\Infections And Infestations\Intestinal Nematodes.md
+Updated: D:\Anomaly-Website\MBBS\Pediatrics\Jignotes\Infections And Infestations\Leishmaniasis.md   
+Updated: D:\Anomaly-Website\MBBS\Pediatrics\Jignotes\Infections And Infestations\Leptospirosis.md   
+Updated: D:\Anomaly-Website\MBBS\Pediatrics\Jignotes\Infections And Infestations\Malaria.md
+Updated: D:\Anomaly-Website\MBBS\Pediatrics\Jignotes\Introduction To Paediatrics\Child Mortality and Morbidity Indicators.md
+Updated: D:\Anomaly-Website\MBBS\Pediatrics\Jignotes\Introduction To Paediatrics\National Health Policy and Programs for Children.md
+Updated: D:\Anomaly-Website\MBBS\Pediatrics\Jignotes\Kidney And Urinary Tract Disorders\Clinical Features of renal Disease.md
+Updated: D:\Anomaly-Website\MBBS\Pediatrics\Jignotes\Kidney And Urinary Tract Disorders\Glomerulonephritis.md
+Updated: D:\Anomaly-Website\MBBS\Pediatrics\Jignotes\Micronutrients In Health And Disease\Vitamin B12.md
+Updated: D:\Anomaly-Website\MBBS\Pediatrics\Jignotes\Micronutrients In Health And Disease\Vitamin B6.md
+Updated: D:\Anomaly-Website\MBBS\Pediatrics\Jignotes\Micronutrients In Health And Disease\Vitamin C.md
+Updated: D:\Anomaly-Website\MBBS\Pediatrics\Jignotes\Newborn Care\Care of neonate at birth.md       
+Updated: D:\Anomaly-Website\MBBS\Pediatrics\Jignotes\Newborn Care\Care of neonate in initial few hours of birth.md
+Updated: D:\Anomaly-Website\MBBS\Pediatrics\Jignotes\Newborn Care\Delayed Cord Clamping.md
+Updated: D:\Anomaly-Website\MBBS\Pediatrics\Jignotes\Newborn Care\Diabetes Mellitus in mother.md    
+Updated: D:\Anomaly-Website\MBBS\Pediatrics\Jignotes\Newborn Care\Hepatitis B infection in mother.md
+Updated: D:\Anomaly-Website\MBBS\Pediatrics\Jignotes\Newborn Care\Neonatal Jaundice beyond 3 weeks.md
+Updated: D:\Anomaly-Website\MBBS\Pediatrics\Jignotes\Newborn Care\Neonatal Jaundice.md
+Updated: D:\Anomaly-Website\MBBS\Pediatrics\Jignotes\Newborn Care\Neural Tube defects in neonate.md 
+Updated: D:\Anomaly-Website\MBBS\Pediatrics\Jignotes\Nutrition\Balanced diet for various Age groups.md
+Updated: D:\Anomaly-Website\MBBS\Pediatrics\Jignotes\Nutrition\fats.md
+Updated: D:\Anomaly-Website\MBBS\Pediatrics\Jignotes\Nutrition\Home Management of Uncomplicated SAM.md
+Updated: D:\Anomaly-Website\MBBS\Pediatrics\Jignotes\Nutrition\Marasmus.md
+Updated: D:\Anomaly-Website\MBBS\Pediatrics\Jignotes\Nutrition\Undernutrition.md
+Updated: D:\Anomaly-Website\MBBS\Pediatrics\Jignotes\Poisoning, Injuries And Acute Accidents\Methemoglobinemia.md
+Updated: D:\Anomaly-Website\MBBS\Pediatrics\Jignotes\Respiratory System Disorders\Common Respiratory symptoms.md
+Updated: D:\Anomaly-Website\MBBS\Pediatrics\Jignotes\Respiratory System Disorders\Pulmonary Manifestations of HIV Infection.md
+Updated: D:\Anomaly-Website\MBBS\Pediatrics\Jignotes\Skin Disorders\Infantile Seborrheic dermatitis.md
+Updated: D:\Anomaly-Website\MBBS\Pharmacology\Jignotes\Adrenergic Drugs\Adrenergic Receptors.md     
+Updated: D:\Anomaly-Website\MBBS\Pharmacology\Jignotes\Adrenergic Drugs\Biochemical Pathways of Adrenergic responses.md
+Updated: D:\Anomaly-Website\MBBS\Pharmacology\Jignotes\Alcohols\Methyl Alcohol.md
+Updated: D:\Anomaly-Website\MBBS\Pharmacology\Jignotes\Androgens And Related Drugs\Anabolic Steroids.md
+Updated: D:\Anomaly-Website\MBBS\Pharmacology\Jignotes\Androgens And Related Drugs\Androgen Preparations.md
+Updated: D:\Anomaly-Website\MBBS\Pharmacology\Jignotes\Anti-Adrenergic Drugs\Prazosin.md
+Updated: D:\Anomaly-Website\MBBS\Pharmacology\Jignotes\Anti-Histaminics\Mechanism of action of Anti-Histaminics.md
+Updated: D:\Anomaly-Website\MBBS\Pharmacology\Jignotes\Anticancer Drugs\5-Fluorouracil.md
+Updated: D:\Anomaly-Website\MBBS\Pharmacology\Jignotes\Anticancer Drugs\6-Thioguanine.md
+Updated: D:\Anomaly-Website\MBBS\Pharmacology\Jignotes\Anticancer Drugs\Antimetabolites.md
+Updated: D:\Anomaly-Website\MBBS\Pharmacology\Jignotes\Anticancer Drugs\Azathioprine.md
+Updated: D:\Anomaly-Website\MBBS\Pharmacology\Jignotes\Anticancer Drugs\Bortezomib.md
+Updated: D:\Anomaly-Website\MBBS\Pharmacology\Jignotes\Anticancer Drugs\Busulfan.md
+Updated: D:\Anomaly-Website\MBBS\Pharmacology\Jignotes\Anticancer Drugs\Capacitabine.md
+Updated: D:\Anomaly-Website\MBBS\Pharmacology\Jignotes\Anticancer Drugs\Doxorubicin.md
+Updated: D:\Anomaly-Website\MBBS\Pharmacology\Jignotes\Anticancer Drugs\Erlotinib.md
+Updated: D:\Anomaly-Website\MBBS\Pharmacology\Jignotes\Anticancer Drugs\Folate Antagonists.md       
+Updated: D:\Anomaly-Website\MBBS\Pharmacology\Jignotes\Anticancer Drugs\General Toxicity of Cytotoxic Drugs.md
+Updated: D:\Anomaly-Website\MBBS\Pharmacology\Jignotes\Anticancer Drugs\Hormonal Anticancer Drugs.md
+Updated: D:\Anomaly-Website\MBBS\Pharmacology\Jignotes\Anticancer Drugs\Methotrexate.md
+Updated: D:\Anomaly-Website\MBBS\Pharmacology\Jignotes\Anticancer Drugs\Pemetrexed.md
+Updated: D:\Anomaly-Website\MBBS\Pharmacology\Jignotes\Anticancer Drugs\Purine Antagonists.md       
+Updated: D:\Anomaly-Website\MBBS\Pharmacology\Jignotes\Anticancer Drugs\Topotecan.md
+Updated: D:\Anomaly-Website\MBBS\Pharmacology\Jignotes\Anticoagulants\Apixaban.md
+Updated: D:\Anomaly-Website\MBBS\Pharmacology\Jignotes\Anticoagulants\Aspirin as Anticoagulant.md   
+Updated: D:\Anomaly-Website\MBBS\Pharmacology\Jignotes\Anticoagulants\Direct Thrombin Inhibitors.md 
+Updated: D:\Anomaly-Website\MBBS\Pharmacology\Jignotes\Anticoagulants\Edoxaban.md
+Updated: D:\Anomaly-Website\MBBS\Pharmacology\Jignotes\Anticoagulants\Oral direct Factor Xa Inhibitors.md
+Updated: D:\Anomaly-Website\MBBS\Pharmacology\Jignotes\Anticoagulants\Rivaroxaban.md
+Updated: D:\Anomaly-Website\MBBS\Pharmacology\Jignotes\Antiemetic, Prokinetic And Biliary Drugs\Adjuvant Antiemetics.md
+Updated: D:\Anomaly-Website\MBBS\Pharmacology\Jignotes\Antiemetic, Prokinetic And Biliary Drugs\Aprepitant.md
+Updated: D:\Anomaly-Website\MBBS\Pharmacology\Jignotes\Antiemetic, Prokinetic And Biliary Drugs\Fosaprepitant.md
+Updated: D:\Anomaly-Website\MBBS\Pharmacology\Jignotes\Antiemetic, Prokinetic And Biliary Drugs\NK1 Receptor Antagonists.md
+Updated: D:\Anomaly-Website\MBBS\Pharmacology\Jignotes\Antiepileptics\Phenobarbitone.md
+Updated: D:\Anomaly-Website\MBBS\Pharmacology\Jignotes\Antiepileptics\Phenytoin.md
+Updated: D:\Anomaly-Website\MBBS\Pharmacology\Jignotes\Antifungal Drugs\Antimetabolites (as Antifungals).md
+Updated: D:\Anomaly-Website\MBBS\Pharmacology\Jignotes\Antifungal Drugs\Flucytosine.md
+Updated: D:\Anomaly-Website\MBBS\Pharmacology\Jignotes\Antifungal Drugs\Polyenes.md
+Updated: D:\Anomaly-Website\MBBS\Pharmacology\Jignotes\Antifungal Drugs\Posaconazole.md
+Updated: D:\Anomaly-Website\MBBS\Pharmacology\Jignotes\Antigout\Acute Gout vs. Chronic Gout.md      
+Updated: D:\Anomaly-Website\MBBS\Pharmacology\Jignotes\Antigout\Gout and Hyperuricemia.md
+Updated: D:\Anomaly-Website\MBBS\Pharmacology\Jignotes\Antigout\Treatment algorithms for Gout.md    
+Updated: D:\Anomaly-Website\MBBS\Pharmacology\Jignotes\Antigout\Uricolytic Enzymes.md
+Updated: D:\Anomaly-Website\MBBS\Pharmacology\Jignotes\Antileprotic Drugs\Dapsone.md
+Updated: D:\Anomaly-Website\MBBS\Pharmacology\Jignotes\Antimalarial Drugs\Antimalarial Drugs.md     
+Updated: D:\Anomaly-Website\MBBS\Pharmacology\Jignotes\Antimalarial Drugs\Chloroquine.md
+Updated: D:\Anomaly-Website\MBBS\Pharmacology\Jignotes\Antimalarial Drugs\Gametocides.md
+Updated: D:\Anomaly-Website\MBBS\Pharmacology\Jignotes\Antimalarial Drugs\Primaquine.md
+Updated: D:\Anomaly-Website\MBBS\Pharmacology\Jignotes\Antimalarial Drugs\Quinine.md
+Updated: D:\Anomaly-Website\MBBS\Pharmacology\Jignotes\Antimalarial Drugs\Tafenoquine.md
+Updated: D:\Anomaly-Website\MBBS\Pharmacology\Jignotes\Antimalarial Drugs\Tissue Schizontocides.md  
+Updated: D:\Anomaly-Website\MBBS\Pharmacology\Jignotes\Antimalarial Drugs\Treatment of Uncomplicated Malaria.md
+Updated: D:\Anomaly-Website\MBBS\Pharmacology\Jignotes\Antimicrobials\Amphotericin.md
+Updated: D:\Anomaly-Website\MBBS\Pharmacology\Jignotes\Antimicrobials\Antibacterials that Interfere with DNA Functions.md
+Updated: D:\Anomaly-Website\MBBS\Pharmacology\Jignotes\Antimicrobials\Antibacterials that Interfere with Intermediary metabolism.md
+Updated: D:\Anomaly-Website\MBBS\Pharmacology\Jignotes\Antimicrobials\Chloramphenicol.md
+Updated: D:\Anomaly-Website\MBBS\Pharmacology\Jignotes\Antimicrobials\Linezolid.md
+Updated: D:\Anomaly-Website\MBBS\Pharmacology\Jignotes\Antimicrobials\Mechanisms of Actions of Antibacterial Drugs.md
+Updated: D:\Anomaly-Website\MBBS\Pharmacology\Jignotes\Antimicrobials\Pyrimethamine.md
+Updated: D:\Anomaly-Website\MBBS\Pharmacology\Jignotes\Antimicrobials\Sulfonamides.md
+Updated: D:\Anomaly-Website\MBBS\Pharmacology\Jignotes\Antimicrobials\Sulfones.md
+Updated: D:\Anomaly-Website\MBBS\Pharmacology\Jignotes\Antimicrobials\Tetracyclines.md
+Updated: D:\Anomaly-Website\MBBS\Pharmacology\Jignotes\Antimicrobials\Trimethoprim.md
+Updated: D:\Anomaly-Website\MBBS\Pharmacology\Jignotes\Antiretroviral Drugs\Emtricitabine.md        
+Updated: D:\Anomaly-Website\MBBS\Pharmacology\Jignotes\Antiretroviral Drugs\Nucleoside Reverse Transcriptase Inhibitors.md
+Updated: D:\Anomaly-Website\MBBS\Pharmacology\Jignotes\Antiretroviral Drugs\Rilpivirine.md
+Updated: D:\Anomaly-Website\MBBS\Pharmacology\Jignotes\Antiretroviral Drugs\Zidovudine.md
+Updated: D:\Anomaly-Website\MBBS\Pharmacology\Jignotes\Antirheumatic Drugs\Biological DMARDs Non-TNF inhibitors.md
+Updated: D:\Anomaly-Website\MBBS\Pharmacology\Jignotes\Antirheumatic Drugs\Non-biological DMARDs - Immunosuppressants.md
+Updated: D:\Anomaly-Website\MBBS\Pharmacology\Jignotes\Antirheumatic Drugs\Rheumatoid Arthritis management.md
+Updated: D:\Anomaly-Website\MBBS\Pharmacology\Jignotes\Antirheumatic Drugs\Targeted synthetic DMARDs.md
+Updated: D:\Anomaly-Website\MBBS\Pharmacology\Jignotes\Antitubercular Drugs\Drug Sensitive TB.md    
+Updated: D:\Anomaly-Website\MBBS\Pharmacology\Jignotes\Antitubercular Drugs\Extensively Drug-Resistant TB.md
+Updated: D:\Anomaly-Website\MBBS\Pharmacology\Jignotes\Antitubercular Drugs\Longer oral MDR-TB regimen.md
+Updated: D:\Anomaly-Website\MBBS\Pharmacology\Jignotes\Antitubercular Drugs\Mycobacterium Avium complex infection and Treatment.md
+Updated: D:\Anomaly-Website\MBBS\Pharmacology\Jignotes\Antitubercular Drugs\Pyrazinamide.md
+Updated: D:\Anomaly-Website\MBBS\Pharmacology\Jignotes\Antitubercular Drugs\Second line Anti-TB Drugs.md
+Updated: D:\Anomaly-Website\MBBS\Pharmacology\Jignotes\Antiviral Drugs\Anti Herpes drugs.md
+Updated: D:\Anomaly-Website\MBBS\Pharmacology\Jignotes\Antiviral Drugs\Daclatasvir.md
+Updated: D:\Anomaly-Website\MBBS\Pharmacology\Jignotes\Antiviral Drugs\Entecavir.md
+Updated: D:\Anomaly-Website\MBBS\Pharmacology\Jignotes\Antiviral Drugs\Ganiciclovir.md
+Updated: D:\Anomaly-Website\MBBS\Pharmacology\Jignotes\Antiviral Drugs\Glecaprevir.md
+Updated: D:\Anomaly-Website\MBBS\Pharmacology\Jignotes\Antiviral Drugs\Interferon Alpha.md
+Updated: D:\Anomaly-Website\MBBS\Pharmacology\Jignotes\Antiviral Drugs\Ledipasvir.md
+Updated: D:\Anomaly-Website\MBBS\Pharmacology\Jignotes\Antiviral Drugs\Simeprevir.md
+Updated: D:\Anomaly-Website\MBBS\Pharmacology\Jignotes\Antiviral Drugs\Sofosbuvir.md
+Updated: D:\Anomaly-Website\MBBS\Pharmacology\Jignotes\Antiviral Drugs\Valganciclovir.md
+Updated: D:\Anomaly-Website\MBBS\Pharmacology\Jignotes\Antiviral Drugs\Velpatasvir.md
+Updated: D:\Anomaly-Website\MBBS\Pharmacology\Jignotes\Coagulation\K3 Menadione.md
+Updated: D:\Anomaly-Website\MBBS\Pharmacology\Jignotes\Cvs-Raas Drugs\Losartan.md
+Updated: D:\Anomaly-Website\MBBS\Pharmacology\Jignotes\Diuretics\Benzthiazides.md
+Updated: D:\Anomaly-Website\MBBS\Pharmacology\Jignotes\Drugs For Constipation And Diarrhoea\Immunosuppressants as Anti Diarrheal Medications.md       
+Updated: D:\Anomaly-Website\MBBS\Pharmacology\Jignotes\Drugs For Constipation And Diarrhoea\Prucalopride.md
+Updated: D:\Anomaly-Website\MBBS\Pharmacology\Jignotes\Drugs For Glaucoma\Carbonic Anhydrase Inhibitors for Open Angle Glaucoma.md
+Updated: D:\Anomaly-Website\MBBS\Pharmacology\Jignotes\General Pharmacology Principles\Prescription and non Prescription Drugs.md
+Updated: D:\Anomaly-Website\MBBS\Pharmacology\Jignotes\Hematinics\Erythropoetin.md
+Updated: D:\Anomaly-Website\MBBS\Pharmacology\Jignotes\Hematinics\Folic Acid.md
+Updated: D:\Anomaly-Website\MBBS\Pharmacology\Jignotes\Hypolipidemics\Cholestyramine.md
+Updated: D:\Anomaly-Website\MBBS\Pharmacology\Jignotes\Hypolipidemics\Lipolysis and Triglyceride Synthesis Inhibitors.md
+Updated: D:\Anomaly-Website\MBBS\Pharmacology\Jignotes\Hypolipidemics\Nicotinic Acid as Hypolipidaemic.md
+Updated: D:\Anomaly-Website\MBBS\Pharmacology\Jignotes\Immunosuppressants\Antiproliferative Drugs.md
+Updated: D:\Anomaly-Website\MBBS\Pharmacology\Jignotes\Immunosuppressants\Sirolimus.md
+Updated: D:\Anomaly-Website\MBBS\Pharmacology\Jignotes\Leukotrienes\Pathophysiological role of Leukotrienes.md
+Updated: D:\Anomaly-Website\MBBS\Pharmacology\Jignotes\Macrolide And Others\Oxazolidinones.md       
+Updated: D:\Anomaly-Website\MBBS\Pharmacology\Jignotes\Macrolide And Others\Phenazopyridine.md      
+Updated: D:\Anomaly-Website\MBBS\Pharmacology\Jignotes\Macrolide And Others\Tedizolid.md
+Updated: D:\Anomaly-Website\MBBS\Pharmacology\Jignotes\Macrolide And Others\Treatment of Urinary Tract Infections.md
+Updated: D:\Anomaly-Website\MBBS\Pharmacology\Jignotes\Macrolide And Others\Urinary Antiseptics.md  
+Updated: D:\Anomaly-Website\MBBS\Pharmacology\Jignotes\Nsaids\Aspirin.md
+Updated: D:\Anomaly-Website\MBBS\Pharmacology\Jignotes\Nsaids\Therapeutic uses of Paracetamol.md    
+Updated: D:\Anomaly-Website\MBBS\Pharmacology\Jignotes\Pharmacodynamics\G-Protein Coupled Receptors.md
+Updated: D:\Anomaly-Website\MBBS\Pharmacology\Jignotes\Pharmacodynamics\Mechanism of Drug Action - Enzynmes.md
+Updated: D:\Anomaly-Website\MBBS\Pharmacology\Jignotes\Pharmacodynamics\Mechanism of Drug Action - Receptors.md
+Updated: D:\Anomaly-Website\MBBS\Pharmacology\Jignotes\Pharmacodynamics\Mechanism of Drug Action - Transporters.md
+Updated: D:\Anomaly-Website\MBBS\Pharmacology\Jignotes\Pharmacotherapeutics\Pediatric Pharmacology and Dose calculation.md
+Updated: D:\Anomaly-Website\MBBS\Pharmacology\Jignotes\Pharmacovigilance\Idiosyncrasy.md
+Updated: D:\Anomaly-Website\MBBS\Pharmacology\Jignotes\Pharmacovigilance\Teratogenic Drugs.md       
+Updated: D:\Anomaly-Website\MBBS\Pharmacology\Jignotes\Prostaglandins\Prostaglandin Receptors.md    
+Updated: D:\Anomaly-Website\MBBS\Pharmacology\Jignotes\Serotonin (5-Hydroxytryptamine)\5-HT receptors and signaling mechanisms.md
+Updated: D:\Anomaly-Website\MBBS\Pharmacology\Jignotes\Sulfonamides, Cotrimoxazole And Quinolone\Cotrimoxazole.md
+Updated: D:\Anomaly-Website\MBBS\Pharmacology\Jignotes\Sulfonamides, Cotrimoxazole And Quinolone\Sulfadiazine.md
+Updated: D:\Anomaly-Website\MBBS\Pharmacology\Jignotes\Sulfonamides, Cotrimoxazole And Quinolone\Sulfadoxine.md
+Updated: D:\Anomaly-Website\MBBS\Pharmacology\Jignotes\Sulfonamides, Cotrimoxazole And Quinolone\Sulfamethopyrazone.md
+Updated: D:\Anomaly-Website\MBBS\Pharmacology\Jignotes\Sulfonamides, Cotrimoxazole And Quinolone\Sulfamethoxazole.md
+Updated: D:\Anomaly-Website\MBBS\Pharmacology\Jignotes\Sulfonamides, Cotrimoxazole And Quinolone\Sulfasalazine.md
+Updated: D:\Anomaly-Website\MBBS\Pharmacology\Jignotes\Thyroid Hormones And Thyroid Inhibitors\Antithyroid Drugs.md
+Updated: D:\Anomaly-Website\MBBS\Pharmacology\Jignotes\Thyroid Hormones And Thyroid Inhibitors\Drugs Inhibiting Thyroid Hormone Synthesis.md
+Updated: D:\Anomaly-Website\MBBS\Pharmacology\Jignotes\Thyroid Hormones And Thyroid Inhibitors\Iodine and Iodides.md
+Updated: D:\Anomaly-Website\MBBS\Pharmacology\Jignotes\Thyroid Hormones And Thyroid Inhibitors\Radioactive Iodine.md
+Updated: D:\Anomaly-Website\MBBS\Pharmacology\Jignotes\Uterine Stimulants And Relaxants\Des-Amino Oxytocin.md
+Updated: D:\Anomaly-Website\MBBS\Physiology\Jignotes\Adrenal Gland\Adrenergic Receptors.md
+Updated: D:\Anomaly-Website\MBBS\Physiology\Jignotes\Anemias\Definition and Classification of Anemia.md
+Updated: D:\Anomaly-Website\MBBS\Physiology\Jignotes\Anemias\Hypochromic Microcytic Anemia.md       
+Updated: D:\Anomaly-Website\MBBS\Physiology\Jignotes\Anemias\Macrocytic Normochromic Anemia.md      
+Updated: D:\Anomaly-Website\MBBS\Physiology\Jignotes\Anemias\Normochromic Normocytic Anemia.md      
+Updated: D:\Anomaly-Website\MBBS\Physiology\Jignotes\Anemias\Pernicious Anemia.md
+Updated: D:\Anomaly-Website\MBBS\Physiology\Jignotes\Blood Groups And Blood Transfusion\Cross Matching and Principles of Blood Transfusion.md
+Updated: D:\Anomaly-Website\MBBS\Physiology\Jignotes\Blood Groups And Blood Transfusion\Erythroblastosis Fetalis.md
+Updated: D:\Anomaly-Website\MBBS\Physiology\Jignotes\Blood Groups And Blood Transfusion\Rh System and Incompatibility.md
+Updated: D:\Anomaly-Website\MBBS\Physiology\Jignotes\Bone Marrow And Hemopoiesis\Hemopoietic Growth Factors.md
+Updated: D:\Anomaly-Website\MBBS\Physiology\Jignotes\Cardiac Arrythmias And Electrocardiographic Interpretations\Abnormal Sinus Rhythms.md
+Updated: D:\Anomaly-Website\MBBS\Physiology\Jignotes\Cardiac Physiology\Cardiac Index.md
+Updated: D:\Anomaly-Website\MBBS\Physiology\Jignotes\Cardiac Physiology\Cardiac Output.md
+Updated: D:\Anomaly-Website\MBBS\Physiology\Jignotes\Cardiac Physiology\Heart Failure.md
+Updated: D:\Anomaly-Website\MBBS\Physiology\Jignotes\Cardiac Physiology\Korotkoff Sounds.md
+Updated: D:\Anomaly-Website\MBBS\Physiology\Jignotes\Cardiac Physiology\Laminar Flow.md
+Updated: D:\Anomaly-Website\MBBS\Physiology\Jignotes\Cardiac Physiology\Neural Control of Heart Rate.md
+Updated: D:\Anomaly-Website\MBBS\Physiology\Jignotes\Cardiac Physiology\Peripheral Resistance.md    
+Updated: D:\Anomaly-Website\MBBS\Physiology\Jignotes\Cardiac Physiology\Reynolds Number.md
+Updated: D:\Anomaly-Website\MBBS\Physiology\Jignotes\Cardiac Physiology\Turbulent Flow.md
+Updated: D:\Anomaly-Website\MBBS\Physiology\Jignotes\Cell Reproduction\Cell life cycle.md
+Updated: D:\Anomaly-Website\MBBS\Physiology\Jignotes\Central Nervous System Synapses\Inhibitory Postsynaptic Potentials.md
+Updated: D:\Anomaly-Website\MBBS\Physiology\Jignotes\Cortical Areas And Commissures\Cortical Plasticity.md
+Updated: D:\Anomaly-Website\MBBS\Physiology\Jignotes\Endocrine Pancreas\Glucagon.md
+Updated: D:\Anomaly-Website\MBBS\Physiology\Jignotes\Endocrine Pancreas\Gluconeogenesis 1.md        
+Updated: D:\Anomaly-Website\MBBS\Physiology\Jignotes\Energetics And Metabolic Rate\Thyroid Hormone Thermogenesis.md
+Updated: D:\Anomaly-Website\MBBS\Physiology\Jignotes\Excitation And Contraction Of Smooth Muscle\Source of Calcium Ions in smooth muscle.md
+Updated: D:\Anomaly-Website\MBBS\Physiology\Jignotes\Hemoglobin And Blood Indices\Blood Indices.md  
+Updated: D:\Anomaly-Website\MBBS\Physiology\Jignotes\Hormone Physiology\Adenylyl Cyclase-cAMP System.md
+Updated: D:\Anomaly-Website\MBBS\Physiology\Jignotes\Hormone Physiology\G Proteins.md
+Updated: D:\Anomaly-Website\MBBS\Physiology\Jignotes\Hormone Physiology\Peptide Hormones.md
+Updated: D:\Anomaly-Website\MBBS\Physiology\Jignotes\Hormone Physiology\Receptor Down-regulation.md 
+Updated: D:\Anomaly-Website\MBBS\Physiology\Jignotes\Hormone Physiology\Second Messengers.md        
+Updated: D:\Anomaly-Website\MBBS\Physiology\Jignotes\Hormone Physiology\Target Cell Receptors.md    
+Updated: D:\Anomaly-Website\MBBS\Physiology\Jignotes\Hypoxia And Oxygen Therapy\Anemic Hypoxia.md   
+Updated: D:\Anomaly-Website\MBBS\Physiology\Jignotes\Kidney Diseases\Acute renal failure.md
+Updated: D:\Anomaly-Website\MBBS\Physiology\Jignotes\Kidney Diseases\Chronic renal failure.md       
+Updated: D:\Anomaly-Website\MBBS\Physiology\Jignotes\Local Hormones\Histamine.md
+Updated: D:\Anomaly-Website\MBBS\Physiology\Jignotes\Miscellaneous\Westergren method.md
+Updated: D:\Anomaly-Website\MBBS\Physiology\Jignotes\Photoreceptor Mechanism Of Eye\Photopigments and Rhodopsin.md
+Updated: D:\Anomaly-Website\MBBS\Physiology\Jignotes\Photoreceptor Mechanism Of Eye\Phototransduction.md
+Updated: D:\Anomaly-Website\MBBS\Physiology\Jignotes\Physiology Of Bone\Osteopetrosis.md
+Updated: D:\Anomaly-Website\MBBS\Physiology\Jignotes\Physiology Of Immunity\Cytokine Receptors.md   
+Updated: D:\Anomaly-Website\MBBS\Physiology\Jignotes\Physiology Of Immunity\Hematopoietic Growth Factors.md
+Updated: D:\Anomaly-Website\MBBS\Physiology\Jignotes\Physiology Of Taste\Mechanism of Gustatory Transduction.md
+Updated: D:\Anomaly-Website\MBBS\Physiology\Jignotes\Physiology Of Taste\Perception of Taste.md     
+Updated: D:\Anomaly-Website\MBBS\Physiology\Jignotes\Pituitary\Thyroid-Stimulating Hormone.md       
+Updated: D:\Anomaly-Website\MBBS\Physiology\Jignotes\Pituitary\Thyrotropes.md
+Updated: D:\Anomaly-Website\MBBS\Physiology\Jignotes\Platelets And Their Role In Hemostasis\Platelet Dysfunctions.md
+Updated: D:\Anomaly-Website\MBBS\Physiology\Jignotes\Red Blood Cell\Abnormal Forms of Red Cells.md  
+Updated: D:\Anomaly-Website\MBBS\Physiology\Jignotes\Red Blood Cell\Erythropoietin.md
+Updated: D:\Anomaly-Website\MBBS\Physiology\Jignotes\Red Blood Cell\Pre-Hepatic Jaundice.md
+Updated: D:\Anomaly-Website\MBBS\Physiology\Jignotes\Red Blood Cell\Red Cell Count.md
+Updated: D:\Anomaly-Website\MBBS\Physiology\Jignotes\Red Blood Cell\Red Cell Fragility and Membrane Specialties.md
+Updated: D:\Anomaly-Website\MBBS\Physiology\Jignotes\Red Blood Cell\Red Cells.md
+Updated: D:\Anomaly-Website\MBBS\Physiology\Jignotes\Red Blood Cell\Regulation of Erythropoiesis.md 
+Updated: D:\Anomaly-Website\MBBS\Physiology\Jignotes\Red Blood Cell\Reticulocyte Response.md        
+Updated: D:\Anomaly-Website\MBBS\Physiology\Jignotes\Renal Tubular Reabsorption And Secretion\Secretions of Proximal tubule.md
+Updated: D:\Anomaly-Website\MBBS\Physiology\Jignotes\Secretion Of Large Intestine\Colonic Bacterial Flora.md
+Updated: D:\Anomaly-Website\MBBS\Physiology\Jignotes\Sensory Receptors\Electromagnetic Receptors.md 
+Updated: D:\Anomaly-Website\MBBS\Physiology\Jignotes\Thyroid Gland\Coupling Reaction.md
+Updated: D:\Anomaly-Website\MBBS\Physiology\Jignotes\Thyroid Gland\Goiter.md
+Updated: D:\Anomaly-Website\MBBS\Physiology\Jignotes\Thyroid Gland\Graves Disease.md
+Updated: D:\Anomaly-Website\MBBS\Physiology\Jignotes\Thyroid Gland\Iodide Trapping.md
+Updated: D:\Anomaly-Website\MBBS\Physiology\Jignotes\Thyroid Gland\Sodium-Iodide Symporter.md       
+Updated: D:\Anomaly-Website\MBBS\Physiology\Jignotes\Thyroid Gland\Thyroid Peroxidase.md
+Updated: D:\Anomaly-Website\MBBS\Physiology\Jignotes\Thyroid Gland\Thyrotoxicosis.md
+Updated: D:\Anomaly-Website\MBBS\Physiology\Jignotes\Thyroid Gland\Thyroxine.md
+Updated: D:\Anomaly-Website\MBBS\Physiology\Jignotes\Transport Of Gases In Blood\Bohr Effect.md     
+Updated: D:\Anomaly-Website\MBBS\Physiology\Jignotes\Transport Of Gases In Blood\Oxygen-Hemoglobin Dissociation Curve.md
+Updated: D:\Anomaly-Website\MBBS\Physiology\Jignotes\White Blood Cells\Leukemia.md
+Updated: D:\Anomaly-Website\MBBS\Physiology\Jignotes\White Blood Cells\Neutrophil Structure and Function.md
+Updated: D:\Anomaly-Website\MBBS\Surgery\Jignotes\Abdomen-Intestine\Acute Colitis.md
+Updated: D:\Anomaly-Website\MBBS\Surgery\Jignotes\Abdomen-Intestine\Crohn's Disease.md
+Updated: D:\Anomaly-Website\MBBS\Surgery\Jignotes\Abdomen-Intestine\Inflammatory Bowel disease.md   
+Updated: D:\Anomaly-Website\MBBS\Surgery\Jignotes\Abdomen-Intestine\Irritable Bowel Syndrome.md     
+Updated: D:\Anomaly-Website\MBBS\Surgery\Jignotes\Abdomen-Rectum And Anus\Haemorrhoids.md
+Updated: D:\Anomaly-Website\MBBS\Surgery\Jignotes\Abdomen-Rectum And Anus\Rectal Polyps.md
+Updated: D:\Anomaly-Website\MBBS\Surgery\Jignotes\Abdomen-Spleen\Haemolytic Anaemias.md
+Updated: D:\Anomaly-Website\MBBS\Surgery\Jignotes\Abdomen-Spleen\Idiopathic Throbocytopenic Purpura.md
+Updated: D:\Anomaly-Website\MBBS\Surgery\Jignotes\Cardiothoracic\Mitral valve disease.md
+Updated: D:\Anomaly-Website\MBBS\Surgery\Jignotes\Case And History\A case of Thyroid.md
+Updated: D:\Anomaly-Website\MBBS\Surgery\Jignotes\Endocrine\Thyroid Gland - De-Quervain's Thyroiditis.md
+Updated: D:\Anomaly-Website\MBBS\Surgery\Jignotes\Endocrine\Thyroid Gland - Genetic causes of thyroid disorders.md
+Updated: D:\Anomaly-Website\MBBS\Surgery\Jignotes\Endocrine\Thyroid Gland - Goitre.md
+Updated: D:\Anomaly-Website\MBBS\Surgery\Jignotes\Endocrine\Thyroid Gland - Hashimoto's Thyroiditis.md
+Updated: D:\Anomaly-Website\MBBS\Surgery\Jignotes\Endocrine\Thyroid Gland - Histopathology, Imaging, investigations and findings.md
+Updated: D:\Anomaly-Website\MBBS\Surgery\Jignotes\Endocrine\Thyroid Gland - Surgical Procedures of Thyroid gland and complications.md
+Updated: D:\Anomaly-Website\MBBS\Surgery\Jignotes\Endocrine\Thyroid Gland - Thyrotoxicosis.md       
+Updated: D:\Anomaly-Website\MBBS\Surgery\Jignotes\Head And Neck\Orbital swellings.md
+Updated: D:\Anomaly-Website\MBBS\Surgery\Jignotes\Head And Neck\Periorbital swellings.md
+Updated: D:\Anomaly-Website\MBBS\Surgery\Jignotes\Preoperative Care\Patient Assesment.md
+Updated: D:\Anomaly-Website\MBBS\Surgery\Jignotes\Skin, Plastic And Reconstructive Surgery\Cutaneous Manifestations of Generalised disease.md
+Updated: D:\Anomaly-Website\MBBS\Surgery\Jignotes\Urinary System\Ectopic pregnancy.md
+Updated: D:\Anomaly-Website\MBBS\Surgery\Jignotes\Urinary System\Urolithiasis.md
+Updated: D:\Anomaly-Website\MBBS\Surgery\Jignotes\Vascular\Amputation.md
+Process Group PGID: 5208

@@ -1,17 +1,15 @@
 ---
 status: pending
-tags: [Scapula_Fracture, Upper_Limb_Trauma, Glenoid_Fracture, Floating_Shoulder, Orthopedics, Traumatology]
+tags: []
 subject: Orthopaedics
 topic: Upper Limb
 up: 32
 ---
 
-# [[Upper Limb]] > Scapula Fractures
-
 # Scapula Fractures
 
 ### Overview and Anatomy
-The [[Scapula]] is a flat bone encased in a thick envelope of muscles. This anatomical characteristic has two major clinical implications:
+The Scapula is a flat bone encased in a thick envelope of muscles. This anatomical characteristic has two major clinical implications:
 1.  **Stability:** The muscular attachments prevent significant displacement of fracture fragments in the majority of cases.
 2.  **Healing:** The rich vascular supply from the surrounding muscles ensures that fractures usually unite well.
 
@@ -22,9 +20,9 @@ Because the scapula is protected by the rib cage and heavy musculature, consider
     *   High-energy direct blow to the back of the shoulder.
     *   Examples: Road traffic accidents, falls from a height, or being struck by a heavy object.
 *   **Indirect Force:**
-    *   **Axial loading:** Force transmitted through the [[Glenohumeral joint]], leading to glenoid fractures.
-    *   **Muscle Avulsion:** Sudden violent muscle contraction causing fractures of the [[Coracoid process]] or [[Acromion]].
-*   **Shoulder Dislocation:** Can cause fractures of the glenoid rim (e.g., [[Bankart lesion]]).
+    *   **Axial loading:** Force transmitted through the Glenohumeral joint, leading to glenoid fractures.
+    *   **Muscle Avulsion:** Sudden violent muscle contraction causing fractures of the Coracoid process or Acromion.
+*   **Shoulder Dislocation:** Can cause fractures of the glenoid rim (e.g., Bankart lesion).
 
 ### Classification based on Anatomical Site
 Fractures can occur at four main sites. Most often, the fracture is undisplaced due to the splinting action of surrounding muscles.
@@ -32,9 +30,9 @@ Fractures can occur at four main sites. Most often, the fracture is undisplaced 
 1.  **Body of Scapula:** The most common site. Often comminuted.
 2.  **Neck of Scapula:** Can be impacted or displaced.
 3.  **Processes:**
-    *   [[Acromion process]]
-    *   [[Coracoid process]]
-4.  **[[Glenoid Cavity]] (Articular):** Intra-articular fractures which may lead to joint instability or arthritis.
+    *   Acromion process
+    *   Coracoid process
+4.  **Glenoid Cavity (Articular):** Intra-articular fractures which may lead to joint instability or arthritis.
 
 > [!warning] Diagram Alert
 > Illustration of the scapula highlighting the four fracture zones: Body, Neck, Glenoid, and Processes
@@ -53,9 +51,9 @@ Fractures can occur at four main sites. Most often, the fracture is undisplaced 
 ### Associated Injuries
 Due to the high energy required to fracture the scapula, associated injuries are common (35–98%) and often more life-threatening than the fracture itself.
 
-*   **Thoracic:** [[Rib fractures]], [[Pneumothorax]], [[Hemothorax]], pulmonary contusion.
+*   **Thoracic:** Rib fractures, [[Pneumothorax]], Hemothorax, pulmonary contusion.
 *   **Skeletal:** [[Clavicle fracture]] (Ipsilateral), spine fractures.
-*   **Neurological:** [[Brachial plexus injury]], suprascapular nerve injury.
+*   **Neurological:** Brachial plexus injury, suprascapular nerve injury.
 *   **Vascular:** Subclavian artery injury (rare but serious).
 
 **Clinical Implication:** Always examine the chest and neurovascular status. If breathing is painful, thoracic injury must be strictly excluded.
@@ -66,7 +64,7 @@ Due to the high energy required to fracture the scapula, associated injuries are
     *   **Scapular Y View (Lateral):** Useful for scapular body and spine fractures.
     *   **Axillary View:** Essential for assessing the glenoid and exclusion of dislocation.
 *   **CT Scan:**
-    *   Indicated for **[[Glenoid fractures]]** to assess the articular step-off and comminution.
+    *   Indicated for **Glenoid fractures** to assess the articular step-off and comminution.
     *   Useful for pre-operative planning in complex fractures.
 
 > [!warning] Diagram Alert
@@ -87,10 +85,10 @@ Surgery is relatively rare but indicated for specific unstable patterns.
 *   **Indications:**
     *   **Displaced Glenoid Fractures:** Intra-articular step-off (gap > 2-4 mm) leading to joint incongruity.
     *   **Unstable Neck Fractures:** Severe angular deformity or translational displacement.
-    *   **"Floating Shoulder":** Ipsilateral fracture of the **[[Clavicle]]** and **[[Scapula neck]]** causing suspension instability of the upper limb.
+    *   **"Floating Shoulder":** Ipsilateral fracture of the **Clavicle** and **Scapula neck** causing suspension instability of the upper limb.
     *   **Process Fractures:** Displaced acromion fractures impinging on the rotator cuff.
 *   **Technique:**
-    *   Open Reduction and Internal Fixation ([[ORIF]]) using reconstruction plates and screws.
+    *   Open Reduction and Internal Fixation (ORIF) using reconstruction plates and screws.
 
 ### Complications
 *   **Malunion:** Common but usually well-tolerated. Can result in scapulothoracic dyskinesia or crepitus.
@@ -108,4 +106,41 @@ Surgery is relatively rare but indicated for specific unstable patterns.
 | **Floating Shoulder** | Operative | Fixation of clavicle and/or scapula neck. |
 
 ---
-**Previous:** [[Clavicle Fracture]]  **Next:** [[Shoulder Dislocation]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

@@ -1,16 +1,14 @@
 ---
 status: pending
-tags: [opium, morphine, toxicology, neurotoxic_poisons, forensic_medicine, naloxone, drug_abuse, pontine_hemorrhage, autopsy, gastric_lavage]
+tags: []
 subject: Forensic Medicine
 topic: Neurotoxic Poisons (Cns Depressants)
 up: 218
 ---
 
-# [[Neurotoxic Poisons (Cns Depressants)]] > Opium and Morphine
+# Opium and Morphine
 
-### Opium and Morphine
-
-**Opium** is the dried juice (latex) obtained by incision of the unripe capsules of the white poppy plant, **[[Papaver somniferum]]**. It acts as a Somniferous poison (narcotic/sleep-inducing).
+**Opium** is the dried juice (latex) obtained by incision of the unripe capsules of the white poppy plant, **Papaver somniferum**. It acts as a Somniferous poison (narcotic/sleep-inducing).
 
 #### Active Principles (Alkaloids)
 Crude opium contains about 25 alkaloids, classified into two distinct chemical groups:
@@ -48,7 +46,7 @@ The symptoms appear rapidly (within minutes if injected, 30-60 mins if ingested)
 This is the terminal phase.
 *   **Deep Coma:** Patient cannot be aroused.
 *   **Muscles:** Flaccid and relaxed; reflexes abolished.
-*   **Pupils:** **[[Pinpoint pupils]]** (miosis) that do not react to light.
+*   **Pupils:** **Pinpoint pupils** (miosis) that do not react to light.
     *   *Note:* Pupils may dilate terminally due to asphyxia/hypoxia.
 *   **Respiration:** Slow, irregular, and stertorous (3–4 breaths/minute). **[[Cheyne-Stokes respiration]]** may be present.
 *   **Skin:** Cold and clammy; profuse perspiration; cyanosis of lips/nails.
@@ -68,7 +66,7 @@ This is the terminal phase.
 **Differential Diagnosis: Opium Poisoning vs. Pontine Hemorrhage**
 Both present with coma and pinpoint pupils.
 
-| Feature | **[[Opium Poisoning]]** | **[[Pontine Hemorrhage]]** |
+| Feature | **Opium Poisoning** | **Pontine Hemorrhage** |
 | :--- | :--- | :--- |
 | **Onset** | Gradual (progressive stages) | Sudden (apoplectic) |
 | **Pupils** | Pinpoint; **dilate on pinching the neck** (pain stimulus) or terminally | Pinpoint; **do not dilate** on pain stimulus |
@@ -111,7 +109,7 @@ Both present with coma and pinpoint pupils.
 
 **External:**
 *   **Cyanosis:** Face, lips, fingernails (blue).
-*   **Froth:** Fine, white/blood-stained froth at nose and mouth (due to [[Pulmonary Edema]]).
+*   **Froth:** Fine, white/blood-stained froth at nose and mouth (due to Pulmonary Edema).
 *   **Injection Marks:** Look for needle tracks, fibrosis, or abscesses in addicts (mainliners/skin poppers).
 *   **Tattooing:** Carbon particles from needle sterilization may cause "Turkey skin" appearance.
 *   **Rigor Mortis:** Sets in early.
@@ -139,4 +137,41 @@ Seen in addicts.
 5.  **Body Packers:** Smugglers swallow condoms filled with heroin; rupture causes "Body Packer Syndrome" (massive overdose).
 
 ---
-**Previous:** [[Calotropis]]  **Next:** [[Alcohol - Acute and Chronic]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

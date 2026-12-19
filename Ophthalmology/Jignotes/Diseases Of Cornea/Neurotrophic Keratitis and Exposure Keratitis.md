@@ -1,22 +1,24 @@
 ---
 status: pending
-tags: [NeurotrophicKeratitis, ExposureKeratitis, CornealUlcer, Lagophthalmos, TrigeminalNerve, FacialNerve, Tarsorrhaphy, Ophthalmology]
+tags: []
 subject: Ophthalmology
 topic: Diseases Of Cornea
 up: 70
 ---
-
-# [[Diseases Of Cornea]] > Neurotrophic Keratitis and Exposure Keratitis
-
-# Neurotrophic Keratitis (Neurotrophic Keratopathy)
-
+# Neurotrophic Keratitis
 **Definition**: A degenerative disease of the corneal epithelium and stroma resulting from the loss of corneal sensation due to damage to the sensory nerve supply (impaired innervation of the [[Trigeminal Nerve]]). This leads to a reduction in metabolic activity, edema, and exfoliation of epithelial cells.
-
+![Neurotrophic Keratitis|326](https://darshaneyes.com/wp-content/uploads/2023/09/Clinical-Challenge-Sep2023.jpg)
 ### Etiology
 **A. Congenital Causes:**
 *   **Familial Dysautonomia (Riley-Day Syndrome):** A rare genetic disorder affecting the autonomic nervous system.
+	  - lack of tears, severe difficulty feeding and swallowing
+	  - reduced ability to feel pain, heat and cold
+	  - dangerous blood pressure swings
 *   **Congenital Insensitivity to Pain.**
 *   **Anhidrotic Ectodermal Dysplasia.**
+	  - Inability top sweat (poor sweat gland development)
+	  - Dental Defects
+	  - Sparse hair
 
 **B. Acquired Causes:**
 *   **Infections:**
@@ -25,8 +27,8 @@ up: 70
     *   **Leprosy:** Involvement of corneal nerves.
 *   **Systemic Metabolic Disorders:** [[Diabetes Mellitus]] (Diabetic neuropathy).
 *   **Trauma/Surgery:**
-    *   Sectioning of the sensory root of the [[Trigeminal nerve]] for neuralgia.
-    *   Alcohol block or electrocoagulation of the [[Gasserian ganglion]].
+    *   Sectioning of the sensory root of the Trigeminal nerve for neuralgia.
+    *   Alcohol block or electrocoagulation of the Gasserian ganglion.
 *   **Neoplasms:** Tumors pressing on the Gasserian ganglion or acoustic neuroma.
 
 ### Pathogenesis
@@ -74,11 +76,11 @@ The goal is to protect the cornea and promote healing, as the natural protective
 **Definition:** Corneal inflammation caused by the improper wetting of the corneal surface due to the inability of the eyelids to close completely ([[Lagophthalmos]]) or infrequent blinking.
 
 ### Etiology (Causes of Lagophthalmos)
-*   **Neuroparalytic:** [[Facial Nerve]] palsy (Bell's palsy) leading to paralysis of the [[Orbicularis Oculi]] muscle.
+*   **Neuroparalytic:** [[Facial Nerve]] palsy (Bell's palsy) leading to paralysis of the Orbicularis Oculi muscle.
 *   **Mechanical:**
     *   Extreme [[Proptosis]] (e.g., Exophthalmic ophthalmoplegia, orbital tumor).
-    *   Severe [[Ectropion]].
-    *   [[Symblepharon]].
+    *   Severe Ectropion.
+    *   Symblepharon.
     *   Scarring of eyelids.
 *   **Physiological:** Nocturnal lagophthalmos (sleeping with eyes partially open).
 *   **Coma:** Deep coma patients lose the reflex blinking mechanism.
@@ -99,7 +101,7 @@ The goal is to protect the cornea and promote healing, as the natural protective
 
 > [!warning] Diagram Alert
 > Draw a cornea showing punctate erosions or an ulcer specifically in the inferior 1/3rd to represent Exposure Keratitis
-
+![Exposure keratopathy with lag ophthalmos](https://www.leprosy-information.org/sites/default/files/styles/ratio_original_small/public/2025-06/12_cropped.jpg)
 ### Management
 **A. Prophylaxis (Preventive):**
 *   **Lubrication:** Frequent artificial tears during the day and antibiotic ointment at night.
@@ -110,7 +112,7 @@ The goal is to protect the cornea and promote healing, as the natural protective
 
 **B. Curative Treatment (Once Ulcer Develops):**
 *   Treat as a standard bacterial corneal ulcer (Antibiotics, Cycloplegics).
-*   **[[Tarsorrhaphy]]:** (Temporary or Permanent). This is the treatment of choice if recovery of nerve function is delayed or impossible, or if Bell's phenomenon is poor. It narrows the palpebral fissure to protect the cornea.
+*   **Tarsorrhaphy:** (Temporary or Permanent). This is the treatment of choice if recovery of nerve function is delayed or impossible, or if Bell's phenomenon is poor. It narrows the palpebral fissure to protect the cornea.
 
 **C. Surgical Correction of Cause:**
 *   Orbital decompression for proptosis.
@@ -132,9 +134,46 @@ The goal is to protect the cornea and promote healing, as the natural protective
 | **Specific Rx** | Tarsorrhaphy, Neuro-growth factor | Taping lids, Tarsorrhaphy, Lubricants |
 
 ### Clinical Implications
-*   ** Herpes Zoster Ophthalmicus:** Can cause *both* Neurotrophic keratitis (due to nasociliary nerve involvement) and Exposure keratitis (if facial nerve palsy is associated).
+*   **Herpes Zoster Ophthalmicus:** Can cause *both* Neurotrophic keratitis (due to nasociliary nerve involvement) and Exposure keratitis (if facial nerve palsy is associated).
 *   **Leprosy:** A classic cause of *both* pathologies due to involvement of CN V (sensory loss) and CN VII (lagophthalmos).
 *   **Hypopyon:** In neurotrophic ulcers, a hypopyon may be present but is usually sterile unless secondary infection occurs.
 
 ---
-**Previous:** [[Mooren's Ulcer and Peripheral Ulcerative Keratitis]]  **Next:** [[Interstitial Keratitis]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

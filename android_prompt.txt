@@ -1,0 +1,87 @@
+TaskV1: Clean up wikilinks and ghostlinks across the entire MBBS Obsidian vault.
+
+Context & File Paths:
+- Target Workspace: ~/storage/shared/Anomaly-Website/MBBS/
+- Ghostlink Lists: Check all lists inside ~/storage/shared/Anomaly-Website/MBBS/Ghostlinks/
+- Directory Map: ~/storage/shared/Anomaly-Website/MBBS/directory_map.md
+
+Exclusions (Strictly DO NOT TOUCH files in these folders):
+- ~/storage/shared/Anomaly-Website/MBBS/Essentials/
+- ~/storage/shared/Anomaly-Website/MBBS/Tables/
+- ~/storage/shared/Anomaly-Website/MBBS/Templates(templater)/
+
+Session Management & Continuity:
+1. RESUME LOGIC: Before starting, read ~/storage/shared/Anomaly-Website/Session_End_Info.txt. This file contains the progress and state of the previous session. 
+2. PROGRESSION: Analyze where the last session stopped (e.g., which folder or file) and continue the cleanup task from that point forward. Do not re-process files already marked as complete in the session log. 
+Once session is complete do log the changes you made into this @Session_End_Info.txt. Dont Overwrite the Logs made by Windows.  Also mention date and time.
+
+Execution Rules:
+1. Assess Necessity: If a ghostlink is a valid, necessary medical term that should remain a placeholder for future notes, leave it exactly as it is.
+2. Alias Synonyms: Cross-reference ghostlinks with the Directory Map. If a ghostlink is a semantic synonym of an existing note (e.g., "Menstruation" aiming for "Menstrual Cycle.md"), rewrite it as an alias: [[Actual_File_Name|Ghostlink_Text]].
+   * TABLE EXCEPTION: If making an alias edit INSIDE a Markdown table, you MUST escape the pipe character so it doesn't break the table structure. Format: [[Actual_File_Name\|Ghostlink_Text]].
+3. Unlink Fickle Words: If a ghostlink is a common, vague, or non-medical word with no match in the Directory Map, remove the brackets to unlink it (e.g., [[process]] -> process).
+4. Log Doubts: If unsure whether a term is a valid medical placeholder, a synonym, or a fickle word, do NOT touch it. Log the exact file path and the term into ~/storage/shared/Anomaly-Website/MBBS/Doubtful.md.
+
+Strict Constraints:
+- NEVER create any new notes.
+- Do NOT modify YAML frontmatter, tags, or standard non-link text.
+- Environment: You are operating on Android via Termux (Linux environment). Use ONLY Bash/Shell-compatible commands (e.g., use `rm -f`, `sed`, `grep`).
+- Ensure all commands self-terminate so the terminal does not hang.
+- Do NOT edit files starting with "." (e.g., .obsidian, .git).
+
+For Android
+- Tooling: Use Python scripts for file editing and regex operations. 
+- Execution: Write a temporary .py script to handle batch edits, execute it, then delete the script but do keep a log of how far you've cleaned so your windows pair can follow up.
+- Environment: Termux (Linux). Use `rm -f` and standard bash for file management.
+- Do NOT edit files starting with "."
+
+Task V1 is complete. well done.
+
+Task V2: Link to Headings within notes and Filter Remaining Ghostlinks.
+
+Context & File Paths:
+- Target Workspace: ~/storage/shared/Anomaly-Website/MBBS/
+- Ghostlink Lists: Check updated lists inside ~/storage/shared/Anomaly-Website/MBBS/Ghostlinks/
+- Directory Maps: ~/storage/shared/Anomaly-Website/MBBS/directory_map.md AND ~/storage/shared/Anomaly-Website/MBBS/all_notes.txt
+
+Exclusions (Strictly DO NOT TOUCH files in these folders):
+- ~/storage/shared/Anomaly-Website/MBBS/Essentials/
+- ~/storage/shared/Anomaly-Website/MBBS/Tables/
+- ~/storage/shared/Anomaly-Website/MBBS/Templates(templater)/
+
+Session Management & Continuity:
+1. RESUME LOGIC: Before starting, read ~/storage/shared/Anomaly-Website/Session_End_Info.txt to understand prior progress.
+2. WORK LOGIC: Do not try to read the whole files. first pick a ghostlink, look for synonyms or headings. do this for 50, and then next 50 and next 50 and loop until all wikilinks in Ghostlinks/ are cleaned. that will end a session.
+3. LOGGING: Once the session is complete (or if forced to stop), append your progress to Session_End_Info.txt. Do NOT overwrite the logs made by the Windows agent. Include the current date and time. and mention that this is V2 vault cleanup. mention what files you created.
+
+PHASE 1: Update the Maps (Run this first)
+- Read through the vault notes to extract existing Markdown headings (lines starting with #, ##, ###, etc.).
+- (optional)Update both `directory_map.md` and `all_notes.txt` to include these headings under their respective note names. This will serve as your internal lookup table for Phase 2. and mention phase 2 at top so no need to recreate these until V2 vault cleanup is complete.
+- (optional)Do this using temporary scripts and once work is done delete temporary scripts.
+- the scripts must not pick up tags as headings. Tags are formatted without spaces (e.g., #tag), whereas valid headings ALWAYS have a space after the hash(es) (e.g., # Heading 1, ## Heading 2)."
+- this map might become so big that it will lead to context compression which will destroy the workflow, so if possible use script that check for headings on the fly. 
+
+
+PHASE 2: Execution Rules (Heading Links & Fallbacks)
+Iterate through the Ghostlinks list and apply the following logic to each term found in the vault:
+
+1. Heading Match: Check your updated maps. If a ghostlink corresponds to a specific heading inside an existing note, replace the ghostlink with a heading backlink.
+   * OBSIDIAN SYNTAX: Use the format [[Note_Name#Heading_Name|Ghostlink_Text]]. CRITICAL: Always use exactly ONE hash (#) inside the link bracket to designate the heading, regardless of whether the actual heading is H1, H2, or H3. Do not use multiple hashes inside the link." Refer the web for better understanding of obsidian syntax.
+   * TABLE EXCEPTION: If making this edit INSIDE a Markdown table, you MUST escape the pipe character: [[Note_Name#Heading_Name\|Ghostlink_Text]].
+
+2. Fallback Logic (No Heading Found):
+   Use your medical reasoning to analyze the ghostlink term.
+   * KEEP AS GHOSTLINK: If the term is a "clinical sign", "clinical syndrome", or a "clinical process", leave it exactly as it is (with brackets) so the user can make a note for it later.
+   * UNLINK: If the term is anything else (e.g., an enzyme, an anatomical structure without a heading, a vague word), remove the brackets to unlink it entirely (e.g., [[Lipase]] -> Lipase).
+   
+3. Main Heading Clean
+    Observe the updated directory maps and all_notes.txt. you will find that many notes have the first heading repeated twice. for such cases first clean the duplicate heading line itself, keep the more detailed one. So each note must have only one main heading(starts with a single #)
+
+Strict Constraints:
+- NEVER create any new notes.
+- Do NOT modify YAML frontmatter, tags, or standard non-link text.
+- Tooling: Use Python scripts for file editing and regex operations.
+- Execution: Write a temporary .py script to handle batch edits, execute it, then delete the script.
+- Environment: Termux (Linux). Use `rm -f` and standard bash for file management.
+- Ensure all commands self-terminate so the terminal does not hang.
+- Do NOT edit files starting with "." (e.g., .obsidian, .git).

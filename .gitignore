@@ -6,3 +6,39 @@
 
 # Ignore mobile specific cache
 .obsidian/workspace-mobile.json
+
+/Pathology/colour table images/
+/Microbiology/colour table images/
+/Pathology/colour table images/
+/Microbiology/colour table images/
+
+.stversions/
+.stfolder/
+.trash/
+.obsidian/
+
+.obsidian/
+.stfolder/
+.stversions/
+.trash/
+_.trash/
+gemini-scribe/
+*.jpg
+*.jpeg
+*.png
+*.pdf
+*.docx
+*.workspace-json
+
+# Files >= 100 KB
+.gemini/chats/fdf7f77d-a776-41e0-8fff-15c56d871284/ahoyp0.json
+.gemini/chats/fdf7f77d-a776-41e0-8fff-15c56d871284/b9hg69.json
+.gemini/chats/fdf7f77d-a776-41e0-8fff-15c56d871284/nqnpkf.json
+.gemini/chats/session-2026-04-16T12-20-fdf7f77d.json
+.gemini/chats/session-2026-04-16T13-29-582afcd3.json
+.gemini/tool-outputs/session-fdf7f77d-a776-41e0-8fff-15c56d871284/run_shell_command_nqnpkf_0-0.txt
+.gemini/tool-outputs/session-fdf7f77d-a776-41e0-8fff-15c56d871284/run_shell_command_nqnpkf_4-0.txt
+.gemini/valid_notes.txt
+.gemini/valid_notes_v3.txt
+.gemini/valid_notes_v4.txt
+all_notes.txt

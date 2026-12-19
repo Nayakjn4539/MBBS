@@ -1,16 +1,16 @@
 ---
 status: pending
-tags: [occupational_health, social_security, ESI_Act, preventive_medicine, factories_act, health_legislation]
+tags: []
 subject: Community Medicine
 topic: OCCUPATIONAL HEALTH
 up: 364
 ---
 
-# [[OCCUPATIONAL HEALTH]] > Social security measures have a great role in preventing the health problems
+# Social security measures have a great role in preventing the health problems
 
 ### Social Security Measures: The Shield Against Health Problems
 
-[[Social security]] is defined as the security that society furnishes through appropriate organization against certain risks to which its members are exposed. These risks primarily include sickness, invalidity, maternity, old age, and death. In the context of [[occupational health]], these measures play a pivotal role in **breaking the vicious cycle of poverty and disease**.
+Social security is defined as the security that society furnishes through appropriate organization against certain risks to which its members are exposed. These risks primarily include sickness, invalidity, maternity, old age, and death. In the context of occupational health, these measures play a pivotal role in **breaking the vicious cycle of poverty and disease**.
 
 ### The Role of Social Security in Prevention
 
@@ -27,10 +27,10 @@ Several acts provide the legal framework for these protective measures:
 
 | Legislation | Focus Area | Preventive Impact |
 | :--- | :--- | :--- |
-| **[[Employees' State Insurance (ESI) Act, 1948]]** | Comprehensive health insurance | Provides full medical care, sickness cash benefits, and maternity support. |
-| **[[Workmen’s Compensation Act, 1923]]** | Compensation for injury/death | Financial support prevents destitution following industrial accidents. |
-| **[[Maternity Benefit Act, 1961]]** | Protection for working women | Ensures rest and nutrition during pregnancy/lactation, reducing maternal/infant mortality. |
-| **[[Factories Act, 1948]]** | Health, safety, and welfare | Mandates safe environments (ventilation, cleanliness) to prevent occupational diseases. |
+| **Employees' State Insurance (ESI) Act, 1948** | Comprehensive health insurance | Provides full medical care, sickness cash benefits, and maternity support. |
+| **Workmen’s Compensation Act, 1923** | Compensation for injury/death | Financial support prevents destitution following industrial accidents. |
+| **Maternity Benefit Act, 1961** | Protection for working women | Ensures rest and nutrition during pregnancy/lactation, reducing maternal/infant mortality. |
+| **[[Factories Act\|Factories Act, 1948]]** | Health, safety, and welfare | Mandates safe environments (ventilation, cleanliness) to prevent occupational diseases. |
 
 ---
 
@@ -93,24 +93,61 @@ Remember **"Dr. Sam Made Deep Red Funeral Obligatory"**
 
 ### Other Preventive Legislative Measures
 
-**1. The [[Factories Act, 1948]]**
+**1. The Factories Act, 1948**
 *   **Health:** Mandates cleanliness, ventilation, and prevention of overcrowding (500 cubic feet/worker).
 *   **Safety:** Fencing of machinery and prohibition of young persons in dangerous operations.
 *   **Welfare:** Mandates washing facilities, sitting arrangements, and **crèches** (if >30 women employed).
 *   *Preventive Role:* Directly modifies the physical environment to prevent [[Pneumoconiosis]], accidents, and heat stress.
 
-**2. [[Rajiv Gandhi Shramik Kalyan Yojana]]**
+**2. Rajiv Gandhi Shramik Kalyan Yojana**
 *   Provides unemployment allowance for employees rendered jobless due to factory closure or retrenchment.
 *   *Preventive Role:* Mitigates the mental stress and physical deprivation associated with sudden unemployment.
 
 ### Clinical Relevance
 
 *   **Certification:** Doctors play a crucial role in the social security system by certifying sickness, employment injuries, and cause of death.
-*   **Notification:** Under the Factories Act, physicians must notify specific [[occupational diseases]] (e.g., silicosis, lead poisoning) to authorities to initiate preventive control measures in the workplace.
+*   **Notification:** Under the Factories Act, physicians must notify specific occupational diseases (e.g., silicosis, lead poisoning) to authorities to initiate preventive control measures in the workplace.
 *   **Rehabilitation:** Physicians must guide patients toward rehabilitation benefits to ensure functional recovery and social reintegration.
 
 > [!warning] Diagram Alert
 > Flowchart showing the cycle of Poverty -> Disease -> Disability -> Poverty, and how Social Security cuts through this cycle at each stage
 
 ---
-**Previous:** [[Ergonomics]]  **Next:** [[Periodical examinations are effective in prevention of occupational diseases]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

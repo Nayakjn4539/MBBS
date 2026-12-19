@@ -1,19 +1,19 @@
 ---
 status: pending
-tags: [OccupationalHealth, Ergonomics, PrePlacementExam, CommunityMedicine, Safety]
+tags: []
 subject: Community Medicine
 topic: OCCUPATIONAL HEALTH
 up: 359
 ---
 
-# [[OCCUPATIONAL HEALTH]] > Define Ergonomics. Discuss the importance of preplacement examination with suitable example
+# Define Ergonomics. Discuss the importance of preplacement examination with suitable example
 
 ### Ergonomics
 
 The term **Ergonomics** is derived from the Greek words *'Ergon'* meaning **work** and *'Nomos'* meaning **law**.
 
 *   **Definition:** It is defined as the application of scientific information concerning objects, systems, and the environment for human use. In simple terms, it means **"Fitting the job to the worker"**.
-*   **Objective:** The main object of [[Ergonomics]] is to achieve the best mutual adjustment of man and his work for the improvement of human efficiency and well-being.
+*   **Objective:** The main object of [[Community Medicine/Jignotes/OCCUPATIONAL HEALTH/Ergonomics]] is to achieve the best mutual adjustment of man and his work for the improvement of human efficiency and well-being.
 *   **Scope:** It involves designing machines, tools, equipment, manufacturing processes, the layout of workspaces, and the environment to suit the physiological and psychological capabilities of the worker.
 
 > [!warning] Diagram Alert
@@ -34,7 +34,7 @@ The [[Pre-placement Examination]] (formerly known as pre-employment examination)
 
 The primary purpose is **NOT** to reject a worker, but to ensure safety and efficiency.
 
-1.  **Right Man in the Right Job:** The main aim is to place the worker in a job suited to their physical and mental capacities. This is the practical application of [[Ergonomics]].
+1.  **Right Man in the Right Job:** The main aim is to place the worker in a job suited to their physical and mental capacities. This is the practical application of Ergonomics.
 2.  **Baseline Data:** It serves as a useful **benchmark** for future comparison. If a worker develops a condition later, the initial record proves whether the disease was pre-existing or occupationally acquired.
 3.  **Safety:** It prevents the worker from undertaking hazardous tasks that would endanger their own life or the lives of others.
 4.  **Productivity:** A worker who is physically fit for the specific task will have higher efficiency and work output.
@@ -53,7 +53,7 @@ It is medically risky to employ men suffering from certain diseases in specific 
 | :--- | :--- | :--- |
 | **Color Blindness / Poor Vision** | Driver, Pilot, Railway Signalman | High risk of accidents due to inability to distinguish signals. |
 | **Potential Hernia** | Weight lifting, Heavy manual labor | Risk of strangulation or worsening of hernia. |
-| **Healed or Active Tuberculosis** | Silica industry (Mining, Pottery, Sandblasting) | High risk of reactivating TB or developing [[Silico-tuberculosis]]. |
+| **Healed or Active Tuberculosis** | Silica industry (Mining, Pottery, Sandblasting) | High risk of reactivating TB or developing [[Occupational Hazards\|Silico-tuberculosis]]. |
 | **Asthma / Dermatitis** | Dyes and Chemical industries | Hypersensitivity can lead to severe allergic reactions or occupational asthma. |
 | **Anemia / Hypertension** | Lead industry (Battery manufacturing) | Lead poisoning exacerbates anemia and hypertension. |
 | **Kidney / Liver Disease** | Solvents industry | Compromised organs cannot detoxify industrial solvents effectively. |
@@ -62,4 +62,41 @@ It is medically risky to employ men suffering from certain diseases in specific 
 If a worker with a history of **Epilepsy** is employed as a machine operator or at heights (scaffolding), a seizure during work could be fatal. A pre-placement exam identifies this risk, allowing the worker to be placed in a safer ground-level clerical job instead.
 
 ---
-**Previous:** [[Name the types of occupational hazards. Describe the different medical measures for prevention of oc]]  **Next:** [[Pre-placement examination]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

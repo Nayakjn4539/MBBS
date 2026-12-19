@@ -1,16 +1,16 @@
 ---
 status: pending
-tags: [gastric_lavage, general_toxicology, antidotes, gut_decontamination, ewald_tube, medical_procedures, poisoning_management]
+tags: []
 subject: Forensic Medicine
 topic: General Toxicology
 up: 189
 ---
 
-# [[General Toxicology]] > Gastric Lavage
+# Gastric Lavage
 
 ### **Gastric Lavage (Stomach Wash)**
 
-[[Gastric Lavage]] is a method of **gut decontamination** involving the passage of a tube via the mouth or nose into the stomach to sequentially remove and replace gastric contents to flush out ingested poisons.
+Gastric Lavage is a method of **gut decontamination** involving the passage of a tube via the mouth or nose into the stomach to sequentially remove and replace gastric contents to flush out ingested poisons.
 
 ### **Indications**
 It is generally indicated when a patient has ingested a life-threatening amount of poison and presents within the **"Golden Hour"** (usually 1–2 hours).
@@ -20,11 +20,11 @@ It is generally indicated when a patient has ingested a life-threatening amount 
     *   **Salicylates** (form concretions/bezoars).
     *   **Anticholinergics / Tricyclic Antidepressants** (causes pylorospasm and delays gastric emptying).
     *   **Opioids/Morphine** (regurgitated into the stomach from bile/blood).
-    *   **[[Datura]] seeds** (remain in stomach folds).
+    *   **Datura seeds** (remain in stomach folds).
     *   **Arsenic** (heavy metal, stays longer).
     *   **Sustained-release preparations.**
 *   **Diagnostic:** To identify the poison by analyzing the aspirate (smell, color, chemical analysis).
-*   **Therapeutic:** To administer [[Activated Charcoal]] or specific antidotes (e.g., Desferrioxamine for Iron) directly into the stomach.
+*   **Therapeutic:** To administer Activated Charcoal or specific antidotes (e.g., Desferrioxamine for Iron) directly into the stomach.
 
 ---
 
@@ -34,7 +34,7 @@ It is generally indicated when a patient has ingested a life-threatening amount 
 1.  **C - Corrosives:** **Absolute contraindication** for strong mineral acids (Sulfuric, Nitric, Hydrochloric) and strong Alkalis. Risk of **perforation** of the weakened esophageal/gastric wall.
     *   *Exception:* **[[Carbolic Acid]] (Phenol)**. Lavage can be done cautiously because it hardens the mucosa (leather-bottle stomach) rather than thinning it.
 2.  **C - Coma/Convulsions:** Unless the airway is protected by a cuffed **endotracheal tube**. Risk of aspiration pneumonia.
-3.  **H - Hydrocarbons:** [[Kerosene]], Petrol, Turpentine. Risk of **chemical pneumonitis** due to aspiration.
+3.  **H - Hydrocarbons:** Kerosene, Petrol, Turpentine. Risk of **chemical pneumonitis** due to aspiration.
     *   *Exception:* If a cuffed endotracheal tube is inserted first to protect the airway.
 4.  **S - Strychnine:** Risk of precipitating severe **convulsions** and asphyxia. Lavage only after controlling seizures (e.g., with Diazepam).
 5.  **Others:**
@@ -81,16 +81,16 @@ It is generally indicated when a patient has ingested a life-threatening amount 
 
 ### **Lavage Fluids**
 
-| Poison Involved | Lavage Fluid Solution | Mechanism/Action |
-| :--- | :--- | :--- |
-| **Unknown / General** | Warm Water or Normal Saline | Mechanical dilution and removal. |
-| **Oxidizable Poisons** (Opium, [[Strychnine]], [[Cyanide]], Phosphorus) | **Potassium Permanganate (KMnO4)** (1:5000) | Oxidizes the poison to non-toxic metabolites. Solution turns brown/colorless. |
-| **[[Oxalic Acid]]** | **Calcium Gluconate / Lactate** or Lime Water | Forms insoluble Calcium Oxalate. |
-| **[[Phenol]] (Carbolic Acid)** | 10% Glycerin or Castor Oil or Olive Oil | Dissolves phenol and facilitates removal. Follow with warm water. |
-| **Iron** | 1% Sodium Bicarbonate | Forms ferrous carbonate (less toxic). |
-| **Iodine** | Starch solution | Forms blue-colored complex (easy to identify and remove). |
-| **Alkaloids** | Tannic Acid / Strong Tea | Precipitates alkaloids. |
-| **Silver Nitrate** | Normal Saline | Forms insoluble Silver Chloride. |
+| Poison Involved                                                                            | Lavage Fluid Solution                         | Mechanism/Action                                                              |
+| :----------------------------------------------------------------------------------------- | :-------------------------------------------- | :---------------------------------------------------------------------------- |
+| **Unknown / General**                                                                      | Warm Water or Normal Saline                   | Mechanical dilution and removal.                                              |
+| **Oxidizable Poisons** (Opium, [[Strychnine]], [[Cyanide Poisoning\|Cyanide]], Phosphorus) | **Potassium Permanganate (KMnO4)** (1:5000)   | Oxidizes the poison to non-toxic metabolites. Solution turns brown/colorless. |
+| **[[Oxalic Acid]]**                                                                        | **Calcium Gluconate / Lactate** or Lime Water | Forms insoluble Calcium Oxalate.                                              |
+| **Phenol (Carbolic Acid)**                                                                 | 10% Glycerin or Castor Oil or Olive Oil       | Dissolves phenol and facilitates removal. Follow with warm water.             |
+| **Iron**                                                                                   | 1% Sodium Bicarbonate                         | Forms ferrous carbonate (less toxic).                                         |
+| **Iodine**                                                                                 | Starch solution                               | Forms blue-colored complex (easy to identify and remove).                     |
+| **Alkaloids**                                                                              | Tannic Acid / Strong Tea                      | Precipitates alkaloids.                                                       |
+| **Silver Nitrate**                                                                         | Normal Saline                                 | Forms insoluble Silver Chloride.                                              |
 
 ---
 
@@ -114,4 +114,41 @@ It is generally indicated when a patient has ingested a life-threatening amount 
 *   **Autopsy Findings:** If death occurs, the pathologist may find abrasions on the esophageal mucosa or submucosal hemorrhages in the stomach (Magenstrasse) due to the tube tip.
 
 ---
-**Previous:** [[Antidotes]]  **Next:** [[post-mortem examination in Poisoning]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

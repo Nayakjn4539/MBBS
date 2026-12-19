@@ -1,14 +1,12 @@
 ---
 status: pending
-tags: [Adenovirus, Conjunctivitis, RedEye, EpidemicKeratoconjunctivitis, PharyngoconjunctivalFever, Ophthalmology]
+tags: []
 subject: Ophthalmology
 topic: Diseases Of Conjunctiva
 up: 47
 ---
 
-# [[Diseases Of Conjunctiva]] > Adenoviral Conjunctivitis
-
-### Adenoviral Conjunctivitis
+# Adenoviral Conjunctivitis
 
 **Adenoviral conjunctivitis** is the most common cause of viral conjunctivitis, characterized by a follicular reaction. It is highly contagious and often occurs in epidemics. The causative agent is the [[Adenovirus]], a non-enveloped double-stranded DNA virus.
 
@@ -19,11 +17,11 @@ The condition typically presents in two major clinical forms based on the seroty
 **1. Pharyngoconjunctival Fever (PCF)**
 *   **Serotypes:** Typically caused by serotypes **3, 4, and 7**.
 *   **Transmission:** Spread through droplets (respiratory) and is commonly associated with **swimming pools** ("Swimming pool conjunctivitis").
-*   **Target Group:** primarily affects [[Children]].
+*   **Target Group:** primarily affects Children.
 
 **2. Epidemic Keratoconjunctivitis (EKC)**
 *   **Serotypes:** Caused by serotypes **8, 19, and 37**.
-*   **Transmission:** Highly contagious; spread via hand-to-eye contact, contaminated instruments (e.g., [[Tonometers]]), and fomites.
+*   **Transmission:** Highly contagious; spread via hand-to-eye contact, contaminated instruments (e.g., Tonometers), and fomites.
 *   **Severity:** More severe than PCF, with significant corneal involvement.
 
 ---
@@ -39,10 +37,10 @@ The condition typically presents in two major clinical forms based on the seroty
 **Signs:**
 *   **Conjunctiva:**
     *   **Hyperemia:** Marked congestion.
-    *   **Follicles:** Multiple [[Follicles]] are seen, predominantly in the **lower fornix** and lower palpebral conjunctiva.
+    *   **Follicles:** Multiple Follicles are seen, predominantly in the **lower fornix** and lower palpebral conjunctiva.
     *   **Chemosis:** Conjunctival edema/swelling.
-    *   **Hemorrhages:** [[Petechial hemorrhages]] or subconjunctival hemorrhages may be seen (especially in severe cases).
-    *   **Pseudomembranes:** In severe EKC, fibrin-rich exudates may form [[Pseudomembranes]] or true membranes on the tarsal conjunctiva.
+    *   **Hemorrhages:** Petechial hemorrhages or subconjunctival hemorrhages may be seen (especially in severe cases).
+    *   **Pseudomembranes:** In severe EKC, fibrin-rich exudates may form Pseudomembranes or true membranes on the tarsal conjunctiva.
 *   **Lymph Nodes:** Tender **Preauricular Lymphadenopathy** is a hallmark sign.
 
 > [!warning] Diagram Alert
@@ -52,7 +50,7 @@ The condition typically presents in two major clinical forms based on the seroty
 
 ### Corneal Involvement (Keratitis)
 
-Corneal involvement is significantly more common and severe in [[Epidemic Keratoconjunctivitis]] (EKC) compared to PCF. The corneal lesions evolve through specific stages:
+Corneal involvement is significantly more common and severe in Epidemic Keratoconjunctivitis (EKC) compared to PCF. The corneal lesions evolve through specific stages:
 
 1.  **Epithelial Microcysts:** Early stage showing diffuse fine non-staining lesions.
 2.  **Superficial Punctate Keratitis (SPK):** Appears roughly 7–10 days after onset. These are epithelial lesions caused by active viral replication.
@@ -111,4 +109,41 @@ Corneal involvement is significantly more common and severe in [[Epidemic Kerato
 **Pseudomembranes** must be peeled off mechanically to prevent symblepharon formation. If the membrane bleeds on removal, it is a true membrane; if not, it is a pseudomembrane (Adenovirus causes pseudomembranes).
 
 ---
-**Previous:** [[Trachoma]]  **Next:** [[Acute Hemorrhagic Conjunctivitis]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

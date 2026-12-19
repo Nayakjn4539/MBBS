@@ -1,12 +1,12 @@
 ---
 status: pending
-tags: [Iodine_Deficiency_Disorders, NIDDCP, Universal_Immunization, Public_Health_Nutrition, Preventive_Medicine]
+tags: []
 subject: Community Medicine
 topic: NUTRITION AND HEALTH
 up: 283
 ---
 
-# [[NUTRITION AND HEALTH]] > Enlist the disorders caused by iodine deficiency. What are the strategies to control iodine deficiency disorders in India?
+# Enlist the disorders caused by iodine deficiency. What are the strategies to control iodine deficiency disorders in India?
 
 ### Disorders Caused by Iodine Deficiency: The Spectrum of IDD
 
@@ -16,12 +16,12 @@ Iodine deficiency affects all stages of life, from intrauterine growth to adulth
 
 | Age Group | Health Problems / Disorders |
 | :--- | :--- |
-| **Fetus** | • [[Abortions]] and Stillbirths <br>• Congenital anomalies <br>• Increased perinatal mortality <br>• **Endemic Cretinism:** <br> &nbsp;&nbsp; a) **Neurological Cretinism:** Mental deficiency, deaf-mutism, spastic diplegia, squint. <br> &nbsp;&nbsp; b) **Myxedematous Cretinism:** Dwarfism, mental deficiency, hypothyroidism. |
-| **Neonate** | • [[Neonatal goitre]] <br>• [[Neonatal hypothyroidism]] |
+| **Fetus** | • [[Abortion\|Abortions]] and Stillbirths <br>• Congenital anomalies <br>• Increased perinatal mortality <br>• **Endemic Cretinism:** <br> &nbsp;&nbsp; a) **Neurological Cretinism:** Mental deficiency, deaf-mutism, spastic diplegia, squint. <br> &nbsp;&nbsp; b) **Myxedematous Cretinism:** Dwarfism, mental deficiency, hypothyroidism. |
+| **Neonate** | • Neonatal goitre <br>• Neonatal hypothyroidism |
 | **Child & Adolescent** | • **Goitre** (Enlargement of thyroid gland) <br>• Juvenile hypothyroidism <br>• Impaired mental function and subnormal intelligence (Loss of 10-15 IQ points) <br>• Retarded physical development |
 | **Adult** | • Goitre and its complications <br>• Hypothyroidism <br>• Impaired mental function <br>• Reduced productivity |
 
-> **Clinical Relevance:** [[Neonatal hypothyroidism]] is the most significant preventable cause of mental retardation. Screening TSH levels in cord blood is crucial for early detection.
+> **Clinical Relevance:** Neonatal hypothyroidism is the most significant preventable cause of mental retardation. Screening TSH levels in cord blood is crucial for early detection.
 
 > [!warning] Diagram Alert
 > A flowchart showing the Vicious Cycle of Iodine Deficiency leading to reduced intellectual capacity and lower economic productivity
@@ -30,7 +30,7 @@ Iodine deficiency affects all stages of life, from intrauterine growth to adulth
 
 ### Strategies to Control Iodine Deficiency in India
 
-The Government of India launched the **National Goitre Control Programme (NGCP)** in 1962, which was renamed the [[National Iodine Deficiency Disorders Control Programme]] (NIDDCP) in 1992 to reflect the wider spectrum of the problem.
+The Government of India launched the **National Goitre Control Programme (NGCP)** in 1962, which was renamed the National Iodine Deficiency Disorders Control Programme (NIDDCP) in 1992 to reflect the wider spectrum of the problem.
 
 The control strategies are implemented through the following core components:
 
@@ -46,7 +46,7 @@ This is the primary strategy. The policy is to fortify all edible salt with iodi
 Regular surveys are conducted to assess the magnitude of IDD and the impact of control measures.
 *   **District IDD Survey:** Conducted every 5 years.
 *   **Indicators for Monitoring:**
-    *   **[[Urinary Iodine Excretion]] (UIE):** This is the **principal impact indicator** for current iodine intake.
+    *   **Urinary Iodine Excretion (UIE):** This is the **principal impact indicator** for current iodine intake.
     *   **Goitre Prevalence:** Assessed in school children (6–12 years).
     *   **Salt Testing:** Testing iodine content at household and retail levels using spot testing kits.
 
@@ -66,7 +66,43 @@ Regular surveys are conducted to assess the magnitude of IDD and the impact of c
 *   **C** - Cretinism
 *   **D** - Deaf-mutism / Dwarfism
 
----
 
 ---
-**Previous:** [[Name the important inorganic chemicals of health significance present in ground water of West Bengal]]  **Next:** [[What is a balanced diet Enumerate different nutritional problems prevalent in India. How primary pre]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

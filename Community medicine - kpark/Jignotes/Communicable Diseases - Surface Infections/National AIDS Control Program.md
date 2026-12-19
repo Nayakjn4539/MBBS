@@ -1,132 +1,120 @@
 ---
 status: pending
-tags: [NACP, HIV, AIDS, NACO, ART, PPTCT, STI_Kits, Epidemiology, CommunityMedicine]
+tags: []
 subject: Community medicine - kpark
 topic: Communicable Diseases - Surface Infections
 up: 88
 ---
+# National AIDS Control Programme (NACP)
 
-# [[Communicable Diseases - Surface Infections]] > National AIDS Control Program
+The **National AIDS Control Programme (NACP)** is a comprehensive, 100% centrally sponsored scheme launched by the Ministry of Health and Family Welfare (MoHFW), Government of India. The primary aim of the program is to prevent further transmission of HIV, decrease morbidity and mortality associated with HIV infection, and minimize the socio-economic impact of the disease.
 
-### National AIDS Control Program (NACP)
+## Milestones & Evolution of NACP
 
-The [[National AIDS Control Program]] (NACP) is a comprehensive scheme launched by the Government of India to prevent and control HIV/AIDS. It is implemented by the **National AIDS Control Organization ([[NACO]])** under the Ministry of Health and Family Welfare.
+The program has evolved significantly since the detection of the first HIV case in India in 1986.
 
-**Launched:** 1987
-**Current Phase:** NACP Phase V (Strategy 2017-2024)
+|Year|Milestone / Phase|Key Highlights & Developments|
+|:--|:--|:--|
+|**1986**|Initial Steps|First case of HIV detected in Chennai; AIDS Task Force set up by ICMR.|
+|**1987**|**NACP Launch**|National AIDS Control Programme launched in India.|
+|**1992**|**NACP Phase I** (1992-1999)|Slow down the spread of HIV; **NACO** (National AIDS Control Organization) set up.|
+|**1999**|**NACP Phase II** (1999-2006)|Focus on behavior change, decentralization, NGO involvement. **SACS** (State AIDS Control Societies) established.|
+|**2004**|ART Rollout|Free **Anti-Retroviral Treatment (ART)** initiated.|
+|**2007**|**NACP Phase III** (2007-2012)|Upscaling of Targeted Interventions (TI); Integration of care, support, and treatment.|
+|**2012**|**NACP Phase IV** (2012-2017)|Goal to _halt and reverse_ the epidemic; integration of programs for prevention, care, and support.|
+|**2017**|**NSP** (2017-2024)|National Strategic Plan paving the way for an AIDS-Free India.|
+|**2021**|**NACP Phase V** (2021-2026)|Reaching the missing million; mitigating stigma; 95-95-95 targets.|
 
----
+## Goals and Targets (NACP Phase V & Global Strategy)
 
-### 1. Epidemiological Determinants (The Disease Profile)
+The ultimate goal of the current strategic plan is to achieve an **AIDS-free India by 2030** through the _"Three Zeros"_ vision:
 
-*   **Agent:** **Human Immunodeficiency Virus** (Retrovirus).
-    *   **Types:** HIV-1 (Most common worldwide and India) and HIV-2.
-    *   **Subtype in India:** [[HIV-1]] Group M, Subtype C is the most prevalent.
-    *   **Target:** CD4+ T Lymphocytes (Helper T cells).
-*   **Source of Infection:** Cases and Carriers.
-*   **Mode of Transmission:**
-    1.  **Sexual:** Most common route (approx. 86-87% in India).
-    2.  **Blood/Blood Products:** Most efficient route (>90% risk per exposure).
-    3.  **Parent to Child (Vertical):** 25-30% risk without intervention.
-    4.  **Infected Needles/Syringes:** IDUs (Injecting Drug Users).
-*   **Incubation Period:** Variable; ranges from a few months to 10 years or more (Average 10 years).
-*   **Window Period:** Time from infection to antibody detection (approx. 3-12 weeks). The patient is highly infectious but tests negative.
+1. Zero new infections
+2. Zero AIDS-related deaths
+3. Zero discrimination
 
----
+**The Fast-Track Targets (95-95-95 Cascade):** To end the AIDS epidemic as a public health threat, NACP targets the following by 2025:
 
-### 2. Vision, Goals, and Targets
+- **95%** of all people living with HIV (PLHIV) should know their HIV status.
+- **95%** of all people diagnosed with HIV infection receive sustained anti-retroviral therapy (ART).
+- **95%** of all people receiving ART achieve viral suppression.
 
-**Vision:** Paving the way for an **AIDS Free India**.
+$$ \text{Success of Cascade} = \text{Diagnosed (95%)} \times \text{On ART (95%)} \times \text{Virally Suppressed (95%)}
+$$
 
-**Goal: "Three Zeros"**
-1.  Zero New Infections.
-2.  Zero AIDS-related Deaths.
-3.  Zero Discrimination.
+## Organizational Structure
 
-**Targets (95-95-95) by 2024:**
-*   **95%** of people living with HIV know their status.
-*   **95%** of people diagnosed are on [[Antiretroviral Therapy]] (ART).
-*   **95%** of people on ART have viral suppression.
+The program utilizes a top-down administrative yet bottom-up participatory approach:
 
----
-
-### 3. Organizational Strategy
-
-NACP operates through specific interventions based on risk groups:
-
-**A. Targeted Interventions (TI) for High-Risk Groups (HRGs)**
-*   **Core High-Risk Groups:** Female Sex Workers (**FSW**), Men having Sex with Men (**MSM**), Injecting Drug Users (**IDU**), Transgenders (**TG**).
-*   **Bridge Population:** Truckers, Migrant laborers (they transmit infection from HRGs to the general population).
-*   **Activities:** Condom promotion, Needle Syringe Exchange Program (NSEP), Opioid Substitution Therapy ([[OST]]).
-
-**B. Integrated Counselling and Testing Centres ([[ICTC]])**
-*   Hub for counseling and testing.
-*   Located at Medical Colleges, District Hospitals, CHCs.
-*   **Types:** Fixed facility (Standalone/Integrated) and Mobile ICTC.
-*   **Policy:** **Opt-out** screening is recommended for pregnant women (routine offer of testing unless declined).
+- **Central Level:** **NACO** (National AIDS Control Organization) headed by Additional Secretary & Director General.
+- **State Level:** **SACS** (State AIDS Control Societies).
+- **District Level:** DACS/District Nodal Officers linking District Hospitals, Medical Colleges, and NGOs.
 
 ---
 
-### 4. Diagnosis Strategies (NACO Guidelines)
+## Core Intervention Strategies & Service Packages
 
-**Tests Used:** **E/R/S** (ELISA, Rapid, Simple).
-**Confirmatory Test:** Western Blot (though modern algorithms rely on three distinct antibody tests).
+### 1. Preventive Services
 
-**> [!warning] Diagram Alert
-> Flowchart of HIV Testing Strategies I, II, III**
+Prevention remains the cornerstone of NACP, driven by **Combination HIV Prevention** (biomedical, behavioral, and structural interventions).
 
-| Strategy | Purpose | Number of Tests Required | Interpretation |
-| :--- | :--- | :--- | :--- |
-| **Strategy I** | **Transfusion/Transplant Safety** (Blood Banks) | **One** (Highly Sensitive) | If Negative: Safe to transfuse.<br>If Positive: Discard. Do NOT inform donor. |
-| **Strategy II** | **Surveillance** & **Diagnosis in Symptomatic** patients | **Two** (Different antigens) | Both +ve: Positive.<br>If 1st +ve & 2nd -ve: Indeterminate. |
-| **Strategy III** | **Diagnosis in Asymptomatic** individuals | **Three** (Different antigens/principles) | All 3 +ve: Positive.<br>Used for VCTC/ICTC diagnosis. |
+- **Targeted Interventions (TI):** Aimed at improving health-seeking behavior and reducing STI/HIV risk among most vulnerable populations.
+    - _High-Risk Groups (HRGs):_ Female Sex Workers (FSW), Men who have Sex with Men (MSM), Transgenders/Hijras (TG), Injecting Drug Users (IDU).
+    - _Bridge Populations:_ Long-distance truckers, Single male migrants.
+- **Link Worker Scheme:** A community-based outreach strategy extending prevention, care, and support to high-risk groups in _rural_ and hard-to-reach areas (norm: 1 link worker per 5000+ village population).
+- **Needle & Syringe Exchange Programme (NSEP) & Opioid Substitution Therapy (OST):** Utilizing Methadone/Buprenorphine for IDUs to prevent blood-borne transmission.
+- **Blood Safety:** 100% mandatory screening of all donated blood units for HIV, HBV, HCV, Syphilis, and Malaria. Professional blood donation is completely banned.
+- **Condom Promotion:** Distribution of free condoms (e.g., _Nirodh_) and social marketing to ensure availability at non-traditional outlets.
+- **IEC & BCC (Information, Education & Communication):** Mass media campaigns, **Red Ribbon Clubs** in colleges (promoting peer-to-peer messaging and voluntary blood donation), and the _Adolescence Education Programme_ in schools.
 
-> *Note: For children < 18 months, antibody tests are not reliable due to maternal antibodies. **DNA PCR** (Dried Blood Spot) is used for Early Infant Diagnosis (EID).*
+> **💡 Mnemonic for High-Risk & Bridge Populations:** **F**ast **M**oving **T**rucks **I**n **M**umbai **F** = Female Sex Workers (FSW) **M** = Men who have Sex with Men (MSM) **T** = Transgenders & Truckers **I** = Injecting Drug Users (IDUs) **M** = Migrants
 
----
+### 2. Basic Services: Counseling and Testing
 
-### 5. Treatment: Antiretroviral Therapy (ART)
+Testing is facilitated via **Integrated Counselling and Testing Centres (ICTC)**. Counseling includes Pre-test, Post-test, and Follow-up counseling using the **GATHER** approach.
 
-**Initiation Policy:** **"Treat All"** Policy.
-*   ART is initiated in **ALL** individuals confirmed HIV positive, **irrespective of CD4 count**, clinical stage, age, or population.
+**Types of ICTCs:**
 
-**Preferred First-Line Regimens:**
+1. _Standalone ICTC:_ Located at Medical Colleges/District Hospitals with high client loads.
+2. _Facility-Integrated ICTC (F-ICTC):_ Located at 24x7 PHCs and CHCs.
+3. _Mobile ICTC:_ Vans reaching hard-to-reach or semi-urban areas.
 
-| Patient Group | Preferred Regimen | FDC (Fixed Dose Combination) |
-| :--- | :--- | :--- |
-| **Adults & Adolescents** (>30 kg) | **T + L + D** | **Tenofovir (300mg) + Lamivudine (300mg) + Dolutegravir (50mg)** |
-| **Children** (6-10 yrs / 20-30 kg) | **A + L + D** | Abacavir + Lamivudine + Dolutegravir |
-| **Alternative (Renal issues)** | **A + L + D** | Abacavir replaces Tenofovir |
+**HIV Testing Strategies (E/R/S Battery):** Diagnosis relies on three principles using ELISA (E), Rapid (R), or Simple (S) assays. Confirmatory testing is done via **Western Blot** or RT-PCR (gold standard for infants).
 
-*   **Viral Load Monitoring:** Done at 6 months, 12 months, and then annually to check efficacy.
+- **Strategy I:** Only **1 test** is performed. Used for _blood bank screening_. If positive, blood is discarded. (NOT used for human diagnosis).
+- **Strategy II:** **2 distinct tests** are performed. Used for _symptomatic_ patients with AIDS-defining illnesses.
+- **Strategy III:** **3 distinct tests** are performed. Used for _asymptomatic_ individuals (e.g., routine ANC attendees or VCTC walk-ins).
 
----
+### 3. Care, Support, and Treatment (CST)
 
-### 6. Prevention of Parent to Child Transmission ([[PPTCT]])
+The NACP operates on a **"Treat All"** policy—initiating lifelong ART for _all_ PLHIV, regardless of clinical status or CD4 cell count, preferably as a _Rapid ART initiation_ (within 7 days of diagnosis).
 
-*   **Risk:** Without intervention ~30%. With intervention <5%.
-*   **Regimen (Option B+):** Life-long ART (**TLD**) for the mother regardless of CD4 count.
-*   **Infant Prophylaxis:**
-    *   **Nevirapine (NVP)** syrup for 6 weeks (if mother is on ART for >24 weeks).
-    *   **NVP + Zidovudine** for 6-12 weeks (if mother has high viral load or unsuppressed).
-*   **Breastfeeding:** Exclusive breastfeeding for 6 months is recommended even if HIV positive (with adherence to ART).
+**Service Delivery Centers:**
 
----
+- **ART Centres:** Provide free First-line ART.
+- **Link ART Centres (LAC):** Sub-district level centers for dispensing drugs and monitoring stable patients.
+- **Centres of Excellence (CoE) / ART-Plus Centres:** Manage treatment failures, toxicities, and provide Second-line / Third-line ART.
+- **Care and Support Centres (CSC):** Run largely by civil society networks to provide psychosocial support, nutritional counseling, and track defaulters.
 
-### 7. Post-Exposure Prophylaxis ([[PEP]])
+**Preferred First-Line ART Regimen (Adults & Adolescents):** A single Fixed-Dose Combination (FDC) pill taken once a day (OD).
+- **TLD Regimen:** **T**enofovir (300 mg) + **L**amivudine (300 mg) + **D**olutegravir (50 mg).
 
-Used for accidental exposure (e.g., needle stick injury in healthcare workers).
-*   **Timing:** Start **ASAP** (within 2 hours is best). **Not effective after 72 hours**.
-*   **Duration:** 28 days.
-*   **Regimen:** **Tenofovir + Lamivudine + Dolutegravir (TLD)**.
+### 4. Prevention of Parent-To-Child Transmission (PPTCT)
 
----
+Vertical transmission accounts for nearly 5% of HIV infections.
 
-### 8. STI/RTI Control: Suraksha Clinics
+- **For the Mother:** Universal HIV screening during ANC. All HIV-positive pregnant/breastfeeding women receive lifelong **TLD regimen** (Triple ARV prophylaxis), irrespective of CD4 count. Institutional delivery is actively promoted.
+- **For the Infant:**
+    - _Daily Nevirapine (NVP)_ syrup for **6 weeks** minimum (irrespective of exclusive breastfeeding or replacement feeding).
+    - _Early Infant Diagnosis (EID):_ HIV-DNA RT-PCR testing at 6 weeks of age.
+    - Initiate **Co-trimoxazole Preventive Therapy (CPT)** at 6 weeks to prevent _Pneumocystis jirovecii_ pneumonia (PCP).
 
-STIs increase HIV transmission risk by 8-10 times. Syndromic management is used at **Suraksha Clinics**.
+### 5. STI/RTI Control (Suraksha Clinics)
 
-**[[Keyword: Color Coded STI Kits]]**
+Presence of STIs increases HIV transmission risk by 8-10 times. NACO has established **Suraksha Clinics** for syndromic management of STIs using **pre-packed, color-coded kits**.
+Syndromic management is used at **Suraksha Clinics**.
+
+**Keyword: Color Coded STI Kits**
 
 | Kit No. | Color | Syndrome | Treatment |
 | :--- | :--- | :--- | :--- |
@@ -143,8 +131,38 @@ STIs increase HIV transmission risk by 8-10 times. Syndromic management is used 
 
 ---
 
-### 9. Clinical Relevance & Updates
+## Post-Exposure Prophylaxis (PEP)
 
+PEP is a critical intervention for healthcare workers exposed to needle-stick injuries or mucosal splashes, and victims of sexual assault.
+
+- **Timing:** Must be initiated as soon as possible, ideally within **2 hours**, and strictly **not beyond 72 hours**.
+- **Duration:** 28 days.
+- **Preferred Regimen (Adults):** **TDF + 3TC + DTG** (Tenofovir + Lamivudine + Dolutegravir).
+
+---
+
+## HIV-TB Collaborative Activities
+
+Tuberculosis is the most common opportunistic infection in PLHIV in India. NACP coordinates heavily with the National Tuberculosis Elimination Programme (NTEP).
+
+- **Bidirectional Screening:** 100% PITC (Provider-Initiated Testing & Counseling) for all TB patients, and routine CBNAAT screening for TB in all HIV-positive patients.
+- **Treatment Sequencing:** In HIV-TB co-infection, **ATT is started FIRST**. ART is initiated as early as possible within 2 weeks to 2 months after ATT.
+- **Isoniazid Preventive Therapy (IPT):** 6 months of Isoniazid (along with Vitamin B6) is given to all PLHIV after actively ruling out active TB.
+
+---
+
+## Strategic Information Management System (SIMS) & Surveillance
+
+Surveillance is vital to monitor the HIV epidemic, which in India is currently a _concentrated epidemic_ (Type 4 pattern).
+
+- **Sentinel Surveillance:** Monitoring trends in specific populations to identify missing cases. Antenatal clinic (ANC) attendees act as a proxy for the general population (Prevalence ~ 0.22 - 0.24%), while specific TI sites monitor HRGs.
+- **District Categorization:**
+    - **Category A:** >1% ANC prevalence anytime in the last 3 years.
+    - **Category B:** <1% ANC but >5% in any HRG.
+    - **Category C:** <1% ANC and <5% HRG, but known hotspots exist (migrants, truckers).
+    - **Category D:** <1% ANC, <5% HRG, no known hotspots.
+
+> **🏥 Clinical Relevance for Exams:** The paradigm shift in NACP is the **"Test and Treat"** policy. You no longer wait for the CD4 count to drop to <350 or <500 to start ART. _If a patient tests positive for HIV, ART (preferably TLD) is initiated immediately (within 7 days)._ This strategy not only improves the individual's prognosis but acts as "Treatment as Prevention" (TasP) by achieving viral suppression (U=U: Undetectable = Untransmittable) in the community.
 *   **HIV-TB Coinfection:**
     *   TB is the most common Opportunistic Infection (OI) in India.
     *   **Strategy:** Start **ATT (Anti-Tubercular Treatment)** first. Start ART after 2 weeks of tolerating ATT.
@@ -153,4 +171,100 @@ STIs increase HIV transmission risk by 8-10 times. Syndromic management is used 
 *   **99 DOTS / MERM:** Adherence monitoring technologies used for HIV-TB co-infected patients.
 
 ---
-**Previous:** [[HIV  AIDS]]  **Next:** [[Yaws]]
+
+# National Strategic Plan for HIV/AIDS and STI (2017-2024)
+
+The National Strategic Plan (NSP) for HIV/AIDS and STI (2017-2024) is a comprehensive framework developed by the National AIDS Control Organization (NACO) to accelerate the reversal of the HIV epidemic and integrate response mechanisms. It is designed around a results-based framework reflecting fast-track targets and the ultimate commitment to end the AIDS epidemic.
+
+## Vision, Mission, and Goal
+
+- **Vision:** Paving the way for an AIDS-free India.
+- **Mission:** To attain universal coverage of HIV prevention, testing, and treatment-to-care continuum that is effective, inclusive, equitable, and adapted to population and local needs.
+- **Goal:** The _"Three Zeros"_:
+    1. Zero new infections
+    2. Zero AIDS-related deaths
+    3. Zero AIDS-related stigma and discrimination
+
+## Epidemiological Contexts and State Categorization
+
+The NSP differentiates States and Union Territories (UTs) into three predominant epidemiological contexts to calibrate interventions and allocate resources efficiently:
+
+1. **Mature Epidemics:** High HIV incidence and prevalence in key, bridge, and at-risk populations, and sometimes in segments of the general population.
+2. **Emerging Epidemics:** Relatively new and rising rates of infection among key, bridge, and at-risk populations.
+3. **Low or Stable Epidemics:** Focus remains on potential risks among key/bridge populations to maintain low infection rates and completely eliminate HIV transmission.
+
+## Core Objectives
+
+The NSP outlines six primary objectives to fulfill its vision by 2024:
+
+1. Reduce 80% of new infections by 2024 (using 2010 as the baseline).
+2. Ensure 95% of estimated People Living with HIV (PLHIV) know their status by 2024.
+3. Ensure 95% of PLHIV have ART initiation and retention by 2024, to achieve sustained viral suppression.
+4. Eliminate mother-to-child transmission (MTCT) of HIV and syphilis by 2020.
+5. Eliminate HIV/AIDS-related stigma and discrimination by 2020.
+6. Facilitate sustainable NACP service delivery by 2024.
+
+> **💡 Mnemonic for the 6 Objectives:** **N**o **S**tudent **A**lways **M**emorizes **S**ix **S**tatements!
+> 
+> - **N** = **N**ew infections reduced (80%)
+> - **S** = **S**tatus known by PLHIV (95%)
+> - **A** = **A**RT initiation & retention (95%)
+> - **M** = **M**TCT eliminated (HIV & Syphilis)
+> - **S** = **S**tigma eliminated
+> - **S** = **S**ustainable service delivery
+
+## Expected Outcomes and Impact by 2024
+
+Successful implementation of the NSP aims to achieve the following specific, measurable outcomes:
+
+|Indicator|Expected Outcome / Target|
+|:--|:--|
+|**New Infections**|Drastic reduction from 102,226 (in 2010) to < 21,000 cases per year.|
+|**Status Awareness**|2.14 million PLHIV (out of an estimated 2.25 million) will know their HIV status.|
+|**ART Coverage**|2.03 million PLHIV will be successfully put on Antiretroviral Therapy (ART).|
+|**Viral Suppression**|1.93 million PLHIV will be retained on treatment with an HIV Viral Load of < 1000 copies/ml.|
+|**Paediatric HIV & MTCT**|< 50 cases of new paediatric HIV infections per 100,000 live births, maintaining a mother-to-child transmission rate of < 5%.|
+|**Congenital Syphilis**|< 50 cases of congenital syphilis per 100,000 live births.|
+|**Funding & Sustainability**|Key components of NACP (prevention, testing, ART, social protection) will continue through 100% domestic funding.|
+
+> **🏥 Clinical Relevance for Exams:** A major paradigm shift emphasized in the NSP (2017-2024) is the social and clinical transformation of HIV. Achieving these targets ensures that HIV/AIDS is exclusively perceived and managed as a _chronic, manageable disease_ with absolutely no stigma or discrimination attached to it. This period also witnessed the critical enactment of the **HIV/AIDS Bill** as law and the aggressive implementation of the **'Test and Treat'** policy irrespective of CD4 counts, driving towards the ultimate goal of ending AIDS by 2030.
+
+---
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

@@ -1,18 +1,18 @@
 ---
 status: pending
-tags: [health_insurance, ESI_scheme, CGHS, Ayushman_Bharat, PMJAY, community_medicine, social_security, public_health]
+tags: []
 subject: Community Medicine
 topic: HEALTH CARE OF THE COMMUNITY
 up: 444
 ---
 
-# [[HEALTH CARE OF THE COMMUNITY]] > Health insurance scheme
+# Health insurance scheme
 
 ### **Health Insurance Schemes in India**
 
 Health insurance is a mechanism to finance health care where the risk of incurring medical expenses is shared among a group of people. In India, the health insurance sector consists of State-run schemes, private insurance, and community-based insurance.
 
-The major state-sponsored [[Health Insurance Schemes]] in India are:
+The major state-sponsored Health Insurance Schemes in India are:
 
 ---
 
@@ -76,14 +76,14 @@ Launched on **23rd September 2018**, this is the world's largest government-fund
     *   **No Cap** on family size, age, or gender.
     *   **Portability:** Benefits can be availed across the country in any empanelled hospital.
     *   **Pre-existing diseases** are covered from day one.
-    *   **Subsumed Scheme:** The earlier **Rashtriya Swasthya Bima Yojana ([[RSBY]])** has been subsumed under PMJAY.
+    *   **Subsumed Scheme:** The earlier **Rashtriya Swasthya Bima Yojana (RSBY)** has been subsumed under PMJAY.
 
 ---
 
 ### **4. Rashtriya Swasthya Bima Yojana (RSBY)**
 *(Note: Now subsumed under PMJAY, but historically important for exams)*
 *   **Launched:** 2008 by Ministry of Labour and Employment.
-*   **Objective:** Protection for **Below Poverty Line ([[BPL]])** families and unorganized workers.
+*   **Objective:** Protection for **Below Poverty Line (BPL)** families and unorganized workers.
 *   **Benefit:** Hospitalization cover up to **₹ 30,000** per annum on a family floater basis (up to 5 members).
 *   **Smart Card:** Biometric smart card enabled cashless transaction.
 
@@ -91,7 +91,7 @@ Launched on **23rd September 2018**, this is the world's largest government-fund
 
 ### **Comparison: ESI vs. CGHS**
 
-| Feature | [[Employees State Insurance]] (ESI) | [[Central Government Health Scheme]] (CGHS) |
+| Feature | Employees State Insurance (ESI) | [[Central Government Health Scheme]] (CGHS) |
 | :--- | :--- | :--- |
 | **Applicability** | Industrial workers/Factories/Estt. | Central Govt. Employees/Pensioners |
 | **Coverage** | Includes cash benefits & medical care | primarily comprehensive medical care |
@@ -110,4 +110,41 @@ Launched on **23rd September 2018**, this is the world's largest government-fund
 > Flowchart depicting the 3-tier structure of ESI administration (Corporation -> Standing Committee -> Medical Benefit Council)
 
 ---
-**Previous:** [[Central Government Health Scheme]]  **Next:** [[Voluntary Health Agency]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

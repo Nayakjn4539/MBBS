@@ -1,25 +1,25 @@
 ---
 status: pending
-tags: [NVBDCP, IntegratedVectorManagement, Malaria, Dengue, KalaAzar, JapaneseEncephalitis, Filariasis, Chikungunya, PublicHealth]
+tags: []
 subject: Community Medicine
 topic: HEALTH PROGRAMMES IN INDIA
 up: 218
 ---
 
-# [[HEALTH PROGRAMMES IN INDIA]] > Enumerate the different vector borne diseases. Describe the principle of vector control programme according to the existing National Programme.
+# Enumerate the different vector borne diseases. Describe the principle of vector control programme according to the existing National Programme.
 
 ### Enumeration of Vector-Borne Diseases in India
 
-Under the **[[National Vector Borne Disease Control Programme]] (NVBDCP)**, the Government of India monitors and controls six major vector-borne diseases.
+Under the **[[National Vector Borne Disease Control Program - Malaria\|National Vector Borne Disease Control Programme]] (NVBDCP)**, the Government of India monitors and controls six major vector-borne diseases.
 
 | Disease | Vector | Causative Agent |
 | :--- | :--- | :--- |
-| **1. [[Malaria]]** | Female *[[Anopheles]]* mosquito | *Plasmodium falciparum, P. vivax* |
-| **2. [[Lymphatic Filariasis]]** | *[[Culex quinquefasciatus]]* | *Wuchereria bancrofti, Brugia malayi* |
-| **3. [[Dengue]]** | *[[Aedes aegypti]]* | Dengue Virus (Flavivirus) |
-| **4. [[Chikungunya]]** | *[[Aedes aegypti]]* / *Aedes albopictus* | Chikungunya Virus (Alphavirus) |
-| **5. [[Japanese Encephalitis]]** | *[[Culex tritaeniorhynchus]]* | JE Virus (Flavivirus) |
-| **6. [[Kala-azar]]** (Visceral Leishmaniasis) | *[[Phlebotomus argentipes]]* (Sandfly) | *Leishmania donovani* |
+| **1. [[Malaria]]** | Female *Anopheles* mosquito | *Plasmodium falciparum, P. vivax* |
+| **2. [[Lymphatic Filariasis]]** | *[[Lymphatic Filariasis\|Culex quinquefasciatus]]* | *Wuchereria bancrofti, Brugia malayi* |
+| **3. [[Dengue]]** | *[[Medical Entomology Mosquitoes\|Aedes aegypti]]* | Dengue Virus (Flavivirus) |
+| **4. [[Chikungunya]]** | *Aedes aegypti* / *Aedes albopictus* | Chikungunya Virus (Alphavirus) |
+| **5. [[Japanese Encephalitis]]** | *[[Japanese Encephalitis\|Culex tritaeniorhynchus]]* | JE Virus (Flavivirus) |
+| **6. [[Leishmaniasis\|Kala-azar]]** (Visceral Leishmaniasis) | *Phlebotomus argentipes* (Sandfly) | *Leishmania donovani* |
 
 > **Mnemonic to remember the 6 diseases:**
 > **M**y **F**ather **K**ills **J**ust **D**angerous **C**reatures
@@ -38,18 +38,18 @@ Targeting the immature stages of the vector is often more effective and permanen
 *   **Environmental Control (Source Reduction):**
     *   Elimination of breeding places by filling, leveling, and drainage.
     *   **Water Management:** Intermittent irrigation and sluicing to disrupt mosquito breeding cycles.
-    *   **Domestic Hygiene:** Covering overhead tanks, emptying coolers/flower pots (crucial for *[[Aedes aegypti]]*).
+    *   **Domestic Hygiene:** Covering overhead tanks, emptying coolers/flower pots (crucial for *Aedes aegypti*).
 *   **Chemical Larvicides:**
-    *   Use of **[[Temephos]]** (Abate) in potable water.
+    *   Use of **Temephos** (Abate) in potable water.
     *   **Mosquito Larvicidal Oil (MLO)** in polluted water bodies.
     *   **Paris Green** (specifically for *Anopheles*).
 *   **Biological Control:**
-    *   Use of **[[Larvivorous fish]]** like *[[Gambusia affinis]]* and *Poecilia reticulata* (Guppy fish) in ponds and tanks.
+    *   Use of **Larvivorous fish** like *Gambusia affinis* and *Poecilia reticulata* (Guppy fish) in ponds and tanks.
     *   Use of biolarvicides like *Bacillus thuringiensis* var. *israelensis* (Bti).
 
 #### 2. Anti-Adult Measures
 Targeting the adult vector to interrupt transmission rapidly.
-*   **[[Indoor Residual Spray]] (IRS):**
+*   **Indoor Residual Spray (IRS):**
     *   Spraying human dwellings and cattle sheds with insecticides (DDT, Malathion, or Synthetic Pyrethroids).
     *   *Principle:* The vector rests on walls after biting; the residual insecticide kills it, shortening its life span below the incubation period of the parasite.
 *   **Space Spraying (Fogging):**
@@ -57,7 +57,7 @@ Targeting the adult vector to interrupt transmission rapidly.
 
 #### 3. Personal Protection
 Preventing man-vector contact.
-*   **[[Insecticide Treated Bed Nets]] (ITNs) / Long-Lasting Insecticidal Nets (LLINs):**
+*   **Insecticide Treated Bed Nets (ITNs) / Long-Lasting Insecticidal Nets (LLINs):**
     *   Highly promoted under NVBDCP, especially in high-risk tribal and rural areas.
     *   Acts as a physical barrier and kills mosquitoes attempting to bite through the net.
 *   Use of repellents, protective clothing, and screening of houses.
@@ -76,7 +76,43 @@ Preventing man-vector contact.
 *   **Malaria:** *Anopheles* breeds in **clean water**. IRS is the mainstay in rural areas.
 *   **Filaria:** *Culex* breeds in **dirty/polluted water**. Control focuses on larvicides and hygiene.
 
----
 
 ---
-**Previous:** [[Mention the package of services under RCH programme. Outline as to how the services are provided thr]]  **Next:** [[Enumerate major causes of blindness in India. Outline the strategies adopted for control blindness u]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

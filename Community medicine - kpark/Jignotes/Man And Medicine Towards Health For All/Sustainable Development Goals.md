@@ -1,12 +1,12 @@
 ---
 status: pending
-tags: [Sustainable_Development_Goals, SDG3, Public_Health, Global_Health, Millennium_Development_Goals, Maternal_Mortality, Child_Mortality, Universal_Health_Coverage]
+tags: []
 subject: Community medicine - kpark
-topic: Man And Medicine: Towards Health For All
+topic: Man And Medicine:Towards Health For All
 up: 3
 ---
 
-# [[Man And Medicine: Towards Health For All]] > Sustainable Development Goals
+# Man And Medicine: Towards Health For All > Sustainable Development Goals
 
 ### Sustainable Development Goals (SDGs)
 
@@ -59,27 +59,27 @@ This is the **primary health goal**. It includes **13 targets** (9 outcome targe
 
 #### Targets and Indicators for Goal 3
 
-| Target Area | Specific Target (By 2030 unless specified) | Key Indicators |
-| :--- | :--- | :--- |
-| **3.1 Maternal Mortality** | Reduce global [[Maternal Mortality Ratio]] (MMR) to less than **70 per 100,000 live births**. | MMR; Proportion of births attended by skilled personnel. |
-| **3.2 Child Mortality** | End preventable deaths of newborns and under-5 children. <br> **Neonatal Mortality:** $\le$ **12** per 1,000 live births.<br> **Under-5 Mortality:** $\le$ **25** per 1,000 live births. | [[Under-5 Mortality Rate]]; [[Neonatal Mortality Rate]]. |
-| **3.3 Communicable Diseases** | End epidemics of **AIDS**, **Tuberculosis**, **Malaria**, and [[Neglected Tropical Diseases]] (NTDs). Combat Hepatitis, water-borne diseases. | HIV incidence; TB incidence; Malaria incidence; Hepatitis B incidence. |
-| **3.4 Non-Communicable Diseases (NCDs)** | Reduce by **one-third** premature mortality from [[Non-communicable Diseases]] (NCDs) via prevention and treatment. Promote mental health. | Mortality rate from CVD, cancer, diabetes, chronic respiratory disease; Suicide mortality rate. |
-| **3.5 Substance Abuse** | Strengthen prevention and treatment of substance abuse (narcotics and harmful use of alcohol). | Treatment coverage for substance use disorders; Alcohol per capita consumption. |
-| **3.6 Injuries** | Halve (**50%**) the number of global deaths and injuries from **road traffic accidents** (Target year was **2020**). | Death rate due to road traffic injuries. |
-| **3.7 Reproductive Health** | Ensure **universal access** to sexual and reproductive health-care services (Family Planning), information, and education. | Proportion of women having need for family planning satisfied with modern methods; Adolescent birth rate. |
-| **3.8 Universal Health Coverage** | Achieve [[Universal Health Coverage]] (UHC), including financial risk protection and access to quality essential services. | Coverage of essential health services; Proportion of population with large household expenditure on health (Catastrophic expenditure). |
-| **3.9 Environmental Health** | Substantially reduce deaths/illness from hazardous chemicals and air, water, and soil pollution. | Mortality rate attributed to household/ambient air pollution; Mortality rate attributed to unsafe water/sanitation (WASH). |
+| Target Area                              | Specific Target (By 2030 unless specified)                                                                                                                                                          | Key Indicators                                                                                                                         |
+| :--------------------------------------- | :-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | :------------------------------------------------------------------------------------------------------------------------------------- |
+| **3.1 Maternal Mortality**               | Reduce global [[Define Maternal Mortality Ratio (MMR). Outline of the strategies under national programme to bring d\|Maternal Mortality Ratio]] (MMR) to less than **70 per 100,000 live births**. | MMR; Proportion of births attended by skilled personnel.                                                                               |
+| **3.2 Child Mortality**                  | End preventable deaths of newborns and under-5 children. <br> **Neonatal Mortality:** $\le$ **12** per 1,000 live births.<br> **Under-5 Mortality:** $\le$ **25** per 1,000 live births.            | Under-5 Mortality Rate; [[Indicators of Health\|Neonatal Mortality Rate]].                                                                                   |
+| **3.3 Communicable Diseases**            | End epidemics of **AIDS**, **Tuberculosis**, **Malaria**, and Neglected Tropical Diseases (NTDs). Combat Hepatitis, water-borne diseases.                                                           | HIV incidence; TB incidence; Malaria incidence; Hepatitis B incidence.                                                                 |
+| **3.4 Non-Communicable Diseases (NCDs)** | Reduce by **one-third** premature mortality from Non-communicable Diseases (NCDs) via prevention and treatment. Promote mental health.                                                          | Mortality rate from CVD, cancer, diabetes, chronic respiratory disease; Suicide mortality rate.                                        |
+| **3.5 Substance Abuse**                  | Strengthen prevention and treatment of substance abuse (narcotics and harmful use of alcohol).                                                                                                      | Treatment coverage for substance use disorders; Alcohol per capita consumption.                                                        |
+| **3.6 Injuries**                         | Halve (**50%**) the number of global deaths and injuries from **road traffic accidents** (Target year was **2020**).                                                                                | Death rate due to road traffic injuries.                                                                                               |
+| **3.7 Reproductive Health**              | Ensure **universal access** to sexual and reproductive health-care services (Family Planning), information, and education.                                                                          | Proportion of women having need for family planning satisfied with modern methods; Adolescent birth rate.                              |
+| **3.8 Universal Health Coverage**        | Achieve Universal Health Coverage (UHC), including financial risk protection and access to quality essential services.                                                                              | Coverage of essential health services; Proportion of population with large household expenditure on health (Catastrophic expenditure). |
+| **3.9 Environmental Health**             | Substantially reduce deaths/illness from hazardous chemicals and air, water, and soil pollution.                                                                                                    | Mortality rate attributed to household/ambient air pollution; Mortality rate attributed to unsafe water/sanitation (WASH).             |
 
 > **Mnemonic for Goal 3 Targets:**
-> **M**oms **C**hildren **C**atch **N**on-stop **S**ickness **R**unning **S**exy **U**nderwear **E**verywhere.
+> **M**oms **C**hildren **C**atch **N**on-stop **S**ickness **R**unning **S**mall **U**nderwear **E**verywhere.
 > *   **M**oms (3.1 Maternal)
 > *   **C**hildren (3.2 Child mortality)
 > *   **C**atch (3.3 Communicable diseases)
 > *   **N**on-stop (3.4 NCDs)
 > *   **S**ickness (3.5 Substance abuse)
 > *   **R**unning (3.6 Road traffic accidents)
-> *   **S**exy (3.7 Sexual/Reproductive health)
+> *   **S**mall (3.7 Sexual/Reproductive health)
 > *   **U**nderwear (3.8 UHC)
 > *   **E**verywhere (3.9 Environmental pollution)
 
@@ -100,7 +100,7 @@ New indicators were added to monitor progress more effectively:
 
 ### SDGs vs. MDGs
 *   **Scope:** MDGs were focused on developing countries; SDGs are **universal** and apply to all countries.
-*   **Focus:** MDGs focused on specific disease outcomes; SDGs focus on **sustainability**, **equity** ("Leaving no one behind"), and broad determinants like [[Universal Health Coverage]].
+*   **Focus:** MDGs focused on specific disease outcomes; SDGs focus on **sustainability**, **equity** ("Leaving no one behind"), and broad determinants like Universal Health Coverage.
 *   **Integration:** SDGs integrate economic, social, and environmental pillars of development.
 
 ### India and SDGs
@@ -109,4 +109,41 @@ New indicators were added to monitor progress more effectively:
 *   **Health Index of India:** A weighted composite index by NITI Aayog to measure state performance on health outcomes, closely linked to SDG targets.
 
 ---
-**Previous:** [[Millennium Development Goals]]  **Next:** [[Definition and Dimensions of Health]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

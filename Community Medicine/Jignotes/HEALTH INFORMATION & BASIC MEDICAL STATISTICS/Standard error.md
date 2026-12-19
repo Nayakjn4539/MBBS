@@ -1,16 +1,16 @@
 ---
 status: pending
-tags: [StandardError, Biostatistics, StandardDeviation, SamplingDistribution, ConfidenceInterval, HypothesisTesting, Precision, SampleSize]
+tags: []
 subject: Community Medicine
 topic: HEALTH INFORMATION & BASIC MEDICAL STATISTICS
 up: 384
 ---
 
-# [[HEALTH INFORMATION & BASIC MEDICAL STATISTICS]] > Standard error
+# Standard error
 
 ### **Standard Error (SE)**
 
-**Standard Error (SE)** is a statistical term that measures the accuracy with which a sample represents a population. It is a measure of the extent to which sample estimates (like means or proportions) vary from the true population parameters due to [[sampling variability]] (chance).
+**Standard Error (SE)** is a statistical term that measures the accuracy with which a sample represents a population. It is a measure of the extent to which sample estimates (like means or proportions) vary from the true population parameters due to sampling variability (chance).
 
 > **Important Note:** Standard Error is **NOT** a mistake or an error in calculation. It is a measure of **chance variation**.
 
@@ -18,7 +18,7 @@ up: 384
 
 ### **1. Concept and Definition**
 If we take repeated random samples from the same population, the means of these samples will not be identical. They will vary around the true population mean.
-*   **Definition:** The Standard Error of the Mean ($SE_{\bar{x}}$) is defined as the [[standard deviation]] of the sampling distribution of sample means.
+*   **Definition:** The Standard Error of the Mean ($SE_{\bar{x}}$) is defined as the [[Community Medicine/Jignotes/HEALTH INFORMATION & BASIC MEDICAL STATISTICS/Standard deviation]] of the sampling distribution of sample means.
 *   It indicates the **precision** of the sample mean as an estimate of the population mean.
 
 ### **2. Formula**
@@ -35,7 +35,7 @@ The magnitude of SE depends on two factors:
 1.  **Standard Deviation (SD):** SE is directly proportional to the SD. If the variability within the population is high, the SE will be high.
 2.  **Sample Size ($n$):** SE is **inversely proportional** to the square root of the sample size.
     *   **Key Concept:** To reduce the Standard Error by half, the sample size must be increased by four times.
-    *   **Larger Sample = Smaller SE = Greater Precision.** [[Precision]]
+    *   **Larger Sample = Smaller SE = Greater Precision.** Precision
 
 ### **4. Standard Error of Proportion (SEP)**
 Just as we calculate SE for means (quantitative data), we calculate SE for proportions (qualitative data), such as the prevalence of a disease.
@@ -49,7 +49,7 @@ $$SE_p = \sqrt{\frac{pq}{n}}$$
 *   $n$ = Sample size
 
 ### **5. Applications and Uses of Standard Error**
-The Standard Error is a vital tool in [[inferential statistics]]. Its main uses are:
+The Standard Error is a vital tool in inferential statistics. Its main uses are:
 
 1.  **Estimation of Population Parameters:** To estimate the limits within which the population mean ($\mu$) or proportion ($P$) lies based on the sample result.
 2.  **Calculation of Confidence Limits:**
@@ -57,7 +57,7 @@ The Standard Error is a vital tool in [[inferential statistics]]. Its main uses 
     *   **99% Confidence Interval:** Mean $\pm$ 2.58 SE (Approx. Mean $\pm$ 3 SE).
     *   > [!warning] Diagram Alert
 > Normal distribution curve showing 95% and 99% confidence limits
-3.  **Test of Significance:** To determine if the difference between two sample values (e.g., control group vs. experimental group) is real or due to chance. It is the denominator in the [[Z-test]] and [[t-test]].
+3.  **Test of Significance:** To determine if the difference between two sample values (e.g., control group vs. experimental group) is real or due to chance. It is the denominator in the Z-test and t-test.
 4.  **Determination of Sample Size:** It helps calculate the minimum sample size required for a study to achieve a desired level of precision.
 5.  **Validation of Sample:** To determine if a specific sample is drawn from a known population.
 
@@ -90,7 +90,44 @@ When comparing two groups (e.g., Drug A vs. Drug B), we calculate the SE of the 
 ---
 
 ### **Clinical Relevance**
-In clinical trials, when you read that a drug reduced blood pressure by $10 \text{ mmHg} \ (\text{SE } \pm 2)$, it means the researchers are reasonably confident that the true reduction in the general population lies between $6$ and $14 \text{ mmHg}$ ($Mean \pm 2 SE$). If the SE were very large (e.g., $\pm 8$), the drug's effect would be uncertain, indicating poor [[precision]].
+In clinical trials, when you read that a drug reduced blood pressure by $10 \text{ mmHg} \ (\text{SE } \pm 2)$, it means the researchers are reasonably confident that the true reduction in the general population lies between $6$ and $14 \text{ mmHg}$ ($Mean \pm 2 SE$). If the SE were very large (e.g., $\pm 8$), the drug's effect would be uncertain, indicating poor precision.
 
 ---
-**Previous:** [[Normal curve vs normal distribution]]  **Next:** [[Enlist the probability sampling methods. Elaborate on any 2 methods]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

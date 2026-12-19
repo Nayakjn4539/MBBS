@@ -1,16 +1,14 @@
 ---
 status: pending
-tags: [forensic_medicine, infanticide, stillbirth, live_birth, hydrostatic_test, autopsy, forensic_pathology]
+tags: []
 subject: Forensic Medicine
 topic: Pregnancy And Infant Deaths
 up: 169
 ---
 
-# [[Pregnancy And Infant Deaths]] > Stillbirth vs Live Birth
+# Stillbirth vs Live Birth
 
-### Stillbirth vs Live Birth
-
-The differentiation between a [[Stillbirth]] and a [[Live Birth]] is the most critical question in cases of alleged **infanticide**. It determines whether the child was legally a "person" capable of being murdered.
+The differentiation between a Stillbirth and a Live Birth is the most critical question in cases of alleged **infanticide**. It determines whether the child was legally a "person" capable of being murdered.
 
 ### 1. Definitions
 
@@ -20,7 +18,7 @@ The differentiation between a [[Stillbirth]] and a [[Live Birth]] is the most cr
 | **Stillbirth** | A child born after the **28th week** of pregnancy (viable age), who did not breathe or show any other signs of life at any time after being completely born. Death occurs *during* the process of birth. |
 | **Deadborn** | A fetus that has died *in utero* (before labor/birth process) and usually shows signs of **maceration**. |
 
-> **Note:** In India, a child is considered "live born" if any part of its body has been brought forth and it shows signs of life, even if not completely expelled (Explanation to [[Sec 299 IPC]]). However, for **Infanticide**, complete emergence is usually required.
+> **Note:** In India, a child is considered "live born" if any part of its body has been brought forth and it shows signs of life, even if not completely expelled (Explanation to Sec 299 IPC). However, for **Infanticide**, complete emergence is usually required.
 
 ---
 
@@ -87,11 +85,11 @@ Presence of gelatinous material in the middle ear indicates **Stillbirth**. This
 ### 4. Signs of Deadborn (Macerated) Fetus
 If a fetus dies *in utero* and remains there for 3-4 days in sterile amniotic fluid, it undergoes aseptic autolysis known as **Maceration**.
 *   **Smell:** Musty/sour (not putrid).
-*   **Skin:** Reddish-brown, slips off easily ([[Skin Slippage]]).
+*   **Skin:** Reddish-brown, slips off easily (Skin Slippage).
 *   **Body:** Soft, flaccid, flattened (flattening of buttocks/nose).
 *   **Internal Organs:** Soft, edematous, loss of architecture (diffluent brain).
-*   **[[Spalding's Sign]]:** Overriding of skull bones (seen on X-ray).
-*   **[[Robert's Sign]]:** Gas in great vessels/heart (seen on X-ray).
+*   **Spalding's Sign:** Overriding of skull bones (seen on X-ray).
+*   **Robert's Sign:** Gas in great vessels/heart (seen on X-ray).
 
 ---
 
@@ -102,9 +100,46 @@ If a fetus dies *in utero* and remains there for 3-4 days in sterile amniotic fl
     *   The child was born **alive** (separate existence).
     *   The death was due to a willful act of omission or commission.
     *   *If the child was stillborn, there is no case of homicide.*
-2.  **Concealment of Birth ([[Sec 318 IPC]]):** Secretly disposing of the dead body of a child (whether the child died before, after, or during birth) to conceal the birth.
+2.  **Concealment of Birth (Sec 318 IPC):** Secretly disposing of the dead body of a child (whether the child died before, after, or during birth) to conceal the birth.
 3.  **Precipitate Labor:** Rapid expulsion of the fetus can sometimes cause head injuries or rupture of the cord, leading to accidental death, which may be mistaken for infanticide.
 4.  **Civil Rights:** A live-born child (even if it lives only for a moment) acquires civil rights (inheritance, etc.), whereas a stillborn child does not.
 
 ---
-**Previous:** [[Infanticide]]  **Next:** [[tests for infant deaths and inferences]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

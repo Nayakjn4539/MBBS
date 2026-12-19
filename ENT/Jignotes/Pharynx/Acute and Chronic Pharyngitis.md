@@ -1,16 +1,16 @@
 ---
 status: pending
-tags: [Acute_Pharyngitis, Chronic_Pharyngitis, GABHS, Sore_Throat, Granular_Pharyngitis, Atrophic_Pharyngitis, Keratosis_Pharyngis, Laryngopharyngeal_Reflux, Tonsillitis, Pharynx]
+tags: []
 subject: ENT
 topic: Pharynx
 up: 108
 ---
 
-# [[Pharynx]] > Acute and Chronic Pharyngitis
+# Acute and Chronic Pharyngitis
 
 # Acute Pharyngitis
 
-**Definition:** Acute inflammation of the mucosa and submucosa of the [[pharynx]], often involving the oropharynx, nasopharynx, hypopharynx, adenoids, and tonsils. It is one of the most common causes of sore throat.
+**Definition:** Acute inflammation of the mucosa and submucosa of the pharynx, often involving the oropharynx, nasopharynx, hypopharynx, adenoids, and tonsils. It is one of the most common causes of sore throat.
 
 ## Etiology
 
@@ -33,7 +33,7 @@ Symptoms vary based on severity and etiology.
 
 ### 2. Moderate to Severe Infections (Typical of Bacterial/GABHS)
 *   **Symptoms:**
-    *   Severe pain in throat ([[Sore throat]]).
+    *   Severe pain in throat (Sore throat).
     *   **Odynophagia** (painful swallowing).
     *   Headache, malaise, and high fever (>38.3°C).
     *   Absence of cough or hoarseness (suggests bacterial over viral).
@@ -68,7 +68,7 @@ Symptoms vary based on severity and etiology.
 ### Specific Treatment
 *   **Viral:** Symptomatic treatment only. Antibiotics are **not** indicated.
 *   **Bacterial (Streptococcal):**
-    *   **Drug of Choice:** [[Penicillin G]] (oral or IM benzathine penicillin) for 10 days.
+    *   **Drug of Choice:** [[Antibacterials that Inhibit Cell Wall Synthesis|Penicillin G]] (oral or IM benzathine penicillin) for 10 days.
     *   **Penicillin Allergy:** [[Erythromycin]] or macrolides.
     *   *Goal:* Prevents suppurative complications and rheumatic fever.
 
@@ -78,7 +78,6 @@ Symptoms vary based on severity and etiology.
 
 ---
 
-# Chronic Pharyngitis
 
 **Definition:** Chronic inflammation of the pharyngeal wall characterized by hypertrophy of the mucosa, seromucinous glands, subepithelial lymphoid follicles, and muscular coat.
 
@@ -90,7 +89,7 @@ The condition is often secondary to other pathology.
 *   **M**outh Breathing: Due to nasal obstruction ([[Nasal Polyps]], [[Deviated Nasal Septum]], [[Adenoids]]) or habit. Air is not filtered/humidified.
 *   **P**ersistent Infection: Chronic sinusitis (post-nasal drip), chronic tonsillitis, dental sepsis.
 *   **I**rritants: Chronic smoking, alcohol, spicy food, chewing tobacco.
-*   **R**eflux: [[Laryngopharyngeal Reflux]] (LPR) / GERD.
+*   **R**eflux: Laryngopharyngeal Reflux (LPR) / GERD.
 *   **E**nvironment/**E**xertion of Voice: Dust, fumes, industrial pollution. Faulty voice production (excessive throat clearing/hawking).
 
 ## Types and Clinical Features
@@ -134,4 +133,41 @@ Patients generally present with discomfort, "foreign body" sensation (**globus p
 *   **Treatment:** Reassurance; spontaneous regression often occurs. No specific treatment required.
 
 ---
-**Previous:** [[Nasopharyngeal Carcinoma]]  **Next:** [[Acute and Chronic Tonsillitis]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

@@ -1,16 +1,16 @@
 ---
 status: pending
-tags: [chi_square_test, biostatistics, medical_statistics, hypothesis_testing, epidemiology, data_analysis, null_hypothesis]
+tags: []
 subject: Community Medicine
 topic: HEALTH INFORMATION & BASIC MEDICAL STATISTICS
 up: 370
 ---
 
-# [[HEALTH INFORMATION & BASIC MEDICAL STATISTICS]] > Chi Square test & Uses
+# Chi Square test & Uses
 
 ### **Chi-Square Test ($\chi^2$ Test)**
 
-The [[Chi-Square Test]] is a statistical method used to determine if there is a significant difference between the expected frequencies and the observed frequencies in one or more categories. It was developed by **Karl Pearson**.
+The [[Chi Square test & Uses|Chi-Square Test]] is a statistical method used to determine if there is a significant difference between the expected frequencies and the observed frequencies in one or more categories. It was developed by **Karl Pearson**.
 
 Unlike the t-test or Z-test, this is a **non-parametric test**, meaning it makes no assumptions about the population distribution (e.g., it does not require a normal distribution).
 
@@ -78,7 +78,7 @@ $$ E = \frac{\text{Row Total} \times \text{Column Total}}{\text{Grand Total}} $$
 ---
 
 ### **Yates' Correction (Continuity Correction)**
-In a **$2 \times 2$ table**, if the expected frequency in any cell is small (traditionally **< 5**), the standard Chi-square formula gives a biased result. To correct this, **[[Yates' Correction]]** is applied.
+In a **$2 \times 2$ table**, if the expected frequency in any cell is small (traditionally **< 5**), the standard Chi-square formula gives a biased result. To correct this, **Yates' Correction** is applied.
 
 **Formula with Yates' Correction:**
 $$ \chi^2 = \sum \frac{(|O - E| - 0.5)^2}{E} $$
@@ -100,4 +100,41 @@ To remember the uses of Chi-Square: **"GAP"**
 *   **P** - **P**roportions (Test of difference between proportions)
 
 ---
-**Previous:** [[What is sampling Random sampling methods with suitable examples]]  **Next:** [[Sources & uses of statistical health information]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

@@ -1,12 +1,11 @@
 ---
 status: pending
-tags: [Osteogenesis_Imperfecta, Pediatric_Orthopaedics, Collagen_Disorders, Blue_Sclera, Fragile_Bones, Sofield_Osteotomy]
+tags: []
 subject: Orthopaedics
 topic: Pediatric Orthopaedics
 up: 154
 ---
 
-# [[Pediatric Orthopaedics]] > Osteogenesis Imperfecta
 
 # Osteogenesis Imperfecta (Brittle Bone Disease)
 
@@ -17,7 +16,7 @@ up: 154
 *   Lobstein’s Disease (Tarda/Mild form)
 
 ### Definition
-[[Osteogenesis Imperfecta]] (OI) is a hereditary generalized connective tissue disorder characterized by fragile bones that fracture easily, often with trivial or no trauma. It is primarily a defect in the maturation and organization of [[Type I Collagen]].
+Osteogenesis Imperfecta (OI) is a hereditary generalized connective tissue disorder characterized by fragile bones that fracture easily, often with trivial or no trauma. It is primarily a defect in the maturation and organization of Type I Collagen.
 
 ---
 
@@ -72,9 +71,9 @@ up: 154
     *   Delayed closure of fontanelles.
 
 #### B. Extraskeletal Manifestations
-1.  **Eye:** [[Blue Sclera]] (The thin sclera allows the underlying choroidal pigment to show through).
+1.  **Eye:** Blue Sclera (The thin sclera allows the underlying choroidal pigment to show through).
 2.  **Ear:** Conductive deafness (Otosclerosis) in 2nd–3rd decade.
-3.  **Teeth:** [[Dentinogenesis Imperfecta]] (Teeth are brownish/translucent, brittle, and prone to caries).
+3.  **Teeth:** Dentinogenesis Imperfecta (Teeth are brownish/translucent, brittle, and prone to caries).
 4.  **Joints:** Ligamentous laxity and hypermobility.
 5.  **Skin:** Thin, translucent skin; easy bruising.
 6.  **Cardiovascular:** Mitral valve prolapse (rare).
@@ -124,7 +123,7 @@ up: 154
 ---
 
 ### Differential Diagnosis
-1.  **[[Non-Accidental Injury]] (Battered Baby Syndrome):**
+1.  **Non-Accidental Injury (Battered Baby Syndrome):**
     *   *Crucial distinction:* In child abuse, look for inconsistent history, bruises in different stages of healing, and posterior rib fractures. OI presents with osteopenia and specific features like blue sclera.
 2.  **[[Rickets]]:** Features like cupping/splaying of metaphysis and biochemical changes (low Ca/PO4, High ALP) distinguish it.
 3.  **Congenital Hypophosphatasia.**
@@ -148,11 +147,11 @@ There is no cure. Treatment is supportive, aiming to reduce fracture frequency, 
     *   Conservative management with lightweight splints or casts.
     *   Avoid prolonged immobilization to prevent disuse osteoporosis.
 *   **Correction of Deformities:**
-    *   **[[Sofield-Millar Operation]] (Seekh-Kebab Procedure):**
+    *   **Sofield-Millar Operation (Seekh-Kebab Procedure):**
         *   Multiple osteotomies are performed to straighten the bone.
         *   Fragments are threaded over an intramedullary rod.
     *   **Intramedullary Nailing:**
-        *   **Telescopic Nails (e.g., [[Bailey-Dubow Rod]], Fassier-Duval Rod):** These expand as the child grows, preventing the need for repeated surgeries.
+        *   **Telescopic Nails (e.g., Bailey-Dubow Rod, Fassier-Duval Rod):** These expand as the child grows, preventing the need for repeated surgeries.
         *   **Fixed Nails (e.g., Rush nail, K-nail):** Used but require replacement as the bone outgrows the nail.
 
 #### 3. Rehabilitation
@@ -161,4 +160,41 @@ There is no cure. Treatment is supportive, aiming to reduce fracture frequency, 
 *   Gentle handling advice for parents to prevent iatrogenic fractures.
 
 ---
-**Previous:** [[Achondroplasia]]  **Next:** [[Cerebral Palsy]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

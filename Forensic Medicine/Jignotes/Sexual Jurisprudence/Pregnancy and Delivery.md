@@ -1,14 +1,14 @@
 ---
 status: pending
-tags: [pregnancy, delivery, lochia, medicolegal_aspects, corpus_luteum, uterus, signs_of_pregnancy, forensic_medicine]
+tags: []
 subject: Forensic Medicine
 topic: Sexual Jurisprudence
 up: 152
 ---
 
-# [[Sexual Jurisprudence]] > Pregnancy and Delivery
+# Pregnancy and Delivery
 
-### [[Pregnancy]]
+### Pregnancy
 
 Pregnancy is the physiological state of carrying a developing embryo or fetus within the female body. Medicolegally, it is crucial to determine the existence and duration of pregnancy in cases of blackmail, divorce, nullity of marriage, and criminal abortion.
 
@@ -23,21 +23,21 @@ These are uncertain signs, mostly experienced by the woman.
 *   **Urinary symptoms:** Frequency of micturition due to pressure of the gravid uterus on the bladder (6–12 weeks).
 *   **Breast Changes:** Enlargement, tenderness, pigmentation of areola, and prominence of **Montgomery's tubercles** (sebaceous glands).
 *   **Quickening:** Perception of fetal movements by the mother (occurs around 14–18 weeks).
-*   **Skin Changes:** [[Chloasma]] (pregnancy mask) and Linea nigra.
+*   **Skin Changes:** [[Melasma|Chloasma]] (pregnancy mask) and Linea nigra.
 
 **2. Probable Signs (Objective Signs)**
 These are detected by the doctor during physical examination but are not absolute proof.
 *   **Abdominal Enlargement:** Progressive increase in size.
 *   **Breast Signs:** Secretion of colostrum (after 3rd month).
 *   **Uterine Changes (Signs):**
-    *   **[[Hegar's Sign]]:** Softening of the lower uterine segment (isthmus) felt on bimanual examination (6–8 weeks).
-    *   **[[Goodell's Sign]]:** Softening of the cervix (feels like lips of mouth vs tip of nose in non-pregnant).
-    *   **[[Chadwick's Sign]] (Jacquemier's Sign):** Blue/purple discoloration of the vestibule and anterior vaginal wall due to congestion (after 4th week).
+    *   **Hegar's Sign:** Softening of the lower uterine segment (isthmus) felt on bimanual examination (6–8 weeks).
+    *   **Goodell's Sign:** Softening of the cervix (feels like lips of mouth vs tip of nose in non-pregnant).
+    *   **Chadwick's Sign (Jacquemier's Sign):** Blue/purple discoloration of the vestibule and anterior vaginal wall due to congestion (after 4th week).
     *   **Palmer's Sign:** Rhythmic uterine contractions felt during bimanual examination (4–8 weeks).
     *   **Piskacek’s Sign:** Asymmetrical enlargement of the uterus (lateral implantation).
     *   **Osiander's Sign:** Increased pulsation felt through the lateral fornices (8 weeks).
-*   **[[Braxton-Hicks Contractions]]:** Painless, irregular uterine contractions (after 3rd month).
-*   **[[Ballottement]]:** Passive movement of the fetus felt per vagina (internal) or abdomen (external) (4th–5th month).
+*   **Braxton-Hicks Contractions:** Painless, irregular uterine contractions (after 3rd month).
+*   **Ballottement:** Passive movement of the fetus felt per vagina (internal) or abdomen (external) (4th–5th month).
 *   **Uterine Souffle:** Soft blowing murmur synchronous with maternal pulse (placental blood flow).
 *   **Biological/Immunological Tests:** Detection of **hCG** in urine/blood (ELISA, RIA). *Note: Can be positive in hydatidiform mole or choriocarcinoma.*
 
@@ -66,7 +66,7 @@ These are undeniable evidences of pregnancy.
 
 ---
 
-### [[Delivery]]
+### Delivery
 
 Delivery is the expulsion of the products of conception. Medicolegal questions usually arise regarding recent delivery (infanticide, abortion, concealment of birth) or remote delivery (nullity of marriage, inheritance).
 
@@ -84,7 +84,7 @@ These signs are prominent within the first few days (puerperium) and fade gradua
 
 **3. Abdominal Wall**
 *   Lax, loose, and flabby skin with wrinkles.
-*   **[[Striae Gravidarum]]:** Fresh, reddish-purple curvilinear marks (stretch marks).
+*   **Striae Gravidarum:** Fresh, reddish-purple curvilinear marks (stretch marks).
 *   **Linea Nigra:** Dark pigmented line from xiphisternum to pubis.
 
 **4. External Genitalia**
@@ -116,11 +116,11 @@ Discharge from the uterus consisting of blood, mucus, and necrotic tissue. Essen
 #### II. Signs of Remote Delivery in the Living
 Used to determine if a woman has *ever* borne a child.
 *   **Breasts:** Lax and pendulous; nipples prominent.
-*   **Abdomen:** **[[Striae Albicantes]]** (old, silvery-white, glistening stretch marks).
+*   **Abdomen:** **Striae Albicantes** (old, silvery-white, glistening stretch marks).
 *   **Perineum:** Old scars of tears or episiotomy; rupture of fourchette.
 *   **Vagina:** Smooth walls (loss of rugae), capacious.
 *   **Cervix:** External os is **transverse/slit-like** with potential tears (unlike the circular/pin-point os of a nulliparous woman).
-*   **Hymen:** Represented by tags of tissue called **[[Carunculae myrtiformes]]**.
+*   **Hymen:** Represented by tags of tissue called **Carunculae myrtiformes**.
 
 #### III. Diagnosis of Delivery in the Dead
 
@@ -164,4 +164,41 @@ Used to determine if a woman has *ever* borne a child.
 > Drawing showing the levels of uterine fundus involution postpartum (Umbilicus at day 1, Symphysis pubis at day 10). Drawing comparing Nulliparous (Circular Os) vs Parous Cervix (Slit-like Os).
 
 ---
-**Previous:** [[Abortion]]  **Next:** [[medical termination of Pregnancy]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

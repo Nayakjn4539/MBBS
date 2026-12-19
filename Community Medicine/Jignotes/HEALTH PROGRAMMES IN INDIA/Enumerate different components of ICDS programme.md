@@ -1,16 +1,16 @@
 ---
 status: pending
-tags: [ICDS, CommunityMedicine, MaternalChildHealth, NutritionPrograms, Anganwadi, PublicHealthIndia]
+tags: []
 subject: Community Medicine
 topic: HEALTH PROGRAMMES IN INDIA
 up: 216
 ---
 
-# [[HEALTH PROGRAMMES IN INDIA]] > Enumerate different components of ICDS programme
+# Enumerate different components of ICDS programme
 
 ### Components of Integrated Child Development Services (ICDS) Scheme
 
-The [[Integrated Child Development Services (ICDS)]] scheme provides an integrated package of **six services** to ensure a holistic approach towards the development of the child. These services are delivered primarily through the **Anganwadi Centre (AWC)**.
+The [[ICDS Scheme|Integrated Child Development Services (ICDS)]] scheme provides an integrated package of **six services** to ensure a holistic approach towards the development of the child. These services are delivered primarily through the **Anganwadi Centre (AWC)**.
 
 The **six essential components** are:
 
@@ -29,11 +29,11 @@ The concept of ICDS is that the overall impact is much larger if different servi
 
 | Component/Service | Target Group (Beneficiaries) | Service Provided By |
 | :--- | :--- | :--- |
-| **Supplementary Nutrition** | Children < 6 years<br>Pregnant & Lactating Mothers (P&LM)<br>Adolescent Girls (in specific schemes) | [[Anganwadi Worker (AWW)]] & Helper |
-| **Immunization** | Children < 6 years<br>Pregnant Women | [[ANM]] / MO (Assisted by AWW) |
+| **Supplementary Nutrition** | Children < 6 years<br>Pregnant & Lactating Mothers (P&LM)<br>Adolescent Girls (in specific schemes) | Anganwadi Worker (AWW) & Helper |
+| **Immunization** | Children < 6 years<br>Pregnant Women | [[Levels of Health Care\|ANM]] / MO (Assisted by AWW) |
 | **Health Check-up** | Children < 6 years<br>Pregnant & Lactating Mothers | ANM / MO / AWW |
 | **Referral Services** | Children < 6 years<br>Pregnant & Lactating Mothers | AWW / ANM / MO |
-| **Pre-school Non-formal Education** | Children **3–6 years** | [[Anganwadi Worker (AWW)]] |
+| **Pre-school Non-formal Education** | Children **3–6 years** | Anganwadi Worker (AWW) |
 | **Nutrition & Health Education (NHED)** | Women (**15–45 years**)<br>Pregnant & Lactating Mothers | AWW / ANM / MO |
 
 *(Source:,,)*
@@ -59,7 +59,7 @@ This includes:
 *   Antenatal care for expectant mothers.
 *   Postnatal care for nursing mothers.
 *   Care of newborns.
-*   [[Growth Monitoring]] and weight recording of children.
+*   Growth Monitoring and weight recording of children.
 
 #### 4. Referral Services
 During health check-ups, if a child or mother is found to be sick, severely malnourished, or "at-risk," they are referred to the Primary Health Centre (PHC) or Community Health Centre (CHC). The AWW is trained to detect disabilities and malnutrition early.
@@ -89,11 +89,48 @@ To remember the 6 services of ICDS: **"SHINeR"**
 ---
 
 ### Clinical Relevance
-*   **[[Severe Acute Malnutrition (SAM)]]:** The ICDS plays a vital role in the early detection of SAM through growth charts at the Anganwadi. AWWs refer these children to **Nutrition Rehabilitation Centres (NRCs)**.
+*   **[[Integrated Child Development Services|Severe Acute Malnutrition (SAM)]]:** The ICDS plays a vital role in the early detection of SAM through growth charts at the Anganwadi. AWWs refer these children to **Nutrition Rehabilitation Centres (NRCs)**.
 *   **Synergy:** The convergence of health services (immunization/check-ups) with nutritional services reduces the "Double Burden of Malnutrition" and infection susceptibility in the community.
 
 > [!warning] Diagram Alert
 > Flowchart showing the Anganwadi Centre as the focal point, with arrows radiating outward to the 6 services, and a feedback loop from Referral Services back to the Community.
 
 ---
-**Previous:** [[What are the health problems of adolescent Mention the National Programmes concerning improvement of]]  **Next:** [[Mention the package of services under RCH programme. Outline as to how the services are provided thr]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

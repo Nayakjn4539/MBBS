@@ -1,18 +1,18 @@
 ---
 status: pending
-tags: [Measles, VitaminA, Xerophthalmia, CommunicableDiseases, Pediatrics, PublicHealth]
+tags: []
 subject: Community Medicine
 topic: COMMUNICABLE DISEASES
 up: 209
 ---
 
-# [[COMMUNICABLE DISEASES]] > Vitamin A supplementation is necessary after Measles infection
+# Vitamin A supplementation is necessary after Measles infection
 
 ### Vitamin A Supplementation in Measles Infection
 
 **Rationale for Supplementation**
 Measles is a severe disease that significantly depletes the body's stores of [[Vitamin A]], precipitating acute deficiency even in previously well-nourished children.
-*   **Preventing Blindness:** Measles is a major precipitating factor for [[Xerophthalmia]] (dry eye) and [[Keratomalacia]] (liquefaction of cornea), leading to permanent blindness due to corneal scarring,.
+*   **Preventing Blindness:** Measles is a major precipitating factor for [[Xerophthalmia]] (dry eye) and Keratomalacia (liquefaction of cornea), leading to permanent blindness due to corneal scarring.
 *   **Reducing Mortality:** Supplementation reduces the risk of mortality and morbidity associated with complications like diarrhea, pneumonia, and croup.
 *   **Synergism:** The relationship between malnutrition (specifically Vitamin A deficiency) and infection creates a vicious cycle; measles pushes the child into acute malnutrition.
 
@@ -28,7 +28,7 @@ The treatment involves high doses of Vitamin A administered orally immediately u
 **Timing of Doses**
 1.  **First Dose:** Immediately on diagnosis (Day 0).
 2.  **Second Dose:** The very next day (Day 1).
-3.  **Third Dose:** Given **4–6 weeks later** *only if* the child has clinical signs of Vitamin A deficiency (e.g., [[Bitot’s spots]], night blindness),.
+3.  **Third Dose:** Given **4–6 weeks later** *only if* the child has clinical signs of Vitamin A deficiency (e.g., Bitot’s spots, night blindness).
 
 **Age-Specific Dosage Table**,
 
@@ -41,8 +41,8 @@ The treatment involves high doses of Vitamin A administered orally immediately u
 > **Note:** For oral administration, an oil-based formulation is preferred.
 
 ### Clinical Relevance
-*   **Diagnosis:** Diagnosis of measles is based on the typical rash and [[Koplik’s spots]] on the buccal mucosa.
-*   **Emergency:** [[Keratomalacia]] is a medical emergency. If the eye collapses, vision is lost; hence, immediate Vitamin A therapy is critical.
+*   **Diagnosis:** Diagnosis of measles is based on the typical rash and Koplik’s spots on the buccal mucosa.
+*   **Emergency:** Keratomalacia is a medical emergency. If the eye collapses, vision is lost; hence, immediate Vitamin A therapy is critical.
 *   **Contraindications:** There are generally no contraindications for Vitamin A during active measles infection due to the high risk of blindness, but standard precautions regarding toxicity in massive overdose should be kept in mind (though rare in this short regimen).
 
 **Mnemonic to remember the Schedule:**
@@ -55,4 +55,41 @@ The treatment involves high doses of Vitamin A administered orally immediately u
 > Flowchart depicting the cycle of Infection -> Malnutrition -> Reduced Immunity -> Severe Infection -> Blindness
 
 ---
-**Previous:** [[Revised National Tuberculosis Control Programme gives priority on detection of new smear positive ca]]  **Next:** [[Role pre-test counselling for HIVAIDS is useful]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

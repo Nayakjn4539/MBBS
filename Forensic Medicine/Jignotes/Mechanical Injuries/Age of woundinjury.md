@@ -1,22 +1,20 @@
 ---
 status: pending
-tags: [forensic_medicine, mechanical_injuries, wound_ageing, abrasion, contusion, laceration, vital_reaction, autopsy]
+tags: []
 subject: Forensic Medicine
 topic: Mechanical Injuries
 up: 74
 ---
 
-# [[Mechanical Injuries]] > Age of woundinjury
-
 ### Age of Wound/Injury
 
-Determining the age of an injury is a critical aspect of [[Forensic Traumatology]]. It helps establish the correlation between the time of the alleged incident and the time of infliction of the injury. The estimation is based on the **Vital Reaction** (inflammation and healing process) occurring in living tissues.
+Determining the age of an injury is a critical aspect of Forensic Traumatology. It helps establish the correlation between the time of the alleged incident and the time of infliction of the injury. The estimation is based on the **Vital Reaction** (inflammation and healing process) occurring in living tissues.
 
 The age of an injury is estimated based on macroscopic (color, scab, healing) and microscopic (histological/histochemical) changes.
 
 ---
 
-### 1. Age of [[Abrasion]]
+### 1. Age of [[Abrasion Collar|Abrasion]]
 
 The healing of an abrasion occurs from the periphery towards the center. It primarily involves the formation of a scab (crust).
 
@@ -40,7 +38,7 @@ The healing of an abrasion occurs from the periphery towards the center. It prim
 
 ---
 
-### 2. Age of [[Contusion]] (Bruise)
+### 2. Age of Contusion (Bruise)
 
 The age is determined by the **color changes** resulting from the breakdown of hemoglobin in the extravasated blood. This is known as the **Rainbow Effect**.
 
@@ -48,8 +46,8 @@ The age is determined by the **color changes** resulting from the breakdown of h
 | :--- | :--- | :--- |
 | **Fresh (0 – 24 hrs)** | **Red** / Pink | Oxygenated Hemoglobin |
 | **1 – 3 Days** | **Blue / Black** / Violet | Deoxygenated Hemoglobin (Reduced Hb) |
-| **4 Days** | **Brown** | [[Hemosiderin]] |
-| **7 – 10 Days** | **Green** | [[Hematoidin]] |
+| **4 Days** | **Brown** | Hemosiderin |
+| **7 – 10 Days** | **Green** | Hematoidin |
 | **10 – 14 Days** | **Yellow** | [[Bilirubin]] |
 | **2 Weeks** | Normal skin | Absorption of pigments complete |
 
@@ -67,7 +65,7 @@ The age is determined by the **color changes** resulting from the breakdown of h
 
 ---
 
-### 3. Age of [[Laceration]] and [[Incised Wound]]
+### 3. Age of Laceration and Incised Wound
 
 These open wounds heal by primary or secondary intention involving specific cellular responses.
 
@@ -77,7 +75,7 @@ These open wounds heal by primary or secondary intention involving specific cell
 | **12 Hours** | Edges red, swollen, adherent with blood/lymph. | Margination of neutrophils (Polymorphs). |
 | **24 Hours** | Thin crust/scab; edges adhere. | Continuous layer of epithelial cells covers the surface; Monocytes appear. |
 | **36 – 48 Hours** | Inflammation peaks. | **Capillary buds** begin to form (Angiogenesis); Macrophages prominent. |
-| **72 Hours (3 Days)** | Wound feels firm. | **[[Granulation tissue]]** appears; Fibroblasts proliferate. |
+| **72 Hours (3 Days)** | Wound feels firm. | **Granulation tissue** appears; Fibroblasts proliferate. |
 | **4 – 5 Days** | Edges firmly united. | New collagen fibrils formed. |
 | **1 Week** | Scar formation begins (Red/Pink). | Collagen dense; devascularization begins. |
 | **Months** | Scar becomes white (pale) and soft. | Avascular, contracted scar tissue. |
@@ -119,4 +117,41 @@ The timeframes mentioned above are averages. Healing can be delayed or accelerat
 4.  **Reconstruction:** Helps sequence the events if the victim sustained injuries at different times (e.g., a fight followed by a fall hours later).
 
 ---
-**Previous:** [[Contusions and its age changes]]  **Next:** [[Lacerations]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

@@ -1,20 +1,18 @@
 ---
 status: pending
-tags: [OlecranonFracture, UpperLimbTrauma, Orthopedics, TensionBandWiring, ElbowFracture, Ulna, Triceps, Trauma]
+tags: []
 subject: Orthopaedics
 topic: Upper Limb
 up: 43
 ---
 
-# [[Upper Limb]] > Olecranon Fracture
-
 # Olecranon Fracture
 
-[[Olecranon fracture]] is a common injury of the upper limb, involving the proximal aspect of the [[ulna]]. It is an intra-articular fracture that disrupts the extensor mechanism of the elbow.
+Olecranon fracture is a common injury of the upper limb, involving the proximal aspect of the ulna. It is an intra-articular fracture that disrupts the extensor mechanism of the elbow.
 
 ### Surgical Anatomy
-*   **Structure:** The [[olecranon process]] is the proximal end of the [[ulna]]. It articulates with the trochlea of the [[humerus]] to form the humero-ulnar joint (hinge joint).
-*   **Muscle Attachment:** The [[triceps brachii]] tendon inserts into the posterior aspect of the olecranon.
+*   **Structure:** The olecranon process is the proximal end of the ulna. It articulates with the trochlea of the humerus to form the humero-ulnar joint (hinge joint).
+*   **Muscle Attachment:** The triceps brachii tendon inserts into the posterior aspect of the olecranon.
 *   **Function:** It prevents anterior dislocation of the ulna and acts as a lever arm for the extensor mechanism.
 *   **Bony Landmarks:** The olecranon, medial epicondyle, and lateral epicondyle form a specific relationship:
     *   **In Extension:** They lie in a straight horizontal line.
@@ -24,7 +22,7 @@ up: 43
 ### Mechanism of Injury
 Fractures can occur via two main mechanisms:
 1.  **Direct Trauma:** A direct blow to the point of the elbow (e.g., falling directly onto the tip of the elbow). This often results in **comminuted fractures**.
-2.  **Indirect Trauma:** A fall on an outstretched hand with the elbow partially flexed. The forceful contraction of the [[triceps]] muscle avulses the olecranon fragment. This typically results in a **transverse** or **oblique fracture**.
+2.  **Indirect Trauma:** A fall on an outstretched hand with the elbow partially flexed. The forceful contraction of the triceps muscle avulses the olecranon fragment. This typically results in a **transverse** or **oblique fracture**.
 
 ### Classification
 Classification helps in determining the treatment plan.
@@ -34,7 +32,7 @@ Classification helps in determining the treatment plan.
 *   **Oblique fracture:** Fracture line runs diagonally.
 *   **Comminuted fracture:** Multiple fragments; often due to high-energy direct trauma.
 *   **Avulsion fracture:** Small tip of the olecranon pulled off by the triceps.
-*   **Fracture-Dislocation:** Associated with dislocation of the elbow (e.g., [[Monteggia fracture-dislocation]]).
+*   **Fracture-Dislocation:** Associated with dislocation of the elbow (e.g., Monteggia fracture-dislocation).
 
 #### 2. Mayo Classification (Based on Stability and Displacement)
 | Type | Description | Stability |
@@ -52,7 +50,7 @@ Classification helps in determining the treatment plan.
     *   Inability to move the elbow.
 *   **Signs:**
     *   **Tenderness:** Localized over the olecranon.
-    *   **Palpable Gap:** A gap may be felt between the fracture fragments due to the pull of the [[triceps]].
+    *   **Palpable Gap:** A gap may be felt between the fracture fragments due to the pull of the triceps.
     *   **Loss of Extension:** The patient is unable to actively extend the elbow against gravity (loss of extensor mechanism integrity).
     *   **3-Point Relationship:** The triangular relationship between the olecranon and epicondyles is distorted.
 
@@ -82,7 +80,7 @@ Surgery is indicated for displaced fractures (>2mm gap) and those with disruptio
 *   **Indications:** Simple transverse or short oblique fractures (non-comminuted).
 *   **Principle:** Converts the **distractive force** of the triceps muscle into a **compressive force** at the fracture site during elbow flexion.
 *   **Technique:**
-    1.  Two parallel [[Kirschner wires]] (K-wires) are passed vertically across the fracture site.
+    1.  Two parallel Kirschner wires (K-wires) are passed vertically across the fracture site.
     2.  A stainless steel wire is passed through a drill hole in the distal ulna and looped around the K-wires proximally in a **Figure-of-8** configuration.
     3.  Tightening the wire compresses the fracture.
 
@@ -101,7 +99,7 @@ Surgery is indicated for displaced fractures (>2mm gap) and those with disruptio
 *   **Indications:** Severely comminuted fractures in elderly, low-demand patients (usually >50-60 years old) where reconstruction is difficult.
 *   **Technique:**
     *   Excision of the proximal fragment (up to 50% of the joint surface can be removed without causing major instability).
-    *   **Crucial Step:** The [[triceps tendon]] must be firmly reattached to the distal ulnar stump (Triceps advancement).
+    *   **Crucial Step:** The triceps tendon must be firmly reattached to the distal ulnar stump (Triceps advancement).
 
 ### Complications
 1.  **Stiffness:** Loss of terminal extension (10-15°) is common but usually does not affect function significantly. Early mobilization is key.
@@ -116,4 +114,41 @@ Surgery is indicated for displaced fractures (>2mm gap) and those with disruptio
 *   **Tension Band Wiring** is the most commonly asked surgical technique for transverse olecranon fractures in exams. Remember the principle: **Distraction to Compression**.
 
 ---
-**Previous:** [[Elbow Dislocation]]  **Next:** [[Radial Head Fracture]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

@@ -1,16 +1,15 @@
 ---
 status: pending
-tags: [Glaucoma, Ophthalmology, AngleClosureGlaucoma, PACG, Gonioscopy, LaserPeripheralIridotomy, AcuteCongestiveGlaucoma]
+tags: []
 subject: Ophthalmology
 topic: Glaucoma
 up: 123
 ---
 
-# [[Glaucoma]] > Primary Angle Closure Disease
 
 # Primary Angle Closure Disease (PACD)
 
-**Primary Angle Closure Disease (PACD)** encompasses a spectrum of conditions where the [[peripheral iris]] is in apposition to the [[trabecular meshwork]], resulting in the obstruction of [[aqueous outflow]] from the anterior chamber.
+**Primary Angle Closure Disease (PACD)** encompasses a spectrum of conditions where the peripheral iris is in apposition to the trabecular meshwork, resulting in the obstruction of aqueous outflow from the anterior chamber.
 
 ### Epidemiology and Risk Factors
 *   **Demographics:**
@@ -18,9 +17,9 @@ up: 123
     *   **Gender:** Females > Males (ratio approx. 3:1 to 4:1).
     *   **Age:** Usually presents in 5th to 7th decade (Peak > 55 years).
 *   **Anatomical Predisposing Factors:**
-    *   **Globe:** Short [[axial length]] (Hypermetropic eyes).
+    *   **Globe:** Short axial length (Hypermetropic eyes).
     *   **Cornea:** Small corneal diameter.
-    *   **Anterior Chamber:** Shallow [[anterior chamber]] (AC) depth and volume.
+    *   **Anterior Chamber:** Shallow anterior chamber (AC) depth and volume.
     *   **Lens:** Relatively large/thick lens; anteriorly positioned lens-iris diaphragm.
     *   **Angle:** Narrow recess.
 
@@ -28,10 +27,10 @@ up: 123
 1.  **Pupillary Block (Most Common - 70%):**
     *   Mid-dilated pupil increases contact between the iris and lens.
     *   Resistance to aqueous flow from posterior to anterior chamber.
-    *   Pressure builds in posterior chamber $\rightarrow$ **[[Iris Bombe]]** (forward bowing of iris).
+    *   Pressure builds in posterior chamber $\rightarrow$ **Iris Bombe** (forward bowing of iris).
     *   Peripheral iris blocks the trabecular meshwork.
 2.  **Plateau Iris Configuration:**
-    *   Anteriorly positioned [[ciliary processes]] push the peripheral iris forward against the meshwork.
+    *   Anteriorly positioned ciliary processes push the peripheral iris forward against the meshwork.
     *   Central AC depth is normal, but the angle is narrow ("Sine wave" iris configuration).
 3.  **Phacomorphic Mechanism:**
     *   A swollen/intumescent lens pushes the iris forward (Secondary angle closure mechanism often grouped here).
@@ -43,8 +42,8 @@ The **International Society of Geographical and Epidemiological Ophthalmology (I
 
 | Category | Gonioscopy (ITC > 180°)* | IOP | PAS (Peripheral Anterior Synechiae) | Optic Disc/Visual Field Damage | Clinical Implication |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| **[[Primary Angle Closure Suspect]] (PACS)** | Present | Normal | Absent | Absent | Angle "at risk". Prophylactic LPI may be considered. |
-| **[[Primary Angle Closure]] (PAC)** | Present | **Raised** | **Present** (Variable) | **Absent** | Pathological closure has occurred but nerve is intact. Needs LPI. |
+| **Primary Angle Closure Suspect (PACS)** | Present | Normal | Absent | Absent | Angle "at risk". Prophylactic LPI may be considered. |
+| **Primary Angle Closure (PAC)** | Present | **Raised** | **Present** (Variable) | **Absent** | Pathological closure has occurred but nerve is intact. Needs LPI. |
 | **[[Primary Angle Closure Glaucoma]] (PACG)** | Present | Raised | Present | **Present** | Definitive glaucoma. Needs LPI + Medical/Surgical management. |
 
 *\*ITC: Irido-Trabecular Contact*
@@ -58,9 +57,9 @@ Traditionally divided into clinical phases based on symptoms.
 *   **Symptoms:** Asymptomatic.
 *   **Signs:** Shallow anterior chamber, convex iris lens diaphragm.
 *   **Diagnosis:**
-    *   **[[Eclipse Sign]]** (Oblique flashlight test): Shadow on the nasal iris when light is shone from the temporal side.
-    *   **[[Van Herick Method]]**: Peripheral AC depth < 1/4 corneal thickness.
-    *   **[[Gonioscopy]]**: Posterior trabecular meshwork not visible in > 180° without indentation.
+    *   **Eclipse Sign** (Oblique flashlight test): Shadow on the nasal iris when light is shone from the temporal side.
+    *   **Van Herick Method**: Peripheral AC depth < 1/4 corneal thickness.
+    *   **Gonioscopy**: Posterior trabecular meshwork not visible in > 180° without indentation.
 
 #### 2. Intermittent / Subacute PAC
 *   **Mechanism:** Physiological mydriasis (e.g., dim light, emotional stress) or mydriatics precipitate transient closure.
@@ -69,7 +68,7 @@ Traditionally divided into clinical phases based on symptoms.
     *   **Colored halos** around lights (Rainbow colored: Blue inside, Red outside).
     *   Mild frontal headache/brow ache.
 *   **Resolution:** Often self-limiting as miosis (sleep/bright light) breaks the block.
-*   **Differentiation:** [[Fincham's Test]] (Stenopaeic slit) differentiates glaucomatous halos (remain intact) from cataractous halos (broken up).
+*   **Differentiation:** Fincham's Test (Stenopaeic slit) differentiates glaucomatous halos (remain intact) from cataractous halos (broken up).
 
 #### 3. Acute Primary Angle Closure (Acute Congestive Glaucoma)
 *   **Definition:** Ocular Emergency. Sudden total closure of the angle.
@@ -83,7 +82,7 @@ Traditionally divided into clinical phases based on symptoms.
     *   **Conjunctiva:** Chemosis, circumcorneal congestion.
     *   **Cornea:** Steamy/hazy (epithelial edema due to high IOP). insensitive.
     *   **Anterior Chamber:** Very shallow/flat. Flare and cells may be present.
-    *   **Pupil:** **[[Vertically oval pupil]]**, mid-dilated, fixed (non-reactive to light).
+    *   **Pupil:** **Vertically oval pupil**, mid-dilated, fixed (non-reactive to light).
     *   **IOP:** Markedly elevated (40–70 mmHg). Stony hard eye.
     *   **Fellow Eye:** Shows shallow AC and narrow angle (Occludable).
 
@@ -93,9 +92,9 @@ Traditionally divided into clinical phases based on symptoms.
 
 #### 4. Post-Congestive Stage (Sequelae of Acute Attack)
 If the acute attack resolves (spontaneously or with treatment), specific signs remain.
-*   **[[Vogt's Triad]] of Post-Congestive Glaucoma:**
-    1.  **[[Glaukomflecken]]**: Grey-white anterior subcapsular lens opacities (due to ischemia of lens epithelium).
-    2.  **[[Iris Atrophy]]**: Sectoral (usually superior/spiral atrophy) causing correctopia.
+*   **Vogt's Triad of Post-Congestive Glaucoma:**
+    1.  **Glaukomflecken**: Grey-white anterior subcapsular lens opacities (due to ischemia of lens epithelium).
+    2.  **Iris Atrophy**: Sectoral (usually superior/spiral atrophy) causing correctopia.
     3.  **Fixed Pupil**: Slightly dilated, non-reactive.
 *   **Fundus:** Optic disc may be hyperemic initially, later edematous or pallid.
 
@@ -112,9 +111,9 @@ If the acute attack resolves (spontaneously or with treatment), specific signs r
 
 ### Diagnosis and Investigations
 
-1.  **[[Gonioscopy]] (Gold Standard):**
+1.  **Gonioscopy (Gold Standard):**
     *   Differentiates Open vs. Closed angle.
-    *   **[[Indentation Gonioscopy]] (Sussman/Zeiss 4-mirror):** Crucial to differentiate **Appositional Closure** (opens on indentation $\rightarrow$ reversible with LPI) vs. **Synechial Closure** (PAS present, does not open $\rightarrow$ usually needs surgery).
+    *   **Indentation Gonioscopy (Sussman/Zeiss 4-mirror):** Crucial to differentiate **Appositional Closure** (opens on indentation $\rightarrow$ reversible with LPI) vs. **Synechial Closure** (PAS present, does not open $\rightarrow$ usually needs surgery).
 2.  **Tonometry:** Assess IOP (Goldmann Applanation).
 3.  **UBM (Ultrasound Biomicroscopy) / AS-OCT:** Visualizes angle structures, ciliary body position (Plateau iris), and retro-iridal mechanisms.
 4.  **Provocative Tests** (Historical importance/Borderline cases):
@@ -131,7 +130,7 @@ If the acute attack resolves (spontaneously or with treatment), specific signs r
 **1. Immediate Medical Therapy:**
 *   **Hyperosmotics:** **IV [[Mannitol]]** (20% solution, 1-2 g/kg) is the drug of choice. Rapidly dehydrates vitreous. Alternatively: Oral Glycerol.
 *   **Carbonic Anhydrase Inhibitors:** IV/Oral [[Acetazolamide]] (500mg stat).
-*   **Miotics:** **[[Pilocarpine]]** (2% or 4%).
+*   **Miotics:** **[[Cholinergic Drugs|Pilocarpine]]** (2% or 4%).
     *   *Clinical Implication:* Pilocarpine is ineffective if IOP > 40-50 mmHg because the iris sphincter is ischemic (paralyzed). Start Pilocarpine *after* reducing IOP with Mannitol/Acetazolamide.
     *   Instill 1 drop every 15 mins for 1 hour, then q.i.d.
     *   Instill Pilocarpine 1% in the **fellow eye** (prophylaxis).
@@ -145,10 +144,10 @@ If the acute attack resolves (spontaneously or with treatment), specific signs r
     *   Indicated once cornea is clear.
 
 #### B. Management of PACS / PAC / Chronic PACG
-1.  **[[Laser Peripheral Iridotomy]] (LPI):** First-line treatment for all stages involving pupillary block.
+1.  **Laser Peripheral Iridotomy (LPI):** First-line treatment for all stages involving pupillary block.
 2.  **Medical Therapy:** If IOP remains high after LPI (due to TM damage or mixed mechanism).
 3.  **Surgery:**
-    *   **[[Trabeculectomy]]**: If LPI and maximum medical therapy fail to control IOP or if PAS covers > 270° of the angle.
+    *   **Trabeculectomy**: If LPI and maximum medical therapy fail to control IOP or if PAS covers > 270° of the angle.
     *   **Clear Lens Extraction (CLE):** Removing the crystalline lens deepens the AC and opens the angle (increasingly preferred, especially in hypermetropes > 50 years).
 
 #### C. Management of Fellow Eye
@@ -170,4 +169,41 @@ If the acute attack resolves (spontaneously or with treatment), specific signs r
     *   **E**dema (Corneal) / **E**levated IOP
 
 ---
-**Previous:** [[Normal Tension Glaucoma and Ocular Hypertension]]  **Next:** [[Acute Congestive Glaucoma]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

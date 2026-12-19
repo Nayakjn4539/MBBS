@@ -1,12 +1,10 @@
 ---
 status: pending
-tags: [Typhoid_fever, Epidemiology, Communicable_Diseases, Salmonella_typhi, Widal_test, Typhoid_vaccines]
+tags: []
 subject: Community Medicine
 topic: COMMUNICABLE DISEASES
 up: 65
 ---
-
-# [[COMMUNICABLE DISEASES]] > Epidemiology and prevention of Typhoid fever
 
 # **Epidemiology and Prevention of Typhoid Fever**
 
@@ -17,20 +15,20 @@ up: 65
 ### **1. Epidemiological Determinants**
 
 #### **A. Agent Factors**
-*   **Agent:** *[[Salmonella typhi]]*. ( *S. paratyphi* A and B cause Paratyphoid fever, which is generally milder),.
+*   **Agent:** *[[Enteric Fever|Salmonella typhi]]*. ( *S. paratyphi* A and B cause Paratyphoid fever, which is generally milder).
 *   **Antigens:** The bacteria has three main antigens:
     1.  **O (Somatic):** Specific for the group.
     2.  **H (Flagellar):** Specific for the type.
     3.  **Vi (Virulence):** Indicates a carrier state or recent immunization.
-*   **Resistance:** Killed by pasteurization and chlorination but survives in ice, sewage, and water for weeks,.
+*   **Resistance:** Killed by pasteurization and chlorination but survives in ice, sewage, and water for weeks.
 
 #### **B. Reservoir of Infection**
 *   **Man is the only known reservoir**.
 *   **Cases:** Infectious as long as bacilli appear in stool or urine.
 *   **Carriers:** These are more dangerous epidemiologically than cases.
     *   **Convalescent Carriers:** Excrete bacilli for 6–8 weeks after recovery.
-    *   **Chronic Carriers:** Excrete bacilli for **>1 year** after clinical attack. The organism usually persists in the **gall bladder** and biliary tract,.
-    *   **Clinical Relevance:** *[[Typhoid Mary]]* (Mary Mallon) was a famous chronic carrier (cook) responsible for over 1300 cases.
+    *   **Chronic Carriers:** Excrete bacilli for **>1 year** after clinical attack. The organism usually persists in the **gall bladder** and biliary tract.
+    *   **Clinical Relevance:** *Typhoid Mary* (Mary Mallon) was a famous chronic carrier (cook) responsible for over 1300 cases.
 
 #### **C. Host Factors**
 *   **Age:** Can occur at any age; highest incidence in **5–19 years** age group.
@@ -66,7 +64,7 @@ Transmission is via the **Fecal-Oral** or **Urine-Oral** route.
 *   **Cardinal Signs:**
     *   **Step-ladder pyrexia:** Fever rises gradually over the first week.
     *   **Relative Bradycardia:** Pulse is slow relative to the temperature (Faget's sign).
-    *   **[[Rose spots]]:** Pink papules on the trunk (2nd week).
+    *   **Rose spots:** Pink papules on the trunk (2nd week).
     *   **"Pea Soup" Diarrhea:** Characteristic stool appearance.
 *   **Complications:** Occur mainly in the **3rd week**.
     *   Intestinal **Hemorrhage**.
@@ -123,4 +121,41 @@ Vaccines are the specific protection measure.
 *Note: The older TAB vaccine is no longer recommended due to side effects and low efficacy.*
 
 ---
-**Previous:** [[Epidemiology & control of acute diarrheal disease]]  **Next:** [[Epidemiology, prevention and control of Ancylostomiasis]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

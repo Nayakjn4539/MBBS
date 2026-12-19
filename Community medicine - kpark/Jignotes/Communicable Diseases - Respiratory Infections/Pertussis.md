@@ -1,16 +1,13 @@
 ---
-status: pending
-tags: [pertussis, whooping_cough, bordetella_pertussis, DPT_vaccine, respiratory_infections, communicable_diseases, pediatrics]
+status: Done
+tags: []
 subject: Community medicine - kpark
 topic: Communicable Diseases - Respiratory Infections
 up: 45
 ---
-
-# [[Communicable Diseases - Respiratory Infections]] > Pertussis
-
 # Pertussis (Whooping Cough)
 
-[[Pertussis]], commonly known as **Whooping Cough** or the **"Hundred Day Cough"**, is an acute infectious disease of the respiratory tract caused by the bacterium *Bordetella pertussis*. It is a major cause of childhood morbidity and mortality, particularly in unimmunized infants.
+Pertussis, commonly known as **Whooping Cough** or the **"Hundred Day Cough"**, is an acute infectious disease of the respiratory tract caused by the bacterium *Bordetella pertussis*. It is a major cause of childhood morbidity and mortality, particularly in unimmunized infants.
 
 ### **Epidemiological Determinants**
 
@@ -21,7 +18,7 @@ up: 45
 *   **Survival:** It is a delicate organism; does not survive long outside the human body.
 
 **2. Host Factors**
-*   **Natural Host:** [[Human reservoir]] only. There is **no animal reservoir**.
+*   **Natural Host:** Human reservoir only. There is **no animal reservoir**.
 *   **Age:** Primarily affects infants and pre-school children (highest mortality in <6 months). However, incidence is shifting to older children/adolescents due to waning immunity.
 *   **Immunity:**
     *   **No long-term passive immunity:** Infants are susceptible from birth (maternal antibodies do not provide sufficient protection).
@@ -36,7 +33,7 @@ up: 45
 
 ### **Transmission**
 
-*   **Mode:** Mainly by [[Droplet infection]] and direct contact.
+*   **Mode:** Mainly by Droplet infection and direct contact.
 *   **Infective Material:** Nasopharyngeal and bronchial secretions.
 *   **Risk of Transmission:**
     *   **Secondary Attack Rate (SAR):** Extremely high (**>90%**) in unimmunized household contacts.
@@ -59,7 +56,7 @@ The disease typically progresses through **three stages**, lasting about 6 to 8 
 
 **2. Paroxysmal Stage (lasts 2–4 weeks)**
 *   Cough becomes severe and comes in **bursts (paroxysms)**.
-*   **The "Whoop":** A deep, high-pitched inspiratory sound produced when the child inhales rapidly against a partially closed glottis after a coughing fit. (Note: Infants <6 months may not whoop; they may present with [[Apnea]]).
+*   **The "Whoop":** A deep, high-pitched inspiratory sound produced when the child inhales rapidly against a partially closed glottis after a coughing fit. (Note: Infants <6 months may not whoop; they may present with Apnea).
 *   **Post-tussive vomiting:** Vomiting immediately after a coughing fit is a hallmark sign.
 *   **Physical signs:** Facial congestion, cyanosis, bulging eyes, and tongue protrusion during attacks.
 
@@ -77,7 +74,7 @@ The disease typically progresses through **three stages**, lasting about 6 to 8 
 
 ### **Complications**
 
-*   **Respiratory:** [[Bronchopneumonia]] (most common cause of death), bronchitis, bronchiectasis.
+*   **Respiratory:** Bronchopneumonia (most common cause of death), bronchitis, bronchiectasis.
 *   **Mechanical (due to pressure of coughing):** Subconjunctival hemorrhage, epistaxis, umbilical hernia, rectal prolapse, frenulum ulcer (from tongue biting).
 *   **Neurological:** Convulsions, coma, encephalopathy (due to hypoxia/toxins).
 
@@ -87,9 +84,9 @@ The disease typically progresses through **three stages**, lasting about 6 to 8 
 
 *   **Clinical:** Persistent cough >2 weeks with whoop, post-tussive vomiting, or apneic spells in infants.
 *   **Lab Diagnosis:**
-    *   **Culture (Gold Standard):** [[Nasopharyngeal swab]] (pernasal swab) cultured on **Bordet-Gengou medium** (look for "mercury drop" colonies) or Regan-Lowe medium. *Note: Throat swabs are useless.*
+    *   **Culture (Gold Standard):** Nasopharyngeal swab (pernasal swab) cultured on **Bordet-Gengou medium** (look for "mercury drop" colonies) or Regan-Lowe medium. *Note: Throat swabs are useless.*
     *   **PCR:** Highly sensitive, useful in the first 4 weeks.
-    *   **Blood Picture:** Marked **Leukocytosis** with absolute [[Lymphocytosis]] (resembling leukemia).
+    *   **Blood Picture:** Marked **Leukocytosis** with absolute Lymphocytosis (resembling leukemia).
 
 > [!warning] Diagram Alert
 > Microscopic view of Bordetella pertussis or the "mercury drop" colonies on Bordet-Gengou medium
@@ -121,7 +118,7 @@ The disease typically progresses through **three stages**, lasting about 6 to 8 
     *   **Booster 2:** At **5–6 years** (DPT).
 *   **Contraindications:**
     *   History of anaphylaxis to previous dose.
-    *   Developing [[Encephalopathy]] within 7 days of a previous dose.
+    *   Developing Encephalopathy within 7 days of a previous dose.
     *   *Note: Stable neurological conditions (e.g., controlled epilepsy, cerebral palsy) are NOT contraindications.*
 
 **2. Management of Contacts**
@@ -137,4 +134,41 @@ The disease typically progresses through **three stages**, lasting about 6 to 8 
 If a child presents with a cough lasting more than 2 weeks without fever but with post-tussive vomiting, **always suspect Pertussis**. In adults/adolescents, it often presents as a nagging chronic cough ("100-day cough") due to waning immunity, acting as a reservoir for infecting infants.
 
 ---
-**Previous:** [[Diphtheria]]  **Next:** [[Tetanus (General and Neonatal)]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

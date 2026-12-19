@@ -5,12 +5,11 @@ subject: Ophthalmology
 topic: Ocular Injuries
 up: 233
 ---
-
-# [[Ocular Injuries]] > Intraocular Foreign Bodies
+# Intraocular Foreign Bodies
 
 ### Intraocular Foreign Bodies (IOFB)
 
-[[Intraocular Foreign Bodies]] (IOFBs) are a form of penetrating ocular injury where the foreign object is retained within the eyeball. They constitute a serious emergency due to the risks of mechanical damage, infection, and toxic reactions.
+Intraocular Foreign Bodies (IOFBs) are a form of penetrating ocular injury where the foreign object is retained within the eyeball. They constitute a serious emergency due to the risks of mechanical damage, infection, and toxic reactions.
 
 ### Etiology and Epidemiology
 *   **Common Materials:**
@@ -23,7 +22,7 @@ up: 233
 
 ### Modes of Damage
 An IOFB can damage the eye via three main mechanisms:
-1.  **Mechanical Effects:** Immediate trauma to the [[Cornea]], [[Iris]], [[Lens]] (cataract), [[Vitreous Humor]] (hemorrhage), and [[Retina]] (detachment/hole).
+1.  **Mechanical Effects:** Immediate trauma to the [[Cornea]], [[Iris]], [[Lens]] (cataract), Vitreous Humor (hemorrhage), and [[Retina|retina]] (detachment/hole).
 2.  **Introduction of Infection:**
     *   **Endophthalmitis:** Bacterial or Fungal.
     *   **Panophthalmitis:** Especially with wood or stone.
@@ -44,14 +43,14 @@ The reaction varies based on the chemical composition:
 | **No Reaction (Inert)** | Glass, plastic, porcelain, gold, silver, platinum | Tissues tolerate these well; they may remain quiescent for years. |
 | **Local Irritative** | Lead, Aluminium | Produces a local reaction leading to **encapsulation** of the foreign body. |
 | **Suppurative** | **Pure** Copper, Zinc, Nickel, Mercury | Causes acute purulent inflammation (sterile hypopyon/abscess) due to marked chemical toxicity. |
-| **Specific Toxic** | Iron, Copper Alloys | Causes [[Siderosis Bulbi]] or [[Chalcosis]] (See below). |
+| **Specific Toxic** | Iron, Copper Alloys | Causes [[Perforating and Penetrating Injuries#Siderosis Bulbi\|Siderosis Bulbi]] or Chalcosis (See below). |
 
 #### 2. Organic Foreign Bodies
 *   **Materials:** Wood, vegetable matter, caterpillar hair.
 *   **Reaction:**
     *   Produces a **proliferative reaction** characterized by the formation of **giant cells**.
-    *   High risk of [[Fungal Endophthalmitis]].
-    *   [[Ophthalmia Nodosum]]: Caused by caterpillar hair (severe granulomatous iridocyclitis with nodules).
+    *   High risk of Fungal Endophthalmitis.
+    *   Ophthalmia Nodosum: Caused by caterpillar hair (severe granulomatous iridocyclitis with nodules).
 
 ---
 
@@ -62,9 +61,9 @@ Occurs when a ferrous (iron) foreign body is retained. It typically manifests **
 *   **Pathogenesis:** Iron undergoes electrolytic dissociation. Disseminated iron ions combine with intracellular proteins, causing degenerative changes, primarily affecting **epithelial structures**.
 *   **Clinical Features:**
     1.  **Lens:** **Rusty/Orange deposits** arranged radially in a ring (anterior epithelium/capsule). Leads to [[Cataract]].
-    2.  **Iris:** Initially stained greenish, later becomes reddish-brown ([[Heterochromia Iridis]]).
-    3.  **Retina:** Pigmentary degeneration resembling [[Retinitis Pigmentosa]].
-    4.  **Glaucoma:** [[Secondary Open Angle Glaucoma]] due to degenerative changes in the [[Trabecular Meshwork]].
+    2.  **Iris:** Initially stained greenish, later becomes reddish-brown (Heterochromia Iridis).
+    3.  **Retina:** Pigmentary degeneration resembling [[Retinitis Pigmentosa and Night Blindness|Retinitis Pigmentosa]].
+    4.  **Glaucoma:** Secondary Open Angle Glaucoma due to degenerative changes in the Trabecular Meshwork.
 *   **Diagnosis:** **Prussian Blue reaction** stains iron deposits blue.
 *   **ERG:** Initially hypernormal, followed by progressive attenuation of the **b-wave** (negative ERG).
 
@@ -83,8 +82,8 @@ Occurs with copper alloys (e.g., brass, bronze). Unlike iron, copper deposits un
 *   Crucial to identify the mechanism (e.g., hammering, grinding). Patient may be unaware of the entry.
 
 #### 2. Ocular Examination
-*   **Slit Lamp:** Look for a corneal scar (entry site), [[Iris]] hole (transillumination defect), or track through the [[Lens]].
-*   **Gonioscopy:** To detect FBs hidden in the angle of the [[Anterior Chamber]].
+*   **Slit Lamp:** Look for a corneal scar (entry site), Iris hole (transillumination defect), or track through the Lens.
+*   **Gonioscopy:** To detect FBs hidden in the angle of the Anterior Chamber.
 *   **Ophthalmoscopy:** Direct visualization if media is clear.
 
 #### 3. Imaging
@@ -106,9 +105,9 @@ Occurs with copper alloys (e.g., brass, bronze). Unlike iron, copper deposits un
 **Principle:** IOFB should generally be removed to prevent infection and toxic reactions, unless it is inert and removal poses a greater risk to vision than retention.
 
 #### 1. Medical Management
-*   Systemic and topical **Antibiotics** (Prophylaxis against [[Endophthalmitis]]).
+*   Systemic and topical **Antibiotics** (Prophylaxis against Endophthalmitis).
 *   **Tetanus Toxoid** prophylaxis.
-*   [[Cycloplegics]] and anti-inflammatory drugs.
+*   Cycloplegics and anti-inflammatory drugs.
 
 #### 2. Surgical Removal
 The route depends on the location and magnetic nature of the FB.
@@ -119,12 +118,12 @@ The route depends on the location and magnetic nature of the FB.
     *   **Non-magnetic:** Toothless forceps.
 
 *   **Introlenticular FB:**
-    *   If cataractous: [[Extracapsular Cataract Extraction]] (ECCE) or [[Phacoemulsification]] with IOL implantation. The FB is removed with the lens matter.
+    *   If cataractous: Extracapsular Cataract Extraction (ECCE) or [[Phacoemulsification]] with IOL implantation. The FB is removed with the lens matter.
 
 *   **Posterior Segment (Vitreous/Retina) FB:**
     *   **Pars Plana Vitrectomy (PPV):** The standard of care.
     *   **Technique:**
-        1.  3-port [[Pars Plana Vitrectomy]].
+        1.  3-port Pars Plana Vitrectomy.
         2.  FB is freed from vitreous/capsule using a vitreous cutter or pick.
         3.  **Magnetic:** Removed using an intraocular magnet.
         4.  **Non-magnetic:** Removed using vitreous forceps.
@@ -140,8 +139,43 @@ The route depends on the location and magnetic nature of the FB.
     *   **S**econdary Glaucoma
     *   **T**ea-colored/Rusty cataract
 
----
-tags: #Intraocular_Foreign_Body #Ocular_Trauma #Siderosis_Bulbi #Chalcosis #Pars_Plana_Vitrectomy #Endophthalmitis #Radiology_in_Ophthalmology #Cataract #Glaucoma
 
 ---
-**Previous:** [[Perforating and Penetrating Injuries]]  **Next:** [[Siderosis and Chalcosis Bulbi]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

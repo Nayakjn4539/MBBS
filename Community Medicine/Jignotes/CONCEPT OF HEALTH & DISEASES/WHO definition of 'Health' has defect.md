@@ -1,16 +1,16 @@
 ---
 status: pending
-tags: [WHO_definition, concept_of_health, limitations_of_health_definition, operational_definition, socially_and_economically_productive_life]
+tags: []
 subject: Community Medicine
 topic: CONCEPT OF HEALTH & DISEASES
 up: 20
 ---
 
-# [[CONCEPT OF HEALTH & DISEASES]] > WHO definition of 'Health' has defect
+# WHO definition of 'Health' has defect
 
 ### Defects in the WHO Definition of Health
 
-The widely accepted definition of [[Health]] given by the **World Health Organization (WHO)** in 1948 states:
+The widely accepted definition of Health given by the **World Health Organization (WHO)** in 1948 states:
 *"Health is a state of complete physical, mental and social well-being and not merely an absence of disease or infirmity."*
 
 While this definition is broad and positive, it has faced significant criticism for several specific **defects**:
@@ -23,7 +23,7 @@ While this definition is broad and positive, it has faced significant criticism 
 #### 2. Static Concept
 *   **The Problem:** The definition refers to health as a **"state"**.
 *   **Explanation:** Health is **not static**; it is a **dynamic phenomenon**. It is a process of continuous adjustment to the changing demands of life and the environment.
-*   **Critique:** A person’s health fluctuates frequently within a [[Spectrum of Health]], rather than staying in a fixed "state".
+*   **Critique:** A person's health fluctuates frequently within a Spectrum of Health, rather than staying in a fixed "state".
 
 #### 3. Lack of Operational Value (Not Measurable)
 *   **The Problem:** It is **not an "operational definition"**.
@@ -36,7 +36,7 @@ While this definition is broad and positive, it has faced significant criticism 
 
 ### Recent Amplification (The Fix)
 To make the definition more practical, it was amplified (updated) to include:
-*   **"An ability to lead a [[socially and economically productive life]]."**
+*   **"An ability to lead a socially and economically productive life."**
 *   This addition moves the concept closer to a practical standard, emphasizing that health is a resource for everyday life, not just the object of living.
 
 ---
@@ -44,9 +44,9 @@ To make the definition more practical, it was amplified (updated) to include:
 ### Mnemonic
 To remember the defects of the WHO definition, think of **"ISO"**:
 
-*   **I** – **I**dealistic (Utopian goal)
-*   **S** – **S**tatic (Uses the word "state" instead of dynamic process)
-*   **O** – Not **O**perational (Cannot be measured directly)
+*   **I** - **I**dealistic (Utopian goal)
+*   **S** - **S**tatic (Uses the word "state" instead of dynamic process)
+*   **O** - Not **O**perational (Cannot be measured directly)
 
 ---
 
@@ -58,4 +58,57 @@ To remember the defects of the WHO definition, think of **"ISO"**:
 > Spectrum of Health - Showing a continuous line from Positive Health -> Better Health -> Freedom from Sickness -> Unrecognized Sickness -> Mild Sickness -> Severe Sickness -> Death
 
 ---
-**Previous:** [[Primordial prevention is a subset of primary prevention]]  **Next:** [[ASHAs of a sub-centre in 'X' district reported an outbreak of fever with rash cases of under five ch]]
+
+```dataviewjs
+const current = dv.current();
+
+// 1. TEMPLATE PROTECTION
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+
+    // 2. CHECK FOR VALID NUMBER
+    if (!isNaN(upValue)) {
+        
+        // 3. GET SUBJECT FOLDER
+        const subjectFolder = current.file.folder.split("/")[0];
+
+        // 4. FETCH AND SORT NOTES
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        // 5. FIND NEIGHBORS
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        // 6. RENDER CLICKABLE LINKS (Pure Markdown)
+        let nav = "---\n**";
+        
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+
+        // Add spacing and a divider between the links
+        nav += "** &emsp; | &emsp; **";
+
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+
+        nav += "**";
+        dv.paragraph(nav);
+
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

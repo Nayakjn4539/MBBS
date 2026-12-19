@@ -1,14 +1,13 @@
 ---
 status: pending
-tags: [National_Programme_for_Control_of_Blindness, NPCB, Community_Ophthalmology, Blindness, Vision_2020, Cataract, School_Eye_Screening, Public_Health]
+tags: []
 subject: Ophthalmology
 topic: Community Ophthalmology
 up: 239
 ---
 
-# [[Community Ophthalmology]] > National Programme for Control of Blindness
 
-# [[National Programme for Control of Blindness and Visual Impairment]] (NPCB&VI)
+# National Programme for Control of Blindness and Visual Impairment (NPCB&VI)
 
 ### Introduction and Evolution
 *   **Inception:** Launched in **1976** as a **100% Centrally Sponsored Scheme**.
@@ -17,7 +16,7 @@ up: 239
 *   **Current Framework:** Currently implemented under the umbrella of the **[[National Health Mission]] (NHM)**.
 
 ### Objectives
-The ultimate goal is to reduce the prevalence of **[[avoidable blindness]]**.
+The ultimate goal is to reduce the prevalence of **avoidable blindness**.
 *   **Target:** To reduce the prevalence of avoidable blindness to **<0.25% by 2025**.
 *   **Service Delivery:** To develop comprehensive eye-care facilities at primary, secondary, and tertiary levels.
 *   **Human Resources:** To develop human resources for providing eye care services.
@@ -43,8 +42,8 @@ Based on the National Blindness & Visual Impairment Survey (2015-2019):
 | Rank | Cause | Percentage Contribution |
 | :--- | :--- | :--- |
 | 1 | **[[Cataract]]** | 66.2% (Most Common Cause) |
-| 2 | **[[Corneal Opacity]]** | 7.4% |
-| 3 | **[[Refractive Error]]** | ~7% (Varies by survey/age group) |
+| 2 | **Corneal Opacity** | 7.4% |
+| 3 | **Refractive Error** | ~7% (Varies by survey/age group) |
 | 4 | **[[Glaucoma]]** | 5.8% |
 
 ### Organizational Structure
@@ -59,26 +58,26 @@ The program functions through a **Three-Tier System**:
 *   **Role:** Implementation at the state level, organizing training, and execution of civil works.
 
 #### 3. District Level
-*   **Body:** **[[District Blindness Control Society]] (DBCS)** (Now merged into District Health Society under NHM).
+*   **Body:** **[[Ophthalmology/Jignotes/Community Ophthalmology/National Programme for Control of Blindness|District Blindness Control Society]] (DBCS)** (Now merged into District Health Society under NHM).
 *   **Concept:** Decentralized planning and implementation.
 *   **Functions:** Arranging eye camps, transporting patients, managing funds, and engaging NGOs.
 
 ### Implementation Strategies (Infrastructure Pyramid)
-The program adopted the **[[Vision 2020: The Right to Sight]]** strategies to develop infrastructure based on population coverage.
+The program adopted the **Vision 2020: The Right to Sight** strategies to develop infrastructure based on population coverage.
 
 | Level of Care | Facility Name | Target Population Ratio | Key Functions |
 | :--- | :--- | :--- | :--- |
-| **Apex** | **[[Centre of Excellence]] (COE)** | 1 per 50 Million | Professional leadership, CME, Research, Advanced Tertiary care. |
-| **Tertiary** | **[[Training Centre]]** | 1 per 5 Million | Medical colleges/RIOs. Training, Retina surgery, Corneal transplant. |
-| **Secondary** | **[[Service Centre]]** | 1 per 500,000 | District Hospitals. Cataract surgery, Refraction, Referral services. |
-| **Primary** | **[[Vision Centre]]** | 1 per 50,000 | Primary eye care, Refraction, School screening. Managed by Ophthalmic Assistant/Optometrist. |
+| **Apex** | **Centre of Excellence (COE)** | 1 per 50 Million | Professional leadership, CME, Research, Advanced Tertiary care. |
+| **Tertiary** | **Training Centre** | 1 per 5 Million | Medical colleges/RIOs. Training, Retina surgery, Corneal transplant. |
+| **Secondary** | **Service Centre** | 1 per 500,000 | District Hospitals. Cataract surgery, Refraction, Referral services. |
+| **Primary** | **Vision Centre** | 1 per 50,000 | Primary eye care, Refraction, School screening. Managed by Ophthalmic Assistant/Optometrist. |
 
 > [!warning] Diagram Alert
 > Draw a pyramid with Vision Centres at the base and Centres of Excellence at the top, labeling population ratios
 
 ### Target Diseases
 The NPCB targets specific diseases identified under the "Vision 2020" initiative:
-1.  **[[Cataract]]** (Major focus: Improving Cataract Surgical Rate - CSR).
+1.  **Cataract** (Major focus: Improving Cataract Surgical Rate - CSR).
 2.  **Childhood Blindness.**
 3.  **Refractive Errors & Low Vision.**
 4.  **Corneal Blindness.**
@@ -113,4 +112,41 @@ The NPCB targets specific diseases identified under the "Vision 2020" initiative
 *   **Fixed Day Strategy:** For eye care services at PHC/CHC levels.
 
 ---
-**Previous:** [[Vision 2020 The Right to Sight]]  **Next:** [[School Eye Screening]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

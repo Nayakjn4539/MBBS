@@ -1,23 +1,15 @@
 ---
 status: pending
-tags: [epidemiology, mortality_rates, biostatistics, public_health, community_medicine]
+tags: []
 subject: Community medicine - kpark
 topic: Principles Of Epidemiology And Epidemiologic Methods
 up: 18
 ---
-
-# [[Principles Of Epidemiology And Epidemiologic Methods]] > Measurement of Mortality
-
-### Measurement of Mortality
-
+# Measurement of Mortality
 Mortality data is the traditional starting point for epidemiological studies. It is relatively easy to collect and provides vital clues about disease distribution and health status.
 
 #### **1. The Medical Certificate of Cause of Death**
-The basis of mortality data is the **Death Certificate**. For international comparability, the WHO recommends a standard format based on the [[International Classification of Diseases]] (ICD-10).
-
-> [!warning] Diagram Alert
-> Structure of the International Death Certificate showing Part I (Immediate and Underlying causes) and Part II (Significant associated conditions)
-
+The basis of mortality data is the **Death Certificate**. For international comparability, the WHO recommends a standard format based on the International Classification of Diseases (ICD-10).
 *   **Concept of Underlying Cause:** The most important entry. It is defined as the disease or injury that initiated the train of events leading directly to death.
     *   **Part I:** Chain of events leading directly to death.
         *   Line (a): Immediate cause.
@@ -53,7 +45,7 @@ These help identify groups "at risk" for preventive action. They avoid the confo
 
 #### **C. Case Fatality Rate (CFR)**
 *   **Definition:** The ratio of deaths to cases. It measures the **killing power** of a disease.
-*   **Clinical Relevance:** CFR is closely related to [[Virulence]]. It is used typically for acute infectious diseases (e.g., Cholera, Rabies, Ebola). It is *not* useful for chronic diseases.
+*   **Clinical Relevance:** CFR is closely related to Virulence. It is used typically for acute infectious diseases (e.g., Cholera, Rabies, Ebola). It is *not* useful for chronic diseases.
 *   **Formula:**
     $$ \frac{\text{Total deaths due to a disease}}{\text{Total number of cases of that disease}} \times 100 $$
 *   **Nature:** It is a **Proportion**, expressed as a percentage.
@@ -70,7 +62,7 @@ These help identify groups "at risk" for preventive action. They avoid the confo
 
 #### **E. Survival Rate**
 *   **Definition:** Proportion of survivors in a group studied over a period (usually 5 years).
-*   **Clinical Relevance:** Used as a yardstick for assessing standards of therapy, particularly in [[Cancer]] studies.
+*   **Clinical Relevance:** Used as a yardstick for assessing standards of therapy, particularly in Cancer studies.
 *   **Relation:** $Survival Rate = 1 - Case Fatality Rate$.
 
 ---
@@ -84,7 +76,7 @@ To compare death rates of two populations with different age structures (e.g., U
 
 #### **Indirect Standardization**
 *   **Requirement:** Used when age-specific rates of the study population are *not* available or unstable (small numbers). Requires the age structure of the study population and rates of a Standard Population.
-*   **Result:** Calculates the [[Standardized Mortality Ratio]] (SMR).
+*   **Result:** Calculates the Standardized Mortality Ratio (SMR).
 
 > **Standardized Mortality Ratio (SMR) Formula:**
 > $$ \text{SMR} = \frac{\text{Observed Deaths}}{\text{Expected Deaths}} \times 100 $$
@@ -97,13 +89,50 @@ To compare death rates of two populations with different age structures (e.g., U
 
 ### **4. Key Mortality Indicators Summary Table**
 
-| Measure | Numerator | Denominator | Multiplier | Utility |
-| :--- | :--- | :--- | :--- | :--- |
-| **[[Crude Death Rate]]** | Total Deaths | Mid-year Population | 1000 | Overall mortality check |
-| **[[Infant Mortality Rate]]** | Deaths <1 year | **Live Births** | 1000 | Best indicator of socio-economic status |
-| **[[Maternal Mortality Ratio]]** | Maternal Deaths | **Live Births** | 100,000 | Obstetric care quality |
-| **[[Case Fatality Rate]]** | Deaths from Disease X | Cases of Disease X | 100 | Virulence/Killing power |
-| **[[Proportional Mortality Rate]]** | Deaths from Disease X | Total Deaths | 100 | Disease burden/Priority |
+| Measure                                        | Numerator             | Denominator         | Multiplier | Utility                                 |
+| :--------------------------------------------- | :-------------------- | :------------------ | :--------- | :-------------------------------------- |
+| **[[Indicators of Health\|Crude Death Rate]]** | Total Deaths          | Mid-year Population | 1000       | Overall mortality check                 |
+| **Infant Mortality Rate**                      | Deaths <1 year        | **Live Births**     | 1000       | Best indicator of socio-economic status |
+| **Maternal Mortality Ratio**                   | Maternal Deaths       | **Live Births**     | 100,000    | Obstetric care quality                  |
+| **Case Fatality Rate**                         | Deaths from Disease X | Cases of Disease X  | 100        | Virulence/Killing power                 |
+| **Proportional Mortality Rate**                | Deaths from Disease X | Total Deaths        | 100        | Disease burden/Priority                 |
 
 ---
-**Previous:** [[Tools of Measurement]]  **Next:** [[Standardization of Rates]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

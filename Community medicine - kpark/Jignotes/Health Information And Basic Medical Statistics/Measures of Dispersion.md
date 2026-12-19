@@ -1,18 +1,19 @@
 ---
 status: pending
-tags: [Biostatistics, MeasuresOfDispersion, StandardDeviation, NormalDistribution, HealthInformation]
+tags:
+  - path
 subject: Community medicine - kpark
 topic: Health Information And Basic Medical Statistics
 up: 173
 ---
 
-# [[Health Information And Basic Medical Statistics]] > Measures of Dispersion
+# Measures of Dispersion
 
 ### **Measures of Dispersion (Variability)**
 
 In medical statistics, an average (Mean, Median, Mode) alone is insufficient to describe a set of data. We must know how the values are scattered or dispersed around that average. This is known as **Dispersion** or **Variability**.
 
-Biological data is inherently variable (e.g., Blood pressure varies from person to person). Measures of dispersion help quantify this [[Biological Variability]].
+Biological data is inherently variable (e.g., Blood pressure varies from person to person). Measures of dispersion help quantify this Biological Variability.
 
 The commonly used measures of dispersion are:
 1.  **Range**
@@ -52,7 +53,7 @@ This is the **most frequently used** and most important measure of dispersion.
     3.  Square each deviation $(x - \bar{x})^2$.
     4.  Sum the squared deviations ($\Sigma(x - \bar{x})^2$).
     5.  Divide by the number of observations minus one ($n-1$) to get **Variance**.
-    6.  Take the square root of the Variance to get [[Standard Deviation]].
+    6.  Take the square root of the Variance to get [[Community Medicine/Jignotes/HEALTH INFORMATION & BASIC MEDICAL STATISTICS/Standard deviation]].
 
 $$SD = \sqrt{\frac{\sum (x - \bar{x})^2}{n - 1}}$$
 
@@ -61,7 +62,7 @@ $$SD = \sqrt{\frac{\sum (x - \bar{x})^2}{n - 1}}$$
     *   **Small SD:** Data points are clustered closely around the mean (low variability).
 
 **Clinical Relevance:**
-SD helps define the **"Normal Limits"** of a biological characteristic (e.g., Height, BP). Values lying outside `Mean ± 2SD` are generally considered abnormal.
+SD helps define the **"Normal Limits"** of a biological characteristic (e.g., Height, BP). Values lying outside Mean ± 2SD are generally considered abnormal.
 
 ---
 
@@ -77,7 +78,7 @@ SD helps define the **"Normal Limits"** of a biological characteristic (e.g., He
 Most biological variables (e.g., Height, Weight, BP, IQ) follow a pattern where most values cluster around the center, and fewer values are found at the extremes. This pattern forms a **Normal Curve**.
 
 **Characteristics of a Normal Curve:**
-1.  **Shape:** [[Bell-shaped curve]].
+1.  **Shape:** Bell-shaped curve.
 2.  **Symmetry:** Bilaterally symmetrical. The left side is a mirror image of the right.
 3.  **Central Tendency:** **Mean = Median = Mode**. They all coincide at the center peak.
 4.  **Area:** The total area under the curve is 1 (or 100%).
@@ -127,4 +128,41 @@ It indicates how many Standard Deviations an observation ($x$) is away from the 
 *   **Normal Curve:** Mean=Median=Mode; 95% of values lie within Mean $\pm$ 2SD (Concept of "Normalcy").
 
 ---
-**Previous:** [[Measures of Central Tendency]]  **Next:** [[Sampling Techniques]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

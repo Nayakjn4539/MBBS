@@ -1,12 +1,12 @@
 ---
 status: pending
-tags: [NeonatalMortality, EssentialNewbornCare, Breastfeeding, PreventivePediatrics, PublicHealth, MCH]
+tags: []
 subject: Community Medicine
 topic: PREVENTIVE MEDICINE IN OBSTETRICS, PAEDIATRICS AND GERIATRICS
 up: 260
 ---
 
-# [[PREVENTIVE MEDICINE IN OBSTETRICS, PAEDIATRICS AND GERIATRICS]] > What do you mean by neonatal mortality? Why is it so important? Write in brief the components of essential newborn care with special reference to breast feeding.
+# PREVENTIVE MEDICINE IN OBSTETRICS, PAEDIATRICS AND GERIATRICS > What do you mean by neonatal mortality? Why is it so important? Write in brief the components of essential newborn care with special reference to breast feeding.
 
 ### Definition of Neonatal Mortality
 
@@ -17,8 +17,8 @@ up: 260
 $$ \text{NMR} = \frac{\text{Number of deaths of children under 28 days of age in a year}}{\text{Total live births in the same year}} \times 1000 $$.
 
 It is further subdivided into:
-1.  **[[Early Neonatal Mortality]]**: Deaths occurring during the first 7 days of life.
-2.  **[[Late Neonatal Mortality]]**: Deaths occurring from the 8th day to the 28th day of life.
+1.  **Early Neonatal Mortality**: Deaths occurring during the first 7 days of life.
+2.  **Late Neonatal Mortality**: Deaths occurring from the 8th day to the 28th day of life.
 
 ### Public Health Importance of Neonatal Mortality
 
@@ -26,13 +26,13 @@ Neonatal mortality is considered a critical indicator for the following reasons:
 
 1.  **High Mortality Burden:** About 40% to 47% of all under-five deaths occur in the neonatal period.
 2.  **Critical Window:** The risk of death is greatest during the first **24–48 hours** after birth.
-3.  **Endogenous Factors:** Unlike post-neonatal mortality (which is largely environmental), neonatal mortality is driven by endogenous factors like [[Low Birth Weight]], prematurity, and congenital anomalies, making it the most difficult part of infant mortality to alter.
+3.  **Endogenous Factors:** Unlike post-neonatal mortality (which is largely environmental), neonatal mortality is driven by endogenous factors like [[Perinatal Mortality Rate and Causes|Low Birth Weight]], prematurity, and congenital anomalies, making it the most difficult part of infant mortality to alter.
 4.  **Reflection of Care:** It serves as a measure of the quality of antenatal, intranatal, and neonatal care services available in the community.
 5.  **Preventability:** Nearly three-quarters of all neonatal deaths could be prevented if women were adequately nourished and received appropriate care during pregnancy, childbirth, and the postnatal period.
 
 ### Components of Essential Newborn Care (ENC)
 
-The primary goal of [[Essential Newborn Care]] is to assist the newborn in adapting to the external environment and reducing perinatal and neonatal mortality.
+The primary goal of Essential Newborn Care is to assist the newborn in adapting to the external environment and reducing perinatal and neonatal mortality.
 
 **The Main Components include:**
 
@@ -73,7 +73,7 @@ Breastfeeding is the ideal form of infant feeding and crucial for survival.
 *   **For Mother:** Acts as a natural contraceptive (Lactational Amenorrhea Method), protects against breast/ovarian cancer, and is economical.
 
 **6. Baby Friendly Hospital Initiative (BFHI):**
-*   Hospitals must follow the "Ten Steps to Successful Breastfeeding," which includes practicing **[[Rooming-in]]** (keeping mother and baby together 24 hours a day) and strictly avoiding feeding bottles or pacifiers.
+*   Hospitals must follow the "Ten Steps to Successful Breastfeeding," which includes practicing **Rooming-in** (keeping mother and baby together 24 hours a day) and strictly avoiding feeding bottles or pacifiers.
 
 #### Mnemonic for Essential Newborn Care: "WIPE"
 *   **W**armth (Thermal protection)
@@ -84,7 +84,43 @@ Breastfeeding is the ideal form of infant feeding and crucial for survival.
 #### Clinical Relevance
 In a community setting, the **ASHA** worker plays a vital role in Home Based Newborn Care (HBNC). She is responsible for visiting the newborn on days 1, 3, 7, 14, 21, 28, and 42 to monitor weight, ensure exclusive breastfeeding, and detect danger signs like sepsis or hypothermia.
 
----
 
 ---
-**Previous:** [[In a block of west Bengal, recent statistics showed a lower rate of institutional delivery. As a hea]]  **Next:** [[Define Low Birth Weight . What is its prevalence in India and the target to achieve What measures wo]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

@@ -1,17 +1,16 @@
 ---
 status: pending
-tags: [ParsPlanitis, IntermediateUveitis, Uveitis, Ophthalmology, Snowbanking, Snowballs, CystoidMacularEdema, Retina, MultipleSclerosis]
+tags: []
 subject: Ophthalmology
 topic: Diseases Of Uveal Tract
 up: 87
 ---
 
-# [[Diseases Of Uveal Tract]] > Pars Planitis
 
 # Pars Planitis (Intermediate Uveitis)
 
 ### Definition and Nomenclature
-**Pars Planitis** is a specific subset of [[Intermediate Uveitis]] where the primary site of inflammation is the **pars plana** of the [[ciliary body]], peripheral [[retina]], and the underlying [[choroid]].
+**Pars Planitis** is a specific subset of Intermediate Uveitis where the primary site of inflammation is the **pars plana** of the [[ciliary body]], peripheral [[retina]], and the underlying choroid.
 *   It is considered an **idiopathic** chronic inflammation.
 *   The term **Intermediate Uveitis** is a broader term comprising inflammation of the anterior vitreous, peripheral retina, and pars plana.
 
@@ -44,14 +43,14 @@ In about 85% of cases, the condition is **Idiopathic** (Primary Pars Planitis). 
 **Signs:**
 1.  **Anterior Segment:**
     *   Usually quiet ("White Uveitis").
-    *   Minimal [[aqueous flare]] and cells.
-    *   Few [[keratic precipitates]] (KPs) may be seen (Spill-over anterior uveitis).
+    *   Minimal aqueous flare and cells.
+    *   Few keratic precipitates (KPs) may be seen (Spill-over anterior uveitis).
 2.  **Vitreous (Hallmark Features):**
     *   **Vitritis:** Cellular infiltration in the vitreous.
-    *   **Snowballs:** Whitish, focal inflammatory exudates (aggregates of inflammatory cells) usually found in the inferior vitreous near the [[ora serrata]]. Also referred to as "Ant's eggs" or "Cotton ball opacities".
-    *   **Snowbanking:** A grey-white fibrovascular plaque/exudate over the inferior pars plana. This is the **pathognomonic** feature of pars planitis. Best seen with [[indirect ophthalmoscopy]] with scleral indentation.
+    *   **Snowballs:** Whitish, focal inflammatory exudates (aggregates of inflammatory cells) usually found in the inferior vitreous near the ora serrata. Also referred to as "Ant's eggs" or "Cotton ball opacities".
+    *   **Snowbanking:** A grey-white fibrovascular plaque/exudate over the inferior pars plana. This is the **pathognomonic** feature of pars planitis. Best seen with indirect ophthalmoscopy with scleral indentation.
 3.  **Retina:**
-    *   Peripheral [[periphlebitis]] (sheathing of terminal venules).
+    *   Peripheral periphlebitis (sheathing of terminal venules).
 
 > [!warning] Diagram Alert
 > Draw a fundus view showing "Snowballs" (white dots) floating in the inferior vitreous and "Snowbanking" (a continuous white band) at the extreme periphery/pars plana.
@@ -69,7 +68,10 @@ The disease is usually chronic and may follow three patterns:
 *   **[[Retinal Detachment]]:** Tractional RD due to cyclitic membranes.
 *   **Cyclitic Membrane:** Fibrovascular membrane behind the lens.
 *   **Secondary [[Glaucoma]].**
-*   **Band-shaped [[Keratopathy]]** (more common in children).
+*   **Band-shaped Keratopathy** (more common in children).
+* Cyclitic membrane
+* Pthisis bulbi
+
 
 ### Differential Diagnosis
 *   **Infectious:** Toxocariasis (Peripheral granuloma), Tuberculosis, Syphilis.
@@ -89,7 +91,7 @@ The management follows a **four-step protocol** (Kaplan’s Approach):
 
 | Step | Modality | Indication/Details |
 | :--- | :--- | :--- |
-| **Step 1** | **Corticosteroids** | **Periocular:** Posterior sub-tenon injection of [[triamcinolone]] (preferred).<br>**Systemic:** Oral steroids used if bilateral severe disease or resistant to local therapy. Topical steroids are ineffective for posterior segment inflammation. |
+| **Step 1** | **Corticosteroids** | **Periocular:** Posterior sub-tenon injection of triamcinolone (preferred).<br>**Systemic:** Oral steroids used if bilateral severe disease or resistant to local therapy. Topical steroids are ineffective for posterior segment inflammation. |
 | **Step 2** | **Immunosuppressives** | Used if steroids fail or cause intolerance. Drugs: [[Methotrexate]], [[Azathioprine]], [[Cyclosporine]]. |
 | **Step 3** | **Cryotherapy / Laser** | Applied to the area of **snowbanking** to destroy the fibrovascular plaque and reduce neovascularization. |
 | **Step 4** | **Pars Plana Vitrectomy (PPV)** | Indicated for:<br>1. Non-resolving vitreous hemorrhage.<br>2. Tractional retinal detachment.<br>3. Epiretinal membranes.<br>4. Persistent CME unresponsive to medical therapy. |
@@ -99,4 +101,41 @@ The management follows a **four-step protocol** (Kaplan’s Approach):
 *   **Cystoid Macular Edema** is the primary reason for permanent visual impairment; therefore, monitoring macular status is crucial.
 
 ---
-**Previous:** [[Anterior Uveitis]]  **Next:** [[Granulomatous vs Non-Granulomatous Uveitis]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

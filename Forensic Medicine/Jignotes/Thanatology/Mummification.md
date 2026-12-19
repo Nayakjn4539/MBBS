@@ -1,22 +1,20 @@
 ---
 status: pending
-tags: [Mummification, Putrefaction, Adipocere, Time_Since_Death, Forensic_Taphonomy, Postmortem_Changes, Identification]
+tags: []
 subject: Forensic Medicine
 topic: Thanatology
 up: 59
 ---
 
-# [[Thanatology]] > Mummification
-
 # Mummification
 
 ### Definition
-[[Mummification]] is a modification of the putrefactive process characterized by the **dehydration** or drying and shrivelling of the cadaver. It occurs when the evaporation of body fluids takes place rapidly before the onset of [[putrefaction]], effectively pausing the natural decay process.
+Mummification is a modification of the putrefactive process characterized by the **dehydration** or drying and shrivelling of the cadaver. It occurs when the evaporation of body fluids takes place rapidly before the onset of putrefaction, effectively pausing the natural decay process.
 
 ### Mechanism
 The fundamental pathology is the **evaporation of water** from the body.
 *   Bacterial growth and enzymatic activity require moisture.
-*   When the body water content falls below a critical level (rapid dehydration), the growth of microorganisms responsible for [[putrefaction]] is retarded or stopped.
+*   When the body water content falls below a critical level (rapid dehydration), the growth of microorganisms responsible for putrefaction is retarded or stopped.
 *   The body effectively becomes a "natural mummy."
 
 ### Predisposing Factors
@@ -32,7 +30,7 @@ For mummification to occur, specific environmental and bodily conditions are req
 *   **Age:** Newborns and infants mummify readily due to a large surface area-to-mass ratio and lower moisture content (sterile gut).
 *   **Body Habitus:** Lean, thin bodies mummify faster than obese bodies (fat retains moisture).
 *   **Cause of Death:** Deaths associated with extensive fluid loss (e.g., cholera, severe haemorrhage, chronic wasting diseases) predispose to mummification.
-*   **Poisons:** Chronic poisoning by [[Arsenic]] or [[Antimony]] preserves tissues and delays decomposition, favoring mummification.
+*   **Poisons:** Chronic poisoning by [[Arsenic]] or Antimony preserves tissues and delays decomposition, favoring mummification.
 
 > **Mnemonic for Factors: "SAND"**
 > *   **S** - Shallow grave / Sandy soil
@@ -50,7 +48,7 @@ For mummification to occur, specific environmental and bodily conditions are req
 *   **Facial Features:** Often distorted but **recognizable**.
 *   **Weight:** Significant reduction in body weight (up to **60–70%** loss).
 *   **Odour:** The body is practically **odourless**.
-*   **Luminescence:** Occasionally, mummified bodies may show [[Postmortem Luminescence]] due to fungal growth (*Armillaria mellea*) or bacteria (*Photobacterium fischeri*).
+*   **Luminescence:** Occasionally, mummified bodies may show Postmortem Luminescence due to fungal growth (*Armillaria mellea*) or bacteria (*Photobacterium fischeri*).
 
 **Internal Findings:**
 *   **Viscera:** Internal organs become shrunken, hard, dark brown/black, and desiccated. They may fuse into a single unrecognizable mass.
@@ -69,18 +67,18 @@ The time taken depends heavily on climatic conditions.
 ### Medicolegal Importance
 Mummification is highly significant in forensic investigations for three main reasons:
 
-1.  **[[Identification]]:** Because facial features and skin marks (scars, tattoos, moles) are preserved, personal identification is possible even after a long interval. Fingerprints may sometimes be reconstituted.
-2.  **[[Cause of Death]]:** Injuries like stab wounds, bullet holes, and ligature marks (in [[Strangulation]] or [[Hanging]]) are preserved as the skin does not liquefy. However, the shrinkage of skin may make wounds appear smaller than they originally were.
-3.  **Time Since Death ([[Postmortem Interval]]):** The degree of mummification helps in estimating the approximate time of death.
+1.  **[[road traffic accident injuries#Identification|Identification]]:** Because facial features and skin marks (scars, tattoos, moles) are preserved, personal identification is possible even after a long interval. Fingerprints may sometimes be reconstituted.
+2.  **Cause of Death:** Injuries like stab wounds, bullet holes, and ligature marks (in [[Strangulation]] or [[Hanging]]) are preserved as the skin does not liquefy. However, the shrinkage of skin may make wounds appear smaller than they originally were.
+3.  **Time Since Death (Postmortem Interval):** The degree of mummification helps in estimating the approximate time of death.
 
 ### Partial Mummification and Adipocere
 It is possible for a body to show **mixed changes**.
-*   Parts of the body in contact with the ground (retaining moisture) may undergo [[Adipocere]] formation.
+*   Parts of the body in contact with the ground (retaining moisture) may undergo Adipocere formation.
 *   Exposed parts (exposed to dry air) may undergo Mummification.
 
 ### Difference between Adipocere and Mummification
 
-| Feature | [[Adipocere]] (Saponification) | [[Mummification]] |
+| Feature | Adipocere (Saponification) | Mummification |
 | :--- | :--- | :--- |
 | **Mechanism** | Hydrolysis and hydrogenation of body fats | Dehydration/Evaporation of body fluids |
 | **Condition Required** | High moisture/Water, Warmth, Lack of air | Dryness, High temperature, Moving air |
@@ -92,4 +90,41 @@ It is possible for a body to show **mixed changes**.
 | **Permanent Preservation** | Yes | Yes |
 
 ---
-**Previous:** [[Adipocere Formation]]  **Next:** [[Estimation of Time Since Death]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

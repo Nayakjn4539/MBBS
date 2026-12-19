@@ -1,16 +1,15 @@
 ---
 status: pending
-tags: [Cornea, Lens, Refractive_Error, Physiological_Optics, Embryology_Eye, Vitreous, Aqueous_Humour]
+tags: []
 subject: Ophthalmology
 topic: Optics And Refraction
 up: 24
 ---
 
-# [[Optics And Refraction]] > Refractory apparatus
 
 # Refractory Apparatus of the Eye
 
-The refractory apparatus of the eye is a compound optical system responsible for converging light rays onto the [[retina]] to form a clear image. It consists of four transparent media: the [[cornea]], [[aqueous humour]], [[crystalline lens]], and [[vitreous humour]].
+The refractory apparatus of the eye is a compound optical system responsible for converging light rays onto the [[Retina|retina]] to form a clear image. It consists of four transparent media: the [[cornea]], aqueous humour, crystalline lens, and [[vitreous humour]].
 
 ## 1. Overview of Refractive Indices and Power
 
@@ -30,7 +29,7 @@ The total dioptric power of the eye is approximately **+58 D to +60 D**.
 
 ## 2. The Cornea
 
-The [[cornea]] is the clear, avascular, watch-glass-like structure forming the anterior 1/6th of the outer coat. It is the **major refracting surface** of the eye.
+The cornea is the clear, avascular, watch-glass-like structure forming the anterior 1/6th of the outer coat. It is the **major refracting surface** of the eye.
 
 ### A. Anatomy
 *   **Shape:** Convex anteriorly; elliptical anterior surface (Horizontal diameter 11.7 mm, Vertical 11 mm); circular posterior surface (11.5 mm).
@@ -67,18 +66,18 @@ Corneal transparency is maintained by:
 
 ## 3. The Aqueous Humour
 
-A clear watery fluid filling the [[anterior chamber]] (0.25 ml) and [[posterior chamber]] (0.06 ml).
+A clear watery fluid filling the anterior chamber (0.25 ml) and posterior chamber (0.06 ml).
 
 *   **Physiology:**
     *   **Refractive Index:** 1.336.
     *   **Functions:** Maintains **Intraocular Pressure (IOP)**, provides nutrition to avascular cornea and lens, and acts as a refractive medium.
-    *   **Formation:** Produced by non-pigmented epithelium of [[ciliary processes]] via active secretion (major mechanism), ultrafiltration, and diffusion.
+    *   **Formation:** Produced by non-pigmented epithelium of ciliary processes via active secretion (major mechanism), ultrafiltration, and diffusion.
 
 ---
 
 ## 4. The Crystalline Lens
 
-A transparent, biconvex, crystalline structure suspended by the [[zonules of Zinn]]. It provides the mechanism for **fine-tuning** focus ([[accommodation]]).
+A transparent, biconvex, crystalline structure suspended by the zonules of Zinn. It provides the mechanism for **fine-tuning** focus (accommodation).
 
 ### A. Anatomy
 *   **Shape:** Biconvex. Anterior surface radius 10 mm; Posterior surface radius 6 mm (posterior is more convex).
@@ -100,8 +99,8 @@ A transparent, biconvex, crystalline structure suspended by the [[zonules of Zin
 *   **Metabolism:** Anaerobic glycolysis (85%). High concentration of **Glutathione** prevents oxidative damage/cataract.
 
 **Accommodation Mechanism (Von Helmholtz Theory):**
-*   **Far Vision:** [[Ciliary muscle]] relaxes $\rightarrow$ Zonules tense $\rightarrow$ Lens flattened.
-*   **Near Vision:** [[Ciliary muscle]] contracts $\rightarrow$ Zonules relax $\rightarrow$ Lens becomes more globular (increased curvature) $\rightarrow$ Increased power.
+*   **Far Vision:** [[Uveal Tract#Ciliary Muscle|Ciliary muscle]] relaxes $\rightarrow$ Zonules tense $\rightarrow$ Lens flattened.
+*   **Near Vision:** Ciliary muscle contracts $\rightarrow$ Zonules relax $\rightarrow$ Lens becomes more globular (increased curvature) $\rightarrow$ Increased power.
 
 ---
 
@@ -112,7 +111,7 @@ Transparent, inert, hydrogel filling the posterior 4/5ths of the globe (posterio
 ### A. Anatomy
 *   **Composition:** 98-99% water, Type II Collagen, Hyaluronic acid.
 *   **Structure:** Cortex (denser) and Nucleus. Contains the **Hyaloid Canal** (Cloquet's canal), a remnant of the fetal hyaloid artery.
-*   **Attachments:** Strongest at the **Vitreous Base** (ora serrata), followed by the [[optic disc]], macula, and posterior lens capsule (Weigert’s ligament).
+*   **Attachments:** Strongest at the **Vitreous Base** (ora serrata), followed by the [[Optic disc]], macula, and posterior lens capsule (Weigert’s ligament).
 
 ### B. Embryology
 *   **Primary Vitreous:** From **Mesoderm** (vascularized).
@@ -152,8 +151,8 @@ Important for understanding strabismus and refractive surgery.
 | Axis | Definition |
 | :--- | :--- |
 | **Optical Axis** | Line passing through the center of the cornea and lens. |
-| **Visual Axis** | Line joining the object of fixation to the [[fovea]], passing through the nodal point. |
-| **Pupillary Axis** | Line passing through the center of the [[pupil]] perpendicular to the cornea. |
+| **Visual Axis** | Line joining the object of fixation to the fovea, passing through the nodal point. |
+| **Pupillary Axis** | Line passing through the center of the pupil perpendicular to the cornea. |
 
 | Angle | Definition | Clinical Significance |
 | :--- | :--- | :--- |
@@ -162,4 +161,41 @@ Important for understanding strabismus and refractive surgery.
 | **Angle Gamma ($\gamma$)** | Angle between Optical axis and Fixation axis. | Less clinical use. |
 
 ---
-**Previous:** [[Ocular Motility Examination]]  **Next:** [[Optics of Normal Eye]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

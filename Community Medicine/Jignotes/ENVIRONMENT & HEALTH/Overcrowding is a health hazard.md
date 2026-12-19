@@ -1,17 +1,17 @@
 ---
 status: pending
-tags: [overcrowding, housing_standards, environmental_health, communicable_diseases, public_health]
+tags: []
 subject: Community Medicine
 topic: ENVIRONMENT & HEALTH
 up: 327
 ---
 
-# [[ENVIRONMENT & HEALTH]] > Overcrowding is a health hazard
+# Overcrowding is a health hazard
 
 ### Overcrowding as a Health Hazard
 
 **Definition**
-[[Overcrowding]] refers to the situation in which more people are living within a single dwelling than there is space for, such that movement is restricted, privacy is secluded, hygiene is impossible, and rest and sleep are difficult.
+Overcrowding refers to the situation in which more people are living within a single dwelling than there is space for, such that movement is restricted, privacy is secluded, hygiene is impossible, and rest and sleep are difficult.
 
 It is a health stressor leading to physical, mental, and social health problems.
 
@@ -54,7 +54,7 @@ Overcrowding is considered to exist if **2 persons over 9 years of age**, not hu
 ---
 
 ### Health Hazards of Overcrowding
-Overcrowding affects the [[Physical Environment]], biological environment, and psychosocial environment of the individual.
+Overcrowding affects the Physical Environment, biological environment, and psychosocial environment of the individual.
 
 **1. Respiratory Infections**
 Close proximity increases the transmission of airborne droplet infections.
@@ -80,12 +80,12 @@ Lack of privacy and personal space leads to:
 *   Growth of slums and squatter settlements leads to social isolation and neurosis.
 
 **6. Increased Morbidity and Mortality**
-High [[Morbidity]] and mortality rates (especially infant and maternal mortality) are observed where housing conditions are sub-standard.
+High Morbidity and mortality rates (especially infant and maternal mortality) are observed where housing conditions are sub-standard.
 
 ---
 
 ### Clinical Relevance
-*   **Tuberculosis Control:** In [[RNTCP]]/NTEP, history of overcrowding is a crucial risk factor. Latent TB converts to active TB more frequently in overcrowded, ill-ventilated slums.
+*   **Tuberculosis Control:** In [[National Tuberculosis Elimination Program|RNTCP]]/NTEP, history of overcrowding is a crucial risk factor. Latent TB converts to active TB more frequently in overcrowded, ill-ventilated slums.
 *   **Scabies Outbreaks:** Often seen in hostels, barracks, or large families living in single rooms due to sharing of bedding and close contact.
 
 ---
@@ -104,4 +104,41 @@ High [[Morbidity]] and mortality rates (especially infant and maternal mortality
 > create a simple floor plan diagram showing a single room with measurements (e.g., 80 sq ft) and placing 3 adults inside to visually demonstrate the violation of 'Floor Space' and 'Persons per Room' criteria
 
 ---
-**Previous:** [[Integrated vector management is the most effective method of vector control]]  **Next:** [[Sanitation barrier aims at breaking the transmission cycle of faecal borne Diseases]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

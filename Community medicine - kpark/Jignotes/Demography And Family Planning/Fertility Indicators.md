@@ -1,19 +1,16 @@
 ---
-status: pending
-tags: [fertility_indicators, demography, family_planning, TFR, NRR, GFR, public_health_statistics, PSM]
+status: Exam2
+tags: []
 subject: Community medicine - kpark
 topic: Demography And Family Planning
 up: 102
 ---
-
-# [[Demography And Family Planning]] > Fertility Indicators
-
 # Fertility Indicators
 
 Fertility indicators are vital statistics used to measure the rate of childbearing in a population. Unlike fecundity (the physiological capacity to reproduce), fertility refers to the **actual bearing of children**.
 
 ### 1. General Fertility Rate (GFR)
-This is a measure of fertility that focuses specifically on the population at risk of childbearing (women of reproductive age), making it superior to [[Crude Birth Rate (CBR)]].
+This is a measure of fertility that focuses specifically on the population at risk of childbearing (women of reproductive age), making it superior to Crude Birth Rate (CBR).
 
 *   **Definition:** The number of live births per 1,000 women in the reproductive age group (usually 15–49 years) in a given year.
 *   **Formula:**
@@ -50,7 +47,7 @@ This is a critical demographic indicator for population stabilization.
     *   **NRR = 1:** The population is constant (Replacement level). Each generation of mothers is exactly replacing itself.
     *   **NRR < 1:** The reproductive performance is below replacement level (declining population).
     *   **NRR > 1:** The population is increasing.
-*   **Relation to CPR:** To achieve an NRR of 1, the [[Couple Protection Rate (CPR)]] usually needs to exceed **60%**.
+*   **Relation to CPR:** To achieve an NRR of 1, the Couple Protection Rate (CPR) usually needs to exceed **60%**.
 
 ---
 
@@ -64,7 +61,6 @@ This is a critical demographic indicator for population stabilization.
 | **Value Relation** | Always higher than NRR | Always lower than GRR |
 | **Significance** | Theoretical maximum reproduction | Actual replacement potential |
 
-[Sources: 438, 439, 567, 568]
 
 ---
 
@@ -78,4 +74,41 @@ This is a critical demographic indicator for population stabilization.
 > flow chart showing the relationship between CPR increasing, TFR decreasing to 2.1, and NRR reaching 1 for population stabilization
 
 ---
-**Previous:** [[Demographic Cycle and Trends in India]]  **Next:** [[Family Planning Methods]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

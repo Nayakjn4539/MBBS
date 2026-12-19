@@ -1,12 +1,12 @@
 ---
 status: pending
-tags: [Choroidal_Degeneration, Gyrate_Atrophy, Choroideremia, Pathological_Myopia, Ophthalmology, Retina, Uveal_Tract]
+tags: []
 subject: Ophthalmology
 topic: Diseases Of Uveal Tract
 up: 97
 ---
 
-# [[Diseases Of Uveal Tract]] > Choroidal Degeneration
+# Choroidal Degeneration
 
 ### Classification of Choroidal Degenerations
 
@@ -24,30 +24,30 @@ These conditions often present with progressive loss of vision (night blindness 
 #### 1. Essential Gyrate Atrophy
 A rare, hereditary, metabolic disorder affecting the choroid and retina.
 
-*   **Etiology:** Inborn error of amino acid metabolism due to deficiency of the mitochondrial matrix enzyme **[[Ornithine Ketoacid Aminotransferase]] (OAT)**.
+*   **Etiology:** Inborn error of amino acid metabolism due to deficiency of the mitochondrial matrix enzyme **Ornithine Ketoacid Aminotransferase (OAT)**.
     *   leads to **Hyperornithinaemia** (increased ornithine in plasma, urine, CSF, and aqueous humor).
 *   **Inheritance:** [[Autosomal Recessive]].
 *   **Clinical Features:**
     *   **Onset:** First decade of life.
-    *   **Symptoms:** Night blindness ([[Nyctalopia]]) is the prominent symptom.
+    *   **Symptoms:** Night blindness (Nyctalopia) is the prominent symptom.
     *   **Fundus Appearance:**
         *   Starts as **scalloped circular patches** of chorioretinal atrophy in the retinal periphery.
         *   Lesions coalesce and progress towards the posterior pole.
-        *   **End Stage:** Almost the entire [[Choriocapillaris]] and [[Retinal Pigment Epithelium]] (RPE) disappear. The fundus appears white (sclera visible) with only the macula preserved until very late.
+        *   **End Stage:** Almost the entire Choriocapillaris and Retinal Pigment Epithelium (RPE) disappear. The fundus appears white (sclera visible) with only the macula preserved until very late.
         *   Fine, velvet-like pigmentation may be seen.
 *   **Associated Ocular Features:**
-    *   High [[Axial Myopia]].
+    *   High Axial Myopia.
     *   Posterior Subcapsular [[Cataract]].
 *   **Investigations:**
     *   **ERG (Electroretinogram):** Non-recordable or severely reduced.
 *   **Treatment:**
-    *   **[[Pyridoxine]] (Vitamin B6):** Some patients are B6-responsive and show better prognosis.
+    *   **[[Vitamin B6|Pyridoxine]] (Vitamin B6):** Some patients are B6-responsive and show better prognosis.
     *   **Diet:** Low protein diet with **Arginine restriction** (as ornithine is synthesized from arginine).
 
 #### 2. Choroideremia
 A hereditary degeneration primarily affecting males.
 
-*   **Inheritance:** [[X-linked Recessive]] (Affects males; females are carriers).
+*   **Inheritance:** X-linked Recessive (Affects males; females are carriers).
 *   **Clinical Features:**
     *   **Onset:** First decade of life.
     *   **Symptoms:** Progressive **Night Blindness**.
@@ -73,19 +73,19 @@ Also known as Central Areolar Choroidal Atrophy (Sclerosis).
 #### 4. Senile Central Choroidal Atrophy
 *   **Subtypes:**
     1.  **Central Guttate Choroidal Atrophy (Tay's Choroiditis):**
-        *   Characterized by numerous minute yellowish-white spots (**[[Drusen]]** or colloid bodies) in the macular region.
-        *   These are hyaline excrescences on [[Bruch's Membrane]].
+        *   Characterized by numerous minute yellowish-white spots (**Drusen** or colloid bodies) in the macular region.
+        *   These are hyaline excrescences on Bruch's Membrane.
     2.  **Central Areolar Choroidal Atrophy:** (As described above, may present as a senile change).
 
 #### 5. Myopic Chorioretinal Degeneration
-Occurs in **[[Pathological Myopia]]** (High myopia > -6D) due to excessive axial elongation of the eyeball. It is not inflammatory but degenerative.
+Occurs in **Pathological Myopia** (High myopia > -6D) due to excessive axial elongation of the eyeball. It is not inflammatory but degenerative.
 
 *   **Fundus Changes:**
-    *   **[[Temporal Myopic Crescent]]:** White crescent at the temporal border of the disc due to choroidal atrophy exposing the sclera.
-    *   **[[Posterior Staphyloma]]:** Ectasia of the sclera at the posterior pole; vessels appear to bend backward over the margin.
-    *   **[[Tigroid Fundus]]:** Tessellated appearance due to thinning of RPE and visibility of choroidal vessels.
-    *   **[[Lacquer Cracks]]:** Linear breaks in Bruch's membrane.
-    *   **[[Foster-Fuchs Spot]]:** Dark red/black circular spot at the macula due to subretinal neovascularization and hemorrhage.
+    *   **Temporal Myopic Crescent:** White crescent at the temporal border of the disc due to choroidal atrophy exposing the sclera.
+    *   **Posterior Staphyloma:** Ectasia of the sclera at the posterior pole; vessels appear to bend backward over the margin.
+    *   **Tigroid Fundus:** Tessellated appearance due to thinning of RPE and visibility of choroidal vessels.
+    *   **Lacquer Cracks:** Linear breaks in Bruch's membrane.
+    *   **Foster-Fuchs Spot:** Dark red/black circular spot at the macula due to subretinal neovascularization and hemorrhage.
 *   **Complications:** Retinal Detachment, Complicated Cataract, Vitreous Liquefaction.
 
 ---
@@ -95,7 +95,7 @@ Occurs in **[[Pathological Myopia]]** (High myopia > -6D) due to excessive axial
 *   **Definition:** Occurs following inflammatory lesions of the fundus (Post-inflammatory).
 *   **Clinical Features:**
     *   Scattered areas of chorioretinal atrophy.
-    *   **[[Pseudoretinitis Pigmentosa]]:** The ophthalmoscopic picture resembles Retinitis Pigmentosa (pigment clumping and atrophy) but lacks the characteristic distribution and genetic history.
+    *   **Pseudoretinitis Pigmentosa:** The ophthalmoscopic picture resembles Retinitis Pigmentosa (pigment clumping and atrophy) but lacks the characteristic distribution and genetic history.
     *   Causes include Syphilis (diffuse chorioretinitis).
 
 ---
@@ -120,4 +120,57 @@ Occurs in **[[Pathological Myopia]]** (High myopia > -6D) due to excessive axial
 > Fundus image of Central Areolar Choroidal Dystrophy showing punched out macular lesion with visible large choroidal vessels
 
 ---
-**Previous:** [[Uveal Tract Degenerations]]  **Next:** [[Choroidal Detachments]]
+
+```dataviewjs
+const current = dv.current();
+
+// 1. TEMPLATE PROTECTION
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+
+    // 2. CHECK FOR VALID NUMBER
+    if (!isNaN(upValue)) {
+        
+        // 3. GET SUBJECT FOLDER
+        const subjectFolder = current.file.folder.split("/")[0];
+
+        // 4. FETCH AND SORT NOTES
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        // 5. FIND NEIGHBORS
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        // 6. RENDER CLICKABLE LINKS (Pure Markdown)
+        let nav = "---\n**";
+        
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+
+        // Add spacing and a divider between the links
+        nav += "** &emsp; | &emsp; **";
+
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+
+        nav += "**";
+        dv.paragraph(nav);
+
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

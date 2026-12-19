@@ -1,16 +1,16 @@
 ---
 status: pending
-tags: [Family_Physician, General_Practice, Primary_Health_Care, Family_Planning, Community_Medicine]
+tags: []
 subject: Community Medicine
 topic: DEMOGRAPHY AND FAMILY PLANNING
 up: 239
 ---
 
-# [[DEMOGRAPHY AND FAMILY PLANNING]] > Family physician
+# Family physician
 
 ### Family Physician (General Practitioner)
 
-The [[Family Physician]] or General Practitioner (GP) is often described as the **backbone of the healthcare delivery system**. Unlike specialists who focus on specific organs or diseases, the family physician is concerned with the "whole person" and treats the **family as the unit of care**.
+The Family Physician or General Practitioner (GP) is often described as the **backbone of the healthcare delivery system**. Unlike specialists who focus on specific organs or diseases, the family physician is concerned with the "whole person" and treats the **family as the unit of care**.
 
 They provide **comprehensive** and **personalized** care, acting as the first point of contact for individuals within the health system.
 
@@ -26,15 +26,15 @@ The practice of a family physician revolves around three essential components:
 3.  **Referrals**
 
 #### **1. Curative Functions**
-*   **Diagnosis and Treatment:** Diagnose and treat common ailments (e.g., respiratory infections, diarrhea) and chronic conditions (e.g., [[Hypertension]], Diabetes).
+*   **Diagnosis and Treatment:** Diagnose and treat common ailments (e.g., respiratory infections, diarrhea) and chronic conditions (e.g., [[Cardiovascular Diseases|Hypertension]], Diabetes).
 *   **Minor Surgery:** Perform minor surgical, obstetric, and ENT procedures.
 *   **Emergency Care:** Handle medical, surgical, or obstetric emergencies (e.g., shock, acute abdomen, dehydration) until stabilized or referred.
 *   **Clinical Sense:** Rely on clinical skills with minimal laboratory tests to diagnose illnesses.
 
 #### **2. Preventive and Promotive Functions**
-This is a critical area where the Family Physician integrates [[Community Medicine]] into daily practice:
+This is a critical area where the Family Physician integrates Community Medicine into daily practice:
 *   **Immunization:** Administer vaccines and advise on the [[National Immunization Schedule]].
-*   **Maternal and Child Health ([[MCH]]):** Provide antenatal, natal, and postnatal care.
+*   **Maternal and Child Health ([[Demography And Family Planning\|MCH]]):** Provide antenatal, natal, and postnatal care.
 *   **Health Education:** Educate patients on nutrition, hygiene, and lifestyle modifications during illness when they are most receptive.
 *   **Notification:** Notify health authorities about notifiable communicable diseases.
 *   **Vital Statistics:** Assist in the registration of births and deaths.
@@ -43,7 +43,7 @@ This is a critical area where the Family Physician integrates [[Community Medici
 Given the context of population stabilization, the Family Physician plays a pivotal role:
 *   **Counseling:** Advise couples on the **Small Family Norm** and appropriate spacing methods.
 *   **Services:** Provide contraceptives (condoms, oral pills) and facilitate access to sterilization services.
-*   **Medical Termination of Pregnancy ([[MTP]]):** Inform women about the MTP Act and facilitate safe abortion services if required.
+*   **Medical Termination of Pregnancy ([[National Family Welfare Program|MTP]]):** Inform women about the MTP Act and facilitate safe abortion services if required.
 *   **Motivation:** Motivate eligible couples for family planning as they have established trust and rapport.
 
 #### **4. Referral Services**
@@ -57,7 +57,7 @@ The GP must know their limitations and refer patients to specialists when:
 ### **Community Skills of a Family Physician**
 To be successful and effective, a GP needs specific community skills:
 *   **Knowledge of the Community:** Understanding local beliefs, customs, and health practices.
-*   **Knowledge of Indigenous Systems:** Awareness of local [[AYUSH]] practices to guide patients correctly.
+*   **Knowledge of Indigenous Systems:** Awareness of local [[Family physician|AYUSH]] practices to guide patients correctly.
 *   **Humanistic Approach:** Treating the patient as a human being, not just a case.
 *   **Leadership:** Guiding the community in National Health Programs (e.g., Malaria, TB control).
 
@@ -100,4 +100,41 @@ To be successful and effective, a GP needs specific community skills:
 The Family Physician is often the **doctor of first contact**. Their ability to diagnose early (e.g., spotting [[Tuberculosis]] symptoms or early signs of cancer) and manage chronic diseases prevents complications and reduces the burden on tertiary hospitals.
 
 ---
-**Previous:** [[Prioritisation in health planning]]  **Next:** [[Unmet need for family planning]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

@@ -6,12 +6,10 @@ topic: Diseases Of Retina
 up: 154
 ---
 
-# [[Diseases Of Retina]] > Central Serous Chorioretinopathy
-
-# [[Central Serous Chorioretinopathy]] (CSCR)
+# Central Serous Chorioretinopathy (CSCR)
 
 ### **Definition**
-**Central Serous Chorioretinopathy (CSCR)**, previously known as **Central Serous Retinopathy (CSR)**, is a condition characterized by the spontaneous serous detachment of the [[neurosensory retina]] in the macular region, with or without an associated detachment of the [[retinal pigment epithelium]] (RPE). It results from the accumulation of fluid in the [[subretinal space]].
+**Central Serous Chorioretinopathy (CSCR)**, previously known as **Central Serous Retinopathy (CSR)**, is a condition characterized by the spontaneous serous detachment of the neurosensory retina in the macular region, with or without an associated detachment of the retinal pigment epithelium (RPE). It results from the accumulation of fluid in the subretinal space.
 
 ### **Epidemiology and Risk Factors**
 The condition is typically idiopathic and self-limiting.
@@ -20,7 +18,7 @@ The condition is typically idiopathic and self-limiting.
 *   **Personality:** Often seen in individuals with **Type A personality** (stress-prone, competitive).
 *   **Systemic Associations:**
     *   **Steroid intake:** A major risk factor (topical or systemic).
-    *   [[Cushing's syndrome]].
+    *   [[Cushing Syndrome|Cushing's syndrome]].
     *   Emotional stress.
     *   [[Helicobacter pylori]] infection.
     *   Pregnancy (usually 3rd trimester).
@@ -30,15 +28,15 @@ The condition is typically idiopathic and self-limiting.
 ### **Etiopathogenesis**
 The exact mechanism is not fully understood, but the current accepted theory involves:
 1.  **Choroidal Vascular Hyperpermeability:** This is the primary event.
-2.  **RPE Dysfunction:** The pump mechanism of the [[retinal pigment epithelium]] fails or is overwhelmed.
-3.  **Fluid Accumulation:** Fluid leaks through a defect in [[Bruch's membrane]] and the RPE into the subretinal space, causing the detachment of the sensory retina.
+2.  **RPE Dysfunction:** The pump mechanism of the retinal pigment epithelium fails or is overwhelmed.
+3.  **Fluid Accumulation:** Fluid leaks through a defect in Bruch's membrane and the RPE into the subretinal space, causing the detachment of the sensory retina.
 
 ### **Clinical Features**
 #### **Symptoms**
 *   **Sudden painless loss of vision** or blurred vision.
 *   **Relative Positive [[Scotoma]]:** Patient perceives a shadowed area in the central visual field.
-*   **[[Micropsia]]:** Objects appear smaller than they are.
-*   **[[Metamorphopsia]]:** Straight lines appear distorted or wavy.
+*   **Micropsia:** Objects appear smaller than they are.
+*   **Metamorphopsia:** Straight lines appear distorted or wavy.
 *   **Hypermetropic Shift:** Visual acuity (often 6/9–6/12) improves with the addition of convex (plus) lenses due to the anterior elevation of the retina.
 
 #### **Signs**
@@ -66,16 +64,16 @@ FFA helps confirm diagnosis and locate the leakage point.
 
 #### **2. Optical Coherence Tomography (OCT)**
 *   Shows the **neurosensory retinal detachment** (subretinal fluid accumulation).
-*   May show accompanying small detachments of the [[retinal pigment epithelium]] (PED).
+*   May show accompanying small detachments of the retinal pigment epithelium (PED).
 *   Useful for monitoring resolution.
 
 #### **3. Indocyanine Green Angiography (ICG)**
 *   Reveals multiple areas of hyperfluorescence indicating choroidal hyperpermeability.
 
 ### **Differential Diagnosis**
-*   [[Optic disc pit]] with serous macular detachment.
+*   Optic disc pit with serous macular detachment.
 *   Idiopathic polypoidal choroidal vasculopathy (IPCV).
-*   [[Choroidal tumor]] (e.g., hemangioma, melanoma).
+*   Choroidal tumor (e.g., hemangioma, melanoma).
 *   Exudative [[Age-related Macular Degeneration]] (AMD).
 *   [[Cystoid Macular Edema]] (CME).
 
@@ -95,17 +93,17 @@ FFA helps confirm diagnosis and locate the leakage point.
 *   **Contraindication:** Do not perform if the leak is within the **foveal avascular zone (FAZ)**.
 
 #### **3. Photodynamic Therapy (PDT)**
-*   Uses [[verteporfin]] dye.
+*   Uses verteporfin dye.
 *   Indicated for **subfoveal leaks**, chronic cases, or severe disease not amenable to conventional laser.
 
 #### **4. Anti-VEGF Agents**
-*   Considered if secondary [[choroidal neovascularization]] (CNV) develops.
+*   Considered if secondary choroidal neovascularization (CNV) develops.
 
 **Clinical Implication:** Systemic **steroids** are absolutely **contraindicated** in the treatment of CSCR as they can aggravate the condition.
 
 ---
 ### **Complications**
-*   **[[Cystoid Macular Edema]] (CME):** Can occur in chronic cases.
+*   **Cystoid Macular Edema (CME):** Can occur in chronic cases.
 *   **Choroidal Neovascularization (CNV):** Invasion of sub-pigment epithelial space by new vessels.
 *   **Retinal Pigment Epithelium Decompensation:** Extensive degeneration following recurrences.
 
@@ -118,8 +116,43 @@ FFA helps confirm diagnosis and locate the leakage point.
 *   **E**levated Cortisol (Cushing's/Steroids)
 *   **A**nxiety/Stress
 
----
-tags: #Central_Serous_Chorioretinopathy #CSCR #Retina #Macula #Ophthalmology #RPE_Detachment #FFA
 
 ---
-**Previous:** [[Age Related Macular Degeneration]]  **Next:** [[Retinitis Pigmentosa and Night Blindness]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

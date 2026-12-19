@@ -1,16 +1,15 @@
 ---
 status: pending
-tags: [ThermalComfort, EffectiveTemperature, KataThermometer, McArdleIndex, EnvironmentalHealth, PublicHealth, OccupationalHealth]
+tags: []
 subject: Community medicine - kpark
 topic: Environment And Health
 up: 146
 ---
 
-# [[Environment And Health]] > Air Indices of Thermal Comfort
+# Air Indices of Thermal Comfort
 
-# Indices of Thermal Comfort
 
-Thermal comfort is defined as that condition of mind which expresses satisfaction with the thermal environment. It is a complex subjective experience that depends on physical, physiological, and psychological factors. Since **Air Temperature** alone is not an accurate index of comfort, various indices have been developed to measure the [[Cooling Power]] of the air and heat stress.
+Thermal comfort is defined as that condition of mind which expresses satisfaction with the thermal environment. It is a complex subjective experience that depends on physical, physiological, and psychological factors. Since **Air Temperature** alone is not an accurate index of comfort, various indices have been developed to measure the Cooling Power of the air and heat stress.
 
 The primary indices of thermal comfort are:
 
@@ -24,7 +23,7 @@ The primary indices of thermal comfort are:
 ### 3. Cooling Power (Kata Thermometer)
 *   This index combines **Air Temperature, Humidity, and Air Movement**.
 *   It measures the "cooling power" of the air on the human body.
-*   **Instrument:** [[Kata Thermometer]] (Alcohol thermometer with a large bulb).
+*   **Instrument:** Kata Thermometer (Alcohol thermometer with a large bulb).
 *   **Readings for Comfort:**
     *   **Dry Kata:** Reading of **6** and above.
     *   **Wet Kata:** Reading of **20** and above.
@@ -34,7 +33,7 @@ The primary indices of thermal comfort are:
 *   **Definition:** An arbitrary index that combines the effect of **Temperature, Humidity, and Air Movement** on the sensation of warmth or cold felt by the human body.
 *   **Principle:** It is the temperature of **still, saturated air** that would produce the same sensation of warmth or cold as the environment being tested.
     *   *Example:* If the ET is 30°C, it means the environment feels like a room at 30°C with 100% humidity and no air movement.
-*   **Method:** Determined using [[Effective Temperature Charts]] (Nomograms) by plotting dry bulb temp, wet bulb temp, and air velocity.
+*   **Method:** Determined using Effective Temperature Charts (Nomograms) by plotting dry bulb temp, wet bulb temp, and air velocity.
 *   **Limitation:** It ignores **Radiant Heat** (radiation from surrounding structures).
 
 > [!warning] Diagram Alert
@@ -101,9 +100,46 @@ Comfort zones are the range of Effective Temperatures over which the majority of
 ---
 
 ### Clinical & Public Health Relevance
-*   **Prevention of Heat Stroke:** Understanding these indices helps in industrial medicine to prevent [[Heat Stroke]] and [[Heat Exhaustion]] in workers exposed to furnaces (Radiant heat).
+*   **Prevention of Heat Stroke:** Understanding these indices helps in industrial medicine to prevent [[Fever 1#Heat Stroke|Heat Stroke]] and Heat Exhaustion in workers exposed to furnaces (Radiant heat).
 *   **Productivity:** Deviation from the comfort zone (CET 20–27°C) significantly reduces human efficiency and increases the risk of accidents.
-*   **Building Design:** Architects use CET and ET values to design proper [[Ventilation]] systems in hospitals and schools.
+*   **Building Design:** Architects use CET and ET values to design proper Ventilation systems in hospitals and schools.
 
 ---
-**Previous:** [[Water Water Quality Standards]]  **Next:** [[Air Pollution and Prevention]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

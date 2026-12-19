@@ -1,16 +1,14 @@
 ---
 status: pending
-tags: [heat_stiffening, cold_stiffening, rigor_mortis, pugilistic_attitude, thanatology, forensic_pathology, postmortem_changes]
+tags: []
 subject: Forensic Medicine
 topic: Thanatology
 up: 56
 ---
 
-# [[Thanatology]] > Heat Stiffening vs Cold Stiffening
+# Heat Stiffening vs Cold Stiffening
 
-### Heat Stiffening vs. Cold Stiffening
-
-Both heat and cold stiffening are conditions that simulate **[[Rigor Mortis]]**, causing rigidity in a dead body due to extreme temperatures. They are crucial to distinguish during an autopsy to estimate the **[[Time Since Death]]** and understand the circumstances of death.
+Both heat and cold stiffening are conditions that simulate **Rigor Mortis**, causing rigidity in a dead body due to extreme temperatures. They are crucial to distinguish during an autopsy to estimate the **Time Since Death** and understand the circumstances of death.
 
 ---
 
@@ -19,11 +17,11 @@ Both heat and cold stiffening are conditions that simulate **[[Rigor Mortis]]**,
 | Feature | Heat Stiffening | Cold Stiffening |
 | :--- | :--- | :--- |
 | **Cause** | Exposure of the body to temperatures above **65°C** (149°F). | Exposure of the body to freezing temperatures (below **0°C**). |
-| **Mechanism** | **[[Protein Coagulation]]** (denaturation) of muscle proteins (albumin and globulin) and dehydration. | **Freezing** of body fluids, synovial fluid in joints, and solidification of subcutaneous fat. |
+| **Mechanism** | **Protein Coagulation** (denaturation) of muscle proteins (albumin and globulin) and dehydration. | **Freezing** of body fluids, synovial fluid in joints, and solidification of subcutaneous fat. |
 | **Muscle Status** | Muscles become cooked, pale, dry, shortened, and contracted. | Muscles are frozen rigid; ice crystals may form within tissues. |
 | **Relation to Rigor Mortis** | Replaces rigor mortis. Normal rigor mortis does **not** develop or disappears if already present. | Suspends rigor mortis. Rigor mortis appears **after** the body is thawed. |
 | **Reversibility** | **Irreversible**. Stiffening persists until putrefaction occurs. | **Reversible**. Stiffness disappears when the body is moved to a warmer environment (thawing). |
-| **Specific Posture** | **[[Pugilistic Attitude]]** (Boxer's posture/Fencing attitude) is characteristic. | No specific characteristic posture, though body retains the position in which it froze. |
+| **Specific Posture** | **Pugilistic Attitude** (Boxer's posture/Fencing attitude) is characteristic. | No specific characteristic posture, though body retains the position in which it froze. |
 | **Molecular Death** | Occurs rapidly. | Delayed/Suspended. |
 
 ---
@@ -39,7 +37,7 @@ This is a phenomenon seen in bodies recovered from fires or immersed in hot liqu
     *   This leads to flexion of the elbows, wrists, hips, and knees.
     *   The hands are usually clenched.
     *   The resultant posture mimics a boxer in a defensive pose.
-*   **Heat Ruptures:** Due to the contraction of tissues, the skin may split, causing **[[Heat ruptures]]**. These mimic incised wounds or lacerations but can be differentiated by the absence of vital reactions, intact neurovascular bundles, and irregular margins.
+*   **Heat Ruptures:** Due to the contraction of tissues, the skin may split, causing **Heat ruptures**. These mimic incised wounds or lacerations but can be differentiated by the absence of vital reactions, intact neurovascular bundles, and irregular margins.
 
 #### Medicolegal Aspects of Heat Stiffening
 *   **Vitality:** It is a **postmortem change** produced by heat. It occurs whether the person was alive or dead at the time of burning.
@@ -78,4 +76,41 @@ This occurs when a body is exposed to extreme cold, such as in snow, ice, or col
 *   **COLD** Stiffening: **C**rystals of ice, **O**il/fat solidifies, **L**ate rigor (after thawing), **D**isappears on warming.
 
 ---
-**Previous:** [[musuclar changes after death]]  **Next:** [[Decomposition vs Putrefaction]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

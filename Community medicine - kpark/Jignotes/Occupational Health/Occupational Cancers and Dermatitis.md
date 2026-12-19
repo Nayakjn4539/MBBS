@@ -1,20 +1,20 @@
 ---
 status: pending
-tags: [OccupationalHealth, Carcinogens, Dermatitis, PublicHealth, CommunityMedicine]
+tags: []
 subject: Community medicine - kpark
 topic: Occupational Health
 up: 162
 ---
 
-# [[Occupational Health]] > Occupational Cancers and Dermatitis
+# Occupational Cancers and Dermatitis
 
 ### **Occupational Cancers**
 
 Occupational cancer is a serious problem in industry, where the body sites most commonly affected are the skin, lungs, bladder, and blood-forming organs.
 
 **1. Skin Cancer**
-*   **Prevalence:** It accounts for nearly **75%** of all occupational cancers,.
-*   **Historical Significance:** First identified by [[Percival Pott]] in 1775 as cancer of the scrotum in chimney sweeps.
+*   **Prevalence:** It accounts for nearly **75%** of all occupational cancers.
+*   **Historical Significance:** First identified by Percival Pott in 1775 as cancer of the scrotum in chimney sweeps.
 *   **Type:** Predominantly [[Squamous cell carcinoma]].
 *   **Sites:** Exposed parts (head, neck, hands, arms) in direct contact with the carcinogen.
 *   **Causative Agents:** Coal tar, X-rays, certain oils, dyes, pitch, and soot.
@@ -24,7 +24,7 @@ Occupational cancer is a serious problem in industry, where the body sites most 
 *   **Risk Factors:** More than 90% of lung cancers are attributed to tobacco smoking, air pollution, and occupational exposure.
 *   **Causative Agents & Industries:**
     *   **Nickel & Chromates:** Gas industry, nickel/chromium work.
-    *   **Asbestos:** Causes [[Mesothelioma]] and lung cancer.
+    *   **Asbestos:** Causes Mesothelioma and lung cancer.
     *   **Arsenic:** Roasting plants.
     *   **Radioactive substances:** Uranium mining.
     *   **Coal tar:** Presumably 3-4 benzpyrene.
@@ -34,7 +34,7 @@ Occupational cancer is a serious problem in industry, where the body sites most 
 *   **Causative Agents:** Beta-naphthylamines, Benzidine, Para-amino-diphenyl, Auramine, Magenta.
 *   **High-risk Industries:** Dye-stuffs, dyeing industry, rubber, gas, and electric cable industries.
 *   **Clinical Feature:** The most common symptom is [[Haematuria]] (blood in urine).
-*   **Treatment:** Immunotherapy with Intravesical [[BCG instillation]] is used to treat and prevent recurrence of superficial tumors.
+*   **Treatment:** Immunotherapy with Intravesical BCG instillation is used to treat and prevent recurrence of superficial tumors.
 
 **4. Leukemia**
 *   **Causative Agents:** Benzol (a solvent), Roentgen rays (X-rays), and radioactive substances.
@@ -82,7 +82,7 @@ Occupational dermatitis is a major health problem in many industries.
 
 | Agent | Cancer Site(s) |
 | :--- | :--- |
-| **Asbestos** | [[Mesothelioma]], Lung |
+| **Asbestos** | Mesothelioma, Lung |
 | **Arsenic** | Skin, Lung, Liver |
 | **Benzene** | [[Leukemia]] |
 | **Benzidine** | Urinary Bladder |
@@ -92,4 +92,41 @@ Occupational dermatitis is a major health problem in many industries.
 | **Wood Dust** | Nasal Sinus |
 
 ---
-**Previous:** [[Lead Poisoning]]  **Next:** [[ESI Act]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

@@ -1,12 +1,12 @@
 ---
 status: pending
-tags: [Multiple_Myeloma, Bone_Tumors, Plasmacytoma, Orthopedic_Oncology, Pathological_Fracture, Bence_Jones_Protein, Punched_out_lesions]
+tags: []
 subject: Orthopaedics
 topic: Bone Tumors
 up: 127
 ---
 
-# [[Bone Tumors]] > Multiple Myeloma
+# Multiple Myeloma
 
 ### Multiple Myeloma (Plasmacytoma)
 
@@ -40,7 +40,7 @@ The onset is usually insidious. The classic presentation can be remembered by th
 *   Symptoms: Thirst, polyuria, abdominal pain, confusion.
 
 **R - Renal Failure (Myeloma Kidney)**
-*   Caused by tubular obstruction by protein casts ([[Bence Jones proteins]]), hypercalcemia, and amyloidosis.
+*   Caused by tubular obstruction by protein casts (Bence Jones proteins), hypercalcemia, and amyloidosis.
 
 **A - Anemia**
 *   Due to replacement of normal bone marrow by tumor cells.
@@ -61,7 +61,7 @@ Radiographs are diagnostic in established cases.
 1.  **Punched-out Lesions:** Multiple, discrete, round lytic lesions with no reactive sclerosis (sharp margins). Classic **"Raindrop"** appearance in the skull.
 2.  **Generalized Osteoporosis:** Diffuse rarefaction of bones, often the only sign in early stages.
 3.  **Vertebral Collapse:** Wedge compression fractures of vertebrae.
-4.  **Pedicle Sign:** In [[Multiple Myeloma]], the **pedicles are usually spared** (until late stages), whereas in [[Metastatic Bone Disease]], pedicles are destroyed early. This helps differentiate the two.
+4.  **Pedicle Sign:** In Multiple Myeloma, the **pedicles are usually spared** (until late stages), whereas in Metastatic Bone Disease, pedicles are destroyed early. This helps differentiate the two.
 
 > [!warning] Diagram Alert
 > Lateral X-ray of Skull showing multiple 'punched-out' lytic lesions
@@ -98,7 +98,7 @@ Treatment is primarily medical/chemotherapy. Surgery and Radiotherapy are pallia
 #### 1. Chemotherapy
 *   Specific therapy to control cell proliferation.
 *   **Regimens:**
-    *   **Conventional:** [[Melphalan]] + [[Prednisone]].
+    *   **Conventional:** [[Melphalan]] + Prednisone.
     *   **Newer Agents:** [[Thalidomide]], [[Lenalidomide]], [[Bortezomib]] (Proteasome inhibitor).
     *   High dose **VDD** (Vincristine, Doxorubicin, Dexamethasone).
 
@@ -124,4 +124,41 @@ Treatment is primarily medical/chemotherapy. Surgery and Radiotherapy are pallia
 *   Solitary Plasmacytoma has a better prognosis but often progresses to multiple myeloma.
 
 ---
-**Previous:** [[Giant Cell Tumor]]  **Next:** [[Metastatic Bone Diseases]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

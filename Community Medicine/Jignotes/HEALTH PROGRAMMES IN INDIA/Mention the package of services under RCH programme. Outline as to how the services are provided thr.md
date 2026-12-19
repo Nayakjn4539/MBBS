@@ -1,16 +1,16 @@
 ---
 status: pending
-tags: [RCH_Programme, Primary_Health_Care, Maternal_Health, ASHA, FRU, Health_Care_Delivery_System]
+tags: []
 subject: Community Medicine
 topic: HEALTH PROGRAMMES IN INDIA
 up: 217
 ---
 
-# [[HEALTH PROGRAMMES IN INDIA]] > Mention the package of services under RCH programme. Outline as to how the services are provided through different levels of health care facilities available in a block.
+# Mention the package of services under RCH programme. Outline as to how the services are provided through different levels of health care facilities available in a block.
 
-### Package of Services under [[Reproductive and Child Health (RCH)]] Programme
+### Package of Services under [[National Family Welfare Program|Reproductive and Child Health (RCH)]] Programme
 
-The [[RCH Programme]] aims to provide need-based, client-centered, demand-driven, and high-quality integrated services. The package utilizes a **"Lifecycle Approach"** or **"Continuum of Care"** covering all stages of life.
+The RCH Programme aims to provide need-based, client-centered, demand-driven, and high-quality integrated services. The package utilizes a **"Lifecycle Approach"** or **"Continuum of Care"** covering all stages of life.
 
 #### A. Major Components of the Package
 
@@ -19,14 +19,14 @@ The [[RCH Programme]] aims to provide need-based, client-centered, demand-driven
     *   **Antenatal Care (ANC):** Early registration (within 12 weeks), minimum 4 ANC visits, physical examination (BP, weight), and laboratory tests (Hb, Urine protein/sugar).
     *   **Nutrition:** Supplementation with **Iron and Folic Acid (IFA)** tablets and Calcium.
     *   **Immunization:** Tetanus Toxoid (TT) vaccination (2 doses or 1 booster).
-    *   **Intranatal Care:** Promotion of [[Institutional Delivery]] (schemes like [[Janani Suraksha Yojana]] - JSY) and safe home deliveries by Skilled Birth Attendants (SBA) using the **"5 Cleans"**.
+    *   **Intranatal Care:** Promotion of [[Safe Motherhood\|Institutional Delivery]] (schemes like [[Institutional deliveries can reduce maternal mortality to a great extent\|Janani Suraksha Yojana]] - JSY) and safe home deliveries by Skilled Birth Attendants (SBA) using the **"5 Cleans"**.
     *   **Postnatal Care (PNC):** Minimum 2 visits (now recommended more under HBNC) to monitor bleeding, infection, and breastfeeding.
     *   **Emergency Obstetric Care (EmOC):** Management of complications like hemorrhage, sepsis, eclampsia, and obstructed labor.
 
 **2. Child Health**
 *   **Essential Newborn Care:** Resuscitation, prevention of hypothermia (warm chain), prevention of infection, and early initiation of exclusive breastfeeding.
-*   **Care of At-Risk Infants:** Management of [[Low Birth Weight (LBW)]] babies and Kangaroo Mother Care (KMC).
-*   **Immunization:** Routine immunization against vaccine-preventable diseases under the [[Universal Immunization Programme (UIP)]].
+*   **Care of At-Risk Infants:** Management of [[Perinatal Mortality Rate and Causes|Low Birth Weight (LBW)]] babies and Kangaroo Mother Care (KMC).
+*   **Immunization:** Routine immunization against vaccine-preventable diseases under the Universal Immunization Programme (UIP).
 *   **Nutrition:** Vitamin A prophylaxis and management of malnutrition.
 *   **Disease Control:** Management of Diarrhea (ORS + Zinc) and Acute Respiratory Infections (ARI/Pneumonia).
 
@@ -48,7 +48,7 @@ The services are delivered through a hierarchical **"Referral System"** ranging 
 > Flowchart showing the hierarchy: Community -> Sub-Centre -> PHC -> CHC
 
 #### 1. Village Level (Community Level)
-*   **Key Functionaries:** [[ASHA]] (Accredited Social Health Activist), [[Anganwadi Worker]] (AWW), and Traditional Birth Attendant (Dai).
+*   **Key Functionaries:** [[Accredited Social Health Activist|ASHA]] (Accredited Social Health Activist), [[ICDS Scheme|Anganwadi Worker]] (AWW), and Traditional Birth Attendant (Dai).
 *   **Services Provided:**
     *   **Surveillance:** Identification of pregnant women and registration.
     *   **Counseling:** Health education on breastfeeding, nutrition, and hygiene.
@@ -107,7 +107,43 @@ To prevent neonatal tetanus and sepsis during delivery at the peripheral level (
 5.  Clean **Stump** (no application on the cord)
 *[Source 1002]*
 
----
 
 ---
-**Previous:** [[Enumerate different components of ICDS programme]]  **Next:** [[Enumerate the different vector borne diseases. Describe the principle of vector control programme ac]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

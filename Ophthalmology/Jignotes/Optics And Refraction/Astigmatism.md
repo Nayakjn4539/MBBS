@@ -1,30 +1,28 @@
 ---
 status: pending
-tags: [Astigmatism, RefractiveError, SturmsConoid, Keratometry, LASIK, ContactLenses, Ophthalmology]
+tags: []
 subject: Ophthalmology
 topic: Optics And Refraction
 up: 28
 ---
 
-# [[Optics And Refraction]] > Astigmatism
-
 # Astigmatism
 
 ### Definition
-[[Astigmatism]] is a type of [[Refractive Error]] wherein the refraction varies in different meridia of the eye. Consequently, the rays of light entering the eye cannot converge to a single point focus but form focal lines.
+Astigmatism is a type of Refractive Error wherein the refraction varies in different meridia of the eye. Consequently, the rays of light entering the eye cannot converge to a single point focus but form focal lines.
 *   Ideally, the refractive surfaces of the eye ([[Cornea]] and [[Lens]]) should be spherical. In astigmatism, they are toric (like a spoon or a rugby ball).
 
 ### Etiology
 Astigmatism can be classified based on the anatomical structure contributing to the error:
 
-1.  **[[Corneal Astigmatism]]** (Most Common):
+1.  **Corneal Astigmatism** (Most Common):
     *   Result of abnormalities in the curvature of the cornea.
-    *   Can be congenital or acquired (e.g., due to [[Keratoconus]], corneal scarring, or pterygium).
-2.  **[[Lenticular Astigmatism]]**:
-    *   **Curvatural:** Due to abnormalities of lens curvature (e.g., [[Lenticonus]]).
-    *   **Positional:** Due to tilting or oblique placement of the lens (e.g., [[Subluxation of Lens]]).
+    *   Can be congenital or acquired (e.g., due to [[Corneal Diseases|Keratoconus]], corneal scarring, or pterygium).
+2.  **Lenticular Astigmatism**:
+    *   **Curvatural:** Due to abnormalities of lens curvature (e.g., Lenticonus).
+    *   **Positional:** Due to tilting or oblique placement of the lens (e.g., Subluxation of Lens).
     *   **Index:** Rare; due to variable refractive index in different meridians of the lens.
-3.  **[[Retinal Astigmatism]]**:
+3.  **Retinal Astigmatism**:
     *   Due to the oblique placement of the [[Macula]] (rare).
 
 ---
@@ -38,9 +36,9 @@ When parallel rays of light pass through a toric surface (astigmatic system), th
 **Key Components of Sturm's Conoid:**
 1.  **First Focus (F1):** The point where the rays from the more curved meridian come to a focus. Here, the cross-section is a horizontal line.
 2.  **Second Focus (F2):** The point where rays from the flatter meridian come to a focus. Here, the cross-section is a vertical line.
-3.  **[[Focal Interval of Sturm]]**: The distance between the two focal lines (F1 and F2).
-4.  **[[Circle of Least Diffusion]]**: A point situated dioptrically midway between the two focal lines where the divergence of vertical rays equals the convergence of horizontal rays. The image formed here is a circle (though blurred).
-    *   **Clinical Implication:** In [[Mixed Astigmatism]], the circle of least diffusion falls on the [[Retina]], often resulting in comparatively better vision than other types.
+3.  **Focal Interval of Sturm**: The distance between the two focal lines (F1 and F2).
+4.  **Circle of Least Diffusion**: A point situated dioptrically midway between the two focal lines where the divergence of vertical rays equals the convergence of horizontal rays. The image formed here is a circle (though blurred).
+    *   **Clinical Implication:** In Mixed Astigmatism, the circle of least diffusion falls on the [[Retina|retina]], often resulting in comparatively better vision than other types.
 
 ---
 
@@ -71,7 +69,7 @@ The two principal meridians are at right angles (90°) to each other.
 
 #### 2. Irregular Astigmatism
 The refraction varies in multiple meridians, and the principal meridians are not perpendicular to each other.
-*   **Causes:** Corneal scarring, [[Keratoconus]], [[Pterygium]].
+*   **Causes:** Corneal scarring, Keratoconus, [[Pterygium]].
 
 ---
 
@@ -79,13 +77,13 @@ The refraction varies in multiple meridians, and the principal meridians are not
 
 **Symptoms:**
 1.  **Defective Vision:** Blurred vision for both distance and near. Objects may appear elongated.
-2.  **[[Asthenopia]] (Eye Strain):** Dull ache in eyes, frontal headache, and tiredness. Often worse in low degrees of astigmatism because the ciliary muscle constantly attempts to accommodate to place the circle of least diffusion on the retina.
+2.  **Asthenopia (Eye Strain):** Dull ache in eyes, frontal headache, and tiredness. Often worse in low degrees of astigmatism because the ciliary muscle constantly attempts to accommodate to place the circle of least diffusion on the retina.
 3.  **Visual Disturbances:** Running together of letters while reading.
 
 **Signs:**
 1.  **Half-closure of lids:** The patient may squint (narrow the palpebral fissure) to act as a stenopaeic slit, cutting off aberrant rays.
 2.  **Head Tilt:** Torticollis may be adopted to bring axes nearer to horizontal/vertical meridians.
-3.  **Ophthalmoscopy:** The [[Optic Disc]] may appear oval or tilted.
+3.  **Ophthalmoscopy:** The [[Optic disc]] may appear oval or tilted.
 
 ---
 
@@ -94,31 +92,31 @@ The refraction varies in multiple meridians, and the principal meridians are not
 1.  **[[Retinoscopy]]**: Objective method. Reveals different refractive powers in two different axes.
     *   In keratoconus, a **scissoring reflex** may be seen.
 2.  **[[Keratometry]]**: Measures the curvature of the central cornea. Essential for contact lens fitting and IOL power calculation.
-3.  **[[Computerized Corneal Topography]]**: Most accurate for mapping irregular astigmatism (e.g., Keratoconus).
-4.  **[[Astigmatic Fan Test]]**: A subjective test using a dial of radiating lines. The patient sees lines in one meridian more clearly than others.
-5.  **[[Jackson's Cross Cylinder]] (JCC):** Used for subjective refinement of the power and axis of the cylindrical lens.
-6.  **[[Stenopaeic Slit]]**: An accessory test where a 1mm slit is rotated in front of the eye to find the clear axis.
+3.  **Computerized Corneal Topography**: Most accurate for mapping irregular astigmatism (e.g., Keratoconus).
+4.  **Astigmatic Fan Test**: A subjective test using a dial of radiating lines. The patient sees lines in one meridian more clearly than others.
+5.  **Jackson's Cross Cylinder (JCC):** Used for subjective refinement of the power and axis of the cylindrical lens.
+6.  **Stenopaeic Slit**: An accessory test where a 1mm slit is rotated in front of the eye to find the clear axis.
 
 ---
 
 ### Treatment
 
 #### 1. Optical Correction
-*   **[[Spectacles]]**:
+*   **Spectacles**:
     *   **Cylindrical Lenses:** Used to correct regular astigmatism. A cylinder has power in only one meridian (perpendicular to its axis).
     *   **Spherocylindrical Lenses:** Used for compound astigmatism.
 *   **[[Contact Lenses]]**:
     *   **Soft Toric Lenses:** For moderate regular astigmatism.
-    *   **Rigid Gas Permeable (RGP) Lenses:** Best choice for **Irregular Astigmatism** and [[Keratoconus]] as the tear film between the lens and cornea neutralizes the surface irregularity.
+    *   **Rigid Gas Permeable (RGP) Lenses:** Best choice for **Irregular Astigmatism** and Keratoconus as the tear film between the lens and cornea neutralizes the surface irregularity.
 
 #### 2. Surgical Correction (Refractive Surgery)
-*   **[[Astigmatic Keratotomy]] (AK):** Transverse or arcuate incisions are made in the mid-periphery of the *steep* meridian. This flattens the steep meridian.
-*   **[[Limbal Relaxing Incisions]] (LRI):** Similar to AK but performed at the limbus; typically used during cataract surgery to correct pre-existing astigmatism (up to 2D).
+*   **Astigmatic Keratotomy (AK):** Transverse or arcuate incisions are made in the mid-periphery of the *steep* meridian. This flattens the steep meridian.
+*   **Limbal Relaxing Incisions (LRI):** Similar to AK but performed at the limbus; typically used during cataract surgery to correct pre-existing astigmatism (up to 2D).
 *   **Excimer Laser Procedures:**
-    *   **[[LASIK]] (Laser-Assisted In Situ Keratomileusis):** Can correct astigmatism up to 5D.
+    *   **LASIK (Laser-Assisted In Situ Keratomileusis):** Can correct astigmatism up to 5D.
     *   **PRK (Photorefractive Keratectomy)** / PARK (Photo-astigmatic Refractive Keratectomy).
     *   **SMILE:** Can also correct astigmatism.
-*   **[[Toric Intraocular Lenses]] (Toric IOLs):** Implanted during cataract surgery to neutralize pre-existing corneal astigmatism.
+*   **Toric Intraocular Lenses (Toric IOLs):** Implanted during cataract surgery to neutralize pre-existing corneal astigmatism.
 
 ### Prescription Writing & Transposition
 If a prescription is written as: **-2.0D Sph / +3.0D Cyl x 180°**, it can be transposed to an alternate form to verify lens availability or preference.
@@ -129,4 +127,41 @@ If a prescription is written as: **-2.0D Sph / +3.0D Cyl x 180°**, it can be tr
 *   *Result:* **+1.0D Sph / -3.0D Cyl x 90°**.
 
 ---
-**Previous:** [[Hypermetropia]]  **Next:** [[Sturm's Conoid]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

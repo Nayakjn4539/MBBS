@@ -1,16 +1,16 @@
 ---
 status: pending
-tags: [DisasterManagement, Triage, Floods, Epidemiology, PublicHealth]
+tags: []
 subject: Community Medicine
 topic: DISASTER MANAGEMENT
 up: 341
 ---
 
-# [[DISASTER MANAGEMENT]] > What is disaster? What are aspects of disaster management? Outline the management aspect of disaster impact in a flood prone area.
+# What is disaster? What are aspects of disaster management? Outline the management aspect of disaster impact in a flood prone area.
 
 ### Definition of Disaster
 
-A **[[Disaster]]** is defined as an occurrence that causes damage, ecological disruption, loss of human life, or deterioration of health and health services on a scale sufficient to warrant an extraordinary response from outside the affected community or area,.
+A **Disaster** is defined as an occurrence that causes damage, ecological disruption, loss of human life, or deterioration of health and health services on a scale sufficient to warrant an extraordinary response from outside the affected community or area.
 
 According to the **Disaster Management Act 2005 of India**, a disaster is a catastrophe, mishap, calamity, or grave occurrence arising from natural or man-made causes, resulting in substantial loss of life, human suffering, or damage to property and environment, which is **beyond the coping capacity of the community** of the affected area.
 
@@ -59,7 +59,7 @@ In mass casualties, the principle of "first come, first treated" is **NOT** foll
 
 #### 3. Tagging and Identification
 *   All patients must be identified with tags stating name, age, place of origin, triage category, and initial treatment.
-*   **Dead bodies:** Identification is crucial. In floods, bodies can contaminate water sources, so proper disposal/burial is a sanitary priority,.
+*   **Dead bodies:** Identification is crucial. In floods, bodies can contaminate water sources, so proper disposal/burial is a sanitary priority.
 
 #### 4. Hospital Treatment and Medical Relief
 *   **Primary Phase (0–6 hours):** First aid and emergency medical care.
@@ -69,13 +69,13 @@ In mass casualties, the principle of "first come, first treated" is **NOT** foll
 #### 5. Environmental Health Management (Specific to Floods)
 
 **A. Water Supply (Highest Priority)**
-*   The foremost step in disease prevention after a flood is **[[Chlorination]]** of all water bodies.
+*   The foremost step in disease prevention after a flood is **[[Water Purification on Small Scale|Chlorination]]** of all water bodies.
 *   Ensure residual chlorine levels are maintained at **> 0.7 mg/L** (ppm).
 *   In rural areas, bleaching powder should be used for wells.
 
 **B. Excreta Disposal**
 *   Floodwaters often contaminate sewage systems.
-*   Provision of emergency latrines and trench latrines is vital to break the fecal-oral transmission route,.
+*   Provision of emergency latrines and trench latrines is vital to break the fecal-oral transmission route.
 
 **C. Vector Control**
 *   Floods flush out breeding sites initially, but stagnant water later creates breeding grounds for mosquitoes.
@@ -89,15 +89,51 @@ In mass casualties, the principle of "first come, first treated" is **NOT** foll
 *   **Respiratory Infections:** Due to overcrowding in relief camps.
 
 #### 7. Vaccination Policy in Disasters
-*   **Routine Mass Vaccination:** Generally **discouraged** for Cholera or Typhoid as they divert resources and have limited immediate impact,.
+*   **Routine Mass Vaccination:** Generally **discouraged** for Cholera or Typhoid as they divert resources and have limited immediate impact.
 *   **Measles:** Vaccination is a **high priority** for children in overcrowded camps as measles can be lethal in malnourished populations.
 *   **Tetanus:** Tetanus Toxoid (TT) given to injured persons.
 
 #### 8. Nutrition
-*   [[Vitamin A deficiency]] is common post-disaster due to poor diet and diarrhea. Supplementation is required.
+*   [[Vitamin A#Vitamin A Deficiency|Vitamin A deficiency]] is common post-disaster due to poor diet and diarrhea. Supplementation is required.
 *   Food safety must be monitored to prevent food poisoning outbreaks in camps.
 
----
 
 ---
-**Previous:** [[Enumerate different health hazards occur during and following flood. As a BMOH describe your prepare]]  **Next:** [[Disaster preparedness]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

@@ -1,12 +1,12 @@
 ---
 status: pending
-tags: [Breastfeeding, InfantFeeding, PreventivePediatrics, BFHI, Colostrum, Weaning, IMSAct, MAA_Programme]
+tags: []
 subject: Community medicine - kpark
 topic: Preventive Medicine In Obstetrics, Paediatrics And Geriatrics
 up: 113
 ---
 
-# [[Preventive Medicine In Obstetrics, Paediatrics And Geriatrics]] > Infant Feeding and Breastfeeding
+# Infant Feeding and Breastfeeding
 
 ### **Introduction to Infant Feeding**
 
@@ -16,7 +16,7 @@ Nutrition in the first year of life is the single most important determinant of 
 
 ### **1. Breastfeeding**
 
-[[Breast milk]] is the ideal, safe, specific, and complete food for the newborn. It is a "living fluid" containing antibodies, enzymes, and white blood cells.
+Breast milk is the ideal, safe, specific, and complete food for the newborn. It is a "living fluid" containing antibodies, enzymes, and white blood cells.
 
 #### **Types of Breast Milk**
 *   **[[Colostrum]]** (The "First Immunization"):
@@ -26,15 +26,15 @@ Nutrition in the first year of life is the single most important determinant of 
     *   **Function:** Protects against neonatal infections (diarrhea, respiratory) and helps pass meconium.
 *   **Transitional Milk:** Secreted from 3-4 days until 2 weeks.
 *   **Mature Milk:** Secreted after 2 weeks.
-    *   **[[Foremilk]]:** The milk at the beginning of the feed. Watery, rich in protein, sugar, vitamins, and minerals. **Quenches thirst**.
-    *   **[[Hindmilk]]:** The milk at the end of the feed. Rich in fat. **Provides energy and satisfies hunger**.
+    *   **Foremilk:** The milk at the beginning of the feed. Watery, rich in protein, sugar, vitamins, and minerals. **Quenches thirst**.
+    *   **Hindmilk:** The milk at the end of the feed. Rich in fat. **Provides energy and satisfies hunger**.
 
 #### **Guidelines for Initiation and Duration**
 *   **Initiation:**
     *   **Normal Delivery:** As soon as possible, ideally within **1 hour**.
     *   **Caesarean Section:** Within **4 hours**.
 *   **Duration:**
-    *   **[[Exclusive Breastfeeding]]:** For the first **6 months**. No other food or fluid (not even water) except medicines/vitamins.
+    *   **Exclusive Breastfeeding:** For the first **6 months**. No other food or fluid (not even water) except medicines/vitamins.
     *   **Continued Breastfeeding:** Up to **2 years** or beyond along with complementary feeding.
 
 #### **Advantages of Breastfeeding**
@@ -112,20 +112,20 @@ To ensure the baby is getting enough milk, check for **Positioning** and **Attac
 
 ### **6. National Programmes & Legal Aspects**
 
-1.  **[[Baby Friendly Hospital Initiative]] (BFHI):**
+1.  **Baby Friendly Hospital Initiative (BFHI):**
     *   Launched by WHO/UNICEF (1991).
     *   **Goal:** Protect, promote, and support breastfeeding.
     *   **Ten Steps:** Includes having a written policy, training staff, initiating breastfeeding within half an hour, practicing **Rooming-in**, giving no artificial teats/pacifiers, and encouraging on-demand feeding.
 
-2.  **[[IMS Act]] (Infant Milk Substitutes Act, 1992/2003):**
+2.  **IMS Act (Infant Milk Substitutes Act, 1992/2003):**
     *   Bans advertisement and promotion of infant milk substitutes, feeding bottles, and infant foods.
     *   Prohibits pictures of mothers/babies on labels.
 
-3.  **[[Mother's Absolute Affection]] (MAA):**
+3.  **Mother's Absolute Affection (MAA):**
     *   Nationwide programme by MoHFW to promote breastfeeding.
     *   Focuses on counselling and support by health workers.
 
-4.  **[[Lactation Management Centres]] (LMC):**
+4.  **Lactation Management Centres (LMC):**
     *   Establishment of milk banks (Comprehensive LMC) in district hospitals for donation and storage of breast milk.
 
 ---
@@ -141,4 +141,41 @@ To ensure the baby is getting enough milk, check for **Positioning** and **Attac
     *   **Hepatitis B:** Can breastfeed; infant should receive HBIG and Vaccine.
 
 ---
-**Previous:** [[Low Birth Weight and Kangaroo Mother Care]]  **Next:** [[Growth and Development]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

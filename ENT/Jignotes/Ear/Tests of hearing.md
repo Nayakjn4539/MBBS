@@ -1,12 +1,12 @@
 ---
 status: pending
-tags: [Audiometry, TuningForkTests, HearingLoss, BERA, Otosclerosis, ImpedanceAudiometry, EntExamination]
+tags: []
 subject: ENT
 topic: Ear
 up: 10
 ---
 
-# [[Ear]] > Tests of hearing
+# Tests of hearing
 
 ### Classification of Hearing Tests
 
@@ -15,10 +15,10 @@ Hearing tests are broadly classified based on the methodology and the involvemen
 1.  **Clinical / Bedside Tests** (Subjective)
     *   Finger Friction Test, Watch Test
     *   Speech (Voice) Tests
-    *   [[Tuning Fork]] Tests
+    *   Tuning Fork Tests
 2.  **Audiometric Tests**
-    *   **Subjective Tests:** [[Pure Tone Audiometry]] (PTA), [[Speech Audiometry]], Bekesy Audiometry.
-    *   **Objective Tests:** [[Impedance Audiometry]] (Tympanometry, Acoustic Reflex), [[Otoacoustic Emissions]] (OAE), [[Brainstem Evoked Response Audiometry]] (BERA/ABR), [[Electrocochleography]] (ECochG), [[Auditory Steady State Response]] (ASSR).
+    *   **Subjective Tests:** [[Audiometry#Pure Tone Audiometry|Pure Tone Audiometry]] (PTA), Speech Audiometry, Bekesy Audiometry.
+    *   **Objective Tests:** Impedance Audiometry (Tympanometry, Acoustic Reflex), Otoacoustic Emissions (OAE), Brainstem Evoked Response Audiometry (BERA/ABR), Electrocochleography (ECochG), Auditory Steady State Response (ASSR).
 
 ---
 
@@ -41,12 +41,12 @@ These are screening tests used to differentiate between [[Conductive Hearing Los
 
 | Test | Normal Ear | Conductive Hearing Loss (CHL) | Sensorineural Hearing Loss (SNHL) |
 | :--- | :--- | :--- | :--- |
-| **[[Rinne's Test]]**<br>(Compares AC vs BC) | **Positive**<br>(AC > BC) | **Negative**<br>(BC > AC) | **Positive**<br>(AC > BC, but both reduced) |
-| **[[Weber's Test]]**<br>(Lateralization) | **No Lateralization**<br>(Central) | **Lateralizes to Worse Ear**<br>(Disease side) | **Lateralizes to Better Ear**<br>(Healthy side) |
-| **[[Absolute Bone Conduction]] (ABC)**<br>(Compare with Examiner) | **Same as Examiner** | **Same as Examiner** | **Reduced / Shortened** |
-| **[[Schwabach's Test]]**<br>(Meatus Open) | **Equal** | **Lengthened** | **Shortened** |
-| **[[Bing Test]]**<br>(Occlusion Effect) | **Positive**<br>(Louder when occluded) | **Negative**<br>(No change) | **Positive**<br>(Louder when occluded) |
-| **[[Gelle's Test]]**<br>(Pressure via Siegel's) | **Positive**<br>(Hearing decreases) | **Negative**<br>(No change - e.g., Otosclerosis) | **Positive**<br>(Hearing decreases) |
+| **Rinne's Test**<br>(Compares AC vs BC) | **Positive**<br>(AC > BC) | **Negative**<br>(BC > AC) | **Positive**<br>(AC > BC, but both reduced) |
+| **Weber's Test**<br>(Lateralization) | **No Lateralization**<br>(Central) | **Lateralizes to Worse Ear**<br>(Disease side) | **Lateralizes to Better Ear**<br>(Healthy side) |
+| **[[Assessment of Hearing Function\|Absolute Bone Conduction]] (ABC)**<br>(Compare with Examiner) | **Same as Examiner** | **Same as Examiner** | **Reduced / Shortened** |
+| **Schwabach's Test**<br>(Meatus Open) | **Equal** | **Lengthened** | **Shortened** |
+| **Bing Test**<br>(Occlusion Effect) | **Positive**<br>(Louder when occluded) | **Negative**<br>(No change) | **Positive**<br>(Louder when occluded) |
+| **Gelle's Test**<br>(Pressure via Siegel's) | **Positive**<br>(Hearing decreases) | **Negative**<br>(No change - e.g., Otosclerosis) | **Positive**<br>(Hearing decreases) |
 
 **Clinical Implications & Mnemonics:**
 *   **Rinne's Test:**
@@ -62,7 +62,7 @@ These are screening tests used to differentiate between [[Conductive Hearing Los
 
 #### 1. Pure Tone Audiometry (PTA)
 *   **Principle:** Measures the threshold of hearing for Air Conduction (AC) and Bone Conduction (BC) at various frequencies (250–8000 Hz).
-*   **The [[Audiogram]]:** A graph plotting intensity (dB) against frequency (Hz).
+*   **The [[Audiometry|Audiogram]]:** A graph plotting intensity (dB) against frequency (Hz).
     *   **Right Ear:** Red Circle (**O**)
     *   **Left Ear:** Blue Cross (**X**).
 *   **Masking:** Used when the difference between ears exceeds 40 dB (AC) or 0 dB (BC) to prevent "shadow curves" from the non-test ear.
@@ -77,7 +77,7 @@ These are screening tests used to differentiate between [[Conductive Hearing Los
 | **Mixed Loss** | Elevated | Elevated | **Present** (AC worse than BC) |
 
 **Diagnostic Curves:**
-*   **[[Carhart's Notch]]:** Dip in **Bone Conduction** at **2000 Hz**. Seen in **Otosclerosis**.
+*   **Carhart's Notch:** Dip in **Bone Conduction** at **2000 Hz**. Seen in **Otosclerosis**.
 *   **Acoustic Dip (Boiler's Notch):** Dip in **AC and BC** at **4000 Hz**. Seen in [[Noise Induced Hearing Loss]].
 *   **Cookie Bite Curve (U-shaped):** Mid-frequency loss. Seen in congenital SNHL.
 *   **Down-sloping Curve:** High-frequency loss. Mnemonic **POND** (Presbycusis, Ototoxicity, Noise trauma, Disease).
@@ -89,7 +89,7 @@ These are screening tests used to differentiate between [[Conductive Hearing Los
     *   **Normal/CHL:** 90–100% score.
     *   **Cochlear SNHL:** ~70% (Reduced).
     *   **Retrocochlear (Neural):** Very poor score (0-40%).
-    *   **Rollover Phenomenon:** SDS *decreases* as sound intensity increases (Paradoxical). Specific for **Retrocochlear** lesions (e.g., [[Acoustic Neuroma]]).
+    *   **Rollover Phenomenon:** SDS *decreases* as sound intensity increases (Paradoxical). Specific for **Retrocochlear** lesions (e.g., [[Acoustic Neuroma and CPA Tumors|Acoustic Neuroma]]).
 
 ---
 
@@ -98,7 +98,7 @@ These are screening tests used to differentiate between [[Conductive Hearing Los
 #### 1. Impedance Audiometry
 Comprises Tympanometry and Acoustic Reflex testing.
 
-**A. [[Tympanometry]]:**
+**A. Tympanometry:**
 Measures the compliance (mobility) of the tympanic membrane (TM) and middle ear pressure.
 
 > [!warning] Diagram Alert
@@ -107,9 +107,9 @@ Measures the compliance (mobility) of the tympanic membrane (TM) and middle ear 
 | Curve Type | Shape | Interpretation | Clinical Condition |
 | :--- | :--- | :--- | :--- |
 | **Type A** | Peak at 0 daPa | Normal pressure/compliance | Normal Ear |
-| **Type As** | Shallow Peak | Reduced compliance (Stiff) | [[Otosclerosis]], Fixation |
+| **Type As** | Shallow Peak | Reduced compliance (Stiff) | Otosclerosis, Fixation |
 | **Type Ad** | Deep/Tall Peak | Hyper-compliance (Flaccid) | Ossicular Discontinuity |
-| **Type B** | Flat (No peak) | No mobility / Fluid | [[Otitis Media with Effusion]] (Glue Ear), Perforation (High volume) |
+| **Type B** | Flat (No peak) | No mobility / Fluid | Otitis Media with Effusion (Glue Ear), Perforation (High volume) |
 | **Type C** | Peak at negative | Negative pressure | Eustachian Tube Dysfunction |
 
 **B. Acoustic Reflex (Stapedial Reflex):**
@@ -133,7 +133,7 @@ Records electrical potentials from the auditory nerve and brainstem.
 *   **Wave V:** Most robust and clinically useful.
 *   **Uses:**
     *   Threshold estimation in infants/uncooperative patients.
-    *   **Retrocochlear Pathology:** Inter-aural Wave V latency difference > 0.2 ms indicates [[Acoustic Neuroma]] (Vestibular Schwannoma).
+    *   **Retrocochlear Pathology:** Inter-aural Wave V latency difference > 0.2 ms indicates Acoustic Neuroma (Vestibular Schwannoma).
     *   **Mnemonic for Wave Origin (ECOLI):** **E**ighth nerve, **C**ochlear nucleus, **O**livary complex, **L**ateral lemniscus, **I**nferior colliculus.
 
 #### 4. Electrocochleography (ECochG)
@@ -161,4 +161,41 @@ Used to differentiate **Cochlear** (Sensory) from **Retrocochlear** (Neural) les
 *   **Objective Tests:** BERA and OAE are definitive for confirming thresholds.
 
 ---
-**Previous:** [[History Taking and Clinical Examination of the ear]]  **Next:** [[Assessment of Hearing Function]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

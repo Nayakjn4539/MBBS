@@ -1,26 +1,26 @@
 ---
 status: pending
-tags: [toxdrome, toxicology, cholinergic, anticholinergic, opioids, sympathomimetics, forensic_medicine, poisoning, diagnosis]
+tags: []
 subject: Forensic Medicine
 topic: General Toxicology
 up: 185
 ---
 
-# [[General Toxicology]] > Toxidromes
+# Toxidromes
 
 ### Definition
-A **Toxidrome** (Toxic Syndrome) is a collection of signs and symptoms, along with results from specific investigations, that constitute a pattern characteristic of a specific class of poisons. Identifying a toxidrome is crucial in [[Clinical Toxicology]] for making a presumptive diagnosis and initiating empiric treatment, especially when the specific agent is unknown or the patient is comatose.
+A **Toxidrome** (Toxic Syndrome) is a collection of signs and symptoms, along with results from specific investigations, that constitute a pattern characteristic of a specific class of poisons. Identifying a toxidrome is crucial in Clinical Toxicology for making a presumptive diagnosis and initiating empiric treatment, especially when the specific agent is unknown or the patient is comatose.
 
 ### Major Toxidromes
 
 #### 1. Cholinergic Toxidrome
-This is caused by an excess of acetylcholine at the receptor sites due to inhibition of the enzyme [[Acetylcholinesterase]].
-*   **Common Agents:** [[Organophosphates]] (OPC), [[Carbamates]], Pilocarpine, certain mushrooms (Inocybe, Clitocybe).
+This is caused by an excess of acetylcholine at the receptor sites due to inhibition of the enzyme Acetylcholinesterase.
+*   **Common Agents:** Organophosphates (OPC), Carbamates, Pilocarpine, certain mushrooms (Inocybe, Clitocybe).
 *   **Mechanism:** Inhibition of Acetylcholinesterase leading to accumulation of Acetylcholine at Muscarinic and Nicotinic receptors.
 
 **Clinical Features:**
 *   **Muscarinic Effects (Acute Phase):**
-    *   **Mnemonic:** **DUMEBELS** or **SLUDGE**.
+    *   **Mnemonic:** **DUMBELS** or **SLUDGE**.
         *   **D**iarrhea / Defecation
         *   **U**rination
         *   **M**iosis (Constricted pupils)
@@ -35,12 +35,12 @@ This is caused by an excess of acetylcholine at the receptor sites due to inhibi
 
 #### 2. Anticholinergic Toxidrome
 Caused by blockage of muscarinic acetylcholine receptors.
-*   **Common Agents:** [[Datura stramonium]], [[Atropa belladonna]], [[Antihistamines]], [[Tricyclic Antidepressants]] (TCA), Phenothiazines.
+*   **Common Agents:** Datura stramonium, Atropa belladonna, Antihistamines, Antidepressant Drugs (TCA), Phenothiazines.
 *   **Clinical Features:**
     *   **Mnemonic: The 8 D's**
         1.  **D**ryness of mouth (thirst)
         2.  **D**ysphagia
-        3.  **D**ilated pupils ([[Mydriasis]])
+        3.  **D**ilated pupils (Mydriasis)
         4.  **D**ry, hot skin
         5.  **D**runken gait (Ataxia)
         6.  **D**elirium (Muttering type)
@@ -63,7 +63,7 @@ Caused by blockage of muscarinic acetylcholine receptors.
 
 #### 4. Sympathomimetic Toxidrome
 Caused by excessive stimulation of the adrenergic system (excess catecholamines).
-*   **Common Agents:** [[Cocaine]], [[Amphetamines]], Methamphetamine, Ephedrine.
+*   **Common Agents:** [[Cocaine]], Amphetamines, Methamphetamine, Ephedrine.
 *   **Clinical Features:**
     *   **CNS:** Agitation, excitement, hallucinations, delusions, seizures.
     *   **CVS:** Tachycardia, Hypertension, Arrhythmias.
@@ -81,7 +81,7 @@ Caused by excessive stimulation of the adrenergic system (excess catecholamines)
     *   *Cutaneous:* Barbiturate blisters (bullae) may be seen at pressure points.
 
 #### 6. Hallucinogenic Toxidrome
-*   **Common Agents:** [[LSD]], [[Cannabis]], Phencyclidine (PCP), Mescaline.
+*   **Common Agents:** LSD, [[Cannabis]], Phencyclidine (PCP), Mescaline.
 *   **Clinical Features:**
     *   Perceptual alterations: Illusions, Hallucinations (Visual/Auditory), Synesthesia (seeing sounds/hearing colors).
     *   Depersonalization, derealization.
@@ -101,13 +101,13 @@ Caused by excessive stimulation of the adrenergic system (excess catecholamines)
 ### Diagnostic Odors (Olfactory Clues)
 Identifying specific odors from the mouth or during autopsy (opening cranial cavity) aids diagnosis.
 
-*   **Bitter Almonds:** [[Cyanide]].
-*   **Garlic:** [[Arsenic]], [[Phosphorus]], [[Organophosphates]], [[Aluminum Phosphide]].
-*   **Fruity / Sweet:** [[Ethanol]], Chloroform, Acetone (Diabetic ketoacidosis).
-*   **Rotten Eggs:** [[Hydrogen Sulfide]].
+*   **Bitter Almonds:** [[Cyanide Poisoning|Cyanide]].
+*   **Garlic:** [[Arsenic]], [[Phosphorus]], Organophosphates, Aluminum Phosphide.
+*   **Fruity / Sweet:** [[Effects of Alcohol|Ethanol]], Chloroform, Acetone (Diabetic ketoacidosis).
+*   **Rotten Eggs:** Hydrogen Sulfide.
 *   **Shoe Polish / Bitter:** Nitrobenzene.
 *   **Kerosene / Petrol:** Organophosphates (due to solvent), Kerosene.
-*   **Burnt Rope:** [[Cannabis]].
+*   **Burnt Rope:** Cannabis.
 *   **Acrid / Pungent:** Chloral hydrate, Paraldehyde.
 
 ### Medicolegal Aspects
@@ -116,4 +116,41 @@ Identifying specific odors from the mouth or during autopsy (opening cranial cav
 *   **Autopsy:** The pathologist must look for signs matching the toxidrome (e.g., froth in airways for opioids/OPC, specific odors) to guide sample preservation.
 
 ---
-**Previous:** [[poisons]]  **Next:** [[Diagnosis of Poisoning in Living and Dead]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

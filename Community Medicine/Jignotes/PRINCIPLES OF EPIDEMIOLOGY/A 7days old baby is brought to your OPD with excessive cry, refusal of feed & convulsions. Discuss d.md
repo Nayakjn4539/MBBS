@@ -1,12 +1,12 @@
 ---
 status: pending
-tags: [Neonatal_Tetanus, National_Immunization_Schedule, Maternal_Health, Communicable_Diseases, Pediatrics]
+tags: []
 subject: Community Medicine
 topic: PRINCIPLES OF EPIDEMIOLOGY
 up: 34
 ---
 
-# [[PRINCIPLES OF EPIDEMIOLOGY]] > A 7days old baby is brought to your OPD with excessive cry, refusal of feed & convulsions. Discuss diagnosis, case management & preventive studies as per national immunization program?
+# A 7days old baby is brought to your OPD with excessive cry, refusal of feed & convulsions. Discuss diagnosis, case management & preventive studies as per national immunization program?
 
 ### **Diagnosis**
 
@@ -23,7 +23,7 @@ Based on the clinical presentation of a **7-day-old** baby with **excessive cry*
     *   **Probable Case:** Any neonate with **normal ability to suck and cry during the first 2 days of life** who, between 3 and 28 days of age, **cannot suck normally** and becomes **stiff or has spasms**.
 
 *   **Differential Diagnosis:**
-    *   **[[AEFI]] (Adverse Event Following Immunization):** Encephalopathy or seizures can occur following vaccination, but typical onset for DTP/Measles seizures is later. However, if the child received birth doses (Hep B), rare anaphylaxis or coincidental seizures could be considered.
+    *   **[[Adverse events following immnunization|AEFI]] (Adverse Event Following Immunization):** Encephalopathy or seizures can occur following vaccination, but typical onset for DTP/Measles seizures is later. However, if the child received birth doses (Hep B), rare anaphylaxis or coincidental seizures could be considered.
     *   **Neonatal Sepsis/Meningitis:** Present with refusal to feed and convulsions but typically associated with fever, bulging fontanelle, and lethargy rather than rigidity.
     *   **Metabolic Disorders:** Hypoglycemia or hypocalcemia presenting with jitteriness/seizures.
 
@@ -34,20 +34,20 @@ Based on the clinical presentation of a **7-day-old** baby with **excessive cry*
 Management requires immediate hospitalization in a specialized unit. The principles are to neutralize the toxin, prevent spasms, and provide supportive care.
 
 #### **1. General Measures**
-*   **[[Isolation]]:** Place the baby in a **quiet, darkened room** to minimize external stimuli (noise, light, touch) that precipitate spasms/convulsions.
+*   **Isolation:** Place the baby in a **quiet, darkened room** to minimize external stimuli (noise, light, touch) that precipitate spasms/convulsions.
 *   **Supportive Care:**
     *   **Hydration & Nutrition:** Intravenous fluids initially; nasogastric feeding may be required as the baby cannot suck.
     *   **Airway:** Ensure a patent airway; suction secretions gently.
 
 #### **2. Specific Treatment**
 *   **Neutralize Unbound Toxin:**
-    *   **Human Tetanus Immunoglobulin ([[TIG]]):** 250–500 IU (IM). This is the preferred agent.
+    *   **Human Tetanus Immunoglobulin (TIG):** 250–500 IU (IM). This is the preferred agent.
     *   **Equine Antitoxin (ATS):** 750 IU or 1500–3000 IU if TIG is unavailable (Test dose required for hypersensitivity).
 *   **Control Spasms (Sedation):**
-    *   **Sedatives:** [[Diazepam]], Phenobarbital, or Chlorpromazine are used to control rigidity and convulsions.
+    *   **Sedatives:** [[Anticonvulsants|Diazepam]], Phenobarbital, or Chlorpromazine are used to control rigidity and convulsions.
     *   **Muscle Relaxants:** In severe cases, drugs with curare-like action may be needed.
 *   **Eradicate Bacteria:**
-    *   **Antibiotics:** **[[Penicillin G]]** (100,000 units/kg/day) or **Erythromycin** to kill vegetative *Clostridium tetani* and halt toxin production.
+    *   **Antibiotics:** **[[Antibacterials that Inhibit Cell Wall Synthesis|Penicillin G]]** (100,000 units/kg/day) or **Erythromycin** to kill vegetative *Clostridium tetani* and halt toxin production.
     *   **Wound Care:** The umbilical stump (common portal of entry) should be cleaned and treated with antiseptics.
 
 #### **3. Immunization**
@@ -60,7 +60,7 @@ Management requires immediate hospitalization in a specialized unit. The princip
 Prevention focuses on maternal immunity and safe delivery practices under the **Maternal and Neonatal Tetanus Elimination (MNTE)** initiative.
 
 #### **1. Maternal Immunization (Antenatal Care)**
-*   **Vaccine:** **[[Td Vaccine]]** (Tetanus and adult Diphtheria toxoid) is now used instead of TT.
+*   **Vaccine:** **Td Vaccine** (Tetanus and adult Diphtheria toxoid) is now used instead of TT.
 *   **Schedule:**
     *   **Primigravida:** 2 doses of Td, 4 weeks apart. The first dose should be given as early as possible in pregnancy (preferably 1st trimester).
     *   **Previously Immunized (within 3 years):** 1 Booster dose of Td.
@@ -68,7 +68,7 @@ Prevention focuses on maternal immunity and safe delivery practices under the **
 
 #### **2. Clean Delivery Practices (The "Cleans")**
 To prevent contamination of the umbilical cord during childbirth.
-*   **The 5 Cleans:** [[Mnemonic: 5 Cs]]
+*   **The 5 Cleans:** Mnemonic: 5 Cs
     1.  Clean **H**ands (of the attendant).
     2.  Clean **S**urface (for delivery).
     3.  Clean **B**lade (for cutting cord).
@@ -77,13 +77,49 @@ To prevent contamination of the umbilical cord during childbirth.
 *   *Note: "7 Cleans" adds Clean Water and Clean Towel.*
 
 #### **3. Promotion of Institutional Delivery**
-*   Schemes like **[[Janani Suraksha Yojana]] (JSY)** and **Janani Shishu Suraksha Karyakram (JSSK)** incentivize institutional deliveries where sterile practices are maintained.
+*   Schemes like **[[Institutional deliveries can reduce maternal mortality to a great extent\|Janani Suraksha Yojana]] (JSY)** and **Janani Shishu Suraksha Karyakram (JSSK)** incentivize institutional deliveries where sterile practices are maintained.
 
 #### **4. Surveillance**
 *   **Active Surveillance:** Reporting of any neonatal death or case of "unable to suck" as a suspected case of Neonatal Tetanus.
 *   **Goal:** Elimination defined as **<1 case per 1000 live births** in every district.
 
----
 
 ---
-**Previous:** [[Define epidemiology. Enlist the type of epidemiological studies. Briefly explain the merits and deme]]  **Next:** [[Importance of incubation period]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

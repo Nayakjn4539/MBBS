@@ -1,12 +1,11 @@
 ---
 status: pending
-tags: [NPCBVI, Blindness, Ophthalmology, CommunityMedicine, Vision2020, Cataract, PublicHealth]
+tags: []
 subject: Community medicine - kpark
 topic: Chronic Non-Communicable Diseases
 up: 96
 ---
 
-# [[Chronic Non-Communicable Diseases]] > Blindness
 
 # Blindness and National Programme for Control of Blindness & Visual Impairment (NPCBVI)
 
@@ -35,7 +34,7 @@ There has been a recent update to bring the Indian definition in line with the W
 
 *   **Prevalence:**
     *   Rapid Survey (2006-07): 1.05%
-    *   **National Blindness & Visual Impairment Survey (2015-19): 0.36%** [[Prevalence Rate]]
+    *   **National Blindness & Visual Impairment Survey (2015-19): 0.36%** Prevalence Rate
 *   **Target:** To reduce prevalence to **0.3% by 2020**.
 
 #### Causes of Blindness in India (National Survey 2015-19)
@@ -58,7 +57,7 @@ The etiology has shifted significantly over the decades. Infectious causes (Trac
 
 ### 3. Epidemiological Determinants
 
-*   **Age:** Prevalence rises sharply after age 50. Childhood blindness is often due to [[Vitamin A Deficiency]], congenital cataract, or [[Retinopathy of Prematurity]].
+*   **Age:** Prevalence rises sharply after age 50. Childhood blindness is often due to [[Vitamin A|Vitamin A Deficiency]], congenital cataract, or [[Retinopathy of Prematurity]].
 *   **Sex:** Higher prevalence in **females** (due to longer life expectancy and poorer access to surgical services).
 *   **Location:** Higher in rural areas due to lack of specialized care.
 *   **Occupation:** Industrial workers (injuries, welding flash), agricultural workers (corneal injuries/fungal ulcers).
@@ -81,7 +80,7 @@ The etiology has shifted significantly over the decades. Infectious causes (Trac
 
 #### Revised Strategies
 *   **Shift in Approach:** From "Eye Camp Approach" to **"Fixed Facility Surgical Approach"** (to reduce infection rates and improve quality).
-*   **Decentralization:** Formation of District Blindness Control Society ([[DBCS]]).
+*   **Decentralization:** Formation of District Blindness Control Society (DBCS).
 *   **Comprehensive Care:** Focusing beyond cataract to include diabetic retinopathy, glaucoma, and childhood blindness.
 *   **School Eye Screening:** Detection of refractive errors in children (5–15 years) and provision of free spectacles.
 *   **Eye Banking:** Promotion of eye donation (Hospital Cornea Retrieval Programme).
@@ -90,7 +89,7 @@ The etiology has shifted significantly over the decades. Infectious causes (Trac
 
 | Level | Facility/Infrastructure | Function |
 | :--- | :--- | :--- |
-| **Primary** | **[[Vision Centres]]** | 1 per 50,000 population. Staffed by Ophthalmic Assistant/Optometrist. Refraction and screening. |
+| **Primary** | **[[Ophthalmology/Jignotes/Community Ophthalmology/National Programme for Control of Blindness\|Vision Centres]]** | 1 per 50,000 population. Staffed by Ophthalmic Assistant/Optometrist. Refraction and screening. |
 | **Secondary** | **Service Centres** | 1 per 5,00,000 population. District Hospitals/NGO hospitals. Cataract surgery and IOL implantation. |
 | **Tertiary** | **Training Centres** | 1 per 5 million. Medical Colleges. Specialised surgery (Retina/Cornea). |
 | **Apex** | **Centres of Excellence** | 1 per 50 million. Regional Institutes of Ophthalmology (RIO). Policy and Research. |
@@ -147,8 +146,45 @@ A global initiative by WHO and IAPB (International Agency for the Prevention of 
 ### 7. Clinical Relevance & Student Notes
 
 *   **Cataract Surgery Rate (CSR):** Number of cataract operations performed per year per million population. A key indicator of program performance.
-*   **[[Eye Banking]]:** Corneas must be collected within **6 hours** of death. Only the cornea is used, not the whole eye. **Eye Donation Fortnight** is observed from **25th August to 8th September**.
+*   **Eye Banking:** Corneas must be collected within **6 hours** of death. Only the cornea is used, not the whole eye. **Eye Donation Fortnight** is observed from **25th August to 8th September**.
 *   **Avoidable Blindness:** Comprises **Preventable** (e.g., Xerophthalmia, Trachoma) and **Curable** (e.g., Cataract, Refractive Error) blindness. Roughly 80% of blindness is avoidable.
 
 ---
-**Previous:** [[Obesity]]  **Next:** [[Accidents and Injuries]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

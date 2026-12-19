@@ -1,31 +1,31 @@
 ---
 status: pending
-tags: [Oral_Submucous_Fibrosis, Lichen_Planus, Oral_Pathology, Premalignant_Lesions, Trismus, Wickhams_Striae]
+tags: []
 subject: ENT
 topic: Oral Cavity
 up: 88
 ---
 
-# [[Oral Cavity]] > Oral Submucous Fibrosis and Lichen Planus
+# Oral Submucous Fibrosis and Lichen Planus
 
 # Oral Submucous Fibrosis (OSF)
 
 ### Definition
-[[Oral Submucous Fibrosis]] is a chronic, insidious disease characterized by the deposition of fibrous tissue in the juxta-epithelial layer of the oral cavity and pharynx. It leads to the rigidity of the oral mucosa, resulting in **trismus** (inability to open the mouth) and difficulty in tongue protrusion.
+Oral Submucous Fibrosis is a chronic, insidious disease characterized by the deposition of fibrous tissue in the juxta-epithelial layer of the oral cavity and pharynx. It leads to the rigidity of the oral mucosa, resulting in **trismus** (inability to open the mouth) and difficulty in tongue protrusion.
 *   It is a well-recognized **premalignant condition**.
 *   First described by **Joshi** in 1953 in India.
 
 ### Etiology
 The etiology is multifactorial, but the chewing of **betel nut (Areca nut)** is the most significant factor.
-1.  **Areca Nut (Betel Nut):** Contains alkaloids like [[Arecoline]]. This is the primary causative agent.
-    *   **Mechanism:** Arecoline stimulates [[fibroblasts]] to increase collagen synthesis. Tannins in the nut stabilize collagen fibrils, making them resistant to degradation by [[collagenase]].
+1.  **Areca Nut (Betel Nut):** Contains alkaloids like Arecoline. This is the primary causative agent.
+    *   **Mechanism:** Arecoline stimulates [[Scleroderma|fibroblasts]] to increase collagen synthesis. Tannins in the nut stabilize collagen fibrils, making them resistant to degradation by collagenase.
 2.  **Nutritional Deficiency:** Deficiency of vitamins (B-complex, A), iron, and essential minerals.
 3.  **Local Irritants:** Excessive consumption of chilies/spices, tobacco, and lime.
 4.  **Immunological Factors:** High CD4+ to CD8+ lymphocyte ratio suggests a cellular immune response.
-5.  **Genetic Susceptibility:** Associated with specific [[HLA antigens]] (e.g., HLA-A10, B7, DR3).
+5.  **Genetic Susceptibility:** Associated with specific HLA antigens (e.g., HLA-A10, B7, DR3).
 
 ### Pathogenesis
-The core pathology involves an imbalance in [[collagen metabolism]]:
+The core pathology involves an imbalance in collagen metabolism:
 *   **Increased Synthesis:** Fibroblasts are stimulated by arecoline and cytokines (from activated T-lymphocytes and macrophages) to produce excessive collagen.
 *   **Decreased Degradation:** Reduced production of anti-fibrotic cytokines and collagenase prevents the breakdown of collagen.
 *   **Result:** Fibro-elastotic transformation of the connective tissue in the lamina propria leading to hyalinization and vascular constriction (ischemia).
@@ -67,7 +67,7 @@ The core pathology involves an imbalance in [[collagen metabolism]]:
 **1. Medical Management:**
 *   **Cessation of Habit:** Stop chewing betel nut, tobacco, and pan immediately.
 *   **Nutritional Support:** Iron, multivitamin, and mineral supplements (antioxidants like lycopene, beta-carotene).
-*   **Steroids:** Submucosal intralesional injections of [[Dexamethasone]] mixed with [[Hyaluronidase]] (weekly for 8–10 weeks) to reduce inflammation and breakdown fibrous tissue.
+*   **Steroids:** Submucosal intralesional injections of [[Dexamethasone]] mixed with Hyaluronidase (weekly for 8–10 weeks) to reduce inflammation and breakdown fibrous tissue.
 *   **Placental Extracts:** Used as anti-inflammatory agents.
 *   **Pentoxifylline:** Improves vascularity (vasodilator).
 
@@ -87,7 +87,7 @@ Indicated for severe trismus.
 # Oral Lichen Planus (OLP)
 
 ### Definition
-[[Oral Lichen Planus]] is a chronic mucocutaneous, immunologic/autoimmune disorder characterized by a T-cell mediated reaction against the basal epithelial cells.
+Oral Lichen Planus is a chronic mucocutaneous, immunologic/autoimmune disorder characterized by a T-cell mediated reaction against the basal epithelial cells.
 
 ### Etiology
 *   **Idiopathic:** Exact cause unknown.
@@ -107,7 +107,7 @@ Indicated for severe trismus.
 ### Types of Oral Lichen Planus
 | Type | Characteristics | Symptoms |
 | :--- | :--- | :--- |
-| **Reticular** | Most common. Lace-like white striae known as **[[Wickham's striae]]**. Usually bilateral and symmetrical. | Asymptomatic |
+| **Reticular** | Most common. Lace-like white striae known as **Wickham's striae**. Usually bilateral and symmetrical. | Asymptomatic |
 | **Erosive** | Ulcers surrounded by keratotic (white) periphery. | Painful (burning sensation) |
 | **Atrophic** | Diffuse redness (erythema) and thinning of mucosa. | Burning sensation |
 | **Bullous** | Rare. Vesicles/bullae that rupture to form ulcers. | Painful |
@@ -155,4 +155,41 @@ Indicated for severe trismus.
     *   **S**harp tooth/Sepsis
 
 ---
-**Previous:** [[Leukoplakia]]  **Next:** [[Carcinoma of Oral Cavity and Tongue]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

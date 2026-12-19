@@ -1,17 +1,16 @@
 ---
 status: pending
-tags: [Hearing_Aids, Cochlear_Implant, Bone_Anchored_Hearing_Aid, Auditory_Brainstem_Implant, Audiology, ENT_Surgery, Deafness_Rehabilitation]
+tags: []
 subject: ENT
 topic: Ear
 up: 44
 ---
 
-# [[Ear]] > Hearing Aids and Cochlear Implants
+# Hearing Aids and Cochlear Implants
 
-# Hearing Aids
 
 ### Definition and Mechanism
-A [[Hearing Aid]] is an electroacoustic device designed to amplify sound for an individual with hearing loss, making speech more intelligible and environmental sounds audible.
+A Hearing Aid is an electroacoustic device designed to amplify sound for an individual with hearing loss, making speech more intelligible and environmental sounds audible.
 
 **Basic Components:**
 1.  **Microphone:** Picks up acoustic sound waves and converts them into electrical signals.
@@ -26,7 +25,7 @@ A [[Hearing Aid]] is an electroacoustic device designed to amplify sound for an 
 ### Types of Hearing Aids
 
 #### 1. Air Conduction Hearing Aids
-These transmit amplified sound through the [[External Auditory Canal]] (EAC) to the [[Tympanic Membrane]].
+These transmit amplified sound through the External Auditory Canal (EAC) to the [[Tympanic Membrane]].
 
 | Type | Description | Indications/Features |
 | :--- | :--- | :--- |
@@ -84,7 +83,7 @@ Devices that mechanically vibrate the ossicular chain (incus/stapes) or round wi
 # Cochlear Implants (CI)
 
 ### Definition
-An electronic device that restores useful hearing in individuals with severe to profound [[Sensorineural Hearing Loss]] (SNHL) by bypassing damaged hair cells and directly stimulating the [[Auditory Nerve]].
+An electronic device that restores useful hearing in individuals with severe to profound [[Sensorineural Hearing Loss]] (SNHL) by bypassing damaged hair cells and directly stimulating the Auditory Nerve.
 
 ### Components
 > [!warning] Diagram Alert
@@ -102,7 +101,7 @@ An electronic device that restores useful hearing in individuals with severe to 
 1.  Sound is captured and processed into digital code.
 2.  Signal transmitted across skin to internal receiver.
 3.  Receiver converts signal to electrical impulses.
-4.  Electrodes in the **[[Scala Tympani]]** stimulate the spiral ganglion cells of the [[Cochlear Nerve]].
+4.  Electrodes in the **Scala Tympani** stimulate the spiral ganglion cells of the Cochlear Nerve.
 5.  Brain interprets signals as sound.
 
 ### Candidate Selection (Indications)
@@ -117,7 +116,7 @@ An electronic device that restores useful hearing in individuals with severe to 
 
 ### Contraindications
 *   **Michel Aplasia:** Complete absence of cochlea.
-*   Absent or non-functional [[Cochlear Nerve]].
+*   Absent or non-functional Cochlear Nerve.
 *   Central auditory pathway lesions.
 *   Active middle ear infection.
 
@@ -125,7 +124,7 @@ An electronic device that restores useful hearing in individuals with severe to 
 1.  **Incision:** Post-aural.
 2.  **Mastoidectomy:** Cortical mastoidectomy to identify antrum and incus.
 3.  **Posterior Tympanotomy (Facial Recess approach):** Opening made between facial nerve and chorda tympani to access the middle ear.
-4.  **Cochleostomy:** Opening made near the [[Round Window]] (or through it).
+4.  **Cochleostomy:** Opening made near the Round Window (or through it).
 5.  **Insertion:** Electrode array inserted into the **Scala Tympani**.
 
 ### Complications
@@ -138,11 +137,48 @@ An electronic device that restores useful hearing in individuals with severe to 
 
 # Auditory Brainstem Implant (ABI)
 
-*   **Principle:** Bypasses the cochlea and auditory nerve to stimulate the **[[Cochlear Nucleus]]** in the brainstem directly.
+*   **Principle:** Bypasses the cochlea and auditory nerve to stimulate the **Cochlear Nucleus** in the brainstem directly.
 *   **Indications:**
     *   **Neurofibromatosis Type 2 (NF2)** with bilateral acoustic neuromas (where cochlear nerves are severed during tumor removal).
     *   Bilateral cochlear nerve aplasia.
 *   **Placement:** Electrode paddle placed in the **lateral recess of the 4th ventricle**.
 
 ---
-**Previous:** [[Fistulas]]  **Next:** [[Radiology of ear and structures]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

@@ -5,12 +5,11 @@ subject: ENT
 topic: Recent Advances
 up: 188
 ---
-
-# [[Recent Advances]] > Disease affecting the nose formation in utero
+# Disease affecting the nose formation in utero
 
 # Congenital Anomalies of the Nose
 
-Congenital anomalies of the nose result from errors in the embryonic development of the [[frontonasal process]] and the [[olfactory placodes]] during the early weeks of gestation (4th–8th week). These range from life-threatening airway obstructions to cosmetic deformities.
+Congenital anomalies of the nose result from errors in the embryonic development of the frontonasal process and the olfactory placodes during the early weeks of gestation (4th–8th week). These range from life-threatening airway obstructions to cosmetic deformities.
 
 ## I. Embryological Basis
 The nose develops from the **frontonasal process**, which divides into medial and lateral nasal processes surrounding the olfactory pits.
@@ -19,7 +18,7 @@ The nose develops from the **frontonasal process**, which divides into medial an
 *   **Medial Nasal Processes:** Fuse to form the columella, premaxilla, and philtrum.
 *   **Bucconasal Membrane:** Initially separates the nasal cavity from the stomodeum (mouth); rupture of this membrane forms the primitive posterior nares (choanae).
 
-**Clinical Implication:** Failure of fusion or canalization leads to specific anomalies like [[bifid nose]] or [[choanal atresia]].
+**Clinical Implication:** Failure of fusion or canalization leads to specific anomalies like bifid nose or [[Nasopharyngeal disorders#Choanal Atresia|choanal atresia]].
 
 ---
 
@@ -44,19 +43,19 @@ This is the congenital failure of the posterior nasal cavity (choana) to communi
     *   Presents later in childhood with unilateral, persistent, glue-like nasal discharge and nasal obstruction.
 
 ### Associated Syndromes
-*   **[[CHARGE Syndrome]]** (Most common association):
-    *   **C** - [[Coloboma]]
-    *   **H** - [[Heart defects]]
-    *   **A** - [[Atresia of Choanae]]
-    *   **R** - [[Retarded growth]]
-    *   **G** - [[Genital hypoplasia]]
-    *   **E** - [[Ear anomalies]]
+*   **CHARGE Syndrome** (Most common association):
+    *   **C** - Coloboma
+    *   **H** - Heart defects
+    *   **A** - Atresia of Choanae
+    *   **R** - Retarded growth
+    *   **G** - Genital hypoplasia
+    *   **E** - Ear anomalies
 
 ### Diagnosis
 1.  **Clinical:** Failure to pass a size 6-8 Fr catheter through the nose into the pharynx.
 2.  **Misting Test:** Absence of fog on a cold metal spatula placed under the nostril.
 3.  **Methylene Blue Dye:** Drops in the nose do not appear in the pharynx.
-4.  **Radiology:** **[[CT Scan]]** is the definitive investigation to assess the thickness and nature (bony vs. membranous) of the atretic plate.
+4.  **Radiology:** **[[Computed Tomographyscan|CT Scan]]** is the definitive investigation to assess the thickness and nature (bony vs. membranous) of the atretic plate.
 5.  **Nasal Endoscopy:** Confirmatory visualization.
 
 > [!warning] Diagram Alert
@@ -79,7 +78,7 @@ These result from faulty separation of the neuroectoderm from the surface ectode
 
 **Mnemonic: DEG** (Dermoid, Encephalocele, Glioma)
 
-| Feature | [[Nasal Dermoid]] | [[Nasal Glioma]] | [[Encephalocele]] |
+| Feature | Nasal Dermoid | Nasal Glioma | Encephalocele |
 | :--- | :--- | :--- | :--- |
 | **Origin** | Ectodermal inclusion (trapped skin/adnexa) | Nipped off glial tissue (heterotopic brain tissue) | Herniation of brain/meninges through skull defect |
 | **Connection** | May have a sinus tract to skull base | Intracranial connection usually obliterated (fibrous stalk) | **Direct fluid connection** to subarachnoid space |
@@ -92,7 +91,7 @@ These result from faulty separation of the neuroectoderm from the surface ectode
 ### 1. Nasal Dermoid
 *   **Clinical:** Midline pit or sinus on the nasal dorsum, often with a protruding hair. May present as a widened nasal bridge.
 *   **Pathology:** Lined by squamous epithelium with adnexal structures (hair follicles, sebaceous glands).
-*   **Imaging:** CT/MRI to rule out intracranial extension via the **[[foramen cecum]]**.
+*   **Imaging:** CT/MRI to rule out intracranial extension via the **foramen cecum**.
 *   **Treatment:** Complete surgical excision. If intracranial extension exists, a combined neurosurgical-otolaryngological approach is required.
 
 ### 2. Nasal Glioma
@@ -139,14 +138,49 @@ These result from faulty separation of the neuroectoderm from the surface ectode
 
 | Test | Utility | Condition Targeted |
 | :--- | :--- | :--- |
-| **Catheter Pass** | Bedside screening | [[Choanal Atresia]] |
+| **Catheter Pass** | Bedside screening | Choanal Atresia |
 | **Misting Test** | Bedside screening | Choanal Atresia |
-| **[[Furstenberg Test]]** | Compression of jugular vein causes mass expansion | **[[Encephalocele]]** (Positive) vs. Glioma/Dermoid (Negative) |
+| **Furstenberg Test** | Compression of jugular vein causes mass expansion | **Encephalocele** (Positive) vs. Glioma/Dermoid (Negative) |
 | **CT Scan** | Bony details | Choanal atresia (bony vs. membranous), Skull base defects |
 | **MRI** | Soft tissue/Intracranial connection | Distinguishing Glioma vs. Encephalocele |
 
----
-tags: #Choanal_Atresia #Nasal_Dermoid #Encephalocele #Nasal_Glioma #Embryology_Nose #Pediatric_ENT #CHARGE_syndrome #Furstenberg_test #Congenital_Anomalies #Recent_Advances_ENT
 
 ---
-**Previous:** [[Diseases affecting the ear formation in utero]]  **Next:** [[Diseases affecting the throat formation in utero]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

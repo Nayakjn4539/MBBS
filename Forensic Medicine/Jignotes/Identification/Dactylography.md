@@ -1,12 +1,11 @@
 ---
-status: pending
-tags: [dactylography, fingerprints, identification, forensic_science, autopsy_procedure, galton_system, latent_prints]
+status: Done
+tags: []
 subject: Forensic Medicine
 topic: Identification
 up: 35
 ---
-
-# [[Identification]] > Dactylography
+# Dactylography
 
 ### Dactylography (Fingerprints)
 
@@ -16,13 +15,13 @@ up: 35
 *   **Origin:** The system was first introduced by **Sir William Herschel** in the Hooghly district of Bengal, India (1858).
 *   **Systematization:** Scientifically developed by **Sir Francis Galton** and classified by **Sir Edward Henry**.
 *   **Fundamental Principles:**
-    1.  **Uniqueness (Individuality):** No two fingers found to have identical patterns, not even in [[Identical Twins]] (Monozygotic). The probability of two persons having the same fingerprint is 1 in 64 billion.
-    2.  **Permanence (Immutability):** The ridges are formed between the **12th and 24th week** of [[Intrauterine Life]] and remain unchanged throughout life until destroyed by decomposition of the skin after death.
+    1.  **Uniqueness (Individuality):** No two fingers found to have identical patterns, not even in Identical Twins (Monozygotic). The probability of two persons having the same fingerprint is 1 in 64 billion.
+    2.  **Permanence (Immutability):** The ridges are formed between the **12th and 24th week** of Intrauterine Life and remain unchanged throughout life until destroyed by decomposition of the skin after death.
     3.  **Universality:** All individuals carry these patterns.
 
 ---
 
-### Classification of Fingerprint Patterns (Henry-Galton System)
+### Classification of Fingerprint Patterns (Henry-Galton System) #university 
 The patterns are classified based on the arrangement of ridges, **Deltas** (triangular area where ridges diverge), and **Cores** (central point).
 
 | Pattern Type | Frequency | Characteristics | Sub-types |
@@ -34,6 +33,7 @@ The patterns are classified based on the arrangement of ridges, **Deltas** (tria
 
 > [!warning] Diagram Alert
 > Schematic representation of Loop, Whorl, Arch, and Composite patterns showing Core and Delta
+> ![](https://www.wikihow.com/images/thumb/5/59/Different-Types-of-Fingerprints-Summary.jpg/v4-728px-Different-Types-of-Fingerprints-Summary.jpg.webp)
 
 > **Mnemonic for Frequency:** **L**ove **W**ins **A**ll **C**ases
 > *   **L**oops (60-70%)
@@ -52,7 +52,7 @@ The patterns are classified based on the arrangement of ridges, **Deltas** (tria
 *   **Physical Methods:**
     *   **Powder dusting:** Black powder (charcoal/graphite) for light surfaces; Grey/Aluminum powder for dark/glass surfaces; Fluorescent powders.
 *   **Chemical Methods:**
-    *   **[[Ninhydrin]]:** Reacts with amino acids to produce a **purple** color (Ruhemann’s purple). Good for paper/documents.
+    *   **Ninhydrin:** Reacts with amino acids to produce a **purple** color (Ruhemann’s purple). Good for paper/documents.
     *   **Silver Nitrate:** Reacts with chlorides in sweat to form silver chloride (black upon light exposure).
     *   **Iodine Fuming:** Absorbed by fatty acids to produce a yellowish-brown print.
     *   **Cyanoacrylate (Superglue) Fuming:** Polymerizes on the print to form a hard, white deposit.
@@ -65,7 +65,7 @@ The patterns are classified based on the arrangement of ridges, **Deltas** (tria
 *   **Plain Impression:** Fingers are pressed flat on the paper (used to check the sequence).
 *   **Rolled Impression:** The finger is rolled from nail edge to nail edge to capture the entire ridge surface (used for detailed analysis).
 
-**B. In Dead Bodies ([[Autopsy]] Procedures)**
+**B. In Dead Bodies (Autopsy Procedures)**
 *   **Fresh Body:** Fingers are cleaned, dried, and inked. Rolled with the help of a spoon or spatula.
 *   **Rigor Mortis:** The flexion of fingers makes it difficult. The flexor tendons at the wrist may need to be incised to straighten the fingers.
 *   **Shriveled/Wrinkled Fingers (Washerwoman's hands):**
@@ -83,7 +83,7 @@ The patterns are classified based on the arrangement of ridges, **Deltas** (tria
 *   **Standard of Proof:**
     *   Historically, **12 to 16 matching points** were considered conclusive proof in India and UK.
     *   Currently, there is no fixed minimum number; the expert's holistic opinion based on quality and quantity (Ridgeology) is accepted by courts.
-*   **AFIS:** [[Automated Fingerprint Identification System]] is used for computerized storage and matching.
+*   **AFIS:** Automated Fingerprint Identification System is used for computerized storage and matching.
 
 ### Medicolegal Importance
 1.  **Absolute Identity:** It is the surest sign of identification for living and dead.
@@ -109,4 +109,41 @@ The patterns are classified based on the arrangement of ridges, **Deltas** (tria
 4.  **Podogram:** Footprints (useful in newborn identification).
 
 ---
-**Previous:** [[Stature Estimation from bones]]  **Next:** [[Poroscopy]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

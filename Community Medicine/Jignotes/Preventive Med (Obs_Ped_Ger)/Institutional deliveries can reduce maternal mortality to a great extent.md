@@ -1,16 +1,16 @@
 ---
 status: pending
-tags: [MaternalMortalityRatio, InstitutionalDelivery, JananiSurakshaYojana, JSSK, PreventiveObstetrics, SafeMotherhood, ASHA]
+tags: []
 subject: Community Medicine
 topic: PREVENTIVE MEDICINE IN OBSTETRICS, PAEDIATRICS AND GERIATRICS
 up: 277
 ---
 
-# [[PREVENTIVE MEDICINE IN OBSTETRICS, PAEDIATRICS AND GERIATRICS]] > Institutional deliveries can reduce maternal mortality to a great extent
+# PREVENTIVE MEDICINE IN OBSTETRICS, PAEDIATRICS AND GERIATRICS > Institutional deliveries can reduce maternal mortality to a great extent
 
 ### **Institutional Deliveries and Reduction of Maternal Mortality**
 
-**Institutional delivery** refers to childbirth taking place in a medical facility (public or private) under the supervision of trained health professionals. It is a critical strategy in [[Preventive Obstetrics]] to lower the [[Maternal Mortality Ratio (MMR)]] and [[Neonatal Mortality Rate (NMR)]].
+**Institutional delivery** refers to childbirth taking place in a medical facility (public or private) under the supervision of trained health professionals. It is a critical strategy in Preventive Obstetrics to lower the [[Indicators of Health\|Maternal Mortality Ratio (MMR)]] and Neonatal Mortality Rate (NMR).
 
 ---
 
@@ -18,7 +18,7 @@ up: 277
 
 The majority of maternal deaths occur during labor, delivery, or the immediate postpartum period (first 48 hours). Institutional deliveries address the primary causes of maternal death through:
 
-*   **Skilled Attendance:** Presence of [[Skilled Birth Attendants (SBA)]] (Doctors, Nurses, ANMs) capable of managing normal deliveries and identifying complications early.
+*   **Skilled Attendance:** Presence of Skilled Birth Attendants (SBA) (Doctors, Nurses, ANMs) capable of managing normal deliveries and identifying complications early.
 *   **Asepsis (The 5 Cleans):** Hospitals provide a sterile environment, significantly reducing the risk of [[Puerperal Sepsis]].
     *   *Clean hands*
     *   *Clean delivery surface*
@@ -39,15 +39,15 @@ To ensure quality and accessibility, facilities are designated as **Delivery Poi
 
 | Level | Facility Type | Services Provided |
 | :--- | :--- | :--- |
-| **Level I** | Sub-centres, PHC | Basic obstetric care, [[Newborn Care Corner (NBCC)]], Normal delivery. |
+| **Level I** | Sub-centres, PHC | Basic obstetric care, Newborn Care Corner (NBCC), Normal delivery. |
 | **Level II** | CHC, 24x7 PHC | **BEmOC** (Basic Emergency Obstetric Care), Assisted deliveries, Management of complications. |
-| **Level III** | District Hospitals, Medical Colleges | **CEmOC** (Comprehensive Emergency Obstetric Care), C-Section, Blood Transfusion, [[Special Newborn Care Unit (SNCU)]]. |
+| **Level III** | District Hospitals, Medical Colleges | **CEmOC** (Comprehensive Emergency Obstetric Care), C-Section, Blood Transfusion, Special Newborn Care Unit (SNCU). |
 
 ---
 
 ### **3. Government Initiatives to Promote Institutional Deliveries**
 
-The Government of India has launched several schemes under the [[National Health Mission (NHM)]] to remove financial and access barriers.
+The Government of India has launched several schemes under the [[National Health Mission\|National Health Mission (NHM)]] to remove financial and access barriers.
 
 #### **A. Janani Suraksha Yojana (JSY)**
 *   **Type:** 100% Centrally sponsored scheme integrating cash assistance with delivery and post-delivery care.
@@ -84,7 +84,7 @@ Ensures **zero out-of-pocket expenses** for pregnant women and sick newborns.
 *   **Infant Mortality Rate (IMR):** Institutional care reduces early neonatal mortality caused by asphyxia and sepsis.
 
 ### **Clinical Relevance**
-[[Clinical Relevance: Obstetric Emergency]]
+Clinical Relevance: Obstetric Emergency
 In a home setting, a sudden bout of **atonic PPH** (Postpartum Hemorrhage) can be fatal within minutes. In an institution, the "Active Management of Third Stage of Labor" (AMTSL) is routinely practiced to prevent PPH, and if it occurs, fluids, blood products, and surgical interventions are immediately available to save the mother's life.
 
 ### **Mnemonics**
@@ -112,4 +112,41 @@ In a home setting, a sudden bout of **atonic PPH** (Postpartum Hemorrhage) can b
 > Flowchart showing the referral pathway from Sub-centre (L1) to PHC (L2) to FRU/District Hospital (L3) for a pregnant woman with complications
 
 ---
-**Previous:** [[Apart from growth monitoring, 'Growth chart' has many other uses]]  **Next:** [[A 5-year-old boy is taken to Paediatric OPD with night blindness and triangular pearly white foamy s]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

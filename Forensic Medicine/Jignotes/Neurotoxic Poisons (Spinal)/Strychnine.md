@@ -6,14 +6,12 @@ topic: Neurotoxic Poisons (Spinal)
 up: 226
 ---
 
-# [[Neurotoxic Poisons (Spinal)]] > Strychnine
-
 # Strychnine (Nux Vomica)
 
 ### **General Considerations**
-*   **Source:** Seeds of the tree *[[Strychnos nux-vomica]]* (Family: Loganiaceae). Also known as **Kuchila**, Poison nut, Dog button, or Quaker button.
+*   **Source:** Seeds of the tree *Strychnos nux-vomica* (Family: Loganiaceae). Also known as **Kuchila**, Poison nut, Dog button, or Quaker button.
 *   **Active Principles:**
-    1.  **[[Strychnine]]** (Principal alkaloid, highly toxic).
+    1.  **Strychnine** (Principal alkaloid, highly toxic).
     2.  **Brucine** (Less toxic, about 1/10th to 1/20th potency of strychnine).
     3.  Loganin (Glycoside).
 *   **Toxic Part:** All parts of the tree are toxic (bark, leaves, wood), but seeds are the most common source of poisoning.
@@ -30,8 +28,8 @@ up: 226
 ---
 
 ### **Mechanism of Action**
-*   Strychnine is a **[[Spinal Poison]]**.
-*   It acts as a **competitive antagonist of [[Glycine]]** (an inhibitory neurotransmitter) at the post-synaptic receptors in the **[[Anterior Horn Cells]]** of the spinal cord.
+*   Strychnine is a **Spinal Poison**.
+*   It acts as a **competitive antagonist of [[Glycine]]** (an inhibitory neurotransmitter) at the post-synaptic receptors in the **Anterior Horn Cells** of the spinal cord.
 *   This blockage of inhibitory signals leads to a "release phenomenon," causing unchecked, widespread reflex excitability.
 *   Result: Excessive stimulation of motor nerves resulting in powerful muscle contractions (convulsions) in response to minimal sensory stimuli.
 
@@ -49,11 +47,11 @@ Symptoms appear rapidly (15–30 minutes after ingestion).
 **2. Convulsive Stage:**
 *   **Precipitating Factors:** Slightest stimuli (noise, light, touch, or current of air) trigger violent convulsions (**Reflex Convulsions**).
 *   **Nature of Convulsions:** Initially clonic, becoming tonic. Affects all muscles simultaneously.
-*   **[[Risus Sardonicus]] (Devilish Smile):** Spasm of facial muscles (zygomaticus) causes retraction of the angle of the mouth and knitting of eyebrows.
+*   **Risus Sardonicus (Devilish Smile):** Spasm of facial muscles (zygomaticus) causes retraction of the angle of the mouth and knitting of eyebrows.
 *   **Consciousness:** **Crucial Point:** The patient remains **fully conscious** and mentally clear throughout the episodes and feels intense pain (unless death is imminent due to hypoxia).
 
 **3. Postures (Due to muscle spasm):**
-*   **[[Opisthotonos]]:** Body arched backward, resting on head and heels (Most common, due to stronger antigravity extensor muscles).
+*   **[[Tetanus (General and Neonatal)#4. Clinical Types & Features|Opisthotonos]]:** Body arched backward, resting on head and heels (Most common, due to stronger antigravity extensor muscles).
 *   **Emprosthotonos:** Body curled forward.
 *   **Pleurosthotonos:** Body bent sideways.
 
@@ -78,7 +76,7 @@ This is a classic exam differentiation.
 | **History** | Ingestion of poison/seeds. | Injury/wound (Clostridium tetani entry). |
 | **Onset** | Sudden. | Gradual. |
 | **Muscle Tone** | Muscles are **relaxed** between convulsions. | Muscles remain **rigid** between convulsions. |
-| **Jaw Involvement** | Jaw muscles affected **late** (after limbs). | Jaw muscles affected **first** ([[Lockjaw]]/Trismus). |
+| **Jaw Involvement** | Jaw muscles affected **late** (after limbs). | Jaw muscles affected **first** (Lockjaw/Trismus). |
 | **Progression** | Rapid course (death/recovery in hours). | Slow course (days). |
 | **Chemical Analysis**| Positive for Strychnine. | Negative. |
 
@@ -102,14 +100,14 @@ This is a classic exam differentiation.
 *   Protect airway and provide oxygen.
 
 **2. Control of Convulsions (Priority #1):**
-*   **Sedatives:** IV [[Diazepam]] (0.1–0.5 mg/kg) or Barbiturates (Sodium Pentothal/Amytal).
+*   **Sedatives:** IV [[Anticonvulsants|Diazepam]] (0.1–0.5 mg/kg) or Barbiturates (Sodium Pentothal/Amytal).
 *   **Muscle Relaxants:** If seizures are uncontrolled, neuromuscular blockers (e.g., Succinylcholine, Gallamine) with mechanical ventilation may be required.
 *   **Anesthesia:** General anesthesia (Ether/Chloroform) may be needed in severe cases.
 
 **3. Decontamination:**
 *   **Gastric Lavage:** **Contraindicated** during convulsions (risk of aspiration or precipitating violent seizures). Only perform *after* seizures are controlled and airway is secured.
 *   Use **Potassium Permanganate (1:5000)** to oxidize the alkaloid.
-*   Use **[[Activated Charcoal]]** to adsorb the poison.
+*   Use **Activated Charcoal** to adsorb the poison.
 *   Tannic acid/strong tea can precipitate the alkaloid.
 
 **4. Acidification of Urine:** To enhance excretion (controversial/supportive).
@@ -118,8 +116,8 @@ This is a classic exam differentiation.
 
 ### **Autopsy Findings**
 *   **External:**
-    *   **[[Rigor Mortis]]:** Appears early and disappears early (due to muscle exhaustion).
-    *   **[[Postmortem Caloricity]]:** Rise in body temperature after death (due to increased muscle activity).
+    *   **Rigor Mortis:** Appears early and disappears early (due to muscle exhaustion).
+    *   **[[Algor Mortis#Postmortem Caloricity|Postmortem Caloricity]]:** Rise in body temperature after death (due to increased muscle activity).
     *   **Signs of Asphyxia:** Cyanosis, petechiae, congested face.
     *   Hands may be clenched; feet incurved.
 *   **Internal:**
@@ -142,8 +140,43 @@ This is a classic exam differentiation.
 *   **Arrow Poison:** Historically used.
 *   **Resistance to Putrefaction:** Strychnine resists decomposition and can be detected in exhumed bodies years later.
 
----
-tags: #strychnine #nux_vomica #spinal_poison #opisthotonos #risus_sardonicus #glycine_antagonist #forensic_toxicology #convulsions #kuchila
 
 ---
-**Previous:** [[Cocaine]]  **Next:** [[Poison Hemlock]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

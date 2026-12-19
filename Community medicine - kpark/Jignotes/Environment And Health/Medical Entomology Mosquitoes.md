@@ -1,16 +1,14 @@
 ---
 status: pending
-tags: [MedicalEntomology, Mosquitoes, Anopheles, Culex, Aedes, Mansonia, VectorControl, Malaria, Dengue, Filariasis, JapaneseEncephalitis, PublicHealth]
+tags: []
 subject: Community medicine - kpark
 topic: Environment And Health
 up: 154
 ---
 
-# [[Environment And Health]] > Medical Entomology Mosquitoes
+# Medical Entomology Mosquitoes
 
-### Medical Entomology: Mosquitoes
-
-Mosquitoes (Family: [[Culicidae]], Order: Diptera) are the most important insect vectors of human diseases. They constitute a major public health problem globally and in India.
+Mosquitoes (Family: Culicidae, Order: Diptera) are the most important insect vectors of human diseases. They constitute a major public health problem globally and in India.
 
 ---
 
@@ -36,8 +34,8 @@ Mosquitoes undergo **complete metamorphosis**.
 | **Larva** | **No siphon tube**; floats **parallel** to water surface. | **Long, narrow siphon**; hangs at an **angle** to surface. | **Short, barrel** siphon; hangs at an **angle**. | **Pointed** siphon; attached to rootlets of aquatic plants. |
 | **Pupa** | Respiratory trumpet is broad and short. | Respiratory trumpet is long and narrow. | Respiratory trumpet is broad and short. | Trumpets modified to pierce plant roots. |
 | **Adult Resting** | Rests at an **angle** (45°) to surface (Head, thorax, abdomen in straight line). | Rests **parallel** to surface (Hunch-backed appearance). | Rests **parallel** to surface. | Rests parallel; wings have **speckled** appearance. |
-| **Wings** | **Spotted** wings. | **Clear** wings (unspotted). | Clear wings; Body has **white stripes** ([[Tiger Mosquito]]). | **Speckled** wings and legs (dark/light scales). |
-| **Breeding Water** | **Clean** water. | **Dirty/Polluted** water. | **Artificial collections** (clean water). | Water with aquatic vegetation ([[Pistia plant]]). |
+| **Wings** | **Spotted** wings. | **Clear** wings (unspotted). | Clear wings; Body has **white stripes** (Tiger Mosquito). | **Speckled** wings and legs (dark/light scales). |
+| **Breeding Water** | **Clean** water. | **Dirty/Polluted** water. | **Artificial collections** (clean water). | Water with aquatic vegetation (Pistia plant). |
 | **Flight Range** | 1–3 km. | Up to **11 km** (Strong flier). | **< 100 meters**. | Medium range. |
 
 ---
@@ -51,7 +49,7 @@ Mosquitoes undergo **complete metamorphosis**.
     *   *An. stephensi:* Main vector of **Urban Malaria** (Breeds in overhead tanks, wells).
     *   *An. fluviatilis:* Hill/Foothill malaria vector.
 *   **Diseases Transmitted:**
-    *   [[Malaria]] (Definitive host).
+    *   Malaria (Definitive host).
     *   [[Lymphatic Filariasis]] (rarely, *W. bancrofti*).
     *   Timori filariasis (*Brugia timori* - not in India).
 
@@ -64,12 +62,12 @@ Mosquitoes undergo **complete metamorphosis**.
     *   *Culex tritaeniorhynchus*: Rice-field breeder.
     *   *Culex vishnui*: Rice-field breeder.
 *   **Diseases Transmitted:**
-    *   [[Bancroftian Filariasis]] (*C. quinquefasciatus*).
+    *   Bancroftian Filariasis (*C. quinquefasciatus*).
     *   [[Japanese Encephalitis]] (*C. tritaeniorhynchus, C. vishnui*).
     *   West Nile Fever.
 
 #### 3. Aedes (Stegomyia)
-*   **Significance:** The [[Tiger Mosquito]] (due to white stripes on black body).
+*   **Significance:** The Tiger Mosquito (due to white stripes on black body).
 *   **Important Species:** *Aedes aegypti*, *Aedes albopictus*.
 *   **Habits:**
     *   **Day biter:** Bites chiefly during the day.
@@ -81,7 +79,7 @@ Mosquitoes undergo **complete metamorphosis**.
     *   [[Yellow Fever]] (Not in India).
     *   [[Zika Virus]].
     *   Rift Valley Fever.
-*   **Surveillance Indices:** House Index, Container Index, [[Breteau Index]] (should be <1% to prevent Yellow Fever transmission).
+*   **Surveillance Indices:** House Index, Container Index, Breteau Index (should be <1% to prevent Yellow Fever transmission).
 
 > **Mnemonic:** **Aedes** causes **DYCZ** (Dice) = **D**engue, **Y**ellow fever, **C**hikungunya, **Z**ika.
 
@@ -89,7 +87,7 @@ Mosquitoes undergo **complete metamorphosis**.
 *   **Significance:** Big, black/brown mosquito.
 *   **Habits:** Breeds in ponds with aquatic plants like *Pistia stratiotes* and *Eichhornia* (Water hyacinth). Larvae obtain oxygen from plant roots.
 *   **Diseases Transmitted:**
-    *   [[Brugian Filariasis]] (Malayan filariasis) caused by *Brugia malayi*.
+    *   Brugian Filariasis (Malayan filariasis) caused by *Brugia malayi*.
     *   Chikungunya (rarely).
 
 ---
@@ -106,7 +104,7 @@ Mosquitoes undergo **complete metamorphosis**.
     *   **Mineral Oils (MLO):** Suffocates larvae (creates film on water). Application: Once a week.
     *   **Paris Green:** Stomach poison (specifically for *Anopheles* surface feeders).
     *   **Synthetic Insecticides:**
-        *   [[Temephos]] (Abate): Safe for potable water; used in guinea worm and *Aedes* control.
+        *   Temephos (Abate): Safe for potable water; used in guinea worm and *Aedes* control.
         *   Fenthion/Chlorpyrifos: For polluted water (*Culex*).
 3.  **Biological Control:**
     *   Fish: *Gambusia affinis*, *Poecilia reticulata* (Guppy).
@@ -115,10 +113,10 @@ Mosquitoes undergo **complete metamorphosis**.
 **B. Anti-Adult Measures**
 1.  **Residual Sprays:**
     *   Spraying indoor surfaces where mosquitoes rest.
-    *   Agents: [[DDT]] (1-2 g/m²), Malathion, Synthetic Pyrethroids (Deltamethrin).
+    *   Agents: [[Medical Entomology Insecticides and Control Measures|DDT]] (1-2 g/m²), Malathion, Synthetic Pyrethroids (Deltamethrin).
 2.  **Space Sprays:**
     *   Knock-down effect (immediate kill, no residual action).
-    *   Agents: [[Pyrethrum]] extract (nerve poison), Malathion (ULV fogging).
+    *   Agents: [[Medical Entomology Mosquitoes|Pyrethrum]] extract (nerve poison), Malathion (ULV fogging).
     *   Used during epidemics (e.g., Dengue/JE) to rapidly reduce vector density.
 3.  **Genetic Control:**
     *   Sterile male technique, cytoplasmic incompatibility.
@@ -126,7 +124,7 @@ Mosquitoes undergo **complete metamorphosis**.
 **C. Personal Protection**
 *   **Mosquito Nets:**
     *   Hole size should be < 0.0475 inch.
-    *   [[Insecticide Treated Bed Nets]] (ITBN) / Long Lasting Insecticidal Nets (LLINs) using Permethrin/Deltamethrin.
+    *   [[National Vector Borne Disease Control Program - Malaria\|Insecticide Treated Bed Nets]] (ITBN) / Long Lasting Insecticidal Nets (LLINs) using Permethrin/Deltamethrin.
 *   **Screening:** Of houses/buildings.
 *   **Repellents:** DEET (Diethyl toluamide), Diethyl phthalate.
 
@@ -136,4 +134,41 @@ Mosquitoes undergo **complete metamorphosis**.
 A rational decision-making process for the optimal use of resources for vector control. It avoids excessive use of insecticides and combines environmental, biological, and chemical methods.
 
 ---
-**Previous:** [[Housing Standards]]  **Next:** [[Medical Entomology Flies]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

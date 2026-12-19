@@ -1,0 +1,33 @@
+Task: Clean up wikilinks and ghostlinks across the entire MBBS Obsidian vault.
+
+i have worked on some files from my termux mobile device. the session end information is logged into the @Session_End_Info.txt . you have to pick up from here and continue. Always check for logs kept here.
+
+
+Context & File Paths:
+- Target Workspace: D:\Anomaly-Website\MBBS\
+- Ghostlink Lists: Check all lists inside D:\Anomaly-Website\MBBS\Ghostlinks\
+- Directory Map: D:\Anomaly-Website\MBBS\directory_map.md
+
+Exclusions (Strictly DO NOT TOUCH files in these folders):
+- D:\Anomaly-Website\MBBS\Essentials\
+- D:\Anomaly-Website\MBBS\Tables\
+- D:\Anomaly-Website\MBBS\Templates(templater)\
+
+Execution Rules:
+1. Assess Necessity: If a ghostlink is a valid, necessary medical term that should remain a placeholder for future notes, leave it exactly as it is.
+2. Alias Synonyms: Cross-reference the ghostlinks with the Directory Map. If a ghostlink is a semantic synonym of an existing note (e.g., "Menstruation" aiming for "Menstrual Cycle.md"), rewrite it as an alias: [[Actual_File_Name|Ghostlink_Text]].
+   * TABLE EXCEPTION: If you are making an alias edit INSIDE a Markdown table, you MUST escape the pipe character so it doesn't break the table structure. Format it like this: [[Actual_File_Name\|Ghostlink_Text]].
+3. Unlink Fickle Words: If the ghostlink is a common, vague, or non-medical word with no logical match in the Directory Map, remove the brackets to unlink it (e.g., change [[process]] to process, and [[6 days]] to 6 days).
+4. Log Doubts: If you are unsure whether a term is a valid medical placeholder, a synonym, or a fickle word, do NOT touch it. Log the exact file path and the doubtful term into D:\Anomaly-Website\MBBS\Doubtful.md.
+
+Strict Constraints:
+- NEVER create any new notes.
+- Do NOT modify YAML frontmatter, tags, or standard non-link text.
+- Do NOT write or execute Python scripts. Use your native system tools to edit files directly.
+- Environment: You are operating on Windows. Use ONLY PowerShell-compatible commands (e.g., use `Remove-Item -Force`, do not use `rm -rf`). Ensure all commands self-terminate so the terminal does not hang.
+- Do NOT edit the files starting with "."
+
+
+Once session is complete do log the changes you made into this @Session_End_Info.txt. Dont Overwrite the Logs made by Android. 
+add a line below it with Windows Sessions: Gemini Id and next line on how far work was done. Also mention date and time.
+

@@ -1,15 +1,11 @@
 ---
 status: pending
-tags: [NVBDCP, Malaria, Plasmodium, Anopheles, ACT, Primaquine, API, PublicHealth, CommunityMedicine, NFME]
+tags: []
 subject: Community medicine - kpark
 topic: Communicable Diseases - Arthropod-Borne Infections
 up: 66
 ---
-
-# [[Communicable Diseases - Arthropod-Borne Infections]] > National Vector Borne Disease Control Program - Malaria
-
-### [[National Vector Borne Disease Control Programme]] (NVBDCP): Malaria
-
+# National Vector Borne Disease Control Program - Malaria
 The NVBDCP is the umbrella programme for the prevention and control of vector-borne diseases in India, including Malaria, Filariasis, Kala-azar, Japanese Encephalitis, Dengue, and Chikungunya.
 
 ### 1. Epidemiological Determinants
@@ -25,7 +21,7 @@ The NVBDCP is the umbrella programme for the prevention and control of vector-bo
     *   **Intermediate Host:** Man (Asexual cycle/Schizogony).
 
 **Vector Factors:**
-*   **Vector:** Female [[Anopheles mosquito]].
+*   **Vector:** Female Anopheles mosquito.
     *   **Rural vector:** *An. culicifacies* (Major vector).
     *   **Urban vector:** *An. stephensi* (Breeds in overhead tanks/wells).
     *   **Hilly/Forest vector:** *An. fluviatilis*.
@@ -55,7 +51,7 @@ The classical malaria paroxysm involves three stages:
 3.  **Sweating Stage:** Profuse sweating, temperature drops, patient exhausted but relieved.
 
 *   **Periodicity:** Tertian (every 48 hours) in *Pv, Pf, Po*; Quartan (every 72 hours) in *Pm*.
-*   **Severe Malaria:** Caused by *[[Plasmodium falciparum]]*. Complications include Cerebral malaria, Severe Anemia, Renal failure, ARDS, Hypoglycemia.
+*   **Severe Malaria:** Caused by *[[Malaria|Plasmodium falciparum]]*. Complications include Cerebral malaria, Severe Anemia, Renal failure, ARDS, Hypoglycemia.
 
 > **Mnemonic for Fever Stages:** **C**old **H**ot **S**weat (CHS).
 
@@ -68,7 +64,7 @@ Under NVBDCP, presumptive treatment is **no longer recommended**. Diagnosis must
     *   **Thick Smear:** High Sensitivity (Detects presence of parasite).
     *   **Thin Smear:** High Specificity (Identifies species).
     *   **Stain:** JSB (Jaswant Singh Bhattacharaya) stain is standard.
-2.  **Rapid Diagnostic Kits ([[RDT]]):**
+2.  **Rapid Diagnostic Kits (RDT):**
     *   Based on Histidine Rich Protein-2 (HRP-2) for *P. falciparum* and pLDH for other species.
     *   Bivalent RDTs are used in the program.
 
@@ -80,9 +76,9 @@ Under NVBDCP, presumptive treatment is **no longer recommended**. Diagnosis must
 
 | Type of Malaria | Treatment Regimen |
 | :--- | :--- |
-| **[[Plasmodium vivax]]** | **Chloroquine (3 days)** + **Primaquine (14 days)**. <br> *PQ dose: 0.25 mg/kg daily.* |
-| **[[Plasmodium falciparum]]** (North-East States) | **ACT-AL (3 days)** + **Primaquine (Single dose)**. <br> *(Artemether + Lumefantrine)* |
-| **[[Plasmodium falciparum]]** (Other States) | **ACT-SP (3 days)** + **Primaquine (Single dose)**. <br> *(Artesunate + Sulfadoxine-Pyrimethamine)* |
+| **[[Malaria\|Plasmodium vivax]]** | **Chloroquine (3 days)** + **Primaquine (14 days)**. <br> *PQ dose: 0.25 mg/kg daily.* |
+| **Plasmodium falciparum** (North-East States) | **ACT-AL (3 days)** + **Primaquine (Single dose)**. <br> *(Artemether + Lumefantrine)* |
+| **Plasmodium falciparum** (Other States) | **ACT-SP (3 days)** + **Primaquine (Single dose)**. <br> *(Artesunate + Sulfadoxine-Pyrimethamine)* |
 
 > **Clinical Relevance:** **[[Primaquine]]** is given to prevent relapse (kills hypnozoites in liver) in *P. vivax* and to block transmission (gametocidal) in *P. falciparum*.
 > **Contraindications for Primaquine:** Pregnancy, Infants, G6PD deficiency.
@@ -106,9 +102,9 @@ Under NVBDCP, presumptive treatment is **no longer recommended**. Diagnosis must
 *   **Sentinel Surveillance:** Monitoring trends.
 
 **2. Integrated Vector Management (IVM):**
-*   **Chemical Control:** [[Indoor Residual Spray]] (IRS) using DDT (rural), Malathion, or Synthetic Pyrethroids.
+*   **Chemical Control:** Indoor Residual Spray (IRS) using DDT (rural), Malathion, or Synthetic Pyrethroids.
 *   **Biological Control:** Use of larvivorous fish like *Gambusia* and *Poecilia* (Guppy).
-*   **Personal Protection:** [[Insecticide Treated Bed Nets]] (ITBN) and Long Lasting Insecticidal Nets (LLINs).
+*   **Personal Protection:** Insecticide Treated Bed Nets (ITBN) and Long Lasting Insecticidal Nets (LLINs).
 *   **Source Reduction:** Filling ditches, covering tanks, intermittent irrigation.
 
 **3. Anti-Malaria Month:** Observed in **June** every year (before monsoon) for awareness.
@@ -117,7 +113,7 @@ Under NVBDCP, presumptive treatment is **no longer recommended**. Diagnosis must
 
 ### 6. Program Indicators
 
-1.  **[[Annual Parasite Incidence]] (API):** $\frac{\text{Confirmed Cases in a year}}{\text{Population under surveillance}} \times 1000$. It is the sophisticated measure of malaria incidence.
+1.  **Annual Parasite Incidence (API):** $\frac{\text{Confirmed Cases in a year}}{\text{Population under surveillance}} \times 1000$. It is the sophisticated measure of malaria incidence.
 2.  **Annual Blood Examination Rate (ABER):** Indicator of operational efficiency. Target is >10%.
 3.  **Slide Positivity Rate (SPR):** Percentage of slides found positive.
 4.  **Slide Falciparum Rate (SFR):** Percentage of slides positive for *P. falciparum*.
@@ -125,17 +121,54 @@ Under NVBDCP, presumptive treatment is **no longer recommended**. Diagnosis must
 ---
 
 ### 7. National Framework for Malaria Elimination (NFME 2016-2030)
+India has committed to eliminating malaria throughout the country by 2030. States and Union Territories (UTs) are categorized into four operational phases based on their Annual Parasite Incidence (API):
 
-**Goal:** Eliminate malaria (zero indigenous cases) throughout India by **2030**.
-
-**Categorization of States:**
-*   **Category 0 (Prevention of re-establishment):** Zero indigenous cases.
-*   **Category 1 (Elimination Phase):** API < 1 (all districts).
-*   **Category 2 (Pre-elimination Phase):** API < 1 (state average) but some districts > 1.
-*   **Category 3 (Intensified Control Phase):** API > 1.
+|Phase Category|Operational Stage|Definition / Criteria|
+|:--|:--|:--|
+|**Category 0**|**Prevention of Re-establishment**|States/UTs with zero indigenous malaria cases.|
+|**Category 1**|**Elimination Phase**|States/UTs with API \(< 1\) case per 1000 population at risk, and **all** of their districts reporting API \(< 1\).|
+|**Category 2**|**Pre-elimination Phase**|States/UTs with overall API \(< 1\) case per 1000 population at risk, but **some** districts still report API \(\ge 1\).|
+|**Category 3**|**Intensified Control Phase**|States/UTs with overall API \(\ge 1\) case per 1000 population at risk.|
 
 > [!warning] Diagram Alert
 > Lifecycle of Plasmodium highlighting Human cycle (liver and blood) and Mosquito cycle
 
 ---
-**Previous:** [[Malaria]]  **Next:** [[Lymphatic Filariasis]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

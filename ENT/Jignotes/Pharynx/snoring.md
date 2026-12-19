@@ -1,28 +1,26 @@
 ---
 status: pending
-tags: [snoring, obstructivesleepapnea, pharynx, adenoids, UPPP, polysomnography, epworthscale, sleepdisorders]
+tags: []
 subject: ENT
 topic: Pharynx
 up: 118
 ---
 
-# [[Pharynx]] > snoring
-
 # Snoring
 
 ### Definition and Overview
-**Snoring** is defined as an undesirable, rough, rattling inspiratory sound produced by the vibration of soft tissues in the [[upper airway]] during sleep. It occurs due to turbulent airflow through a narrowed airway.
+**Snoring** is defined as an undesirable, rough, rattling inspiratory sound produced by the vibration of soft tissues in the upper airway during sleep. It occurs due to turbulent airflow through a narrowed airway.
 
-*   **Spectrum:** It represents a continuum of [[sleep-disordered breathing]] (SDB).
+*   **Spectrum:** It represents a continuum of sleep-disordered breathing (SDB).
     *   **Primary Snoring (Simple Snoring):** Snoring without excessive daytime sleepiness or oxygen desaturation. Apnea-hypopnea index (AHI) is < 5.
     *   **Upper Airway Resistance Syndrome (UARS):** Snoring with increased respiratory effort and arousals (Arousal index >5), but AHI < 5.
-    *   **Obstructive Sleep Apnea (OSA):** Snoring associated with cessation of breathing ([[apnea]]) for >10 seconds, hypoxia, and sleep fragmentation.
+    *   **Obstructive Sleep Apnea (OSA):** Snoring associated with cessation of breathing (apnea) for >10 seconds, hypoxia, and sleep fragmentation.
 
 ### Pathophysiology
 The mechanism of snoring involves the physics of airflow and anatomical collapsibility:
 1.  **Bernoulli’s Principle:** As air passes through a narrowed segment, velocity increases, creating negative pressure laterally.
-2.  **Muscle Relaxation:** During sleep (especially [[REM sleep]]), the muscle tone of the pharynx (e.g., [[genioglossus]]) decreases, leading to airway collapse.
-3.  **Vibration:** The turbulent airflow causes vibration of loose structures, primarily the [[soft palate]], [[uvula]], [[tonsillar pillars]], and the base of the [[tongue]].
+2.  **Muscle Relaxation:** During sleep (especially REM sleep), the muscle tone of the pharynx (e.g., genioglossus) decreases, leading to airway collapse.
+3.  **Vibration:** The turbulent airflow causes vibration of loose structures, primarily the soft palate, uvula, tonsillar pillars, and the base of the [[tongue]].
 
 > [!warning] Diagram Alert
 > Cross-section of the upper airway showing areas of collapse (retropalatal and retrolingual) during supine sleep
@@ -33,10 +31,10 @@ Snoring is often multifactorial. The obstruction can be at the level of the nose
 #### 1. Local Anatomical Factors
 | Level | Causes |
 | :--- | :--- |
-| **Nose** | [[Deviated nasal septum]] (DNS), [[Hypertrophied turbinates]], [[Nasal polyps]], Nasal valve collapse, Allergy. |
-| **Nasopharynx** | [[Adenoid hypertrophy]] (commonest in children), [[Nasopharyngeal angiofibroma]], [[Nasopharyngeal carcinoma]]. |
-| **Oropharynx** | Elongated/edematous [[uvula]], Lax [[soft palate]], [[Tonsillar hypertrophy]] (Kissing tonsils), Webbing of posterior pillars. |
-| **Hypopharynx** | [[Macroglossia]] (large tongue), [[Lingual tonsil]] hypertrophy, [[Retrognathia]] (receding chin), Micrognathia, Omega-shaped epiglottis. |
+| **Nose** | [[Deviated nasal septum]] (DNS), Hypertrophied turbinates, [[Nasal polyps]], Nasal valve collapse, Allergy. |
+| **Nasopharynx** | [[Adenoids\|Adenoid hypertrophy]] (commonest in children), Nasopharyngeal angiofibroma, [[Nasopharyngeal carcinoma]]. |
+| **Oropharynx** | Elongated/edematous uvula, Lax soft palate, Tonsillar hypertrophy (Kissing tonsils), Webbing of posterior pillars. |
+| **Hypopharynx** | [[Macroglossia]] (large tongue), Lingual tonsil hypertrophy, Retrognathia (receding chin), Micrognathia, Omega-shaped epiglottis. |
 
 #### 2. General and Systemic Factors
 *   **Obesity:** Increased fat deposition in the neck and parapharyngeal space narrows the airway.
@@ -46,17 +44,17 @@ Snoring is often multifactorial. The obstruction can be at the level of the nose
 *   **Body Position:** Supine position allows the tongue to fall back due to gravity, worsening obstruction.
 *   **Lifestyle:** Alcohol and sedatives act as muscle relaxants, worsening pharyngeal collapse.
 *   **Smoking:** Causes mucosal edema and inflammation.
-*   **Endocrine:** [[Hypothyroidism]] (macroglossia/myxedema), [[Acromegaly]].
+*   **Endocrine:** [[Physiology/Jignotes/Thyroid Gland/Hypothyroidism]] (macroglossia/myxedema), [[Acromegaly]].
 
 ### Clinical Features
 **History Taking:**
 *   **Snoring characteristics:** Loudness, frequency, and whether it disturbs the partner ("Snoring-spouse syndrome").
 *   **Witnessed Apneas:** Ask the partner if the patient stops breathing or gasps/chokes during sleep.
-*   **Daytime Symptoms:** Excessive [[daytime sleepiness]] (EDS), morning headaches, fatigue, irritability, poor concentration.
+*   **Daytime Symptoms:** Excessive daytime sleepiness (EDS), morning headaches, fatigue, irritability, poor concentration.
 *   **Aggravating Factors:** Alcohol, supine position, weight gain.
 
 **Physical Examination:**
-*   **General:** Body Mass Index ([[BMI]]), Neck circumference.
+*   **General:** Body Mass Index ([[Obesity|BMI]]), Neck circumference.
 *   **Nose:** Check for DNS, polyps, turbinate hypertrophy.
 *   **Oropharynx:**
     *   **Mallampati Grading:** Assess the crowding of the oropharynx.
@@ -93,19 +91,19 @@ Treatment depends on the cause (primary vs. OSA) and severity.
     *   Nasal decongestants/steroids if rhinitis is the cause.
     *   Treat hypothyroidism if present.
 *   **Appliances:**
-    *   **Continuous Positive Airway Pressure ([[CPAP]]):** The pneumatic splint prevents airway collapse. Treatment of choice for moderate-severe OSA.
-    *   **Mandibular Advancement Devices ([[MAD]]):** Protrudes the mandible and tongue forward, increasing retroglossal space.
+    *   **Continuous Positive Airway Pressure (CPAP):** The pneumatic splint prevents airway collapse. Treatment of choice for moderate-severe OSA.
+    *   **Mandibular Advancement Devices (MAD):** Protrudes the mandible and tongue forward, increasing retroglossal space.
     *   **Tongue Retaining Devices:** Keeps the tongue anteriorly.
 
 #### 2. Surgical Management
 Surgery is indicated for anatomical obstructions or failure of CPAP.
 
-*   **Nasal Surgery:** [[Septoplasty]], [[FESS]] (for polyps), or turbinate reduction to improve nasal airflow.
+*   **Nasal Surgery:** [[Septoplasty]], [[Functional Endoscopic Sinus Surgery|FESS]] (for polyps), or turbinate reduction to improve nasal airflow.
 *   **Oropharyngeal Surgery:**
     *   **Adenotonsillectomy:** The treatment of choice for children with snoring/OSA.
-    *   **Uvulopalatopharyngoplasty ([[UPPP]]):** Resection of tonsils, uvula, and part of the soft palate. Effective for snoring but variable results for OSA.
+    *   **Uvulopalatopharyngoplasty (UPPP):** Resection of tonsils, uvula, and part of the soft palate. Effective for snoring but variable results for OSA.
     *   **Laser-Assisted Uvulopalatoplasty (LAUP):** Outpatient procedure for snoring; creates trenches in the soft palate to stiffen it.
-    *   **Radiofrequency Ablation ([[Somnoplasty]]):** Shrinks tissue volume of the soft palate or tongue base.
+    *   **Radiofrequency Ablation (Somnoplasty):** Shrinks tissue volume of the soft palate or tongue base.
 *   **Tongue Base/Hyoid Surgery:**
     *   Genioglossus advancement.
     *   Hyoid suspension.
@@ -123,4 +121,41 @@ Surgery is indicated for anatomical obstructions or failure of CPAP.
 *   **G** - **G**ender male?
 
 ---
-**Previous:** [[Parapharyngeal Abscess]]  **Next:** [[Sleep Apnoea]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

@@ -1,16 +1,14 @@
 ---
 status: pending
-tags: [forensic_ballistics, firearm_injuries, bullets, medicolegal_autopsy, mechanical_injuries]
+tags: []
 subject: Forensic Medicine
 topic: Firearms And Ballistics
 up: 95
 ---
 
-# [[Firearms And Ballistics]] > Bullets
+# Bullets
 
-### **Bullets**
-
-A **bullet** is a solid projectile discharged from a [[firearm]] (usually rifled) through the expansion of gases produced by the burning of gunpowder. It is the primary agent of injury in rifled firearm cases.
+A **bullet** is a solid projectile discharged from a firearm (usually rifled) through the expansion of gases produced by the burning of gunpowder. It is the primary agent of injury in rifled firearm cases.
 
 ---
 
@@ -33,13 +31,13 @@ The bullet is the projectile component of the **cartridge** (ammunition).
 | Type | Description & Medicolegal Significance |
 | :--- | :--- |
 | **Standard Bullet** | Cylindrical with a round or pointed nose (spire). Causes standard penetrating injuries. |
-| **[[Dum-Dum Bullet]]** | Also called **Hollow Point** or **Soft Nose** bullet. The jacket is cut/absent at the nose.<br>**Mechanism:** Upon impact, the tip flattens and expands (mushrooms) to a diameter 2-3 times the original caliber.<br>**Effect:** Maximum transfer of kinetic energy, severe tissue destruction, large exit wounds (if any).<br>**Legal Status:** Banned in warfare (Hague Convention, 1899). Used by police/hunters for "stopping power". |
-| **[[Ricochet Bullet]]** | A bullet that deflects off a hard surface (bone, wall, road) before hitting the target.<br>**Characteristics:** Deformed, flattened body.<br>**Wound:** Atypical entry wound (large, irregular, keyhole shape) because the bullet **tumbles** and hits sideways. May contain trace evidence (paint, plaster) from the intermediate target. |
-| **[[Tandem Bullet]]** | Also called **Piggyback Bullet**. Occurs when the first bullet gets stuck in the barrel (misfire/defective powder), and a second shot is fired, pushing the first one out.<br>**Autopsy Finding:** Two bullets recovered from a single wound track or body cavity. The rear bullet often has the nose flattened against the base of the front bullet. |
-| **[[Frangible Bullet]]** | Made of compressed metal dust, bakelite, or plastic. Designed to disintegrate into dust/fragments upon impact.<br>**Use:** Shooting galleries, Air Marshals (to prevent fuselage puncture).<br>**Injury:** Severe superficial laceration; difficult to trace ballistically. |
+| **Dum-Dum Bullet** | Also called **Hollow Point** or **Soft Nose** bullet. The jacket is cut/absent at the nose.<br>**Mechanism:** Upon impact, the tip flattens and expands (mushrooms) to a diameter 2-3 times the original caliber.<br>**Effect:** Maximum transfer of kinetic energy, severe tissue destruction, large exit wounds (if any).<br>**Legal Status:** Banned in warfare (Hague Convention, 1899). Used by police/hunters for "stopping power". |
+| **Ricochet Bullet** | A bullet that deflects off a hard surface (bone, wall, road) before hitting the target.<br>**Characteristics:** Deformed, flattened body.<br>**Wound:** Atypical entry wound (large, irregular, keyhole shape) because the bullet **tumbles** and hits sideways. May contain trace evidence (paint, plaster) from the intermediate target. |
+| **Tandem Bullet** | Also called **Piggyback Bullet**. Occurs when the first bullet gets stuck in the barrel (misfire/defective powder), and a second shot is fired, pushing the first one out.<br>**Autopsy Finding:** Two bullets recovered from a single wound track or body cavity. The rear bullet often has the nose flattened against the base of the front bullet. |
+| **Frangible Bullet** | Made of compressed metal dust, bakelite, or plastic. Designed to disintegrate into dust/fragments upon impact.<br>**Use:** Shooting galleries, Air Marshals (to prevent fuselage puncture).<br>**Injury:** Severe superficial laceration; difficult to trace ballistically. |
 | **Incendiary/Explosive** | Contains a chemical charge (e.g., phosphorus) in the nose. Explodes/ignites on impact.<br>**Risk:** Dangerous to the pathologist during autopsy (can detonate). |
 | **Tracer Bullet** | Base contains barium/magnesium compounds. Burns during flight to visualize trajectory (glows red/green). |
-| **Souvenir Bullet** | A bullet retained in the body for a long duration (years). It becomes encapsulated by fibrous tissue.<br>**Complication:** Can cause **Lead Poisoning** ([[Plumbism]]) if synovial fluid dissolves the lead. |
+| **Souvenir Bullet** | A bullet retained in the body for a long duration (years). It becomes encapsulated by fibrous tissue.<br>**Complication:** Can cause **Lead Poisoning** ([[Lead Poisoning\|Plumbism]]) if synovial fluid dissolves the lead. |
 | **Yawning/Tumbling** | The bullet deviates from its longitudinal axis (wobbles) or flips end-over-end.<br>**Wound:** Produces a **keyhole entry wound** (looks like a keyhole with a circular defect and a triangular tail). |
 
 ---
@@ -104,4 +102,41 @@ When a bullet passes through a rifled barrel, the **lands** (raised ridges) bite
     *   **Yawn**ing or Tumbling bullets cause **Key**hole wounds.
 
 ---
-**Previous:** [[Cartridges]]  **Next:** [[Pellets]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

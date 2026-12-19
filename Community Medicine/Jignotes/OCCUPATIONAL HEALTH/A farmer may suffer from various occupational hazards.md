@@ -1,12 +1,12 @@
 ---
 status: pending
-tags: [OccupationalHealth, FarmersLung, Zoonoses, Pneumoconiosis, PesticidePoisoning, AgriculturalHazards, CommunityMedicine]
+tags: []
 subject: Community Medicine
 topic: OCCUPATIONAL HEALTH
 up: 366
 ---
 
-# [[OCCUPATIONAL HEALTH]] > A farmer may suffer from various occupational hazards
+# A farmer may suffer from various occupational hazards
 
 ### Occupational Hazards of Agricultural Workers (Farmers)
 
@@ -17,8 +17,8 @@ These hazards can be broadly classified into the following categories:
 ### 1. Physical Hazards
 Farmers work in extreme climatic conditions which impose physiological stress on the body.
 *   **Temperature Extremes:**
-    *   **Heat:** Prolonged exposure to the sun and high humidity can lead to [[Heat Exhaustion]], **Heat Stroke**, and Heat Cramps.
-    *   **Cold:** In colder regions or seasons, farmers are at risk of [[Frostbite]] and Chilblains.
+    *   **Heat:** Prolonged exposure to the sun and high humidity can lead to [[Air Indices of Thermal Comfort|Heat Exhaustion]], **Heat Stroke**, and Heat Cramps.
+    *   **Cold:** In colder regions or seasons, farmers are at risk of [[Occupational Hazards|Frostbite]] and Chilblains.
 *   **Solar Radiation:** Long-term exposure to ultraviolet (UV) rays increases the risk of **Skin Cancer** and premature aging of the skin.
 *   **Noise and Vibration:** usage of heavy machinery like tractors, harvesters, and threshers exposes the farmer to high decibel noise (leading to Noise-Induced Hearing Loss) and vibration-induced disorders.
 
@@ -33,16 +33,16 @@ With the modernization of agriculture, the use of chemicals has skyrocketed.
 
 > **Clinical Relevance:** **Aluminium Phosphide** (Celphos) poisoning is a very common method of suicide in agricultural communities in Northern India. It is highly toxic with no specific antidote.
 
-### 3. Biological Hazards ([[Zoonoses]])
+### 3. Biological Hazards (Zoonoses)
 Close contact with animals and soil exposes farmers to numerous infectious agents.
 *   **Bacterial:**
     *   [[Brucellosis]] (from cattle/goats).
     *   [[Anthrax]] (contact with infected hides/wool/animals).
-    *   [[Tetanus]] (spores in soil entering through cuts).
+    *   [[Microbiology/Jignotes/Cns/Tetanus|Tetanus]] (spores in soil entering through cuts).
     *   [[Leptospirosis]] (contact with water contaminated by rodent urine, common in rice field workers).
     *   **Bovine Tuberculosis** and **Q Fever**.
 *   **Parasitic:**
-    *   [[Ancylostomiasis]] (Hookworm): Very common due to walking barefoot on damp soil.
+    *   Ancylostomiasis (Hookworm): Very common due to walking barefoot on damp soil.
     *   [[Schistosomiasis]]: In irrigation workers (snail vector).
     *   **Hydatid disease** (Echinococcus).
 *   **Fungal:** Dermatophytosis (Ringworm) from cattle; Mycotic infections from soil.
@@ -52,9 +52,9 @@ Exposure to organic dusts from grains, husk, and fodder leads to specific lung c
 
 | Disease | Causative Agent / Source |
 | :--- | :--- |
-| **[[Farmer's Lung]]** | Mouldy hay/grain dust containing *Micropolyspora faeni* |
-| **[[Bagassosis]]** | Sugarcane dust (Fibrous residue) |
-| **[[Byssinosis]]** | Cotton dust |
+| **[[Occupational Hazards\|Farmer's Lung]]** | Mouldy hay/grain dust containing *Micropolyspora faeni* |
+| **Bagassosis** | Sugarcane dust (Fibrous residue) |
+| **[[Factories Act\|Byssinosis]]** | Cotton dust |
 | **Occupational Asthma** | Pollens, animal dander, mites |
 
 ### 5. Mechanical Hazards (Accidents)
@@ -101,4 +101,41 @@ To remember the categories of hazards for a farmer:
 > Epidemiological triad showing interaction between Host (Farmer), Agent (Dusts/Chemicals/Animals), and Environment (Fields/Weather) leading to Disease
 
 ---
-**Previous:** [[Periodical examinations are effective in prevention of occupational diseases]]  **Next:** [[Radiation has its short term and long-term side effects]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

@@ -1,24 +1,24 @@
 ---
 status: pending
-tags: [FamilyPlanning, Contraception, IUCD, OCP, Sterilization, NeetPG, PSM]
+tags: []
 subject: Community Medicine
 topic: DEMOGRAPHY AND FAMILY PLANNING
 up: 231
 ---
 
-# [[DEMOGRAPHY AND FAMILY PLANNING]] > A 28-year-old mother with children aged 4 year and 1 year, has come to you for family planning advice. Describe different methods of contraception that can be offered to her with merits and demerits.
+# A 28-year-old mother with children aged 4 year and 1 year, has come to you for family planning advice. Describe different methods of contraception that can be offered to her with merits and demerits.
 
-Based on the profile of the patient (28-year-old, P2L2, last childbirth 1 year ago), she is an **Eligible Couple**,. Since she has two living children, she has two primary choices:
+Based on the profile of the patient (28-year-old, P2L2, last childbirth 1 year ago), she is an **Eligible Couple**. Since she has two living children, she has two primary choices:
 1.  **Spacing Methods:** If she desires to have more children later or wants to delay the decision of permanent sterilization.
 2.  **Terminal Methods:** If she is satisfied with her family size (2 children is the ideal family norm).
 
-The approach used here is the **[[Cafeteria Approach]]**,, where all available methods are explained, and the client chooses the best one suited to her needs. The counseling should follow the **GATHER** approach (Greet, Ask, Tell, Help, Explain, Return).
+The approach used here is the **Cafeteria Approach**,, where all available methods are explained, and the client chooses the best one suited to her needs. The counseling should follow the **GATHER** approach (Greet, Ask, Tell, Help, Explain, Return).
 
 ### A. Spacing Methods (Temporary)
 
-#### 1. Intra-uterine Contraceptive Devices ([[IUCD]])
+#### 1. Intra-uterine Contraceptive Devices ([[Family Planning Methods|IUCD]])
 This is an ideal spacing method for this patient as she has one child >1 year old, meaning involution of the uterus is complete and she is accustomed to motherhood.
-*   **Types:** [[Cu-T 380A]] (Effective for 10 years), [[Cu-T 375]] (Effective for 5 years).
+*   **Types:** Cu-T 380A (Effective for 10 years), Cu-T 375 (Effective for 5 years).
 
 | Merits | Demerits |
 | :--- | :--- |
@@ -29,7 +29,7 @@ This is an ideal spacing method for this patient as she has one child >1 year ol
 
 **Clinical Relevance:** Ideally inserted within 10 days of the beginning of the menstrual period.
 
-#### 2. Oral Contraceptive Pills ([[OCPs]])
+#### 2. Oral Contraceptive Pills (OCPs)
 Since the younger child is 1 year old, lactation is likely not exclusive; therefore, combined pills can be safely used.
 *   **Types:** Combined Pills (Mala-N, Mala-D), [[Centchroman]] (Chhaya/Saheli).
 
@@ -40,11 +40,11 @@ Since the younger child is 1 year old, lactation is likely not exclusive; theref
 | **Protection:** Protects against **Ovarian** and **Endometrial cancers**, and benign breast diseases. | **Cardiovascular Risk:** Small risk of hypertension or thromboembolism (esp. in smokers >35 yrs). |
 | **Reversible:** Fertility returns shortly after stopping. | **Effect on Lactation:** Combined pills may decrease milk quantity (though less relevant after 1 year). |
 
-**Centchroman ([[Chhaya]]/Saheli):**
-*   *Merit:* Non-steroidal, **Once-a-week pill** (after first 3 months of bi-weekly use), fewer side effects than hormonal pills,.
+**Centchroman (Chhaya/Saheli):**
+*   *Merit:* Non-steroidal, **Once-a-week pill** (after first 3 months of bi-weekly use), fewer side effects than hormonal pills.
 *   *Demerit:* Can cause delayed menstruation in 8% of users.
 
-#### 3. Injectable Contraceptives ([[Antara]] / DMPA)
+#### 3. Injectable Contraceptives (Antara / DMPA)
 *   **Drug:** Depot Medroxyprogesterone Acetate (DMPA).
 *   **Dose:** 150 mg IM every 3 months.
 
@@ -54,12 +54,12 @@ Since the younger child is 1 year old, lactation is likely not exclusive; theref
 | **Efficacy:** Highly effective (99%). | **Return of Fertility:** Fertility return is delayed (avg. 5.5 months) after discontinuation. |
 | **Lactation:** Does not affect breast milk quality/quantity. | **Weight Gain:** Can cause weight increase. |
 
-#### 4. Barrier Methods ([[Condoms]])
+#### 4. Barrier Methods (Condoms)
 Suitable if the couple wants to space for a very short duration or has infrequent intercourse.
 
 | Merits | Demerits |
 | :--- | :--- |
-| **Dual Protection:** Prevents pregnancy AND protects against **[[STIs]]/HIV**. | **Failure Rate:** Higher failure rate (2-14%) due to user error/slippage., |
+| **Dual Protection:** Prevents pregnancy AND protects against **[[Sexually Transmitted Diseases\|STIs]]/HIV**. | **Failure Rate:** Higher failure rate (2-14%) due to user error/slippage., |
 | **No Side Effects:** Safe, no hormonal risks. | **Interference:** May interfere with sexual sensation or spontaneity. |
 | **Accessibility:** Easily available (Social marketing - Nirodh). | **Disposal:** Issues with disposal and privacy. |
 
@@ -103,7 +103,43 @@ Since the mother is 28 years old and has 2 living children (meeting the criteria
 *   **E** - Eye problems (Blurring/Vascular problems)
 *   **S** - Severe Leg pain (DVT)
 
----
 
 ---
-**Previous:** [[In a Block in W.B, Couple Protection rate is much less as compared to neighbouring blocks. What meas]]  **Next:** [[Write down the National Socio Demographic Goals for 2015. Outline the steps for evaluation of Family]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

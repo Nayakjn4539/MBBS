@@ -1,12 +1,10 @@
 ---
 status: pending
-tags: [oral_ulcers, aphthous_ulcer, squamous_cell_carcinoma, herpes_simplex, vincents_angina, oral_pathology, ent_exam]
+tags: []
 subject: ENT
 topic: Oral Cavity
 up: 86
 ---
-
-# [[Oral Cavity]] > Oral Ulcers
 
 # Oral Ulcers
 
@@ -18,11 +16,11 @@ The etiology of oral ulcers is multifactorial.
 
 | Category | Specific Causes |
 | :--- | :--- |
-| **Infections** | **Viral:** [[Herpes simplex]] (primary and secondary), [[Coxsackie virus]] (Herpangina, Hand-foot-and-mouth disease), [[Epstein-Barr virus]], [[HIV]], [[Cytomegalovirus]].<br>**Bacterial:** [[Vincent's angina]] (ANUG), [[Syphilis]], [[Tuberculosis]].<br>**Fungal:** [[Candidiasis]] (can present as erosions), [[Histoplasmosis]]. |
-| **Immune/Autoimmune** | [[Recurrent Aphthous Stomatitis]] (RAS), [[Behçet's syndrome]], [[Lichen planus]] (erosive type), [[Pemphigus vulgaris]], [[Mucous membrane pemphigoid]], [[Erythema multiforme]], [[Lupus erythematosus]]. |
+| **Infections** | **Viral:** [[HSV Infection\|Herpes simplex]] (primary and secondary), [[Coxsackie virus]] (Herpangina, Hand-foot-and-mouth disease), [[Epstein-Barr virus]], [[HIV  AIDS\|HIV]], [[Cytomegalovirus#Cytomegalovirus\|Cytomegalovirus]].<br>**Bacterial:** Vincent's angina (ANUG), [[Syphilis]], [[Tuberculosis]].<br>**Fungal:** [[Candidiasis]] (can present as erosions), [[Histoplasmosis]]. |
+| **Immune/Autoimmune** | [[Recurrent Aphthous Stomatitis]] (RAS), [[Behçet's Disease\|Behçet's syndrome]], [[Lichen planus]] (erosive type), [[Pemphigus vulgaris]], [[Mucous membrane pemphigoid]], [[Erythema multiforme]], [[Systemic Lupus Erythematosus\|Lupus erythematosus]]. |
 | **Trauma** | **Physical:** Cheek bite, jagged tooth, ill-fitting denture, toothbrush injury.<br>**Chemical:** Aspirin burn, silver nitrate, phenol.<br>**Thermal:** Hot food or fluids, reverse smoking. |
-| **Neoplasms** | [[Squamous cell carcinoma]], Malignancy of minor salivary glands, [[Non-Hodgkin lymphoma]], [[Kaposi's sarcoma]]. |
-| **Systemic/Blood Disorders** | [[Leukemia]], [[Agranulocytosis]], [[Pancytopenia]], [[Cyclic neutropenia]], [[Sickle cell anemia]], Vitamin deficiencies (B12, Folate, Iron), [[Crohn's disease]]. |
+| **Neoplasms** | [[Squamous cell carcinoma]], Malignancy of minor salivary glands, [[Non-Hodgkin lymphoma]], [[Vascular Anomalies\|Kaposi's sarcoma]]. |
+| **Systemic/Blood Disorders** | [[Leukemia]], [[Agranulocytosis]], Pancytopenia, [[Cyclic neutropenia]], [[Sickle cell anemia]], Vitamin deficiencies (B12, Folate, Iron), [[Crohn's disease]]. |
 | **Drug Allergy** | Systemic administration (penicillin, tetracycline, sulfa drugs, phenytoin) or local contact stomatitis. |
 
 ---
@@ -34,11 +32,11 @@ The inspection and palpation of an ulcer provide critical diagnostic clues.
 #### 1. Edge of the Ulcer
 The edge often indicates the underlying pathology:
 *   **Inflamed/Edematous:** Spreading acute infection.
-*   **Undermined:** characteristic of [[Tuberculosis]] (TB).
-*   **Punched out:** Seen in [[Gumma]] (Syphilis) or deep trophic ulcers (e.g., Behçet's).
+*   **Undermined:** characteristic of Tuberculosis (TB).
+*   **Punched out:** Seen in Gumma (Syphilis) or deep trophic ulcers (e.g., Behçet's).
 *   **Sloping:** Indicates a healing ulcer.
-*   **Raised and beaded:** [[Rodent ulcer]] (Basal cell carcinoma).
-*   **Rolled out (Everted):** [[Squamous cell carcinoma]] (SCC) or ulcerated adenocarcinoma.
+*   **Raised and beaded:** Rodent ulcer (Basal cell carcinoma).
+*   **Rolled out (Everted):** Squamous cell carcinoma (SCC) or ulcerated adenocarcinoma.
 
 > [!warning] Diagram Alert
 > Cross-sections of ulcer edges: Undermined (TB), Punched out (Syphilis), Rolled out/Everted (Malignancy), Sloping (Healing)
@@ -101,7 +99,7 @@ Caused by [[Herpes Simplex Virus]] (HSV-1).
 *   **Features:** Single, painful, soft on palpation.
 *   **Management:** Removal of the cause (e.g., extraction of tooth, denture correction). Biopsy if it persists >3 weeks to rule out cancer.
 
-#### 4. Malignant Ulcers ([[Squamous Cell Carcinoma]])
+#### 4. Malignant Ulcers (Squamous Cell Carcinoma)
 *   **Location:** Lateral border of tongue (commonest), floor of mouth, alveolus.
 *   **Clinical Features:**
     *   **Painless** initially (pain occurs late with nerve involvement).
@@ -128,8 +126,8 @@ Also known as **Trench Mouth**.
 *   **Site:** Dorsum of tongue or tonsil.
 
 #### 8. Vesiculobullous Lesions
-*   **[[Pemphigus Vulgaris]]:** Intraepithelial cleavage (acantholysis). Bullae rupture easily leaving painful erosions. Positive **Nikolsky sign**.
-*   **[[Mucous Membrane Pemphigoid]]:** Subepithelial cleavage. Bullae are thicker and may remain intact longer. Heals with scarring (can cause ocular blindness).
+*   **Pemphigus Vulgaris:** Intraepithelial cleavage (acantholysis). Bullae rupture easily leaving painful erosions. Positive **Nikolsky sign**.
+*   **Mucous Membrane Pemphigoid:** Subepithelial cleavage. Bullae are thicker and may remain intact longer. Heals with scarring (can cause ocular blindness).
 
 ---
 
@@ -151,4 +149,41 @@ Also known as **Trench Mouth**.
 *   **Systemic Review:** Always check for genital ulcers (Behçet’s), skin rash (Lichen planus, Erythema multiforme), or GI symptoms (Crohn’s).
 
 ---
-**Previous:** [[Tongue]]  **Next:** [[Leukoplakia]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

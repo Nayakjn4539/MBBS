@@ -1,23 +1,21 @@
 ---
 status: pending
-tags: [Neurolathyrism, Lathyrus_sativus, BOAA, Khesari_dal, Nutrition, Public_Health, Spastic_Paralysis, Food_Toxicants]
+tags: []
 subject: Community Medicine
 topic: NUTRITION AND HEALTH
 up: 293
 ---
 
-# [[NUTRITION AND HEALTH]] > Neurolathyrism
-
 # Neurolathyrism
 
-[[Neurolathyrism]] is a crippling disease of the nervous system characterized by gradually developing **spastic paralysis** of the lower limbs. It is a nutritional disorder resulting from the excessive consumption of the pulse **Lathyrus sativus**.
+Neurolathyrism is a crippling disease of the nervous system characterized by gradually developing **spastic paralysis** of the lower limbs. It is a nutritional disorder resulting from the excessive consumption of the pulse **Lathyrus sativus**.
 
 ### 1. Epidemiological Determinants
 
-*   **Agent:** *Lathyrus sativus* (Common names: [[Khesari Dal]], Teora dal, Lak dal).
+*   **Agent:** *Lathyrus sativus* (Common names: [[Food Adulteration and FSSAI|Khesari Dal]], Teora dal, Lak dal).
     *   It is a hardy crop that survives drought and famine conditions, making it a staple for the poor during times of scarcity.
     *   The seeds are triangular and grey; when dehusked, they resemble Red gram or Bengal gram.
-*   **Toxin:** [[Beta-Oxalyl-Amino-Alanine (BOAA)]].
+*   **Toxin:** Beta-Oxalyl-Amino-Alanine (BOAA).
     *   It is a **neurotoxin**.
     *   It is **water-soluble** (a property utilized in prevention).
     *   It interferes with the neurotransmitter glutamate.
@@ -47,11 +45,11 @@ The disease is progressive and irreversible. The stages are classified based on 
 Interventions can be applied at various levels:
 
 #### A. Medical Measures
-*   **[[Vitamin C Prophylaxis]]:** Daily administration of **500–1000 mg** of ascorbic acid. It can prevent damage even if the lathyrogenic diet is continued.
+*   **Vitamin C Prophylaxis:** Daily administration of **500–1000 mg** of ascorbic acid. It can prevent damage even if the lathyrogenic diet is continued.
 *   **Withdrawal:** Stopping the consumption of the pulse at the **Latent Stage** can result in complete remission.
 
 #### B. Toxin Removal (Detoxification)
-Since the toxin [[BOAA]] is water-soluble, it can be removed by household or industrial methods:
+Since the toxin BOAA is water-soluble, it can be removed by household or industrial methods:
 1.  **Steeping Method:**
     *   Soak the pulse in hot water for **2 hours**.
     *   Drain the soak water completely (toxin is leached out).
@@ -85,4 +83,41 @@ Since the toxin [[BOAA]] is water-soluble, it can be removed by household or ind
 *   **C** - **C**rawler
 
 ---
-**Previous:** [[Endemic fluorosis]]  **Next:** [[Pasteurization of milk]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

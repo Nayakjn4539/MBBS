@@ -1,12 +1,12 @@
 ---
 status: pending
-tags: [DeQuervainsTenosynovitis, FinkelsteinsTest, HandSurgery, SportsMedicine, Tendinopathy]
+tags: []
 subject: Orthopaedics
 topic: Sports Injuries
 up: 180
 ---
 
-# [[Sports Injuries]] > De Quervain's Tenosynovitis (Finkelstein Test)
+# De Quervain's Tenosynovitis (Finkelstein Test)
 
 ### De Quervain's Tenosynovitis
 
@@ -19,9 +19,9 @@ up: 180
 #### Anatomy and Pathophysiology
 *   **Affected Structure:** The **First Dorsal Compartment** of the wrist.
 *   **Tendons Involved:**
-    1.  [[Abductor Pollicis Longus]] (APL)
-    2.  [[Extensor Pollicis Brevis]] (EPB)
-*   **Pathology:** The fibrous sheath covering these tendons at the [[radial styloid process]] becomes thickened and hard due to chronic inflammation or overuse. This constriction prevents the free gliding of the tendons, causing pain and entrapment. Unlike typical tenosynovitis, **crepitus** is often conspicuous by its absence.
+    1.  Abductor Pollicis Longus (APL)
+    2.  Extensor Pollicis Brevis (EPB)
+*   **Pathology:** The fibrous sheath covering these tendons at the radial styloid process becomes thickened and hard due to chronic inflammation or overuse. This constriction prevents the free gliding of the tendons, causing pain and entrapment. Unlike typical tenosynovitis, **crepitus** is often conspicuous by its absence.
 
 #### Etiology and Epidemiology
 *   **Mechanism:** Repetitive microtrauma or overuse of the wrist (e.g., repetitive gripping, wringing, or lifting).
@@ -35,7 +35,7 @@ up: 180
 *   **Symptoms:**
     *   **Pain:** Localized to the **radial side** of the wrist and base of the thumb. Pain may radiate up the forearm.
     *   **Aggravation:** Worsened by thumb movement, gripping, or ulnar deviation of the wrist.
-    *   **Swelling:** A visible, hard swelling may be present over the [[radial styloid]].
+    *   **Swelling:** A visible, hard swelling may be present over the radial styloid.
 *   **Signs:**
     *   **Tenderness:** Acute point tenderness at the tip of the radial styloid process.
     *   **Thickening:** The tendon sheath feels thick and hard on palpation.
@@ -43,7 +43,7 @@ up: 180
 ---
 
 ### Finkelstein's Test
-This is the **pathognomonic sign** for diagnosing [[De Quervain's Tenosynovitis]].
+This is the **pathognomonic sign** for diagnosing De Quervain's Tenosynovitis.
 
 > [!warning] Diagram Alert
 > Illustration of Finkelstein's test showing the hand making a fist with the thumb tucked inside and the wrist deviating ulnarly
@@ -54,11 +54,11 @@ This is the **pathognomonic sign** for diagnosing [[De Quervain's Tenosynovitis]
 3.  **Step 3:** The examiner (or the patient actively) turns the wrist sharply towards the **ulnar side** (ulnar deviation).
 
 **Interpretation:**
-*   **Positive Test:** The maneuver stretches the inflamed tendons (APL and EPB) over the radial styloid. A sharp, excruciating stab of pain localized over the [[radial styloid process]] indicates a positive result.
+*   **Positive Test:** The maneuver stretches the inflamed tendons (APL and EPB) over the radial styloid. A sharp, excruciating stab of pain localized over the radial styloid process indicates a positive result.
 *   **Comparison:** Repeating the movement with the thumb left free is relatively painless; this differentiation confirms the diagnosis.
 
 **Clinical Implication:**
-While highly sensitive, Finkelstein's test can produce false positives in patients with [[Osteoarthritis]] of the first carpometacarpal (CMC) joint or [[Wartenberg’s syndrome]] (radial sensory neuritis). Careful palpation helps distinguish these.
+While highly sensitive, Finkelstein's test can produce false positives in patients with [[Osteoarthritis]] of the first carpometacarpal (CMC) joint or Wartenberg’s syndrome (radial sensory neuritis). Careful palpation helps distinguish these.
 
 ---
 
@@ -68,7 +68,7 @@ While highly sensitive, Finkelstein's test can produce false positives in patien
 | :--- | :--- |
 | **Intersection Syndrome** | Tenosynovitis of the **2nd dorsal compartment**. Pain and crepitus are located more proximally and dorsally on the forearm (about 4 cm proximal to the wrist joint). |
 | **CMC Arthritis** | Arthritis of the first carpometacarpal joint. Positive **Grind test**. Pain is at the base of the thumb rather than the radial styloid. |
-| **Wartenberg’s Syndrome** | Neuritis of the superficial radial nerve. Symptoms are primarily sensory (burning/tingling) rather than mechanical pain. Positive [[Tinel’s sign]] over the nerve. |
+| **Wartenberg’s Syndrome** | Neuritis of the superficial radial nerve. Symptoms are primarily sensory (burning/tingling) rather than mechanical pain. Positive Tinel’s sign over the nerve. |
 | **Fracture Scaphoid** | History of trauma (fall on outstretched hand). Tenderness in the **anatomical snuffbox**. |
 
 ---
@@ -78,7 +78,7 @@ While highly sensitive, Finkelstein's test can produce false positives in patien
 **Conservative Treatment**
 *   **Rest:** Avoidance of aggravating activities.
 *   **Splinting:** Use of a **Thumb Spica Splint** which immobilizes the wrist and the thumb (metacarpophalangeal joint).
-*   **Medication:** Oral [[NSAIDs]] (Non-steroidal anti-inflammatory drugs) to reduce inflammation.
+*   **Medication:** Oral NSAIDs (Non-steroidal anti-inflammatory drugs) to reduce inflammation.
 *   **Injection:** Local infiltration of [[hydrocortisone]] (corticosteroid) into the tendon sheath. This is often curative in early cases.
 
 **Surgical Treatment**
@@ -92,4 +92,41 @@ While highly sensitive, Finkelstein's test can produce false positives in patien
 *   **E**xtensor **P**ollicis **B**revis
 
 ---
-**Previous:** [[Golfer's Elbow (Medial Epicondylitis)]]  **Next:** [[Trigger Finger and Thumb]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

@@ -1,34 +1,34 @@
 ---
 status: pending
-tags: [hanging, strangulation, asphyxia, ligature_mark, forensic_pathology, medicolegal_autopsy, hyoid_fracture, amussat_sign]
+tags: []
 subject: Forensic Medicine
 topic: Asphyxia
 up: 132
 ---
 
-# [[Asphyxia]] > Hanging vs Strangulation
+# Hanging vs Strangulation
 
 ### Hanging vs. Strangulation (Ligature Strangulation)
 
-This is one of the most critical differentiations in [[Forensic Medicine]], often determining whether a death is ruled as suicide or homicide. The fundamental difference lies in the **constricting force**: in [[Hanging]], the force is the weight of the body (gravity), whereas in [[Ligature Strangulation]], the force is applied externally (usually by hands pulling the ligature).
+This is one of the most critical differentiations in Forensic Medicine, often determining whether a death is ruled as suicide or homicide. The fundamental difference lies in the **constricting force**: in [[Hanging]], the force is the weight of the body (gravity), whereas in Ligature Strangulation, the force is applied externally (usually by hands pulling the ligature).
 
 ### Comparative Features: Hanging vs. Ligature Strangulation
 
-The following table summarizes the classic differences found during [[Medicolegal Autopsy]]:
+The following table summarizes the classic differences found during Medicolegal Autopsy:
 
-| Feature | [[Hanging]] | [[Ligature Strangulation]] |
+| Feature | Hanging | Ligature Strangulation |
 | :--- | :--- | :--- |
 | **Constricting Force** | Weight of the body (Gravity). | External mechanical force applied to the ligature. |
 | **Face** | Usually **pale** (due to complete arterial compression). | Congested, livid, and marked with **petechiae**. |
 | **Neck appearance** | Stretched and elongated. | Not elongated. |
-| **Ligature Mark: Level** | **High up**, usually above the [[Thyroid Cartilage]] (between larynx and chin). | **Low down**, usually at or below the thyroid cartilage. |
+| **Ligature Mark: Level** | **High up**, usually above the Thyroid Cartilage (between larynx and chin). | **Low down**, usually at or below the thyroid cartilage. |
 | **Ligature Mark: Direction** | **Oblique**; runs upwards towards the knot (except in partial hanging). | **Transverse**; runs horizontally around the neck. |
 | **Ligature Mark: Continuity** | **Incomplete** (Non-continuous); interrupted at the knot site. | **Complete** (Continuous); encircles the entire neck. |
 | **Ligature Mark: Base** | Pale, hard, dry, and **parchment-like** (yellowish-brown). | Often soft, reddish, and vegetable-like. |
 | **Subcutaneous Tissue** | White, hard, glistening under the mark. | Ecchymosed (bruised) under the mark. |
 | **Neck Muscles** | Injury is rare; if present, usually slight. | **Severe injury** and laceration of muscles are common. |
 | **Hyoid Bone Fracture** | Fracture involves **outward** displacement (Abduction) due to A-P compression. | Fracture involves **inward** displacement (Adduction) due to lateral compression. |
-| **Carotid Arteries** | **[[Amussat's Sign]]** may be present (transverse tear of intima). | Internal damage to carotid arteries is rare. |
+| **Carotid Arteries** | **Amussat's Sign** may be present (transverse tear of intima). | Internal damage to carotid arteries is rare. |
 | **Thyroid Cartilage** | Fracture is rare. | Fracture is more common. |
 | **Saliva** | **Dribbling of saliva** from the angle of the mouth is frequent (Vital sign). | Absent. |
 | **Bleeding (Nose/Ears)** | Less common. | More common (due to intense venous congestion). |
@@ -60,7 +60,7 @@ This is considered the **surest sign of antemortem hanging**.
 
 #### 4. Amussat’s Sign
 *   Found in **Hanging**.
-*   It is a transverse tear in the intimal lining of the [[Carotid Artery]] (usually just below the bifurcation).
+*   It is a transverse tear in the intimal lining of the Carotid Artery (usually just below the bifurcation).
 *   Caused by excessive stretching of the vessel wall combined with direct pressure. It is rare in strangulation because the neck is not stretched.
 
 ### Mnemonics
@@ -90,4 +90,41 @@ This is considered the **surest sign of antemortem hanging**.
 4.  **Accident:** Accidental hanging occurs (e.g., autoerotic asphyxia, infants in cribs). Accidental strangulation can occur if clothing gets caught in machinery.
 
 ---
-**Previous:** [[Strangulation]]  **Next:** [[Drowning]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

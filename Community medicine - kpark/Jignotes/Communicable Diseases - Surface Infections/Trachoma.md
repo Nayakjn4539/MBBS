@@ -1,17 +1,16 @@
 ---
 status: pending
-tags: [trachoma, chlamydiatrachomatis, safestrategy, communicablediseases, preventableblindness]
+tags: []
 subject: Community medicine - kpark
 topic: Communicable Diseases - Surface Infections
 up: 81
 ---
 
-# [[Communicable Diseases - Surface Infections]] > Trachoma
 
 # **Trachoma (Rough Eye)**
 
 ### **Problem Statement**
-Trachoma is a chronic infectious disease of the conjunctiva and cornea. It is the leading cause of [[preventable blindness]] worldwide. It is classified as a "Water-washed" disease (lack of water for hygiene). India was declared free from ‘infective Trachoma’ in December 2017.
+Trachoma is a chronic infectious disease of the conjunctiva and cornea. It is the leading cause of preventable blindness worldwide. It is classified as a "Water-washed" disease (lack of water for hygiene). India was declared free from ‘infective Trachoma’ in December 2017.
 
 ### **Epidemiological Determinants**
 
@@ -55,7 +54,7 @@ The disease progresses from active inflammation to scarring.
     *   **Conjunctival Follicles:** Look like "sago grains" (mostly on upper tarsal conjunctiva).
     *   **Papillae:** Velvety appearance of conjunctiva.
     *   **Pannus:** Infiltration of cornea by vascular tissue (mostly upper margin).
-    *   **[[Herbert's Pits]]:** Pigmented depressions at the limbus (pathognomonic of past infection).
+    *   **Herbert's Pits:** Pigmented depressions at the limbus (pathognomonic of past infection).
     *   **Sequelae:** Trichiasis (inward turning of eyelashes) and Entropion (inward rolling of lid margin) leading to corneal opacity.
 
 ### **WHO Grading of Trachoma (FIST-O)**
@@ -113,4 +112,41 @@ The WHO adopted the **SAFE** strategy for the global elimination of blinding tra
 > **Clinical Relevance:** **Blinding Trachoma** is defined as the presence of trichiasis, entropion, or corneal opacity. It typically occurs in communities with a blindness rate >0.5%.
 
 ---
-**Previous:** [[Nipah Virus]]  **Next:** [[Tetanus (Role of Soil)]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

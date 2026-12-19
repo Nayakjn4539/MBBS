@@ -1,23 +1,23 @@
 ---
 status: pending
-tags: [forensic_science, trace_evidence, identification, toxicology, DNA_profiling, hair_analysis]
+tags: []
 subject: Forensic Medicine
 topic: Crime Scene Investigations
 up: 255
 ---
 
-# [[Crime Scene Investigations]] > tests for hair
+# tests for hair
 
 ### Examination and Tests for Hair
 
-Hair is a vital form of [[trace evidence]] found at crime scenes. It is resistant to putrefaction and can provide a wealth of information regarding identification, cause of injury, and poisoning.
+Hair is a vital form of trace evidence found at crime scenes. It is resistant to putrefaction and can provide a wealth of information regarding identification, cause of injury, and poisoning.
 
 > [!warning] Diagram Alert
 > anatomy of hair shaft showing cuticle, cortex and medulla
 
 ### 1. Collection of Hair Samples
 For valid forensic analysis, proper collection is crucial:
-*   **Method:** Hairs should be **plucked** (not cut) using rubber-tipped forceps to ensure the **root** is intact (essential for [[nuclear DNA]] analysis).
+*   **Method:** Hairs should be **plucked** (not cut) using rubber-tipped forceps to ensure the **root** is intact (essential for nuclear DNA analysis).
 *   **Quantity:** A minimum of **10 to 20** hairs should be collected to represent the range of variation. Some sources recommend up to 20-30 hairs.
 *   **Site:** Representative samples should be taken from different areas (scalp, pubis, axilla).
 *   **Packaging:** Store in folded paper packets or paper envelopes. Avoid glass tubes or tight sealing in plastic if moist, to prevent fungal growth.
@@ -79,7 +79,7 @@ The shape of the hair in cross-section varies by race:
 Sex cannot be determined from the hair shaft alone (morphologically). It requires cellular material from the **root sheath**.
 *   **Barr Bodies:** Presence of chromatin body in the nuclei of root sheath cells indicates **Female**.
 *   **Y-Chromosome:** Detection using fluorescent staining (quinacrine mustard) indicates **Male**.
-*   **DNA Analysis:** Definitive sex determination via [[Amelogenin]] gene testing.
+*   **DNA Analysis:** Definitive sex determination via Amelogenin gene testing.
 
 ---
 
@@ -117,7 +117,7 @@ The condition of the hair ends provides clues about the weapon or mode of injury
 ### 8. Serological Tests
 *   **ABO Grouping:** Can be determined from the hair root using absorption-elution techniques (though DNA is now preferred).
 *   **Precipitin Test:** Used to confirm the species origin (Human vs Animal) immunologically if microscopic features are inconclusive.
-*   **Enzyme Analysis:** [[PGM]] (Phosphoglucomutase) typing from root sheaths.
+*   **Enzyme Analysis:** PGM (Phosphoglucomutase) typing from root sheaths.
 
 ---
 
@@ -129,4 +129,41 @@ The condition of the hair ends provides clues about the weapon or mode of injury
 5.  **Weapon Identification:** Hair adherent to a weapon can link it to the victim.
 
 ---
-**Previous:** [[tests for semen stains]]  **Next:** [[methods to record and preserve Fingerprints]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

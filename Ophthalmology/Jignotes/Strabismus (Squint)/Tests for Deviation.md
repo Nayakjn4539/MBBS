@@ -1,12 +1,12 @@
 ---
 status: pending
-tags: [strabismus, ophthalmology_examination, squint, hirschberg_test, cover_test, orthoptics]
+tags: []
 subject: Ophthalmology
 topic: Strabismus (Squint)
 up: 195
 ---
 
-# [[Strabismus (Squint)]] > Tests for Deviation
+# Tests for Deviation
 
 # Investigation of Strabismus: Tests for Ocular Deviation
 
@@ -18,7 +18,7 @@ The evaluation of ocular deviation is critical for diagnosing [[strabismus]] (sq
 This is a gross objective test used to estimate the angle of deviation, particularly useful in infants, uncooperative patients, or those with poor fixation where cover tests are difficult.
 
 **Principle:**
-It utilizes the position of the [[corneal light reflex]] relative to the pupil center to estimate the deviation.
+It utilizes the position of the corneal light reflex relative to the pupil center to estimate the deviation.
 
 **Procedure:**
 1.  A torchlight is held at a distance of **33 cm to 60 cm** (arm's length) in front of the patient.
@@ -26,7 +26,7 @@ It utilizes the position of the [[corneal light reflex]] relative to the pupil c
 3.  The examiner observes the position of the corneal reflection in the deviating eye compared to the fixing eye.
 
 **Interpretation:**
-*   **Normal:** The light reflex is slightly nasal to the center of the pupil (due to positive [[Angle Kappa]]).
+*   **Normal:** The light reflex is slightly nasal to the center of the pupil (due to positive Angle Kappa).
 *   **Mnemonic:** **DOOR** - **D**eviation **O**pposite **O**f **R**eflection.
 
 | Position of Corneal Reflex (Deviating Eye) | Type of Deviation | Estimated Angle (Degrees) | Estimated Prisms (PD) |
@@ -42,7 +42,7 @@ It utilizes the position of the [[corneal light reflex]] relative to the pupil c
 
 > **Clinical Implication:**
 > *   **1 mm of deviation** of the corneal reflex corresponds to approximately **7° or 15 Prism Diopters (PD)** of squint.
-> *   This test helps differentiate **Pseudostrabismus** (e.g., due to epicanthus) where reflexes are symmetrical, from true [[Strabismus]].
+> *   This test helps differentiate **Pseudostrabismus** (e.g., due to epicanthus) where reflexes are symmetrical, from true Strabismus.
 
 > [!warning] Diagram Alert
 > Drawing showing Hirschberg test findings. 1. Central reflex (Normal). 2. Reflex at pupil margin (15 degree squint). 3. Reflex at limbus (45 degree squint).
@@ -50,7 +50,7 @@ It utilizes the position of the [[corneal light reflex]] relative to the pupil c
 ---
 
 ## 2. Krimsky’s Test (Prism Reflex Test)
-This is a quantitative modification of the [[Hirschberg test]], used to measure the angle of deviation in patients with poor vision or eccentric fixation.
+This is a quantitative modification of the Hirschberg test, used to measure the angle of deviation in patients with poor vision or eccentric fixation.
 
 *   **Modified Krimsky Test:** Prisms are placed in front of the **fixing eye**. The strength of the prism is increased until the corneal reflex in the *deviating* eye is centered.
 *   **Standard Krimsky:** Prisms are placed in front of the *deviating* eye.
@@ -68,7 +68,7 @@ This is a screening procedure for small-angle strabismus and [[anisometropia]], 
 ---
 
 ## 4. Cover Tests
-These are the gold standard tests to differentiate between latent squint ([[Heterophoria]]) and manifest squint ([[Heterotropia]]).
+These are the gold standard tests to differentiate between latent squint ([[Heterophoria]]) and manifest squint (Heterotropia).
 
 **Prerequisites:**
 *   Patient must have central fixation.
@@ -78,7 +78,7 @@ These are the gold standard tests to differentiate between latent squint ([[Hete
 **Mnemonic:** **DOOM** - **D**eviation **O**pposite **O**f **M**ovement.
 
 ### A. The Cover Test (Direct Cover Test)
-**Purpose:** Detects **Manifest Squint ([[Tropia]])**.
+**Purpose:** Detects **Manifest Squint (Tropia)**.
 
 **Procedure:**
 1.  Ask the patient to fixate on a target.
@@ -89,14 +89,14 @@ These are the gold standard tests to differentiate between latent squint ([[Hete
 
 | Movement of Uncovered Eye | Interpretation |
 | :--- | :--- |
-| **Moves Outward** | The eye was deviated Inward $\rightarrow$ [[Esotropia]] |
-| **Moves Inward** | The eye was deviated Outward $\rightarrow$ [[Exotropia]] |
-| **Moves Down** | The eye was deviated Up $\rightarrow$ [[Hypertropia]] |
-| **Moves Up** | The eye was deviated Down $\rightarrow$ [[Hypotropia]] |
+| **Moves Outward** | The eye was deviated Inward $\rightarrow$ Esotropia |
+| **Moves Inward** | The eye was deviated Outward $\rightarrow$ Exotropia |
+| **Moves Down** | The eye was deviated Up $\rightarrow$ Hypertropia |
+| **Moves Up** | The eye was deviated Down $\rightarrow$ Hypotropia |
 | **No Movement** | Orthotropia OR Microtropia (requires 4 Prism Test) |
 
 ### B. The Uncover Test
-**Purpose:** Detects **Latent Squint ([[Phoria]])**.
+**Purpose:** Detects **Latent Squint (Phoria)**.
 *Note: This is performed only if the Direct Cover Test is negative (no manifest squint)*.
 
 **Procedure:**
@@ -108,14 +108,14 @@ These are the gold standard tests to differentiate between latent squint ([[Hete
 
 | Movement of Just-Uncovered Eye | Interpretation |
 | :--- | :--- |
-| **Moves Outward** (Fusinal divergence) | Eye had drifted In $\rightarrow$ [[Esophoria]] |
-| **Moves Inward** (Fusional convergence) | Eye had drifted Out $\rightarrow$ [[Exophoria]] |
+| **Moves Outward** (Fusinal divergence) | Eye had drifted In $\rightarrow$ Esophoria |
+| **Moves Inward** (Fusional convergence) | Eye had drifted Out $\rightarrow$ Exophoria |
 | **Slow/Jerky Recovery** | Indicates poor fusional reserves or decompensating phoria |
 
 ### C. Alternate Cover Test
 **Purpose:**
 1.  Reveals the **Total Deviation** (Latent + Manifest).
-2.  Differentiates [[Comitant Squint]] from [[Incomitant Squint]] (Paralytic).
+2.  Differentiates Comitant Squint from Incomitant Squint (Paralytic).
 
 **Procedure:**
 *   Swiftly move the occluder from one eye to the other repeatedly, preventing the patient from regaining binocular vision.
@@ -149,4 +149,41 @@ This is the most accurate method to quantify the angle of deviation (both phoria
 *   **Hypotropia:** Base Up.
 
 ---
-**Previous:** [[Tests for Binocular Vision]]  **Next:** [[Heterophoria]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

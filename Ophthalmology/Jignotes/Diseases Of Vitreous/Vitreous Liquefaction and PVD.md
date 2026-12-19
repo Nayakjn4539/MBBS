@@ -1,26 +1,26 @@
 ---
 status: pending
-tags: [Vitreous_Liquefaction, Posterior_Vitreous_Detachment, PVD, Weiss_Ring, Photopsia, Floaters, Retinal_Detachment, Ophthalmology]
+tags: []
 subject: Ophthalmology
 topic: Diseases Of Vitreous
 up: 136
 ---
 
-# [[Diseases Of Vitreous]] > Vitreous Liquefaction and PVD
+# Vitreous Liquefaction and PVD
 
 # Diseases of the Vitreous: Liquefaction and Posterior Vitreous Detachment (PVD)
 
 ## 1. Vitreous Liquefaction (Synchysis)
 
 **Definition:**
-[[Vitreous Liquefaction]], also known as **Synchysis**, is the most common degenerative change in the vitreous body where the vitreous gel loses its fine fibrillar structure and converts into a liquid state (sol).
+Vitreous Liquefaction, also known as **Synchysis**, is the most common degenerative change in the vitreous body where the vitreous gel loses its fine fibrillar structure and converts into a liquid state (sol).
 
 **Etiology:**
 *   **Senile (Age-related):** Most common cause; occurs frequently after the age of 50 years.
 *   **Degenerative Myopia:** Liquefaction occurs at an earlier age in myopes.
-*   **Post-inflammatory:** Following [[Uveitis]] (e.g., pars planitis, posterior uveitis).
+*   **Post-inflammatory:** Following [[Anterior Uveitis|Uveitis]] (e.g., pars planitis, posterior uveitis).
 *   **Trauma:** Mechanical (blunt or perforating), Thermal (diathermy/photocoagulation), or Radiational.
-*   **Retinal Dystrophies:** Associated with [[Retinitis Pigmentosa]].
+*   **Retinal Dystrophies:** Associated with [[Retinitis Pigmentosa and Night Blindness|Retinitis Pigmentosa]].
 
 **Clinical Features:**
 *   **Slit-lamp Biomicroscopy:**
@@ -33,7 +33,7 @@ up: 136
 ## 2. Posterior Vitreous Detachment (PVD)
 
 **Definition:**
-[[Posterior Vitreous Detachment]] refers to the separation of the [[Cortical Vitreous]] from the [[Internal Limiting Membrane]] (ILM) of the retina anywhere posterior to the **vitreous base**.
+Posterior Vitreous Detachment refers to the separation of the Cortical Vitreous from the Internal Limiting Membrane (ILM) of the retina anywhere posterior to the **vitreous base**.
 
 **Epidemiology and Risk Factors:**
 *   **Age:** Common in individuals >65 years (65% of population).
@@ -67,7 +67,7 @@ The development of PVD involves two concurrent processes:
     *   Provoked by ocular movements.,
 
 **Signs:**
-*   **Weiss Ring (Fuchs Ring):** A pathognomonic sign. It appears as a ring-like opacity suspended in the vitreous, representing the detached annular attachment of the vitreous to the margins of the [[Optic Disc]].,
+*   **Weiss Ring (Fuchs Ring):** A pathognomonic sign. It appears as a ring-like opacity suspended in the vitreous, representing the detached annular attachment of the vitreous to the margins of the [[Optic disc]].,
 *   **Vitreous Examination:**
     *   Collapsed vitreous behind the lens.
     *   Optically clear space between the detached posterior hyaloid face and the retina.
@@ -97,4 +97,41 @@ While often benign, the dynamic traction forces during PVD can cause significant
 Every patient presenting with sudden onset **floaters** and **flashes** must undergo a thorough **dilated fundus examination** with scleral depression to rule out peripheral retinal tears or detachment. The patient must be given a **"Retinal Detachment Warning"** (return immediately if a curtain/shadow appears or floaters increase).
 
 ---
-**Previous:** [[Vitreous Detachment]]  **Next:** [[Vitreous Hemorrhage]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

@@ -1,26 +1,26 @@
 ---
 status: pending
-tags: [drug_dependence, addiction, withdrawal_syndrome, opioids, cocaine, alcoholism, forensic_toxicology, autopsy_findings, NDPS_act, medical_jurisprudence]
+tags: []
 subject: Forensic Medicine
 topic: Drug Dependence
 up: 244
 ---
 
-# [[Drug Dependence]] > Drug Addiction and Withdrawal Syndromes
+# Drug Addiction and Withdrawal Syndromes
 
 ### **Definitions and Terminology**
 
-**[[Drug Dependence]]**
+**Drug Dependence**
 It is a state of periodic or chronic intoxication produced by the repeated consumption of a drug. It involves a compulsion to take the drug on a continuous or periodic basis to experience its psychic effects and sometimes to avoid the discomfort of its absence.
 
 **[[Drug Addiction]]**
 A state of periodic or chronic intoxication produced by the repeated consumption of a drug (natural or synthetic). It is characterized by:
 1.  an overpowering desire or need (compulsion) to continue taking the drug and to obtain it by any means.
-2.  a tendency to increase the dose (**[[Tolerance]]**).
+2.  a tendency to increase the dose (**Tolerance**).
 3.  a psychic (psychological) and generally a physical dependence on the effects of the drug.
 4.  detrimental effect on the individual and society.
 
-**[[Drug Habituation]]**
+**Drug Habituation**
 A condition resulting from the repeated consumption of a drug. Its characteristics include:
 1.  a desire (but not a compulsion) to continue taking the drug for the sense of improved well-being it engenders.
 2.  little or no tendency to increase the dose.
@@ -32,14 +32,14 @@ A condition resulting from the repeated consumption of a drug. Its characteristi
 | Feature | Drug Addiction | Drug Habituation |
 | :--- | :--- | :--- |
 | **Compulsion** | Overpowering compulsion to take the drug | Desire but no compulsion |
-| **Dose** | Tendency to increase dose ([[Tolerance]]) | No tendency to increase dose |
+| **Dose** | Tendency to increase dose (Tolerance) | No tendency to increase dose |
 | **Dependence** | Physical and Psychological | Psychological only |
 | **Withdrawal** | Characteristic symptoms present | No/Mild withdrawal symptoms |
 | **Harm** | Harmful to individual and society | Harmful primarily to the individual |
 
 **Types of Dependence**
-1.  **[[Physical Dependence]]:** An altered physiological state produced by the repeated administration of a drug, which necessitates the continued administration of the drug to prevent the appearance of a stereotype syndrome, the withdrawal or abstinence syndrome.
-2.  **[[Psychological Dependence]]:** A compulsive need or craving for a drug to maintain a state of well-being or to avoid discomfort. It can occur without physical dependence.
+1.  **Physical Dependence:** An altered physiological state produced by the repeated administration of a drug, which necessitates the continued administration of the drug to prevent the appearance of a stereotype syndrome, the withdrawal or abstinence syndrome.
+2.  **Psychological Dependence:** A compulsive need or craving for a drug to maintain a state of well-being or to avoid discomfort. It can occur without physical dependence.
 
 ---
 
@@ -52,7 +52,7 @@ The World Health Organization recognizes several types of drug dependence:
     *   **Features:** Strong psychic and physical dependence. Marked tolerance develops.
     *   **Withdrawal:** Severe and characteristic abstinence syndrome.
 
-2.  **[[Barbiturate]]/Alcohol Type:**
+2.  **Barbiturate/Alcohol Type:**
     *   **Drugs:** Alcohol, Barbiturates, Sedative-hypnotics.
     *   **Features:** Psychic and physical dependence. Tolerance develops.
     *   **Withdrawal:** Severe; may include convulsions and delirium.
@@ -66,7 +66,7 @@ The World Health Organization recognizes several types of drug dependence:
     *   **Drugs:** Bhang, Ganja, Charas, Hashish.
     *   **Features:** Moderate to strong psychic dependence. No physical dependence. No tolerance.
 
-5.  **[[Amphetamine]] Type:**
+5.  **Amphetamine Type:**
     *   **Drugs:** Amphetamine, Methamphetamine.
     *   **Features:** Variable psychic dependence. No physical dependence. High tolerance.
 
@@ -79,7 +79,7 @@ Withdrawal symptoms appear 6–8 hours after the last dose, peak at 48–72 hour
 
 **Clinical Stages:**
 *   **Early (8–10 hours):** Anxiety, craving, lacrimation (tearing), rhinorrhea (runny nose), yawning, perspiration.
-*   **Fully Developed (1–3 days):** [[Mydriasis]] (dilated pupils), tremors, **piloerection** (gooseflesh), nausea, vomiting, diarrhea, severe muscle cramps/bone pain, tachycardia, hypertension.
+*   **Fully Developed (1–3 days):** Mydriasis (dilated pupils), tremors, **piloerection** (gooseflesh), nausea, vomiting, diarrhea, severe muscle cramps/bone pain, tachycardia, hypertension.
 
 > **Mnemonic for Opioid Withdrawal: "SLUDGE" goes away, everything becomes "DRY" and "HIGH"**
 > *Wait, actually Opioid *intoxication* causes constriction and fluids (SLUDGE). Withdrawal is the OPPOSITE:*
@@ -93,20 +93,20 @@ Withdrawal symptoms appear 6–8 hours after the last dose, peak at 48–72 hour
 
 **Treatment:**
 *   **Methadone substitution:** Long-acting opioid to taper the dose.
-*   **[[Clonidine]]:** To manage autonomic hyperactivity.
+*   **Clonidine:** To manage autonomic hyperactivity.
 *   **Buprenorphine:** Partial agonist.
 
 #### **2. Barbiturate and Alcohol Withdrawal**
 Abrupt cessation can be life-threatening. Symptoms appear within 24 hours.
 
 *   **Minor:** Anxiety, insomnia, tremors, weakness, nausea.
-*   **Major:** **[[Delirium Tremens]]**, hyperthermia, cardiovascular collapse, generalized tonic-clonic **convulsions**.
+*   **Major:** **[[Barbiturates and Benzodiazepines|Delirium Tremens]]**, hyperthermia, cardiovascular collapse, generalized tonic-clonic **convulsions**.
 *   **Specific Sign:** "Rum fits" (Alcoholic seizures).
 
 #### **3. Cocaine Withdrawal**
 Cocaine causes strong psychological dependence but no gross physical withdrawal syndrome like opioids.
 *   **The "Crash":** Intense dysphoria, depression (suicidal ideation is a major risk), fatigue, hypersomnia (sleepiness), increased appetite.
-*   **[[Magnan's Symptom]]:** (Cocaine bugs/Formication) – A tactile hallucination where the addict feels insects crawling under the skin.
+*   **Magnan's Symptom:** (Cocaine bugs/Formication) – A tactile hallucination where the addict feels insects crawling under the skin.
 
 ---
 
@@ -125,10 +125,10 @@ Cocaine causes strong psychological dependence but no gross physical withdrawal 
     *   **Nasal Septum:** Ulceration or perforation in chronic snorters (Cocaine).
 
 **Internal Findings:**
-*   **Lungs:** **[[Pulmonary Edema]]** (heavy, wet lungs) is a common cause of death (froth in airways). Foreign body granulomas (talcosis) if pills were crushed and injected.
+*   **Lungs:** **Pulmonary Edema** (heavy, wet lungs) is a common cause of death (froth in airways). Foreign body granulomas (talcosis) if pills were crushed and injected.
 *   **Liver:** Chronic hepatitis (Hep B/C), triaditis, enlarged portal lymph nodes.
 *   **Heart:** Endocarditis (often right-sided/tricuspid valve), myocardial fibrosis.
-*   **Stomach:** May contain packets of drugs (**[[Body Packer Syndrome]]**).
+*   **Stomach:** May contain packets of drugs (**Body Packer Syndrome**).
 
 **Sample Collection:**
 *   **Blood & Urine:** For toxicology screening.
@@ -141,7 +141,7 @@ Cocaine causes strong psychological dependence but no gross physical withdrawal 
 
 ### **Medicolegal Aspects**
 
-1.  **[[NDPS Act]] (Narcotic Drugs and Psychotropic Substances Act, 1985):**
+1.  **NDPS Act (Narcotic Drugs and Psychotropic Substances Act, 1985):**
     *   Regulates operations relating to narcotic drugs and psychotropic substances.
     *   Prohibits production, manufacture, sale, purchase, transport, and consumption unless for medical/scientific purposes.
     *   **Immunity (Section 64-A):** Addicts volunteering for detoxification may be granted immunity from prosecution for small quantity offences (once in a lifetime).
@@ -151,7 +151,44 @@ Cocaine causes strong psychological dependence but no gross physical withdrawal 
     *   **Criminal:** Acts committed under the influence of voluntarily taken drugs are punishable (Section 85 IPC/Bharatiya Nyaya Sanhita equivalent).
     *   **Civil:** Contracts made while intoxicated/drugged may be voidable.
 
-3.  **[[Body Packer Syndrome]]:** Smuggling drugs by swallowing packets. Rupture leads to acute massive overdose and death. Medicolegal autopsy must document the number and type of packets.
+3.  **Body Packer Syndrome:** Smuggling drugs by swallowing packets. Rupture leads to acute massive overdose and death. Medicolegal autopsy must document the number and type of packets.
 
 ---
-**Previous:** [[Mushroom Poisoning]]  **Next:** [[X-ray in Identification and Age]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

@@ -1,20 +1,18 @@
 ---
-status: pending
-tags: [glaucoma, optic_disc, neuroretinal_rim, ISNT_rule, ophthalmology, visual_field]
+status: Done
+tags: []
 subject: Ophthalmology
 topic: Glaucoma
 up: 120
 ---
 
-# [[Glaucoma]] > Optic Disc Changes in Glaucoma
+# Optic Disc Changes in Glaucoma
 
-### **Optic Disc Changes in Glaucoma**
-
-Glaucomatous optic neuropathy is characterized by specific morphological changes in the [[optic nerve head]] (ONH) and the [[retinal nerve fiber layer]] (RNFL). These changes typically precede visual field loss (pre-perimetric glaucoma). The pathological hallmark is the loss of retinal ganglion cells and their axons, leading to excavation (cupping) of the optic disc.
+Glaucomatous optic neuropathy is characterized by specific morphological changes in the optic nerve head (ONH) and the retinal nerve fiber layer (RNFL). These changes typically precede visual field loss (pre-perimetric glaucoma). The pathological hallmark is the loss of retinal ganglion cells and their axons, leading to excavation (cupping) of the optic disc.
 
 ### **1. General Features and Examination**
 
-*   **Assessment Method**: The optic disc is best evaluated using [[slit lamp biomicroscopy]] with a high positive lens (+78D or +90D) or contact lens (e.g., [[Goldmann three-mirror contact lens]]) to obtain a stereoscopic view.
+*   **Assessment Method**: The optic disc is best evaluated using slit lamp biomicroscopy with a high positive lens (+78D or +90D) or contact lens (e.g., Goldmann three-mirror contact lens) to obtain a stereoscopic view.
 *   **Normal Disc**:
     *   Vertically oval shape.
     *   Pink neuroretinal rim.
@@ -39,8 +37,8 @@ The most distinct feature of glaucoma is the enlargement of the cup due to the l
 *   **Saucerization**:
     *   The cup expands concentrically, retaining a shallow depth before deepening.
 
-**> [!warning] Diagram Alert
-> Draw an optic disc showing vertical elongation of the cup and inferior notching of the neuroretinal rim violating the ISNT rule.**
+> [!warning] Diagram Alert
+> Draw an optic disc showing vertical elongation of the cup and inferior notching of the neuroretinal rim violating the ISNT rule.
 
 ---
 
@@ -54,16 +52,16 @@ Changes in the retinal blood vessels as they traverse the optic disc are critica
 | **Nasal Shifting** | The main retinal blood vessel trunk is pushed toward the nasal side of the disc. | Indicates progressive excavation. |
 | **Baring of Circumlinear Vessels** | A gap appears between the superficial vessels (which originally skirted the cup margin) and the actual cup margin. | Indicates that the cup has enlarged beneath the vessel (acquired cupping). |
 | **Disc Hemorrhages (Drance Hemorrhage)** | Splinter or flame-shaped hemorrhages at the disc margin (usually inferotemporal). | **Sign of activity/progression**; highly specific for normal tension glaucoma (NTG). |
-| **Arterial Pulsation** | Visible pulsation of retinal arterioles at the disc. | Pathognomonic of very high [[intraocular pressure]] (IOP). |
+| **Arterial Pulsation** | Visible pulsation of retinal arterioles at the disc. | Pathognomonic of very high intraocular pressure (IOP). |
 
-**Clinical Implication:** [[Splinter hemorrhages]] typically precede visual field loss and indicate that the glaucoma is uncontrolled or progressing.
+**Clinical Implication:** Splinter hemorrhages typically precede visual field loss and indicate that the glaucoma is uncontrolled or progressing.
 
 ---
 
 ### **4. Structural and Peripapillary Changes**
 
 #### **Laminar Dot Sign**
-*   **Definition**: Visibility of the pores of the [[lamina cribrosa]] (sieve-like connective tissue) at the base of the cup.
+*   **Definition**: Visibility of the pores of the lamina cribrosa (sieve-like connective tissue) at the base of the cup.
 *   **Mechanism**: Loss of neural tissue exposes the underlying lamina.
 *   **Appearance**: Slit-like or dot-like fenestrations extending to the disc margin.
 
@@ -124,4 +122,41 @@ Not all cupping is glaucoma. It is vital to distinguish glaucomatous cupping fro
 5.  **R**etinal Hemorrhage: Drance hemorrhage (splinter).
 
 ---
-**Previous:** [[Visual Field Defects in Glaucoma]]  **Next:** [[Primary Open Angle Glaucoma]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

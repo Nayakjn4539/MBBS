@@ -1,17 +1,16 @@
 ---
 status: pending
-tags: [cystoid_macular_edema, retina, macula, irvine_gass_syndrome, ophthalmology, fluorescein_angiography, optical_coherence_tomography, retinitis_pigmentosa]
+tags: []
 subject: Ophthalmology
 topic: Diseases Of Retina
 up: 159
 ---
 
-# [[Diseases Of Retina]] > Cystoid Macular Edema
 
 # Cystoid Macular Edema (CME)
 
 ### Definition
-**Cystoid Macular Edema ([[CME]])** is a painless disorder of the [[macula]] characterized by the accumulation of fluid in the **outer plexiform layer (Henle’s layer)** and the **inner nuclear layer** of the retina, centered around the [[foveola]]. This results in the formation of multiple cyst-like spaces.
+**Cystoid Macular Edema ([[Cystoid Macular Edema|CME]])** is a painless disorder of the [[macula]] characterized by the accumulation of fluid in the **outer plexiform layer (Henle’s layer)** and the **inner nuclear layer** of the retina, centered around the foveola. This results in the formation of multiple cyst-like spaces.
 
 ### Pathogenesis
 The fundamental pathology involves the breakdown of the **inner blood-retinal barrier** (leakage from retinal capillaries).
@@ -23,11 +22,11 @@ The fundamental pathology involves the breakdown of the **inner blood-retinal ba
 The causes of CME are diverse. A useful mnemonic to remember the risk factors is **"RUN PRIDE"**.
 
 **Mnemonic: RUN PRIDE**
-*   **R** - [[Retinitis Pigmentosa]]
-*   **U** - [[Uveitis]] (especially Intermediate Uveitis/Pars Planitis and Birdshot retinochoroidopathy)
+*   **R** - [[Retinitis Pigmentosa and Night Blindness|Retinitis Pigmentosa]]
+*   **U** - [[Anterior Uveitis|Uveitis]] (especially Intermediate Uveitis/Pars Planitis and Birdshot retinochoroidopathy)
 *   **N** - **Nicotinic acid** / Niacin toxicity
 *   **P** - **Prostaglandin analogues** (e.g., Latanoprost)
-*   **R** - [[Retinal Vein Occlusion]] (CRVO/BRVO)
+*   **R** - Retinal Vein Occlusion (CRVO/BRVO)
 *   **I** - **Irvine-Gass Syndrome** (Post-cataract surgery CME)
 *   **D** - [[Diabetic Retinopathy]]
 *   **E** - **Epinephrine** (especially in aphakic eyes)
@@ -52,7 +51,7 @@ The causes of CME are diverse. A useful mnemonic to remember the risk factors is
 
 ### Investigations
 
-**1. Fundus Fluorescein Angiography ([[FFA]])**
+**1. Fundus Fluorescein Angiography ([[Retinal Imaging|FFA]])**
 *   **Appearance:** Characteristic **"Flower-petal"** or **"Petalloid"** pattern.
 *   **Mechanism:** Leakage of dye from perifoveal capillaries leads to pooling in the cystoid spaces arranged radially in Henle's layer.
 *   **Phases:** Leakage starts in the early phase and pooling increases in the late phase.
@@ -60,7 +59,7 @@ The causes of CME are diverse. A useful mnemonic to remember the risk factors is
 > [!warning] Diagram Alert
 > FFA showing hyperfluorescent spots arranged in a flower-petal pattern at the macula
 
-**2. Optical Coherence Tomography ([[OCT]])**
+**2. Optical Coherence Tomography (OCT)**
 *   **Appearance:** Shows loss of foveal depression, retinal thickening, and **hyporeflective cystic spaces** (fluid-filled) in the intraretinal layers.
 *   It is non-invasive and highly sensitive, comparable to FFA for detection.
 
@@ -71,11 +70,11 @@ The causes of CME are diverse. A useful mnemonic to remember the risk factors is
 *   **Result:** Prolonged recovery time in macular diseases like CME, distinguishing it from optic nerve diseases.
 
 ### Differential Diagnosis: CME vs. CSR
-It is crucial to differentiate [[Cystoid Macular Edema]] from [[Central Serous Retinopathy]] ([[CSR]]).
+It is crucial to differentiate Cystoid Macular Edema from Central Serous Retinopathy (CSR).
 
 | Feature | Central Serous Retinopathy (CSR) | Cystoid Macular Edema (CME) |
 | :--- | :--- | :--- |
-| **Pathology** | Fluid in **subretinal space** due to [[RPE]] defect. | Fluid in **outer plexiform layer** (intraretinal). |
+| **Pathology** | Fluid in **subretinal space** due to [[Age-Related Macular Degeneration\|RPE]] defect. | Fluid in **outer plexiform layer** (intraretinal). |
 | **FFA Pattern** | **Ink blot** or **Smoke stack/Umbrella** appearance. | **Flower petal/Petalloid** appearance. |
 | **OCT Finding** | Neurosensory detachment (subretinal fluid). | Intraretinal cystic spaces. |
 | **Etiology** | Type A personality, Steroids. | Post-op, Diabetes, Uveitis, RP. |
@@ -83,7 +82,7 @@ It is crucial to differentiate [[Cystoid Macular Edema]] from [[Central Serous R
 ### Clinical Implications: Irvine-Gass Syndrome
 *   **Definition:** CME specifically occurring after **cataract surgery**.
 *   **Timing:** Peak incidence is usually **6–10 weeks** post-operatively.
-*   **Risk Factors:** Vitreous loss, vitreous incarceration in the wound, Anterior Chamber IOL ([[ACIOL]]), ruptured posterior capsule.
+*   **Risk Factors:** Vitreous loss, vitreous incarceration in the wound, Anterior Chamber IOL (ACIOL), ruptured posterior capsule.
 *   **Prophylaxis:** Use of topical **NSAIDs** (e.g., Nepafenac, Ketorolac) pre- and post-operatively can reduce incidence.
 
 ### Management
@@ -94,15 +93,52 @@ Treatment depends on the underlying etiology.
 *   **Corticosteroids:**
     *   **Topical/Periocular:** For inflammatory causes (Uveitis).
     *   **Intravitreal:** **Triamcinolone acetonide** (IVTA) or Dexamethasone implants (Ozurdex) for resistant cases.
-*   **Systemic Carbonic Anhydrase Inhibitors ([[CAIs]]):** **Acetazolamide** is particularly beneficial for CME associated with **[[Retinitis Pigmentosa]]**.
-*   **Anti-VEGF Agents:** Intravitreal injections (e.g., **Bevacizumab**, **Ranibizumab**) are used for CME secondary to vascular causes like [[Diabetic Retinopathy]] and [[CRVO]].
+*   **Systemic Carbonic Anhydrase Inhibitors (CAIs):** **Acetazolamide** is particularly beneficial for CME associated with **Retinitis Pigmentosa**.
+*   **Anti-VEGF Agents:** Intravitreal injections (e.g., **Bevacizumab**, **Ranibizumab**) are used for CME secondary to vascular causes like Diabetic Retinopathy and [[Central Retinal Vein Occlusion|CRVO]].
 
 **2. Surgical Management**
 *   **Nd:YAG Laser:** Used if vitreous strands are incarcerated in the wound (vitreolysis).
-*   **Pars Plana Vitrectomy ([[PPV]]):** Indicated for:
+*   **Pars Plana Vitrectomy (PPV):** Indicated for:
     *   Vitreous traction on the macula.
     *   Removal of epiretinal membranes.
     *   Chronic cases unresponsive to medical therapy.
 
 ---
-**Previous:** [[Retinoblastoma]]  **Next:** [[Coat's Disease and Eales' Disease]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

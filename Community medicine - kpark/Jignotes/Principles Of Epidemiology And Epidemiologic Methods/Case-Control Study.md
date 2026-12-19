@@ -1,16 +1,14 @@
 ---
 status: pending
-tags: [epidemiology, case_control_study, odds_ratio, bias, study_design, observational_study]
+tags: []
 subject: Community medicine - kpark
 topic: Principles Of Epidemiology And Epidemiologic Methods
 up: 24
 ---
 
-# [[Principles Of Epidemiology And Epidemiologic Methods]] > Case-Control Study
+# Case-Control Study
 
-### Case-Control Study
-
-**Case-Control Study**, often referred to as a **Retrospective Study**, is a type of analytical (observational) epidemiological study. It is the first approach used to test a causal hypothesis. The study proceeds backwards from **Effect to Cause**,.
+**Case-Control Study**, often referred to as a **Retrospective Study**, is a type of analytical (observational) epidemiological study. It is the first approach used to test a causal hypothesis. The study proceeds backwards from **Effect to Cause**.
 
 > [!warning] Diagram Alert
 > Schematic diagram of Case-Control Study Design showing Cases and Controls looking back at exposure history
@@ -38,7 +36,7 @@ There are four basic steps involved in the study design:
 This is the most crucial step.
 
 *   **Selection of Cases (The Diseased):**
-    *   **Definition:** The case must be defined by [[Diagnostic Criteria]] (e.g., Stage I breast cancer, histologically confirmed) and [[Eligibility Criteria]] (e.g., newly diagnosed cases within a specific time).
+    *   **Definition:** The case must be defined by Diagnostic Criteria (e.g., Stage I breast cancer, histologically confirmed) and Eligibility Criteria (e.g., newly diagnosed cases within a specific time).
     *   **Sources:**
         *   **Hospitals:** Common and easy, but subject to selection bias.
         *   **General Population:** A random sample of all cases in a defined geographic area (population-based). This is scientifically superior but logistically difficult.
@@ -54,17 +52,17 @@ This is the most crucial step.
 
 #### **2. Matching**
 *   **Definition:** The process of selecting controls so they are similar to cases in regards to certain variables (e.g., age, sex, social class).
-*   **Purpose:** To eliminate [[Confounding factors]].
+*   **Purpose:** To eliminate Confounding factors.
 *   **Rule:** Do **not** match the suspected risk factor (exposure) being studied, otherwise, its etiological role cannot be determined.
 
 #### **3. Measurement of Exposure**
 *   Definitions and criteria for exposure must be defined *beforehand*.
 *   Information is collected via interviews, questionnaires, or hospital records.
-*   **Crucial Point:** Information must be obtained in **precisely the same manner** for both cases and controls to avoid [[Interviewer bias]].
+*   **Crucial Point:** Information must be obtained in **precisely the same manner** for both cases and controls to avoid Interviewer bias.
 
 #### **4. Analysis and Interpretation**
 *   **Exposure Rates:** Calculate the frequency of exposure in cases vs. controls.
-*   **Estimation of Risk:** Since we cannot measure incidence, we calculate the **[[Odds Ratio]] (OR)**.
+*   **Estimation of Risk:** Since we cannot measure incidence, we calculate the **Odds Ratio (OR)**.
 
 ---
 
@@ -80,23 +78,23 @@ This is the most crucial step.
 *   **Exposure Rate in Controls:** $b / (b+d)$
 
 #### **Odds Ratio (Cross-Product Ratio)**
-Since a case-control study does not provide incidence, [[Relative Risk]] cannot be calculated directly. We use the Odds Ratio (OR) as an estimate of Relative Risk.
+Since a case-control study does not provide incidence, [[Analytical Epidemiology|Relative Risk]] cannot be calculated directly. We use the Odds Ratio (OR) as an estimate of Relative Risk.
 
 $$ \text{Odds Ratio (OR)} = \frac{ad}{bc} $$
 
 **Interpretation of OR:**
 *   **OR = 1:** No association (Risk factor is not related to disease).
 *   **OR > 1:** Positive association (Exposure increases disease risk).
-*   **OR < 1:** Negative association (Exposure is a protective factor),.
+*   **OR < 1:** Negative association (Exposure is a protective factor).
 
 ---
 
 ### **Bias in Case-Control Studies**
 Systematic errors (Bias) are a significant drawback of this design.
 
-1.  **[[Recall Bias]] (Memory Bias):** Cases are more likely to remember past exposures (e.g., trauma, drug use) than healthy controls. *This is the most common bias in case-control studies.*
+1.  **Recall Bias (Memory Bias):** Cases are more likely to remember past exposures (e.g., trauma, drug use) than healthy controls. *This is the most common bias in case-control studies.*
 2.  **Selection Bias:** Cases and controls may not be representative of the general population.
-3.  **[[Berkesonian Bias]] (Admission Rate Bias):** A specific type of selection bias seen in hospital-based studies where admission rates for different diseases vary.
+3.  **Berkesonian Bias (Admission Rate Bias):** A specific type of selection bias seen in hospital-based studies where admission rates for different diseases vary.
 4.  **Interviewer Bias:** The interviewer may probe cases more thoroughly than controls if they know the hypothesis.
 5.  **Confounding:** A factor associated with both exposure and disease (e.g., Age, Smoking) distorts the result. Handled by **Matching**.
 
@@ -106,7 +104,7 @@ Systematic errors (Bias) are a significant drawback of this design.
 
 | Advantages | Disadvantages |
 | :--- | :--- |
-| **Ideal for [[Rare Diseases]]** | Cannot measure **Incidence** or **Prevalence** |
+| **Ideal for Rare Diseases** | Cannot measure **Incidence** or **Prevalence** |
 | Rapid and Inexpensive (Quick results) | Prone to **Bias** (Recall, Selection) |
 | Can study **multiple risk factors** for one disease | Selection of an appropriate Control group is difficult |
 | No attrition (loss to follow-up) | Cannot calculate Relative Risk directly (Only OR) |
@@ -138,4 +136,41 @@ Systematic errors (Bias) are a significant drawback of this design.
 *   **Investigating Outbreaks:** When a food poisoning outbreak occurs, epidemiologists use case-control studies to compare what sick people ate versus what healthy people ate to identify the source.
 
 ---
-**Previous:** [[Cross-sectional Studies]]  **Next:** [[Cohort Study]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

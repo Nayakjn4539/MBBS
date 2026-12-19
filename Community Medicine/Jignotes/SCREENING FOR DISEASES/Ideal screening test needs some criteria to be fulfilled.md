@@ -1,19 +1,19 @@
 ---
 status: pending
-tags: [screening, epidemiology, sensitivity, specificity, wilson_jungner, public_health]
+tags: []
 subject: Community Medicine
 topic: SCREENING FOR DISEASES
 up: 54
 ---
 
-# [[SCREENING FOR DISEASES]] > Ideal screening test needs some criteria to be fulfilled
+# Ideal screening test needs some criteria to be fulfilled
 
 # Criteria for an Ideal Screening Test
 
-Before initiating a [[Screening Programme]], a decision must be made regarding whether it is scientifically, ethically, and financially justifiable. The criteria for an ideal screening test are broadly divided into two categories: characteristics of the **Disease** and characteristics of the **Test** itself.
+Before initiating a Screening Programme, a decision must be made regarding whether it is scientifically, ethically, and financially justifiable. The criteria for an ideal screening test are broadly divided into two categories: characteristics of the **Disease** and characteristics of the **Test** itself.
 
 ## 1. Criteria Related to the Disease
-According to the **[[Wilson and Jungner criteria]]**, the disease sought should fulfill the following conditions to be suitable for screening:
+According to the **Wilson and Jungner criteria**, the disease sought should fulfill the following conditions to be suitable for screening:
 
 1.  **Important Health Problem:** The condition should be a significant health issue in the community, usually implying a high prevalence or high mortality/morbidity.
 2.  **Recognizable Latent Stage:** There must be a recognizable latent or early asymptomatic phase during which the disease can be detected.
@@ -39,8 +39,8 @@ The test must yield consistent results when repeated more than once on the same 
 
 ### C. Validity (Accuracy)
 This refers to the ability of the test to separate those who have the disease from those who do not. It has two vital components:
-*   **[[Sensitivity]]:** The ability to correctly identify all those *with* the disease (True Positives). High sensitivity means few false negatives.
-*   **[[Specificity]]:** The ability to correctly identify those *without* the disease (True Negatives). High specificity means few false positives.
+*   **[[Sensitivity and Specificity|Sensitivity]]:** The ability to correctly identify all those *with* the disease (True Positives). High sensitivity means few false negatives.
+*   **Specificity:** The ability to correctly identify those *without* the disease (True Negatives). High specificity means few false positives.
 
 ### D. Other Factors
 *   **Simplicity:** It should be easy to administer by paramedical staff.
@@ -76,8 +76,45 @@ Ideally, a screening test differs significantly from a diagnostic test.
 ---
 
 ### Clinical Relevance
-*   **Pap Smear:** A classic example of an ideal screening test for [[Cervical Cancer]]. It detects the disease in the pre-invasive (latent) stage, is relatively cheap, and effective treatment (cryotherapy/LEEP) is available for early lesions.
+*   **Pap Smear:** A classic example of an ideal screening test for [[Hysterectomy|Cervical Cancer]]. It detects the disease in the pre-invasive (latent) stage, is relatively cheap, and effective treatment (cryotherapy/LEEP) is available for early lesions.
 *   **Mammography:** While effective for breast cancer, it faces challenges in **Acceptability** due to discomfort and potential radiation risk (Safety), requiring careful risk-benefit analysis.
 
 ---
-**Previous:** [[Screening and case finding are not synonymous]]  **Next:** [[Screening and diagnostic test differ]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

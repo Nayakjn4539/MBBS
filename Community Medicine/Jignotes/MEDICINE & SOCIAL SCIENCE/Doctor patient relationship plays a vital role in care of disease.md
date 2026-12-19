@@ -1,16 +1,16 @@
 ---
 status: pending
-tags: [doctor_patient_relationship, social_medicine, communication_skills, sick_role, medical_sociology]
+tags: []
 subject: Community Medicine
 topic: MEDICINE & SOCIAL SCIENCE
 up: 458
 ---
 
-# [[MEDICINE & SOCIAL SCIENCE]] > Doctor patient relationship plays a vital role in care of disease
+# Doctor patient relationship plays a vital role in care of disease
 
 ### Doctor-Patient Relationship in Social Medicine
 
-The [[Doctor-Patient Relationship]] is a complex social interaction that forms the foundation of medical care. It is not merely a professional contract but a dynamic interpersonal connection that significantly influences the outcome of therapy.
+The Doctor-Patient Relationship is a complex social interaction that forms the foundation of medical care. It is not merely a professional contract but a dynamic interpersonal connection that significantly influences the outcome of therapy.
 
 #### 1. Nature of the Relationship
 Sociologically, this relationship possesses characteristics of both **secondary** (business-like) and **primary** (personal) relationships.
@@ -21,7 +21,7 @@ Sociologically, this relationship possesses characteristics of both **secondary*
 | **Patient's View** (Primary) | • **Continuous:** Patients often stick to one "Family Doctor".<br>• **Emotional/Faith-based:** Involves trust and faith; treatment fails without it.<br>• **Non-transferable:** Patients prefer their specific doctor over a new one every visit. |
 
 #### 2. Levels of Communication
-A successful doctor is one who can communicate effectively across three distinct planes to establish a rapport and ensure [[compliance]].
+A successful doctor is one who can communicate effectively across three distinct planes to establish a rapport and ensure compliance.
 
 *   **Communication on an Emotional Plane:**
     *   The doctor must lend a **sympathetic ear** to the patient's complaints.
@@ -68,4 +68,41 @@ Illness is not just a biological condition; it is a social role. The patient (Ho
 *   **Social Therapy:** Understanding the patient's background allows the doctor to prescribe social remedies (e.g., advising a factory worker with anxiety about her children to use a crèche) alongside medical treatment.
 
 ---
-**Previous:** [[Customs are not always deleterious to health]]  **Next:** [[Non-Government organization]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

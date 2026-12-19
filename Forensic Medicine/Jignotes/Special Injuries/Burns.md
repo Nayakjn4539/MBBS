@@ -5,11 +5,10 @@ subject: Forensic Medicine
 topic: Special Injuries
 up: 115
 ---
-
-# [[Special Injuries]] > Burns
+# Burns
 
 ### **Definitions**
-A [[burn]] is an injury caused by the application of heat, chemical substances, electricity, or radiation to the external or internal surfaces of the body, causing tissue destruction.
+A burn is an injury caused by the application of heat, chemical substances, electricity, or radiation to the external or internal surfaces of the body, causing tissue destruction.
 *   **Scald:** Injury produced by moist heat (liquid above 60°C or steam).
 *   **Corrosive burn:** Injury produced by chemicals (acids/alkalis).
 
@@ -20,7 +19,7 @@ A [[burn]] is an injury caused by the application of heat, chemical substances, 
 #### **1. Based on Etiology**
 *   **Thermal Burns:** Caused by dry heat (flame, heated solid) or moist heat (scalds).
 *   **Chemical Burns:** Caused by strong acids (sulfuric, nitric) or alkalis.
-*   **Electrical Burns:** Caused by passage of electric current ([[Joule burn]]).
+*   **Electrical Burns:** Caused by passage of electric current (Joule burn).
 *   **Radiation Burns:** X-rays, UV rays, radium.
 
 #### **2. Based on Depth of Injury**
@@ -83,7 +82,7 @@ The cause of death depends on the time elapsed since the burn occurred.
 | **Immediate (0-3 hours)** | **Neurogenic Shock** | Severe pain and fright. |
 | **Delayed (3-48 hours)** | **Hypovolemic Shock** | Loss of plasma/fluid from burnt surface leading to haemoconcentration. |
 | **Late (> 48 hours)** | **Sepsis / Toxemia** | Bacterial infection (Pseudomonas), absorption of toxins from necrotic tissue. |
-| **Weeks later** | **Complications** | Acute Renal Failure, [[Curling's ulcer]], ARDS, Pneumonia. |
+| **Weeks later** | **Complications** | Acute Renal Failure, Curling's ulcer, ARDS, Pneumonia. |
 
 **Important Note:** If >50% of body surface area is burnt, the result is nearly always fatal.
 
@@ -104,12 +103,12 @@ The cause of death depends on the time elapsed since the burn occurred.
 *   **Crocodile Skin:** Charred skin may crack into mosaic patterns resembling crocodile skin (High voltage/severe burns).
 
 #### **2. Internal Findings**
-*   **Cherry Red Blood:** Due to inhalation of Carbon Monoxide (CO) forming [[Carboxyhemoglobin]] (COHb). Indicates the person was alive during the fire.
+*   **Cherry Red Blood:** Due to inhalation of Carbon Monoxide (CO) forming Carboxyhemoglobin (COHb). Indicates the person was alive during the fire.
 *   **Soot in Airway:** Presence of carbon particles (soot) mixed with mucus in the trachea and bronchi is a sure sign of vitality (inhalation of smoke).
 *   **Heat Hematoma:**
     *   Accumulation of blood in the extradural space due to heat-induced rupture of emissary veins/diploic vessels.
     *   **Appearance:** Chocolate brown paste, honeycomb texture, friable.
-    *   Must be differentiated from traumatic [[Extradural Hemorrhage]] (which is usually localized, clotted, and associated with fracture lines).
+    *   Must be differentiated from traumatic [[Head Injury Extradural Hemorrhage|Extradural Hemorrhage]] (which is usually localized, clotted, and associated with fracture lines).
 *   **Curling's Ulcer:** Acute stress ulcers in the duodenum seen in delayed deaths.
 *   **Cooked Brain:** Brain becomes shrunken, firm, and yellow-brown.
 
@@ -153,9 +152,43 @@ Differentiating whether a person was burnt while alive or after death is the mos
 *   **Appearance:** Collapsed blister, central crater, pale areola, no inflammation.
 *   **Metallization:** Deposition of electrode metal particles in the wound.
 
----
-
-tags: #burns #forensic_pathology #traumatology #pugilistic_attitude #rule_of_nines #antemortem_burns #scalds #heat_hematoma
 
 ---
-**Previous:** [[Road Traffic Accidents]]  **Next:** [[Scalds]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

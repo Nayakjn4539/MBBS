@@ -1,16 +1,14 @@
 ---
 status: pending
-tags: [EarTumors, Exostosis, Osteoma, SquamousCellCarcinoma, Pinna, ExternalAuditoryCanal, ENT]
+tags: []
 subject: ENT
 topic: Ear
 up: 23
 ---
 
-# [[Ear]] > Tumors of External Ear
+# Tumors of External Ear
 
-### Tumors of the External Ear
-
-The tumors of the external ear are broadly classified based on their location ([[Auricle]]/Pinna vs. [[External Auditory Canal]]) and their biological behavior (Benign vs. Malignant). Of all ear carcinomas, approximately **85% occur on the pinna**, **10% in the external canal**, and **5% in the middle ear**.
+The tumors of the external ear are broadly classified based on their location (Auricle/Pinna vs. External Auditory Canal) and their biological behavior (Benign vs. Malignant). Of all ear carcinomas, approximately **85% occur on the pinna**, **10% in the external canal**, and **5% in the middle ear**.
 
 ---
 
@@ -18,8 +16,8 @@ The tumors of the external ear are broadly classified based on their location ([
 
 | Region | Benign Tumors | Malignant Tumors |
 | :--- | :--- | :--- |
-| **Auricle (Pinna)** | [[Preauricular Sinus]]/Cyst<br>[[Sebaceous Cyst]]<br>[[Keloid]]<br>[[Hemangioma]]<br>[[Neurofibroma]]<br>Chondrodermatitis Nodularis Chronica Helicis | [[Squamous Cell Carcinoma]]<br>[[Basal Cell Carcinoma]]<br>[[Melanoma]] |
-| **External Auditory Canal (EAC)** | [[Osteoma]]<br>[[Exostosis]]<br>[[Ceruminoma]]<br>Sebaceous Adenoma<br>Papilloma | [[Squamous Cell Carcinoma]]<br>[[Basal Cell Carcinoma]]<br>Adenoid Cystic Carcinoma<br>Malignant Ceruminoma |
+| **Auricle (Pinna)** | Preauricular Sinus/Cyst<br>Sebaceous Cyst<br>[[Keloid]]<br>[[Hemangioma]]<br>Neurofibroma<br>Chondrodermatitis Nodularis Chronica Helicis | [[Squamous Cell Carcinoma]]<br>[[Basal Cell Carcinoma]]<br>[[Melanoma]] |
+| **External Auditory Canal (EAC)** | Osteoma<br>Exostosis<br>Ceruminoma<br>Sebaceous Adenoma<br>Papilloma | Squamous Cell Carcinoma<br>Basal Cell Carcinoma<br>Adenoid Cystic Carcinoma<br>Malignant Ceruminoma |
 
 ---
 
@@ -28,7 +26,7 @@ The tumors of the external ear are broadly classified based on their location ([
 #### A. Benign Lesions
 
 **1. Preauricular Sinus / Cyst**
-*   **Etiology:** Congenital malformation due to faulty union/imperfect fusion of the **6 mesenchymal tubercles ([[Hillocks of His]])** of the 1st and 2nd branchial arches.
+*   **Etiology:** Congenital malformation due to faulty union/imperfect fusion of the **6 mesenchymal tubercles (Hillocks of His)** of the 1st and 2nd branchial arches.
 *   **Site:** Usually seen as a small pit/depression at the **root of the helix** or in front of the crus of the helix.
 *   **Pathology:** Lined by **keratinizing squamous epithelium**. It has a branching tract that may end blindly or attach to the perichondrium.
 *   **Clinical Features:**
@@ -93,7 +91,7 @@ The tumors of the external ear are broadly classified based on their location ([
 *   **Etiology:** Reactive bone formation due to repeated **cold water exposure** (swimmers, surfers, divers).
 *   **Clinical Features:**
     *   **Multiple and Bilateral**.
-    *   **Sessile**, smooth bony swellings.
+    *   **Sessile**, smooth bony swellings. #dams 
     *   Located in the **deeper (medial)** part of the bony canal.
     *   Usually asymptomatic, but large ones cause conductive hearing loss or wax retention.
 *   **Treatment:** Surgical removal (drilling) if symptomatic. **Use of gouge/hammer is avoided** due to proximity to the facial nerve.
@@ -144,10 +142,47 @@ The tumors of the external ear are broadly classified based on their location ([
 
 ### Clinical Implications & "Case Related Viva"
 
-*   **Pulsatile Tumor:** If a reddish-blue mass is seen in the EAC/Middle ear that blanches on pressure ([[Brown's sign]]), suspect **Glomus Tumor**, not a simple polyp. **Biopsy is CONTRAINDICATED**.
+*   **Pulsatile Tumor:** If a reddish-blue mass is seen in the EAC/Middle ear that blanches on pressure (Brown's sign), suspect **Glomus Tumor**, not a simple polyp. **Biopsy is CONTRAINDICATED**.
 *   **Hard of Hearing in Swimmers:** Suspect **Exostosis** leading to wax impaction or canal stenosis.
 *   **Bleeding Polyp:** A polyp in the ear that bleeds on touch should raise suspicion of **Malignancy** or **Glomus tumor**. Do not avulse blindly.
 *   **Facial Palsy + Ear Discharge:** Highly suggestive of malignancy (SCC) or Cholesteatoma.
 
 ---
-**Previous:** [[Temporal Bone Fractures]]  **Next:** [[Eustachian Tube]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

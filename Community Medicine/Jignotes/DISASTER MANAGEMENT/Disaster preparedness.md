@@ -1,22 +1,20 @@
 ---
 status: pending
-tags: [DisasterManagement, PublicHealth, Triage, CommunityMedicine, HealthSystems]
+tags: []
 subject: Community Medicine
 topic: DISASTER MANAGEMENT
 up: 342
 ---
 
-# [[DISASTER MANAGEMENT]] > Disaster preparedness
-
 ### **Disaster Preparedness**
 
 **Definition**
-[[Disaster preparedness]] refers to a programme of long-term development activities whose goals are to strengthen the overall capacity and capability of a country or community to manage efficiently all types of emergencies.
+Disaster preparedness refers to a programme of long-term development activities whose goals are to strengthen the overall capacity and capability of a country or community to manage efficiently all types of emergencies.
 *   It brings about an orderly transition from relief through recovery, and back to sustained development.
 *   It is not a one-time event but an **on-going multisectoral activity**.
 
 **Objective**
-The main objective is to ensure that appropriate systems, procedures, and resources are in place to provide prompt and effective assistance to [[disaster victims]], thus facilitating relief measures and rehabilitation of services.
+The main objective is to ensure that appropriate systems, procedures, and resources are in place to provide prompt and effective assistance to disaster victims, thus facilitating relief measures and rehabilitation of services.
 
 ---
 
@@ -31,7 +29,7 @@ To be effective, preparedness requires coordination across various sectors (Heal
 5.  **Resource Mobilization:** Adopting measures to ensure financial and other resources are available for increased readiness.
 6.  **Public Education:** Developing programmes to educate the public on what to do during a disaster.
 7.  **Media Coordination:** Coordinating information sessions with news media to prevent panic and spread accurate information.
-8.  **Simulation Exercises:** Organizing **[[disaster simulation exercises]] (Mock Drills)** that test response mechanisms.
+8.  **Simulation Exercises:** Organizing **disaster simulation exercises (Mock Drills)** that test response mechanisms.
 
 > [!warning] Diagram Alert
 > Disaster Management Cycle showing Preparedness, Impact, Response, Recovery, Mitigation
@@ -93,9 +91,46 @@ Unlike natural disasters, chemical disasters give little warning. Preparedness i
 
 ### **Clinical Relevance**
 
-*   **Triage Skills:** In a mass casualty setting, a doctor must suppress the instinct to treat the first patient seen. Instead, they must apply **[[Triage]]** principles (e.g., **START** - Simple Triage and Rapid Treatment) to do the greatest good for the greatest number.
+*   **Triage Skills:** In a mass casualty setting, a doctor must suppress the instinct to treat the first patient seen. Instead, they must apply **Triage** principles (e.g., **START** - Simple Triage and Rapid Treatment) to do the greatest good for the greatest number.
 *   **Disease Surveillance:** Post-disaster, physicians must be vigilant for water-borne diseases (Cholera, Typhoid) and vector-borne diseases (Malaria, Dengue) as ecological changes favor vector breeding.
 *   **Psychological First Aid:** Preparedness includes training to handle the emotional stress and PTSD that follows disasters.
 
 ---
-**Previous:** [[What is disaster What are aspects of disaster management Outline the management aspect of disaster i]]  **Next:** [[Vaccination in disaster]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

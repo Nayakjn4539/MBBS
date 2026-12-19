@@ -1,17 +1,15 @@
 ---
 status: pending
-tags: [HighRiskPregnancy, PreventiveObstetrics, MaternalHealth, PMSMA, AntenatalCare, RiskApproach, Obstetrics]
+tags: []
 subject: Community medicine - kpark
 topic: Preventive Medicine In Obstetrics, Paediatrics And Geriatrics
 up: 110
 ---
 
-# [[Preventive Medicine In Obstetrics, Paediatrics And Geriatrics]] > High Risk Pregnancy
-
-### High Risk Pregnancy
+# High Risk Pregnancy
 
 **Definition**
-A [[High Risk Pregnancy]] is defined as one in which the mother, the fetus, or the newborn is at an increased risk of morbidity or mortality before, during, or after delivery compared to a normal pregnancy. The central purpose of antenatal care is to identify these cases as early as possible and arrange for skilled care.
+A High Risk Pregnancy is defined as one in which the mother, the fetus, or the newborn is at an increased risk of morbidity or mortality before, during, or after delivery compared to a normal pregnancy. The central purpose of antenatal care is to identify these cases as early as possible and arrange for skilled care.
 
 **The "Risk Approach"**
 This is a managerial tool for improved MCH (Maternal and Child Health) care. Its motto is: *"Something for all, but more for those in need — in proportion to the need."* While essential care is provided to all, skilled care is concentrated on those identified as high risk.
@@ -26,12 +24,12 @@ Risk factors are often multifactorial and can be biological, medical, or social.
 
 #### 1. Demographic and Biological Factors
 *   **Elderly Primi:** Age 30 years and over.
-*   **Short Stature Primi:** Height [[140 cm]] and below (risk of contracted pelvis/CPD).
+*   **Short Stature Primi:** Height 140 cm and below (risk of contracted pelvis/CPD).
 *   **Young Mothers:** Below 18 or 19 years (teenage pregnancy).
 *   **Grand Multipara:** Elderly women with 5+ previous births (High parity).
 
 #### 2. Obstetric History (Bad Obstetric History - BOH)
-*   History of [[Stillbirth]] or intrauterine death.
+*   History of Stillbirth or intrauterine death.
 *   History of previous Caesarean section or instrumental delivery.
 *   History of manual removal of placenta (risk of adherent placenta/PPH).
 *   History of 3 or more consecutive spontaneous abortions (Habitual abortion).
@@ -95,10 +93,10 @@ Screening is an integral part of Antenatal Care (ANC).
 ### Management Strategy
 
 **1. Early Detection:**
-Utilize the **"Pradhan Mantri Surakshit Matritva Abhiyan" ([[PMSMA]])**:
+Utilize the **"Pradhan Mantri Surakshit Matritva Abhiyan" (PMSMA)**:
 *   Fixed day ANC services on the **9th of every month**.
 *   **Color Coding System** for pregnancies:
-    *   **Red Sticker:** [[High Risk Pregnancy]].
+    *   **Red Sticker:** High Risk Pregnancy.
     *   **Blue Sticker:** Pregnancy Induced Hypertension (PIH).
     *   **Yellow Sticker:** Co-morbid conditions (Diabetes, Hypothyroidism, STIs).
     *   **Green Sticker:** No risk factor detected (Normal).
@@ -120,4 +118,41 @@ Utilize the **"Pradhan Mantri Surakshit Matritva Abhiyan" ([[PMSMA]])**:
 Failure to identify a high-risk pregnancy is a leading cause of preventable **Maternal Mortality** (due to hemorrhage, sepsis, eclampsia) and **Perinatal Mortality** (due to asphyxia, prematurity). The "At Risk" concept shifts the focus from rigid routine care to individualized, need-based care.
 
 ---
-**Previous:** [[Antenatal Care]]  **Next:** [[Intranatal and Postnatal Care]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

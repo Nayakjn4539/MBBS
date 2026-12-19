@@ -1,16 +1,16 @@
 ---
 status: pending
-tags: [ForensicPathology, Thanatology, Infanticide, PostMortemChanges, Maceration, Putrefaction, MedicolegalAutopsy, ForensicMedicine]
+tags: []
 subject: Forensic Medicine
 topic: Thanatology
 up: 63
 ---
 
-# [[Thanatology]] > post morterm changes in infants
+# post morterm changes in infants
 
 ### Postmortem Changes in Infants
 
-The progression of [[postmortem changes]] in infants differs significantly from adults due to their smaller body mass, higher surface area-to-mass ratio, and sterile environment (in cases of intrauterine death). These changes are broadly classified based on whether the death occurred **in utero** (Maceration) or **after birth** (Putrefaction).
+The progression of postmortem changes in infants differs significantly from adults due to their smaller body mass, higher surface area-to-mass ratio, and sterile environment (in cases of intrauterine death). These changes are broadly classified based on whether the death occurred **in utero** (Maceration) or **after birth** (Putrefaction).
 
 ### 1. General Postmortem Changes (Cooling & Rigidity)
 
@@ -21,7 +21,7 @@ The progression of [[postmortem changes]] in infants differs significantly from 
 
 #### Rigor Mortis (Cadaveric Rigidity)
 *   **Onset and Duration:** Appears and disappears more rapidly in infants compared to adults.
-*   **Fetal Age Factor:** [[Rigor mortis]] is generally **not** seen in a fetus less than 7 months of gestation.
+*   **Fetal Age Factor:** Rigor mortis is generally **not** seen in a fetus less than 7 months of gestation.
 *   **Mechanism:** In very young fetuses, the muscle mass is insufficient to produce palpable rigidity. In full-term infants, it may be feeble and fleeting.
 
 ---
@@ -43,8 +43,8 @@ This is the most specific change seen in infants who die *in utero* (dead-born) 
 *   **Umbilical Cord:** Becomes thickened, soft, and stained red.
 
 **Radiological Signs of Intrauterine Death (Maceration):**
-1.  **[[Spalding's Sign]]:** Overriding of the cranial bones (sutures) due to liquefaction of the brain and collapse of the skull. usually appears in **4–7 days**.
-2.  **[[Robert's Sign]]:** Presence of gas shadows in the heart, aorta, and great vessels. Appears within **12 hours**.
+1.  **Spalding's Sign:** Overriding of the cranial bones (sutures) due to liquefaction of the brain and collapse of the skull. usually appears in **4–7 days**.
+2.  **Robert's Sign:** Presence of gas shadows in the heart, aorta, and great vessels. Appears within **12 hours**.
 3.  **Ball's Sign:** Hyperflexion of the spine due to loss of muscle tone.
 
 > **Mnemonic for Spalding's Sign:**
@@ -68,13 +68,13 @@ This occurs if the infant was **born alive** or if the amniotic sac ruptured pri
     *   **Skin:** "Glove and stocking" peeling of skin from hands and feet.
 *   **Internal Organs:**
     *   Stomach and intestines decompose early.
-    *   [[Foamy liver]] (honeycomb appearance) due to gas bubbles.
+    *   Foamy liver (honeycomb appearance) due to gas bubbles.
 
 ---
 
 ### 4. Mummification and Adipocere
 *   **[[Mummification]]:** Can occur if the infant's body is disposed of in a dry, hot environment (e.g., concealed in a trunk, box, or dry sand). The body shrivels, dries, and becomes leathery. This preserves injuries and helps in identification.
-*   **[[Adipocere]]:** Can occur if the body is disposed of in wet/damp conditions. The fat turns into a waxy, soap-like substance.
+*   **Adipocere:** Can occur if the body is disposed of in wet/damp conditions. The fat turns into a waxy, soap-like substance.
 
 ---
 
@@ -95,12 +95,12 @@ This occurs if the infant was **born alive** or if the amniotic sac ruptured pri
 
 **1. Determining Viability and Age:**
 *   Postmortem examination of ossification centers (lower end of femur, calcaneum, talus) helps determine the gestational age and viability.
-*   **[[Rule of Hasse]]:** Used to estimate fetal age based on length.
+*   **Rule of Hasse:** Used to estimate fetal age based on length.
     *   < 25 cm: $\sqrt{Length}$ = Age in months.
     *   > 25 cm: $Length / 5$ = Age in months.
 
 **2. Live Birth vs. Dead Birth:**
-*   **Live Birth:** Lungs are expanded, spongy, float in water (**[[Hydrostatic Test]]** positive), stomach contains air (**Breslau’s test** positive). Umbilical cord shows vital reaction (reddening/separation ring).
+*   **Live Birth:** Lungs are expanded, spongy, float in water (**Hydrostatic Test** positive), stomach contains air (**Breslau’s test** positive). Umbilical cord shows vital reaction (reddening/separation ring).
 *   **Dead Born (Stillborn):** Lungs are liver-like (solid), sink in water (Hydrostatic test negative). Signs of maceration are often present.
 
 **3. Time Since Death (TSD):**
@@ -112,4 +112,41 @@ This occurs if the infant was **born alive** or if the amniotic sac ruptured pri
 > Flowchart distinguishing between Maceration (Sterile) and Putrefaction (Septic) based on environment and bacterial presence
 
 ---
-**Previous:** [[Time since death estimation]]  **Next:** [[Types and medicolegal importance of Autopsy]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

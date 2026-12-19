@@ -1,15 +1,12 @@
 ---
 status: pending
-tags: [forensic_toxicology, corrosive_poisons, phenol, carbolic_acid, carboluria, leathery_stomach, ochronosis, medicolegal_autopsy]
+tags: []
 subject: Forensic Medicine
 topic: Corrosive Poisons
 up: 195
 ---
 
-# [[Corrosive Poisons]] > Carbolic Acid
-
-### Carbolic Acid (Phenol)
-
+# Carbolic Acid
 **Synonyms:** Hydroxybenzene, Benzenol, Phenyl alcohol, Acidum carbolicum.
 
 ### 1. General Properties
@@ -33,7 +30,7 @@ up: 195
     *   **Metabolic Acidosis:** Similar to salicylates.
     *   **Nephrotoxicity:** Causes acute tubular necrosis.
 
-### 3. Clinical Features (Acute Poisoning - [[Carbolism]])
+### 3. Clinical Features (Acute Poisoning - Carbolism)
 
 **A. Local Symptoms (GI Tract)**
 *   **Burning pain:** Immediate burning sensation from mouth to stomach, followed by tingling and **numbness** (due to local anesthetic action).
@@ -43,12 +40,12 @@ up: 195
 
 **B. Systemic Symptoms**
 *   **CNS:** Giddiness, headache, tinnitus, and muscular twitching followed by flaccid unconsciousness and **coma**.
-*   **Pupils:** **Pinpoint/Contracted** (Miosis). *Note: This mimics [[Opioid Poisoning]] or Pontine Hemorrhage.*
+*   **Pupils:** **Pinpoint/Contracted** (Miosis). *Note: This mimics Opioid Poisoning or Pontine Hemorrhage.*
 *   **Respiratory:** Labored, stertorous breathing. Smell of phenol in breath.
 *   **CVS:** Hypotension, rapid feeble pulse, cold clammy skin (Shock).
 *   **Renal:** Oliguria, albuminuria, and hematuria leading to renal failure.
 
-**C. [[Carboluria]] (Green/Black Urine)**
+**C. Carboluria (Green/Black Urine)**
 *   Urine is dark/smoky green on passing.
 *   Turns **black** on standing/exposure to air.
 *   **Mechanism:** Phenol is metabolized in the liver to **hydroquinone** and **pyrocatechol**. These metabolites undergo further oxidation in urine to produce the dark color.
@@ -65,7 +62,7 @@ up: 195
 ### 4. Chronic Poisoning (Phenolic Marasmus)
 Occurs due to chronic absorption (historically in surgeons using carbolic spray or industrial workers).
 *   **Symptoms:** Anorexia, weight loss, vomiting, dark urine.
-*   **[[Ochronosis]]:** Pigmentation of cartilages, skin, and sclera.
+*   **Ochronosis:** Pigmentation of cartilages, skin, and sclera.
 *   **Skin:** Eruptions and vesicular dermatitis.
 
 ### 5. Fatal Dose and Period
@@ -93,7 +90,7 @@ Occurs due to chronic absorption (historically in surgeons using carbolic spray 
 **C. Systemic Management**
 *   **IV Fluids:** To treat shock and force diuresis (to prevent renal failure).
 *   **Sodium Bicarbonate:** To treat metabolic acidosis.
-*   **Methylene Blue:** If [[Methemoglobinemia]] is present (rare).
+*   **Methylene Blue:** If [[Methemoglobinemia|Methemoglobinemia]] is present (rare).
 *   **Dialysis:** In case of renal failure.
 
 ### 8. Post-Mortem Appearances (Autopsy Findings)
@@ -103,7 +100,7 @@ Occurs due to chronic absorption (historically in surgeons using carbolic spray 
 *   **Smell:** Distinct phenolic odor from the body/cavities.
 
 **Internal:**
-*   **[[Leathery Stomach]]:** The gastric mucosa is tough, white/grey, corrugated, and feels like leather (hardened). It may show areas of necrosis.
+*   **Leathery Stomach:** The gastric mucosa is tough, white/grey, corrugated, and feels like leather (hardened). It may show areas of necrosis.
 *   **Intestines:** Usually spared (pyloric spasm prevents entry), but if entered, appear similar to the stomach.
 *   **Kidneys:** Swollen, congested, showing acute tubular necrosis.
 *   **Lungs:** Pulmonary edema and congestion.
@@ -121,4 +118,41 @@ Occurs due to chronic absorption (historically in surgeons using carbolic spray 
 6.  **Vitriolage:** Can be used for throwing (acid attacks), though less common than sulfuric acid.
 
 ---
-**Previous:** [[Nitric Acid and Hydrochloric Acid]]  **Next:** [[Oxalic Acid]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

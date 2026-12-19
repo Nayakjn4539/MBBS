@@ -1,23 +1,23 @@
 ---
 status: pending
-tags: [trachea, anatomy, tracheal_stenosis, stridor, subglottic_stenosis, tracheostomy, ENT, laryngotracheal_reconstruction, Myer_Cotton_grading, airway_management]
+tags: []
 subject: ENT
 topic: Trachea
 up: 142
 ---
 
-# [[Trachea]] > Anatomy and Stenosis of Trachea
+# Anatomy and Stenosis of Trachea
 
 ### Anatomy of Trachea
 
 **Structure and Dimensions**
-The [[trachea]] (windpipe) is a cartilaginous and membranous tube that acts as a conduit for air between the larynx and the bronchi.
-*   **Extent:** Extends from the lower border of the [[cricoid cartilage]] (level of C6 vertebra) to the [[carina]] (bifurcation) at the level of the upper border of the T5 vertebra (T4 in cadavers).
+The trachea (windpipe) is a cartilaginous and membranous tube that acts as a conduit for air between the larynx and the bronchi.
+*   **Extent:** Extends from the lower border of the cricoid cartilage (level of C6 vertebra) to the carina (bifurcation) at the level of the upper border of the T5 vertebra (T4 in cadavers).
 *   **Length:** Approximately 10–12 cm in adults.
 *   **Diameter:** 2–2.5 cm (narrower in females and children).
 *   **Composition:**
     *   **Cartilage:** Consists of 16–20 C-shaped hyaline cartilages.
-    *   **Posterior Wall:** The cartilages are deficient posteriorly. This gap is bridged by a fibrous membrane and smooth muscle fibers known as the [[trachealis muscle]].
+    *   **Posterior Wall:** The cartilages are deficient posteriorly. This gap is bridged by a fibrous membrane and smooth muscle fibers known as the trachealis muscle.
     *   **Lining:** Lined by pseudostratified ciliated columnar epithelium (respiratory epithelium).
 
 > [!warning] Diagram Alert
@@ -28,15 +28,15 @@ The relations are critical for safe performance of [[tracheostomy]] and thyroid 
 
 *   **Cervical Trachea Relations:**
     *   **Anterior:**
-        *   [[Strap muscles]] (sternohyoid and sternothyroid).
+        *   Strap muscles (sternohyoid and sternothyroid).
         *   **Thyroid Isthmus:** Crosses the 2nd, 3rd, and 4th tracheal rings.
         *   Inferior thyroid veins and anterior jugular veins.
     *   **Lateral:**
         *   Lobes of the [[thyroid gland]] (down to the 6th ring).
         *   Common carotid artery and internal jugular vein (within the carotid sheath).
     *   **Posterior:**
-        *   [[Esophagus]].
-        *   [[Recurrent laryngeal nerve]] (RLN): Runs in the tracheoesophageal groove.
+        *   Esophagus.
+        *   Recurrent laryngeal nerve (RLN): Runs in the tracheoesophageal groove.
 
 *   **Thoracic Trachea Relations:**
     *   **Anterior:** Manubrium sterni, thymus remnants, left brachiocephalic vein, arch of aorta.
@@ -45,9 +45,9 @@ The relations are critical for safe performance of [[tracheostomy]] and thyroid 
     *   **Lateral (Left):** Arch of aorta, left common carotid, left subclavian arteries, left recurrent laryngeal nerve.
 
 **Blood and Nerve Supply**
-*   **Arterial Supply:** Primarily the [[inferior thyroid artery]]. The lower trachea also receives supply from bronchial arteries.
-*   **Venous Drainage:** Into the [[thyroid venous plexus]] and inferior thyroid veins.
-*   **Nerve Supply:** Parasympathetic fibers from the [[recurrent laryngeal nerve]] (Vagus) and sympathetic fibers from the sympathetic chain.
+*   **Arterial Supply:** Primarily the inferior thyroid artery. The lower trachea also receives supply from bronchial arteries.
+*   **Venous Drainage:** Into the thyroid venous plexus and inferior thyroid veins.
+*   **Nerve Supply:** Parasympathetic fibers from the recurrent laryngeal nerve (Vagus) and sympathetic fibers from the sympathetic chain.
 *   **Lymphatic Drainage:** Pre-tracheal, paratracheal, and tracheobronchial lymph nodes.
 
 **Clinical Anatomy**
@@ -67,8 +67,8 @@ Narrowing of the tracheal lumen. It is often discussed in conjunction with subgl
         *   **Prolonged Intubation:** High cuff pressure causes ischemic necrosis of tracheal mucosa, leading to fibrosis and scarring.
         *   **Tracheostomy:** High tracheostomy (through 1st ring) or cricothyroidotomy can cause subglottic stenosis. Tip of the tube can erode the tracheal wall.
     *   **External Trauma:** Blunt or penetrating neck injuries (fracture of laryngeal framework).
-    *   **Infection:** Bacterial tracheitis, [[Scleroma]], Diphtheria, Tuberculosis.
-    *   **Inflammatory/Granulomatous:** [[Wegener's granulomatosis]] (Granulomatosis with polyangiitis), Sarcoidosis, Relapsing polychondritis.
+    *   **Infection:** Bacterial tracheitis, Scleroma, Diphtheria, Tuberculosis.
+    *   **Inflammatory/Granulomatous:** [[Giant Cell Arteritis|Wegener's granulomatosis]] (Granulomatosis with polyangiitis), Sarcoidosis, Relapsing polychondritis.
     *   **Neoplastic:** Benign or malignant tumors causing intrinsic obstruction or extrinsic compression.
 *   **Congenital:**
     *   Complete tracheal rings, tracheal webs, or tracheal atresia.
@@ -113,7 +113,7 @@ Treatment depends on the grade, length, and maturity of the stenosis (soft/evolv
     *   **Dilation:** Balloon dilation or bougie dilation.
     *   **Laser Excision:** CO2 laser used to make radial cuts in the stenosis.
     *   **Adjuvants:** Topical application of [[Mitomycin C]] to prevent re-scarring/fibrosis.
-    *   **Stenting:** Insertion of silicone stents or [[Montgomery T-tube]] to maintain patency.
+    *   **Stenting:** Insertion of silicone stents or Montgomery T-tube to maintain patency.
 
 3.  **Open Surgical Management (For mature, severe, or long-segment stenosis):**
     *   **Laryngotracheal Reconstruction (LTR):** Expansion of the airway using cartilage grafts (costal or auricular) placed anteriorly and/or posteriorly after splitting the cricoid/trachea.
@@ -124,4 +124,41 @@ Treatment depends on the grade, length, and maturity of the stenosis (soft/evolv
 > **Prevention is key.** Use high-volume, low-pressure cuffs on endotracheal/tracheostomy tubes and avoid high tracheostomy (1st ring) to prevent ischemic necrosis and subsequent stenosis.
 
 ---
-**Previous:** [[Surgical Equipments for Larynx and their Uses]]  **Next:** [[Foreign Bodies in Airway]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

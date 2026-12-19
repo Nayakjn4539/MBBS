@@ -1,14 +1,11 @@
 ---
 status: pending
-tags: [AluminiumPhosphide, Celphos, AgriculturalPoisons, Toxicology, Phosphine, ForensicMedicine, SuicidalPoison, CytochromeOxidase]
+tags: []
 subject: Forensic Medicine
 topic: Agricultural Poisons
 up: 241
 ---
-
-# [[Agricultural Poisons]] > Aluminium Phosphide
-
-### Aluminium Phosphide (Celphos)
+# Aluminium Phosphide (Celphos)
 
 **Aluminium Phosphide** (AlP) is a solid fumigant pesticide, widely used as a grain preservative (wheat, rice) in Northern India. It is currently one of the most common suicidal poisons in India due to its low cost, easy availability, and high toxicity.
 
@@ -18,17 +15,17 @@ up: 241
 *   **Appearance:** Available as greenish-grey or dark brown tablets (3g each) or pellets.
 *   **Composition:** Each 3g tablet contains 56% Aluminium Phosphide and 44% Carbamate/Ammonium Carbonate.
     *   *Note:* Ammonium carbonate releases **Ammonia** and $CO_2$ to prevent spontaneous combustion/explosion of the gas.
-*   **Smell:** Typical [[Garlic]] or **Decaying Fish** odour due to impurities (acetylene/diphosphines). Pure phosphine is odourless.
+*   **Smell:** Typical Garlic or **Decaying Fish** odour due to impurities (acetylene/diphosphines). Pure phosphine is odourless.
 
 #### Mechanism of Action
-When AlP comes in contact with moisture (in air) or Hydrochloric acid (in the stomach), it liberates **[[Phosphine]] gas ($PH_3$)**.
+When AlP comes in contact with moisture (in air) or Hydrochloric acid (in the stomach), it liberates **Phosphine gas ($PH_3$)**.
 
 **Chemical Reaction:**
 $AlP + 3HCl \rightarrow AlCl_3 + PH_3 \uparrow$
 $AlP + 3H_2O \rightarrow Al(OH)_3 + PH_3 \uparrow$
 
 **Pathophysiology:**
-1.  **Cytotoxic Action:** Phosphine is a protoplasmic poison. It inhibits **[[Cytochrome c oxidase]]** (Complex IV) in the mitochondrial electron transport chain.
+1.  **Cytotoxic Action:** Phosphine is a protoplasmic poison. It inhibits **Cytochrome c oxidase** (Complex IV) in the mitochondrial electron transport chain.
 2.  **Energy Crisis:** This leads to inhibition of oxidative phosphorylation $\rightarrow$ Cellular hypoxia $\rightarrow$ Anaerobic metabolism $\rightarrow$ Lactic acidosis.
 3.  **Free Radical Injury:** Induction of oxidative stress and free radicals (Superoxide dismutase inhibition).
 4.  **Target Organs:** Heart (Toxic myocarditis), Lungs, and Blood vessels.
@@ -46,7 +43,7 @@ Symptoms usually appear within 15-30 minutes of ingestion.
 *   Thirst and salivation.
 
 **2. Cardiovascular (Major cause of death):**
-*   **Refractory [[Hypotension]]/Shock:** Unresponsive to fluids (Cardinal sign).
+*   **Refractory Hypotension/Shock:** Unresponsive to fluids (Cardinal sign).
 *   **Toxic Myocarditis:** Chest pain, palpitations.
 *   **ECG Changes:** ST-T changes, bundle branch blocks, atrial fibrillation, ventricular tachycardia, and ventricular fibrillation.
 
@@ -73,7 +70,7 @@ Symptoms usually appear within 15-30 minutes of ingestion.
 #### Diagnosis (Bedside Test)
 **Silver Nitrate Test:**
 1.  Take 5 ml of gastric aspirate in a test tube.
-2.  Place a filter paper impregnated with 0.1 N [[Silver Nitrate]] over the mouth of the test tube.
+2.  Place a filter paper impregnated with 0.1 N Silver Nitrate over the mouth of the test tube.
 3.  Heat the tube gently at 50°C for 15-20 minutes.
 4.  **Result:** If Phosphine is present, the paper turns **Black** (due to reduction of silver nitrate to metallic silver).
 
@@ -87,12 +84,12 @@ There is **NO specific antidote**. Management is aggressive and supportive.
 
 **2. Decontamination:**
 *   **Gastric Lavage:**
-    *   Use **[[Potassium Permanganate]]** (1:10,000) or Potassium Permanganate + Sodium Bicarbonate. This oxidizes toxic phosphine to non-toxic phosphate.
+    *   Use **Potassium Permanganate** (1:10,000) or Potassium Permanganate + Sodium Bicarbonate. This oxidizes toxic phosphine to non-toxic phosphate.
     *   **Coconut Oil / Liquid Paraffin:** Lavage with oil or leaving oil in the stomach helps inhibit phosphine release and reduces absorption (physiochemical barrier).
     *   *Warning:* **Avoid plain water** for lavage as it accelerates phosphine production.
 
 **3. Specific/Adjuvant Therapy:**
-*   **[[Magnesium Sulphate]]:** Used to manage arrhythmias and stabilize cell membranes (combat free radical damage).
+*   **Magnesium Sulphate:** Used to manage arrhythmias and stabilize cell membranes (combat free radical damage).
     *   *Dose:* 1g IV stat, followed by 1g IV every hour for 3 hours, then 1g every 6 hours for 5-7 days.
 *   **Acidosis Correction:** IV Sodium Bicarbonate for severe metabolic acidosis.
 *   **N-Acetylcysteine:** Antioxidant role.
@@ -122,4 +119,41 @@ There is **NO specific antidote**. Management is aggressive and supportive.
 > Flowchart showing chemical reaction of AlP with H2O releasing PH3 and its subsequent block of Cytochrome Oxidase leading to cell death
 
 ---
-**Previous:** [[Carbamates and Organochlorines]]  **Next:** [[Bacterial Food Poisoning]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

@@ -6,18 +6,16 @@ topic: Upper Limb
 up: 38
 ---
 
-# [[Upper Limb]] > Complications of Supracondylar Fracture
-
 # Complications of Supracondylar Fracture of Humerus
 
-The complications of [[supracondylar fracture]] of the humerus can be broadly classified based on the time of onset into **Immediate**, **Early**, and **Late** complications. This fracture is notorious for severe complications if not managed promptly and accurately.
+The complications of supracondylar fracture of the humerus can be broadly classified based on the time of onset into **Immediate**, **Early**, and **Late** complications. This fracture is notorious for severe complications if not managed promptly and accurately.
 
 ## 1. Immediate Complications (At the time of injury)
 
 These occur due to the sharp proximal fragment of the humerus damaging surrounding structures.
 
 ### A. Vascular Injury
-*   **Structure Involved:** [[Brachial artery]].
+*   **Structure Involved:** Brachial artery.
 *   **Incidence:** Occurs in approximately 1% of cases, though vasospasm is more common.
 *   **Mechanism:** The sharp anterior spike of the proximal fragment (in extension type fractures) pierces or compresses the artery.
 *   **Clinical Presentation:**
@@ -30,10 +28,10 @@ Nerve injuries are common (approx. 10-15%) but are usually **neuropraxia** (tran
 
 | Type of Fracture | Most Common Nerve Injured |
 | :--- | :--- |
-| **Extension Type (Overall)** | [[Anterior Interosseous Nerve]] (Branch of Median Nerve) |
-| **Extension Type (Posterolateral displacement)** | [[Median Nerve]] |
-| **Extension Type (Posteromedial displacement)** | [[Radial Nerve]] |
-| **Flexion Type** | [[Ulnar Nerve]] |
+| **Extension Type (Overall)** | Anterior Interosseous Nerve (Branch of Median Nerve) |
+| **Extension Type (Posterolateral displacement)** | [[Examination of Peripheral Nerves\|Median Nerve]] |
+| **Extension Type (Posteromedial displacement)** | Radial Nerve |
+| **Flexion Type** | Ulnar Nerve |
 
 **Clinical Testing for Nerve Injuries:**
 *   **Anterior Interosseous Nerve (AIN):** Ask the patient to make an 'OK' sign. Inability to flex the IP joint of the thumb and DIP joint of the index finger indicates injury (Pointign Index).
@@ -89,7 +87,7 @@ This is the **most common complication** of supracondylar fractures (approx. 30-
 
 ### B. Myositis Ossificans
 *   **Definition:** Heterotopic ossification (formation of bone) within the muscle.
-*   **Common Site:** [[Brachialis]] muscle.
+*   **Common Site:** Brachialis muscle.
 *   **Risk Factors:**
     *   Massage of the elbow (strictly contraindicated).
     *   Forceful passive mobilization.
@@ -100,7 +98,7 @@ This is the **most common complication** of supracondylar fractures (approx. 30-
 
 ### C. Volkmann’s Ischemic Contracture (VIC)
 The sequel to untreated compartment syndrome. Muscle tissue is replaced by fibrous tissue.
-*   **Affected Muscles:** [[Flexor Digitorum Profundus]] (FDP) and [[Flexor Pollicis Longus]] (FPL) are most commonly affected.
+*   **Affected Muscles:** Flexor Digitorum Profundus (FDP) and Flexor Pollicis Longus (FPL) are most commonly affected.
 *   **Deformity:** Claw hand deformity, stiff wrist.
 *   **Treatment:**
     *   **Mild:** Turnbuckle splinting, physiotherapy.
@@ -143,8 +141,43 @@ The sequel to untreated compartment syndrome. Muscle tissue is replaced by fibro
 *   **I**nternal rotation
 *   **M**alunion
 
----
-tags: #supracondylar_fracture #cubitus_varus #volkmann_ischemia #compartment_syndrome #myositis_ossificans #nerve_injury #orthopedics_trauma
 
 ---
-**Previous:** [[Supracondylar Fracture of Humerus]]  **Next:** [[Intercondylar Fracture of Humerus]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

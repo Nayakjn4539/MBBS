@@ -1,12 +1,10 @@
 ---
 status: pending
-tags: [sudden_death, thanatology, autopsy, forensic_pathology, medicolegal_autopsy]
+tags: []
 subject: Forensic Medicine
 topic: Thanatology
 up: 49
 ---
-
-# [[Thanatology]] > sudden death
 
 ### **Sudden Death**
 
@@ -28,7 +26,7 @@ This is the most common system involved.
 *   **Hypertensive Heart Disease:** Left ventricular hypertrophy.
 *   **Cardiomyopathies:** Hypertrophic Obstructive Cardiomyopathy (HOCM) is a frequent cause in young athletes.
 *   **Valvular Lesions:** Aortic stenosis, syphilitic aortitis.
-*   **Aortic Aneurysm:** Rupture of a dissecting aneurysm leading to [[Cardiac Tamponade]].
+*   **Aortic Aneurysm:** Rupture of a dissecting aneurysm leading to Cardiac Tamponade.
 *   **Brugada Syndrome:** A genetic disorder (mutation in SCN5A gene) causing sudden nocturnal death due to ventricular fibrillation, common in young apparently healthy males (especially of Mongoloid origin).
 
 #### **2. Central Nervous System (CNS)**
@@ -86,7 +84,7 @@ All cases of sudden death are presumed **unnatural** until proven otherwise. It 
 **2. Duties of the Doctor:**
 *   **DO NOT** issue a death certificate if the cause is unknown or if the death was sudden and unexpected, even if the patient was under treatment for a chronic illness but the death was not anticipated at that moment.
 *   Inform the police immediately.
-*   The body must be sent for a **Medicolegal [[Autopsy]]** to determine the exact cause of death and rule out homicide/suicide.
+*   The body must be sent for a **Medicolegal Autopsy** to determine the exact cause of death and rule out homicide/suicide.
 
 **3. Insurance Claims:**
 Sudden death often involves large insurance claims or double indemnity (accidental death benefits). The autopsy establishes if the death was natural or accidental.
@@ -112,4 +110,41 @@ If death occurred during work (e.g., myocardial infarction precipitated by stres
 *   **H**ypertension
 
 ---
-**Previous:** [[Suspended Animation]]  **Next:** [[immmediate changes after death]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

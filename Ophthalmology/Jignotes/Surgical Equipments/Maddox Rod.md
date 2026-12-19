@@ -1,24 +1,22 @@
 ---
 status: pending
-tags: [Maddox_Rod, Strabismus, Heterophoria, Diplopia, Macular_Function_Test, Ophthalmology_Instruments]
+tags: []
 subject: Ophthalmology
 topic: Surgical Equipments
 up: 288
 ---
 
-# [[Surgical Equipments]] > Maddox Rod
-
 # Maddox Rod
 
 ### Definition and Introduction
-The **Maddox Rod** is an essential handheld ophthalmic instrument utilized primarily for the diagnosis and measurement of [[Heterophoria]] (latent squint) and [[Heterotropia]] (manifest squint). It is a subjective test that relies on the patient's response to dissimilar images presented to each eye.
+The **Maddox Rod** is an essential handheld ophthalmic instrument utilized primarily for the diagnosis and measurement of [[Heterophoria]] (latent squint) and Heterotropia (manifest squint). It is a subjective test that relies on the patient's response to dissimilar images presented to each eye.
 
 ### Optical Principle
 *   **Refraction by Cylinders:** The device consists of a series of red or colorless parallel high-power **planoconvex cylindrical lenses** (glass rods) mounted in a frame or disc.
 *   **Image Formation:** When a point source of light passes through a cylindrical lens, rays are converged in the meridian of curvature but pass undeviated along the axis. Consequently, a point source of light is converted into a **linear streak (line) of light** oriented **perpendicular** to the axis of the cylinder.
     *   **Vertical Axis** $\rightarrow$ Horizontal Line.
     *   **Horizontal Axis** $\rightarrow$ Vertical Line.
-*   **Dissociation of Eyes:** The fundamental principle is **dissociation**. By presenting a point of light to one eye and a red streak to the other, the images are so dissimilar that the brain cannot fuse them. This disrupts the **fusion reflex**, allowing the eyes to assume their position of rest, thereby unmasking any latent deviation ([[Heterophoria]]).
+*   **Dissociation of Eyes:** The fundamental principle is **dissociation**. By presenting a point of light to one eye and a red streak to the other, the images are so dissimilar that the brain cannot fuse them. This disrupts the **fusion reflex**, allowing the eyes to assume their position of rest, thereby unmasking any latent deviation (Heterophoria).
 
 > [!warning] Diagram Alert
 > Drawing of a Maddox rod showing parallel red cylinders and the optical principle converting a point light source into a perpendicular focal line
@@ -68,11 +66,48 @@ Used to detect **Cyclotropia** (Torsional deviation).
 *   **Setup:** A red Maddox rod is placed before the right eye and a white (or different color) Maddox rod before the left eye.
 *   **Orientation:** Both rods are placed vertically in a trial frame to produce two horizontal lines.
 *   **Procedure:** The patient is asked if the lines are parallel. If tilted, the patient (or examiner) rotates the rod until the lines appear parallel.
-*   **Result:** The degree of rotation required indicates the amount of [[Cyclophoria]] or [[Cyclotropia]].
+*   **Result:** The degree of rotation required indicates the amount of Cyclophoria or Cyclotropia.
 
 ### Clinical Implications
-*   **Macular Function:** In patients with dense [[Cataract]] where the fundus cannot be visualized, the Maddox Rod serves as an **Entoptic phenomenon** test. If the patient sees a fragmented or broken line, it suggests [[Macular Disease]] or [[Amblyopia]] rather than a simple opacity.
+*   **Macular Function:** In patients with dense Cataract where the fundus cannot be visualized, the Maddox Rod serves as an **Entoptic phenomenon** test. If the patient sees a fragmented or broken line, it suggests Macular Disease or [[Amblyopia]] rather than a simple opacity.
 *   **Latent Squint:** It is one of the most reliable tests for **decompensated phoria**. However, because it completely dissociates the eyes, it measures the *total* deviation (latent + manifest), which may sometimes be larger than what is seen on the cover test.
 
 ---
-**Previous:** [[Jackson’s Cross Cylinder]]  **Next:** [[Foreign Body Spud and Needle]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

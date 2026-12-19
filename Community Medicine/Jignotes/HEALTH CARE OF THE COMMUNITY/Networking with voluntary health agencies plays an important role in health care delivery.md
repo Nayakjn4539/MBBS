@@ -1,12 +1,12 @@
 ---
 status: pending
-tags: [VoluntaryHealthAgencies, CommunityMedicine, HealthCareDelivery, NGOs, IndianRedCross, PublicHealthAdministration]
+tags: []
 subject: Community Medicine
 topic: HEALTH CARE OF THE COMMUNITY
 up: 449
 ---
 
-# [[HEALTH CARE OF THE COMMUNITY]] > Networking with voluntary health agencies plays an important role in health care delivery
+# Networking with voluntary health agencies plays an important role in health care delivery
 
 ### **Networking with Voluntary Health Agencies in Health Care Delivery**
 
@@ -42,7 +42,7 @@ Networking allows the public health sector to leverage the unique strengths of V
 
 4.  **Demonstration**
     *   VHAs often set up experimental projects to prove efficacy.
-    *   *Example:* The **Rockefeller Foundation** demonstrated the use of [[bore hole latrines]] to solve the problem of [[hookworm]] in India. This later became an essential part of the government's environmental sanitation program.
+    *   *Example:* The **Rockefeller Foundation** demonstrated the use of bore hole latrines to solve the problem of hookworm in India. This later became an essential part of the government's environmental sanitation program.
 
 5.  **Guarding the Work of Government Agencies**
     *   VHAs act as a "watchdog" or critic.
@@ -71,12 +71,12 @@ Networking involves coordination with specific agencies for specific diseases or
 
 | Agency Name | Area of Focus / Function |
 | :--- | :--- |
-| **[[Indian Red Cross Society]]** (Est. 1920) | Disaster relief, blood banks, maternal & child welfare, first aid. |
-| **[[Hind Kusht Nivaran Sangh]]** | Leprosy control, health education, rehabilitation of leprosy patients. |
-| **[[Tuberculosis Association of India]]** | Organizes TB Seal Campaign, trains doctors/health visitors, supports sanatoriums. |
-| **[[Family Planning Association of India]]** | Propagating family planning, running clinics, training personnel. |
-| **[[Bharat Sevak Samaj]]** | Sanitation improvements in villages, helping people achieve health through own actions. |
-| **[[Central Social Welfare Board]]** | Focus on women and children welfare, family and child welfare services in rural areas. |
+| **Indian Red Cross Society** (Est. 1920) | Disaster relief, blood banks, maternal & child welfare, first aid. |
+| **[[Voluntary Health Agency\|Hind Kusht Nivaran Sangh]]** | Leprosy control, health education, rehabilitation of leprosy patients. |
+| **Tuberculosis Association of India** | Organizes TB Seal Campaign, trains doctors/health visitors, supports sanatoriums. |
+| **Family Planning Association of India** | Propagating family planning, running clinics, training personnel. |
+| **Bharat Sevak Samaj** | Sanitation improvements in villages, helping people achieve health through own actions. |
+| **Central Social Welfare Board** | Focus on women and children welfare, family and child welfare services in rural areas. |
 | **The Kasturba Memorial Fund** | Improving the lot of women in villages (Gram Sevikas). |
 | **All India Blind Relief Society** | Organizes eye relief camps. |
 
@@ -89,4 +89,41 @@ Networking involves coordination with specific agencies for specific diseases or
 *   **Rehabilitation:** For chronic conditions (e.g., mental retardation, physical handicap), medical therapy is insufficient. Networking with agencies like the **Indian Council for Child Welfare** ensures social rehabilitation.
 
 ---
-**Previous:** [[Accessibility can't be equated with acceptability of health services]]  **Next:** [[Enumerate types of family. Describe the stages of family cycle. Discuss the role of family in health]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

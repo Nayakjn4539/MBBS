@@ -1,20 +1,20 @@
 ---
 status: pending
-tags: [Measles, Immunization, VitaminA, CommunicableDiseases, PublicHealth, VaccinationSchedule, OutbreakControl]
+tags: []
 subject: Community Medicine
 topic: COMMUNICABLE DISEASES
 up: 86
 ---
 
-# [[COMMUNICABLE DISEASES]] > Control measures for measles
+# Control measures for measles
 
 The control of [[Measles]] relies on a multi-pronged approach focusing on breaking the chain of transmission, protecting the susceptible host, and managing cases to prevent complications.
 
 ### **1. Active Immunization (Vaccination)**
-Vaccination is the cornerstone of measles control. The goal is to achieve an immunization coverage of over 95% to establish [[Herd Immunity]].
+Vaccination is the cornerstone of measles control. The goal is to achieve an immunization coverage of over 95% to establish [[Tetanus (General and Neonatal)|Herd Immunity]].
 
 *   **Vaccine Type:** Live Attenuated Vaccine (Freeze-dried).
-*   **Strains Used:** [[Edmonston-Zagreb strain]] (Most common in India), Moraten, or Schwarz strains.
+*   **Strains Used:** Edmonston-Zagreb strain (Most common in India), Moraten, or Schwarz strains.
 *   **Dose & Route:** 0.5 ml, Subcutaneous (SC).
 *   **Site:** Right upper arm.
 *   **Diluent:** Sterile Distilled Water (Must be used within 4 hours of reconstitution to prevent [[Toxic Shock Syndrome]]).
@@ -67,7 +67,7 @@ Speed is essential when managing susceptible contacts exposed to a case.
 
 2.  **Passive Immunization (Immunoglobulin):**
     *   Indicated for those for whom the vaccine is contraindicated (e.g., pregnant women, immunocompromised, infants <6 months).
-    *   **Agent:** Human Normal [[Immunoglobulin]] (Ig).
+    *   **Agent:** Human Normal Immunoglobulin (Ig).
     *   **Timing:** Must be given within **3-4 days** of exposure.
     *   **Dose:** 0.25 ml/kg body weight.
     *   *Note:* Do not give the vaccine until 8-12 weeks after administering Ig.
@@ -104,4 +104,41 @@ The WHO strategy for measles elimination involves three components:
 *   **S** - **S**afety (Cold chain maintenance).
 
 ---
-**Previous:** [[Measles vaccination]]  **Next:** [[Congenital Rubella syndrome]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

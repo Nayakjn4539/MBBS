@@ -1,12 +1,12 @@
 ---
 status: pending
-tags: [IMR, MMR, U5MR, MCH_Indicators, Preventive_Medicine, Biostatistics, Public_Health, Community_Medicine]
+tags: []
 subject: Community medicine - kpark
 topic: Preventive Medicine In Obstetrics, Paediatrics And Geriatrics
 up: 115
 ---
 
-# [[Preventive Medicine In Obstetrics, Paediatrics And Geriatrics]] > Indicators of MCH
+# Indicators of MCH
 
 ### **Indicators of Maternal and Child Health (MCH)**
 
@@ -16,7 +16,7 @@ Maternal and Child Health (MCH) status is assessed through measurements of morta
 
 ### **1. Infant Mortality Rate (IMR)**
 
-[[Infant Mortality Rate]] is universally regarded as the most sensitive indicator of the health status of a community, the level of living of people, and the effectiveness of MCH services.
+[[Indicators of Health\|Infant Mortality Rate]] is universally regarded as the most sensitive indicator of the health status of a community, the level of living of people, and the effectiveness of MCH services.
 
 *   **Definition:** The ratio of infant deaths (deaths under 1 year of age) registered in a given year to the total number of live births registered in the same year.
 *   **Formula:**
@@ -26,7 +26,7 @@ Maternal and Child Health (MCH) status is assessed through measurements of morta
     *   It measures the risk of dying during the first year of life.
     *   A high IMR suggests poor environmental sanitation, poor nutrition, and inadequate health services.
 *   **Principal Causes (India):**
-    *   [[Low Birth Weight]] (LBW) and Prematurity (Major contributor).
+    *   [[Perinatal Mortality Rate and Causes\|Low Birth Weight]] (LBW) and Prematurity (Major contributor).
     *   Respiratory infections.
     *   Diarrheal diseases.
     *   Congenital Malformations.
@@ -45,7 +45,7 @@ Maternal and Child Health (MCH) status is assessed through measurements of morta
 
 ### **2. Maternal Mortality Ratio (MMR)**
 
-[[Maternal Mortality Ratio]] measures the risk of women dying from "puerperal causes". It reflects the quality of maternity services and obstetric care.
+[[Community medicine - kpark/Jignotes/Preventive Medicine In Obstetrics, Paediatrics And Geriatrics/Maternal Mortality Rate|Maternal Mortality Rate]] measures the risk of women dying from "puerperal causes". It reflects the quality of maternity services and obstetric care.
 
 *   **Definition:** The death of a woman while pregnant or within 42 days of termination of pregnancy, irrespective of the duration and site of the pregnancy, from any cause related to or aggravated by the pregnancy or its management but **not** from accidental or incidental causes.
 *   **Formula:**
@@ -59,7 +59,7 @@ Maternal and Child Health (MCH) status is assessed through measurements of morta
     3.  **Hypertensive Disorders** (Eclampsia).
     4.  **Obstructed Labor**.
     5.  **Unsafe Abortion**.
-*   **Clinical Relevance:** [[Anemia]] is a major indirect cause contributing to maternal death, often aggravating hemorrhage and sepsis.
+*   **Clinical Relevance:** [[Definition and Classification of Anemia|Anemia]] is a major indirect cause contributing to maternal death, often aggravating hemorrhage and sepsis.
 
 > [!warning] Diagram Alert
 > Pie chart showing causes of Maternal Mortality in India: Hemorrhage (38%), Sepsis (11%), Hypertension (5%), Obstructed Labor (5%), Abortion (8%), Others (34%)
@@ -83,7 +83,7 @@ Also known as **Child Mortality Rate**, this is increasingly viewed as the most 
 *   **Significance:**
     *   **UNICEF** considers U5MR the **single best indicator** of social development and well-being, even better than GNP per capita.
     *   It reflects income, nutrition, health care, and basic education.
-    *   About 47% of under-5 deaths occur in the [[Neonatal period]] (first 28 days).
+    *   About 47% of under-5 deaths occur in the Neonatal period (first 28 days).
 *   **Leading Causes:**
     *   [[Pneumonia]] (Single largest killer).
     *   Preterm birth complications.
@@ -106,4 +106,41 @@ This is a derivative of the U5MR used to calculate the percentage of children wh
 $$Child Survival Rate = \frac{1000 - U5MR}{10}$$
 
 ---
-**Previous:** [[Growth and Development]]  **Next:** [[School Health Services]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

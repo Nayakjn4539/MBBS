@@ -1,22 +1,20 @@
 ---
 status: pending
-tags: [MedicalSociology, SocialPathology, FamilyHealth, SocialDeterminants, PublicHealth]
+tags: []
 subject: Community medicine - kpark
 topic: Medicine And Social Sciences
 up: 136
 ---
 
-# [[Medicine And Social Sciences]] > Sociology and Health
+# Sociology and Health
 
-### **Sociology and Health**
-
-**Sociology** is derived from the Latin word *socio* (society) and Greek word *logos* (science). It is the study of human relationships and human behavior for a better understanding of the pattern of human life. While psychology studies the individual, sociology studies the **group**.
+**Sociology** is derived from the Latin word *socio* (society) and Greek word *logos* (science). ==It is the study of human relationships and human behavior for a better understanding of the pattern of human life==. While psychology studies the individual, sociology studies the **group**.
 
 ### **Medical Sociology**
 Medical sociology is a specialized branch that applies sociological concepts to health and disease. It was first proposed by **Charles McIntire** in 1894.
 
 It is defined as the professional endeavor devoted to:
-*   [[Social Epidemiology]]
+*   Social Epidemiology
 *   Study of cultural factors and social relations in connection with illness.
 *   Social principles in medical organization and treatment.
 
@@ -34,12 +32,12 @@ It is defined as the professional endeavor devoted to:
 
 | Concept | Definition/Description |
 | :--- | :--- |
-| **[[Society]]** | A group of individuals who have organized themselves and follow a given way of life. The outstanding feature is a **system of social relationships**. |
-| **[[Community]]** | A social group determined by geographical boundaries and/or common values and interests. Members know and interact with each other. |
+| **Society** | A group of individuals who have organized themselves and follow a given way of life. The outstanding feature is a **system of social relationships**. |
+| **Community** | A social group determined by geographical boundaries and/or common values and interests. Members know and interact with each other. |
 | **Social Structure** | The pattern of inter-relations between persons. It includes institutions, groups, and status hierarchy (comparable to Anatomy). |
 | **Social Organization** | How the structure functions (comparable to Physiology). |
-| **[[Socialization]]** | The process by which an individual gradually acquires culture and becomes a member of a social group. |
-| **[[Socialized Medicine]]** | Provision of medical service and education by the State, but the program is operated/regulated by **professional groups** rather than the government. |
+| **Socialization** | The process by which an individual gradually acquires culture and becomes a member of a social group. |
+| **Socialized Medicine** | Provision of medical service and education by the State, but the program is operated/regulated by **professional groups** rather than the government. |
 | **State Medicine** | Provision of free medical services to the people at government expense (controlled by the government). |
 | **Customs** | Technically divided into **Folkways** (right way of doing things) and **Mores** (stringent customs, e.g., taboos). |
 | **Acculturation** | "Culture Contact" or mixing of two cultures (e.g., through trade, education). |
@@ -108,7 +106,44 @@ Culture is "learned behavior which has been socially acquired".
 ### **Clinical Relevance**
 *   **Doctor-Patient Relationship:** A successful doctor must communicate on an emotional, cultural, and intellectual plane.
 *   **Compliance:** Understanding the social structure and family dynamics improves patient compliance with treatment (e.g., DOTS in TB).
-*   **[[Medical Social Worker]]:** A professional who helps sick people by using the patient's capabilities and community resources to solve personal/social adjustments related to illness.
+*   **Medical Social Worker:** A professional who helps sick people by using the patient's capabilities and community resources to solve personal/social adjustments related to illness.
 
 ---
-**Previous:** [[Food Adulteration and FSSAI]]  **Next:** [[Family]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

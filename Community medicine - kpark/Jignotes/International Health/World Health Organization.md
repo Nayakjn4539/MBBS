@@ -1,16 +1,13 @@
 ---
-status: pending
-tags: [WHO, InternationalHealth, PublicHealth, MedicalOrganizations, SEARO, WorldHealthAssembly, ICD, PrimaryHealthCare]
+status: Exam2
+tags: []
 subject: Community medicine - kpark
 topic: International Health
 up: 187
 ---
 
-# [[International Health]] > World Health Organization
-
-### World Health Organization (WHO)
-
-**Definition:** The [[World Health Organization (WHO)]] is a specialized, non-political health agency of the United Nations.
+# World Health Organization
+The World Health Organization (WHO) is a specialized, non-political health agency of the United Nations.
 
 *   **Constitution Came into Force:** **7th April 1948**. This date is celebrated annually as [[World Health Day]].
 *   **Headquarters:** **Geneva**, Switzerland.
@@ -32,7 +29,7 @@ The WHO consists of three principal organs:
     *   Reviews the work of the past year.
     *   Approves the budget for the following year.
     *   Elects Member States to designate persons to serve on the Executive Board.
-    *   Appoints the [[Director-General]] (on nomination by the Executive Board).
+    *   Appoints the Director-General (on nomination by the Executive Board).
 
 #### 2. The Executive Board
 *   **Composition:** Consists of **34 members** technically qualified in the field of health.
@@ -102,7 +99,7 @@ The first constitutional function is to act as the **directing and coordinating 
 
 #### 3. Family Health
 *   Improvement of quality of life of the family as a unit.
-*   Focus areas: [[Maternal and Child Health (MCH)]], Human reproduction, Nutrition, and Health Education.
+*   Focus areas: [[Indicators of Health\|Maternal and Child Health (MCH)]], Human reproduction, Nutrition, and Health Education.
 
 #### 4. Environmental Health
 *   Advising on basic sanitary services and safe water supply (**Water for All**).
@@ -111,7 +108,7 @@ The first constitutional function is to act as the **directing and coordinating 
 
 #### 5. Health Statistics and Standards
 *   Dissemination of morbidity and mortality statistics.
-*   Publication of the **International Classification of Diseases ([[ICD]])**. (Current version: ICD-11).
+*   Publication of the **International Classification of Diseases (ICD)**. (Current version: ICD-11).
 *   Standardization of diagnostic procedures and biological products (vaccines, sera, drugs).
 *   Publication of the **International Pharmacopoeia**.
 
@@ -133,7 +130,44 @@ The first constitutional function is to act as the **directing and coordinating 
 ### Public Health Relevance
 *   **Pandemic Response:** WHO plays a critical role in declaring a **Public Health Emergency of International Concern (PHEIC)** (e.g., COVID-19, Ebola) and coordinating the global response.
 *   **Standard Setting:** The definitions (e.g., Blindness, Live Birth) and standards (e.g., Drinking water quality, Growth charts) set by WHO are followed by national health programs in India.
-*   **Country Support:** WHO provides technical support to the Government of India for programs like [[National Tuberculosis Elimination Programme]] (NTEP) and [[National Vector Borne Disease Control Programme]] (NVBDCP).
+*   **Country Support:** WHO provides technical support to the Government of India for programs like [[National Tuberculosis Elimination Program\|National Tuberculosis Elimination Programme]] (NTEP) and [[National Vector Borne Disease Control Program - Malaria\|National Vector Borne Disease Control Programme]] (NVBDCP).
 
 ---
-**Previous:** [[Job Responsibilities of Health Workers]]  **Next:** [[UNICEF and Other Agencies]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

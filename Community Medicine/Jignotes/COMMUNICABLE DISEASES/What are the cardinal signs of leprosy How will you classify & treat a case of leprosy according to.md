@@ -1,12 +1,12 @@
 ---
 status: pending
-tags: [leprosy, NLEP, MDT, communicable_diseases, dermatology, public_health]
+tags: []
 subject: Community Medicine
 topic: COMMUNICABLE DISEASES
 up: 187
 ---
 
-# [[COMMUNICABLE DISEASES]] > What are the cardinal signs of leprosy? How will you classify & treat a case of leprosy according to NLEP guidelines? What are the important complications of leprosy?
+# What are the cardinal signs of leprosy? How will you classify & treat a case of leprosy according to NLEP guidelines? What are the important complications of leprosy?
 
 ### Cardinal Signs of Leprosy
 
@@ -14,7 +14,7 @@ Diagnosis of [[Leprosy]] (Hansen's Disease) is primarily clinical. For a confirm
 
 1.  **Hypopigmented or Reddish Skin Lesions:** These patches must show a **definite loss of sensation** (anesthesia or hypoesthesia). The earliest sensation lost is usually temperature, followed by light touch and pain.
 2.  **Thickened Peripheral Nerves:** Enlargement or thickening of peripheral nerve trunks (like the ulnar or lateral popliteal nerves) accompanied by **loss of sensation** and/or **muscle weakness/paralysis** in the area supplied by that nerve.
-3.  **Acid-Fast Bacilli (AFB):** Demonstration of *Mycobacterium leprae* in [[Slit Skin Smears]] or skin biopsy.
+3.  **Acid-Fast Bacilli (AFB):** Demonstration of *Mycobacterium leprae* in Slit Skin Smears or skin biopsy.
 
 > **Clinical Relevance:** A skin patch without sensory loss is *not* leprosy. Itches or painful patches are generally not leprosy.
 
@@ -76,7 +76,7 @@ Complications arise due to nerve damage, immunological reactions, or infiltratio
 
 #### 1. Deformities and Disabilities
 These are the hallmarks of neglected leprosy, primarily caused by nerve damage.
-*   **Face:** [[Facies Leonina]] (lion face due to infiltration), sagging face (facial nerve palsy), loss of eyebrows (madarosis), depressed/saddle nose.
+*   **Face:** Facies Leonina (lion face due to infiltration), sagging face (facial nerve palsy), loss of eyebrows (madarosis), depressed/saddle nose.
 *   **Hands:**
     *   **Ulnar Nerve:** **Claw Hand** (partial or total).
     *   **Median Nerve:** Ape thumb/hand (inability to oppose thumb).
@@ -113,7 +113,43 @@ These are acute inflammatory episodes occurring during the chronic course of the
 
 **Important:** **Never stop MDT** during a lepra reaction.
 
----
 
 ---
-**Previous:** [[A case of dog bite has reported to your health centre. How will you categorize the dog bite injury D]]  **Next:** [[There has been a report of deaths owing to Dengue in your district Hospital. How will you manage the]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

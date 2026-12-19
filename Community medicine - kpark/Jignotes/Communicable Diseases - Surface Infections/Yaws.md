@@ -1,12 +1,11 @@
 ---
 status: pending
-tags: [Yaws, Treponema_pertenue, Eradication_Strategies, Communicable_Diseases, Surface_Infections]
+tags: []
 subject: Community medicine - kpark
 topic: Communicable Diseases - Surface Infections
 up: 89
 ---
 
-# [[Communicable Diseases - Surface Infections]] > Yaws
 
 # Yaws (Endemic Treponematoses)
 
@@ -15,12 +14,12 @@ Yaws is a chronic, contagious, non-venereal infectious disease caused by a spiro
 ### Epidemiological Determinants
 
 **1. Agent Factors**
-*   **Agent:** [[Treponema pallidum pertenue]].
+*   **Agent:** Treponema pallidum pertenue.
 *   It is morphologically and serologically indistinguishable from the syphilis spirochete (*T. pallidum*).
 *   **Viability:** The organism dies rapidly outside tissues; sensitive to drying and heat.
 
 **2. Reservoir of Infection**
-*   **Natural Host:** [[Man]] is the *only* known reservoir.
+*   **Natural Host:** Man is the *only* known reservoir.
 *   There is **no animal reservoir**.
 *   **Infective Material:** Exudates/secretions from early skin lesions. Late lesions are usually non-infectious.
 
@@ -51,7 +50,7 @@ Yaws is a chronic, contagious, non-venereal infectious disease caused by a spiro
 Yaws typically presents in two stages: Early and Late.
 
 **1. Early Yaws**
-*   **Primary Lesion:** Known as the [[Mother Yaw]]. It is an extra-genital painless papule (usually on legs/buttocks) that enlarges into a papilloma.
+*   **Primary Lesion:** Known as the Mother Yaw. It is an extra-genital painless papule (usually on legs/buttocks) that enlarges into a papilloma.
 *   **Secondary Stage:** Occurs 6–8 weeks later. Generalized eruption of granulomatous, raspberry-like lesions (framboesia).
 *   **Osteoperiostitis:** Painful swelling of bones (polydactylitis).
 
@@ -59,9 +58,9 @@ Yaws typically presents in two stages: Early and Late.
 *   Appears usually 5 years after onset.
 *   Destructive lesions of skin, bone, and periosteum.
 *   **Characteristic deformities:**
-    *   **[[Crab Yaws]]:** Hyperkeratosis of palms and soles causing painful fissures; makes the patient walk with a crab-like gait.
-    *   **[[Gangosa]]:** Destructive ulceration of the nose, soft palate, and hard palate.
-    *   **[[Goundu]]:** Osteoperiostitis causing swelling of the superior maxillary bone (paranasal swelling).
+    *   **Crab Yaws:** Hyperkeratosis of palms and soles causing painful fissures; makes the patient walk with a crab-like gait.
+    *   **Gangosa:** Destructive ulceration of the nose, soft palate, and hard palate.
+    *   **Goundu:** Osteoperiostitis causing swelling of the superior maxillary bone (paranasal swelling).
 
 > **Mnemonic for Late Yaws:**
 > **C**rab yaws (feet)
@@ -84,7 +83,7 @@ Yaws typically presents in two stages: Early and Late.
 ### Treatment
 Yaws is highly responsive to antibiotics.
 
-*   **Drug of Choice:** [[Benzathine Penicillin G]] (Single intramuscular injection).
+*   **Drug of Choice:** Benzathine Penicillin G (Single intramuscular injection).
     *   **Adults (≥10 years):** 1.2 million units.
     *   **Children (<10 years):** 0.6 million units.
 *   **New Strategy (Morges Strategy):** Single dose oral [[Azithromycin]] (30 mg/kg, max 2g) is now recommended by WHO for eradication efforts.
@@ -103,9 +102,9 @@ The strategy depends on the prevalence of active yaws in the community:
 
 | Prevalence of Active Yaws | Endemicity Status | Strategy Name | Action Taken |
 | :--- | :--- | :--- | :--- |
-| **> 10%** | Hyper-endemic | **[[Total Mass Treatment]]** | Treat the **entire population** (cases + contacts). |
-| **5 – 10%** | Meso-endemic | **[[Juvenile Mass Treatment]]** | Treat all cases + all children <15 years + obvious contacts. |
-| **< 5%** | Hypo-endemic | **[[Selective Mass Treatment]]** | Treat only cases + household/obvious contacts. |
+| **> 10%** | Hyper-endemic | **Total Mass Treatment** | Treat the **entire population** (cases + contacts). |
+| **5 – 10%** | Meso-endemic | **Juvenile Mass Treatment** | Treat all cases + all children <15 years + obvious contacts. |
+| **< 5%** | Hypo-endemic | **Selective Mass Treatment** | Treat only cases + household/obvious contacts. |
 
 #### India's Success Story
 *   India launched the **Yaws Eradication Programme (YEP)** in 1996.
@@ -122,4 +121,41 @@ WHO aims for global eradication by 2020 (target updated periodically).
 > Draw a flowchart showing the transmission cycle: Infected Person (Mother Yaw) -> Direct Contact/Fomites -> Susceptible Person -> Primary Lesion -> Secondary Eruption -> Latent Yaws -> Tertiary Yaws (Goundu/Gangosa)
 
 ---
-**Previous:** [[National AIDS Control Program]]  **Next:** [[Cardiovascular Diseases]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

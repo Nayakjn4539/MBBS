@@ -1,16 +1,16 @@
 ---
 status: pending
-tags: [BiomedicalWasteManagement, HospitalAdministration, EnvironmentalHealth, InfectionControl, CommunityMedicine]
+tags: []
 subject: Community Medicine
 topic: HOSPITAL WASTE MANAGEMENT
 up: 331
 ---
 
-# [[HOSPITAL WASTE MANAGEMENT]] > A recent public demonstration has occurred about the disposal of biomedical waste contaminating water body. As a BMOH what measures would you like to adopt for proper waste management of your hospital?
+# A recent public demonstration has occurred about the disposal of biomedical waste contaminating water body. As a BMOH what measures would you like to adopt for proper waste management of your hospital?
 
 ### Measures for Hospital Waste Management as BMOH
 
-As the [[Block Medical Officer of Health (BMOH)]], facing a public demonstration regarding water contamination implies a failure in the **Liquid Waste Management** and potentially the general segregation protocols of the hospital. The following administrative and technical measures will be strictly implemented in accordance with the **[[Biomedical Waste Management Rules 2016]]**:
+As the Block Medical Officer of Health (BMOH), facing a public demonstration regarding water contamination implies a failure in the **Liquid Waste Management** and potentially the general segregation protocols of the hospital. The following administrative and technical measures will be strictly implemented in accordance with the **Biomedical Waste Management Rules 2016**:
 
 ### 1. Immediate Crisis Management (Water Contamination Specific)
 Since the primary complaint concerns the contamination of a water body, immediate focus will be on **Liquid Chemical Waste** (generated from laboratory washing, cleaning, housekeeping, and disinfecting activities):
@@ -24,7 +24,7 @@ Segregation is the key to effective management. "Mixing of waste is criminal." I
 | Color Code | Type of Container | Type of Waste | Treatment/Disposal Option |
 | :--- | :--- | :--- | :--- |
 | **Yellow** | Non-chlorinated plastic bags | **Human/Animal Anatomical Waste**, Soiled waste (cotton/dressings with blood), Expired medicines, **Chemical Liquid Waste**, Microbiology waste. | **[[Incineration]]** (high temp >1200°C) or Plasma Pyrolysis or Deep Burial (in rural areas only). |
-| **Red** | Non-chlorinated plastic bags/containers | **Contaminated Waste (Recyclable)**: Wastes generated from disposable items like tubing, bottles, IV tubes, catheters, urine bags, syringes (without needles). | **[[Autoclaving]]** / Microwaving / Hydroclaving followed by shredding and recycling. |
+| **Red** | Non-chlorinated plastic bags/containers | **Contaminated Waste (Recyclable)**: Wastes generated from disposable items like tubing, bottles, IV tubes, catheters, urine bags, syringes (without needles). | **[[Sterilant vs Disinfectants\|Autoclaving]]** / Microwaving / Hydroclaving followed by shredding and recycling. |
 | **White** (Translucent) | Puncture proof, leak proof, tamper proof container | **Waste Sharps including Metals**: Needles, syringes with fixed needles, scalpels, blades. | Autoclaving or Dry Heat Sterilization followed by shredding/mutilation/encapsulation. |
 | **Blue** | Cardboard boxes with blue marking | **Glassware**: Broken or discarded glass, Metallic Body Implants. | Disinfection (Sodium Hypochlorite) followed by recycling. |
 
@@ -47,7 +47,7 @@ Segregation is the key to effective management. "Mixing of waste is criminal." I
 *   **Establish a Waste Management Committee:** Form a committee comprising the Hospital Superintendent, Heads of Departments, and the Infection Control Nurse to meet monthly and review compliance.
 *   **Training and Safety:**
     *   Conduct regular training workshops for all staff (doctors, nurses, and specifically **sanitary workers**) regarding segregation and hazards.
-    *   **Personal Protective Equipment ([[PPE]]):** Ensure adequate supply of heavy-duty gloves, masks, aprons, and boots for waste handlers.
+    *   **Personal Protective Equipment ([[Hospital Infection Control|PPE]]):** Ensure adequate supply of heavy-duty gloves, masks, aprons, and boots for waste handlers.
     *   **Immunization:** Mandatory Hepatitis B and Tetanus immunization for all waste handlers.
 
 ### 5. Monitoring and Record Keeping
@@ -58,7 +58,43 @@ Segregation is the key to effective management. "Mixing of waste is criminal." I
 > [!warning] Diagram Alert
 > Flow chart showing the steps of Biomedical Waste Management: Segregation -> Collection -> Storage -> Transportation -> Treatment -> Disposal
 
----
 
 ---
-**Previous:** [[What is biomedical waste What are the health hazards of improper handling of biomedical waste Briefl]]  **Next:** [[Name the different types of biomedical waste generated in your hospital. Suggest measures for their]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

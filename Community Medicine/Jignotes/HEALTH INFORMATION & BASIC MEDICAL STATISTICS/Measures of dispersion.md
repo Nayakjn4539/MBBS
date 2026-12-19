@@ -1,15 +1,15 @@
 ---
 status: pending
-tags: [Biostatistics, StandardDeviation, NormalDistribution, MeasuresOfDispersion, CoefficientOfVariation, PublicHealth]
+tags: []
 subject: Community Medicine
 topic: HEALTH INFORMATION & BASIC MEDICAL STATISTICS
 up: 382
 ---
 
-# [[HEALTH INFORMATION & BASIC MEDICAL STATISTICS]] > Measures of dispersion
+# Measures of dispersion
 
 ### **Definition**
-**[[Community Medicine/Jignotes/HEALTH INFORMATION & BASIC MEDICAL STATISTICS/Measures of dispersion]]** (also known as measures of variation or scatter) describe how individual observations are dispersed or spread around the central value (Mean). While the [[Mean]] gives the central point of a dataset, measures of dispersion indicate the **extent of variability** within that data.
+**[[Community Medicine/Jignotes/HEALTH INFORMATION & BASIC MEDICAL STATISTICS/Measures of dispersion|Measures of dispersion]]** (also known as measures of variation or scatter) describe how individual observations are dispersed or spread around the central value (Mean). While the Mean gives the central point of a dataset, measures of dispersion indicate the **extent of variability** within that data.
 
 > **Clinical Concept:** In medicine, no two measurements are exactly equal (e.g., blood pressure, pulse). Dispersion helps determine if a variation is **Biological** (due to chance/nature) or **Real** (due to external factors/pathology).
 
@@ -19,11 +19,11 @@ up: 382
 
 | **For Individual Observations** | **For Samples** |
 | :--- | :--- |
-| 1. [[Range]] | 1. [[Standard Error of Mean]] |
-| 2. [[Inter-quartile range]] | 2. SE of difference between two means |
-| 3. [[Mean Deviation]] | 3. [[Standard Error of Proportion]] |
-| 4. [[Standard Deviation]] (**Most Important**) | 4. SE of difference between two proportions |
-| 5. [[Coefficient of Variation]] | 5. SE of correlation coefficient |
+| 1. Range | 1. Standard Error of Mean |
+| 2. Inter-quartile range | 2. SE of difference between two means |
+| 3. Mean Deviation | 3. Standard Error of Proportion |
+| 4. [[Community Medicine/Jignotes/HEALTH INFORMATION & BASIC MEDICAL STATISTICS/Standard deviation]] (**Most Important**) | 4. SE of difference between two proportions |
+| 5. Coefficient of Variation | 5. SE of correlation coefficient |
 
 ---
 
@@ -59,7 +59,7 @@ up: 382
     *   **Large SD:** Values are widely scattered (wide curve).
     *   **Small SD:** Values are clustered closely around the mean (narrow curve).
 
-**[[Normal Distribution]] and SD:**
+**[[Presentation of Data\|Normal Distribution]] and SD:**
 In a normal curve, the SD defines the limits of normality:
 *   **Mean $\pm$ 1 SD** covers **68%** of values.
 *   **Mean $\pm$ 2 SD** covers **95%** of values (**Clinical "Normal" Limits**).
@@ -90,4 +90,41 @@ In a normal curve, the SD defines the limits of normality:
 3.  **Quality Control:** SD is used to monitor laboratory equipment accuracy (Levy Jennings chart).
 
 ---
-**Previous:** [[Standard deviation]]  **Next:** [[Normal curve vs normal distribution]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

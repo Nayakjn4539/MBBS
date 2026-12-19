@@ -1,26 +1,24 @@
 ---
-status: pending
-tags: [Episcleritis, Sclera, RedEye, Ophthalmology, RheumatoidArthritis, Phenylephrine]
+status: Done
+tags: []
 subject: Ophthalmology
 topic: Diseases Of Sclera
 up: 78
 ---
 
-# [[Diseases Of Sclera]] > Episcleritis
-
-# [[Episcleritis]]
+# Episcleritis
 
 ### Definition
-**Episcleritis** is a benign, recurrent, self-limiting inflammation of the [[episclera]] (the deep subconjunctival connective tissue) involving the overlying [[Tenon's capsule]] but not the underlying [[sclera]].
+**Episcleritis** is a benign, recurrent, self-limiting inflammation of the episclera (the deep subconjunctival connective tissue) involving the overlying Tenon's capsule but not the underlying [[Sclera]].
 *   **Demographics:** It typically affects young adults, being twice as common in females than males.
 *   **Nature:** Usually transient, lasting days to weeks, with a strong tendency to recur.
 
 ### Anatomy Relevance
-The [[episclera]] is a thin, dense, vascularized layer of connective tissue covering the sclera proper.
+The episclera is a thin, dense, vascularized layer of connective tissue covering the sclera proper.
 *   **Vascular Supply:** It contains two vascular plexuses:
     1.  **Superficial Episcleral Plexus:** Inflamed in **Episcleritis**. These vessels are arranged radially.
     2.  **Deep Scleral Plexus:** Inflamed in [[Scleritis]].
-*   **Histology:** Localized lymphocytic infiltration of episcleral tissue associated with edema and congestion of overlying Tenon's capsule and [[conjunctiva]].
+*   **Histology:** Localized lymphocytic infiltration of episcleral tissue associated with edema and congestion of overlying Tenon's capsule and conjunctiva.
 
 ---
 
@@ -29,14 +27,15 @@ In the majority of cases, the cause is **idiopathic**. However, about one-third 
 
 **1. Idiopathic (Most Common)**
 **2. Systemic Inflammatory/Connective Tissue Diseases:**
-*   [[Rheumatoid arthritis]] (Most common systemic association).
+*   [[Orthopaedics/Jignotes/Joint Disorders/Rheumatoid Arthritis]] (Most common systemic association).
 *   [[Systemic lupus erythematosus]] (SLE).
 *   [[Polyarteritis nodosa]] (PAN).
-*   [[Wegener's granulomatosis]].
+*   [[Giant Cell Arteritis|Wegener's granulomatosis]].
 *   Relapsing polychondritis.
-*   [[Gout]].
+*   [[Gout and Hyperuricemia|Gout]].
+
 **3. Infectious Causes:**
-*   [[Herpes zoster]] virus (Herpes zoster ophthalmicus).
+*   [[HSV Infection|Herpes zoster]] virus (Herpes zoster ophthalmicus).
 *   [[Syphilis]].
 *   [[Lyme disease]].
 *   [[Tuberculosis]].
@@ -52,7 +51,7 @@ Episcleritis is clinically divided into two types based on presentation:
 | :--- | :--- | :--- |
 | **Frequency** | More common (75% of cases). | Less common. |
 | **Appearance** | Sectoral or diffuse redness. | Circumscribed, pink/purple flat nodule. |
-| **Location** | Usually temporal aspect. | Usually 2–3 mm away from the [[limbus]]. |
+| **Location** | Usually temporal aspect. | Usually 2–3 mm away from the [[Limbus]]. |
 | **Mobility** | N/A | The nodule is firm, tender, and **can be moved separately from the sclera**. |
 | **Course** | Peaks in 12–24 hours, resolves in 1–3 weeks. | More prolonged course; takes longer to resolve. |
 
@@ -79,7 +78,7 @@ Episcleritis is clinically divided into two types based on presentation:
 
 ### Diagnostic Test: Phenylephrine Blanching Test
 This is the critical test to differentiate Episcleritis from Scleritis.
-*   **Procedure:** Instill **10% or 2.5% [[Phenylephrine]]** drops.
+*   **Procedure:** Instill **10% or 2.5% [[Vasopressor Agents#Phenylephrine|Phenylephrine]]** drops.
 *   **Result in Episcleritis:** The superficial episcleral vessels constrict, leading to **blanching** of the redness.
 *   **Result in Scleritis:** The deep vascular plexus does not constrict significantly; redness **persists**.
 
@@ -100,7 +99,7 @@ This is the critical test to differentiate Episcleritis from Scleritis.
 
 Other Differentials:
 *   **Inflamed [[Pinguecula]]:** Usually horizontal (3 or 9 o'clock), yellow-white deposit.
-*   **Phlyctenular Conjunctivitis:** Review history for TB or Staph allergy; nodule usually at limbus.
+*   **[[Phlyctenular Conjunctivitis]]:** Review history for TB or Staph allergy; nodule usually at limbus.
 *   **Foreign Body:** Lodged in bulbar conjunctiva.
 
 ---
@@ -117,16 +116,53 @@ The condition is often self-limiting, but treatment helps relieve symptoms and h
 
 **1. Mild Cases:**
 *   **Observation:** Often requires no treatment.
-*   **Supportive:** [[Artificial tears]] (0.5% carboxymethyl cellulose) for soothing effect.
+*   **Supportive:** Artificial tears (0.5% carboxymethyl cellulose) for soothing effect.
 *   **Cold Compresses:** Applied to closed lids for symptomatic relief.
 
 **2. Moderate / Symptomatic Cases:**
-*   **Topical NSAIDs:** E.g., [[Ketorolac]] 0.3%.
-*   **Topical Corticosteroids:** Mild steroids like [[Fluorometholone]] or [[Loteprednol]] instilled 2–3 hourly for a few days. *Note: Monitor IOP if used.*
+*   **Topical NSAIDs:** E.g., Ketorolac 0.3%.
+*   **Topical Corticosteroids:** Mild steroids like Fluorometholone or Loteprednol instilled 2–3 hourly for a few days. *Note: Monitor IOP if used.*
 
 **3. Severe / Recurrent Cases:**
-*   **Systemic NSAIDs:** Oral [[Flurbiprofen]] (300 mg OD) or [[Indomethacin]] (25 mg TDS) or [[Ibuprofen]] (400 mg TDS) are highly effective,.
+*   **Systemic NSAIDs:** Oral Flurbiprofen (300 mg OD) or [[Indomethacin]] (25 mg TDS) or [[Ibuprofen]] (400 mg TDS) are highly effective.
 *   **Systemic Evaluation:** Investigation for underlying systemic diseases (RA, Gout, SLE) is warranted in recurrent cases.
 
 ---
-**Previous:** [[Corneal Disorders table]]  **Next:** [[Scleritis]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

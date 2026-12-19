@@ -1,31 +1,31 @@
 ---
 status: pending
-tags: [Sciatic_Nerve, Peripheral_Nerve_Injury, Foot_Drop, Hip_Dislocation, Orthopedics]
+tags: []
 subject: Orthopaedics
 topic: Nerve Injuries
 up: 205
 ---
 
-# [[Nerve Injuries]] > Sciatic Nerve Injury
+# Sciatic Nerve Injury
 
 ### Anatomy and Functional Overview
 
-The [[Sciatic Nerve]] is the thickest and largest nerve in the human body. It is the continuation of the upper band of the sacral plexus.
+The Sciatic Nerve is the thickest and largest nerve in the human body. It is the continuation of the upper band of the sacral plexus.
 
 *   **Root Value:** L4, L5, S1, S2, S3.
 *   **Course:**
-    *   It leaves the pelvis through the **greater sciatic notch**, passing inferior to the [[Piriformis Muscle]].
-    *   It descends between the greater trochanter of the [[Femur]] and the ischial tuberosity.
+    *   It leaves the pelvis through the **greater sciatic notch**, passing inferior to the Piriformis Muscle.
+    *   It descends between the greater trochanter of the Femur and the ischial tuberosity.
     *   It runs down the posterior aspect of the thigh.
     *   **Division:** Typically, in the lower third of the thigh (though variations occur), it divides into two terminal branches:
-        1.  **[[Tibial Nerve]]** (Medial Popliteal).
-        2.  **[[Common Peroneal Nerve]]** (Lateral Popliteal).
+        1.  **Tibial Nerve** (Medial Popliteal).
+        2.  **Common Peroneal Nerve** (Lateral Popliteal).
 *   **Motor Supply (Thigh):** Before dividing, the main trunk supplies the **Hamstring muscles**:
-    *   [[Biceps Femoris]]
-    *   [[Semitendinosus]]
-    *   [[Semimembranosus]]
-    *   Ischial head of [[Adductor Magnus]]
-*   **Sensory Supply:** Via its terminal branches, it supplies sensation to nearly the entire leg and foot, *except* for the medial aspect of the leg and foot (supplied by the [[Saphenous Nerve]], a branch of the Femoral Nerve).
+    *   Biceps Femoris
+    *   Semitendinosus
+    *   Semimembranosus
+    *   Ischial head of Adductor Magnus
+*   **Sensory Supply:** Via its terminal branches, it supplies sensation to nearly the entire leg and foot, *except* for the medial aspect of the leg and foot (supplied by the Saphenous Nerve, a branch of the Femoral Nerve).
 
 > [!warning] Diagram Alert
 > Course of the Sciatic Nerve showing exit from pelvis, relation to piriformis, and division into Tibial and Common Peroneal nerves
@@ -34,21 +34,21 @@ The [[Sciatic Nerve]] is the thickest and largest nerve in the human body. It is
 
 ### Etiology and Mechanisms of Injury
 
-Injuries to the sciatic nerve can be catastrophic due to the extensive muscle groups involved. The injury may be a [[Neuropraxia]], [[Axonotmesis]], or [[Neurotmesis]].
+Injuries to the sciatic nerve can be catastrophic due to the extensive muscle groups involved. The injury may be a Neuropraxia, Axonotmesis, or Neurotmesis.
 
 #### 1. Traumatic Causes
-*   **[[Posterior Hip Dislocation]]:** This is a classic cause (e.g., dashboard injury). The nerve lies immediately behind the posterior wall of the [[Acetabulum]]. Displacement of the femoral head or bone fragments can stretch or compress the nerve.
-*   **[[Fracture Acetabulum]]:** Specifically fractures involving the posterior column or wall.
+*   **Posterior Hip Dislocation:** This is a classic cause (e.g., dashboard injury). The nerve lies immediately behind the posterior wall of the Acetabulum. Displacement of the femoral head or bone fragments can stretch or compress the nerve.
+*   **Fracture Acetabulum:** Specifically fractures involving the posterior column or wall.
 *   **Penetrating Injuries:** Gunshot wounds or deep stab wounds in the gluteal region or thigh.
 *   **Femoral Shaft Fractures:** Although less common, severe displacement can injure the nerve.
 
 #### 2. Iatrogenic Causes (Doctor-Induced)
 *   **Intramuscular Injections:** Poorly placed gluteal injections (usually in the lower inner quadrant instead of the upper outer quadrant) can directly damage the nerve ("Injection Palsy").
-*   **[[Total Hip Arthroplasty]] (THA):** Retraction injury, thermal injury from cement, or lengthening of the limb causing traction.
+*   **Total Hip Arthroplasty (THA):** Retraction injury, thermal injury from cement, or lengthening of the limb causing traction.
 *   **Surgery:** Complications during pelvic or femoral surgeries.
 
 #### 3. Compression Neuropathies
-*   **[[Piriformis Syndrome]]:** Entrapment of the nerve as it passes beneath or through the piriformis muscle.
+*   **Piriformis Syndrome:** Entrapment of the nerve as it passes beneath or through the piriformis muscle.
 *   **"Wallet Neuritis":** Compression in the gluteal region from sitting on a thick wallet for prolonged periods.
 
 ---
@@ -64,10 +64,10 @@ This creates a **Flail Lower Limb**.
     *   Paralysis of **all muscles below the knee**: Loss of dorsiflexion, plantarflexion, inversion, and eversion.
     *   The patient cannot stand on the toes or heels.
 *   **Deformity:**
-    *   **[[Foot Drop]]**: Due to gravity and loss of dorsiflexion.
+    *   **[[Examination of Peripheral Nerves|Foot Drop]]**: Due to gravity and loss of dorsiflexion.
     *   **Flail Foot**: Complete loss of stability and motor control in the foot.
 *   **Reflexes:**
-    *   **[[Ankle Jerk]] (Achilles reflex):** Absent.
+    *   **Ankle Jerk (Achilles reflex):** Absent.
     *   **Knee Jerk:** Generally preserved (supplied by Femoral Nerve), unless the injury is extremely proximal or involves the lumbar plexus.
 *   **Sensory Loss:**
     *   Loss of sensation over the entire foot and leg.
@@ -105,10 +105,10 @@ In partial lesions (e.g., hip dislocation), the **peroneal division** is more fr
 ### Investigations
 
 *   **X-rays:** To rule out fractures of the pelvis, acetabulum, or femur; or to identify dislocations.
-*   **[[MRI]]:**
+*   **[[Magnetic Resonance Imaging#Magnetic Resonance Imaging|Magnetic Resonance Imaging]]:**
     *   Best for visualizing soft tissue.
     *   Can detect nerve continuity, compression by hematoma, or entrapment in the hip joint.
-*   **Electrodiagnostic Studies ([[EMG]]/[[NCV]]):**
+*   **Electrodiagnostic Studies (EMG/NCV):**
     *   Helpful in localizing the lesion and determining the severity (Neuropraxia vs. Neurotmesis).
     *   Usually performed 3-4 weeks post-injury for accurate prognostication (detecting denervation potentials).
 
@@ -118,7 +118,7 @@ In partial lesions (e.g., hip dislocation), the **peroneal division** is more fr
 
 #### 1. Conservative Management
 Most closed injuries (e.g., from traction or blunt trauma) are treated conservatively initially, as they are often neuropraxia or axonotmesis.
-*   **Splinting:** A **[[Foot Drop Splint]]** (Ankle-Foot Orthosis - AFO) is mandatory to prevent equinus contracture.
+*   **Splinting:** A **Foot Drop Splint** (Ankle-Foot Orthosis - AFO) is mandatory to prevent equinus contracture.
 *   **Physiotherapy:** Passive range of motion (ROM) exercises to keep ankle and toe joints supple. Electrical stimulation to maintain muscle bulk.
 *   **Skin Care:** meticulous care to prevent trophic ulcers on the insensitive sole.
 *   **Observation:** Monitor for signs of recovery (Tinel’s sign advancement).
@@ -172,4 +172,41 @@ If recovery does not occur (irreparable damage):
 **S**plits into Tibial and Common Peroneal.
 
 ---
-**Previous:** [[Median Nerve Injury]]  **Next:** [[Common Peroneal Nerve Injury]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

@@ -1,17 +1,15 @@
 ---
 status: pending
-tags: [Biostatistics, SamplingTechniques, ResearchMethodology, CommunityMedicine, ClusterSampling]
+tags: []
 subject: Community medicine - kpark
 topic: Health Information And Basic Medical Statistics
 up: 174
 ---
 
-# [[Health Information And Basic Medical Statistics]] > Sampling Techniques
-
-### **Sampling Techniques**
+# Sampling Techniques
 
 **Definition**
-[[Sampling]] is the process of selecting a part of the population (sample) to represent the whole population (universe). It is easier, more economical, and less time-consuming than studying the entire population (Census).
+[[Community medicine - kpark/Jignotes/Health Information And Basic Medical Statistics/Sampling Techniques|Sampling]] is the process of selecting a part of the population (sample) to represent the whole population (universe). It is easier, more economical, and less time-consuming than studying the entire population (Census).
 
 *   **Population (Universe):** The entire group of people or items under study (e.g., all TB patients in India).
 *   **Sample:** A subset of the population used to estimate the characteristics of the whole.
@@ -23,7 +21,7 @@ up: 174
 ---
 
 ### **A. Probability (Random) Sampling**
-In this method, every unit of the population has a **known and equal chance** of being selected. This eliminates [[Selection Bias]].
+In this method, every unit of the population has a **known and equal chance** of being selected. This eliminates Selection Bias.
 
 **Mnemonic:** **S**imple **S**ystems **S**tart **M**any **M**assive **C**lusters
 (Simple, Systematic, Stratified, Multistage, Multiphase, Cluster)
@@ -60,8 +58,8 @@ In this method, every unit of the population has a **known and equal chance** of
 *   **Principle:** Used when the population forms natural groups or **Clusters** (e.g., villages, wards, slums, schools).
 *   **Key Feature:** Clusters are **heterogeneous within** themselves but **homogeneous with respect to each other**.
 *   **Method:** Randomly select a few clusters and survey *everyone* (or a sample) within those clusters.
-*   **Clinical Relevance:** **[[30 x 7 Cluster Sampling]]**
-    *   Used by WHO/India for evaluation of **[[Immunization Coverage]]**.
+*   **Clinical Relevance:** **30 x 7 Cluster Sampling**
+    *   Used by WHO/India for evaluation of **[[Community medicine - kpark/Jignotes/Health Information And Basic Medical Statistics/Sampling Techniques\|Immunization Coverage]]**.
     *   30 clusters are selected; 7 children (12–23 months) are surveyed in each.
     *   Total sample = 210 children.
 *   **Disadvantage:** Higher standard error compared to simple random sampling; clusters cannot be compared with each other.
@@ -95,11 +93,48 @@ The probability of selection is unknown. This method is prone to bias but is use
 
 | Type of Error | Description | Relation to Sample Size |
 | :--- | :--- | :--- |
-| **[[Sampling Error]]** | The difference between the sample statistic (e.g., sample mean) and the true population parameter due to chance. | Inversely proportional. **Larger sample size = Smaller Sampling Error**. |
+| **[[Sampling error]]** | The difference between the sample statistic (e.g., sample mean) and the true population parameter due to chance. | Inversely proportional. **Larger sample size = Smaller Sampling Error**. |
 | **Non-Sampling Error** | Errors due to faulty instruments, observer bias, incomplete coverage, or defective sampling frame. | Does not necessarily decrease with sample size; depends on methodology quality. |
 
 > [!warning] Diagram Alert
 > Draw a graph showing the Normal Distribution Curve of sample means to illustrate Standard Error
 
 ---
-**Previous:** [[Measures of Dispersion]]  **Next:** [[Tests of Significance]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

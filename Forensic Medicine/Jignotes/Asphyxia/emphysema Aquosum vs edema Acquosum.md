@@ -1,16 +1,16 @@
 ---
 status: pending
-tags: [ForensicPathology, Asphyxia, Drowning, AutopsyFindings, LungPathology]
+tags: []
 subject: Forensic Medicine
 topic: Asphyxia
 up: 138
 ---
 
-# [[Asphyxia]] > emphysema Aquosum vs edema Acquosum
+# emphysema Aquosum vs edema Acquosum
 
 ### Emphysema Aquosum vs. Edema Aquosum
 
-In the context of [[Drowning]], the condition of the lungs during a [[Medicolegal Autopsy]] varies significantly depending on whether the victim was conscious and struggling or unconscious at the time of submersion.
+In the context of [[Drowning]], the condition of the lungs during a Medicolegal Autopsy varies significantly depending on whether the victim was conscious and struggling or unconscious at the time of submersion.
 
 ---
 
@@ -21,7 +21,7 @@ This is the classical presentation seen in typical **wet drowning** cases where 
 **Mechanism:**
 *   It occurs due to the violent efforts of the victim to breathe while submerged.
 *   Inhalation of water irritates the airway, stimulating mucus secretion.
-*   The violent respiratory struggle causes a churning mixture of **Air + Water + Mucus + [[Surfactant]]**.
+*   The violent respiratory struggle causes a churning mixture of **Air + Water + Mucus + Surfactant**.
 *   This whipping action creates a fine, tough, lathery froth that gets trapped in the alveoli and bronchioles.
 *   The check-valve mechanism (air/water enters but cannot exit) leads to over-distension of alveoli.
 
@@ -33,7 +33,7 @@ This is the classical presentation seen in typical **wet drowning** cases where 
 *   **Appearance:**
     *   Pale or distended (hyper-inflated).
     *   **Rib markings** (indentations of ribs) are often visible on the surface due to compression of the distended lungs against the chest wall.
-    *   **[[Paltauf's Hemorrhages]]**: Large, pale, bluish-red subpleural hemorrhages caused by the rupture of alveolar walls due to increased pressure.
+    *   **Paltauf's Hemorrhages**: Large, pale, bluish-red subpleural hemorrhages caused by the rupture of alveolar walls due to increased pressure.
 *   **Cut Section:** Profuse, fine, white, lathery **froth** oozes out from the cut surface. Crepitus is heard.
 
 **Medicolegal Significance:**
@@ -63,7 +63,7 @@ This condition is seen when the victim enters the water in an **unconscious** st
 
 **Medicolegal Significance:**
 *   Suggests the victim was **unconscious** or helpless at the time of submersion.
-*   Requires investigation into the cause of unconsciousness (e.g., Toxicology for [[Alcohol]]/drugs, examination for head trauma).
+*   Requires investigation into the cause of unconsciousness (e.g., Toxicology for Alcohol/drugs, examination for head trauma).
 
 ---
 
@@ -90,4 +90,41 @@ This condition is seen when the victim enters the water in an **unconscious** st
 *   **ED**ema **A**quosum: **E**nded **D**ead **A**lready (Patient unconscious/nearly dead).
 
 ---
-**Previous:** [[examination of blooood in case of drowning]]  **Next:** [[test to detect Drowning and inferences]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

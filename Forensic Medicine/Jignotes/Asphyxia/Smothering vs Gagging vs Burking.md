@@ -1,20 +1,20 @@
 ---
 status: pending
-tags: [asphyxia, smothering, burking, gagging, forensic_pathology, homicide, traumatic_asphyxia, forensic_medicine]
+tags: []
 subject: Forensic Medicine
 topic: Asphyxia
 up: 141
 ---
 
-# [[Asphyxia]] > Smothering vs Gagging vs Burking
+# Smothering vs Gagging vs Burking
 
 ### Comparison: Smothering vs Gagging vs Burking
 
-These three conditions fall under the broad category of [[Mechanical Asphyxia]]. While they share the common endpoint of oxygen deprivation, the mechanism of occlusion and the medicolegal implications differ significantly.
+These three conditions fall under the broad category of Mechanical Asphyxia. While they share the common endpoint of oxygen deprivation, the mechanism of occlusion and the medicolegal implications differ significantly.
 
 ### Quick Comparison Table
 
-| Feature | [[Smothering]] | [[Gagging]] | [[Burking]] |
+| Feature | Smothering | Gagging | Burking |
 | :--- | :--- | :--- | :--- |
 | **Definition** | Mechanical occlusion of external respiratory orifices (Nose & Mouth). | Mechanical occlusion of the air passages from within by a foreign object. | A combination of Homicidal Smothering and [[Traumatic Asphyxia]]. |
 | **Primary Mechanism** | Anoxic Anoxia (prevention of air entry). | Obstruction of pharynx/larynx + accumulation of secretions. | Fixation of respiratory muscles (Chest compression) + occlusion of airway. |
@@ -32,7 +32,7 @@ These three conditions fall under the broad category of [[Mechanical Asphyxia]].
 **Types & Circumstances:**
 1.  **Homicidal Smothering:** Usually victim is incapacitated (intoxicated, elderly, infant) or stunned by a blow. Methods include pressing a pillow ("gentle homicide") or using hands.
 2.  **Accidental Smothering:**
-    *   **[[Overlaying]] (Compression Suffocation):** A sleeping adult (often intoxicated) rolls over an infant/child, occluding their face/chest.
+    *   **Overlaying (Compression Suffocation):** A sleeping adult (often intoxicated) rolls over an infant/child, occluding their face/chest.
     *   **Plastic Bag Asphyxia:** Children playing with bags or autoerotic practices.
     *   **Bedding:** Epileptics or intoxicated persons burying face in a pillow.
 3.  **Suicidal Smothering:** Impossible by hands alone (as hands relax upon unconsciousness). Possible with plastic bags or adhesive tape.
@@ -41,7 +41,7 @@ These three conditions fall under the broad category of [[Mechanical Asphyxia]].
 *   **External:**
     *   **Negative Findings:** Often no signs if a soft object like a pillow is used ("The perfect murder").
     *   **Abrasions/Bruises:** If hands are used, crescentic fingernail marks or abrasions may be found around the nose and mouth.
-    *   **Pale Area:** Pressure from a pillow may cause pale/white skin around the nose/mouth due to blood being squeezed out of capillaries, contrasting with surrounding [[Cyanosis]].
+    *   **Pale Area:** Pressure from a pillow may cause pale/white skin around the nose/mouth due to blood being squeezed out of capillaries, contrasting with surrounding Cyanosis.
 *   **Internal:**
     *   Classical signs of asphyxia (petechiae, congestion, fluidity of blood).
     *   Evidence of struggle (if victim conscious).
@@ -75,7 +75,7 @@ These three conditions fall under the broad category of [[Mechanical Asphyxia]].
 
 ### 3. Burking
 
-**Definition:** It is a specific method of homicide involving a combination of **[[Smothering]]** and **[[Traumatic Asphyxia]]**.
+**Definition:** It is a specific method of homicide involving a combination of **Smothering** and **Traumatic Asphyxia**.
 
 **Historical Context:** Named after **William Burke** and **William Hare**, notorious body snatchers in Edinburgh (1828). They murdered 16 people to sell fresh cadavers to the anatomy department (Dr. Robert Knox) for dissection, as the bodies showed no external marks of violence.
 
@@ -87,8 +87,8 @@ These three conditions fall under the broad category of [[Mechanical Asphyxia]].
 **Autopsy Findings:**
 *   **Specific Signs:** Since it combines two methods, signs of both are present.
 *   **External:**
-    *   Intense [[Cyanosis]] and congestion of the face (more than simple smothering).
-    *   [[Petechial Hemorrhages]] in conjunctiva and face.
+    *   Intense Cyanosis and congestion of the face (more than simple smothering).
+    *   Petechial Hemorrhages in conjunctiva and face.
     *   Bruising on the chest wall (from kneeling) and around the nose/mouth (from hand pressure).
 *   **Internal:**
     *   Fracture of ribs or damage to thoracic organs may occur but is rare if soft pressure was applied.
@@ -98,13 +98,50 @@ These three conditions fall under the broad category of [[Mechanical Asphyxia]].
 
 ### Key Differentiators for Exams
 
-*   **If the chest is compressed + mouth closed:** It is **[[Burking]]**.
-*   **If an object is *inside* the mouth:** It is **[[Gagging]]**.
-*   **If the mouth/nose are covered from *outside*:** It is **[[Smothering]]**.
+*   **If the chest is compressed + mouth closed:** It is **Burking**.
+*   **If an object is *inside* the mouth:** It is **Gagging**.
+*   **If the mouth/nose are covered from *outside*:** It is **Smothering**.
 
 ### Mnemonic
 **B**urke **S**at **T**ight
 *   **B**urking = **S**mothering + **T**raumatic asphyxia.
 
 ---
-**Previous:** [[suffocation]]  **Next:** [[Choking and Café Coronary]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

@@ -1,0 +1,110 @@
+---
+status: pending
+tags: []
+subject: Pathology
+topic: Heart
+up: 416
+---
+
+# Calcific Stenosis of Congenital Bicuspid Aortic Valve
+
+### **Calcific Aortic Stenosis of Congenital Bicuspid Aortic Valve**
+
+*(Note: Certain detailed morphologic features, specific molecular pathogenesis, and epidemiological timelines described in this section are drawn from general pathological knowledge outside the provided sources; please independently verify this information.)*
+
+#### **1. Definition and Overview**
+*   **Congenital Bicuspid Aortic Valve (BAV):** A structural anomaly of the heart where the aortic valve develops with only two functional cusps instead of the normal three. It is the most common congenital heart defect.
+*   **Calcific Aortic Stenosis:** A progressive disease characterized by the deposition of calcium salts on the valve cusps, leading to a rigid, narrowed outflow tract.
+*   While normal tricuspid aortic valves can undergo age-related (senile) calcification, the presence of a bicuspid aortic valve alters hemodynamics, dramatically accelerating this process and causing clinically significant [[aortic stenosis]] decades earlier. 
+
+#### **2. Pathogenesis**
+*   **Abnormal Hemodynamic Stress:** The presence of only two cusps restricts optimal valve opening and causes uneven, turbulent blood flow across the leaflets during systole.
+*   **Endothelial Injury:** Chronic mechanical stress leads to continuous endothelial injury and activation.
+*   **Inflammation and Lipid Deposition:** Similar to the pathogenesis of atherosclerosis, lipids accumulate within the valve, and inflammatory cells (macrophages, T-cells) infiltrate the valve stroma. 
+*   **Dystrophic Calcification:** The chronic injury and inflammation trigger an osteoblast-like differentiation of valvular interstitial cells. This results in the deposition of calcium phosphate crystals within the valve. This is a classic example of dystrophic calcification, which occurs in aging or damaged heart valves despite normal serum calcium levels.
+
+> [!warning] Diagram Alert
+> Flowchart showing the progression from congenital bicuspid valve -> abnormal mechanical stress -> endothelial injury -> progressive calcium deposition -> eventual calcific aortic stenosis.
+
+#### **3. Morphological Features**
+
+**Gross Pathology:**
+*   **Cusp Architecture:** The valve has two functional cusps, usually of unequal size. The larger cusp often contains a midline raphe (a fibrous ridge representing the site of incomplete commissural separation during embryogenesis). 
+*   **Calcific Nodules:** Large, hard, rock-like calcific nodules are present primarily on the outflow (aortic) surface of the cusps.
+*   **Commissures:** Crucially, there is **no commissural fusion** in purely degenerative calcific aortic stenosis. This is a key feature that distinguishes it from [[rheumatic heart disease]], which characteristically presents with commissural fusion.
+
+**Microscopic Pathology:**
+*   Nodular, amorphous, basophilic calcium deposits in the fibrosa layer of the valve.
+*   Preservation of the overall layered architecture of the valve initially, followed by severe distortion as calcification progresses.
+
+#### **4. Clinical Features and Presentation**
+*   **Age of Onset:** Typically presents in the **5th to 7th decades of life** (50s–60s), which is roughly 10–20 years earlier than senile calcific aortic stenosis of a normal tricuspid valve.
+*   **Symptoms:** The classic triad of severe aortic stenosis:
+    1.  **[[Angina pectoris]]:** Chest pain due to increased myocardial oxygen demand from ventricular hypertrophy and restricted coronary blood flow.
+    2.  **[[Syncope]]:** Exertional fainting because the fixed cardiac output cannot meet the demand of peripheral vasodilation during exercise.
+    3.  **Congestive Heart Failure:** Presenting as exertional dyspnea and eventual right-sided heart failure if left untreated.
+*   **Physical Signs:** A harsh, crescendo-decrescendo systolic ejection murmur radiating to the carotids.
+
+#### **5. Systemic and Cardiac Complications**
+*   **Concentric Left Ventricular Hypertrophy (LVH):** The chronic pressure overload on the left ventricle forces the myocardium to undergo concentric hypertrophy (thickening of the ventricular wall without chamber dilation initially) to generate higher pressures to force blood through the stenotic valve.
+*   **[[Infective Endocarditis]]:** A congenital bicuspid valve is highly susceptible to bacterial seeding due to turbulent flow. It is a major predisposing factor for acute bacterial endocarditis, classically caused by *[[Staphylococcus aureus]]*.
+*   **Microangiopathic Hemolytic Anemia:** The severe turbulence across the heavily calcified, narrowed valve can mechanically traumatize passing red blood cells, leading to fragmentation and the appearance of schistocytes (helmet cells) on a peripheral blood smear.
+*   **[[Sudden Cardiac Death]]:** Arrhythmias generated by the ischemic, hypertrophied myocardium or severe outflow obstruction can cause sudden, unexpected death.
+
+#### **6. Differential Diagnosis of Aortic Stenosis**
+
+| Feature | Calcific Bicuspid Aortic Stenosis | Senile Calcific Aortic Stenosis | Rheumatic Aortic Stenosis |
+| :--- | :--- | :--- | :--- |
+| **Valve Anatomy** | 2 cusps (Bicuspid) | 3 cusps (Tricuspid) | 3 cusps (Tricuspid) |
+| **Age of Onset** | 50s - 60s | 70s - 80s | Variable (often middle age with prior history) |
+| **Commissural Fusion** | Absent | Absent | **Present** (often with concomitant mitral valve involvement) |
+| **Pathogenesis** | Accelerated wear-and-tear | Age-related wear-and-tear | Autoimmune (post-streptococcal) |
+
+#### **7. Mnemonic**
+To remember the classic triad of symptoms in Aortic Stenosis (which universally applies to BAV calcification):
+**"SAD"**
+*   **S** - Syncope
+*   **A** - Angina
+*   **D** - [[Common Respiratory symptoms#Dyspnea|Dyspnea]] (Heart Failure)
+
+*(SAD reminds you that it is a SAD diagnosis because once these symptoms appear, the prognosis is extremely poor without surgical valve replacement).*
+
+---
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

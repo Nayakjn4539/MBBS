@@ -1,12 +1,12 @@
 ---
 status: pending
-tags: [MentalHealth, NMHP, CommunityPsychiatry, MentalHealthcareAct2017, PublicHealth]
+tags: []
 subject: Community Medicine
 topic: GENETICS & HEALTH & MENTAL HEALTH
 up: 476
 ---
 
-# [[GENETICS & HEALTH & MENTAL HEALTH]] > Mental Health Services are coming forefront
+# Mental Health Services are coming forefront
 
 ### **Mental Health Services: Emerging as a Priority**
 
@@ -19,8 +19,8 @@ Mental health is no longer a peripheral issue; it has moved to the **forefront**
 The shift in focus towards mental health is driven by the following factors:
 
 *   **Definition of Health:** The [[WHO]] definition of health explicitly includes **"mental well-being"** alongside physical and social well-being. It is not merely the absence of infirmity.
-*   **Burden of Disease:** Mental disorders account for **13%** of the global burden of disease. [[Depression]] alone accounts for 4.3% of the global burden and is among the largest causes of disability worldwide.
-*   **Disability Adjusted Life Years (DALY):** Mental illnesses, specifically **Unipolar Depressive Disorders**, are the leading cause of [[DALYs]] lost in the non-communicable disease category.
+*   **Burden of Disease:** Mental disorders account for **13%** of the global burden of disease. Depression alone accounts for 4.3% of the global burden and is among the largest causes of disability worldwide.
+*   **Disability Adjusted Life Years (DALY):** Mental illnesses, specifically **Unipolar Depressive Disorders**, are the leading cause of DALYs lost in the non-communicable disease category.
 *   **Prevalence:** In India, the mental morbidity is estimated at **18-20 per 1000** population. Nearly **150 million Indians** are in need of mental health services.
 *   **Changing Demographics:** Industrialization, urbanization, and the breakup of the **joint family system** have increased stress, leading to a rise in geriatric psychiatric problems, juvenile delinquency, and alcohol/drug abuse.
 
@@ -33,7 +33,7 @@ The shift in focus towards mental health is driven by the following factors:
 The approach to mental health has undergone three major revolutions:
 1.  **First Revolution:** The **Humane Approach** (unchaining the mentally ill), led by Philippe Pinel.
 2.  **Second Revolution:** The **Psychodynamic Approach** (Psychoanalysis), led by Sigmund Freud.
-3.  **Third Revolution (Current Era):** **[[Community Psychiatry]]**. This implies moving away from custodial care in mental hospitals (asylums) to care within the community.
+3.  **Third Revolution (Current Era):** **Community Psychiatry**. This implies moving away from custodial care in mental hospitals (asylums) to care within the community.
 
 ---
 
@@ -47,7 +47,7 @@ The Government of India launched the NMHP in **1982** to integrate mental health
 *   **Participation:** Promote **community participation** in mental health development and self-help.
 
 #### **Strategies**
-*   Integration of mental health with [[Primary Health Care (PHC)]].
+*   Integration of mental health with Primary Health Care (PHC).
 *   Provision of tertiary care institutions for treatment.
 *   Eradicating stigmatization and protecting rights through regulatory institutions.
 
@@ -101,7 +101,7 @@ To remember the basic psychological needs that services aim to fulfill: **"SPARE
 ### **8. Current Focus Areas (The "Forefront")**
 
 1.  **Integration with General Health:** Managing mental health issues at the **PHC level** by the Medical Officer, not just by psychiatrists.
-2.  **[[Life Skills Education]]:** School mental health programs to help adolescents cope with stress.
+2.  **Life Skills Education:** School mental health programs to help adolescents cope with stress.
 3.  **Suicide Prevention:** Establishing counselling centers and help lines.
 4.  **Workplace Stress Management:** Addressing stress in formal and informal sectors.
 
@@ -109,4 +109,41 @@ To remember the basic psychological needs that services aim to fulfill: **"SPARE
 > Flowchart showing the hierarchy of Mental Health Services: National Level (NMHP) -> State Mental Health Authority -> District Mental Health Programme -> CHC/PHC (Integration with General Health) -> Village Level (ASHA/Community awareness)
 
 ---
-**Previous:** [[Prospective Genetic counselling is more rewarding]]  **Next:** [[Importance of genetic counselling in preventing the genetic disorders]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

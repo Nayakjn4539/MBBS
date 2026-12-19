@@ -1,12 +1,12 @@
 ---
-status: pending
-tags: [Rape, Section375IPC, SexualOffences, Medicolegal, ForensicMedicine, Consent, Section376IPC, BNS63, CrPC164A]
+status: Done
+tags: []
 subject: Forensic Medicine
 topic: Sexual Jurisprudence
 up: 154
 ---
 
-# [[Sexual Jurisprudence]] > Rape
+# Rape
 
 ### **Rape: Definition and Legal Provisions**
 
@@ -73,28 +73,28 @@ Rape is a **cognizable, non-bailable, and non-compoundable** offense.
 
 #### **IV. Procedural Laws and Medical Duties**
 
-**1. Medical Examination of the Survivor/Victim ([[Section 164A CrPC]] / Section 184 BNSS):**
+**1. Medical Examination of the Survivor/Victim (Section 164A CrPC / Section 184 BNSS):**
 *   Examination must be conducted by a Registered Medical Practitioner (RMP) employed in a government hospital (or any other RMP if govt not available).
 *   **Consent:** Victim's consent is **mandatory**.
 *   **Timing:** Within **24 hours** of receiving information.
 *   **Report:** Must include name, age, description of injuries, mental state, and exact time of exam.
 *   **Conclusion:** Must state precise reasons for each conclusion.
 
-**2. Medical Examination of the Accused ([[Section 53A CrPC]] / Section 52 BNSS):**
+**2. Medical Examination of the Accused (Section 53A CrPC / Section 52 BNSS):**
 *   Request must come from a police officer not below the rank of **Sub-Inspector**.
 *   **Force:** Reasonable force **can** be used if the accused refuses.
-*   The examination aims to find evidence connecting the accused to the crime (e.g., [[DNA profiling]], injuries of struggle).
+*   The examination aims to find evidence connecting the accused to the crime (e.g., DNA profiling, injuries of struggle).
 
-**3. Mandatory Treatment ([[Section 357C CrPC]]):**
+**3. Mandatory Treatment (Section 357C CrPC):**
 *   All hospitals (public or private) **must** provide first-aid or medical treatment **free of cost** to victims of rape and acid attacks.
 *   Failure to do so is punishable under **Section 166B IPC**.
 
 **4. Court Proceedings:**
-*   **In-Camera Trial ([[Section 327 CrPC]]):** The inquiry and trial of rape shall be conducted in a closed room (not open to public) to protect the victim's dignity.
+*   **In-Camera Trial (Section 327 CrPC):** The inquiry and trial of rape shall be conducted in a closed room (not open to public) to protect the victim's dignity.
 *   **Identity Protection (Section 228A IPC / Section 72 BNS):** Disclosure of the identity of the rape victim is a punishable offense.
 
 **5. Evidence Act Provisions:**
-*   **Presumption of Absence of Consent ([[Section 114A IEA]]):** In a prosecution for rape, if the sexual intercourse is proved and the woman states she did not consent, the court **shall presume** she did not consent.
+*   **Presumption of Absence of Consent (Section 114A IEA):** In a prosecution for rape, if the sexual intercourse is proved and the woman states she did not consent, the court **shall presume** she did not consent.
 *   **Character Assassination:** Evidence regarding the past sexual experience or "immoral character" of the victim is **irrelevant** and inadmissible to prove consent.
 
 ---
@@ -110,4 +110,41 @@ Rape is a **cognizable, non-bailable, and non-compoundable** offense.
 > Flowchart showing the protocol for examination of a rape survivor (History -> Consent -> General Exam -> Local Exam -> Evidence Collection)
 
 ---
-**Previous:** [[medical termination of Pregnancy]]  **Next:** [[Examination of Rape Survivor]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

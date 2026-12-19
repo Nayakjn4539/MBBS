@@ -1,12 +1,12 @@
 ---
 status: pending
-tags: [infanticide, forensic_medicine, legal_procedures, IPC, live_birth, autopsy, asphyxia, neonaticide]
+tags: []
 subject: Forensic Medicine
 topic: Pregnancy And Infant Deaths
 up: 168
 ---
 
-# [[Pregnancy And Infant Deaths]] > Infanticide
+# Infanticide
 
 ### Definition of Infanticide
 
@@ -17,9 +17,9 @@ up: 168
     *   **In India:** There is **no distinction** between infanticide and murder. It is treated as **Murder** under Section 302 of the Indian Penal Code (IPC). The law does not give any special concession to the mother due to post-partum mental state in the definition of the crime itself.
 
 #### Related Terminologies
-*   **[[Feticide]]:** The killing of a fetus at any time *prior* to birth.
-*   **[[Neonaticide]]:** The killing of a newborn child within the first 24 hours of birth.
-*   **[[Filicide]]:** The killing of a child by its own parents (includes older children).
+*   **Feticide:** The killing of a fetus at any time *prior* to birth.
+*   **Neonaticide:** The killing of a newborn child within the first 24 hours of birth.
+*   **Filicide:** The killing of a child by its own parents (includes older children).
 
 ---
 
@@ -35,7 +35,7 @@ Since Infanticide is not a separate offense in the Indian Penal Code (IPC), rela
 | **Sec 317 IPC** | **Exposure/Abandonment:** Parents/caretakers exposing or leaving a child under 12 years with intention to abandon. | Imprisonment up to 7 years or Fine or Both |
 | **Sec 318 IPC** | **Concealment of Birth:** Secretly burying or disposing of the dead body of a child (whether dead born, stillborn, or died after birth) to conceal the birth. | Imprisonment up to 2 years or Fine or Both |
 
-> **Note:** For a charge of Murder (Infanticide), it must be proved that the child was **[[Live Born]]** (completely expelled and showed signs of life). If the child died *in utero* or during birth (before complete expulsion), it is not murder, though it may fall under Sec 315 or 312 (Causing Miscarriage).
+> **Note:** For a charge of Murder (Infanticide), it must be proved that the child was **Live Born** (completely expelled and showed signs of life). If the child died *in utero* or during birth (before complete expulsion), it is not murder, though it may fall under Sec 315 or 312 (Causing Miscarriage).
 
 ---
 
@@ -49,9 +49,9 @@ In any case of alleged infanticide, the medical expert must answer the following
     *   **Signs:** Length > 35 cm, Weight > 1.1 kg, Eyelids open, Testes descended/Labia minora covered.
 
 2.  **Was the child Dead Born, Stillborn, or Live Born?**
-    *   **[[Dead Born]]:** Died *in utero* (maceration present).
-    *   **[[Stillborn]]:** Born after 28 weeks, but did not breathe or show signs of life *after* complete expulsion.
-    *   **[[Live Born]]:** Showed signs of life (respiration, heart beat, pulsation of cord, movement) after complete expulsion.
+    *   **Dead Born:** Died *in utero* (maceration present).
+    *   **[[Stillbirth vs Live Birth|Stillborn]]:** Born after 28 weeks, but did not breathe or show signs of life *after* complete expulsion.
+    *   **Live Born:** Showed signs of life (respiration, heart beat, pulsation of cord, movement) after complete expulsion.
 
 3.  **If live born, how long did the child survive?**
     *   Determined by changes in the umbilical cord, circulation changes (closure of foramen ovale/ductus arteriosus), and stomach contents (milk).
@@ -75,7 +75,7 @@ A woman/parent is guilty if they fail to take ordinary precautions to save the c
 
 #### 2. Acts of Commission (Active Violence)
 Positive acts done to kill the infant.
-*   **[[Smothering]]:** Closing mouth and nostrils with hand, pillow, or cloth. Commonest method.
+*   **Smothering:** Closing mouth and nostrils with hand, pillow, or cloth. Commonest method.
 *   **[[Strangulation]]:** Using a ligature (often the umbilical cord) or manual throttling.
 *   **Drowning:** Disposing of the infant in a bucket, tank, or well. Sometimes pleaded as accidental birth into a lavatory pan (precipitate labor).
 *   **Head Injury:** Dashing the head against a wall or floor.
@@ -91,8 +91,8 @@ The autopsy aims to prove *live birth* and *cause of death*.
 
 #### 1. Establishing Live Birth
 *   **External Signs:** Chest is arched/drum-shaped (in live born) vs flat (in stillborn).
-*   **Hydrostatic Test ([[Raygat's Test]]):** The lungs float in water if respiration has occurred. (Caution: Decomposition can cause false positives).
-*   **[[Breslau's Second Life Test]]:** Stomach and intestines float in water if air was swallowed (life occurred).
+*   **Hydrostatic Test (Raygat's Test):** The lungs float in water if respiration has occurred. (Caution: Decomposition can cause false positives).
+*   **Breslau's Second Life Test:** Stomach and intestines float in water if air was swallowed (life occurred).
 *   **Histology of Lungs:** Alveoli are expanded and lined by flattened epithelium (live born) vs gland-like appearance with cuboidal epithelium (stillborn).
 
 #### 2. Specific Injury Patterns
@@ -121,4 +121,41 @@ The autopsy aims to prove *live birth* and *cause of death*.
 *   **D**rugs/Poison
 
 ---
-**Previous:** [[MTP Act and PCPNDT Act]]  **Next:** [[Stillbirth vs Live Birth]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

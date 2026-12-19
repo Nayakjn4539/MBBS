@@ -5,24 +5,21 @@ subject: ENT
 topic: Larynx
 up: 128
 ---
-
-# [[Larynx]] > Tuberculosis of Larynx
-
 # Tuberculosis of Larynx
 
-[[Tuberculosis of Larynx]] (Laryngeal Phthisis) is a chronic granulomatous infection of the larynx caused by [[Mycobacterium tuberculosis]]. It is the most common granulomatous disease of the larynx,.
+Tuberculosis of Larynx (Laryngeal Phthisis) is a chronic granulomatous infection of the larynx caused by [[Mycobacterium tuberculosis]]. It is the most common granulomatous disease of the larynx.
 
 ### Etiology and Routes of Infection
-*   **Causative Agent:** [[Mycobacterium tuberculosis]].
-*   **Association:** It is almost always secondary to active [[pulmonary tuberculosis]],,,. Primary laryngeal tuberculosis is rare (approx. 5%).
+*   **Causative Agent:** Mycobacterium tuberculosis.
+*   **Association:** It is almost always secondary to active [[Tuberculosis#Pulmonary Tuberculosis|pulmonary tuberculosis]]. Primary laryngeal tuberculosis is rare (approx. 5%).
 *   **Routes of Spread:**
-    1.  **Bronchogenic (Most Common):** Sputum laden with bacilli from the lungs comes in contact with the posterior larynx during coughing and accumulation,,.
+    1.  **Bronchogenic (Most Common):** Sputum laden with bacilli from the lungs comes in contact with the posterior larynx during coughing and accumulation.
     2.  **Hematogenous:** Blood-borne spread from distant foci.
     3.  **Lymphatic:** From cervical lymph nodes.
-*   **Demographics:** Commonly affects middle-aged males,.
+*   **Demographics:** Commonly affects middle-aged males.
 
 ### Pathology
-The disease process typically starts in the **posterior part** of the larynx because the infected sputum pools there during recumbency and adheres to the rugose epithelium of the interarytenoid region,,,.
+The disease process typically starts in the **posterior part** of the larynx because the infected sputum pools there during recumbency and adheres to the rugose epithelium of the interarytenoid region.
 
 **Sites of Involvement (in decreasing order of frequency),:**
 1.  Interarytenoid region (posterior commissure).
@@ -39,27 +36,27 @@ The disease process typically starts in the **posterior part** of the larynx bec
 ### Clinical Features
 
 #### Symptoms
-*   **Weakness of Voice:** Often the earliest symptom,,.
-*   **Hoarseness:** Progressive and chronic,.
-*   **Odynophagia (Painful Swallowing):** This is a hallmark feature. Pain is severe (often radiating to the ears) and is usually worse with liquids than solids due to exposed nerve endings,,.
-*   **Constitutional Symptoms:** Fever (evening rise), weight loss, night sweats, fatigue, and chronic cough (associated with pulmonary TB),,.
+*   **Weakness of Voice:** Often the earliest symptom.
+*   **Hoarseness:** Progressive and chronic.
+*   **Odynophagia (Painful Swallowing):** This is a hallmark feature. Pain is severe (often radiating to the ears) and is usually worse with liquids than solids due to exposed nerve endings.
+*   **Constitutional Symptoms:** Fever (evening rise), weight loss, night sweats, fatigue, and chronic cough (associated with pulmonary TB).
 
 #### Signs (Laryngoscopic Findings)
 > [!warning] Diagram Alert
 > Draw a larynx showing "Turban Epiglottis", "Mouse-nibbled vocal cords", and "Mammillated arytenoids"
 
-1.  **Posterior Commissure Involvement:** Hyperemia and thickening of the interarytenoid area,.
-2.  **Mammillated Arytenoids:** Swelling in the interarytenoid region gives a "mammillated" (nipple-like) appearance,,.
-3.  **Mouse-Nibbled Vocal Cords:** Ulceration of the vocal cords creates a serrated, irregular edge described as a "mouse-nibbled" appearance,,,.
-4.  **Turban Epiglottis:** Pseudoedema and infiltration of the epiglottis cause it to become swollen, red, and turban-shaped. This is a late sign,,,.
-5.  **Pallor:** The surrounding laryngeal mucosa often appears notably pale,.
-6.  **Ulceration:** Superficial, ragged ulcers with undermined edges, covered by grayish granulation tissue,.
+1.  **Posterior Commissure Involvement:** Hyperemia and thickening of the interarytenoid area.
+2.  **Mammillated Arytenoids:** Swelling in the interarytenoid region gives a "mammillated" (nipple-like) appearance.
+3.  **Mouse-Nibbled Vocal Cords:** Ulceration of the vocal cords creates a serrated, irregular edge described as a "mouse-nibbled" appearance.
+4.  **Turban Epiglottis:** Pseudoedema and infiltration of the epiglottis cause it to become swollen, red, and turban-shaped. This is a late sign.
+5.  **Pallor:** The surrounding laryngeal mucosa often appears notably pale.
+6.  **Ulceration:** Superficial, ragged ulcers with undermined edges, covered by grayish granulation tissue.
 
 ### Diagnosis and Investigations
 1.  **Laryngoscopy:** Reveals the characteristic signs mentioned above (Turban epiglottis, mouse-nibbled cords).
-2.  **Chest X-ray (CXR):** Essential to rule out active pulmonary tuberculosis (apical infiltrates/cavities),,.
-3.  **Sputum Examination:** For Acid-Fast Bacilli (AFB) and culture,.
-4.  **Laryngeal Biopsy:** Mandatory to exclude [[Laryngeal Carcinoma]] and confirm granulomatous pathology (caseating granulomas, Langhans giant cells),,.
+2.  **Chest X-ray (CXR):** Essential to rule out active pulmonary tuberculosis (apical infiltrates/cavities).
+3.  **Sputum Examination:** For Acid-Fast Bacilli (AFB) and culture.
+4.  **Laryngeal Biopsy:** Mandatory to exclude Laryngeal Carcinoma and confirm granulomatous pathology (caseating granulomas, Langhans giant cells).
 5.  **Mantoux Test:** Usually positive.
 
 ### Differential Diagnosis
@@ -85,22 +82,57 @@ It is crucial to differentiate TB larynx from other conditions, particularly mal
 ### Management
 
 **Medical Management:**
-*   **Anti-Tubercular Therapy (ATT):** The primary treatment. Prolonged course of Isoniazid, Rifampicin, Pyrazinamide, and Ethambutol,,.
-*   **Voice Rest:** Essential to reduce laryngeal strain,.
-*   **Symptomatic Relief:** Analgesics for pain; steam inhalation to loosen secretions,.
+*   **Anti-Tubercular Therapy (ATT):** The primary treatment. Prolonged course of Isoniazid, Rifampicin, Pyrazinamide, and Ethambutol.
+*   **Voice Rest:** Essential to reduce laryngeal strain.
+*   **Symptomatic Relief:** Analgesics for pain; steam inhalation to loosen secretions.
 *   **Steroids:** May be used in severe cases to reduce edema and prevent fibrosis/stenosis.
 
 **Surgical Management:**
-*   **Tracheostomy:** Indicated if there is stridor/airway obstruction due to severe edema or stenosis,.
-*   **Surgical Reconstruction:** Only considered for sequelae like laryngeal stenosis *after* the infection is completely inactive,.
+*   **Tracheostomy:** Indicated if there is stridor/airway obstruction due to severe edema or stenosis.
+*   **Surgical Reconstruction:** Only considered for sequelae like laryngeal stenosis *after* the infection is completely inactive.
 
 ### Clinical Implications
 *   **Infectivity:** Laryngeal TB is highly contagious due to the high load of bacilli in the sputum and aerosolization during coughing/phonation. Isolation is important until the patient is non-infectious.
-*   **Mimicry:** TB can clinically resemble [[Squamous cell carcinoma]]. A biopsy is always required to differentiate, and sometimes the two conditions coexist,.
-*   **Lupus of Larynx:** A rare, indolent, painless form of TB affecting the **anterior** larynx (Epiglottis), unlike standard TB which affects the posterior larynx,.
+*   **Mimicry:** TB can clinically resemble [[Squamous cell carcinoma]]. A biopsy is always required to differentiate, and sometimes the two conditions coexist.
+*   **Lupus of Larynx:** A rare, indolent, painless form of TB affecting the **anterior** larynx (Epiglottis), unlike standard TB which affects the posterior larynx.
+
 
 ---
-tags: #Tuberculosis #Larynx #ENT #Infectious_Diseases #Granulomatous_Diseases #Mycobacterium_tuberculosis #Odynophagia #Hoarseness
 
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
 ---
-**Previous:** [[Chronic Laryngitis]]  **Next:** [[Laryngotracheobronchitis and Croup]]

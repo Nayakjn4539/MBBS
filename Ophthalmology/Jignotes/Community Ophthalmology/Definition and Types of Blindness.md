@@ -1,18 +1,17 @@
 ---
 status: pending
-tags: [Blindness, WHO_Classification, NPCBVI, Visual_Impairment, Community_Ophthalmology, Avoidable_Blindness]
+tags: []
 subject: Ophthalmology
 topic: Community Ophthalmology
 up: 237
 ---
 
-# [[Community Ophthalmology]] > Definition and Types of Blindness
 
 # Definition and Types of Blindness (WHO/NPCB)
 
 ## Current Definition of Blindness (WHO & NPCBVI)
 
-Historically, there was a discrepancy between the World Health Organization (WHO) definition and the National Programme for Control of Blindness (NPCB) definition in India. However, in **2017**, India changed its definition under the [[NPCBVI]] (National Programme for Control of Blindness and Visual Impairment) to align with the WHO criteria.
+Historically, there was a discrepancy between the World Health Organization (WHO) definition and the National Programme for Control of Blindness (NPCB) definition in India. However, in **2017**, India changed its definition under the [[Ophthalmology/Jignotes/Community Ophthalmology/National Programme for Control of Blindness\|NPCBVI]] (National Programme for Control of Blindness and Visual Impairment) to align with the WHO criteria.
 
 **Blindness is defined as:**
 *   **Visual Acuity:** Presenting distance visual acuity **less than 3/60** (Snellen) or inability to count fingers at a distance of **3 meters** in the better eye with the best possible correction.
@@ -41,7 +40,7 @@ The WHO classifies visual impairment based on the **Presenting Distance Visual A
 | **5** | **Blindness** | No Perception of Light (NPL) |
 
 **Note:**
-*   [[Visual Impairment]] includes both Low Vision (Categories 1 & 2) and Blindness (Categories 3, 4, & 5).
+*   Visual Impairment includes both Low Vision (Categories 1 & 2) and Blindness (Categories 3, 4, & 5).
 *   Visual fields less than 10° constitute Category 3 (Blindness).
 *   Visual fields between 10° and 20° constitute Category 2 (Severe VI).
 
@@ -79,7 +78,7 @@ Apart from the statistical WHO categories, blindness is often classified based o
 
 ## Concept of Avoidable Blindness
 
-[[Avoidable Blindness]] constitutes approximately **80%** of global blindness. It is the sum of Preventable and Curable blindness.
+Avoidable Blindness constitutes approximately **80%** of global blindness. It is the sum of Preventable and Curable blindness.
 
 ### 1. Preventable Blindness
 *   Loss of vision that could have been completely prevented by timely initiation of preventive measures.
@@ -114,4 +113,41 @@ For the purpose of issuing disability certificates and social benefits, visual d
 *(Note: Visual field loss is also factored in: Field <10° is treated as 100% disability or Category V)*.
 
 ---
-**Previous:** [[Thermal and Radiation Injuries]]  **Next:** [[Vision 2020 The Right to Sight]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

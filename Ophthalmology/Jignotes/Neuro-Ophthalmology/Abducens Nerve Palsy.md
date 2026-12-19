@@ -1,25 +1,25 @@
 ---
 status: pending
-tags: [AbducensNerve, Strabismus, NeuroOphthalmology, Diplopia, CranialNervePalsy]
+tags: []
 subject: Ophthalmology
 topic: Neuro-Ophthalmology
 up: 179
 ---
 
-# [[Neuro-Ophthalmology]] > Abducens Nerve Palsy
+# Neuro-Ophthalmology > Abducens Nerve Palsy
 
-# [[Abducens Nerve]] (CN VI) Palsy
+# Abducens Nerve (CN VI) Palsy
 
-The [[Abducens Nerve]] (CN VI) is the motor nerve responsible for innervating the [[Lateral Rectus]] muscle, which performs abduction of the eye. Paralysis of this nerve results in the inability to abduct the eye, leading to convergent strabismus and horizontal diplopia.
+The Abducens Nerve (CN VI) is the motor nerve responsible for innervating the Lateral Rectus muscle, which performs abduction of the eye. Paralysis of this nerve results in the inability to abduct the eye, leading to convergent strabismus and horizontal diplopia.
 
 ## Anatomical Course and Relationships
 Understanding the course is vital for localizing the lesion.
 
 ### 1. Nuclear Complex
-*   **Location:** Situated in the [[Pons]], ventral to the floor of the [[4th Ventricle]].
+*   **Location:** Situated in the Pons, ventral to the floor of the 4th Ventricle.
 *   **Relations:** Closely related to the nucleus of the [[Facial Nerve]] (CN VII). Fibers of the facial nerve loop around the abducens nucleus (forming the facial colliculus) before exiting.
-*   **Gaze Center:** The [[Paramedian Pontine Reticular Formation]] (PPRF), the center for horizontal conjugate gaze, is located near the abducens nucleus.
-*   **Innervation:** Supplies the ipsilateral [[Lateral Rectus]].
+*   **Gaze Center:** The Paramedian Pontine Reticular Formation (PPRF), the center for horizontal conjugate gaze, is located near the abducens nucleus.
+*   **Innervation:** Supplies the ipsilateral Lateral Rectus.
 
 ### 2. Fascicular Part
 *   Fibers pass ventrally through the pons.
@@ -28,17 +28,17 @@ Understanding the course is vital for localizing the lesion.
 
 ### 3. Basilar/Intracranial Part
 *   Ascends the clivus.
-*   **Dorello's Canal:** The nerve enters the cavernous sinus by passing through [[Dorello's Canal]] under the petroclinoid ligament.
-*   **Clinical Significance:** This long intracranial course and the sharp bend over the petrous tip make it susceptible to raised [[Intracranial Pressure]] (ICP), rendering isolated VI nerve palsy a **False Localizing Sign**.
+*   **Dorello's Canal:** The nerve enters the cavernous sinus by passing through Dorello's Canal under the petroclinoid ligament.
+*   **Clinical Significance:** This long intracranial course and the sharp bend over the petrous tip make it susceptible to raised Intracranial Pressure (ICP), rendering isolated VI nerve palsy a **False Localizing Sign**.
 
 ### 4. Intracavernous Part
-*   **Location:** Runs **inside** the [[Cavernous Sinus]] (not in the lateral wall like CN III and IV).
-*   **Relation:** It runs inferomedially, in close relation to the [[Internal Carotid Artery]] (ICA).
+*   **Location:** Runs **inside** the Cavernous Sinus (not in the lateral wall like CN III and IV).
+*   **Relation:** It runs inferomedially, in close relation to the Internal Carotid Artery (ICA).
 *   **Sympathetic Fibers:** Sympathetic fibers from the carotid plexus join the nerve briefly here.
 
 ### 5. Intraorbital Part
-*   Enters the orbit through the **Superior Orbital Fissure** (within the [[Annulus of Zinn]]).
-*   Innervates the [[Lateral Rectus]] muscle.
+*   Enters the orbit through the **Superior Orbital Fissure** (within the Annulus of Zinn).
+*   Innervates the Lateral Rectus muscle.
 
 > [!warning] Diagram Alert
 > Draw the course of the 6th nerve from the pons to the orbit, highlighting the loop of the 7th nerve around the 6th nucleus and its passage through the cavernous sinus next to the ICA.
@@ -47,7 +47,7 @@ Understanding the course is vital for localizing the lesion.
 
 ## Etiology
 
-*   **Congenital:** Rare, may be due to aplasia/hypoplasia (e.g., [[Duane's Retraction Syndrome]]).
+*   **Congenital:** Rare, may be due to aplasia/hypoplasia (e.g., Duane's Retraction Syndrome).
 *   **Acquired:**
     *   **Vascular (Microvascular):** Diabetes Mellitus, Hypertension (common in older adults; usually pupil sparing).
     *   **Trauma:** Head injury (fracture of the base of skull/petrous temporal bone).
@@ -64,14 +64,14 @@ The hallmark of VI nerve palsy is **defective abduction**.
 
 | Feature | Description |
 | :--- | :--- |
-| **Primary Position** | **Esotropia** (Convergent squint). The affected eye deviates medially due to the unopposed action of the [[Medial Rectus]]. |
+| **Primary Position** | **Esotropia** (Convergent squint). The affected eye deviates medially due to the unopposed action of the Medial Rectus. |
 | **Ocular Movement** | **Limitation of Abduction** on the affected side. |
 | **Diplopia** | **Binocular Horizontal Diplopia**. It is **Uncrossed** (homonymous). The distance between images increases on looking towards the paralyzed side. |
 | **Face Turn** | **Towards the side of the lesion**. (e.g., Right VI palsy $\rightarrow$ Face turn to Right). This minimizes diplopia by placing the eyes in a field of gaze where the lateral rectus is not required. |
 
 ### Clinical Implications of Nuclear vs. Nerve Lesions
 *   **Nerve Lesion:** Causes isolated ipsilateral abduction deficit.
-*   **Nuclear Lesion:** Causes ipsilateral **Horizontal Gaze Palsy**. This prevents the ipsilateral eye from abducting and the contralateral eye from adducting (via the [[Medial Longitudinal Fasciculus]]) towards the side of the lesion.
+*   **Nuclear Lesion:** Causes ipsilateral **Horizontal Gaze Palsy**. This prevents the ipsilateral eye from abducting and the contralateral eye from adducting (via the Medial Longitudinal Fasciculus) towards the side of the lesion.
 
 ---
 
@@ -81,9 +81,9 @@ Lesions in the pons often affect adjacent structures (CN VII, Pyramidal tract).
 
 | Syndrome | Structures Involved | Clinical Presentation |
 | :--- | :--- | :--- |
-| **[[Millard-Gubler Syndrome]]** | CN VI, CN VII, Pyramidal tract (Ventral Pons lesion) | • Ipsilateral VI palsy (Loss of abduction)<br>• Ipsilateral VII palsy (LMN Facial palsy)<br>• Contralateral Hemiplegia |
-| **[[Foville's Syndrome]]** | CN VI Nucleus/PPRF, CN VII, Corticospinal tract (Dorsal Pons lesion) | • **Ipsilateral Horizontal Gaze Palsy** (Eyes look away from lesion)<br>• Ipsilateral VII palsy<br>• Contralateral Hemiplegia |
-| **[[Mobius Syndrome]]** | Bilateral CN VI and CN VII nuclei (Congenital) | • Bilateral loss of abduction<br>• Bilateral facial weakness (Mask-like face) |
+| **Millard-Gubler Syndrome** | CN VI, CN VII, Pyramidal tract (Ventral Pons lesion) | • Ipsilateral VI palsy (Loss of abduction)<br>• Ipsilateral VII palsy (LMN Facial palsy)<br>• Contralateral Hemiplegia |
+| **Foville's Syndrome** | CN VI Nucleus/PPRF, CN VII, Corticospinal tract (Dorsal Pons lesion) | • **Ipsilateral Horizontal Gaze Palsy** (Eyes look away from lesion)<br>• Ipsilateral VII palsy<br>• Contralateral Hemiplegia |
+| **Mobius Syndrome** | Bilateral CN VI and CN VII nuclei (Congenital) | • Bilateral loss of abduction<br>• Bilateral facial weakness (Mask-like face) |
 | **Raymond's Syndrome** | CN VI, Pyramidal tract | • Ipsilateral VI palsy<br>• Contralateral Hemiplegia (No facial palsy) |
 
 ---
@@ -119,7 +119,7 @@ Lesions in the pons often affect adjacent structures (CN VII, Pyramidal tract).
 ### 2. Symptomatic Relief (Diplopia)
 *   **Occlusion:** Patching one eye (usually the affected one) to eliminate diplopia.
 *   **Prisms:** **Base-Out prisms** can be prescribed to fuse images in primary position if the deviation is small and stable.
-*   **Botulinum Toxin (Botox):** Injection into the antagonist [[Medial Rectus]] to prevent contracture during the recovery phase.
+*   **Botulinum Toxin (Botox):** Injection into the antagonist Medial Rectus to prevent contracture during the recovery phase.
 
 ### 3. Surgical Management
 Indicated if no recovery after **6 months** and the deviation is stable.
@@ -139,4 +139,41 @@ Indicated if no recovery after **6 months** and the deviation is stable.
 *   **Millard-Gubler:** Think **M**edial (Pons) and **G** for **6** (VI) and **7** (VII) – *Note: G is the 7th letter of alphabet.*
 
 ---
-**Previous:** [[Trochlear Nerve Palsy]]  **Next:** [[Cavernous Sinus Thrombosis]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

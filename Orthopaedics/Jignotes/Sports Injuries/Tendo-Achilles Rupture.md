@@ -1,19 +1,17 @@
 ---
 status: pending
-tags: [Orthopedics, SportsMedicine, AchillesTendon, ThompsonTest, LowerLimbTrauma, Musculoskeletal]
+tags: []
 subject: Orthopaedics
 topic: Sports Injuries
 up: 175
 ---
 
-# [[Sports Injuries]] > Tendo-Achilles Rupture
-
-### [[Tendo-Achilles Rupture]]
+# Tendo-Achilles Rupture
 
 #### Introduction and Epidemiology
-The [[Achilles Tendon]] (Tendo-Calcaneus) is the strongest and thickest tendon in the human body, formed by the confluence of the [[Gastrocnemius]] and [[Soleus]] muscles inserting into the [[Calcaneus]]. Rupture is a common sports injury, typically occurring in middle-aged individuals (30–50 years), often termed "weekend warriors."
+The Achilles Tendon (Tendo-Calcaneus) is the strongest and thickest tendon in the human body, formed by the confluence of the Gastrocnemius and Soleus muscles inserting into the Calcaneus. Rupture is a common sports injury, typically occurring in middle-aged individuals (30–50 years), often termed "weekend warriors."
 
-*   **Site of Rupture:** usually occurs 2–6 cm proximal to the insertion into the [[Calcaneus]].
+*   **Site of Rupture:** usually occurs 2–6 cm proximal to the insertion into the Calcaneus.
     *   **Why here?** This is a "watershed area" of relative avascularity (poor blood supply), making it prone to degeneration and rupture.
 
 #### Mechanism of Injury
@@ -34,15 +32,15 @@ Rupture usually occurs in a degenerate tendon subjected to sudden stress.
     *   A palpable **gap** or depression is often felt at the rupture site (usually 2-5 cm above the heel).
 *   **Function:**
     *   Inability to stand on tiptoes (loss of plantarflexion power).
-    *   **Note:** Weak plantarflexion may still be possible due to the action of the [[Tibialis Posterior]], [[Flexor Hallucis Longus]], and [[Flexor Digitorum Longus]], which can mislead the diagnosis.
+    *   **Note:** Weak plantarflexion may still be possible due to the action of the Tibialis Posterior, Flexor Hallucis Longus, and Flexor Digitorum Longus, which can mislead the diagnosis.
 
 #### Special Tests
 
-**1. [[Thompson Test]] (Simmonds' Test)**
+**1. Thompson Test (Simmonds' Test)**
 This is the **gold standard** clinical test for diagnosing a complete Achilles tendon rupture.
 
 *   **Position:** Patient lies prone (face down) with feet hanging off the edge of the bed, or knees flexed to 90 degrees.
-*   **Technique:** The examiner squeezes the [[Calf Muscle]] belly firmly.
+*   **Technique:** The examiner squeezes the Calf Muscle belly firmly.
 *   **Normal Response (Negative Test):** The foot passively plantarflexes (points downward) due to the intact tension transmission from the muscle to the foot.
 *   **Abnormal Response (Positive Test):** The foot **remains still** (does not plantarflex). This indicates a complete disruption of the continuity between the calf muscles and the foot.
 
@@ -67,7 +65,7 @@ This is the **gold standard** clinical test for diagnosing a complete Achilles t
 *   **X-ray:** Generally normal but may show:
     *   Loss of Kager’s triangle (fat pad lucency).
     *   Soft tissue swelling.
-    *   Rule out avulsion fracture of the [[Calcaneus]].
+    *   Rule out avulsion fracture of the Calcaneus.
 
 #### Treatment
 
@@ -82,12 +80,12 @@ This is the **gold standard** clinical test for diagnosing a complete Achilles t
 *   **Indication:** Young active patients, athletes, delayed presentation, or failed conservative treatment.
 *   **Method:**
     *   **Open Repair:** End-to-end suturing (e.g., Kessler or Bunnell sutures).
-    *   **Percutaneous Repair:** Minimally invasive, lower wound complication risk but higher risk of [[Sural Nerve]] injury.
+    *   **Percutaneous Repair:** Minimally invasive, lower wound complication risk but higher risk of Sural Nerve injury.
 *   **Pros:** Lower re-rupture rate, earlier mobilization, better functional power.
 *   **Cons:** Risk of wound breakdown, infection, and nerve injury.
 
 #### Clinical Implications
-*   **Missed Diagnosis:** Up to 25% of ruptures are missed initially because patients can still actively plantarflex using accessory muscles (Long toe flexors). Always perform the [[Thompson Test]].
+*   **Missed Diagnosis:** Up to 25% of ruptures are missed initially because patients can still actively plantarflex using accessory muscles (Long toe flexors). Always perform the Thompson Test.
 *   **Fluoroquinolones:** Use of antibiotics like Ciprofloxacin is a risk factor for tendon degeneration and rupture.
 *   **Steroid Injections:** Direct injection into the Achilles tendon is contraindicated due to high risk of rupture.
 
@@ -100,4 +98,41 @@ This is the **gold standard** clinical test for diagnosing a complete Achilles t
 *   **A**ntibiotics (Fluoroquinolones)
 
 ---
-**Previous:** [[Ankle Sprains]]  **Next:** [[Rotator Cuff Tears]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

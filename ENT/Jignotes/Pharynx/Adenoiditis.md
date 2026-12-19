@@ -1,19 +1,18 @@
 ---
 status: pending
-tags: [Adenoids, Adenoidectomy, ObstructiveSleepApnea, OtitisMedia, PediatricENT, WaldeyersRing]
+tags: []
 subject: ENT
 topic: Pharynx
 up: 105
 ---
 
-# [[Pharynx]] > Adenoiditis
 
 # ADENOIDITIS AND ADENOID HYPERTROPHY
 
 The [[adenoids]], also known as the **nasopharyngeal tonsil** or **Luschka’s tonsil**, are a subepithelial collection of lymphoid tissue situated at the junction of the roof and the posterior wall of the [[nasopharynx]]. They form the superior component of [[Waldeyer's ring]].
 
 ### Surgical Anatomy
-*   **Structure:** Composed of vertical ridges of lymphoid tissue separated by deep clefts. Unlike [[palatine tonsils]], adenoids have **no capsule** and **no crypts**.
+*   **Structure:** Composed of vertical ridges of lymphoid tissue separated by deep clefts. Unlike palatine tonsils, adenoids have **no capsule** and **no crypts**.
 *   **Epithelium:** Covered mainly by **ciliated pseudostratified columnar epithelium** (respiratory epithelium), with some stratified squamous and transitional areas.
 *   **Development:**
     *   Present at birth.
@@ -22,7 +21,7 @@ The [[adenoids]], also known as the **nasopharyngeal tonsil** or **Luschka’s t
 *   **Blood Supply:**
     *   Ascending palatine artery (Facial artery).
     *   Ascending pharyngeal artery (External Carotid).
-    *   Pharyngeal branch of [[internal maxillary artery]].
+    *   Pharyngeal branch of internal maxillary artery.
     *   Ascending cervical artery.
 *   **Nerve Supply:** CN IX (Glossopharyngeal) and CN X (Vagus).
 
@@ -33,7 +32,7 @@ The [[adenoids]], also known as the **nasopharyngeal tonsil** or **Luschka’s t
 
 1.  **Physiological Hypertrophy:** Natural growth peak at 3–7 years.
 2.  **Infection (Recurrent URI):**
-    *   **Viral:** [[Rhinovirus]], Adenovirus, Influenza.
+    *   **Viral:** Rhinovirus, Adenovirus, Influenza.
     *   **Bacterial:** *Haemophilus influenzae*, Group A Beta-hemolytic *Streptococcus*, *Moraxella catarrhalis*, *Staphylococcus aureus*.
     *   The adenoid acts as a reservoir for pathogenic bacteria (biofilms), leading to recurrent ear and sinus infections.
 3.  **Allergy:** Chronic allergic rhinitis contributes to enlargement.
@@ -47,7 +46,7 @@ Symptoms depend on the size of the adenoid mass relative to the nasopharyngeal s
 #### 1. Nasal Symptoms
 *   **Nasal Obstruction:** Commonest symptom. Leads to mouth breathing and difficulty suckling in infants (failure to thrive).
 *   **Nasal Discharge:** Due to choanal obstruction preventing drainage; child often has a "wet bubbly nose".
-*   **Sinusitis:** Chronic [[maxillary sinusitis]] due to persistent stasis.
+*   **Sinusitis:** Chronic maxillary sinusitis due to persistent stasis.
 *   **Epistaxis:** Occurs when acutely inflamed.
 *   **Voice Change:** **Rhinolalia Clausa** (hyponasal voice/lack of nasal resonance) due to nasopharyngeal obstruction.
 
@@ -117,9 +116,9 @@ Indicated for mild symptoms or acute infection.
 Removal of the adenoid tissue. Usually performed under General Anesthesia with oral endotracheal intubation.
 
 **Indications for [[Adenoidectomy]]:**
-1.  **Obstruction:** [[Obstructive sleep apnea]] (OSA), cor pulmonale, severe snoring, adenoid facies.
+1.  **Obstruction:** Obstructive sleep apnea (OSA), cor pulmonale, severe snoring, adenoid facies.
 2.  **Infection:** Recurrent rhinosinusitis not responding to medical therapy.
-3.  **Ear Disease:** Chronic [[Otitis Media with Effusion]] (OME) > 3 months, Recurrent AOM (associated with grommet insertion).
+3.  **Ear Disease:** Chronic Otitis Media with Effusion (OME) > 3 months, Recurrent AOM (associated with grommet insertion).
 4.  **Dental:** Dental malocclusion (prevention of recurrence after orthodontic treatment).
 
 **Contraindications:**
@@ -143,4 +142,41 @@ Removal of the adenoid tissue. Usually performed under General Anesthesia with o
 *   **Recurrence:** If tissue is left behind.
 
 ---
-**Previous:** [[Adenoids]]  **Next:** [[Juvenile Nasopharyngeal Angiofibroma]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

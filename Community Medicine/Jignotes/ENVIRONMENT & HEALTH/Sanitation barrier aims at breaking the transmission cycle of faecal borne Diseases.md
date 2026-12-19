@@ -1,17 +1,17 @@
 ---
 status: pending
-tags: [SanitationBarrier, FaecalOralRoute, EnvironmentalHealth, SanitaryLatrine, DiseaseTransmission, PublicHealth, CommunicableDiseases]
+tags: []
 subject: Community Medicine
 topic: ENVIRONMENT & HEALTH
 up: 328
 ---
 
-# [[ENVIRONMENT & HEALTH]] > Sanitation barrier aims at breaking the transmission cycle of faecal borne Diseases
+# Sanitation barrier aims at breaking the transmission cycle of faecal borne Diseases
 
 ### Sanitation Barrier
 
 **Definition**
-The [[Sanitation Barrier]] is the mechanism of segregating human excreta (faeces) from the environment to prevent the spread of diseases. It creates a physical obstacle that breaks the chain of transmission of faecal-borne pathogens to a new host.
+The [[Sanitation barrier]] is the mechanism of segregating human excreta (faeces) from the environment to prevent the spread of diseases. It creates a physical obstacle that breaks the chain of transmission of faecal-borne pathogens to a new host.
 
 **The Problem: Transmission Cycle (The 5 Fs)**
 Faecal-borne diseases are transmitted from the excreta of a sick person or carrier to a new host through various channels, commonly known as the **5 Fs** (or sometimes 7 Fs).
@@ -34,8 +34,8 @@ The sanitation barrier segregates faeces so that the disease agent cannot reach 
 3.  **Preventing Direct Contact:** It stops pathogens from contaminating hands (Fingers) and inanimate objects (Fomites).
 
 **Methods to Establish the Sanitation Barrier**
-*   **[[Sanitary Latrine]]:** The primary method. A latrine is considered sanitary if it fulfils specific criteria (does not pollute soil/water, not accessible to flies, no nuisance).
-*   **[[Water Seal]]:** In water-seal latrines (e.g., RCA or PRAI type), a small depth of water (approx. 2 cm) in the trap acts as a seal. This prevents:
+*   **[[Disposal of Wastes Solid Waste Management|Sanitary Latrine]]:** The primary method. A latrine is considered sanitary if it fulfils specific criteria (does not pollute soil/water, not accessible to flies, no nuisance).
+*   **Water Seal:** In water-seal latrines (e.g., RCA or PRAI type), a small depth of water (approx. 2 cm) in the trap acts as a seal. This prevents:
     *   Access by flies to the night soil.
     *   Escape of foul gases and odours.
 *   **Disposal Pits/Septic Tanks:** For safe containment and anaerobic digestion of waste.
@@ -50,8 +50,8 @@ While the physical segregation of faeces is the primary barrier, supplementary m
 
 **Diseases Prevented (Faecal-Borne Diseases)**
 Proper sanitation prevents the transmission of:
-*   **Bacterial:** [[Typhoid]], Paratyphoid, [[Cholera]], Bacillary Dysentery.
-*   **Viral:** [[Hepatitis A]], Hepatitis E, [[Orthopaedics/Jignotes/Pediatric Orthopaedics/Poliomyelitis]], Rotavirus.
+*   **Bacterial:** [[Enteric Fever|Typhoid]], Paratyphoid, [[Cholera]], Bacillary Dysentery.
+*   **Viral:** [[Hepatitis A]], Hepatitis E, [[Orthopaedics/Jignotes/Pediatric Orthopaedics/Poliomyelitis|Poliomyelitis]], Rotavirus.
 *   **Protozoal:** Amoebiasis, Giardiasis.
 *   **Helminthic:** Roundworm (Ascariasis), Hookworm, Whipworm.
 
@@ -69,4 +69,41 @@ To remember the routes of transmission blocked by the barrier:
 *   **F**luid (Water)
 
 ---
-**Previous:** [[Overcrowding is a health hazard]]  **Next:** [[Name the different types of biomedical wastes generated in your hospital. Write the measures for the]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

@@ -5,8 +5,7 @@ subject: Forensic Medicine
 topic: Irritant Poisons (Organic)
 up: 206
 ---
-
-# [[Irritant Poisons (Organic)]] > Abrus Precatorius (Sui)
+# Abrus Precatorius (Sui)
 
 ### Abrus Precatorius (The Jequirity Bean)
 
@@ -17,11 +16,11 @@ up: 206
 *   **Appearance:** The seeds are small, spherical/oval, hard, and glossy.
     *   **Color:** Attractive bright scarlet red with a black spot at one pole (hilum).
     *   **Weight:** consistently **105 mg**. Used by jewelers in the past as a standard weight (**1 Rati**).
-*   **Classification:** [[Organic Irritant Poison]] (Vegetable origin).
+*   **Classification:** Organic Irritant Poison (Vegetable origin).
 
 #### 2. Active Principles
 The poisonous part is the **seed**.
-*   **[[Abrin]]:** A **[[Toxalbumin]]** (Phytotoxin). It is chemically similar to Ricin (from Castor) but is **10 times more toxic**.
+*   **Abrin:** A **Toxalbumin** (Phytotoxin). It is chemically similar to Ricin (from Castor) but is **10 times more toxic**.
     *   It inhibits protein synthesis and causes agglutination of RBCs (hemolysis).
     *   It is **thermolabile** (destroyed by boiling).
 *   **Other components:** Abrine (amino acid), Abralic acid.
@@ -36,7 +35,7 @@ This is a unique medicolegal aspect of Abrus poisoning, widely used for cattle p
 **Method of Preparation:**
 1.  Seeds are decorticated (outer shell removed).
 2.  The kernel is powdered and macerated with water or spirit.
-3.  Often mixed with **[[Datura]]**, **[[Opium]]**, and **Onion** to form a paste.
+3.  Often mixed with **Datura**, **Opium**, and **Onion** to form a paste.
 4.  The paste is shaped into sharp, needle-like spikes (approx 1.5 cm long).
 5.  These are dried in the sun until hard.
 6.  The needles are fitted into a wooden handle or held between fingers.
@@ -58,7 +57,7 @@ Symptoms appear after a latent period (few hours to days):
 *   **Local:**
     *   Pain and swelling at the site of injection.
     *   Inflammation, edema, and necrosis (oozing of serosanguinous fluid).
-    *   Resembles a **[[Viper Bite]]** lesion.
+    *   Resembles a **Viper Bite** lesion.
 *   **Systemic:**
     *   The toxin enters circulation causing agglutination of red cells.
     *   Pyrexia, vertigo, generalized convulsions.
@@ -69,7 +68,7 @@ Symptoms appear after a latent period (few hours to days):
 #### 5. Diagnosis: Sui Poisoning vs. Viper Bite
 This is a classic exam question.
 
-| Feature | Sui Poisoning (Abrus) | [[Viper Bite]] |
+| Feature | Sui Poisoning (Abrus) | Viper Bite |
 | :--- | :--- | :--- |
 | **History** | No history of snake bite. History of assault/slap. | History of snake bite usually present. |
 | **Puncture Marks** | Single puncture mark (needle track). | Two fang marks (2.5 cm apart). |
@@ -130,8 +129,43 @@ There is no specific antidote readily available (Anti-abrin exists but is rare).
 *   **T** - **T**reatment includes Urine Alkalinization.
 *   **I** - **I**njection (Sui) mimics Viper bite.
 
----
-tags: #forensic_toxicology #organic_irritants #abrus_precatorius #sui_poisoning #toxalbumin #jequirity
 
 ---
-**Previous:** [[Castor Oil and Croton]]  **Next:** [[Calotropis and Semecarpus]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

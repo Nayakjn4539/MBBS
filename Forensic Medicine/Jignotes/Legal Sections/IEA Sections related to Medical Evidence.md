@@ -1,21 +1,21 @@
 ---
 status: pending
-tags: [IndianEvidenceAct, MedicalEvidence, ForensicMedicine, LegalProcedures, ExpertWitness, DyingDeclaration]
+tags: []
 subject: Forensic Medicine
 topic: Legal Sections
 up: 252
 ---
 
-# [[Legal Sections]] > IEA Sections related to Medical Evidence
+# IEA Sections related to Medical Evidence
 
-### [[Indian Evidence Act]] (IEA), 1872: Sections Related to Medical Evidence
+### Indian Evidence Act (IEA), 1872: Sections Related to Medical Evidence
 
-The Indian Evidence Act (IEA) governs the admissibility of evidence in Indian courts. A medical officer usually appears in court as an [[Expert Witness]]. The following sections are critical for a medical graduate to understand regarding legal procedures and testimony.
+The Indian Evidence Act (IEA) governs the admissibility of evidence in Indian courts. A medical officer usually appears in court as an Expert Witness. The following sections are critical for a medical graduate to understand regarding legal procedures and testimony.
 
 ### 1. Definition of Evidence (Section 3 IEA)
 **Evidence** means and includes:
 1.  **Oral Evidence:** All statements which the Court permits or requires to be made before it by witnesses.
-2.  **Documentary Evidence:** All documents produced for the inspection of the Court (e.g., [[Medical Certificates]], Medicolegal Reports).
+2.  **Documentary Evidence:** All documents produced for the inspection of the Court (e.g., Medical Certificates, Medicolegal Reports).
 
 ### 2. Dying Declaration (Section 32 Clause 1 IEA)
 This is one of the most important sections for a doctor attending to a terminal patient.
@@ -25,7 +25,7 @@ This is one of the most important sections for a doctor attending to a terminal 
 
 ### 3. Opinions of Experts (Section 45 IEA)
 *   **Definition:** When the Court has to form an opinion upon a point of foreign law, or of science, or art, or as to identity of handwriting or finger impressions, the opinions upon that point of persons specially skilled in such foreign law, science or art, are relevant facts.
-*   **Application:** A doctor is an [[Expert Witness]] under this section. The court relies on the doctor for opinions on cause of death, nature of injuries, weapon used, etc.
+*   **Application:** A doctor is an Expert Witness under this section. The court relies on the doctor for opinions on cause of death, nature of injuries, weapon used, etc.
 
 ### 4. Oral Evidence Must be Direct (Section 60 IEA)
 *   **Rule:** Oral evidence must, in all cases, whatever, be direct.
@@ -55,7 +55,7 @@ These sections define the stages of recording evidence in court.
 
 ### 8. Refreshing Memory (Section 159 IEA)
 *   **Provision:** A witness may, while under examination, refresh his memory by referring to any writing made by himself at the time of the transaction concerning which he is questioned, or so soon afterwards that the Court considers it likely that the transaction was at that time fresh in his memory.
-*   **Significance:** A doctor can refer to his/her original notes, [[Postmortem Report]], or MLR in the witness box.
+*   **Significance:** A doctor can refer to his/her original notes, Postmortem Report, or MLR in the witness box.
 
 ### 9. Protection of Witness (Section 132 IEA)
 *   **Provision:** A witness shall not be excused from answering any question as to any matter relevant to the matter in issue... upon the ground that the answer... will criminate, or may tend directly or indirectly to criminate, such witness.
@@ -75,13 +75,50 @@ This section generally deals with the adverse party's right to see the writing u
 
 | Section | Concept | Keyword/Mnemonic |
 | :--- | :--- | :--- |
-| **Sec 32** | [[Dying Declaration]] | **32** (Words of the dead are true) |
-| **Sec 45** | [[Expert Witness]] | **4-5** (Doctor arrives) |
+| **Sec 32** | [[Dying Declaration and Dying Deposition#Dying Declaration\|Dying Declaration]] | **32** (Words of the dead are true) |
+| **Sec 45** | Expert Witness | **4-5** (Doctor arrives) |
 | **Sec 60** | Direct Evidence | Oral must be **Direct** |
 | **Sec 137** | Stages of Exam | Chief, Cross, Re-exam |
 | **Sec 141** | Leading Question | Suggesting the answer |
-| **Sec 154** | [[Hostile Witness]] | Turning against own party |
+| **Sec 154** | Hostile Witness | Turning against own party |
 | **Sec 159** | Refreshing Memory | Reading notes in court |
 
 ---
-**Previous:** [[Important CrPC Sections]]  **Next:** [[tests for blood stains]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

@@ -1,16 +1,16 @@
 ---
-status: pending
-tags: [HealthManagement, HealthEconomics, CostBenefitAnalysis, CostEffectivenessAnalysis, PublicHealthAdministration, QuantitativeMethods]
+status: Exam2
+tags: []
 subject: Community medicine - kpark
 topic: Health Planning And Management
 up: 182
 ---
 
-# [[Health Planning And Management]] > Management Techniques
+# Management Techniques
 
 ### Management Techniques in Health Planning
 
-Management techniques are methods based on behavioral sciences and quantitative methods designed to help managers achieve stated goals efficiently. In the health sector, where resources are often limited, [[quantitative methods]] derived from economics and operational research are crucial for decision-making.
+Management techniques are methods based on behavioral sciences and quantitative methods designed to help managers achieve stated goals efficiently. In the health sector, where resources are often limited, quantitative methods derived from economics and operational research are crucial for decision-making.
 
 #### 1. Cost-Benefit Analysis (CBA)
 This technique compares the economic benefits of a program with the cost of that program.
@@ -40,7 +40,7 @@ This is a more promising and widely used tool in the health field than CBA.
 #### 3. Cost-Utility Analysis (CUA)
 A specialized form of CEA where the quality of the health outcome is also measured.
 
-*   **Metric:** Outcomes are expressed in [[Quality Adjusted Life Years]] (QALYs) or Disability Adjusted Life Years ([[DALY]]s).
+*   **Metric:** Outcomes are expressed in Quality Adjusted Life Years (QALYs) or Disability Adjusted Life Years ([[Indicators of Health|DALY]]s).
 *   **Application:** Useful when comparing interventions that affect both the **quantity** (length) and **quality** of life.
 
 #### 4. Cost-Minimization Analysis (CMA)
@@ -50,7 +50,7 @@ A specialized form of CEA where the quality of the health outcome is also measur
 #### 5. Other Quantitative Techniques
 *   **Cost Accounting:** Provides basic data on the cost structure of a program (e.g., unit cost per patient). It is essential for cost control and planning.
 *   **Input-Output Analysis:** Shows how much input (money/material) is needed to produce a unit of output (inoculations performed). Helps calculate the effects of changing inputs.
-*   **Network Analysis:** Graphic plan of events to reach an objective. Includes [[PERT]] (Program Evaluation and Review Technique) and [[CPM]] (Critical Path Method) to identify the longest path (critical path) of a project to prevent delays.
+*   **[[Network Analysis]]:** Graphic plan of events to reach an objective. Includes PERT (Program Evaluation and Review Technique) and CPM (Critical Path Method) to identify the longest path (critical path) of a project to prevent delays.
 
 ---
 
@@ -78,4 +78,41 @@ To remember the difference between **CBA** and **CEA**:
 > Flowchart showing the decision making process: Problem -> Alternative Solutions -> Cost Analysis -> Selection of Best Intervention
 
 ---
-**Previous:** [[Health Committees in India]]  **Next:** [[Levels of Health Care]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

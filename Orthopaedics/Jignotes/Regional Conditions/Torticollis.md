@@ -1,19 +1,18 @@
 ---
 status: pending
-tags: [Torticollis, WryNeck, CervicalSpondylosis, Sternocleidomastoid, DiscProlapse, Orthopedics]
+tags: []
 subject: Orthopaedics
 topic: Regional Conditions
 up: 184
 ---
 
-# [[Regional Conditions]] > Torticollis
 
 # Torticollis (Acquired)
 
 ### Definition
 **Torticollis** (Latin: *tortus* = twisted; *collum* = neck), also known as **Wry Neck** or **Skew Neck**, is a deformity where the neck is twisted. It is characterized by the head being tilted towards the affected side, while the chin is rotated and pointed towards the opposite side.
 
-While congenital forms exist (e.g., [[Sternocleidomastoid Tumor]]), **Acquired Torticollis** refers to the development of the deformity later in life due to secondary causes.
+While congenital forms exist (e.g., Sternocleidomastoid Tumor), **Acquired Torticollis** refers to the development of the deformity later in life due to secondary causes.
 
 ---
 
@@ -22,9 +21,9 @@ Acquired torticollis can be classified based on the underlying etiology. It is o
 
 | Type | Underlying Cause | Characteristics |
 | :--- | :--- | :--- |
-| **Reflex Torticollis** | • **Acute Disc Prolapse** (Commonest cause in adults)<br>• Inflamed cervical lymph nodes (Lymphadenitis)<br>• Retropharyngeal abscess | Due to muscle spasm protecting a painful lesion. The [[Sternocleidomastoid muscle]] goes into spasm to prevent movement at the affected site. |
-| **Infective** | • [[Tuberculosis of Spine]] (TB)<br>• Pyogenic infection (Osteomyelitis)<br>• Inflamed neck glands (Tonsillitis, Pharyngitis) | Infection leads to irritation of nerve roots or direct muscle involvement, causing spasm. |
-| **Traumatic** | • Fracture-dislocations of cervical spine<br>• Soft tissue injury (e.g., [[Whiplash Injury]])<br>• **Rotary Subluxation** (C1-C2) | Sudden twisting strain or direct trauma causes protective muscle splinting. |
+| **Reflex Torticollis** | • **Acute Disc Prolapse** (Commonest cause in adults)<br>• Inflamed cervical lymph nodes (Lymphadenitis)<br>• Retropharyngeal abscess | Due to muscle spasm protecting a painful lesion. The Sternocleidomastoid muscle goes into spasm to prevent movement at the affected site. |
+| **Infective** | • Tuberculosis of Spine (TB)<br>• Pyogenic infection (Osteomyelitis)<br>• Inflamed neck glands (Tonsillitis, Pharyngitis) | Infection leads to irritation of nerve roots or direct muscle involvement, causing spasm. |
+| **Traumatic** | • Fracture-dislocations of cervical spine<br>• Soft tissue injury (e.g., Whiplash Injury)<br>• **Rotary Subluxation** (C1-C2) | Sudden twisting strain or direct trauma causes protective muscle splinting. |
 | **Spasmodic** | • CNS disorder (Dystonia)<br>• Idiopathic | Characterized by clonic or tonic spasms of the sternocleidomastoid and trapezius. Often painful and seen in adults. |
 | **Ocular** | • Visual defects<br>• Squint (Strabismus)<br>• CN IV palsy | The patient tilts the head to compensate for visual disturbances (e.g., diplopia). |
 | **Rheumatic** | • Exposure to cold/draughts | Also known as "Fibromyositis". Sudden onset after sleeping in a draft. |
@@ -43,7 +42,7 @@ The presentation depends on the underlying cause, but general features include:
 *   **Pain and Stiffness:**
     *   **Acute onset:** Usually associated with severe pain and stiffness (e.g., acute disc prolapse or "crick in the neck" from cold exposure).
     *   **Insidious onset:** May be painless initially (e.g., ocular or early TB), but spasmodic types are often painful.
-*   **Muscle Spasm:** The [[Sternocleidomastoid muscle]] (SCM) on the affected side is often prominent, tight, and tender.
+*   **Muscle Spasm:** The Sternocleidomastoid muscle (SCM) on the affected side is often prominent, tight, and tender.
 *   **Restricted Movement:** Active and passive movements are limited, particularly rotation towards the side of the deformity and lateral flexion away from it.
 
 #### Specific Presentations by Cause
@@ -106,4 +105,41 @@ Surgery is rarely indicated for acquired torticollis unless there is a specific 
 *   **Children:** Acquired torticollis in children after a respiratory infection may indicate **Grisel’s Syndrome** (atlantoaxial subluxation)—requires urgent stabilization.
 
 ---
-**Previous:** [[Plantar Fasciitis]]  **Next:** [[Cervical Spondylosis and Radiculopathy]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

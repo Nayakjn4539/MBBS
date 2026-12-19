@@ -1,17 +1,15 @@
 ---
 status: pending
-tags: [ColdChain, ILR, VVM, ShakeTest, Immunization, VaccineSensitivity, OpenVialPolicy, PreventiveMedicine]
+tags: []
 subject: Community medicine - kpark
 topic: Preventive Medicine In Obstetrics, Paediatrics And Geriatrics
 up: 119
 ---
 
-# [[Preventive Medicine In Obstetrics, Paediatrics And Geriatrics]] > Cold Chain Equipment and Maintenance
-
-### Cold Chain Equipment and Maintenance
+# Cold Chain Equipment and Maintenance
 
 **Definition**
-The [[Cold Chain]] is a system of storage and transport of vaccines at low temperatures from the manufacturer to the actual vaccination site.
+The [[Cold Chain Equipment and Maintenance|Cold Chain]] is a system of storage and transport of vaccines at low temperatures from the manufacturer to the actual vaccination site.
 *   **Objective:** To maintain the potency of vaccines, as once lost, potency cannot be regained.
 *   **Key Temperature:** generally **+2°C to +8°C** for all vaccines at the PHC level.
 
@@ -60,7 +58,7 @@ This is the **most important component** of the cold chain in India.
 *   **Temperature:** -15°C to -25°C.
 *   **Use:**
     *   **District Level:** Storing OPV and freezing ice packs.
-    *   **PHC Level:** **ONLY** for preparation of [[Ice Packs]]. **Do not store vaccines here** (except OPV in emergencies).
+    *   **PHC Level:** **ONLY** for preparation of Ice Packs. **Do not store vaccines here** (except OPV in emergencies).
 
 #### 3. Cold Boxes
 *   **Use:** Transportation of vaccines in bulk and emergency storage during breakdowns.
@@ -97,7 +95,7 @@ This is the **most important component** of the cold chain in India.
 Knowing which vaccine is sensitive to what is critical for storage.
 
 1.  **Heat Sensitive (Most to Least):**
-    *   [[Reconstituted BCG]] (Most sensitive) > OPV > Measles > DPT > BCG (Powder) > TT (Least sensitive/Most heat stable).
+    *   Reconstituted BCG (Most sensitive) > OPV > Measles > DPT > BCG (Powder) > TT (Least sensitive/Most heat stable).
 2.  **Freeze Sensitive (Most to Least):**
     *   **Hep B** (Most sensitive) > Pentavalent > DPT > TT.
     *   *Clinical Relevance:* Freezing adsorbed vaccines (DPT, Td, Hep B) breaks the bond between antigen and adjuvant (aluminum), making the vaccine ineffective and causing sterile abscesses.
@@ -126,4 +124,41 @@ Used to check if a freeze-sensitive vaccine (DPT, Hep B, Penta, TT) has been dam
 *   **Reverse Cold Chain:** Transporting stool samples for Polio surveillance from the field to the laboratory at +2°C to +8°C.
 
 ---
-**Previous:** [[Universal Immunization Program and NIS]]  **Next:** [[Adverse Events Following Immunization]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

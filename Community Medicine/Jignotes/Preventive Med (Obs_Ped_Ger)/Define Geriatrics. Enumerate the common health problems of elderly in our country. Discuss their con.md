@@ -1,16 +1,16 @@
 ---
 status: pending
-tags: [geriatrics, preventive_medicine, NPHCE, elderly_health, levels_of_prevention]
+tags: []
 subject: Community Medicine
 topic: PREVENTIVE MEDICINE IN OBSTETRICS, PAEDIATRICS AND GERIATRICS
 up: 253
 ---
 
-# [[PREVENTIVE MEDICINE IN OBSTETRICS, PAEDIATRICS AND GERIATRICS]] > Define Geriatrics. Enumerate the common health problems of elderly in our country. Discuss their control and preventive measures.
+# PREVENTIVE MEDICINE IN OBSTETRICS, PAEDIATRICS AND GERIATRICS > Define Geriatrics. Enumerate the common health problems of elderly in our country. Discuss their control and preventive measures.
 
 ### Definition
 
-**[[Geriatrics]]** (Clinical Gerontology) is defined as the branch of medicine dealing with the clinical, preventive, remedial, and social aspects of illness in the elderly.
+**Geriatrics** (Clinical Gerontology) is defined as the branch of medicine dealing with the clinical, preventive, remedial, and social aspects of illness in the elderly.
 *   **Gerontology** is the scientific study of the physical and psychological changes which are incident to old age.
 
 > **Note:** Sir James Sterling Ross stated the principle of preventive medicine in geriatrics as: *"You do not heal old age. You protect it; you promote it; you extend it."*
@@ -22,7 +22,7 @@ up: 253
 The health problems of the aged can be broadly classified into three categories based on the nature of the condition:
 
 #### 1. Problems Due to the Ageing Process (Physiological)
-These are disabilities incident to the biological process of [[senescence]].
+These are disabilities incident to the biological process of senescence.
 *   **Sensory Impairment:** [[Senile Cataract]], [[Glaucoma]], and Nerve deafness (Presbycusis).
 *   **Locomotor:** [[Osteoporosis]] affecting mobility.
 *   **Respiratory:** Emphysema (loss of lung elasticity).
@@ -30,10 +30,10 @@ These are disabilities incident to the biological process of [[senescence]].
 
 #### 2. Problems Associated with Long-term Illness (Pathological)
 These are chronic diseases more frequent among older people.
-*   **Cardiovascular:** [[Atherosclerosis]], [[Hypertension]], and Ischemic Heart Disease (IHD).
+*   **Cardiovascular:** [[Atherosclerosis]], [[Cardiovascular Diseases|Hypertension]], and Ischemic Heart Disease (IHD).
 *   **Locomotor System:** Fibrositis, Gout, [[Osteoarthritis]], Rheumatoid arthritis, and Spondylitis. These cause maximum discomfort and disability.
 *   **Respiratory:** Chronic bronchitis and Asthma.
-*   **Genitourinary:** Enlargement of the prostate ([[BPH]]), dysuria, frequency, and urgency of micturition.
+*   **Genitourinary:** Enlargement of the prostate ([[Geriatric Health Problems|BPH]]), dysuria, frequency, and urgency of micturition.
 *   **Metabolic/Endocrine:** [[Diabetes Mellitus]] (approx. 75% of diabetics are over 50 years of age).
 *   **Accidents:** Falls leading to fractures (commonly fracture neck of femur) due to brittle bones and slow reflexes.
 *   **Neoplasms:** Cancer of the prostate and other malignancies.
@@ -66,8 +66,8 @@ The strategy for geriatric care involves "Healthy Ageing" using the levels of pr
 Aims to prevent the onset of disease by modifying risk factors.
 *   **Diet and Nutrition:**
     *   Balanced diet to prevent malnutrition and obesity.
-    *   Reduction of **saturated fats** and **salt** (<5g/day) to control [[Hypertension]] and CVD.
-    *   Adequate calcium and Vitamin D to prevent [[Osteoporosis]].
+    *   Reduction of **saturated fats** and **salt** (<5g/day) to control Hypertension and CVD.
+    *   Adequate calcium and Vitamin D to prevent Osteoporosis.
 *   **Physical Activity:** Regular moderate exercise to maintain mobility, control weight, and improve bone density.
 *   **Lifestyle Modifications:**
     *   Cessation of smoking (reduces risk of respiratory and cardiac diseases).
@@ -93,8 +93,8 @@ Aims to limit disability and promote rehabilitation.
     *   **Social:** Encouraging social interaction to combat isolation.
 
 #### 4. Social Welfare Measures
-*   **[[National Policy on Older Persons]] (1999):** Identifies areas of intervention like financial security, healthcare, and shelter.
-*   **[[National Programme for Health Care of the Elderly]] (NPHCE):** Provides separate, specialized, and comprehensive healthcare to senior citizens at various levels (PHC, CHC, District Hospital).
+*   **National Policy on Older Persons (1999):** Identifies areas of intervention like financial security, healthcare, and shelter.
+*   **National Programme for Health Care of the Elderly (NPHCE):** Provides separate, specialized, and comprehensive healthcare to senior citizens at various levels (PHC, CHC, District Hospital).
 *   **Social Security:** Old age pensions (e.g., Indira Gandhi National Old Age Pension Scheme), travel concessions, and tax relief.
 *   **Old Age Homes:** Establishing day-care centers and homes for the destitute elderly.
 
@@ -104,7 +104,43 @@ Aims to limit disability and promote rehabilitation.
 ### Clinical Relevance
 **Polypharmacy:** Elderly patients often suffer from multiple co-morbidities leading to the prescription of multiple drugs. This increases the risk of adverse drug reactions and interactions. Physicians must practice rational prescribing in geriatrics.
 
----
 
 ---
-**Previous:** [[Define perinatal mortality rate. Mention the different causes of perinatal mortality in India. What]]  **Next:** [[Define infant mortality rate (IMR). Mention important cause of IMR. Describe important socio-cultura]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

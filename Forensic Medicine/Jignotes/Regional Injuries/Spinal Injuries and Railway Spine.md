@@ -1,12 +1,12 @@
 ---
 status: pending
-tags: [spinal_injuries, railway_spine, whiplash_injury, haematomyelia, autopsy_technique, forensic_traumatology]
+tags: []
 subject: Forensic Medicine
 topic: Regional Injuries
 up: 112
 ---
 
-# [[Regional Injuries]] > Spinal Injuries and Railway Spine
+# Spinal Injuries and Railway Spine
 
 ### Spinal Injuries
 
@@ -44,8 +44,8 @@ Injuries to the spine and cord result from direct or indirect violence.
 *   **Laceration:** Tearing of the cord tissue, often by bony fragments from a fracture or a penetrating weapon.
 *   **Transection:** Complete severing of the cord.
     *   **Above C4:** Usually fatal due to respiratory paralysis (Phrenic nerve involvement).
-    *   **Cervical enlargement:** [[Quadriplegia]].
-    *   **Thoracic/Lumbar:** [[Paraplegia]].
+    *   **Cervical enlargement:** Quadriplegia.
+    *   **Thoracic/Lumbar:** Paraplegia.
 
 ---
 
@@ -82,7 +82,7 @@ A specific type of cervical spine injury common in rear-end motor vehicle collis
 ### Railway Spine
 
 **Definition:**
-[[Railway Spine]] is a historical and medicolegal term referring to **concussion of the spinal cord** resulting from severe jolting or jarring of the body, typically seen in railway accidents or motor car collisions, *without* external evidence of injury to the spinal column.
+Railway Spine is a historical and medicolegal term referring to **concussion of the spinal cord** resulting from severe jolting or jarring of the body, typically seen in railway accidents or motor car collisions, *without* external evidence of injury to the spinal column.
 
 **Pathogenesis:**
 *   It is essentially a form of **spinal concussion**.
@@ -145,4 +145,41 @@ A specific type of cervical spine injury common in rear-end motor vehicle collis
 3.  **Compensation:** Railway spine and Whiplash are frequent grounds for litigation and insurance claims; distinguishing genuine pathology from malingering is the expert's challenge.
 
 ---
-**Previous:** [[Head Injury Cerebral Contusion and Concussion]]  **Next:** [[Chest and Abdominal Trauma]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

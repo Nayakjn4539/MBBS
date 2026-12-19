@@ -1,17 +1,17 @@
 ---
 status: pending
-tags: [food_fortification, nutrition, public_health, iodized_salt, double_fortified_salt, micronutrients, prevention]
+tags: []
 subject: Community Medicine
 topic: NUTRITION AND HEALTH
 up: 289
 ---
 
-# [[NUTRITION AND HEALTH]] > Food fortification
+# Food fortification
 
 ### Definition
 The WHO defines **Food Fortification** as the process whereby nutrients are added to foods (in relatively small quantities) to maintain or improve the quality of the diet of a group, a community, or a population.
 
-It is a **Public Health measure** aimed at reinforcing the usual dietary intake of nutrients to prevent or control nutritional disorders. It acts as a [[Primary Prevention]] strategy.
+It is a **Public Health measure** aimed at reinforcing the usual dietary intake of nutrients to prevent or control nutritional disorders. It acts as a [[Levels of Prevention|Primary Prevention]] strategy.
 
 ### Criteria for Food Fortification
 For a fortification program to be successful, the chosen food vehicle and the nutrient must fulfill specific criteria:
@@ -35,10 +35,10 @@ The following are programmes of demonstrated effectiveness in India:
 
 | Food Vehicle | Nutrient Added | Disease/Condition Prevented | Notes |
 | :--- | :--- | :--- | :--- |
-| **Common Salt** | [[Iodine]] (Potassium Iodate) | [[Endemic Goitre]] / IDD | Most convenient and effective method. Standard: 30 ppm at production, 15 ppm at consumer level. |
-| **Water** | [[Fluorine]] | Dental Caries | Recommended where natural fluoride is low (<0.5 mg/L). |
+| **Common Salt** | [[Iodine]] (Potassium Iodate) | [[Goiter\|Endemic Goitre]] / IDD | Most convenient and effective method. Standard: 30 ppm at production, 15 ppm at consumer level. |
+| **Water** | [[Fluorosis\|Fluorine]] | Dental Caries | Recommended where natural fluoride is low (<0.5 mg/L). |
 | **Vanaspati** | [[Vitamin A]] & [[Vitamin D]] | Xerophthalmia / Rickets | Mandatory fortification in India. |
-| **Salt** | [[Iron]] + [[Iodine]] | Anemia + IDD | Known as **Double Fortified Salt (DFS)**. |
+| **Salt** | [[Iron]] + Iodine | Anemia + IDD | Known as **Double Fortified Salt (DFS)**. |
 
 ---
 
@@ -69,4 +69,41 @@ This involves conventional breeding methods, molecular breeding, and genetic eng
 > flow chart showing the journey of salt from production → addition of potassium iodate → packaging → household consumption indicating 30ppm at production and 15ppm at consumption
 
 ---
-**Previous:** [[Enumerate different types of food intoxicants. Suggest measures to control epidemic dropsy in your a]]  **Next:** [[Foods additives]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

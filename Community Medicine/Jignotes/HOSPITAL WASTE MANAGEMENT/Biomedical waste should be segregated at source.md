@@ -1,16 +1,16 @@
 ---
 status: pending
-tags: [BiomedicalWasteManagement, Segregation, HospitalWaste, InfectionControl, PublicHealth, BMWRules2016]
+tags: []
 subject: Community Medicine
 topic: HOSPITAL WASTE MANAGEMENT
 up: 334
 ---
 
-# [[HOSPITAL WASTE MANAGEMENT]] > Biomedical waste should be segregated at source
+# Biomedical waste should be segregated at source
 
 ### **Segregation of Biomedical Waste at Source**
 
-**Segregation** refers to the separation of different categories of waste at the point of generation (e.g., ward bedside, Operation Theatre, Laboratory) into specific color-coded containers/bags. It is the **most crucial step** (The "Heart") of [[Biomedical Waste Management]].
+**Segregation** refers to the separation of different categories of waste at the point of generation (e.g., ward bedside, Operation Theatre, Laboratory) into specific color-coded containers/bags. It is the **most crucial step** (The "Heart") of [[Biomedical Waste Management Rules|Biomedical Waste Management]].
 
 Scientific and operational reasons for segregating waste at the source include:
 
@@ -20,11 +20,11 @@ Scientific and operational reasons for segregating waste at the source include:
 *   **Irreversible:** Once mixed, segregation is impossible or extremely dangerous; the entire load must then be treated as hazardous.
 
 ### 2. Cost Reduction (Economic Factor)
-*   **Treatment Cost:** The cost of treating hazardous waste (e.g., via [[Incineration]] or [[Autoclaving]]) is significantly higher than disposing of general municipal waste.
+*   **Treatment Cost:** The cost of treating hazardous waste (e.g., via [[Incineration]] or [[Sterilant vs Disinfectants|Autoclaving]]) is significantly higher than disposing of general municipal waste.
 *   **Volume Reduction:** Proper segregation restricts the volume of waste requiring specialized treatment to only 15%. If wastes are mixed, the hospital must pay to treat the entire bulk using expensive technologies, leading to a massive financial burden.
 
 ### 3. Safety of Health Workers and Community
-*   **Occupational Hazard:** Segregation reduces the risk of **needle stick injuries** and transmission of infections like [[HIV]], [[Hepatitis B]], and [[Hepatitis C]] among nurses, ward boys, and sanitation workers.
+*   **Occupational Hazard:** Segregation reduces the risk of **needle stick injuries** and transmission of infections like [[HIV  AIDS|HIV]], [[Hepatitis B]], and [[Hepatitis C]] among nurses, ward boys, and sanitation workers.
 *   **Rag Pickers:** Proper segregation prevents hazardous items (like used syringes or soiled bandages) from reaching municipal dumpsites where rag pickers could be injured or infected.
 
 ### 4. Technical Necessity for Treatment
@@ -59,8 +59,45 @@ To remember the basic segregation logic (BMW Rules 2016):
 *   **B**lue = **B**roken (Broken Glass, Metallic implants).
 
 ### **Clinical Relevance**
-*   **Nosocomial Infections:** Poor segregation leads to the accumulation of infectious waste in hospital premises, increasing the risk of [[Hospital Acquired Infections]] (Nosocomial infections).
+*   **Nosocomial Infections:** Poor segregation leads to the accumulation of infectious waste in hospital premises, increasing the risk of [[Hospital Infection Control|Hospital Acquired Infections]] (Nosocomial infections).
 *   **Mercury Toxicity:** If a broken thermometer (Chemical waste) is thrown into a Yellow bag and incinerated, it releases toxic mercury vapors into the atmosphere, causing neurotoxicity in the community.
 
 ---
-**Previous:** [[Principles of Biomedical Waste management]]  **Next:** [[There are 4 types of colour coding bags as per biomedical waste management rule 2016, amended in 201]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

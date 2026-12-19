@@ -1,22 +1,22 @@
 ---
 status: pending
-tags: [Biostatistics, DataPresentation, PieChart, QualitativeData, HealthInformation]
+tags: []
 subject: Community Medicine
 topic: HEALTH INFORMATION & BASIC MEDICAL STATISTICS
 up: 398
 ---
 
-# [[HEALTH INFORMATION & BASIC MEDICAL STATISTICS]] > Pie-chart
+# Pie-chart
 
 ### Pie Chart
 
-**Synonyms:** [[Sector Diagram]], [[Circular Diagram]]
+**Synonyms:** Sector Diagram, Circular Diagram
 
 **Definition**
 A **Pie Chart** is a circular statistical graphic which is divided into slices (sectors) to illustrate numerical proportion. In this diagram, the data are presented as a circle where the degrees of angles and the area of the sectors denote the relative frequency of a character.
 
 **Key Characteristics**
-*   **Data Type:** It is used for the presentation of **discrete data** of [[Qualitative Characteristics]] (e.g., Blood groups, Causes of death, Religion).
+*   **Data Type:** It is used for the presentation of **discrete data** of Qualitative Characteristics (e.g., Blood groups, Causes of death, Religion).
 *   **Composition:** The entire circle represents the **total (100%)** or **360 degrees**. All categories within the pie chart must be **mutually exclusive** and collectively exhaustive (totaling 100%).
 *   **Representation:** Instead of comparing the length of a bar (as in bar charts), the **areas of segments** of a circle are compared. The area of each segment depends upon the central angle.
 
@@ -41,7 +41,7 @@ To construct a pie chart, the frequency of each category is converted into a cor
     *   Good for showing **percentage contribution** of parts to a whole.
     *   Visually effective for general/mass awareness.
 *   **Disadvantages:**
-    *   **Comparison Difficulty:** Statisticians often consider them inferior to [[Bar Charts]] because it is harder for the human eye to compare the relative sizes of areas/angles than to compare the lengths of bars.
+    *   **Comparison Difficulty:** Statisticians often consider them inferior to Bar Charts because it is harder for the human eye to compare the relative sizes of areas/angles than to compare the lengths of bars.
     *   **Clutter:** If there are too many categories, the chart becomes cluttered and difficult to read. It is often necessary to indicate percentages inside the segments for clarity.
 
 **Clinical Relevance**
@@ -58,4 +58,41 @@ To construct a pie chart, the frequency of each category is converted into a cor
 *   **3.6** = Multiply by **3.6** to get the degrees.
 
 ---
-**Previous:** [[Illustrate with examples the best graph to depict the relationship between 2 variables]]  **Next:** [[Pictogram]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

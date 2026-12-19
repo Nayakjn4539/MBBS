@@ -1,23 +1,20 @@
 ---
-status: pending
-tags: [identification, forensic_odontology, cheiloscopy, rugoscopy, biometrics, dactylography, frontal_sinus, medicolegal_autopsy]
+status: Done
+tags: []
 subject: Forensic Medicine
 topic: Identification
 up: 41
 ---
+# Other Methods of Identification and Prints
 
-# [[Identification]] > other prints and methods
-
-### Other Methods of Identification and Prints
-
-Apart from standard dactylography (fingerprints) and DNA profiling, several other biological markers and prints are utilized for establishing **[[identification]]**. These methods are particularly valuable in mass disasters, decomposed bodies, or when primary identifiers are missing.
+Apart from standard dactylography (fingerprints) and DNA profiling, several other biological markers and prints are utilized for establishing **identification**. These methods are particularly valuable in mass disasters, decomposed bodies, or when primary identifiers are missing.
 
 ---
 
-### 1. Cheiloscopy (Lip Prints)
+### 1. Cheiloscopy (Lip Prints) #university 
 **Definition:** The study of the patterns of grooves and wrinkles on the labial mucosa (lips).
 *   **Principle:** The grooves on the lips are unique to an individual and remain permanent throughout life (except in severe burns or trauma).
-*   **Classification:** **[[Suzuki’s Classification]]** is the most commonly used method to grade lip prints.
+*   **Classification:** **Suzuki’s Classification** is the most commonly used method to grade lip prints.
 
 | Type | Description |
 | :--- | :--- |
@@ -44,7 +41,7 @@ Apart from standard dactylography (fingerprints) and DNA profiling, several othe
 ---
 
 ### 2. Palatoscopy (Rugoscopy)
-**Definition:** The study of **[[palatal rugae]]** (plica palatinae) patterns on the anterior part of the hard palate.
+**Definition:** The study of **palatal rugae** (plica palatinae) patterns on the anterior part of the hard palate.
 *   **Anatomy:** Rugae are anatomical folds of fibrous connective tissue located on the anterior third of the palate behind the incisive papilla.
 *   **Formation:** Formed by the 12th–14th week of intrauterine life.
 *   **Advantages:**
@@ -52,7 +49,7 @@ Apart from standard dactylography (fingerprints) and DNA profiling, several othe
     *   **Stability:** The pattern remains unchanged throughout life.
     *   **Protection:** The rugae are well-protected by the lips, cheeks, and tongue. They are resistant to decomposition and thermal effects (burns).
 *   **Medicolegal Importance:**
-    *   Highly useful in identifying **[[mutilated bodies]]**, decomposed remains, and burnt bodies (air crashes) where fingerprints or faces are destroyed.
+    *   Highly useful in identifying **mutilated bodies**, decomposed remains, and burnt bodies (air crashes) where fingerprints or faces are destroyed.
     *   Can be compared with ante-mortem dental casts (orthodontic records).
 
 ---
@@ -82,11 +79,11 @@ These are advanced biometric methods with high specificity.
 
 #### A. Iris Scan
 *   **Principle:** The colored part of the eye (iris) contains a complex trabecular meshwork of connective tissue, crypts, and furrows.
-*   **Uniqueness:** The pattern is formed randomly during fetal development and is unique even between **[[identical twins]]** (unlike DNA).
+*   **Uniqueness:** The pattern is formed randomly during fetal development and is unique even between **identical twins** (unlike DNA).
 *   **Method:** A high-resolution camera captures the iris pattern using near-infrared light.
 
 #### B. Retinal Scan
-*   **Principle:** Analysis of the pattern of blood vessels on the **[[retina]]** (fundus) at the back of the eye.
+*   **Principle:** Analysis of the pattern of blood vessels on the **[[Retina|retina]]** (fundus) at the back of the eye.
 *   **Uniqueness:** The vascular pattern is unique to each individual.
 *   **Method:** Requires the subject to look into a scanning device; less convenient than iris scanning but highly secure.
 
@@ -101,13 +98,13 @@ These are advanced biometric methods with high specificity.
     *   The size, shape, and septum placement are individual-specific.
     *   No two pairs of sinuses are the same.
 *   **Medicolegal Importance:**
-    *   Excellent for identification of skeletal remains (e.g., plane crashes) by comparing ante-mortem and post-mortem **[[radiographs]]** (X-rays).
+    *   Excellent for identification of skeletal remains (e.g., plane crashes) by comparing ante-mortem and post-mortem **radiographs** (X-rays).
     *   Female sinuses are generally smaller with more numerous scallops.
 
 #### B. Sutural Patterns
 *   **Principle:** The patterns of cranial sutures (joints between skull bones) are highly variable.
 *   **Characteristics:**
-    *   Presence of **[[Wormian bones]]** (sutural bones/islands of bone) within the sutures provides definite points for comparison.
+    *   Presence of **Wormian bones** (sutural bones/islands of bone) within the sutures provides definite points for comparison.
     *   Suture closure patterns can also assist in age estimation.
 
 > [!warning] Diagram Alert
@@ -131,7 +128,7 @@ These are advanced biometric methods with high specificity.
 
 ### 9. Nose Prints (Poroscopy)
 *   **Poroscopy:** The study of the arrangement, size, and shape of sweat pores on the friction ridges.
-*   **Nasal Application:** While distinct "nose prints" (like cattle muzzles) are not standard in humans, the pore structure on the nose and the morphological shape of the nose can be identifying features. However, **[[Locard's poroscopy]]** generally refers to sweat pores on fingers/palms.
+*   **Nasal Application:** While distinct "nose prints" (like cattle muzzles) are not standard in humans, the pore structure on the nose and the morphological shape of the nose can be identifying features. However, **Locard's poroscopy** generally refers to sweat pores on fingers/palms.
 
 ---
 
@@ -147,4 +144,41 @@ These are advanced biometric methods with high specificity.
 | **Frontal Sinus** | Skull Bone | Scalloped margins | Skeletal remains (Radiological comparison) |
 
 ---
-**Previous:** [[Forensic trichology]]  **Next:** [[Scars, Tattoos and Occupational Marks]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

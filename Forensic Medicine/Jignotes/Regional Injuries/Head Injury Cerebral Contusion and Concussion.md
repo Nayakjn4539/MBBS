@@ -1,21 +1,19 @@
 ---
 status: pending
-tags: [forensic_medicine, traumatology, head_injury, regional_injuries, cerebral_contusion, concussion, autopsy, medicolegal]
+tags: []
 subject: Forensic Medicine
 topic: Regional Injuries
 up: 111
 ---
 
-# [[Regional Injuries]] > Head Injury Cerebral Contusion and Concussion
-
-# Head Injury: Cerebral Contusion and Concussion
+# Head Injury Cerebral Contusion and Concussion
 
 ## 1. Cerebral Contusion (Bruise of the Brain)
 
 ### Definition
-A [[cerebral contusion]] is a specific area of brain tissue destruction accompanied by extravasation of blood into the affected tissues due to the rupture of small blood vessels (capillaries and veins).
+A [[Head Injury Cerebral Contusion and Concussion#Cerebral Contusion|cerebral contusion]] is a specific area of brain tissue destruction accompanied by extravasation of blood into the affected tissues due to the rupture of small blood vessels (capillaries and veins).
 *   It is essentially a bruise of the brain.
-*   **Key Feature:** The **[[pia-arachnoid]]** membrane usually remains intact over the lesion. If the pia-arachnoid is torn, it is termed a **[[cerebral laceration]]**.
+*   **Key Feature:** The **pia-arachnoid** membrane usually remains intact over the lesion. If the pia-arachnoid is torn, it is termed a **cerebral laceration**.
 
 ### Common Sites
 Contusions occur most frequently where the brain comes in contact with irregular bony protuberances of the skull base.
@@ -29,20 +27,20 @@ Contusions are classified based on the mechanism of injury and location relative
 1.  **Coup Contusion:**
     *   Occurs at the **site of impact**.
     *   Caused by the in-bending of the skull bone slapping the underlying brain.
-    *   Common when a moving object strikes a stationary head (e.g., hammer blow),.
+    *   Common when a moving object strikes a stationary head (e.g., hammer blow).
     *   **Appearance:** Wedge-shaped with base at the pial surface and apex pointing inward.
 
 2.  **Contrecoup Contusion:**
     *   Occurs **diametrically opposite** to the site of impact.
     *   Caused by the moving brain hitting the unyielding skull on the opposite side during deceleration.
-    *   Common when a moving head strikes a stationary object (e.g., fall on the back of the head causing frontal contusions),.
+    *   Common when a moving head strikes a stationary object (e.g., fall on the back of the head causing frontal contusions).
     *   **Rule of Thumb:** In falls (moving head), contrecoup injuries are more severe than coup injuries.
 
 3.  **Fracture Contusion:**
     *   Occurs directly beneath a fracture site due to bone deformation or indriven bone fragments.
 
 4.  **Herniation Contusion:**
-    *   Occurs when the brain is forced against the rigid edges of the dura (e.g., [[tentorium cerebelli]]) due to raised intracranial pressure.
+    *   Occurs when the brain is forced against the rigid edges of the dura (e.g., tentorium cerebelli) due to raised intracranial pressure.
     *   Example: Grooving of the uncus (medial temporal lobe).
 
 5.  **Gliding Contusion:**
@@ -58,14 +56,14 @@ Contusions are classified based on the mechanism of injury and location relative
     *   **Perilesional Edema:** The surrounding white matter may show edema.
 *   **Old Contusions (Healing):**
     *   The necrotic tissue is removed by macrophages.
-    *   **[[Plaque Jaune]]**: A depressed, yellowish-brown, gliotic scar formed due to hemosiderin deposition. This is a hallmark of old trauma,.
+    *   **Plaque Jaune**: A depressed, yellowish-brown, gliotic scar formed due to hemosiderin deposition. This is a hallmark of old trauma.
 
 ---
 
 ## 2. Cerebral Concussion (Commotio Cerebri)
 
 ### Definition
-[[Cerebral concussion]] is a clinical syndrome characterized by immediate and transient impairment of neural function (such as alteration of consciousness, disturbance of vision, or equilibrium) due to mechanical force.
+Cerebral concussion is a clinical syndrome characterized by immediate and transient impairment of neural function (such as alteration of consciousness, disturbance of vision, or equilibrium) due to mechanical force.
 *   It is a **functional** disorder with no gross structural damage to the brain.
 
 ### Pathophysiology
@@ -136,4 +134,41 @@ Since alcohol intoxication can mimic head injury signs, differentiation is vital
 *   **P** - Pulse slow/feeble
 
 ---
-**Previous:** [[Head Injury Subarachnoid Hemorrhage]]  **Next:** [[Spinal Injuries and Railway Spine]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

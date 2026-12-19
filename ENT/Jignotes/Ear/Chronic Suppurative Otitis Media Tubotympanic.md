@@ -1,17 +1,17 @@
 ---
 status: pending
-tags: [CSOM, Otology, Tympanic_Membrane, Myringoplasty, ENT_Surgery]
+tags: []
 subject: ENT
 topic: Ear
 up: 28
 ---
 
-# [[Ear]] > Chronic Suppurative Otitis Media Tubotympanic
+# Chronic Suppurative Otitis Media Tubotympanic
 
 **Synonyms:** Safe type, Benign type, Mucosal type CSOM.
 
 ### **Definition**
-Chronic infection or inflammation of the middle ear cleft associated with a permanent **central perforation** of the [[tympanic membrane]] and intermittent or persistent **otorrhea** for a duration typically greater than 3 months,.
+Chronic infection or inflammation of the middle ear cleft associated with a permanent **central perforation** of the [[tympanic membrane]] and intermittent or persistent **otorrhea** for a duration typically greater than 3 months.
 *   It involves the **anteroinferior part** of the middle ear cleft (Eustachian tube and mesotympanum).
 *   It is termed "Safe" because it is rarely associated with serious bony erosion or intracranial complications.
 
@@ -21,7 +21,7 @@ Chronic infection or inflammation of the middle ear cleft associated with a perm
 *   **Allergy:** Persistent mucoid otorrhea may result from food or inhalant allergies.
 
 ### **Pathology**
-The disease process is localized to the middle ear [[mucosa]]. The pathology varies based on the activity of the disease,.
+The disease process is localized to the middle ear mucosa. The pathology varies based on the activity of the disease.
 
 #### **Stages of Tubotympanic CSOM**
 1.  **Active Stage:**
@@ -43,7 +43,7 @@ The disease process is localized to the middle ear [[mucosa]]. The pathology var
 *   **Ear Discharge (Otorrhea):**
     *   **Nature:** Mucoid or mucopurulent.
     *   **Quantity:** Profuse.
-    *   **Odor:** **Non-foul smelling** (odorless),.
+    *   **Odor:** **Non-foul smelling** (odorless).
     *   **Periodicity:** Usually intermittent (associated with Upper Respiratory Tract Infections) but can be constant.
 *   **Hearing Loss:**
     *   Conductive type.
@@ -52,15 +52,15 @@ The disease process is localized to the middle ear [[mucosa]]. The pathology var
 
 #### **Signs (Otoscopy Findings)**
 *   **Perforation:**
-    *   **Type:** **[[Central Perforation]]**.
+    *   **Type:** **Central Perforation**.
     *   **Location:** Pars tensa (usually anteroinferior or extensive).
-    *   **Key Feature:** The perforation is completely surrounded by residual tympanic membrane, and the **fibrous annulus is intact**,.
+    *   **Key Feature:** The perforation is completely surrounded by residual tympanic membrane, and the **fibrous annulus is intact**.
 *   **Middle Ear Mucosa:**
     *   Velvety red (active) or pale pink (inactive).
 *   **Polyp:**
-    *   If present, it is usually **pale**, smooth, and arises from the mucosa (unlike the fleshy red polyp of unsafe disease),.
+    *   If present, it is usually **pale**, smooth, and arises from the mucosa (unlike the fleshy red polyp of unsafe disease).
 *   **Ossicular Chain:**
-    *   Usually intact and mobile. Necrosis may occur in the long process of the [[incus]].
+    *   Usually intact and mobile. Necrosis may occur in the long process of the incus.
 
 > > [!warning] Diagram Alert
 > View of Tympanic Membrane showing Central Perforation with intact Annulus
@@ -73,8 +73,8 @@ Infection is often mixed (aerobic and anaerobic):
 ### **Investigation**
 *   **Examination under Microscope (EUM):** To assess the exact site of perforation, status of mucosa, and ossicular integrity.
 *   **Culture and Sensitivity:** Of the ear discharge to guide antibiotic therapy.
-*   **[[Pure Tone Audiometry]] (PTA):** To assess the degree of [[conductive hearing loss]].
-*   **Patch Test:** A paper patch is placed over the perforation; improvement in hearing confirms the ossicular chain is intact,.
+*   **[[Audiometry#Pure Tone Audiometry|Pure Tone Audiometry]] (PTA):** To assess the degree of [[conductive hearing loss]].
+*   **Patch Test:** A paper patch is placed over the perforation; improvement in hearing confirms the ossicular chain is intact.
 *   **X-ray Mastoid / CT Temporal Bone:** Mastoid is usually **sclerotic** or pneumatized with cell clouding. There is **no bony erosion**.
 
 ### **Differential Diagnosis: Tubotympanic vs. Atticoantral CSOM**
@@ -104,7 +104,7 @@ Infection is often mixed (aerobic and anaerobic):
 
 #### **2. Surgical Management**
 Once the ear is dry (inactive stage), reconstructive surgery is planned.
-*   **[[Myringoplasty]]:** Repair of the tympanic membrane perforation using a graft (temporalis fascia),.
+*   **Myringoplasty:** Repair of the tympanic membrane perforation using a graft (temporalis fascia).
     *   *Prerequisite:* Dry ear, good cochlear reserve, patent Eustachian tube.
 *   **[[Tympanoplasty]]:**
     *   Eradication of disease + Repair of TM + Reconstruction of ossicular chain.
@@ -117,4 +117,41 @@ Once the ear is dry (inactive stage), reconstructive surgery is planned.
 > *   **E** - Eustachian tube route (Ascending infection)
 
 ---
-**Previous:** [[Otitis Media]]  **Next:** [[Chronic Suppurative Otitis Media Atticoantral]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

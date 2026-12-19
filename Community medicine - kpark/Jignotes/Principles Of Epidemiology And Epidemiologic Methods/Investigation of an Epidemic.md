@@ -1,19 +1,17 @@
 ---
 status: pending
-tags: [epidemiology, epidemic_investigation, outbreak_control, public_health, communicable_diseases]
+tags: []
 subject: Community medicine - kpark
 topic: Principles Of Epidemiology And Epidemiologic Methods
 up: 31
 ---
 
-# [[Principles Of Epidemiology And Epidemiologic Methods]] > Investigation of an Epidemic
+# Investigation of an Epidemic
 
-### Investigation of an Epidemic
-
-The occurrence of an [[Epidemic]] signals a significant shift in the balance between the Agent, Host, and Environment. An investigation is required to identify the cause and prevent further spread.
+The occurrence of an Epidemic signals a significant shift in the balance between the Agent, Host, and Environment. An investigation is required to identify the cause and prevent further spread.
 
 #### Definition
-An epidemic is defined as the occurrence in a community or region of cases of an illness, specific health-related behavior, or other health-related events **clearly in excess of [[Normal Expectancy]]**.
+An epidemic is defined as the occurrence in a community or region of cases of an illness, specific health-related behavior, or other health-related events **clearly in excess of Normal Expectancy**.
 *   **Epidemic Threshold:** Statistically, an epidemic exists when the number of cases exceeds **Mean + 2 Standard Deviations** of the endemic occurrence.
 
 #### Objectives of Investigation
@@ -56,14 +54,14 @@ An epidemic is defined as the occurrence in a community or region of cases of an
 
 #### 4. Rapid Search for All Cases
 *   **Medical Survey:** Identify all affected individuals (including those who didn't seek care).
-*   **[[Epidemiological Case Sheet]]:** Design a questionnaire collecting data on name, age, sex, occupation, time of onset, signs/symptoms, and history of exposure (food, water, travel).
+*   **Epidemiological Case Sheet:** Design a questionnaire collecting data on name, age, sex, occupation, time of onset, signs/symptoms, and history of exposure (food, water, travel).
 *   **Search for secondary cases:** Search is carried out daily until the area is declared free of the epidemic.
-    *   *Rule:* The area is declared free when a period equal to **twice the [[Incubation Period]]** of the disease has elapsed since the occurrence of the last case.
+    *   *Rule:* The area is declared free when a period equal to **twice the Incubation Period** of the disease has elapsed since the occurrence of the last case.
 
 #### 5. Data Analysis
 Analyze data using the classical epidemiological parameters:
 
-*   **Time ([[Epidemic Curve]]):**
+*   **Time ([[Investigation of an Epidemic|Epidemic Curve]]):**
     *   Construct a graph of cases vs. time of onset.
     *   Look for **time clustering**.
     *   **Significance:** Helps distinguish between:
@@ -72,7 +70,7 @@ Analyze data using the classical epidemiological parameters:
     *   > [!warning] Diagram Alert
 > Epidemic curve showing Point Source vs Propagated Epidemic shapes
 
-*   **Place ([[Spot Map]]):**
+*   **Place ([[Presentation of Data|Spot Map]]):**
     *   Prepare a map showing the geographic distribution of cases.
     *   Look for **clustering** around a potential source (e.g., a water pump or factory).
     *   *Classic Example:* **John Snow's Spot Map** of the Broad Street Pump cholera outbreak.
@@ -93,7 +91,7 @@ Analyze data using the classical epidemiological parameters:
 
 #### 7. Testing of Hypothesis
 *   Evaluate the hypothesis by comparing attack rates in those **exposed** to the suspected factor vs. those **not exposed**.
-*   Calculate [[Relative Risk]] (RR) or [[Odds Ratio]] (OR) to determine the strength of association.
+*   Calculate [[Analytical Epidemiology|Relative Risk]] (RR) or Odds Ratio (OR) to determine the strength of association.
 
 #### 8. Evaluation of Ecological Factors
 *   Investigate environmental conditions that allowed the epidemic to occur (e.g., breakdown in water supply, sanitary status of eating establishments, population movements, atmospheric changes).
@@ -113,10 +111,47 @@ Analyze data using the classical epidemiological parameters:
 
 ### Important Concepts & Clinical Relevance
 
-*   **[[Index Case]]:** The first case to come to the attention of the investigator.
-*   **[[Primary Case]]:** The first case of the disease introduced into the population.
-*   **[[Secondary Attack Rate]]:** The number of exposed persons developing the disease within the incubation period following exposure to the primary case. It measures **communicability**.
+*   **Index Case:** The first case to come to the attention of the investigator.
+*   **Primary Case:** The first case of the disease introduced into the population.
+*   **Secondary Attack Rate:** The number of exposed persons developing the disease within the incubation period following exposure to the primary case. It measures **communicability**.
 *   **Control Measures:** Control measures should **not be delayed** until the investigation is complete. They should be implemented immediately based on the working hypothesis (e.g., chlorination of wells if waterborne disease is suspected).
 
 ---
-**Previous:** [[Association and Causation]]  **Next:** [[Iceberg Phenomenon]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

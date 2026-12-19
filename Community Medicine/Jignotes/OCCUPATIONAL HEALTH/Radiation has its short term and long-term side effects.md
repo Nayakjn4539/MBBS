@@ -1,16 +1,16 @@
 ---
 status: pending
-tags: [occupational_health, radiation_hazards, somatic_effects, genetic_effects, carcinogenesis, leukemia, acute_radiation_syndrome]
+tags: []
 subject: Community Medicine
 topic: OCCUPATIONAL HEALTH
 up: 367
 ---
 
-# [[OCCUPATIONAL HEALTH]] > Radiation has its short term and long-term side effects
+# Radiation has its short term and long-term side effects
 
 ### Biological Effects of Radiation
 
-The biological effects of [[radiation exposure]] in an occupational setting are broadly classified into two main categories: **Somatic** (affecting the individual exposed) and **Genetic** (affecting the germ cells and future generations).
+The biological effects of radiation exposure in an occupational setting are broadly classified into two main categories: **Somatic** (affecting the individual exposed) and **Genetic** (affecting the germ cells and future generations).
 
 > [!warning] Diagram Alert
 > Flowchart classifying Biological Effects of Radiation into Somatic (Immediate & Delayed) and Genetic
@@ -38,7 +38,7 @@ These occur following exposure to high doses of radiation over a short period.
 These appear months or years after exposure, often due to repeated low-dose exposure.
 *   **Malignancy (Carcinogenesis):**
     *   **[[Leukemia]]:** This is the most frequent and significant result of repeated occupational exposure (e.g., in radiologists).
-    *   **Solid Tumors:** Increased risk of [[Lung cancer]] (e.g., in uranium miners due to radioactive dust), skin cancer (squamous cell carcinoma), bone cancer, and thyroid cancer.
+    *   **Solid Tumors:** Increased risk of [[Cancer Epidemiology\|Lung cancer]] (e.g., in uranium miners due to radioactive dust), skin cancer (squamous cell carcinoma), bone cancer, and thyroid cancer.
 *   **Local Tissue Damage:**
     *   **[[Cataract]]:** Intense exposure to infrared rays or neutrons affects the lens.
     *   **Chronic Dermatitis:** Hyperkeratosis, atrophy of sweat glands, and brittle nails.
@@ -62,14 +62,14 @@ These effects result from injury to the chromosomes in the germ cells and affect
 | :--- | :--- | :--- |
 | **Dose** | Large/Massive single dose | Small, repeated doses over time |
 | **Onset** | Immediate (Hours to Weeks) | Delayed (Years to Decades) |
-| **Key Manifestations** | Nausea, Vomiting, Burns, [[Acute Radiation Syndrome]] | [[Leukemia]], Solid cancers, Cataracts |
+| **Key Manifestations** | Nausea, Vomiting, Burns, Acute Radiation Syndrome | Leukemia, Solid cancers, Cataracts |
 | **Outcome** | Recovery or Death (depending on dose) | Chronic disease, malignancy, genetic defects |
 
 ---
 
 #### Clinical Relevance: Tissue Sensitivity
 The extent of damage depends on the radiosensitivity of the tissue. Cells that divide rapidly are more sensitive.
-*   **Highly Sensitive:** [[Lymphocytes]] (White blood cells), Bone marrow cells, Gonadal cells (Sperm/Ovum).
+*   **Highly Sensitive:** Lymphocytes (White blood cells), Bone marrow cells, Gonadal cells (Sperm/Ovum).
 *   **Moderately Sensitive:** Skin, GI tract lining.
 *   **Least Sensitive:** Nerve cells, Muscle cells.
 
@@ -81,4 +81,41 @@ The extent of damage depends on the radiosensitivity of the tissue. Cells that d
 > *   **S** - **S**hortening of Life
 
 ---
-**Previous:** [[A farmer may suffer from various occupational hazards]]  **Next:** [[Statistical data – various methods of presentation]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

@@ -1,12 +1,12 @@
 ---
 status: pending
-tags: [ciliary_body, intraocular_tumours, malignant_melanoma, medulloepithelioma, sentinel_vessels, enucleation, ophthalmology]
+tags: []
 subject: Ophthalmology
 topic: Intra-Ocular Tumours
 up: 185
 ---
 
-# [[Intra-Ocular Tumours]] > Ciliary body tumors
+# Ciliary body tumors
 
 ### Classification of Ciliary Body Tumours
 
@@ -14,7 +14,7 @@ Tumours of the [[ciliary body]] can be broadly classified based on their nature 
 
 | Category | Tumor Type |
 | :--- | :--- |
-| **Benign** | • Hyperplasia<br>• Benign cyst<br>• [[Medulloepithelioma]] (Diktyoma) |
+| **Benign** | • Hyperplasia<br>• Benign cyst<br>• Medulloepithelioma (Diktyoma) |
 | **Malignant** | • [[Malignant Melanoma]] |
 
 ---
@@ -24,14 +24,14 @@ Tumours of the [[ciliary body]] can be broadly classified based on their nature 
 #### 1. Hyperplasia and Benign Cysts
 These are generally insignificant lesions of the ciliary body.
 
-#### 2. [[Medulloepithelioma]] (Diktyoma)
+#### 2. Medulloepithelioma (Diktyoma)
 *   **Origin:** It is a rare congenital tumour arising from the **non-pigmented epithelium** of the ciliary body.
 *   **Age of Presentation:** Typically presents in the **first decade** of life.
 *   **Nature:** Although generally benign, malignant variants exist. It locally invades tissues but rarely metastasizes.
 
 ---
 
-### [[Malignant Melanoma]] of the Ciliary Body
+### Malignant Melanoma of the Ciliary Body
 
 This is the most significant tumour of the ciliary body. While less common than choroidal melanoma, it is often diagnosed late due to its hidden location behind the iris, leading to a worse prognosis.
 
@@ -44,16 +44,16 @@ The clinical presentation depends on the direction of tumor growth and its effec
 *   **Vision:** Unaccountable defective vision or refractive changes due to pressure on the lens.
 
 **2. Anterior Extension (Spreading forward)**
-*   **Lens Changes:** Pressure on the lens equator causes anterior displacement, [[subluxation of lens]], and localized [[cataract]] formation.
+*   **Lens Changes:** Pressure on the lens equator causes anterior displacement, subluxation of lens, and localized [[cataract]] formation.
 *   **Iris Involvement:**
     *   The tumour may become visible at the root of the iris.
-    *   **Iridodialysis Mimicry:** It may present as a dark crescent at the iris root resembling an [[iridodialysis]].
+    *   **Iridodialysis Mimicry:** It may present as a dark crescent at the iris root resembling an iridodialysis.
     *   **Differentiation:** A tumour is opaque to transillumination and shows **no red reflex**, whereas a traumatic iridodialysis allows a red reflex through the gap.
 *   **Secondary Glaucoma:** Involvement of the [[angle of anterior chamber]] leads to secondary [[glaucoma]].
 *   **Epibulbar Mass:** The tumour may extend through the sclera along perivascular spaces (emissaria) to present as a dark mass on the eye surface.
 
 **3. Posterior Extension (Spreading backward)**
-*   Involvement of the [[choroid]].
+*   Involvement of the choroid.
 *   Presentation as an **exudative [[retinal detachment]]**.
 
 **4. Circumferential Spread**
@@ -78,7 +78,7 @@ Management depends on the size and extent of the tumour.
         *   **Cyclectomy:** Removal of a portion of the ciliary body.
 2.  **[[Enucleation]]:**
     *   **Indications:** Large tumours extending anteriorly, posteriorly, or circumferentially (Ring melanoma).
-    *   Required when the tumour is associated with [[secondary glaucoma]].
+    *   Required when the tumour is associated with secondary glaucoma.
 
 #### Prognosis
 The prognosis for ciliary body melanoma is generally worse than for choroidal melanoma due to delayed diagnosis and the propensity for circumferential spread.
@@ -91,4 +91,41 @@ The prognosis for ciliary body melanoma is generally worse than for choroidal me
 *   **Differentiation from Trauma:** A dark crescent at the limbus without a history of trauma is likely a tumour, not an iridodialysis. Confirm with retro-illumination (tumour blocks light; dialysis passes light).
 
 ---
-**Previous:** [[Iris tumours]]  **Next:** [[Choroidal tumours]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

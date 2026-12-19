@@ -1,23 +1,23 @@
 ---
 status: pending
-tags: [Prosthesis, Arthroplasty, Austin_Moore_Prosthesis, Total_Hip_Replacement, Jaipur_Foot, Orthopaedic_Implants, Biomaterials]
+tags: []
 subject: Orthopaedics
 topic: General Orthopaedics
 up: 26
 ---
 
-# [[General Orthopaedics]] > Prostheses in Orthopedics
+# Prostheses in Orthopedics
 
 ### Definition and Classification
 
-A [[Prosthesis]] is an artificial device used to replace a whole or a part of a missing extremity or body structure either externally or internally. 
+A Prosthesis is an artificial device used to replace a whole or a part of a missing extremity or body structure either externally or internally. 
 
 **Distinction from other devices:**
-*   **Prosthesis vs. Implant:** An [[Implant]] (e.g., plate, nail) acts as a temporary internal splint for fracture healing and has no role after union. A prosthesis is designed for permanent replacement.
-*   **Prosthesis vs. Orthosis:** A prosthesis replaces normal anatomy (e.g., artificial leg), whereas an [[Orthosis]] supports or corrects existing anatomy (e.g., splint, brace).
+*   **Prosthesis vs. Implant:** An Implant (e.g., plate, nail) acts as a temporary internal splint for fracture healing and has no role after union. A prosthesis is designed for permanent replacement.
+*   **Prosthesis vs. Orthosis:** A prosthesis replaces normal anatomy (e.g., artificial leg), whereas an Orthosis supports or corrects existing anatomy (e.g., splint, brace).
 
 **Broad Classification:**
-1.  **Internal Prostheses (Endoprostheses):** Used in [[Arthroplasty]] to replace damaged joint components (e.g., Hip, Knee).
+1.  **Internal Prostheses (Endoprostheses):** Used in Arthroplasty to replace damaged joint components (e.g., Hip, Knee).
 2.  **External Prostheses (Exoprostheses):** Artificial limbs used following [[Amputation]].
 
 ---
@@ -33,11 +33,11 @@ These replace only one component of the joint, typically the femoral head in the
 *   **Design:** A metallic unipolar prosthesis with a spherical head and a stem.
 *   **Key Feature:** The stem contains **fenestrations** (holes).
 *   **Mechanism:** It is an **uncemented** prosthesis. Bone grows into the fenestrations (self-locking mechanism) to provide stability.
-*   **Indication:** [[Fracture Neck of Femur]] in elderly patients where the **calcar femorale** is sufficient/intact.
+*   **Indication:** Fracture Neck of Femur in elderly patients where the **calcar femorale** is sufficient/intact.
 
 **B. Thompson Prosthesis**
 *   **Design:** Similar to AMP but has a solid stem without fenestrations.
-*   **Mechanism:** It requires **[[Bone Cement]]** (Polymethylmethacrylate - PMMA) for fixation.
+*   **Mechanism:** It requires **Bone Cement** (Polymethylmethacrylate - PMMA) for fixation.
 *   **Indication:** Fracture neck of femur where the **calcar femorale** is deficient or the canal is very wide (osteoporotic).
 
 **C. Bipolar Prosthesis**
@@ -71,7 +71,7 @@ Replaces both components of a joint (e.g., Femoral head + Acetabulum in Hip; Fem
     *   **Goal:** Resurfacing the joint to achieve optimal alignment and soft tissue balance.
 
 #### 3. Fixation Methods
-*   **Cemented:** Uses **[[Polymethylmethacrylate]] (PMMA)**. Acts as a grout (filler) to interlock the prosthesis with bone trabeculae. It is *not* a glue. Preferred in elderly/osteoporotic bone.
+*   **Cemented:** Uses **Polymethylmethacrylate (PMMA)**. Acts as a grout (filler) to interlock the prosthesis with bone trabeculae. It is *not* a glue. Preferred in elderly/osteoporotic bone.
 *   **Uncemented (Press-fit):** Relies on "scratch fit" initially and **osseointegration** (bone ingrowth) into the porous surface of the implant later. Often coated with **Hydroxyapatite**. Preferred in younger patients with good bone stock.
 
 ---
@@ -141,4 +141,41 @@ Implants and prostheses must be biocompatible, nontoxic, and corrosion-resistant
 *   **SACH**: **S**olid **A**nkle **C**ushion **H**eel.
 
 ---
-**Previous:** [[Amputations]]  **Next:** [[Orthoses in Orthopedics]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

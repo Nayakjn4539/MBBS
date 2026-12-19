@@ -1,12 +1,10 @@
 ---
 status: pending
-tags: [SalivaryGlands, ParotidGland, Sialolithiasis, PleomorphicAdenoma, SjogrenSyndrome]
+tags: []
 subject: ENT
 topic: Oral Cavity
 up: 91
 ---
-
-# [[Oral Cavity]] > Salivary Glands
 
 # Salivary Glands
 
@@ -20,9 +18,9 @@ The salivary glands consist of three paired major glands and numerous minor glan
 
 | Gland | Type of Secretion | Location & Anatomy | Duct System | Clinical Relation |
 | :--- | :--- | :--- | :--- | :--- |
-| **[[Parotid Gland]]** | **Purely Serous** (Watery) | • Largest gland.<br>• Inverted pyramidal shape.<br>• Divided into **Superficial** (80%) and **Deep** lobes by the **[[Facial Nerve]]**.<br>• Deep lobe lies in the **[[Parapharyngeal Space]]**. | **Stensen’s Duct**<br>• approx 5 cm long.<br>• Runs on [[Masseter Muscle]], pierces [[Buccinator Muscle]].<br>• Opens in vestibule opposite the **upper 2nd Molar**. | • **Facial Nerve** preservation is critical during surgery.<br>• Mumps usually affects this gland. |
-| **[[Submandibular Gland]]** | **Mixed** (Serous & Mucous) | • Located in the submandibular triangle (digastric triangle).<br>• Has a large superficial and small deep lobe continuous around the posterior border of **[[Mylohyoid Muscle]]**. | **Wharton’s Duct**<br>• Runs forward on [[Hyoglossus Muscle]].<br>• Opens in floor of mouth lateral to **[[Lingual Frenulum]]**. | • **Lingual Nerve** loops around the duct (risk of injury).<br>• **Marginal Mandibular Nerve** runs superficial to the gland. |
-| **[[Sublingual Gland]]** | **Predominantly Mucous** | • Smallest of major glands.<br>• Almond shaped.<br>• Located in the anterior floor of mouth, superior to mylohyoid. | • **Ducts of Rivinus** (8-20 small ducts opening directly into floor of mouth).<br>• Some drain into Wharton's duct. | • Associated with **[[Ranula]]** formation. |
+| **Parotid Gland** | **Purely Serous** (Watery) | • Largest gland.<br>• Inverted pyramidal shape.<br>• Divided into **Superficial** (80%) and **Deep** lobes by the **[[Facial Nerve]]**.<br>• Deep lobe lies in the **Parapharyngeal Space**. | **Stensen’s Duct**<br>• approx 5 cm long.<br>• Runs on Masseter Muscle, pierces Buccinator Muscle.<br>• Opens in vestibule opposite the **upper 2nd Molar**. | • **Facial Nerve** preservation is critical during surgery.<br>• Mumps usually affects this gland. |
+| **Submandibular Gland** | **Mixed** (Serous & Mucous) | • Located in the submandibular triangle (digastric triangle).<br>• Has a large superficial and small deep lobe continuous around the posterior border of **Mylohyoid Muscle**. | **Wharton’s Duct**<br>• Runs forward on Hyoglossus Muscle.<br>• Opens in floor of mouth lateral to **Lingual Frenulum**. | • **Lingual Nerve** loops around the duct (risk of injury).<br>• **Marginal Mandibular Nerve** runs superficial to the gland. |
+| **Sublingual Gland** | **Predominantly Mucous** | • Smallest of major glands.<br>• Almond shaped.<br>• Located in the anterior floor of mouth, superior to mylohyoid. | • **Ducts of Rivinus** (8-20 small ducts opening directly into floor of mouth).<br>• Some drain into Wharton's duct. | • Associated with **[[Surgery and complications of salivary gland disorders#Ranula\|Ranula]]** formation. |
 
 > [!warning] Diagram Alert
 > Anatomy of Salivary Glands showing Parotid, Submandibular and Sublingual glands and their duct openings
@@ -31,7 +29,7 @@ The salivary glands consist of three paired major glands and numerous minor glan
 *   **Number:** 600–1000 glands.
 *   **Location:** Dispersed submucosally in the oral cavity, oropharynx, palate, and sinuses.
 *   **Significance:**
-    *   Highest concentration in the **[[Hard Palate]]**.
+    *   Highest concentration in the **Hard Palate**.
     *   Tumors here are **more likely to be malignant** compared to major glands.
 
 ### 3. Surgical Landmarks for Facial Nerve (Parotid Surgery)
@@ -70,7 +68,7 @@ Formation of calculi within the ductal system causing obstruction.
 *   **Treatment:**
     *   Intraoral removal (if stone is near duct opening).
     *   Gland excision (for deep intraglandular stones).
-    *   **[[Sialendoscopy]]** (minimally invasive).
+    *   **Sialendoscopy** (minimally invasive).
 
 ### 2. Infections (Sialadenitis)
 *   **Acute Suppurative Sialadenitis:**
@@ -83,21 +81,21 @@ Formation of calculi within the ductal system causing obstruction.
 
 ### 3. Cysts
 *   **[[Mucocele]]:** Retention cyst of minor salivary glands (commonly lower lip) due to duct obstruction.
-*   **[[Ranula]]:**
-    *   Cystic translucent lesion in the floor of the mouth arising from the **[[Sublingual Gland]]**.
+*   **Ranula:**
+    *   Cystic translucent lesion in the floor of the mouth arising from the **Sublingual Gland**.
     *   Appearance: "Frog's belly".
     *   **Plunging Ranula:** Extends into the neck through the mylohyoid muscle.
     *   **Treatment:** Marsupialization or excision of the sublingual gland.
 
 ### 4. Autoimmune Disorders
-*   **[[Sjogren's Syndrome]]:**
+*   **Sjogren's Syndrome:**
     *   **Primary:** Xerostomia + Keratoconjunctivitis sicca (Dry eyes).
     *   **Secondary:** Above symptoms + Connective tissue disorder (e.g., Rheumatoid Arthritis).
     *   **Diagnosis:** SS-A (Ro) and SS-B (La) antibodies; Lower lip biopsy showing lymphocytic infiltration.
     *   **Risk:** Increased risk of **Non-Hodgkin's Lymphoma** (MALT type).
 
 ### 5. Frey's Syndrome (Gustatory Sweating)
-*   **Pathophysiology:** Complication of parotidectomy. Aberrant regeneration of parasympathetic fibers (secretomotor) of the **[[Auriculotemporal Nerve]]** which innervate the sweat glands of the skin instead of the parotid.
+*   **Pathophysiology:** Complication of parotidectomy. Aberrant regeneration of parasympathetic fibers (secretomotor) of the **Auriculotemporal Nerve** which innervate the sweat glands of the skin instead of the parotid.
 *   **Symptoms:** Sweating and flushing over the parotid area while eating.
 *   **Diagnosis:** Minor's Starch Iodine Test.
 *   **Treatment:** Botulinum toxin injection, Tympanic neurectomy.
@@ -133,7 +131,7 @@ Formation of calculi within the ductal system causing obstruction.
     *   Most common malignancy of Submandibular and Minor glands.
     *   **Histology:** Cribriform or "Swiss cheese" pattern.
     *   **Feature:** **Perineural invasion** (spreads along nerves), causing pain.
-*   **[[Acinic Cell Carcinoma]]:**
+*   **Acinic Cell Carcinoma:**
     *   Low-grade malignancy arising from acinar cells.
 
 ---
@@ -167,4 +165,41 @@ Formation of calculi within the ductal system causing obstruction.
 | **Adenoid Cystic Ca** | Minor glands; Perineural spread; Swiss cheese pattern. |
 
 ---
-**Previous:** [[Benign lesions of Oral cavity]]  **Next:** [[Sialadenitis]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

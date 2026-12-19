@@ -1,16 +1,16 @@
 ---
 status: pending
-tags: [forensic_traumatology, asphyxia, hyoid_bone, throttling, hanging, autopsy_technique, mechanical_injuries]
+tags: []
 subject: Forensic Medicine
 topic: Asphyxia
 up: 145
 ---
 
-# [[Asphyxia]] > Hyoid Bone Fracture analysis
+# Hyoid Bone Fracture analysis
 
 ### Hyoid Bone Fracture Analysis in Asphyxial Deaths
 
-The **[[hyoid bone]]** is a U-shaped bone situated at the root of the tongue, suspended by ligaments and muscles. It is of immense medicolegal significance in cases of mechanical asphyxia, particularly to differentiate between hanging, ligature strangulation, and manual strangulation (throttling).
+The **hyoid bone** is a U-shaped bone situated at the root of the tongue, suspended by ligaments and muscles. It is of immense medicolegal significance in cases of mechanical asphyxia, particularly to differentiate between hanging, ligature strangulation, and manual strangulation (throttling).
 
 ---
 
@@ -20,7 +20,7 @@ The fracture pattern depends on the direction of the force applied. This is the 
 
 #### A. Inward Compression Fracture (Adduction Fracture)
 *   **Mechanism:** Direct lateral compression squeezes the greater horns *towards* each other.
-*   **Causation:** Highly characteristic of **[[Throttling]]** (Manual Strangulation). The assailant's fingers/thumb compress the throat.
+*   **Causation:** Highly characteristic of **Throttling** (Manual Strangulation). The assailant's fingers/thumb compress the throat.
 *   **Bone Displacement:** The distal fragment of the greater horn is displaced **inwards**.
 *   **Periosteum Tear:** The periosteum is torn on the **outer side** of the bone.
 *   **Check:** If the body of the bone is held, the distal fragment can be easily bent inwards but limited outwards.
@@ -54,7 +54,7 @@ The fracture pattern depends on the direction of the force applied. This is the 
 
 ### 3. Autopsy Examination and Dissection Technique
 
-To avoid **[[artefacts]]**, a specific dissection protocol must be followed:
+To avoid **artefacts**, a specific dissection protocol must be followed:
 
 1.  **Bloodless Field:** Dissect the neck **last** (after cranial, thoracic, and abdominal cavities are emptied). This drains the blood and prevents false bruising.
 2.  **Incision:** Make a V-shaped incision or reflect the skin from the midline incision up to the mandible.
@@ -62,7 +62,7 @@ To avoid **[[artefacts]]**, a specific dissection protocol must be followed:
 4.  **Removal:** Carefully dissect the hyoid bone along with the thyroid cartilage. Do not use toothed forceps near the bone to avoid creating artificial crushing marks.
 5.  **Verification:**
     *   Check for mobility of the greater horns.
-    *   Look for **[[extravasation of blood]]** (haematoma) at the fracture site. This is the gold standard for proving **[[antemortem injury]]**.
+    *   Look for **extravasation of blood** (haematoma) at the fracture site. This is the gold standard for proving **antemortem injury**.
     *   Histopathology may be required if gross haemorrhage is not obvious.
 
 > [!warning] Diagram Alert
@@ -88,4 +88,41 @@ To avoid **[[artefacts]]**, a specific dissection protocol must be followed:
 | **Location** | Usually at the junction of inner 2/3 and outer 1/3 of greater horn | Variable, often unilateral | Variable |
 
 ---
-**Previous:** [[Sexual Asphyxia]]  **Next:** [[Autopsy findings in Asphyxia]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

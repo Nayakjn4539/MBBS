@@ -1,16 +1,14 @@
 ---
 status: pending
-tags: [Otosclerosis, Stapedectomy, Stapedotomy, EarSurgery, ConductiveHearingLoss, Prosthesis, ComplicationsOfSurgery, FacialNerve, ChordaTympani, PerilymphFistula]
+tags: []
 subject: ENT
 topic: Ear Surgery
 up: 164
 ---
 
-# [[Ear Surgery]] > Stapedectomy and Stapedotomy
-
 # Stapedectomy and Stapedotomy
 
-These are microsurgical procedures primarily performed for the treatment of [[Otosclerosis]] to restore hearing by addressing the fixation of the [[Stapes]] footplate.
+These are microsurgical procedures primarily performed for the treatment of [[Otosclerosis]] to restore hearing by addressing the fixation of the Stapes footplate.
 
 ### Definitions and Comparison
 
@@ -70,7 +68,7 @@ The surgery is typically performed under **Local Anesthesia** to monitor hearing
 2.  **Exposure:**
     *   Elevation of the **tympanomeatal flap**.,
     *   **Curetting the Bony Overhang:** The posterosuperior bony canal wall is drilled/curetted to expose the pyramid, stapedius tendon, and incudostapedial joint.,
-    *   Identification and preservation of the [[Chorda Tympani]] nerve.,,
+    *   Identification and preservation of the Chorda Tympani nerve.,,
 
 3.  **Confirmation of Fixation:**
     *   Palpation of the ossicles to confirm stapes fixation and rule out malleus fixation.
@@ -88,7 +86,7 @@ The surgery is typically performed under **Local Anesthesia** to monitor hearing
 
 6.  **Prosthesis Insertion:**
     *   A Teflon piston (or Titanium/Platinum) is placed into the fenestra.
-    *   The loop is crimped around the long process of the [[Incus]].,,
+    *   The loop is crimped around the long process of the Incus.,,
     *   **Sealing:** The fenestra around the piston is sealed with a vein graft, fascia, or fat to prevent perilymph leak.,,
 
 7.  **Closure:**
@@ -133,4 +131,41 @@ The surgery is typically performed under **Local Anesthesia** to monitor hearing
 *   **Result:** Successful surgery closes the **Air-Bone Gap** and often reverses the **Carhart's Notch** seen on the audiogram.,,
 
 ---
-**Previous:** [[Mastoidectomy]]  **Next:** [[Surgical Equipments for ear and their Uses]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

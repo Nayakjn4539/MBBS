@@ -1,12 +1,10 @@
 ---
 status: pending
-tags: [acute_mucopurulent_conjunctivitis, bacterial_conjunctivitis, red_eye, staphylococcus_aureus, ophthalmology, infectious_diseases]
+tags: []
 subject: Ophthalmology
 topic: Diseases Of Conjunctiva
 up: 42
 ---
-
-# [[Diseases Of Conjunctiva]] > Acute Mucopurulent Conjunctivitis
 
 # Acute Mucopurulent Conjunctivitis
 
@@ -18,8 +16,8 @@ It is the most common type of [[acute bacterial conjunctivitis]] characterized b
 
 **Causative Organisms**
 *   **[[Staphylococcus aureus]]:** The most common cause worldwide and in bacterial conjunctivitis in general.
-*   **[[Haemophilus aegyptius]] (Koch-Weeks bacillus):** Associated with epidemics of "Red Eye," especially in semi-tropical climates.
-*   **[[Streptococcus pneumoniae]] (Pneumococcus):** Associated with petechial subconjunctival hemorrhages; often self-limiting.
+*   **Haemophilus aegyptius (Koch-Weeks bacillus):** Associated with epidemics of "Red Eye," especially in semi-tropical climates.
+*   **Streptococcus pneumoniae (Pneumococcus):** Associated with petechial subconjunctival hemorrhages; often self-limiting.
 *   **[[Streptococcus pyogenes]]:** May produce pseudomembranous conjunctivitis.
 *   **Moraxella lacunata:** Usually causes angular conjunctivitis but can cause generalized mucopurulent infection.
 
@@ -31,7 +29,7 @@ It is the most common type of [[acute bacterial conjunctivitis]] characterized b
 
 **Mode of Infection**
 *   **Exogenous (Most common):** Direct contact, airborne, waterborne, or material transfer (fingers, fomites).
-*   **Local Spread:** From infected lacrimal sac ([[dacryocystitis]]), lids, or nasopharynx.
+*   **Local Spread:** From infected lacrimal sac (dacryocystitis), lids, or nasopharynx.
 *   **Endogenous:** Rare spread via blood.
 
 ### Pathology
@@ -39,7 +37,7 @@ It is the most common type of [[acute bacterial conjunctivitis]] characterized b
 The inflammatory response consists of three phases:
 1.  **Vascular Response:** Congestion and increased permeability of conjunctival vessels.
 2.  **Cellular Response:** Exudation of polymorphonuclear cells (PMNs) into the substantia propria and conjunctival sac.
-3.  **Tissue Response:** Edema of conjunctiva, degeneration of superficial epithelial cells, and proliferation of mucus-secreting [[goblet cells]].
+3.  **Tissue Response:** Edema of conjunctiva, degeneration of superficial epithelial cells, and proliferation of mucus-secreting goblet cells.
 
 ### Clinical Features
 
@@ -54,7 +52,7 @@ The inflammatory response consists of three phases:
 #### Signs
 *   **Congestion:** "Fiery red eye". Hyperemia is maximum in the fornices and palpebral conjunctiva and less towards the limbus (superficial congestion).
 *   **Discharge:** Flakes of mucopus seen in fornices, canthi, and lid margins. Cilia are matted with yellow crusts.
-*   **[[Chemosis]]:** Swelling of the conjunctiva.
+*   **Chemosis:** Swelling of the conjunctiva.
 *   **Petechial Hemorrhages:** Typically seen in pneumococcal infections.
 *   **Papillary Reaction:** Mild fine papillae may be seen on the palpebral conjunctiva.
 
@@ -69,14 +67,14 @@ The inflammatory response consists of three phases:
 
 ### Complications
 Though usually benign, untreated cases may lead to:
-*   **[[Marginal Corneal Ulcer]]:** Hypersensitivity reaction to S. aureus toxins.
+*   **Marginal Corneal Ulcer:** Hypersensitivity reaction to S. aureus toxins.
 *   **Superficial Punctate Keratitis (SPK).**
 *   **Blepharitis.**
 *   **Dacryocystitis.**
 
 ### Differential Diagnosis
 
-It is crucial to differentiate acute conjunctivitis from other causes of a "Red Eye" such as Acute [[Iridocyclitis]] and Acute Congestive [[Glaucoma]].
+It is crucial to differentiate acute conjunctivitis from other causes of a "Red Eye" such as Acute Iridocyclitis and Acute Congestive [[Glaucoma]].
 
 | Feature | Acute Conjunctivitis | Acute Iridocyclitis | Acute Congestive Glaucoma |
 | :--- | :--- | :--- | :--- |
@@ -90,7 +88,6 @@ It is crucial to differentiate acute conjunctivitis from other causes of a "Red 
 | **Intraocular Pressure**| Normal | Normal (usually) | Markedly raised |
 | **Constitutional Symptoms**| Absent | Minimal | Prostration, vomiting |
 
-*[Source: Table 8.1 - Distinguishing features between acute conjunctivitis, acute iridocyclitis and acute congestive glaucoma]*
 
 ### Management
 
@@ -98,7 +95,7 @@ It is crucial to differentiate acute conjunctivitis from other causes of a "Red 
 *   **Topical Drops:** Broad-spectrum antibiotics are started empirically while awaiting culture results (if indicated).
     *   [[Chloramphenicol]] (1%)
     *   Gentamicin (0.3%) or Tobramycin (0.3%)
-    *   Fluoroquinolones: [[Ciprofloxacin]] (0.3%), [[Moxifloxacin]] (0.5%), [[Gatifloxacin]] (0.3%).
+    *   Fluoroquinolones: [[Ciprofloxacin]] (0.3%), [[Moxifloxacin]] (0.5%), Gatifloxacin (0.3%).
     *   *Dosage:* Instilled every 2–4 hours initially, then tapered.
 *   **Eye Ointment:** Applied at bedtime to prevent lid sticking and provide overnight coverage (e.g., Ciprofloxacin or Chloramphenicol ointment).
 
@@ -117,4 +114,41 @@ It is crucial to differentiate acute conjunctivitis from other causes of a "Red 
 *   Isolation of the infected person during the active phase.
 
 ---
-**Previous:** [[Conjunctivitis]]  **Next:** [[Purulent Conjunctivitis]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

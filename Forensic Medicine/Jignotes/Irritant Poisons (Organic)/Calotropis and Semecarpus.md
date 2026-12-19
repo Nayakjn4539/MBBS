@@ -1,12 +1,12 @@
 ---
 status: pending
-tags: [Calotropis, Semecarpus_anacardium, Organic_Irritants, Artificial_Bruise, Toxicology, Forensic_Medicine, Bhilawa, Madar, Abortion_Stick, Cattle_Poison]
+tags: []
 subject: Forensic Medicine
 topic: Irritant Poisons (Organic)
 up: 207
 ---
 
-# [[Irritant Poisons (Organic)]] > Calotropis and Semecarpus
+# Calotropis and Semecarpus
 
 # Calotropis (Madar/Akdo)
 
@@ -33,7 +33,7 @@ The milky latex contains several active principles:
 
 **Clinical Features**
 *   **Local Contact:**
-    *   **Skin:** Redness, inflammation, and vesication (blisters). It may resemble a burn or [[artificial bruise]].
+    *   **Skin:** Redness, inflammation, and vesication (blisters). It may resemble a burn or artificial bruise.
     *   **Eyes:** Severe conjunctivitis, corneal ulceration, and potential blindness (prevalent in folk medicine or accidental splashing).
     *   **Hunan Hand:** A condition of contact dermatitis seen in vegetable handlers (specifically chilli), but also associated with Calotropis handling.
 *   **Ingestion:**
@@ -58,12 +58,12 @@ The milky latex contains several active principles:
 *   **Internal:**
     *   Signs of potent **gastrointestinal irritation**: Inflammation, congestion, and ulcers in the stomach.
     *   Congestion of visceral organs (brain, liver, kidneys).
-    *   [[Subendocardial hemorrhages]] may be seen.
+    *   Subendocardial hemorrhages may be seen.
 
 **Medicolegal Aspects**
 *   **Cattle Poison:** The leaves or juice are mixed with fodder to kill cattle.
 *   **Infanticide:** The milky juice is placed in the infant's mouth or mixed with milk.
-*   **Criminal Abortion:** An **abortion stick** (a twig of the plant or cotton wrapped on a stick soaked in the juice) is inserted into the [[cervical os]] to induce labor contractions.
+*   **Criminal Abortion:** An **abortion stick** (a twig of the plant or cotton wrapped on a stick soaked in the juice) is inserted into the cervical os to induce labor contractions.
 *   **Artificial Bruise:** The juice is applied to the skin to create lesions that mimic bruises to support a false charge of assault.
 *   **Arrow Poison:** Historically used by tribals.
 *   **Accidental:** Quacks use it for treating rheumatism, snake bites, or worms, leading to accidental overdose.
@@ -93,7 +93,7 @@ The milky latex contains several active principles:
 *   **External Application:**
     *   Causes a painful blister containing acrid serum.
     *   Surrounding skin becomes inflamed, eczematous, and itchy.
-    *   The lesion resembles a [[bruise]] but can be distinguished (see table below).
+    *   The lesion resembles a bruise but can be distinguished (see table below).
 *   **Ingestion:**
     *   Blisters in the mouth and throat.
     *   Severe gastrointestinal irritation: vomiting, abdominal pain, diarrhea (often with blood).
@@ -124,7 +124,7 @@ The milky latex contains several active principles:
 
 ### Distinction: True Bruise vs. Artificial Bruise (Bhilawa)
 
-| Feature | True Bruise ([[Contusion]]) | Artificial Bruise (Semecarpus) |
+| Feature | True Bruise (Contusion) | Artificial Bruise (Semecarpus) |
 | :--- | :--- | :--- |
 | **Cause** | Blunt force trauma | Chemical irritant (Bhilawa/Calotropis) |
 | **Site** | Anywhere (usually exposed parts) | Accessible parts only (fingertips often stained) |
@@ -140,4 +140,41 @@ The milky latex contains several active principles:
 > **Mnemonic for Semecarpus:** **S**emecarpus **B**hilawa causes **S**evere **B**listers and **B**lack **S**tains (Artificial **B**ruise).
 
 ---
-**Previous:** [[Abrus Precatorius (Sui)]]  **Next:** [[Snake Bite]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

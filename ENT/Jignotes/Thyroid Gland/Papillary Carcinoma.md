@@ -1,17 +1,17 @@
 ---
 status: pending
-tags: [Papillary_Thyroid_Carcinoma, Thyroid_Cancer, Orphan_Annie_Eye, Psammoma_Bodies, Total_Thyroidectomy, Radioiodine_Ablation, Head_and_Neck_Surgery, Endocrinology, ENT, Oncology]
+tags: []
 subject: ENT
 topic: Thyroid Gland
 up: 156
 ---
 
-# [[Thyroid Gland]] > Papillary Carcinoma
+# Papillary Carcinoma
 
-# [[Papillary Thyroid Carcinoma]] (PTC)
+# Papillary Thyroid Carcinoma (PTC)
 
 ## 1. Introduction and Epidemiology
-*   **Incidence:** It is the **most common** malignant neoplasm of the [[thyroid gland]], accounting for approximately 60–80% of all thyroid malignancies.
+*   **Incidence:** It is the **most common** malignant neoplasm of the thyroid gland, accounting for approximately 60–80% of all thyroid malignancies.
 *   **Age and Sex:**
     *   Occurs in all age groups but peak incidence is in the 3rd and 4th decades.
     *   It is the **only** thyroid cancer common in children.
@@ -23,7 +23,7 @@ up: 156
 *   **Genetics:**
     *   **RET proto-oncogene** rearrangements (RET/PTC).
     *   **BRAF mutations** are common.
-    *   Familial syndromes: [[Gardner's syndrome]] (familial colonic polyposis), [[Cowden syndrome]].
+    *   Familial syndromes: Gardner's syndrome (familial colonic polyposis), Cowden syndrome.
 *   **Dietary Iodine:** Paradoxically, PTC is more common in areas with **high/adequate iodine intake**, whereas follicular carcinoma is more common in iodine-deficient areas.
 *   **Hormonal Factors:** Increased risk in nulliparous women or those with early menarche.
 
@@ -37,9 +37,9 @@ up: 156
 ### B. Microscopic Features
 Diagnosis relies on characteristic **nuclear features** rather than architectural pattern.
 *   **Papillae:** Branching papillae with a fibrovascular stalk covered by single to multiple layers of cuboidal epithelial cells.
-*   **[[Orphan Annie Eye Nuclei]]:** Nuclei are large, crowded, and overlapping with a clear, empty-appearing nucleoplasm (ground-glass appearance).
+*   **Orphan Annie Eye Nuclei:** Nuclei are large, crowded, and overlapping with a clear, empty-appearing nucleoplasm (ground-glass appearance).
 *   **Nuclear Grooves:** Longitudinal folding of the nuclear membrane (coffee-bean appearance).
-*   **[[Psammoma Bodies]]:** Concentric, laminated, calcified structures. Found in 40–50% of cases. Their presence in a lymph node or thyroid suggests PTC.
+*   **Psammoma Bodies:** Concentric, laminated, calcified structures. Found in 40–50% of cases. Their presence in a lymph node or thyroid suggests PTC.
 
 > **Mnemonic for Microscopic Features:** **P**apillary **P**opular **P**sammoma **P**ale nuclei (Orphan Annie).
 
@@ -57,7 +57,7 @@ Diagnosis relies on characteristic **nuclear features** rather than architectura
 
 ## 4. Patterns of Spread
 1.  **Lymphatic Spread:** PTC is **lymphotropic**.
-    *   Spreads primarily to regional [[cervical lymph nodes]].
+    *   Spreads primarily to regional cervical lymph nodes.
     *   **Central compartment (Level VI)** nodes are involved first, followed by lateral neck nodes (Levels II, III, IV).
     *   Palpable nodal metastasis is the initial presentation in ~33% of patients.
     *   *Clinical Implication:* "Lateral aberrant thyroid" is a misnomer; it actually represents metastatic PTC in a cervical lymph node from an occult primary.
@@ -71,10 +71,10 @@ Diagnosis relies on characteristic **nuclear features** rather than architectura
 *   **Advanced Symptoms:** Hoarseness, stridor, or dysphagia indicate local invasion.
 
 ## 6. Diagnostic Evaluation
-*   **[[Fine Needle Aspiration Cytology]] (FNAC):**
+*   **Fine Needle Aspiration Cytology (FNAC):**
     *   **Investigation of Choice.**
     *   Diagnostic accuracy is high. Shows Orphan Annie nuclei, nuclear grooves, and psammoma bodies.
-*   **[[Ultrasound Neck]]:**
+*   **Ultrasound Neck:**
     *   Differentiates solid vs. cystic.
     *   **Malignant features:** Hypoechogenicity, irregular margins, microcalcifications (psammoma bodies), absent halo sign, taller-than-wide shape.
     *   Evaluates cervical lymph nodes for metastasis.
@@ -106,7 +106,7 @@ Surgery is the mainstay of treatment.
         *   Tumor size < 1.5 cm (or < 1 cm microcarcinoma).
         *   Unilateral, intrathyroidal lesion.
         *   No history of radiation or family history.
-2.  **[[Total Thyroidectomy]]:**
+2.  **Total Thyroidectomy:**
     *   Indicated for **High-Risk** patients:
         *   Age > 45/55 years.
         *   Tumor size > 1.5 cm.
@@ -135,10 +135,47 @@ Surgery is the mainstay of treatment.
     *   Low risk: TSH 0.1–0.5 mU/L.
 
 ## 9. Follow-up
-*   **[[Serum Thyroglobulin]] (Tg):** It is a specific tumor marker for differentiated thyroid cancer (PTC and Follicular) after total thyroidectomy.
+*   **Serum Thyroglobulin (Tg):** It is a specific tumor marker for differentiated thyroid cancer (PTC and Follicular) after total thyroidectomy.
     *   Levels should be undetectable. Rising levels indicate recurrence.
 *   **Whole Body Iodine Scan:** To detect recurrence/metastasis.
 *   **Neck Ultrasound:** To check for bed recurrence or nodes.
 
 ---
-**Previous:** [[Goiter]]  **Next:** [[Follicular Carcinoma]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

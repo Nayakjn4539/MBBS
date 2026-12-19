@@ -1,12 +1,12 @@
 ---
 status: pending
-tags: [Maternal_Health, Antenatal_Care, MMR, High_Risk_Pregnancy, IFA_Supplementation, Tetanus_Toxoid]
+tags: []
 subject: Community Medicine
 topic: PREVENTIVE MEDICINE IN OBSTETRICS, PAEDIATRICS AND GERIATRICS
 up: 255
 ---
 
-# [[PREVENTIVE MEDICINE IN OBSTETRICS, PAEDIATRICS AND GERIATRICS]] > What are the different maternal health problem in India. Explain antenatal care
+# PREVENTIVE MEDICINE IN OBSTETRICS, PAEDIATRICS AND GERIATRICS > What are the different maternal health problem in India. Explain antenatal care
 
 ### Maternal Health Problems in India
 
@@ -15,7 +15,7 @@ Maternal health problems in India are multifaceted, often revolving around the t
 #### 1. Maternal Morbidity
 For every maternal death, approximately 20 women suffer from illness or lowered efficiency.
 *   **Nutritional Problems:**
-    *   **Anemia:** The most common ailment. Approximately 50-60% of pregnant women are anemic [[Nutritional Anemia]]. Causes include iron deficiency, hookworm infestation, and malaria.
+    *   **Anemia:** The most common ailment. Approximately 50-60% of pregnant women are anemic Nutritional Anemia. Causes include iron deficiency, hookworm infestation, and malaria.
     *   **Malnutrition:** Leads to maternal depletion, low birth weight (LBW) babies, and increased risk of toxemias.
 *   **Infections:**
     *   [[Puerperal Sepsis]]: Infection of the genital tract within 3 weeks after delivery.
@@ -29,7 +29,7 @@ For every maternal death, approximately 20 women suffer from illness or lowered 
     *   **Abortion Complications:** Sequelae of unsafe abortions.
 
 #### 2. Maternal Mortality
-The **[[Maternal Mortality Ratio]] (MMR)** in India is a critical indicator. The major causes of maternal deaths in India (SRS data) are:
+The **[[Indicators of Health|Maternal Mortality Ratio]] (MMR)** in India is a critical indicator. The major causes of maternal deaths in India (SRS data) are:
 
 | Cause | Contribution (%) |
 | :--- | :--- |
@@ -79,7 +79,7 @@ The **[[Maternal Mortality Ratio]] (MMR)** in India is a critical indicator. The
 **B. Physical Examination:**
 *   **Weight:** Normal gain is 9–11 kg. <2 kg/month gain in later months indicates malnutrition or IUGR. Excessive gain (>3kg/month) suggests pre-eclampsia or twins.
 *   **Blood Pressure:** To screen for Pregnancy Induced Hypertension (PIH).
-*   **Pallor:** To detect [[Anemia]].
+*   **Pallor:** To detect [[Definition and Classification of Anemia|Anemia]].
 *   **Abdominal Exam:** Fundal height, fetal heart sound (FHS), and fetal lie/presentation.
 
 **C. Laboratory Investigations:**
@@ -128,4 +128,41 @@ The central purpose of ANC is to identify "High Risk" cases who require skilled 
 > Flowchart showing the schedule of ANC visits and key interventions at each visit
 
 ---
-**Previous:** [[Define infant mortality rate. Mention important cause of IMR. Describe important socio-cultural fact]]  **Next:** [[Define Maternal Mortality Ratio. Outline of the strategies under national programme to bring down th]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

@@ -1,16 +1,16 @@
 ---
 status: pending
-tags: [PNDT_Act, female_feticide, sex_ratio, Form_F, medical_law, community_medicine]
+tags: []
 subject: Community Medicine
 topic: PREVENTIVE MEDICINE IN OBSTETRICS, PAEDIATRICS AND GERIATRICS
 up: 269
 ---
 
-# [[PREVENTIVE MEDICINE IN OBSTETRICS, PAEDIATRICS AND GERIATRICS]] > PNDT Act
+# PREVENTIVE MEDICINE IN OBSTETRICS, PAEDIATRICS AND GERIATRICS > PNDT Act
 
 ### THE PRE-CONCEPTION AND PRE-NATAL DIAGNOSTIC TECHNIQUES (PROHIBITION OF SEX SELECTION) ACT, 1994 (PC-PNDT ACT)
 
-The **PC-PNDT Act** was enacted by the Parliament of India to check the menace of [[female feticide]] and arrest the declining [[sex ratio]] in the country.
+The **PC-PNDT Act** was enacted by the Parliament of India to check the menace of female feticide and arrest the declining sex ratio in the country.
 
 **Key Timeline:**
 *   **Enacted:** 1994.
@@ -19,7 +19,7 @@ The **PC-PNDT Act** was enacted by the Parliament of India to check the menace o
 
 #### 1. Objectives of the Act
 *   To prohibit the use of prenatal diagnostic techniques for determination of the sex of the fetus.
-*   To prohibit the technique of [[sex selection]] before or after conception.
+*   To prohibit the technique of sex selection before or after conception.
 *   To regulate the use of prenatal diagnostic techniques only for specific scientific/medical purposes.
 *   To prevent the misuse of such techniques for sex-selective abortions.
 
@@ -32,14 +32,14 @@ The Act imposes a blanket ban on:
 #### 3. Regulated Entities and Persons
 The Act regulates the following:
 *   **Establishments:**
-    *   [[Genetic Counselling Centre]]: Institute providing genetic counseling.
-    *   [[Genetic Clinic]]: Clinic/Hospital/Nursing home conducting procedures (e.g., Ultrasound).
-    *   [[Genetic Laboratory]]: Place where testing of samples is done.
+    *   Genetic Counselling Centre: Institute providing genetic counseling.
+    *   Genetic Clinic: Clinic/Hospital/Nursing home conducting procedures (e.g., Ultrasound).
+    *   Genetic Laboratory: Place where testing of samples is done.
 *   **Professionals:**
     *   Gynecologists, Pediatricians, Medical Geneticists, and Radiologists/Sonologists.
 
 #### 4. Indications for Prenatal Diagnosis
-Prenatal diagnostic techniques (like [[Amniocentesis]], Ultrasonography, Chorionic Villi Biopsy) are **permitted ONLY** for the detection of the following abnormalities:
+Prenatal diagnostic techniques (like [[Amniotic Fluid|Amniocentesis]], Ultrasonography, Chorionic Villi Biopsy) are **permitted ONLY** for the detection of the following abnormalities:
 
 **Mnemonic: CHAMS**
 *   **C**hromosomal abnormalities (e.g., Down's syndrome).
@@ -56,13 +56,13 @@ Prenatal diagnostic techniques (like [[Amniocentesis]], Ultrasonography, Chorion
 
 #### 5. Documentation and Rules (The "Form F")
 *   **Registration:** Every clinic using ultrasound/diagnostic techniques must be registered with the *Appropriate Authority*. The registration certificate must be displayed prominently.
-*   **Form F:** It is mandatory to fill [[Form F]] for every pregnant woman undergoing an ultrasound/diagnostic procedure. It contains patient details and the *medical indication* for the scan.
+*   **Form F:** It is mandatory to fill Form F for every pregnant woman undergoing an ultrasound/diagnostic procedure. It contains patient details and the *medical indication* for the scan.
 *   **Records:** All records must be maintained and preserved for a period of **2 years**.
 *   **Consent:** Written informed consent of the pregnant woman is mandatory.
 
 #### 6. Implementing Machinery
 To ensure effective implementation, a hierarchy of authorities is established:
-*   **Central Level:** [[Central Supervisory Board]] (Policy making and monitoring).
+*   **Central Level:** Central Supervisory Board (Policy making and monitoring).
 *   **State Level:** State Supervisory Board and State Appropriate Authority.
 *   **District Level:** District Appropriate Authority (Civil Surgeon/CMO) and Advisory Committee.
 
@@ -93,4 +93,41 @@ The Act is a cognizable, non-bailable, and non-compoundable offense.
 Strict adherence to the PNDT Act is crucial in clinical practice. A doctor must ensure that no verbal or non-verbal cues regarding the sex of the fetus are communicated during an antenatal ultrasound. Incomplete filling of **Form F** is one of the most common reasons for clinics being sealed by the authorities.
 
 ---
-**Previous:** [[Juvenile delinquency]]  **Next:** [[Health problems of Geriatric population]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

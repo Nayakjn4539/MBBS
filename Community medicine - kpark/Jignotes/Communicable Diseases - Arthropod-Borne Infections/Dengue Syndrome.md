@@ -1,16 +1,14 @@
 ---
 status: pending
-tags: [Dengue, Arbovirus, CommunicableDiseases, Aedes, VectorControl, PublicHealth, DHF, Microbiology, PSM]
+tags: []
 subject: Community medicine - kpark
 topic: Communicable Diseases - Arthropod-Borne Infections
 up: 64
 ---
 
-# [[Communicable Diseases - Arthropod-Borne Infections]] > Dengue Syndrome
+# Dengue Syndrome
 
-### Dengue Syndrome
-
-Dengue is a mosquito-borne viral disease that has rapidly spread to all regions of WHO in recent years. It is an acute febrile illness caused by the [[Arbovirus]] (arthropod-borne virus) and presents a wide clinical spectrum ranging from asymptomatic infection to severe life-threatening shock.
+Dengue is a mosquito-borne viral disease that has rapidly spread to all regions of WHO in recent years. It is an acute febrile illness caused by the Arbovirus (arthropod-borne virus) and presents a wide clinical spectrum ranging from asymptomatic infection to severe life-threatening shock.
 
 #### 1. Epidemiological Determinants
 
@@ -20,11 +18,11 @@ Dengue is a mosquito-borne viral disease that has rapidly spread to all regions 
 *   **Serotypes:** There are 4 distinct serotypes: **DENV-1, DENV-2, DENV-3, and DENV-4**.
     *   Infection with one serotype confers **lifelong immunity** to that specific serotype.
     *   However, cross-protection against other serotypes is partial and temporary (only a few months).
-*   **Virulence:** Secondary infection (sequential infection with a different serotype) is a major risk factor for developing [[Dengue Hemorrhagic Fever (DHF)]] and [[Dengue Shock Syndrome (DSS)]] due to **Antibody-Dependent Enhancement (ADE)**.
+*   **Virulence:** Secondary infection (sequential infection with a different serotype) is a major risk factor for developing Dengue Hemorrhagic Fever (DHF) and Dengue Shock Syndrome (DSS) due to **Antibody-Dependent Enhancement (ADE)**.
 
 **B. Vector Factors**
-*   **Principal Vector:** [[Aedes aegypti]].
-*   **Secondary Vector:** [[Aedes albopictus]] (Tiger mosquito).
+*   **Principal Vector:** [[Medical Entomology Mosquitoes|Aedes aegypti]].
+*   **Secondary Vector:** Aedes albopictus (Tiger mosquito).
 *   **Habits of Aedes aegypti:**
     *   **Feeding:** Nervous feeder (bites multiple people to complete a meal), **Day biter** (peaks at dawn and dusk).
     *   **Breeding:** Artificial collections of water (desert coolers, flower pots, tires, coconut shells).
@@ -77,10 +75,10 @@ The disease spectrum includes Undifferentiated Fever, Classical Dengue Fever (DF
 **B. Dengue Hemorrhagic Fever (DHF)**
 Defined by 4 WHO criteria:
 1.  **Fever:** Acute onset, high grade.
-2.  **Hemorrhagic Manifestations:** Positive [[Tourniquet Test]] (>20 petechiae per square inch), petechiae, ecchymosis, epistaxis, gum bleeding, or melena.
+2.  **Hemorrhagic Manifestations:** Positive [[Dengue|Tourniquet Test]] (>20 petechiae per square inch), petechiae, ecchymosis, epistaxis, gum bleeding, or melena.
 3.  **Thrombocytopenia:** Platelet count **< 100,000/mm³**.
 4.  **Plasma Leakage (The Hallmark):** Evidence includes:
-    *   Rise in Hematocrit ([[HCT]]) > 20% above baseline.
+    *   Rise in Hematocrit (HCT) > 20% above baseline.
     *   Pleural effusion or Ascites.
     *   Hypoproteinemia.
 
@@ -99,16 +97,29 @@ Defined by 4 WHO criteria:
 #### 5. Diagnosis
 
 **A. Laboratory Diagnosis**
-| Stage of Illness | Diagnostic Test of Choice |
-| :--- | :--- |
+
+| Stage of Illness    | Diagnostic Test of Choice                           |
+| :------------------ | :-------------------------------------------------- |
 | **Early (Day 1-5)** | **NS1 Antigen** (ELISA) or RT-PCR (Viral isolation) |
-| **Late (Day >5)** | **IgM Antibody** (MAC-ELISA) |
-| **Past Infection** | IgG Antibody (Paired sera showing 4-fold rise) |
+| **Late (Day >5)**   | **IgM Antibody** (MAC-ELISA)                        |
+| **Past Infection**  | IgG Antibody (Paired sera showing 4-fold rise)      |
 
 **B. Hematological Findings**
 *   **Leukopenia** (Low WBC) and Neutropenia.
 *   **Thrombocytopenia** (Low platelets).
 *   **Hemoconcentration:** Increased Hematocrit (HCT) indicates plasma leakage.
+
+**C. WHO Classification and Grading of Severity of Dengue**
+
+| Grade | Clinical Signs & Symptoms | Laboratory Findings |
+| :--- | :--- | :--- |
+| **Dengue Fever (DF)** | **Fever** with **two or more** of the following:<br>• Headache<br>• Retro-orbital pain<br>• Myalgia (Muscle pain)<br>• Arthralgia (Joint pain - **"Breakbone fever"**)<br>• Rash<br>• Hemorrhagic manifestations | • Leucopenia (WBC ≤ 5000/mm³)<br>• Thrombocytopenia (Platelet count < 150,000/mm³)<br>• Rising [[Dengue Syndrome\|Haematocrit]] (5–10%)<br>• No evidence of plasma leakage |
+| **DHF Grade I** | Criteria for DF **PLUS**:<br>• Positive Tourniquet test<br>• Evidence of plasma leakage | • **Thrombocytopenia:** Platelet count < 100,000/mm³<br>• **Haemoconcentration:** Haematocrit rise ≥ 20% |
+| **DHF Grade II** | Criteria for Grade I **PLUS**:<br>• Spontaneous bleeding (skin, gums, epistaxis, GIT, etc.) | • Same as Grade I (Platelets < 100,000 + Hct rise ≥ 20%) |
+| **DHF Grade III** _(DSS)_ | Criteria for DHF **PLUS**:<br>• Circulatory failure:<br> - Weak, rapid pulse<br> - Narrow pulse pressure (< 20 mmHg)<br> - Hypotension, cold clammy skin, restlessness | • Same as Grade I (Platelets < 100,000 + Hct rise ≥ 20%) |
+| **DHF Grade IV** _(DSS)_ | Criteria for DHF **PLUS**:<br>• **Profound Shock:** Undetectable BP or pulse | • Same as Grade I (Platelets < 100,000 + Hct rise ≥ 20%) |
+
+_**Note:** DHF Grades III and IV represent Dengue Shock Syndrome (DSS)._
 
 ---
 
@@ -150,7 +161,7 @@ To assess the density of *Aedes* mosquitoes:
 *   Eliminate breeding sites: "Dry Day" once a week (empty coolers, pots).
 *   Cover water tanks.
 *   **Chemical:** Application of **Temephos** granules in potable water.
-*   **Biological:** Use of larvivorous fish ([[Gambusia]], *Poecilia*) or *Bacillus thuringiensis* (biolarvicide).
+*   **Biological:** Use of larvivorous fish (Gambusia, *Poecilia*) or *Bacillus thuringiensis* (biolarvicide).
 
 **B. Anti-Adult Measures**
 *   **Space Sprays:** Pyrethrum extract or Malathion fogging (thermal fogging) during outbreaks to kill adult mosquitoes.
@@ -182,4 +193,41 @@ To assess the density of *Aedes* mosquitoes:
 *   **S** - Saddleback Fever / Shock
 
 ---
-**Previous:** [[Dracunculiasis]]  **Next:** [[Malaria]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

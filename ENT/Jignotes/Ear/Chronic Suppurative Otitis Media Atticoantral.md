@@ -1,12 +1,12 @@
 ---
 status: pending
-tags: [CSOM, cholesteatoma, atticoantral_disease, mastoidectomy, otorhinolaryngology]
+tags: []
 subject: ENT
 topic: Ear
 up: 29
 ---
 
-# [[Ear]] > Chronic Suppurative Otitis Media Atticoantral
+# Chronic Suppurative Otitis Media Atticoantral
 
 # Chronic Suppurative Otitis Media: Atticoantral Type
 
@@ -21,7 +21,7 @@ up: 29
 ---
 
 ### Etiopathogenesis: Cholesteatoma
-The hallmark of atticoantral disease is [[cholesteatoma]].
+The hallmark of atticoantral disease is cholesteatoma.
 *   **Definition:** It is a sac lined by **keratinizing stratified squamous epithelium** found in the middle ear cleft (skin in the wrong place). It contains desquamated keratin debris.
 *   **Note:** It is a misnomer; it contains neither cholesterol crystals nor is it a neoplastic tumor (oma).
 
@@ -38,26 +38,26 @@ The hallmark of atticoantral disease is [[cholesteatoma]].
 **2. Primary Acquired Cholesteatoma**
 *   Occurs in the absence of a pre-existing perforation.
 *   **Theories of Genesis:**
-    *   **Invagination Theory (Wittmaack’s):** Most accepted. Negative middle ear pressure (Eustachian tube dysfunction) causes a [[retraction pocket]] in the pars flaccida or posterosuperior pars tensa. This pocket accumulates keratin and expands.
+    *   **Invagination Theory (Wittmaack’s):** Most accepted. Negative middle ear pressure (Eustachian tube dysfunction) causes a retraction pocket in the pars flaccida or posterosuperior pars tensa. This pocket accumulates keratin and expands.
     *   **Basal Cell Hyperplasia (Ruedi’s):** Proliferation of basal cells of pars flaccida induced by infection.
     *   **Squamous Metaplasia (Sade’s):** Metaplasia of middle ear mucosa into squamous epithelium due to chronic infection.
 
 **3. Secondary Acquired Cholesteatoma**
 *   Associated with a pre-existing perforation.
 *   **Theories:**
-    *   **Migration Theory (Habermann’s):** Squamous epithelium from the [[external auditory canal]] (EAC) migrates into the middle ear through a marginal perforation.
+    *   **Migration Theory (Habermann’s):** Squamous epithelium from the external auditory canal (EAC) migrates into the middle ear through a marginal perforation.
     *   **Metaplasia:** Middle ear mucosa transforms due to infection.
 
 ---
 
 ### Pathology of Bone Destruction
-[[Cholesteatoma]] has the property of eroding bone, facilitating spread to the mastoid, labyrinth, and cranium.
+Cholesteatoma has the property of eroding bone, facilitating spread to the mastoid, labyrinth, and cranium.
 *   **Mechanism:** It is **enzymatic**, not just pressure necrosis.
 *   **Enzymes involved:** Collagenase, acid phosphatase, and proteolytic enzymes released by osteoclasts and mononuclear inflammatory cells.
 *   **Structures eroded:**
-    *   **Ossicles:** [[Incus]] (long process) is the most commonly eroded ossicle, followed by the stapes superstructure.
+    *   **Ossicles:** Incus (long process) is the most commonly eroded ossicle, followed by the stapes superstructure.
     *   **Bony Canal:** Scutum (outer attic wall).
-    *   **Facial Nerve Canal:** Leading to [[facial nerve palsy]].
+    *   **Facial Nerve Canal:** Leading to facial nerve palsy.
     *   **Labyrinth:** Lateral semicircular canal (leading to fistula).
     *   **Tegmen Tympani/Sinus Plate:** Leading to intracranial spread.
 
@@ -80,7 +80,7 @@ The hallmark of atticoantral disease is [[cholesteatoma]].
 
 **Warning Symptoms (Suggest Complications):**
 *   **Pain:** Otogenic pain in CSOM indicates pus under tension or extradural abscess.
-*   **Vertigo:** Suggests erosion of the lateral [[semicircular canal]] (fistula).
+*   **Vertigo:** Suggests erosion of the lateral semicircular canal (fistula).
 *   **Headache:** Suggests intracranial extension.
 *   **Facial weakness:** Erosion of the Fallopian canal.
 
@@ -102,13 +102,13 @@ The hallmark of atticoantral disease is [[cholesteatoma]].
 
 | Feature | Tubotympanic (Safe/Mucosal) | Atticoantral (Unsafe/Squamous) |
 | :--- | :--- | :--- |
-| **Pathology** | Mucosal inflammation | [[Cholesteatoma]] / Bone erosion |
+| **Pathology** | Mucosal inflammation | Cholesteatoma / Bone erosion |
 | **Discharge** | Profuse, Mucoid, Odorless | Scanty, Purulent, Foul-smelling |
 | **Perforation** | Central (Pars Tensa) | Attic or Marginal (Pars Tensa) |
 | **Polyp** | Pale, mucosal | Red, fleshy, granulation |
 | **Ossicles** | Usually intact (or minor necrosis) | Often destroyed (Incus MC) |
 | **Complications** | Rare | Common (Intracranial/Intratemporal) |
-| **Treatment** | Antibiotics / [[Myringoplasty]] | Surgery ([[Mastoidectomy]]) |
+| **Treatment** | Antibiotics / Myringoplasty | Surgery ([[Mastoidectomy]]) |
 
 ---
 
@@ -133,15 +133,15 @@ Usually a mixed infection.
 Due to bone erosion, infection spreads beyond the middle ear.
 
 **Intratemporal**
-*   [[Mastoiditis]] (coalescent).
-*   [[Petrositis]] (Gradenigo’s triad).
-*   [[Facial nerve paralysis]].
-*   [[Labyrinthitis]] (Circumscribed/Fistula or Diffuse).
+*   Mastoiditis (coalescent).
+*   Petrositis (Gradenigo’s triad).
+*   Facial nerve paralysis.
+*   Labyrinthitis (Circumscribed/Fistula or Diffuse).
 
 **Intracranial**
-*   [[Meningitis]] (Most common intracranial complication).
+*   [[Acute Bacterial Meningitis|Meningitis]] (Most common intracranial complication).
 *   [[Brain abscess]] (Temporal lobe > Cerebellar).
-*   [[Sigmoid sinus thrombosis]] (Lateral sinus thrombosis).
+*   Sigmoid sinus thrombosis (Lateral sinus thrombosis).
 *   Extradural / Subdural abscess.
 *   Otitic Hydrocephalus.
 
@@ -173,4 +173,41 @@ The primary aim is to make the ear **safe and dry**. Hearing preservation is sec
 *   Regular cavity cleaning (lifelong) may be required for CWD cavities.
 
 ---
-**Previous:** [[Chronic Suppurative Otitis Media Tubotympanic]]  **Next:** [[Complications of Suppurative Otitis Media]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

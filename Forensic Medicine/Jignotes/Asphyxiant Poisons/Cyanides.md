@@ -1,21 +1,19 @@
 ---
 status: pending
-tags: [cyanide, asphyxiants, toxicology, forensic_medicine, autopsy_findings, antidotes, cherry_red_hypostasis, bitter_almonds]
+tags: []
 subject: Forensic Medicine
 topic: Asphyxiant Poisons
 up: 235
 ---
 
-# [[Asphyxiant Poisons]] > Cyanides
-
-### **Cyanides**
+# Cyanides
 
 Cyanide is predominantly an **asphyxiant poison** (histotoxic anoxia) widely available in various forms used in industries and photography. It is considered one of the most rapidly acting poisons known to mankind.
 
 #### **Forms and Sources**
-1.  **Hydrocyanic Acid (HCN):** Also known as [[Prussic acid]]. It is a colorless, volatile liquid with a distinct odor of **bitter almonds**.
+1.  **Hydrocyanic Acid (HCN):** Also known as Prussic acid. It is a colorless, volatile liquid with a distinct odor of **bitter almonds**.
     *   **Scheele’s Acid:** 4% solution of HCN.
-2.  **Salts:** [[Potassium Cyanide]] (KCN) and [[Sodium Cyanide]] (NaCN). White crystalline powders used in electroplating, gold extraction, and photography.
+2.  **Salts:** Potassium Cyanide (KCN) and Sodium Cyanide (NaCN). White crystalline powders used in electroplating, gold extraction, and photography.
 3.  **Gas:** Hydrogen cyanide (e.g., **Zyklon B**, used in gas chambers).
 4.  **Vegetable Sources (Cyanogens):** Contain cyanogenic glycosides (Amygdalin).
     *   Bitter almonds.
@@ -26,7 +24,7 @@ Cyanide is predominantly an **asphyxiant poison** (histotoxic anoxia) widely ava
 
 #### **Mode of Action**
 Cyanide causes **Histotoxic Anoxia** (Cytotoxic Anoxia).
-*   **Mechanism:** The cyanide ion ($CN^-$) has a high affinity for ferric iron ($Fe^{3+}$). It binds to the ferric iron in the [[Cytochrome Oxidase]] enzyme system (specifically Cytochrome $a_3$) in the mitochondria.
+*   **Mechanism:** The cyanide ion ($CN^-$) has a high affinity for ferric iron ($Fe^{3+}$). It binds to the ferric iron in the Cytochrome Oxidase enzyme system (specifically Cytochrome $a_3$) in the mitochondria.
 *   **Result:** This blocks the electron transport chain and inhibits oxidative phosphorylation.
 *   **Effect:** Tissues cannot utilize oxygen even though the blood is fully oxygenated. The venous blood retains a bright red oxygenated color (arterialization of venous blood).
 
@@ -76,7 +74,7 @@ This is a supreme medical emergency. **Speed** is the essence of treatment.
 *   Remove patient from source.
 *   Administer **100% Oxygen** (essential to compete for cytochrome oxidase sites).
 *   Artificial respiration (Ambu bag preferred over mouth-to-mouth to protect the rescuer).
-*   Gastric lavage with 5% [[Sodium thiosulfate]] or 0.1% [[Potassium permanganate]].
+*   Gastric lavage with 5% Sodium thiosulfate or 0.1% Potassium permanganate.
 
 **2. Specific Antidotes (The Cyanide Kit):**
 The classic treatment relies on creating **Methemoglobin** (which binds cyanide) and then converting it to harmless Thiocyanate.
@@ -115,8 +113,8 @@ The classic treatment relies on creating **Methemoglobin** (which binds cyanide)
 *   **Lungs:** Congested and edematous.
 *   **Blood:** Fluid and bright red.
 
-**> [!warning] Diagram Alert
-> Flowchart of Cyanide metabolism showing Cytochrome blockage -> Methemoglobin decoy -> Thiocyanate excretion**
+> [!warning] Diagram Alert
+> Flowchart of Cyanide metabolism showing Cytochrome blockage -> Methemoglobin decoy -> Thiocyanate excretion
 
 ---
 
@@ -131,4 +129,41 @@ The classic treatment relies on creating **Methemoglobin** (which binds cyanide)
 5.  **Cattle Poisoning:** Consumption of immature Jowar/Sorghum or Linseed plant (contain cyanogenic glycosides).
 
 ---
-**Previous:** [[Carbon Monoxide]]  **Next:** [[Hydrogen Sulphide]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

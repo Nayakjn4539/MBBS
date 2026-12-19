@@ -1,17 +1,16 @@
 ---
 status: pending
-tags: [InternationalHealthRegulations, IHR, PHEIC, WHO, YellowFever, DiseaseSurveillance, PublicHealth, NotifiableDiseases]
+tags: []
 subject: Community Medicine
 topic: INTERNATIONAL HEALTH
 up: 463
 ---
 
-# [[INTERNATIONAL HEALTH]] > International health regulations
 
 # International Health Regulations (IHR)
 
 ### Definition and Purpose
-The [[International Health Regulations]] (IHR) are a legally binding international legal instrument that applies to 196 countries, including all Member States of the [[World Health Organization]] (WHO).
+The International Health Regulations (IHR) are a legally binding international legal instrument that applies to 196 countries, including all Member States of the [[World Health Organization#World Health Organization|World Health Organization]] (WHO).
 
 *   **Primary Aim:** To prevent, protect against, control, and provide a public health response to the international spread of disease in ways that are commensurate with and restricted to public health risks, and which avoid unnecessary interference with international traffic and trade.
 *   **Current Version:** The IHR (2005) replaced the older IHR (1969). The 1969 regulations were limited to only three diseases (Cholera, Plague, Yellow Fever), whereas the 2005 regulations broadened the scope significantly to include any public health emergency of international concern.
@@ -25,7 +24,7 @@ The [[International Health Regulations]] (IHR) are a legally binding internation
 | **Concept** | "Maximum security" | "Global Health Security" |
 
 ### Public Health Emergency of International Concern (PHEIC)
-Under IHR (2005), countries must assess events within their territory using a "Decision Instrument" to determine if they constitute a [[PHEIC]]. An event is notifiable if it meets at least **two** of the following four criteria:
+Under IHR (2005), countries must assess events within their territory using a "Decision Instrument" to determine if they constitute a PHEIC. An event is notifiable if it meets at least **two** of the following four criteria:
 1.  Is the public health impact of the event serious?
 2.  Is the event unusual or unexpected?
 3.  Is there a significant risk of international spread?
@@ -86,4 +85,41 @@ The IHR (2005) requires countries to develop core public health capacities to:
 *   **Surveillance:** Doctors are the first line of defense; recognizing and notifying a case of Wild Polio or a new Influenza strain is a legal obligation under national laws derived from IHR commitments.
 
 ---
-**Previous:** [[Functions of WHO]]  **Next:** [[Nothing on earth is more international than disease]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

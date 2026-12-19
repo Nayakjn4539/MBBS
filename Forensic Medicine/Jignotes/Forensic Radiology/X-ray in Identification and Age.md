@@ -1,16 +1,16 @@
 ---
 status: pending
-tags: [ForensicRadiology, Identification, AgeEstimation, OssificationCenters, MedicolegalAutopsy, BatteredBabySyndrome]
+tags: []
 subject: Forensic Medicine
 topic: Forensic Radiology
 up: 245
 ---
 
-# [[Forensic Radiology]] > X-ray in Identification and Age
+# X-ray in Identification and Age
 
 ### **Forensic Radiology: X-ray in Identification and Age Estimation**
 
-[[Forensic Radiology]] utilizes diagnostic imaging techniques (X-ray, CT, MRI) to assist in medicolegal investigations. It is a non-invasive method primarily used for identification, age estimation, and locating foreign bodies.
+Forensic Radiology utilizes diagnostic imaging techniques (X-ray, CT, MRI) to assist in medicolegal investigations. It is a non-invasive method primarily used for identification, age estimation, and locating foreign bodies.
 
 ---
 
@@ -22,7 +22,7 @@ Radiological identification relies on the comparison of **Antemortem (AM)** radi
 This is the most reliable method for positive identification, especially in decomposed, charred, or skeletonized bodies where visual identification is impossible.
 
 *   **Skull and Sinuses:**
-    *   **Frontal Sinuses:** The pattern of the [[frontal sinus]] is unique to every individual (like a fingerprint). X-rays allow comparison of the septa, scalloped upper margins, and asymmetry.
+    *   **Frontal Sinuses:** The pattern of the frontal sinus is unique to every individual (like a fingerprint). X-rays allow comparison of the septa, scalloped upper margins, and asymmetry.
     *   **Sella Turcica:** The shape and size of the pituitary fossa are unique.
     *   **Mastoid Process:** Pneumatization patterns vary between individuals.
 *   **Dental Radiography:**
@@ -46,7 +46,7 @@ X-rays are excellent for detecting radio-opaque foreign objects which often carr
 
 ### **II. X-ray in Age Estimation**
 
-Radiology is the gold standard for age estimation in the living and skeletal remains. It relies on the chronological appearance of [[ossification centers]] and the fusion of epiphyses with the diaphysis.
+Radiology is the gold standard for age estimation in the living and skeletal remains. It relies on the chronological appearance of ossification centers and the fusion of epiphyses with the diaphysis.
 
 #### **1. Fetal and Infant Age**
 Age is estimated by the appearance of primary ossification centers.
@@ -123,4 +123,41 @@ Radiology is less precise after 25 years.
 *   **Benefit of Doubt:** In age estimation, the margin of error (usually ± 1 to 2 years) is always given in favor of the accused/subject.
 
 ---
-**Previous:** [[Drug Addiction and Withdrawal Syndromes]]  **Next:** [[X-ray in Ballistics and Foreign Bodies]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

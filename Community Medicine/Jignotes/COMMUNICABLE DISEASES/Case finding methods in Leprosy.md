@@ -1,12 +1,10 @@
 ---
 status: pending
-tags: [Leprosy, NLEP, CommunicableDiseases, PublicHealth, CaseFinding, Epidemiology, MDT, ASHA]
+tags: []
 subject: Community Medicine
 topic: COMMUNICABLE DISEASES
 up: 132
 ---
-
-# [[COMMUNICABLE DISEASES]] > Case finding methods in Leprosy
 
 ### Case Finding Methods in [[Leprosy]]
 
@@ -33,7 +31,7 @@ To cover populations that are difficult to reach or live in urban slums, specifi
 *   **SAPEL (Special Action Projects for Elimination of Leprosy):** Designed for rural, remote, and inaccessible areas (e.g., tribal, hilly, or insurgent areas) where regular programme activities are difficult to implement.
 *   **LEC (Leprosy Elimination Campaigns):** Specifically designed for **urban areas** to detect cases among the migrating population and slums which might be missed by routine services.
 *   **LCDC (Leprosy Case Detection Campaign):** A campaign mode activity (similar to Pulse Polio) carried out in high endemic districts. Teams make house-to-house visits to detect hidden cases.
-*   **ABSULS (ASHA Based Surveillance for Leprosy Suspects):** Launched in 2019, this involves door-to-door surveillance by [[ASHA]] workers to identify suspects early.
+*   **ABSULS (ASHA Based Surveillance for Leprosy Suspects):** Launched in 2019, this involves door-to-door surveillance by [[Accredited Social Health Activist|ASHA]] workers to identify suspects early.
 *   **Focused Leprosy Campaign:** House-to-house surveys in villages or urban areas (hotspots) where Grade 2 disability cases are detected.
 
 ---
@@ -49,7 +47,7 @@ To cover populations that are difficult to reach or live in urban slums, specifi
 ---
 
 #### 4. Role of Health Workers (ASHA)
-Under the current integrated system, the [[Accredited Social Health Activist]] (ASHA) plays a pivotal role:
+Under the current integrated system, the Accredited Social Health Activist (ASHA) plays a pivotal role:
 *   **Search:** She searches for suspected cases (persons with skin patches, nodules, or numbness) during her village visits.
 *   **Incentives:** ASHAs are paid incentives for:
     *   Confirmed diagnosis of a new case brought by them.
@@ -68,4 +66,41 @@ A case is identified based on the presence of at least **one** of the **Cardinal
 > By the time a patient voluntarily reports (Passive finding), the disease may have advanced. **Active case finding** (Surveys/LCDC) is crucial to find cases *before* nerve damage becomes irreversible.
 
 ---
-**Previous:** [[Agent and host factors in Leprosy]]  **Next:** [[Elimination of Leprosy]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

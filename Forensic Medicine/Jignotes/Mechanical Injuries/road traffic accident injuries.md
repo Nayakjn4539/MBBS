@@ -1,12 +1,12 @@
 ---
 status: pending
-tags: [mechanical_injuries, road_traffic_accidents, forensic_traumatology, bumper_fracture, whiplash_injury, medicolegal_autopsy]
+tags: []
 subject: Forensic Medicine
 topic: Mechanical Injuries
 up: 85
 ---
 
-# [[Mechanical Injuries]] > road traffic accident injuries
+# road traffic accident injuries
 
 ### Road Traffic Accident (RTA) Injuries
 
@@ -20,7 +20,7 @@ Pedestrians form the largest group of victims in developing countries. Injuries 
 #### 1. Primary Impact Injuries
 *   **Definition:** Injuries caused by the **first contact** between the vehicle and the pedestrian.
 *   **Location:** Usually on the lower limbs (bumper) or hips/buttocks (mudguard/bonnet), depending on the vehicle height and victim's center of gravity.
-*   **[[Bumper Fracture]]:**
+*   **Bumper Fracture:**
     *   Usually a triangular fracture of the **tibia and fibula**.
     *   The apex of the triangular fragment points in the direction the vehicle was moving.
     *   **Measurement:** The height of the fracture from the heel is crucial to identify the offending vehicle (correlates with bumper height).
@@ -31,13 +31,13 @@ Pedestrians form the largest group of victims in developing countries. Injuries 
 *   **Mechanism:** The pedestrian is usually "scooped up" if the impact is below the center of gravity.
 *   **Findings:**
     *   Injuries to the head, face, chest, or abdomen.
-    *   **[[Sparrow Foot Marks]]:** Multiple small, angulated lacerated wounds on the face caused by shattering of the windscreen glass (tempered glass).
+    *   **Sparrow Foot Marks:** Multiple small, angulated lacerated wounds on the face caused by shattering of the windscreen glass (tempered glass).
     *   Patterned abrasions from radiator grilles or headlamps.
 
 #### 3. Secondary Injuries (Tertiary Impact)
 *   **Definition:** Injuries sustained when the victim falls to the ground after being thrown off the vehicle.
 *   **Findings:**
-    *   **Head Injuries:** Usually **[[Contre-coup]]** injuries (brain injury opposite to the side of impact) are common due to the fall on the road.
+    *   **Head Injuries:** Usually **Contre-coup** injuries (brain injury opposite to the side of impact) are common due to the fall on the road.
     *   Extensive abrasions (graze) and lacerations on the non-impact side.
     *   **Dirty/Grease collar** abrasions may be seen if run over.
 
@@ -58,7 +58,7 @@ Pedestrians form the largest group of victims in developing countries. Injuries 
 #### 1. The Driver
 *   **Mechanism:** Violent deceleration causes the body to move forward while the vehicle stops.
 *   **Specific Injuries:**
-    *   **[[Steering Wheel Impact]]:**
+    *   **Steering Wheel Impact:**
         *   **Patterned bruising** on the chest.
         *   Fracture of the sternum.
         *   **Flail chest** (multiple rib fractures).
@@ -66,7 +66,7 @@ Pedestrians form the largest group of victims in developing countries. Injuries 
         *   **Traumatic Aortic Rupture:** Typically occurs at the **isthmus** (junction of arch and descending aorta) due to shearing forces.
     *   **Face/Neck:** Lacerations from windscreen; fracture of larynx/trachea against the steering rim.
     *   **Legs/Hips:**
-        *   **[[Dashboard Injury]]:** Impact of the knee against the dashboard is transmitted up the femur.
+        *   **Dashboard Injury:** Impact of the knee against the dashboard is transmitted up the femur.
         *   Causes **Posterior Dislocation of the Hip** (Acetabular fracture) or fracture of the patella/femur.
         *   **Fracture-dislocation of ankle/foot:** Due to entrapment in pedals.
 
@@ -77,7 +77,7 @@ Pedestrians form the largest group of victims in developing countries. Injuries 
 
 #### 3. Restraint System Injuries
 While safety devices reduce mortality, they cause specific injury patterns:
-*   **[[Seat Belt Syndrome]]:**
+*   **Seat Belt Syndrome:**
     *   Abrasions/bruises over the clavicle, chest, and abdomen (strap marks).
     *   **Mesenteric tears** and bowel rupture.
     *   **[[Chance Fracture]]:** Horizontal distraction fracture of the lumbar vertebrae (usually L1-L3) due to hyperflexion over the lap belt.
@@ -135,11 +135,11 @@ While safety devices reduce mortality, they cause specific injury patterns:
 
 #### Toxicology
 *   **Samples:** Blood (from femoral vein), Urine, and Vitreous humor.
-*   **Purpose:** To test for **[[Alcohol]]** (ethanol), carbon monoxide (if fire involved), and drugs of abuse.
+*   **Purpose:** To test for **Alcohol** (ethanol), carbon monoxide (if fire involved), and drugs of abuse.
 *   **Note:** In survival periods >24 hours, alcohol levels may not reflect the state at the time of the accident.
 
 #### Identification
-*   If the body is mutilated or unrecognizable (e.g., intense fire or run-over), use **[[DNA fingerprinting]]**, dental records, or osteology.
+*   If the body is mutilated or unrecognizable (e.g., intense fire or run-over), use **DNA fingerprinting**, dental records, or osteology.
 
 #### Differentiating Driver vs. Passenger
 | Feature | Driver | Passenger |
@@ -151,4 +151,41 @@ While safety devices reduce mortality, they cause specific injury patterns:
 *(Note: Sides reversed for Left-hand drive countries)*
 
 ---
-**Previous:** [[simple hurt vs Grievious hurt]]  **Next:** [[whiplash Injuries]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

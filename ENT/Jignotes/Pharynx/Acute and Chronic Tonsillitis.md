@@ -1,31 +1,31 @@
 ---
 status: pending
-tags: [tonsillitis, tonsillectomy, pharynx, ent, quinsy, diphtheria, medicalnotes, clinical_examination]
+tags: []
 subject: ENT
 topic: Pharynx
 up: 109
 ---
 
-# [[Pharynx]] > Acute and Chronic Tonsillitis
+# Acute and Chronic Tonsillitis
 
 # Acute Tonsillitis
 
 **Definition**
-Acute tonsillitis is an acute inflammation of the [[palatine tonsils]], which may involve the mucosa, crypts, follicles, or the tonsillar parenchyma. It often occurs as part of a generalized pharyngitis.
+Acute tonsillitis is an acute inflammation of the palatine tonsils, which may involve the mucosa, crypts, follicles, or the tonsillar parenchyma. It often occurs as part of a generalized pharyngitis.
 
 > [!warning] Diagram Alert
 > Cross section of oropharynx showing inflamed tonsils with crypts filled with pus
 
 ### Etiology
 *   **Viral:** Infection usually initiates as a viral infection (Adenovirus, Influenza, Parainfluenza, Rhinovirus).,
-*   **Bacterial:** Secondary bacterial invasion often follows. The most common causative organism is **Group A Beta-Hemolytic Streptococcus ([[GABHS]])**.,,
+*   **Bacterial:** Secondary bacterial invasion often follows. The most common causative organism is **Group A Beta-Hemolytic Streptococcus (GABHS)**.,,
 *   **Other organisms:** *Staphylococcus aureus*, *Haemophilus influenzae*, *Pneumococcus*.,
 
 ### Pathological Types
 Based on the progression and depth of infection, acute tonsillitis is classified into four types:,,,,
 
 1.  **Acute Catarrhal Tonsillitis:** Part of generalized pharyngitis; mostly viral. Involves only the surface mucosa.
-2.  **Acute Follicular Tonsillitis:** Infection spreads into the [[tonsillar crypts]]. These become filled with purulent material, presenting as **yellowish spots** at the opening of crypts.
+2.  **Acute Follicular Tonsillitis:** Infection spreads into the tonsillar crypts. These become filled with purulent material, presenting as **yellowish spots** at the opening of crypts.
 3.  **Acute Parenchymatous Tonsillitis:** The whole tonsil substance is affected. Tonsils are uniformly enlarged, red, and swollen. Common in children.
 4.  **Acute Membranous Tonsillitis:** Exudation from the crypts coalesces to form a membrane on the surface of the tonsil.
 
@@ -42,7 +42,7 @@ Based on the progression and depth of infection, acute tonsillitis is classified
 *   **Breath:** Fetid (halitosis) and coated tongue.
 *   **Hyperemia:** Pillars, soft palate, and uvula are congested.
 *   **Tonsils:** Red, swollen. Yellow beads of pus (follicular) or a membrane (membranous) may be seen. In parenchymatous type, tonsils may meet in the midline ("Kissing Tonsils").,
-*   **Lymphadenopathy:** [[Jugulodigastric lymph nodes]] are enlarged and tender.,
+*   **Lymphadenopathy:** Jugulodigastric lymph nodes are enlarged and tender.,
 
 ### Differential Diagnosis of Membrane over Tonsil
 If a membrane is visible, it must be differentiated from other conditions.,,
@@ -79,7 +79,6 @@ If a membrane is visible, it must be differentiated from other conditions.,,
 
 ---
 
-# Chronic Tonsillitis
 
 **Definition**
 Chronic inflammation of the palatine tonsils, usually resulting from repeated attacks of acute tonsillitis or inadequately resolved acute infection.
@@ -119,7 +118,7 @@ Chronic inflammation of the palatine tonsils, usually resulting from repeated at
 *   [[Peritonsillar Abscess]] (Quinsy)
 *   Parapharyngeal abscess
 *   Intratonsillar abscess
-*   [[Tonsillolith]] (Tonsil stones),
+*   Tonsillolith (Tonsil stones),
 *   Tonsillar cyst
 
 **Systemic:** (Due to Group A Beta-Hemolytic Streptococcus)
@@ -150,7 +149,7 @@ Chronic inflammation of the palatine tonsils, usually resulting from repeated at
 *   Diphtheria carriers (unresponsive to antibiotics).
 *   Streptococcal carriers.
 *   Chronic tonsillitis causing halitosis.
-*   Access surgery for: [[Glossopharyngeal neuralgia]] or [[Eagle’s syndrome]] (elongated styloid process).
+*   Access surgery for: Glossopharyngeal neuralgia or Eagle’s syndrome (elongated styloid process).
 
 ### Contraindications
 **Mnemonic: ABCDEF**
@@ -158,7 +157,7 @@ Chronic inflammation of the palatine tonsils, usually resulting from repeated at
 *   **B**leeding disorders (Hemophilia, Leukemia, Purpura).
 *   **C**left palate (Overt or submucous - risk of rhinolalia aperta/velopharyngeal insufficiency).
 *   **D**iphtheria epidemic.
-*   **E**pidemic of [[Polio]] (Risk of bulbar polio).
+*   **E**pidemic of [[Poliomyelitis|Polio]] (Risk of bulbar polio).
 *   **F**ailure to control systemic diseases (Diabetes, HTN).
 *   Age < 3 years (relative).
 
@@ -173,11 +172,48 @@ Chronic inflammation of the palatine tonsils, usually resulting from repeated at
 *   Infection (Parapharyngeal abscess).
 *   Dental injury.
 *   Lung complications (Aspiration of blood - **Coroner's Clot**).
-*   [[Surgical Emphysema]].
+*   Surgical Emphysema.
 *   Hypertrophy of lingual tonsil (compensatory).
 
 **Clinical Implication:**
 During tonsillectomy, the most common site of bleeding is the **Paratonsillar vein** (External palatine vein).
 
 ---
-**Previous:** [[Acute and Chronic Pharyngitis]]  **Next:** [[Peritonsillar Abscess]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

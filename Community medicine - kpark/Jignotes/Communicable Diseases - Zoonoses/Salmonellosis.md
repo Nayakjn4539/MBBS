@@ -1,16 +1,14 @@
 ---
 status: pending
-tags: [Salmonellosis, Zoonoses, Food_Poisoning, Communicable_Diseases, Public_Health, Microbiology]
+tags: []
 subject: Community medicine - kpark
 topic: Communicable Diseases - Zoonoses
 up: 76
 ---
 
-# [[Communicable Diseases - Zoonoses]] > Salmonellosis
-
 # Salmonellosis
 
-Salmonellosis is a major [[Zoonosis]] and a complex group of foodborne infections affecting both humans and animals. It is a leading cause of "Food Poisoning" worldwide.
+Salmonellosis is a major Zoonosis and a complex group of foodborne infections affecting both humans and animals. It is a leading cause of "Food Poisoning" worldwide.
 
 ### Epidemiological Determinants
 
@@ -20,7 +18,7 @@ Salmonellosis is a major [[Zoonosis]] and a complex group of foodborne infection
     *   **Group 1:** Infects only man (e.g., *S. typhi*, *S. paratyphi A* & *C*) causing [[Enteric Fever]].
     *   **Group 2:** Host-adapted to animals (e.g., *S. cholera-suis* in swine, *S. dublin* in cattle). Can be pathogenic to man.
     *   **Group 3:** **Zoonotic serotypes** (No host preference). These are the principal agents of Salmonellosis food poisoning.
-        *   Most common: **[[S. typhimurium]]**, **[[S. enteritidis]]**.
+        *   Most common: **[[Food Poisoning|S. typhimurium]]**, **S. enteritidis**.
 *   **Resistance:**
     *   Resistant to **freezing**, salting, and smoking (survives in ice cream/frozen meat).
     *   **Heat Sensitive:** Killed by temperatures above **70° C** (pasteurization kills them).
@@ -77,7 +75,7 @@ Salmonella infection can manifest in three ways:
 
 ### Treatment
 
-1.  **Rehydration:** Replacement of fluids and electrolytes ([[ORS]] or IV fluids) is the mainstay of management for gastroenteritis.
+1.  **Rehydration:** Replacement of fluids and electrolytes ([[Acute Diarrhoeal Diseases|ORS]] or IV fluids) is the mainstay of management for gastroenteritis.
 2.  **Antibiotics:**
     *   **Contraindicated** in uncomplicated gastroenteritis (may prolong the carrier state/excretion of organisms).
     *   **Indicated** only for: Septicemia, severe illness, infants, elderly, or immunocompromised patients.
@@ -92,7 +90,7 @@ Since it is a zoonosis, prevention must cover the entire food chain ("Farm to Fo
 | Level | Preventive Measures |
 | :--- | :--- |
 | **Animals (Farm)** | • **Immunization** of farm animals.<br>• Use of hygienic animal feed (Salmonella-free).<br>• Sanitary environment for animals. |
-| **Processing** | • Hygienic slaughtering and milking.<br>• **[[Pasteurization]]** of milk and eggs.<br>• Proper disposal of wastes. |
+| **Processing** | • Hygienic slaughtering and milking.<br>• **[[Food Hygiene and Milk Pasteurization\|Pasteurization]]** of milk and eggs.<br>• Proper disposal of wastes. |
 | **Consumption** | • Thorough **cooking** of food (ensure no cool spots).<br>• Prevent cross-contamination (separate raw and cooked food).<br>• **Refrigeration** of food (prevents bacterial multiplication).<br>• Personal hygiene of food handlers (Hand washing). |
 
 ---
@@ -118,4 +116,41 @@ Since it is a zoonosis, prevention must cover the entire food chain ("Farm to Fo
 *Include "Cycle of contamination" showing raw meat contaminating knives/cutting boards which then contaminate salad/cooked food.*
 
 ---
-**Previous:** [[Plague]]  **Next:** [[Leptospirosis]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

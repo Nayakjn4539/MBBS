@@ -1,19 +1,17 @@
 ---
 status: pending
-tags: [Bartons_Fracture, Distal_Radius_Fractures, Volar_Barton, Dorsal_Barton, Buttress_Plate, Intra-articular_Fractures]
+tags: []
 subject: Orthopaedics
 topic: Upper Limb
 up: 50
 ---
 
-# [[Upper Limb]] > Barton's Fracture
-
 # Barton's Fracture
 
 ### Definition
-[[Barton's Fracture]] is an **intra-articular fracture** of the [[distal radius]] associated with **subluxation or dislocation** of the [[radiocarpal joint]].
-*   Unlike [[Colles' fracture]] or [[Smith's fracture]], which are primarily extra-articular, Barton's fracture always involves the articular surface and the rim of the radius.
-*   It is essentially a **fracture-dislocation** of the [[wrist]].
+Barton's Fracture is an **intra-articular fracture** of the distal radius associated with **subluxation or dislocation** of the radiocarpal joint.
+*   Unlike Colles' fracture or [[Smith's fracture]], which are primarily extra-articular, Barton's fracture always involves the articular surface and the rim of the radius.
+*   It is essentially a **fracture-dislocation** of the wrist.
 
 > [!warning] Diagram Alert
 > Lateral view of the wrist showing the distal radius with an oblique fracture line extending into the joint surface. One image showing the anterior lip fractured with carpal bones displaced anteriorly (Volar Barton). Another image showing the posterior lip fractured with carpal bones displaced posteriorly (Dorsal Barton).
@@ -24,18 +22,18 @@ up: 50
 Based on the location of the fracture line and the direction of displacement, it is divided into two types:
 
 #### 1. Volar Barton's Fracture (Anterior Type)
-*   **Definition:** Fracture of the **volar (anterior) margin** of the distal radius with volar subluxation or dislocation of the [[carpus]].
+*   **Definition:** Fracture of the **volar (anterior) margin** of the distal radius with volar subluxation or dislocation of the carpus.
 *   **Incidence:** More common than the dorsal type.
 *   **Mechanism:**
     *   Usually results from a fall on the outstretched hand with the wrist in **volar flexion**.
     *   Caused by **palmar tensile stress** and **dorsal shear stress**.
-    *   Often combined with a [[radial styloid fracture]].
+    *   Often combined with a radial styloid fracture.
 
 #### 2. Dorsal Barton's Fracture (Posterior Type)
 *   **Definition:** Fracture of the **dorsal (posterior) margin** of the distal radius with dorsal subluxation of the carpus.
 *   **Mechanism:**
     *   Fall on an outstretched hand with the wrist in **extension** and **pronation**.
-    *   Similar mechanism to [[Colles' fracture]] but the fracture line extends into the joint, shearing off the dorsal lip.
+    *   Similar mechanism to Colles' fracture but the fracture line extends into the joint, shearing off the dorsal lip.
 
 ---
 
@@ -48,14 +46,14 @@ Based on the location of the fracture line and the direction of displacement, it
 *   **Tenderness:** Point tenderness over the anterior or posterior aspect of the distal radius depending on the type.
 
 **Clinical Implication:**
-This injury is often unstable. A simple cast is usually insufficient because the strong pull of the [[flexor tendons]] (in Volar Barton) or [[extensor tendons]] (in Dorsal Barton) tends to redisplace the fracture.
+This injury is often unstable. A simple cast is usually insufficient because the strong pull of the flexor tendons (in Volar Barton) or extensor tendons (in Dorsal Barton) tends to redisplace the fracture.
 
 ---
 
 ### Diagnosis and Imaging
 *   **X-ray (True AP and Lateral Views):**
     *   **Lateral View:** The most diagnostic view. It reveals the oblique fracture line running from the articular surface to the cortex.
-    *   Shows the subluxation of the [[carpus]] along with the fractured fragment.
+    *   Shows the subluxation of the carpus along with the fractured fragment.
 *   **CT Scan:**
     *   Useful for evaluating the extent of articular involvement and comminution (complex fractures).
     *   Helps in surgical planning.
@@ -77,7 +75,7 @@ Since these are intra-articular and unstable fractures, **Open Reduction and Int
 
 **A. Volar Barton's Fracture**
 *   **Approach:** Volar approach (Henry’s approach).
-*   **Fixation:** **Buttress Plate** (e.g., **Ellis T-plate** or [[Locking Compression Plate]]).
+*   **Fixation:** **Buttress Plate** (e.g., **Ellis T-plate** or Locking Compression Plate).
     *   The plate is applied to the volar surface of the radius.
     *   It acts as a buttress to prevent the volar fragment from slipping forward.
 
@@ -95,7 +93,7 @@ Since these are intra-articular and unstable fractures, **Open Reduction and Int
 
 ### Comparison of Wrist Fractures
 
-| Feature | [[Colles' Fracture]] | [[Smith's Fracture]] | [[Barton's Fracture]] |
+| Feature | Colles' Fracture | Smith's Fracture | Barton's Fracture |
 | :--- | :--- | :--- | :--- |
 | **Site** | Cortico-cancellous junction (Extra-articular) | Cortico-cancellous junction (Extra-articular) | Intra-articular (Rim fracture) |
 | **Displacement of Distal Fragment** | **Dorsal** tilt/shift | **Volar** tilt/shift | **Dorsal** or **Volar** subluxation with the carpus |
@@ -113,4 +111,41 @@ Since these are intra-articular and unstable fractures, **Open Reduction and Int
 5.  **Malunion:** Leading to restricted range of motion and pain.
 
 ---
-**Previous:** [[Smith's Fracture]]  **Next:** [[Chauffeur's Fracture and Die-Punch Fracture]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

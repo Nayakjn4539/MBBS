@@ -1,12 +1,10 @@
 ---
 status: pending
-tags: [BoneTumors, EnnekingStaging, Osteosarcoma, GiantCellTumor, EwingsSarcoma, OrthopedicOncology]
+tags: []
 subject: Orthopaedics
 topic: Bone Tumors
 up: 120
 ---
-
-# [[Bone Tumors]] > Classification of Bone Tumors
 
 # Classification of Bone Tumors
 
@@ -17,14 +15,14 @@ This classification is based on the predominant tissue type produced by the tumo
 
 | Tissue of Origin | Benign | Malignant |
 | :--- | :--- | :--- |
-| **Bone-Forming** | • [[Osteoma]]<br>• [[Osteoid Osteoma]]<br>• [[Osteoblastoma]] | • [[Osteosarcoma]] (Osteogenic Sarcoma)<br>• Parosteal Osteosarcoma |
-| **Cartilage-Forming** | • [[Chondroma]] (Enchondroma)<br>• [[Osteochondroma]] (Exostosis)<br>• [[Chondroblastoma]]<br>• [[Chondromyxoid fibroma]] | • [[Chondrosarcoma]] (Primary/Secondary) |
-| **Fibrous Tissue** | • [[Fibroma]]<br>• Desmoplastic fibroma | • [[Fibrosarcoma]] |
-| **Marrow Elements** | *(Generally not benign)* | • [[Ewing’s Sarcoma]]<br>• [[Multiple Myeloma]]<br>• [[Lymphoma]] of bone |
+| **Bone-Forming** | • Osteoma<br>• [[Osteoid Osteoma]]<br>• [[Osteoblastoma]] | • [[Osteosarcoma]] (Osteogenic Sarcoma)<br>• Parosteal Osteosarcoma |
+| **Cartilage-Forming** | • [[Chondroma]] (Enchondroma)<br>• [[Osteochondroma]] (Exostosis)<br>• Chondroblastoma<br>• Chondromyxoid fibroma | • [[Chondrosarcoma]] (Primary/Secondary) |
+| **Fibrous Tissue** | • Fibroma<br>• Desmoplastic fibroma | • Fibrosarcoma |
+| **Marrow Elements** | *(Generally not benign)* | • Ewing’s Sarcoma<br>• [[Multiple Myeloma]]<br>• [[Lymphoma]] of bone |
 | **Vascular Tissue** | • [[Hemangioma]]<br>• Glomangioma | • [[Angiosarcoma]]<br>• Hemangioendothelioma |
-| **Unknown Origin / Mixed** | • [[Giant Cell Tumor]] (Benign GCT) | • [[Malignant Giant Cell Tumor]]<br>• [[Adamantinoma]] |
-| **Tumor-like Lesions** | • [[Simple Bone Cyst]] (Unicameral)<br>• [[Aneurysmal Bone Cyst]]<br>• [[Fibrous Dysplasia]]<br>• Eosinophilic Granuloma | *(None)* |
-| **Notochordal** | *(None)* | • [[Chordoma]] |
+| **Unknown Origin / Mixed** | • [[Giant Cell Tumor]] (Benign GCT) | • Malignant Giant Cell Tumor<br>• Adamantinoma |
+| **Tumor-like Lesions** | • Simple Bone Cyst (Unicameral)<br>• [[Aneurysmal Bone Cyst]]<br>• [[Fibrous Dysplasia]]<br>• Eosinophilic Granuloma | *(None)* |
+| **Notochordal** | *(None)* | • Chordoma |
 
 **Clinical Implication:** The most common malignant lesions in bone are actually **metastatic tumors** (secondaries), which are not strictly "bone" tumors (mesenchymal origin) but carcinomas spreading from other organs (breast, prostate, lung, kidney, thyroid).
 
@@ -55,22 +53,22 @@ Developed by William Enneking, this system is essential for planning surgical tr
 The location of the tumor within the long bone is a vital diagnostic clue.
 
 #### A. Epiphyseal Lesions
-*   **Skeletally Immature (Open Physis):** [[Chondroblastoma]] (Benign).
-*   **Skeletally Mature (Closed Physis):** [[Giant Cell Tumor]] (Osteoclastoma).
+*   **Skeletally Immature (Open Physis):** Chondroblastoma (Benign).
+*   **Skeletally Mature (Closed Physis):** Giant Cell Tumor (Osteoclastoma).
 
 #### B. Metaphyseal Lesions
-The [[Metaphysis]] is the most common site for many tumors due to high vascularity and cell turnover.
-*   **Benign:** [[Osteochondroma]], [[Non-ossifying fibroma]], [[Chondromyxoid fibroma]], [[Simple Bone Cyst]], [[Aneurysmal Bone Cyst]].
-*   **Malignant:** [[Osteosarcoma]], [[Chondrosarcoma]].
+The Metaphysis is the most common site for many tumors due to high vascularity and cell turnover.
+*   **Benign:** Osteochondroma, [[Non-ossifying fibroma]], Chondromyxoid fibroma, Simple Bone Cyst, Aneurysmal Bone Cyst.
+*   **Malignant:** Osteosarcoma, Chondrosarcoma.
 
 #### C. Diaphyseal Lesions
-*   **Benign:** [[Osteoid Osteoma]], [[Enchondroma]] (often in short tubular bones), [[Fibrous Dysplasia]].
-*   **Malignant:** [[Ewing’s Sarcoma]], [[Adamantinoma]], [[Multiple Myeloma]] (often involves diaphysis of long bones or flat bones).
+*   **Benign:** Osteoid Osteoma, Enchondroma (often in short tubular bones), Fibrous Dysplasia.
+*   **Malignant:** Ewing’s Sarcoma, Adamantinoma, Multiple Myeloma (often involves diaphysis of long bones or flat bones).
 
 **Mnemonic for Epiphyseal Tumors:**
 **"C G"**
-*   **C** = [[Chondroblastoma]] (Child/Children)
-*   **G** = [[Giant Cell Tumor]] (Grown-ups/Adults)
+*   **C** = Chondroblastoma (Child/Children)
+*   **G** = Giant Cell Tumor (Grown-ups/Adults)
 
 ---
 
@@ -80,15 +78,15 @@ Radiographic patterns of bone destruction indicate the aggressiveness (biologica
 *   **Geographic Lesion (Type I):**
     *   Well-defined, sharp borders.
     *   Indicates a slow-growing, benign lesion.
-    *   *Examples:* [[Simple Bone Cyst]], [[Enchondroma]].
+    *   *Examples:* Simple Bone Cyst, Enchondroma.
 *   **Moth-Eaten Lesion (Type II):**
     *   Less well-defined, ragged borders with holes.
     *   Indicates a more aggressive lesion (malignant or aggressive benign).
-    *   *Examples:* [[Giant Cell Tumor]], Low-grade [[Osteosarcoma]].
+    *   *Examples:* Giant Cell Tumor, Low-grade Osteosarcoma.
 *   **Permeative Lesion (Type III):**
     *   Poorly defined, "wide zone of transition".
     *   Indicates rapid growth and infiltration; highly malignant.
-    *   *Examples:* [[Ewing’s Sarcoma]], High-grade [[Osteosarcoma]], [[Osteomyelitis]] (Infection mimics malignancy).
+    *   *Examples:* Ewing’s Sarcoma, High-grade Osteosarcoma, Infections Of Bone (Infection mimics malignancy).
 
 ---
 
@@ -105,7 +103,44 @@ Radiographic patterns of bone destruction indicate the aggressiveness (biologica
 | **Symptoms** | Often asymptomatic or mild pain | Painful, disabling, constitutional symptoms (fever, weight loss) |
 
 **Clinical Implication:**
-Some benign conditions can mimic malignant tumors. For example, **[[Brodie's Abscess]]** (subacute osteomyelitis) can look like a tumor, and a healing **[[Stress Fracture]]** with callus can mimic [[Osteosarcoma]] on X-ray. Biopsy is the gold standard for confirmation.
+Some benign conditions can mimic malignant tumors. For example, **[[Brodie's Abscess]]** (subacute osteomyelitis) can look like a tumor, and a healing **Stress Fracture** with callus can mimic Osteosarcoma on X-ray. Biopsy is the gold standard for confirmation.
 
 ---
-**Previous:** [[Mycetoma]]  **Next:** [[Bone Tumor Staging]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

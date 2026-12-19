@@ -1,12 +1,11 @@
 ---
 status: pending
-tags: [ophthalmology, conjunctiva, allergy, atopy, keratoconus, cornea, immunology, AKC]
+tags: []
 subject: Ophthalmology
 topic: Diseases Of Conjunctiva
 up: 51
 ---
 
-# [[Diseases Of Conjunctiva]] > Atopic Keratoconjunctivitis
 
 # Atopic Keratoconjunctivitis (AKC)
 
@@ -18,7 +17,7 @@ It is frequently associated with a history of atopy, specifically [[Atopic Derma
 
 *   **Age:** Typically affects young adults (late teens to 5th decade). The onset is usually later than VKC.
 *   **Sex:** Slight male predominance (though less marked than in VKC).
-*   **Genetics:** Often a family history of [[Atopy]] (asthma, hay fever, urticaria).
+*   **Genetics:** Often a family history of Atopy (asthma, hay fever, urticaria).
 *   **Pathogenesis:** A complex immune mechanism involving both **Type I** (IgE-mediated) and **Type IV** (cell-mediated) hypersensitivity reactions.
     *   Mast cells and eosinophils are found in the conjunctival epithelium.
     *   There is a depressed cell-mediated immunity, predisposing patients to secondary infections (Staphylococcal, Herpes Simplex).
@@ -43,7 +42,7 @@ The skin of the eyelids is often dry, thickened, and crusted (eczematous).
 *   **Hertoghe’s Sign:** Loss of the lateral portion of the eyebrows (due to chronic rubbing).
 *   **Madarosis:** Loss of eyelashes.
 *   **Blepharitis:** Chronic Staphylococcal blepharitis is common.
-*   **Mechanical issues:** [[Ectropion]], [[Entropion]], or [[Trichiasis]] due to scarring.
+*   **Mechanical issues:** Ectropion, Entropion, or Trichiasis due to scarring.
 
 > [!warning] Diagram Alert
 > Drawing of an eye showing Hertoghe's sign (absent lateral eyebrow) and Dennie-Morgan fold (extra crease under lower lid)
@@ -56,7 +55,7 @@ The skin of the eyelids is often dry, thickened, and crusted (eczematous).
     *   In severe cases, giant papillae (>1mm) can occur but are less common than in VKC.
 *   **Cicatrization:** Progressive scarring can lead to shrinkage of the fornices (symblepharon).
 *   **Tarsal Conjunctiva:** Often has a "milky" appearance due to edema and infiltration.
-*   **Limbal involvement:** Gelatinous hyperplasia and [[Trantas Dots]] (degenerating eosinophils) may be present during active phases.
+*   **Limbal involvement:** Gelatinous hyperplasia and Trantas Dots (degenerating eosinophils) may be present during active phases.
 
 **3. Corneal Signs (Keratopathy)**
 Corneal involvement is frequent and vision-threatening.
@@ -65,13 +64,13 @@ Corneal involvement is frequent and vision-threatening.
 *   **Corneal Vascularization:** Peripheral neovascularization is more common in AKC than VKC.
 *   **Filamentary Keratitis.**
 *   **Corneal Plaques:** Vernal-like plaques may form.
-*   **Secondary Infections:** Prone to [[Staphylococcal Blepharitis]] and [[Herpes Simplex Keratitis]].
+*   **Secondary Infections:** Prone to Staphylococcal Blepharitis and Herpes Simplex Keratitis.
 
 ### Ocular and Systemic Associations
 
 | Association | Details |
 | :--- | :--- |
-| **[[Keratoconus]]** | Associated in ~15% of cases (likely due to chronic eye rubbing). |
+| **[[Corneal Diseases\|Keratoconus]]** | Associated in ~15% of cases (likely due to chronic eye rubbing). |
 | **[[Cataract]]** | Anterior or posterior subcapsular cataracts (Atopic Cataract). Can be due to the disease or long-term steroid use. |
 | **[[Retinal Detachment]]** | Higher incidence than the general population. |
 | **Systemic Atopy** | Asthma, Hay fever, Urticaria. |
@@ -99,10 +98,10 @@ AKC is generally harder to treat than VKC. The goal is to control symptoms and p
 *   **Cold Compresses:** For symptomatic relief.
 
 **2. Medical Therapy**
-*   **Topical Mast Cell Stabilizers:** e.g., [[Sodium Cromoglycate]] (2%), [[Lodoxamide]]. Useful for maintenance but may not control acute exacerbations.
-*   **Dual-action agents (Antihistamine + Mast Cell Stabilizer):** e.g., [[Olopatadine]], [[Ketotifen]], [[Bepotastine]]. First-line for itching.
-*   **Topical Corticosteroids:** e.g., [[Fluorometholone]], [[Loteprednol]]. Used for acute exacerbations.
-    *   *Clinical Implication:* Use with caution due to risk of [[Glaucoma]] and [[Cataract]], especially since AKC is a chronic condition requiring long-term management.
+*   **Topical Mast Cell Stabilizers:** e.g., Sodium Cromoglycate (2%), Lodoxamide. Useful for maintenance but may not control acute exacerbations.
+*   **Dual-action agents (Antihistamine + Mast Cell Stabilizer):** e.g., Olopatadine, Ketotifen, Bepotastine. First-line for itching.
+*   **Topical Corticosteroids:** e.g., Fluorometholone, Loteprednol. Used for acute exacerbations.
+    *   *Clinical Implication:* Use with caution due to risk of [[Glaucoma]] and Cataract, especially since AKC is a chronic condition requiring long-term management.
 *   **Topical Immunomodulators (Calcineurin Inhibitors):**
     *   **[[Cyclosporine]] (0.05% - 1%):** Very effective as a steroid-sparing agent for long-term control.
     *   **[[Tacrolimus]] (0.03% ointment):** Highly effective, especially for lid eczema and refractory cases.
@@ -112,10 +111,47 @@ AKC is generally harder to treat than VKC. The goal is to control symptoms and p
     *   Systemic immunosuppressants (rarely needed) for severe, blinding disease.
 
 **3. Surgical Management**
-*   **[[Penetrating Keratoplasty]] (PK):** For visual rehabilitation in cases of severe corneal scarring or keratoconus.
+*   **Penetrating Keratoplasty (PK):** For visual rehabilitation in cases of severe corneal scarring or keratoconus.
     *   *Note:* Prognosis is guarded due to high risk of graft rejection, vascularization, and surface inflammation.
 *   **Cataract Surgery:** For atopic or steroid-induced cataracts.
 *   **Correction of Lid Abnormalities:** Tarsorrhaphy or trichiasis correction if needed.
 
 ---
-**Previous:** [[Vernal Keratoconjunctivitis]]  **Next:** [[Phlyctenular Conjunctivitis]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

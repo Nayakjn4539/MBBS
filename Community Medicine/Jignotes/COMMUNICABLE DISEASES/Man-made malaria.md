@@ -1,12 +1,10 @@
 ---
 status: pending
-tags: [ManMadeMalaria, UrbanMalaria, AnophelesStephensi, VectorControl, EnvironmentalHealth, PublicHealth]
+tags: []
 subject: Community Medicine
 topic: COMMUNICABLE DISEASES
 up: 109
 ---
-
-# [[COMMUNICABLE DISEASES]] > Man-made malaria
 
 # Man-Made Malaria
 
@@ -28,14 +26,14 @@ Different vectors adapt to these man-made environments:
 
 | Vector Species | Habitat/Breeding Source | Context |
 | :--- | :--- | :--- |
-| **[[Anopheles stephensi]]** | Wells, cisterns, overhead tanks, fountains, roof gutters. | **Urban Malaria** |
-| **[[Anopheles culicifacies]]** | Irrigation channels, rainwater pools, burrow pits. | **Rural/Peri-urban Malaria** |
-| **[[Anopheles sundaicus]]** | Brackish water (sometimes created by embankments blocking tidal flow). | Coastal areas |
+| **Anopheles stephensi** | Wells, cisterns, overhead tanks, fountains, roof gutters. | **Urban Malaria** |
+| **Anopheles culicifacies** | Irrigation channels, rainwater pools, burrow pits. | **Rural/Peri-urban Malaria** |
+| **Anopheles sundaicus** | Brackish water (sometimes created by embankments blocking tidal flow). | Coastal areas |
 
 ### Specific Paradigms of Man-Made Malaria
 
 #### 1. Urban Malaria
-*   **Vector:** Primarily *[[Anopheles stephensi]]*.
+*   **Vector:** Primarily *Anopheles stephensi*.
 *   **Cause:** Strictly man-made breeding sites like stored water in construction sites, tyers, and domestic containers.
 *   **Aggravating Factor:** Influx of migrant labor from malarious zones into cities for construction work introduces the parasite to the vector population.
 
@@ -71,16 +69,53 @@ Control of man-made malaria relies heavily on **[[Integrated Vector Management]]
     *   Prohibition of water collection in scrap (tires, bottles).
 
 3.  **Biological Control:**
-    *   Use of **[[Larvivorous fish]]** (*Gambusia* or *Poecilia*) in ornamental tanks and fountains.
+    *   Use of **[[Japanese Encephalitis\|Larvivorous fish]]** (*Gambusia* or *Poecilia*) in ornamental tanks and fountains.
 
 > [!warning] Diagram Alert
 > Flowchart showing the cycle of Man-Made Malaria: Developmental Project -> Creation of Burrow Pits/Water collection -> Vector Breeding -> Aggregation of Labor (Reservoir) -> Transmission to local/non-immune population
 
 ### Clinical Relevance: Induced Malaria
-*Note: While "Man-made malaria" usually refers to ecological factors, **[[Induced Malaria]]** is another form of human-caused transmission.*
+*Note: While "Man-made malaria" usually refers to ecological factors, **Induced Malaria** is another form of human-caused transmission.*
 *   **Definition:** Direct inoculation of parasites into the blood.
 *   **Causes:** Blood transfusion, organ transplant, or sharing needles (drug addicts).
 *   **Key Difference:** There is **no pre-erythrocytic (liver) stage**; therefore, relapse does not occur, and radical treatment with Primaquine is not required.
 
 ---
-**Previous:** [[Dengue fever]]  **Next:** [[Surveillance in malaria]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

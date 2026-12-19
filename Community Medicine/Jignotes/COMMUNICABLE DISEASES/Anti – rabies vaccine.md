@@ -1,16 +1,16 @@
 ---
 status: pending
-tags: [Rabies, Vaccines, PEP, CommunicableDiseases, RIG, PublicHealth, Immunization]
+tags: []
 subject: Community Medicine
 topic: COMMUNICABLE DISEASES
 up: 117
 ---
 
-# [[COMMUNICABLE DISEASES]] > Anti – rabies vaccine
+# Anti – rabies vaccine
 
 ### **Anti-Rabies Vaccine (ARV)**
 
-**Anti-Rabies Vaccine** is an immunobiological substance used to prevent [[Rabies]], an acute, highly fatal viral disease of the CNS caused by [[Lyssavirus type 1]]. It is a unique vaccine because it is primarily used **after** exposure to the virus (Post-Exposure Prophylaxis) due to the long incubation period of the disease.
+**Anti-Rabies Vaccine** is an immunobiological substance used to prevent [[Rabies]], an acute, highly fatal viral disease of the CNS caused by [[Rabies\|Lyssavirus type 1]]. It is a unique vaccine because it is primarily used **after** exposure to the virus (Post-Exposure Prophylaxis) due to the long incubation period of the disease.
 
 ---
 
@@ -23,8 +23,8 @@ Currently, **Cell Culture and Embryonated Egg-based Vaccines (CCEEVs)** are reco
 *   **Purified Duck Embryo Vaccine (PDEV)**,,
 
 **Properties:**
-*   **Potency:** Must be $\ge$ **2.5 IU** per single intramuscular dose,.
-*   **Storage:** +2°C to +8°C (Do not freeze),.
+*   **Potency:** Must be $\ge$ **2.5 IU** per single intramuscular dose.
+*   **Storage:** +2°C to +8°C (Do not freeze).
 *   **Reconstitution:** Must be used immediately or within **6–8 hours** of reconstitution.
 
 ---
@@ -38,7 +38,7 @@ The decision to vaccinate depends on the category of exposure.
 | :--- | :--- | :--- |
 | **Category I** | • Touching or feeding animals<br>• Licks on **intact skin** | **None** (if history is reliable).<br>Wash exposed skin. |
 | **Category II** | • Nibbling of uncovered skin<br>• Minor scratches/abrasions **without bleeding** | **Vaccine only** (Immediate).<br>Local wound management. |
-| **Category III** | • Single/multiple **transdermal bites** or scratches<br>• Licks on **broken skin**<br>• Contamination of **mucous membranes** with saliva<br>• All bites by wild animals/bats | **Vaccine + [[Rabies Immunoglobulin]] (RIG)**.<br>Local wound management. |
+| **Category III** | • Single/multiple **transdermal bites** or scratches<br>• Licks on **broken skin**<br>• Contamination of **mucous membranes** with saliva<br>• All bites by wild animals/bats | **Vaccine + Rabies Immunoglobulin (RIG)**.<br>Local wound management. |
 
 > **Clinical Relevance:** In developing countries, the vaccination status of the biting animal should **not** be considered when deciding to initiate prophylaxis. If the animal remains healthy for **10 days**, prophylaxis can be discontinued.
 
@@ -73,7 +73,7 @@ Cost-effective as it requires less vaccine volume.
 
 ### **4. Pre-Exposure Prophylaxis (PrEP)**
 *   **Target Group:** High-risk occupations (Veterinarians, dog catchers, lab staff working with Lyssavirus) and travelers to high-risk areas.
-*   **Schedule:** 3 Doses on **Day 0, 7, and 21 (or 28)**,.
+*   **Schedule:** 3 Doses on **Day 0, 7, and 21 (or 28)**.
 *   **Booster:** Required if antibody titre falls below 0.5 IU/ml (checked every 6 months for lab workers, every 2 years for others).
 
 ---
@@ -81,7 +81,7 @@ Cost-effective as it requires less vaccine volume.
 ### **5. Re-Exposure Prophylaxis**
 For individuals who have **documented** previous full vaccination (Pre or Post-exposure):
 *   **Treatment:** Only **2 doses** on **Day 0 and Day 3**.
-*   **Note:** [[Rabies Immunoglobulin]] (RIG) is **NOT** indicated,.
+*   **Note:** Rabies Immunoglobulin (RIG) is **NOT** indicated.
 
 ---
 
@@ -92,7 +92,7 @@ Required for **Category III** bites to provide immediate passive immunity before
 *   **Dosage:**
     *   **Human RIG (HRIG):** 20 IU/kg body weight.
     *   **Equine RIG (ERIG):** 40 IU/kg body weight (Sensitivity test required for ERIG).
-*   **Administration:** Infiltrate **as much as possible** into and around the wound. Any remaining volume should be injected IM at a site distant from the vaccine site,.
+*   **Administration:** Infiltrate **as much as possible** into and around the wound. Any remaining volume should be injected IM at a site distant from the vaccine site.
 
 ---
 
@@ -122,4 +122,41 @@ Required for **Category III** bites to provide immediate passive immunity before
 > Flowchart showing the management of animal bite wounds: Categorization -> Wound Wash -> Vaccine (+/- RIG depending on category)
 
 ---
-**Previous:** [[Current strategy of filaria control]]  **Next:** [[Yellow fever vaccine]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

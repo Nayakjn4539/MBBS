@@ -1,12 +1,10 @@
 ---
 status: pending
-tags: [Voluntary_Health_Agencies, Indian_Red_Cross_Society, Public_Health_Administration, Community_Medicine, NGOs_in_Health]
+tags: []
 subject: Community Medicine
 topic: INTERNATIONAL HEALTH
 up: 471
 ---
-
-# [[INTERNATIONAL HEALTH]] > Voluntary health agencies in India
 
 # Voluntary Health Agencies in India
 
@@ -18,7 +16,7 @@ The types of services rendered can be remembered using the Mnemonic: **SPEED-GL*
 1.  **S**upplementing the work of Government Agencies: Strengthening official work by lending personnel or contributing funds/equipment.
 2.  **P**ioneering: Exploring new ways (research) that the government might not yet be ready to undertake (e.g., Family Planning was pioneered by voluntary agencies).
 3.  **E**ducation: Health education regarding hygiene, nutrition, and disease prevention.
-4.  **E**xperimental/Demonstration: Putting up demonstration projects (e.g., [[Bore hole latrines]] demonstration by Rockefeller Foundation).
+4.  **E**xperimental/Demonstration: Putting up demonstration projects (e.g., Bore hole latrines demonstration by Rockefeller Foundation).
 5.  **D**emonstration (covered above, merged for mnemonic).
 6.  **G**uarding the work of Government: Guiding and criticizing government work to ensure standards.
 7.  **L**egislation: Mobilizing public opinion to advance health legislation.
@@ -33,12 +31,12 @@ The types of services rendered can be remembered using the Mnemonic: **SPEED-GL*
 *   **Activities:**
     *   **Relief Work:** Mobilizes resources during natural disasters (floods, earthquakes, droughts) to help victims.
     *   **Milk and Medical Supplies:** Distributes milk powder, medicines, and vitamins to hospitals, dispensaries, and orphanages.
-    *   **Armed Forces:** Care for the sick and wounded members of the armed forces. Runs the [[Red Cross Home]] in Bangalore for permanently disabled ex-servicemen.
+    *   **Armed Forces:** Care for the sick and wounded members of the armed forces. Runs the Red Cross Home in Bangalore for permanently disabled ex-servicemen.
     *   **Maternal and Child Welfare:** Runs maternity and child welfare centers; provides technical advice.
     *   **Blood Bank:** Maintains blood banks and promotes voluntary blood donation.
     *   **First Aid:** St. John Ambulance Association (part of Red Cross) trains personnel in first aid and home nursing.
 
-> **Clinical Relevance:** In emergency medicine and trauma care, the Red Cross is often the first responder providing essential [[First Aid]] and blood supply.
+> **Clinical Relevance:** In emergency medicine and trauma care, the Red Cross is often the first responder providing essential First Aid and blood supply.
 
 #### 2. Hind Kusht Nivaran Sangh
 *   **Founded:** 1950 (Headquarters: New Delhi).
@@ -71,7 +69,7 @@ The types of services rendered can be remembered using the Mnemonic: **SPEED-GL*
 
 #### 7. The Kasturba Memorial Fund
 *   **Origin:** Created in commemoration of Kasturba Gandhi (died 1944).
-*   **Focus:** Improving the lot of women, especially in villages, through [[Gram Sevikas]].
+*   **Focus:** Improving the lot of women, especially in villages, through Gram Sevikas.
 
 #### 8. Family Planning Association of India (FPAI)
 *   **Formed:** 1949 (Headquarters: Mumbai).
@@ -114,4 +112,41 @@ These are voluntary agencies of qualified professionals that conduct conferences
 > Flowchart showing the diverse functions of Indian Red Cross Society (Peace time vs War time activities)
 
 ---
-**Previous:** [[Food and Agricultural organization]]  **Next:** [[Indian Red Cross Society]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

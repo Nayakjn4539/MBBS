@@ -1,12 +1,12 @@
 ---
 status: pending
-tags: [radiology, larynx, ct_scan, mri, xray, epiglottitis, croup, laryngeal_cancer, steeple_sign, thumb_sign]
+tags: []
 subject: ENT
 topic: Pharynx
 up: 120
 ---
 
-# [[Pharynx]] > Radiology
+# Radiology
 
 ### **Radiology of the Larynx**
 
@@ -22,10 +22,10 @@ Although advanced imaging has largely superseded plain films, they remain useful
 This is the most common screening view. It evaluates the air column from the nasopharynx to the subglottis.
 *   **Technique:** Performed with the neck extended.
 *   **Structures Visualized:**
-    *   Base of tongue, [[Vallecula]], [[Epiglottis]], [[Aryepiglottic folds]], [[Arytenoids]].
+    *   Base of tongue, Vallecula, [[Epiglottis]], Aryepiglottic folds, Arytenoids.
     *   Air column of the larynx and trachea.
-    *   [[Prevertebral soft tissue]] thickness.
-    *   Hyaline cartilages ([[Thyroid cartilage]], [[Cricoid cartilage]], [[Arytenoid cartilage]]) which calcify after 25 years of age.
+    *   Prevertebral soft tissue thickness.
+    *   Hyaline cartilages (Thyroid cartilage, Cricoid cartilage, Arytenoid cartilage) which calcify after 25 years of age.
 
 *   **Pathological Findings:**
     1.  **Foreign Bodies:**
@@ -45,7 +45,7 @@ This is the most common screening view. It evaluates the air column from the nas
 #### **B. Anteroposterior (AP) View**
 *   **Indications:** Assessment of subglottic airway and lateral displacement of the trachea.
 *   **Pathological Findings:**
-    *   **Steeple Sign:** Narrowing of the [[Subglottic lumen]] seen in [[Laryngotracheobronchitis]] (Croup). It resembles the steeple of a church.
+    *   **Steeple Sign:** Narrowing of the Subglottic lumen seen in Laryngotracheobronchitis (Croup). It resembles the steeple of a church.
 
 #### **C. Chest X-ray (PA View)**
 *   **Indications:**
@@ -69,7 +69,7 @@ CT is the **investigation of choice** for laryngeal malignancies and trauma.
     1.  **Laryngeal Carcinoma Staging:**
         *   Assesses tumor size and extent.
         *   Evaluates **cartilage invasion** (sclerosis of arytenoid is suspicious).
-        *   Determines involvement of [[Pre-epiglottic space]] and [[Paraglottic space]].
+        *   Determines involvement of Pre-epiglottic space and Paraglottic space.
         *   Assesses subglottic extension and cervical lymph node status.
     2.  **Laryngeal Trauma:**
         *   Detects fractures of the thyroid and cricoid cartilages.
@@ -109,7 +109,7 @@ MRI is superior for soft tissue contrast but is less effective for imaging corti
 Ultrasound has limited utility for intralaryngeal pathology due to the shielding effect of the cartilaginous framework (which reflects sound waves).
 
 *   **Indications:**
-    1.  **Neck Masses:** Evaluation of [[Cervical lymphadenopathy]], thyroid nodules, and cysts.
+    1.  **Neck Masses:** Evaluation of Cervical lymphadenopathy, thyroid nodules, and cysts.
     2.  **Pediatrics:** Assessing vocal cord mobility in children where fiberoptic visualization is difficult.
     3.  **Intervention:** Guiding Fine Needle Aspiration Cytology (FNAC) of neck nodes.
 
@@ -133,7 +133,7 @@ Ultrasound has limited utility for intralaryngeal pathology due to the shielding
     *   **Videofluoroscopy (Modified Barium Swallow):**
         *   Assesses the dynamic swallowing phase.
         *   Detects aspiration and coordination of the swallow reflex.
-        *   Useful for demonstrating [[Tracheomalacia]].
+        *   Useful for demonstrating Tracheomalacia.
 
 *   **Laryngography:**
     *   (Historically used, now largely replaced by CT/MRI). Involved coating the larynx with contrast to visualize surface anatomy.
@@ -153,4 +153,41 @@ Ultrasound has limited utility for intralaryngeal pathology due to the shielding
 | **Foreign Body (Radio-opaque)**| X-ray | Visible opacity (Coin: AP-edge on in trachea; Flat in esophagus) |
 
 ---
-**Previous:** [[Sleep Apnoea]]  **Next:** [[Surgical Equipments for Pharynx and their Uses]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

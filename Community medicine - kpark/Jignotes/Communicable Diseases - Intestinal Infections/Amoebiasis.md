@@ -1,12 +1,10 @@
 ---
 status: pending
-tags: [Amoebiasis, Entamoeba_histolytica, Communicable_Diseases, Intestinal_Infections, Public_Health, Metronidazole, Sanitation]
+tags: []
 subject: Community medicine - kpark
 topic: Communicable Diseases - Intestinal Infections
 up: 60
 ---
-
-# [[Communicable Diseases - Intestinal Infections]] > Amoebiasis
 
 # Amoebiasis
 
@@ -15,7 +13,7 @@ Amoebiasis is an infection of the human gastrointestinal tract caused by the pro
 ### Epidemiological Determinants
 
 **1. Agent Factors**
-*   **Agent:** [[Entamoeba histolytica]].
+*   **Agent:** Entamoeba histolytica.
     *   Exists in two forms: **Trophozoite** (Vegetative/Invasive form) and **Cyst** (Infective/Resistant form).
     *   Identification of potentially pathogenic strains is done by *zymodeme analysis*.
 *   **Resistance:** Cysts are very hardy. They can survive for weeks in water.
@@ -23,7 +21,7 @@ Amoebiasis is an infection of the human gastrointestinal tract caused by the pro
 *   **Infectivity:** The cyst is the infective form. Trophozoites are fragile and destroyed by gastric acid.
 
 **2. Host Factors**
-*   **Natural Host/Reservoir:** [[Man]] is the only known reservoir.
+*   **Natural Host/Reservoir:** Man is the only known reservoir.
 *   **Source of Infection:** Feces containing cysts.
     *   **Asymptomatic Cyst Passers:** These healthy carriers are the most dangerous source of infection in the community as they shed millions of cysts daily without symptoms.
 *   **Susceptibility:** Universal susceptibility. No significant age or sex difference in infection rates, though invasive amoebiasis (like liver abscess) is more common in adult males.
@@ -51,7 +49,7 @@ The clinical spectrum ranges from asymptomatic carrier state (most common) to se
 
 **1. Intestinal Amoebiasis**
 *   **Amoebic Dysentery:** Gradual onset, abdominal pain, tenesmus, and passage of loose stools containing **blood and mucus**.
-*   **Ulcers:** Produces characteristic **[[Flask-shaped ulcers]]** in the colon (narrow neck, broad base).
+*   **Ulcers:** Produces characteristic **Flask-shaped ulcers** in the colon (narrow neck, broad base).
 *   **Amoeboma:** A granulomatous mass mimicking carcinoma.
 
 **2. Extra-Intestinal Amoebiasis**
@@ -62,7 +60,7 @@ The clinical spectrum ranges from asymptomatic carrier state (most common) to se
 
 ### Diagnosis
 1.  **Stool Microscopy:**
-    *   **Definitive Diagnosis:** Presence of **[[Erythrophagocytic Trophozoites]]** (Trophozoites containing ingested Red Blood Cells) in fresh warm stool or mucus.
+    *   **Definitive Diagnosis:** Presence of **Erythrophagocytic Trophozoites** (Trophozoites containing ingested Red Blood Cells) in fresh warm stool or mucus.
     *   Presence of cysts (spherical, 1-4 nuclei, chromatoid bodies).
 2.  **Serology:**
     *   IHA (Indirect Hemagglutination) and ELISA are useful for *invasive* and *extra-intestinal* amoebiasis (like liver abscess) where stool may be negative.
@@ -90,7 +88,7 @@ Treatment strategy depends on the clinical status:
     *   Alternative: Tinidazole.
 2.  **Asymptomatic Cyst Passers:**
     *   Must be treated to prevent spread.
-    *   **Drug of Choice:** [[Diloxanide Furoate]] or Iodoquinol (Luminal amoebicides).
+    *   **Drug of Choice:** [[Dilozanide furoate#Diloxanide Furoate|Diloxanide Furoate]] or Iodoquinol (Luminal amoebicides).
     *   *Note:* In endemic areas, treating all asymptomatic carriers is often not feasible due to high reinfection rates.
 
 > **Clinical Relevance:** Metronidazole kills the invasive trophozoites but is poorly effective against cysts in the lumen. Therefore, after treating invasive disease with Metronidazole, always follow up with a luminal agent (Diloxanide Furoate) to eradicate the carrier state.
@@ -115,4 +113,41 @@ Treatment strategy depends on the clinical status:
 *   Generally **not recommended** for mass use.
 
 ---
-**Previous:** [[Food Poisoning]]  **Next:** [[Ascariasis]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

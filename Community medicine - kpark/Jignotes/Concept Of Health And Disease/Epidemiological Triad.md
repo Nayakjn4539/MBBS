@@ -1,12 +1,11 @@
 ---
 status: pending
-tags: [EpidemiologicalTriad, AgentHostEnvironment, DiseaseCausation, PublicHealth, CommunityMedicine, ConceptOfHealthAndDisease]
+tags: []
 subject: Community medicine - kpark
 topic: Concept Of Health And Disease
 up: 11
 ---
 
-# [[Concept Of Health And Disease]] > Epidemiological Triad
 
 # Epidemiological Triad (Agent, Host, Environment)
 
@@ -16,7 +15,7 @@ The **Epidemiological Triad** is the traditional model used to explain the mecha
 > Draw a triangle. Label the top vertex 'Agent', the bottom left vertex 'Host', and the bottom right vertex 'Environment'. Draw arrows between them to show interaction. Place 'Disease' in the center, indicating it results from the interaction.
 
 ### 1. The Agent (The "Seed")
-The agent is the primary cause without which a specific disease cannot occur. It is defined as a substance (living or non-living) or force, the excessive presence or relative lack of which may initiate or perpetuate a disease process,.
+The agent is the primary cause without which a specific disease cannot occur. It is defined as a substance (living or non-living) or force, the excessive presence or relative lack of which may initiate or perpetuate a disease process.
 
 *   **Biological Agents:** Living organisms such as viruses, bacteria, fungi, protozoa, and helminths. They possess properties like infectivity, pathogenicity, and virulence.
 *   **Nutrient Agents:** Can cause disease through excess (e.g., obesity) or deficiency (e.g., anemia, goiter, PEM). Includes proteins, fats, carbohydrates, vitamins, and minerals.
@@ -53,7 +52,7 @@ The environment consists of all that is external to the individual human host. I
 
 ### Interaction and Balance
 *   **Dynamic Equilibrium:** Health is visualized as a state of dynamic equilibrium between the Agent, Host, and Environment.
-*   **Disease Onset:** Disease occurs when there is an imbalance or maladjustment among these three factors. For example, the mere presence of the tuberculosis bacillus (Agent) does not cause TB; it requires a susceptible [[Host]] (e.g., undernourished) and a favorable [[Environment]] (overcrowding, poor ventilation).
+*   **Disease Onset:** Disease occurs when there is an imbalance or maladjustment among these three factors. For example, the mere presence of the tuberculosis bacillus (Agent) does not cause TB; it requires a susceptible Host (e.g., undernourished) and a favorable Environment (overcrowding, poor ventilation).
 *   **Pre-pathogenesis Phase:** The interaction of these three factors occurs in the pre-pathogenesis phase (before the disease starts in man). This situation is referred to as "Man in the midst of disease".
 
 ### Advanced Concepts: The Triangle of Epidemiology
@@ -69,4 +68,41 @@ While the triad is excellent for infectious diseases, modern epidemiology uses a
     *   *Example:* Eliminating the **Agent** (antibiotics/disinfection).
 
 ---
-**Previous:** [[Natural History of Disease]]  **Next:** [[Iceberg Concept of Disease]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

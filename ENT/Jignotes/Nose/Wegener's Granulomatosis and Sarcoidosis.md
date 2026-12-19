@@ -1,12 +1,11 @@
 ---
 status: pending
-tags: [WegenersGranulomatosis, Sarcoidosis, NasalGranulomas, Vasculitis, ENTPathology]
+tags: []
 subject: ENT
 topic: Nose
 up: 66
 ---
-
-# [[Nose]] > Wegener's Granulomatosis and Sarcoidosis
+# Wegener's Granulomatosis and Sarcoidosis
 
 # Granulomatosis with Polyangiitis (Wegener's Granulomatosis)
 
@@ -20,10 +19,10 @@ up: 66
 ### Clinical Features
 **Nasal Manifestations:**
 *   **Symptoms:** "Persistent cold" or "sinus" symptoms, nasal obstruction, purulent or blood-stained rhinorrhea.
-*   **Crusting:** Extensive crusting is a hallmark finding. No other condition produces larger crusts than [[Wegener's granulomatosis]].
+*   **Crusting:** Extensive crusting is a hallmark finding. No other condition produces larger crusts than [[Giant Cell Arteritis|Wegener's granulomatosis]].
 *   **Mucosa:** Friable, granular mucosa with ulceration.
 *   **Septal Perforation:** Can involve both the **bony** and **cartilaginous** parts of the nasal septum. Total septal destruction may occur.
-*   **Deformity:** Collapse of the nasal bridge leads to a classic **[[Saddle nose deformity]]**.
+*   **Deformity:** Collapse of the nasal bridge leads to a classic **[[Congenital Syphilis|Saddle nose deformity]]**.
 *   **Other:** Anosmia, facial pain.
 
 **Systemic/Extranasal Manifestations:**
@@ -60,7 +59,6 @@ up: 66
 
 ---
 
-# Sarcoidosis
 
 **Definition:** A chronic multisystem inflammatory disease of unknown etiology characterized by the presence of **non-caseating epithelioid granulomas**.
 
@@ -71,7 +69,7 @@ up: 66
 *   **Mucosa:** **"Strawberry" appearance** of the nasal mucosa (erythematous mucosa covered with pale granulomas). *Note: Differentiate from the strawberry mass of [[Rhinosporidiosis]]*.
 *   **Nodules:** Submucosal nodules on the septum or inferior turbinate.
 *   **Septal Perforation:** Usually involves the anterior **cartilaginous** part.
-*   **Skin:** **[[Lupus pernio]]**—Violaceous, indurated lesions on the tip of the nose, cheeks, and ears. This is pathognomonic for cutaneous sarcoidosis.
+*   **Skin:** **Lupus pernio**—Violaceous, indurated lesions on the tip of the nose, cheeks, and ears. This is pathognomonic for cutaneous sarcoidosis.
 
 **Systemic Manifestations:**
 *   **Lungs:** Bilateral hilar lymphadenopathy (classic finding).
@@ -119,4 +117,41 @@ up: 66
 *   **A** - Azotemia (Renal failure/Glomerulonephritis)
 
 ---
-**Previous:** [[Rhinosporidiosis and Rhinoscleroma]]  **Next:** [[Nasal polyps]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

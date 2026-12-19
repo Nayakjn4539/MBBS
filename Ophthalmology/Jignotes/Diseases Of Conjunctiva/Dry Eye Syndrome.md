@@ -1,17 +1,16 @@
 ---
 status: pending
-tags: [Dry_Eye_Syndrome, Keratoconjunctivitis_Sicca, Sjogren_Syndrome, Tear_Film, Schirmer_Test, Meibomian_Gland_Dysfunction, Ophthalmology]
+tags: []
 subject: Ophthalmology
 topic: Diseases Of Conjunctiva
 up: 54
 ---
 
-# [[Diseases Of Conjunctiva]] > Dry Eye Syndrome
 
 # Dry Eye Syndrome (Keratoconjunctivitis Sicca)
 
 ### Definition
-**Dry Eye Disease (DED)** is a multifactorial disease of the ocular surface characterized by a loss of homeostasis of the [[tear film]]. It is accompanied by ocular symptoms, in which tear film instability and hyperosmolarity, ocular surface inflammation and damage, and neurosensory abnormalities play etiological roles (TFOS DEWS II Definition).
+**Dry Eye Disease (DED)** is a multifactorial disease of the ocular surface characterized by a loss of homeostasis of the tear film. It is accompanied by ocular symptoms, in which tear film instability and hyperosmolarity, ocular surface inflammation and damage, and neurosensory abnormalities play etiological roles (TFOS DEWS II Definition).
 
 ---
 
@@ -20,22 +19,22 @@ According to the DEWS II report, dry eye is broadly classified into two major ca
 
 #### 1. Aqueous Deficiency Dry Eye (ADDE)
 Primarily due to a failure of lacrimal tear secretion.
-*   **[[Sjogren’s Syndrome]] Dry Eye:** An autoimmune chronic inflammatory disease.
-    *   **Primary Sjogren's:** Occurs alone. Associated with **Sicca Complex** ([[Keratoconjunctivitis Sicca]] + [[Xerostomia]]/dry mouth).
-    *   **Secondary Sjogren's:** Associated with other autoimmune connective tissue disorders (e.g., **[[Rheumatoid Arthritis]]**, [[Systemic Lupus Erythematosus]], Wegener's granulomatosis).
+*   **Sjogren’s Syndrome Dry Eye:** An autoimmune chronic inflammatory disease.
+    *   **Primary Sjogren's:** Occurs alone. Associated with **Sicca Complex** (Keratoconjunctivitis Sicca + [[Xerostomia]]/dry mouth).
+    *   **Secondary Sjogren's:** Associated with other autoimmune connective tissue disorders (e.g., **[[Orthopaedics/Jignotes/Joint Disorders/Rheumatoid Arthritis]]**, [[Systemic Lupus Erythematosus]], Wegener's granulomatosis).
 *   **Non-Sjogren’s Dry Eye:**
-    *   **Lacrimal Deficiency:** Primary age-related hyposecretion (most common), Congenital [[Alacrima]], Infiltration (Sarcoidosis, Tumors).
-    *   **Lacrimal Duct Obstruction:** [[Trachoma]], Chemical burns, [[Stevens-Johnson Syndrome]], [[Ocular Pemphigoid]].
+    *   **Lacrimal Deficiency:** Primary age-related hyposecretion (most common), Congenital Alacrima, Infiltration (Sarcoidosis, Tumors).
+    *   **Lacrimal Duct Obstruction:** [[Trachoma]], Chemical burns, [[Stevens-Johnson Syndrome]], Ocular Pemphigoid.
     *   **Reflex Block:** Neuroparalytic keratitis (CN V damage), Facial nerve palsy (CN VII damage).
 
 #### 2. Evaporative Dry Eye (EDE)
 Caused by excessive evaporation from the ocular surface despite normal secretion.
 *   **Intrinsic Causes:**
-    *   **[[Meibomian Gland Dysfunction]] (MGD):** Most common cause. Leads to lipid layer deficiency.
+    *   **Meibomian Gland Dysfunction (MGD):** Most common cause. Leads to lipid layer deficiency.
     *   Disorders of lid aperture: [[Lagophthalmos]], Proptosis.
     *   Low blink rate: Computer Vision Syndrome, Parkinsonism.
 *   **Extrinsic Causes:**
-    *   **[[Vitamin A Deficiency]]:** Causes goblet cell loss (Mucin deficiency).
+    *   **[[Vitamin A|Vitamin A Deficiency]]:** Causes goblet cell loss (Mucin deficiency).
     *   Topical Preservatives (e.g., Benzalkonium chloride).
     *   Contact lens wear.
     *   Ocular surface disease (Allergic conjunctivitis).
@@ -48,7 +47,7 @@ Caused by excessive evaporation from the ocular surface despite normal secretion
 *   **Sensations:** Grittiness, foreign body sensation ("sandy" feeling), burning, dryness, itching.
 *   **Visual:** Blurring of vision (fluctuating), photophobia.
 *   **Paradoxical Watering:** Reflex hyperlacrimation due to irritation.
-*   **Diurnal Variation:** Symptoms of [[Meibomian Gland Dysfunction]] are often worse in the morning; Aqueous deficiency symptoms often worsen as the day progresses.
+*   **Diurnal Variation:** Symptoms of Meibomian Gland Dysfunction are often worse in the morning; Aqueous deficiency symptoms often worsen as the day progresses.
 
 #### Signs
 *   **Tear Film:**
@@ -62,7 +61,7 @@ Caused by excessive evaporation from the ocular surface despite normal secretion
     *   **Lissamine Green** or **Rose Bengal** positive staining.
 *   **Cornea:**
     *   Punctate Epithelial Erosions (PEE): Usually in the interpalpebral area.
-    *   **[[Filamentary Keratitis]]:** Comma-shaped epithelial tags consisting of mucus and degenerated cells.
+    *   **Filamentary Keratitis:** Comma-shaped epithelial tags consisting of mucus and degenerated cells.
     *   Mucus plaques.
     *   Loss of corneal luster.
 
@@ -93,11 +92,11 @@ Measures total tear secretion using Whatman No. 41 filter paper strips (5 x 35 m
 > Illustration of Schirmer's strip placement in the lower fornix
 
 #### 3. Vital Staining
-*   **[[Rose Bengal]] Staining:** Stains devitalized/dead epithelial cells and mucus.
+*   **Rose Bengal Staining:** Stains devitalized/dead epithelial cells and mucus.
     *   *Pattern:* Interpalpebral staining (Triangles with base at limbus).
     *   *Disadvantage:* Causes significant stinging/pain.
-*   **[[Lissamine Green]]:** Stains similar to Rose Bengal (dead cells) but is **non-toxic** and non-irritating. Preferred over Rose Bengal.
-*   **[[Fluorescein]] Staining:** Stains areas of epithelial defects (corneal abrasions/erosions).
+*   **Lissamine Green:** Stains similar to Rose Bengal (dead cells) but is **non-toxic** and non-irritating. Preferred over Rose Bengal.
+*   **Fluorescein Staining:** Stains areas of epithelial defects (corneal abrasions/erosions).
 
 #### 4. Laboratory/Advanced Tests
 *   **Tear Hyperosmolarity:** Most sensitive indicator. Normal < 308 mOsm/L. Values **> 312 mOsm/L** indicate KCS.
@@ -126,12 +125,12 @@ Treatment is graded based on severity (DEWS guidelines).
 
 #### 3. Anti-Inflammatory Therapy
 Since inflammation is a key component of pathogenesis:
-*   **Topical [[Cyclosporine A]] (0.05% or 0.1%):** Immunomodulator. Increases tear production and reduces inflammation. Long-term therapy.
+*   **Topical [[Cyclosporine|Cyclosporine A]] (0.05% or 0.1%):** Immunomodulator. Increases tear production and reduces inflammation. Long-term therapy.
 *   **Topical Corticosteroids:** Low potency (e.g., Fluorometholone, Loteprednol). Used for short-term "pulse" therapy to control acute exacerbations. *Risk of steroid-induced glaucoma.*
 *   **Topical Tacrolimus:** For refractory cases.
 
 #### 4. Mucolytics
-*   **Acetylcysteine (5% drops):** Useful for **[[Filamentary Keratitis]]** and tenacious mucus plaques.
+*   **Acetylcysteine (5% drops):** Useful for **Filamentary Keratitis** and tenacious mucus plaques.
 
 #### 5. Treating Associated Conditions
 *   **Meibomian Gland Dysfunction:** Warm compresses, lid hygiene, oral Tetracyclines/Doxycycline (for anti-inflammatory and lipid-regulating effect).
@@ -146,9 +145,46 @@ Since inflammation is a key component of pathogenesis:
 
 ### Mnemonic for Causes of Mucin Deficiency
 **"A.C.T."**
-*   **A** - [[Avitaminosis A]] (Vitamin A deficiency)
+*   **A** - Avitaminosis A (Vitamin A deficiency)
 *   **C** - **C**hemical Burns / **C**icatricial Pemphigoid
-*   **T** - [[Trachoma]] (Cicatricial stage) / Stevens-Johnson Syndrome
+*   **T** - Trachoma (Cicatricial stage) / Stevens-Johnson Syndrome
 
 ---
-**Previous:** [[Giant Papillary Conjunctivitis]]  **Next:** [[Pterygium and Pinguecula]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

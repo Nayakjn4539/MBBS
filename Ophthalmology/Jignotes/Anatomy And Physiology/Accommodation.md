@@ -1,16 +1,14 @@
 ---
 status: pending
-tags: [Accommodation, Ciliary_Muscle, Presbyopia, Near_Reflex, Crystalline_Lens, Cycloplegia, Optics]
+tags: []
 subject: Ophthalmology
 topic: Anatomy And Physiology
 up: 12
 ---
 
-# [[Anatomy And Physiology]] > Accommodation
-
 # Accommodation
 
-**Definition**: Accommodation is the mechanism by which the eye changes its refractive power to focus on objects at different distances, specifically allowing the clear visualization of near objects by increasing the convexity of the [[crystalline lens]].
+**Definition**: Accommodation is the mechanism by which the eye changes its refractive power to focus on objects at different distances, specifically allowing the clear visualization of near objects by increasing the convexity of the crystalline lens.
 
 ---
 
@@ -18,15 +16,15 @@ up: 12
 The most widely accepted theory explaining this process is **von Helmholtz’s Capsular Theory**.
 
 **1. State of Rest (Distance Vision):**
-*   The [[ciliary muscle]] is relaxed.
+*   The [[Uveal Tract#Ciliary Muscle|ciliary muscle]] is relaxed.
 *   The diameter of the ciliary ring is large.
-*   This keeps the [[Zonules of Zinn]] (suspensory ligaments) taut/tense.
+*   This keeps the Zonules of Zinn (suspensory ligaments) taut/tense.
 *   The tension on the zonules keeps the lens capsule distended, compressing the lens substance, making it flatter (less convex).
 
 **2. Active Accommodation (Near Vision):**
-*   **Contraction:** The [[ciliary muscle]] contracts (specifically the sphincter-like action).
+*   **Contraction:** The ciliary muscle contracts (specifically the sphincter-like action).
 *   **Relaxation of Zonules:** This pulls the [[ciliary body]] forward and inward, reducing the diameter of the ciliary ring and relaxing the tension on the zonules.
-*   **Lens Moulding:** The elastic [[lens capsule]], released from tension, moulds the malleable lens cortex.
+*   **Lens Moulding:** The elastic lens capsule, released from tension, moulds the malleable lens cortex.
 *   **Result:** The lens becomes more spherical (conoidal). The **anterior curvature** increases significantly (radius decreases from 10 mm to 6 mm), while the posterior curvature changes minimally.
 
 **Physical Changes in the Lens:**
@@ -43,9 +41,9 @@ The most widely accepted theory explaining this process is **von Helmholtz’s C
 ### The Near Reflex (Synkinesis)
 Accommodation does not occur in isolation. It is part of a synkinetic triad known as the **Near Reflex**:
 
-1.  **Accommodation:** Increases the refractive power of the lens to focus divergent rays from near objects onto the [[retina]].
-2.  **Convergence:** Simultaneous medial rotation of both eyes (via [[medial rectus]]) to keep the image on the fovea of both eyes.
-3.  **Miosis:** Constriction of the [[pupil]] (via [[sphincter pupillae]]) to increase the depth of focus and cut off peripheral spherical aberrations.
+1.  **Accommodation:** Increases the refractive power of the lens to focus divergent rays from near objects onto the [[Retina|retina]].
+2.  **Convergence:** Simultaneous medial rotation of both eyes (via medial rectus) to keep the image on the fovea of both eyes.
+3.  **Miosis:** Constriction of the pupil (via sphincter pupillae) to increase the depth of focus and cut off peripheral spherical aberrations.
 
 ---
 
@@ -57,7 +55,7 @@ The reflex is controlled by the parasympathetic nervous system.
 *   **Efferent Pathway:**
     *   From the cortex via occipitomesencephalic tract $\rightarrow$ **Edinger-Westphal Nucleus** (midbrain).
     *   Preganglionic fibers travel via the **Oculomotor Nerve (CN III)**.
-    *   Synapse in the [[Ciliary Ganglion]].
+    *   Synapse in the Ciliary Ganglion.
     *   Postganglionic fibers travel via **Short Ciliary Nerves** to innervate the:
         *   **Ciliary Muscle** (for accommodation).
         *   **Sphincter Pupillae** (for miosis).
@@ -68,7 +66,7 @@ The reflex is controlled by the parasympathetic nervous system.
 
 | Term | Definition | Clinical Values |
 | :--- | :--- | :--- |
-| **Punctum Remotum (Far Point)** | The farthest point where an object is seen clearly. | Infinity (in [[Emmetropia]]). |
+| **Punctum Remotum (Far Point)** | The farthest point where an object is seen clearly. | Infinity (in Emmetropia). |
 | **Punctum Proximum (Near Point)** | The nearest point where small objects are seen clearly with maximum accommodation. | Varies with age (Recedes as age increases). |
 | **Range of Accommodation** | The distance between the Far Point and the Near Point. | Not the same as amplitude. |
 | **Amplitude of Accommodation (A)** | The difference in dioptric power between the eye at rest (R) and the fully accommodated eye (P). <br> **Formula:** $A = P - R$ | **Age 10:** ~14 D (Near point 7cm)<br>**Age 40:** ~4 D (Near point 25cm)<br>**Age 60:** ~1 D (Near point 100cm) |
@@ -90,14 +88,14 @@ The reflex is controlled by the parasympathetic nervous system.
 *   **Causes:** Debilitating illness, anemia, stress, or prodromal [[glaucoma]].
 *   **Symptoms:** Asthenopia (eye strain) and difficulty with near work.
 
-**3. Paralysis of Accommodation ([[Cycloplegia]])**
+**3. Paralysis of Accommodation (Cycloplegia)**
 *   Complete loss of accommodation.
 *   **Causes:**
     *   **Drugs:** Atropine, Homatropine.
     *   **Disease:** Diphtheria, Syphilis, Diabetes, CN III palsy.
 *   **Clinical Features:** Blurring of near vision (in emmetropes/hypermetropes) and photophobia (due to associated mydriasis).
 
-**4. Spasm of Accommodation ([[Pseudomyopia]])**
+**4. Spasm of Accommodation (Pseudomyopia)**
 *   Excessive contraction of the ciliary muscle.
 *   **Causes:** Excessive near work in young adults, uncorrected [[hypermetropia]], or strong miotics.
 *   **Features:** Patient appears myopic (distance vision blurs) due to induced minus power.
@@ -115,4 +113,41 @@ The reflex is controlled by the parasympathetic nervous system.
 *   **C**onvergence
 
 ---
-**Previous:** [[Pupil and Pupillary Reflexes]]  **Next:** [[Binocular Single Vision and Fusion]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

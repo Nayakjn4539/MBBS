@@ -1,19 +1,17 @@
 ---
 status: pending
-tags: [scorpion_sting, cantharides, irritant_poisons, toxicology, prazosin, priapism, forensic_medicine, autonomic_storm, animal_poisons, spanish_fly]
+tags: []
 subject: Forensic Medicine
 topic: Irritant Poisons (Animal)
 up: 211
 ---
-
-# [[Irritant Poisons (Animal)]] > Scorpions and Cantharides
-
 # Scorpions
 
-[[Scorpions]] are eight-legged arthropods belonging to the class Arachnida. While there are numerous species, only a few are dangerously poisonous to humans. In India, the most medically important species are **_Mesobuthus tamulus_** (Indian Red Scorpion - most lethal) and **_Palamnaeus gravimanus_** (Black Scorpion - less lethal, causes severe pain).
+
+Scorpions are eight-legged arthropods belonging to the class Arachnida. While there are numerous species, only a few are dangerously poisonous to humans. In India, the most medically important species are **_Mesobuthus tamulus_** (Indian Red Scorpion - most lethal) and **_Palamnaeus gravimanus_** (Black Scorpion - less lethal, causes severe pain).
 
 ### Venom Characteristics
-*   **Nature:** Clear, colorless, proteinous [[toxalbumin]].
+*   **Nature:** Clear, colorless, proteinous toxalbumin.
 *   **Composition:** Contains phospholipase, acetylcholinesterase, hyaluronidase, histamine, and serotonin.
 *   **Types:**
     1.  **Neurotoxic:** Acts on the peripheral and autonomic nervous system (e.g., Red Scorpion).
@@ -40,9 +38,9 @@ The venom causes a massive release of neurotransmitters, leading to a biphasic r
 *   Dilated pupils.
 
 **B. Adrenergic Phase (Sympathetic stimulation) - Late:**
-*   [[Hypertension]] (severe).
+*   [[Cardiovascular Diseases|Hypertension]] (severe).
 *   [[Tachycardia]].
-*   **Acute [[Pulmonary Edema]]:** Cold clammy skin, cyanosis, tachycardia, tachypnea. This is a common cause of death.
+*   **Acute Pulmonary Edema:** Cold clammy skin, cyanosis, tachycardia, tachypnea. This is a common cause of death.
 *   Myocardial damage/myocarditis.
 *   Peripheral circulatory failure (Shock).
 
@@ -57,13 +55,13 @@ The venom causes a massive release of neurotransmitters, leading to a biphasic r
 ### Diagnosis
 *   History of sting.
 *   Positive **Tap Test**.
-*   ECG changes: T-wave inversion, ST-segment elevation (mimics [[Myocardial Infarction]]).
+*   ECG changes: T-wave inversion, ST-segment elevation (mimics Myocardial Infarction).
 *   Elevated cardiac markers (CPK-MB, Troponin).
 
 ### Management
 **1. Local Treatment:**
 *   **Tourniquet:** Application proximal to the sting (controversial but often cited in older texts).
-*   **Lignocaine block:** Local infiltration of [[Lignocaine]] (Xylocaine) to relieve pain.
+*   **Lignocaine block:** Local infiltration of Lignocaine (Xylocaine) to relieve pain.
 *   **Cryotherapy:** Ice packs to reduce pain and enzyme activity.
 
 **2. Specific Management:**
@@ -79,16 +77,16 @@ The venom causes a massive release of neurotransmitters, leading to a biphasic r
 ### Medicolegal Aspects
 *   Mostly **accidental** (farmers, villagers, children playing).
 *   Homicide and suicide are extremely rare.
-*   **[[Autopsy Findings]]:** Not specific. Bite mark may be visible. Congestion of internal organs. Pulmonary edema and myocardial necrosis are key internal findings.
+*   **Autopsy Findings:** Not specific. Bite mark may be visible. Congestion of internal organs. Pulmonary edema and myocardial necrosis are key internal findings.
 
 ---
 
 # Cantharides (Spanish Fly)
 
-[[Cantharides]], also known as **Spanish Fly** or Blister Beetle (*Cantharis vesicatoria*), is an emerald-green or blue-green beetle. The dried, powdered beetles are used as poison.
+Cantharides, also known as **Spanish Fly** or Blister Beetle (*Cantharis vesicatoria*), is an emerald-green or blue-green beetle. The dried, powdered beetles are used as poison.
 
 ### Active Principle
-*   **[[Cantharidin]]:** The active toxin found in the body fluids and hemolymph of the beetle.
+*   **Cantharidin:** The active toxin found in the body fluids and hemolymph of the beetle.
 *   It is a potent irritant that causes vesication (blistering) on contact.
 *   It is stable and does not decompose easily.
 
@@ -101,7 +99,7 @@ Cantharidin is absorbed from all surfaces (skin, mucous membranes).
 
 **1. Local Contact:**
 *   Intense irritation, redness, and burning pain.
-*   Formation of large [[vesicles]] or blisters.
+*   Formation of large vesicles or blisters.
 
 **2. On Ingestion (Gastrointestinal Tract):**
 *   Acrid, burning taste in mouth and throat.
@@ -114,7 +112,7 @@ Cantharidin is absorbed from all surfaces (skin, mucous membranes).
 *   Dull pain in loins (nephritis).
 *   **Strangury:** Frequent, painful urge to urinate with little output.
 *   **[[Hematuria]]:** Blood in urine.
-*   **[[Priapism]]:** Persistent, painful erection of the penis (in males). **This is a characteristic feature**.
+*   **Priapism:** Persistent, painful erection of the penis (in males). **This is a characteristic feature**.
 *   In females, it may cause uterine bleeding or abortion.
 
 **4. Nervous System:**
@@ -141,4 +139,41 @@ Cantharidin is absorbed from all surfaces (skin, mucous membranes).
 > flowchart showing the mechanism of action of scorpion venom leading to autonomic storm
 
 ---
-**Previous:** [[Vipers]]  **Next:** [[Abrus Precatorius]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

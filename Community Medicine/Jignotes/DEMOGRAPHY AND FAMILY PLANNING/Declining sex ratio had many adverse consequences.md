@@ -1,17 +1,17 @@
 ---
 status: pending
-tags: [sex_ratio, demography, female_feticide, PC_PNDT_Act, social_pathology, missing_women]
+tags: []
 subject: Community Medicine
 topic: DEMOGRAPHY AND FAMILY PLANNING
 up: 244
 ---
 
-# [[DEMOGRAPHY AND FAMILY PLANNING]] > Declining sex ratio had many adverse consequences
+# Declining sex ratio had many adverse consequences
 
 # Declining Sex Ratio and its Adverse Consequences
 
 ### Definition
-[[Sex Ratio]] is defined as the number of females per 1000 males in a population. It is a sensitive indicator of the status of women in society.
+[[Fertility Indicators|Sex Ratio]] is defined as the number of females per 1000 males in a population. It is a sensitive indicator of the status of women in society.
 *   **Formula:** $\frac{\text{Number of Females}}{\text{Number of Males}} \times 1000$
 *   **Child Sex Ratio (CSR):** Defined as the number of female children (0–6 years) per 1000 male children in the same age group. A decline in CSR is an "alarm signal" for the future.
 
@@ -37,7 +37,7 @@ The "Female Deficit Syndrome" or adverse sex ratio leads to severe social and de
 *   Women become more vulnerable to **trafficking** and exploitation.
 
 **3. Polyandry and Social Distortion**
-*   To cope with the shortage of women, societies might regress to practices like **polyandry** (one woman having multiple husbands), disrupting the traditional [[family structure]].
+*   To cope with the shortage of women, societies might regress to practices like **polyandry** (one woman having multiple husbands), disrupting the traditional family structure.
 
 **4. Commodification of Women**
 *   Women may be treated as commodities rather than individuals with rights. This exacerbates **gender discrimination** and lowers the dignity of women in society.
@@ -54,7 +54,7 @@ The "Female Deficit Syndrome" or adverse sex ratio leads to severe social and de
 ### Causes (The "Why")
 To understand the consequences, one must briefly acknowledge the causes, often termed the **"Missing Women"** phenomenon:
 1.  **Son Preference:** Strong cultural preference for male children due to economic utility and religious rituals.
-2.  **Female Feticide:** Misuse of [[prenatal diagnostic techniques]] (Ultrasound) for sex-selective abortion.
+2.  **Female Feticide:** Misuse of prenatal diagnostic techniques (Ultrasound) for sex-selective abortion.
 3.  **Female Infanticide:** Deliberate killing of girl babies.
 4.  **Neglect of the Girl Child:** Leading to higher mortality rates in girls under 5 years due to poor nutrition and lack of medical care.
 5.  **Dowry System:** Viewing daughters as an economic liability.
@@ -64,7 +64,7 @@ To understand the consequences, one must briefly acknowledge the causes, often t
 ### Preventive Measures and Interventions
 
 **1. Legal Measures**
-*   **[[PC-PNDT Act]] (1994):** Pre-Conception and Pre-Natal Diagnostic Techniques Act bans sex selection and regulates diagnostic techniques to prevent female feticide.
+*   **PC-PNDT Act (1994):** Pre-Conception and Pre-Natal Diagnostic Techniques Act bans sex selection and regulates diagnostic techniques to prevent female feticide.
 *   **MTP Act:** Regulates abortion but strictly prohibits sex-selective termination.
 
 **2. Social Welfare Schemes**
@@ -87,4 +87,41 @@ To understand the consequences, one must briefly acknowledge the causes, often t
 *   **E** - **E**conomic Commodification of women
 
 ---
-**Previous:** [[Census is an important source of health information]]  **Next:** [[Sample registration system provides more reliable estimates of birth and death rates at the national]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

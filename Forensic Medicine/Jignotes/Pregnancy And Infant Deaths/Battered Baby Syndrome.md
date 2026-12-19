@@ -1,16 +1,14 @@
 ---
 status: pending
-tags: [forensic_medicine, infanticide, child_abuse, traumatology, battered_baby_syndrome, shaken_baby_syndrome]
+tags: []
 subject: Forensic Medicine
 topic: Pregnancy And Infant Deaths
 up: 171
 ---
 
-# [[Pregnancy And Infant Deaths]] > Battered Baby Syndrome
-
 # Battered Baby Syndrome
 
-**Synonyms:** [[Non-accidental injury]] (NAI) of childhood, [[Caffey's syndrome]], Maltreatment syndrome, Parent-infant traumatic stress syndrome.
+**Synonyms:** Non-accidental injury (NAI) of childhood, [[Caffey's syndrome]], Maltreatment syndrome, Parent-infant traumatic stress syndrome.
 
 ### Definition
 A **Battered Child** is defined as one who has received repetitive physical injuries of a non-accidental nature, which are likely to have occurred at the hands of a parent or guardian.
@@ -48,7 +46,7 @@ The injuries are often multiple, of varying ages, and inconsistent with the hist
     *   **Note:** Bruises on soft areas (cheeks, buttocks, genitals) are suspicious; bruises on bony prominences (knees, forehead) are often accidental in toddlers.
 
 *   **Lacerations:**
-    *   **Torn Frenulum:** Laceration of the mucosa of the upper lip or tear of the [[frenulum]] is a **characteristic lesion**. This results from a blow to the mouth or force feeding/silencing a crying child.
+    *   **Torn Frenulum:** Laceration of the mucosa of the upper lip or tear of the frenulum is a **characteristic lesion**. This results from a blow to the mouth or force feeding/silencing a crying child.
     *   **Traumatic Alopecia:** Bald patches due to pulling out hair.
 
 *   **Burns:**
@@ -67,7 +65,7 @@ Usually multiple and in various stages of healing.
 #### 3. Head and CNS Injuries
 *   **Subdural Hematoma (SDH):** The most common fatal injury.
 *   **Diffuse Axonal Injury:** Due to shaking.
-*   **Ocular Injuries:** [[Retinal hemorrhages]], lens displacement, or subconjunctival hemorrhage.
+*   **Ocular Injuries:** Retinal hemorrhages, lens displacement, or subconjunctival hemorrhage.
 
 #### 4. Visceral Injuries
 *   Rupture of liver or spleen (due to punching or stomping).
@@ -81,8 +79,8 @@ A specific form of abuse involving violent shaking of the infant (usually < 1 ye
 
 **Classic Triad:**
 1.  **[[Subdural Hematoma]]** (Due to tearing of bridging veins).
-2.  **[[Retinal Hemorrhage]]**.
-3.  **[[Encephalopathy]]** (Brain edema/Diffuse Axonal Injury).
+2.  **Retinal Hemorrhage**.
+3.  **Encephalopathy** (Brain edema/Diffuse Axonal Injury).
 
 > **Note:** There may be **no external signs of injury** in Shaken Baby Syndrome.
 
@@ -153,4 +151,41 @@ Conditions that mimic abuse must be ruled out:
     *   **POCSO Act:** If sexual abuse is involved.
 
 ---
-**Previous:** [[tests for infant deaths and inferences]]  **Next:** [[Civil and Criminal Responsibility of Insane]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

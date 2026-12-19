@@ -1,19 +1,17 @@
 ---
 status: pending
-tags: [AIDS, OpportunisticInfections, Tuberculosis, PCP, CD4Count, HIVMedicine, PublicHealth, CommunicableDiseases]
+tags: []
 subject: Community Medicine
 topic: COMMUNICABLE DISEASES
 up: 140
 ---
 
-# [[COMMUNICABLE DISEASES]] > Opportunistic infections in AIDS
-
 # Opportunistic Infections in AIDS
 
-**Opportunistic infections (OIs)** are infections caused by organisms (viruses, bacteria, fungi, or parasites) that are normally innocuous or commensal in a healthy human host but become pathogenic and life-threatening when the body’s immunological defenses—specifically [[CD4+ T lymphocytes]]—are compromised,.
+**Opportunistic infections (OIs)** are infections caused by organisms (viruses, bacteria, fungi, or parasites) that are normally innocuous or commensal in a healthy human host but become pathogenic and life-threatening when the body’s immunological defenses—specifically CD4+ T lymphocytes—are compromised.
 
 ### **Pathogenesis**
-*   **Mechanism:** [[HIV]] selectively infects and destroys T-helper cells (CD4+ cells).
+*   **Mechanism:** [[HIV  AIDS|HIV]] selectively infects and destroys T-helper cells (CD4+ cells).
 *   **Consequence:** As the CD4 count drops, cellular immunity declines, making the host vulnerable to specific infections at specific CD4 thresholds.
 *   **Result:** Death in AIDS is usually due to uncontrolled or untreatable opportunistic infections.
 
@@ -30,10 +28,10 @@ The OIs can be broadly classified based on the causative agent,:
 | | *Salmonella* | Recurrent septicaemia (non-typhoidal). |
 | | *Streptococcus pneumoniae* | Recurrent bacterial pneumonia. |
 | **Fungal** | *[[Candida albicans]]* | Oral thrush (Early sign), Esophageal candidiasis (AIDS defining). |
-| | *[[Pneumocystis jirovecii]]* (formerly *carinii*) | **PCP pneumonia** (Most common OI worldwide). |
+| | *[[HIV  AIDS\|Pneumocystis jirovecii]]* (formerly *carinii*) | **PCP pneumonia** (Most common OI worldwide). |
 | | *Cryptococcus neoformans* | Cryptococcal meningitis (Extrapulmonary). |
 | | *Penicillium marneffei* | Penicilliosis. |
-| **Viral** | *[[Cytomegalovirus]] (CMV)* | Retinitis (Blindness), Colitis, Pneumonitis. |
+| **Viral** | *[[Cytomegalovirus#Cytomegalovirus\|Cytomegalovirus]] (CMV)* | Retinitis (Blindness), Colitis, Pneumonitis. |
 | | *Herpes Simplex Virus (HSV)* | Chronic mucocutaneous ulcers (>1 month), Bronchitis. |
 | | *Varicella Zoster Virus* | Herpes Zoster (Shingles) - multidermatomal. |
 | | *[[Human Papilloma Virus]] (HPV)* | Cervical cancer, Anal warts/cancer. |
@@ -47,7 +45,7 @@ The OIs can be broadly classified based on the causative agent,:
 
 ### **Correlation with CD4 Count**
 
-The occurrence of specific OIs is strongly related to the level of immune suppression,.
+The occurrence of specific OIs is strongly related to the level of immune suppression.
 
 > [!warning] Diagram Alert
 > A downward staircase diagram showing CD4 counts on the Y-axis and corresponding OIs appearing at each step on the X-axis
@@ -56,7 +54,7 @@ The occurrence of specific OIs is strongly related to the level of immune suppre
     *   Generally asymptomatic or mild symptoms.
     *   Persistent Generalized Lymphadenopathy (PGL).
 *   **CD4 200 – 500 cells/µL:**
-    *   [[Pulmonary Tuberculosis]] (Can occur at any CD4 count but risk increases as count drops).
+    *   [[National Tuberculosis Elimination Program|Pulmonary Tuberculosis]] (Can occur at any CD4 count but risk increases as count drops).
     *   Herpes Zoster (Shingles).
     *   Oral Candidiasis (Thrush).
     *   Oral Hairy Leukoplakia.
@@ -66,7 +64,7 @@ The occurrence of specific OIs is strongly related to the level of immune suppre
     *   Esophageal Candidiasis.
     *   Chronic Cryptosporidiosis.
 *   **CD4 < 100 cells/µL:**
-    *   **[[Cytomegalovirus]] (CMV) Retinitis.**
+    *   **Cytomegalovirus (CMV) Retinitis.**
     *   CNS Toxoplasmosis.
     *   Cryptococcal Meningitis.
     *   Disseminated MAC (Mycobacterium avium complex).
@@ -92,10 +90,10 @@ The occurrence of specific OIs is strongly related to the level of immune suppre
 #### **2. Pneumocystis Pneumonia (PCP)**
 *   **Status:** Most common OI globally.
 *   **Clinical:** Dyspnea, non-productive cough, fever.
-*   **Prophylaxis:** [[Co-trimoxazole]] (Septran) is the gold standard for prophylaxis.
+*   **Prophylaxis:** Antimicrobials (Septran) is the gold standard for prophylaxis.
 
 #### **3. Diarrheal Diseases**
-*   **"Slim Disease":** In Africa, AIDS is often called "Slim disease" due to the wasting syndrome characterized by chronic diarrhea (>1 month) and severe weight loss (>10%),.
+*   **"Slim Disease":** In Africa, AIDS is often called "Slim disease" due to the wasting syndrome characterized by chronic diarrhea (>1 month) and severe weight loss (>10%).
 *   **Causes:** *Cryptosporidium*, *Isospora*, *Salmonella*, *CMV*.
 
 #### **4. Neurological Manifestations**
@@ -111,16 +109,53 @@ Preventing OIs is a critical component of HIV care (Care, Support, and Treatment
 
 | Prophylaxis For | Drug Regimen | Indication Criteria |
 | :--- | :--- | :--- |
-| **[[Pneumocystis jirovecii]] (PCP) & Toxoplasmosis** | **Co-trimoxazole** (Double Strength) | CD4 < 350 cells/mm³ or WHO Stage 3/4 disease. |
-| **[[Tuberculosis]]** | **Isoniazid (IPT)** | For all HIV+ patients without active TB (to prevent reactivation). Dose: 300 mg daily for 6 months (or longer),. |
+| **Pneumocystis jirovecii (PCP) & Toxoplasmosis** | **Co-trimoxazole** (Double Strength) | CD4 < 350 cells/mm³ or WHO Stage 3/4 disease. |
+| **[[Tuberculosis]]** | **Isoniazid (IPT)** | For all HIV+ patients without active TB (to prevent reactivation). Dose: 300 mg daily for 6 months (or longer). |
 | **MAC (Mycobacterium avium complex)** | **Rifabutin** (or Azithromycin) | CD4 < 50 cells/µL (Advanced AIDS). |
 | **Cryptococcal Meningitis** | **Fluconazole** | Secondary prophylaxis (maintenance) after initial treatment. |
 
 ---
 
 ### **Clinical Relevance**
-*   **WHO Clinical Staging:** The presence of specific OIs determines the clinical stage of HIV (Stage 1 to 4). For example, Pulmonary TB is **Stage 3**, while Extrapulmonary TB is **Stage 4**,.
+*   **WHO Clinical Staging:** The presence of specific OIs determines the clinical stage of HIV (Stage 1 to 4). For example, Pulmonary TB is **Stage 3**, while Extrapulmonary TB is **Stage 4**.
 *   **[[IRIS]] (Immune Reconstitution Inflammatory Syndrome):** When ART is started, the recovering immune system may mount an overwhelming inflammatory response against pre-existing opportunistic pathogens (like TB), causing a paradoxical worsening of symptoms.
 
 ---
-**Previous:** [[Window period]]  **Next:** [[Control and prevention of HIV]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

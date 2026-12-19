@@ -1,16 +1,16 @@
 ---
 status: pending
-tags: [OralCavity, ENT, Anatomy, OralCancer, LudwigsAngina, Leukoplakia, Tongue]
+tags: []
 subject: ENT
 topic: Oral Cavity
 up: 84
 ---
 
-# [[Oral Cavity]] > Oral Cavity
+# Oral Cavity
 
 ### **Anatomy of the Oral Cavity**
 
-The **[[Oral Cavity]]** extends from the vermilion border of the lips anteriorly to the junction of the hard and soft palate above and the line of circumvallate papillae below. It communicates posteriorly with the **[[Oropharynx]]** through the oropharyngeal isthmus.
+The **Oral Cavity** extends from the vermilion border of the lips anteriorly to the junction of the hard and soft palate above and the line of circumvallate papillae below. It communicates posteriorly with the **[[Oropharynx]]** through the oropharyngeal isthmus.
 
 #### **Subsites of the Oral Cavity**
 The oral cavity is divided into specific subsites for anatomical and oncological classification,:
@@ -22,38 +22,38 @@ The oral cavity is divided into specific subsites for anatomical and oncological
 6.  **Floor of Mouth (FOM):** Crescent-shaped area between the gingiva and the undersurface of the tongue.
 7.  **Oral Tongue:** Anterior 2/3rd of the tongue (anterior to circumvallate papillae).
 
-> **Clinical Implication:** It is crucial to distinguish the oral cavity from the oropharynx. The **[[Soft Palate]]**, **[[Base of Tongue]]** (posterior 1/3), **[[Palatine Tonsils]]**, and posterior pharyngeal wall are parts of the **Oropharynx**, not the Oral Cavity,,.
+> **Clinical Implication:** It is crucial to distinguish the oral cavity from the oropharynx. The **Soft Palate**, **Base of Tongue** (posterior 1/3), **Palatine Tonsils**, and posterior pharyngeal wall are parts of the **Oropharynx**, not the Oral Cavity.
 
 ---
 
 ### **Detailed Anatomy of Key Structures**
 
 #### **1. Retromolar Trigone (RMT)**
-A small triangular mucosal area of great surgical importance,.
+A small triangular mucosal area of great surgical importance.
 *   **Location:** Behind the last mandibular molar.
 *   **Boundaries:**
     *   *Anterior:* Last molar tooth.
     *   *Posterior:* Anterior border of the ascending ramus of the mandible.
     *   *Medial:* Anterior tonsillar pillar.
     *   *Lateral:* Buccal mucosa.
-*   **Significance:** Tumors here spread rapidly to the temporalis muscle, **[[Pterygoid Muscles]]** (causing trismus), and the **[[Parapharyngeal Space]]**.
+*   **Significance:** Tumors here spread rapidly to the temporalis muscle, **Pterygoid Muscles** (causing trismus), and the **Parapharyngeal Space**.
 
 #### **2. Tongue (Oral Part)**
 *   **Extent:** Anterior two-thirds, movable part.
 *   **Sensory Supply:**
-    *   *General Sensation:* **[[Lingual Nerve]]** (Branch of V3).
-    *   *Taste:* **[[Chorda Tympani]]** (Branch of Facial Nerve).
-*   **Motor Supply:** **[[Hypoglossal Nerve]]** (CN XII) supplies all intrinsic and extrinsic muscles except the **[[Palatoglossus]]**, which is supplied by the pharyngeal plexus,.
+    *   *General Sensation:* **Lingual Nerve** (Branch of V3).
+    *   *Taste:* **Chorda Tympani** (Branch of Facial Nerve).
+*   **Motor Supply:** **[[Hypoglossal Nerve]]** (CN XII) supplies all intrinsic and extrinsic muscles except the **Palatoglossus**, which is supplied by the pharyngeal plexus.
 
 #### **3. Floor of Mouth**
-*   Contains the sublingual glands and the opening of the **[[Submandibular Duct]]** (Wharton's duct) at the sublingual papilla near the frenulum.
+*   Contains the sublingual glands and the opening of the **Submandibular Duct** (Wharton's duct) at the sublingual papilla near the frenulum.
 *   **Lymphatic Drainage:** Anterior floor drains to submental and submandibular nodes (Level I).
 
 ---
 
 ### **Lymphatic Drainage of Oral Cavity**
 
-Understanding lymphatic drainage is vital for managing metastasis,.
+Understanding lymphatic drainage is vital for managing metastasis.
 
 | Site | Primary Drainage Nodes |
 | :--- | :--- |
@@ -86,18 +86,18 @@ A systematic approach is required:
 ### **Common Benign Lesions**
 
 #### **1. Ulcers**
-*   **Recurrent Aphthous Stomatitis:** Painful, superficial ulcers on *non-keratinized* mucosa (lips, buccal mucosa, soft palate). Classification: Minor (<1cm), Major (>1cm), Herpetiform,.
+*   **Recurrent Aphthous Stomatitis:** Painful, superficial ulcers on *non-keratinized* mucosa (lips, buccal mucosa, soft palate). Classification: Minor (<1cm), Major (>1cm), Herpetiform.
 *   **Traumatic Ulcer:** Due to jagged teeth or dentures; usually on the lateral border of the tongue.
 *   **Herpes Simplex:** Vesicles rupturing to form ulcers, usually on *keratinized* mucosa (hard palate, gingiva).
 
 #### **2. Cysts**
-*   **[[Ranula]]**: A retention cyst of the **[[Sublingual Gland]]** found in the floor of the mouth. It is translucent and bluish. If it extends into the neck (through the mylohyoid muscle), it is called a **Plunging Ranula**,.
+*   **[[Surgery and complications of salivary gland disorders#Ranula|Ranula]]**: A retention cyst of the **Sublingual Gland** found in the floor of the mouth. It is translucent and bluish. If it extends into the neck (through the mylohyoid muscle), it is called a **Plunging Ranula**.
 *   **Mucous Retention Cyst:** Common on the lower lip due to minor salivary gland obstruction.
 
 #### **3. Premalignant Lesions**
-*   **[[Leukoplakia]]**: A white patch that cannot be rubbed off and cannot be characterized as any other disease. It is a diagnosis of exclusion,.
+*   **[[Leukoplakia]]**: A white patch that cannot be rubbed off and cannot be characterized as any other disease. It is a diagnosis of exclusion.
 *   **[[Erythroplakia]]**: A red patch with a higher risk of malignancy than leukoplakia.
-*   **Oral Submucous Fibrosis (OSMF):** Chronic, progressive scarring of the oral mucosa associated with areca nut/betel quid chewing. Features include blanching, fibrous bands, and progressive trismus,.
+*   **Oral Submucous Fibrosis (OSMF):** Chronic, progressive scarring of the oral mucosa associated with areca nut/betel quid chewing. Features include blanching, fibrous bands, and progressive trismus.
 
 ---
 
@@ -123,7 +123,7 @@ A systematic approach is required:
 #### **Common Sites & Behavior**
 | Site | Characteristics |
 | :--- | :--- |
-| **Oral Tongue** | Most common site is the lateral border. High metastatic potential due to rich lymphatics,. |
+| **Oral Tongue** | Most common site is the lateral border. High metastatic potential due to rich lymphatics. |
 | **Lip** | Lower lip > Upper lip. Better prognosis. |
 | **Buccal Mucosa** | Common in India (tobacco chewing). Often associated with leukoplakia. |
 | **Hard Palate** | Rare for SCC; more common for minor salivary gland tumors (e.g., Adenoid Cystic Carcinoma). |
@@ -152,7 +152,7 @@ A systematic approach is required:
 
 #### **[[Ludwig's Angina]]**
 *   **Definition:** Bilateral cellulitis of the submandibular, sublingual, and submental spaces.
-*   **Etiology:** 80% odontogenic (dental caries), specifically lower 2nd or 3rd molars (roots lie below the mylohyoid line),.
+*   **Etiology:** 80% odontogenic (dental caries), specifically lower 2nd or 3rd molars (roots lie below the mylohyoid line).
 *   **Clinical Features:**
     *   "Woody" hard, brawny edema of the floor of mouth.
     *   Tongue pushed up and back (Airway danger!).
@@ -163,4 +163,41 @@ A systematic approach is required:
     3.  **Incision & Drainage:** Wide incision to decompress the spaces.
 
 ---
-**Previous:** [[Mucocele and Pyocele of Sinuses]]  **Next:** [[Tongue]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

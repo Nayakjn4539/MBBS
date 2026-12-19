@@ -1,0 +1,3 @@
+{
+  "output": "Output: \nC:\\Users\\bsail\\.gemini\\tmp\\mbbs\\valid_notes_v4.txt:239:Alpha-1 antitrypsin clinical Enzymology\nC:\\Users\\bsail\\.gemini\\tmp\\mbbs\\valid_notes_v4.txt:506:Metabolic Profile of Adipose Tissue\nC:\\Users\\bsail\\.gemini\\tmp\\mbbs\\valid_notes_v4.txt:649:Metabolism of Adipose tissue\nC:\\Users\\bsail\\.gemini\\tmp\\mbbs\\valid_notes_v4.txt:7779:White Adipose Tissue\nProcess Group PGID: 19680"
+}

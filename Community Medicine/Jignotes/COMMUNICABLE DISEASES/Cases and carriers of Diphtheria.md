@@ -1,12 +1,10 @@
 ---
 status: pending
-tags: [Diphtheria, CommunicableDiseases, Epidemiology, Carriers, PublicHealth, InfectiousDiseases, Microbiology]
+tags: []
 subject: Community Medicine
 topic: COMMUNICABLE DISEASES
 up: 90
 ---
-
-# [[COMMUNICABLE DISEASES]] > Cases and carriers of Diphtheria
 
 # Cases and Carriers of Diphtheria
 
@@ -22,7 +20,7 @@ Cases range from subclinical (inapparent) infections to frank clinical disease.
     *   **Mild/Subclinical Cases:** These patients may exhibit only minor symptoms like a running nose or sore throat. Epidemiologically, they are **more important** than severe cases because they remain **ambulant** (mobile) and actively spread the infection in the community.
     *   **Frank Clinical Cases:** These present with the classical signs of the disease. Based on the site of infection, they are classified as:
         *   **Anterior Nasal:** Mildest form but highly infectious due to frequent shedding.
-        *   **Faucial (Pharyngotonsillitis):** Most common type; characterized by the formation of a **[[Pseudomembrane]]** (greyish-yellow, tough, adherent) over tonsils.
+        *   **Faucial (Pharyngotonsillitis):** Most common type; characterized by the formation of a **[[Diphtheria|Pseudomembrane]]** (greyish-yellow, tough, adherent) over tonsils.
         *   **Laryngeal:** Severe form; can lead to airway obstruction.
         *   **Cutaneous:** Secondary infection of skin lesions/ulcers.
 
@@ -65,4 +63,41 @@ Carriers are asymptomatic persons who harbor the specific infectious agent (*C. 
 *   **N**asal carriers are **N**otorious because they shed more bacilli and are the most dangerous source of infection compared to throat carriers.
 
 ---
-**Previous:** [[Diagnosis and prevention of Swine flu]]  **Next:** [[Multidrug therapy]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

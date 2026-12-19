@@ -1,12 +1,12 @@
 ---
 status: pending
-tags: [Block_Primary_Health_Centre, National_Health_Programs, Record_Linkage, MCTS, Beneficiary_Tracking, Public_Health_Administration, Community_Medicine]
+tags: []
 subject: Community Medicine
 topic: HEALTH CARE OF THE COMMUNITY
 up: 438
 ---
 
-# [[HEALTH CARE OF THE COMMUNITY]] > What are the functions of Block Primary Health Centre? Mention the National Programs under a BPHC. What is "Record Linkage" and what is Tracking of Beneficiaries under Maternal Child Health Care?
+# What are the functions of Block Primary Health Centre? Mention the National Programs under a BPHC. What is "Record Linkage" and what is Tracking of Beneficiaries under Maternal Child Health Care?
 
 ### 1. Functions of Block Primary Health Centre (BPHC)
 
@@ -16,7 +16,7 @@ The Block Primary Health Centre (BPHC) is the cornerstone of rural health servic
 
 1.  **Medical Care:**
     *   OPD services and 24-hour emergency services.
-    *   In-patient services (typically 4–6 beds, upgraded to 30 if functioning as a [[Community Health Centre]]).
+    *   In-patient services (typically 4–6 beds, upgraded to 30 if functioning as a [[Levels of Health Care|Community Health Centre]]).
     *   Referral services for complications from sub-centres.
 
 2.  **Maternal and Child Health (MCH):**
@@ -45,7 +45,7 @@ The Block Primary Health Centre (BPHC) is the cornerstone of rural health servic
 
 8.  **Training and Supervision:**
     *   The Medical Officer supervises the field staff (Health Assistants, ANMs).
-    *   Training of [[ASHA]], Anganwadi workers, and Dais.
+    *   Training of [[Accredited Social Health Activist|ASHA]], Anganwadi workers, and Dais.
 
 ---
 
@@ -55,10 +55,10 @@ The BPHC is the peripheral implementing agency for virtually all National Health
 
 | **Category** | **Programs** |
 | :--- | :--- |
-| **Communicable Diseases** | • **[[NTEP]]**: National Tuberculosis Elimination Program (DOTS Centre).<br>• **[[NVBDCP]]**: National Vector Borne Disease Control Program (Malaria, Dengue, Filaria).<br>• **[[NLEP]]**: National Leprosy Eradication Program.<br>• **[[NACP]]**: National AIDS Control Program (ICTC/PPTCT services). |
-| **Non-Communicable** | • **[[NP-NCD]]** (formerly NPCDCS): Prevention and Control of Cancer, Diabetes, CVD, and Stroke.<br>• **[[NPCBVI]]**: National Program for Control of Blindness and Visual Impairment.<br>• **[[NMHP]]**: National Mental Health Program. |
-| **RCH & Nutrition** | • **[[RMNCAH+N]]**: Reproductive, Maternal, Newborn, Child, Adolescent Health and Nutrition.<br>• **[[UIP]]**: Universal Immunization Program.<br>• **[[NIDDCP]]**: National Iodine Deficiency Disorders Control Program. |
-| **Surveillance** | • **[[IDSP]]**: Integrated Disease Surveillance Project. |
+| **Communicable Diseases** | • **[[National Tuberculosis Elimination Program\|NTEP]]**: National Tuberculosis Elimination Program (DOTS Centre).<br>• **[[National Vector Borne Disease Control Program - Malaria\|NVBDCP]]**: National Vector Borne Disease Control Program (Malaria, Dengue, Filaria).<br>• **[[National Leprosy Eradication Programme\|NLEP]]**: National Leprosy Eradication Program.<br>• **[[HIV  AIDS\|NACP]]**: National AIDS Control Program (ICTC/PPTCT services). |
+| **Non-Communicable** | • **[[Cancer Epidemiology\|NP-NCD]]** (formerly NPCDCS): Prevention and Control of Cancer, Diabetes, CVD, and Stroke.<br>• **[[Ophthalmology/Jignotes/Community Ophthalmology/National Programme for Control of Blindness\|NPCBVI]]**: National Program for Control of Blindness and Visual Impairment.<br>• **NMHP**: National Mental Health Program. |
+| **RCH & Nutrition** | • **RMNCAH+N**: Reproductive, Maternal, Newborn, Child, Adolescent Health and Nutrition.<br>• **[[Universal Immunization Program and NIS\|UIP]]**: Universal Immunization Program.<br>• **[[Iodine Deficiency Disorders\|NIDDCP]]**: National Iodine Deficiency Disorders Control Program. |
+| **Surveillance** | • **IDSP**: Integrated Disease Surveillance Project. |
 
 ---
 
@@ -100,14 +100,50 @@ This refers to the **Name-Based Tracking** system (often utilizing web-based app
 *   To ensure **Continuum of Care**.
 *   To identify and reach "Left-outs" (those who never accessed services) and "Drop-outs" (those who started but didn't finish the schedule).
 *   To monitor severely anaemic women and low birth weight babies.
-*   To reduce [[MMR]] and [[IMR]] by ensuring timely intervention.
+*   To reduce [[Childhood Immunization Programme|MMR]] and [[Indicators of Health\|IMR]] by ensuring timely intervention.
 
 > **Clinical Relevance:** Tracking allows the ANM to generate a "Due List" for the upcoming month, ensuring she knows exactly which mother needs a TT injection or which child needs a measles vaccine, thereby improving coverage rates.
 
 > [!warning] Diagram Alert
 > Flowchart showing the flow of data in MCTS from Sub-centre -> PHC -> District -> State Portal
 
----
 
 ---
-**Previous:** [[What are the average populations catered in relation to health- in a village, sub-centre, PHC, BPHC]]  **Next:** [[Discuss the three-tier system of Health Care Delivery of your state. What are the reforms made to gi]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

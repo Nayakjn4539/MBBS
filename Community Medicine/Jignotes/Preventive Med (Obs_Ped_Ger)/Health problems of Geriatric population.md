@@ -1,16 +1,16 @@
 ---
 status: pending
-tags: [Geriatrics, PreventiveMedicine, OldAge, ChronicDiseases, MentalHealth, SocialMedicine]
+tags: []
 subject: Community Medicine
 topic: PREVENTIVE MEDICINE IN OBSTETRICS, PAEDIATRICS AND GERIATRICS
 up: 270
 ---
 
-# [[PREVENTIVE MEDICINE IN OBSTETRICS, PAEDIATRICS AND GERIATRICS]] > Health problems of Geriatric population
+# PREVENTIVE MEDICINE IN OBSTETRICS, PAEDIATRICS AND GERIATRICS > Health problems of Geriatric population
 
 ### Health Problems of the Aged
 
-The health problems of the [[Geriatric Population]] are multifaceted, involving a complex interaction of physical, mental, and social factors. Old age is not a disease in itself, but a normal biological phenomenon (senescence). The problems can be broadly classified into four major categories:
+The health problems of the Geriatric Population are multifaceted, involving a complex interaction of physical, mental, and social factors. Old age is not a disease in itself, but a normal biological phenomenon (senescence). The problems can be broadly classified into four major categories:
 
 #### 1. Problems Due to the Ageing Process (Physiological)
 These are disabilities arising from the natural deterioration of biological efficiency.
@@ -28,7 +28,7 @@ These are disabilities arising from the natural deterioration of biological effi
 #### 2. Problems Associated with Long-term Illness (Pathological)
 Chronic diseases are more frequent in the elderly due to degenerative changes.
 *   **Cardiovascular Diseases (CVS):**
-    *   Degenerative diseases like **Atherosclerosis** and [[Hypertension]] are major causes of morbidity.
+    *   Degenerative diseases like **Atherosclerosis** and [[Cardiovascular Diseases|Hypertension]] are major causes of morbidity.
     *   Lead to complications like **Ischaemic Heart Disease (IHD)** and Stroke.
 *   **Cancer:**
     *   The risk increases past middle age.
@@ -104,4 +104,41 @@ These are often termed "Sociomedical" problems.
 > Chart showing the 'Vicious Cycle' of poverty, ill-health, and social isolation in the elderly
 
 ---
-**Previous:** [[PNDT Act]]  **Next:** [[Child labour]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

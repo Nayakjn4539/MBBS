@@ -1,21 +1,21 @@
 ---
 status: pending
-tags: [ICDS, CommunityMedicine, Nutrition, MaternalChildHealth, Anganwadi, PoshanAbhiyan, PublicHealth]
+tags: []
 subject: Community medicine - kpark
 topic: National Health Programmes
 up: 100
 ---
 
-# [[National Health Programmes]] > ICDS Scheme
+# ICDS Scheme
 
 # Integrated Child Development Services (ICDS) Scheme
 
-Launched on **2nd October 1975**, the [[Integrated Child Development Services (ICDS)]] scheme represents one of the world’s largest and most unique programmes for early childhood care and development. It is the foremost symbol of India's commitment to her children.
+Launched on **2nd October 1975**, the [[ICDS Scheme|Integrated Child Development Services (ICDS)]] scheme represents one of the world’s largest and most unique programmes for early childhood care and development. It is the foremost symbol of India's commitment to her children.
 
-**Nodal Ministry:** [[Ministry of Women and Child Development]] (Note: Health components are delivered by Ministry of Health & Family Welfare).
+**Nodal Ministry:** Ministry of Women and Child Development (Note: Health components are delivered by Ministry of Health & Family Welfare).
 
 ### **Objectives**
-*To remember the objectives, use the Mnemonic: **M-D-R-C-C*** (Like Multi-Drug Resistant cases need special care, children need ICDS).
+To remember the objectives, use the Mnemonic: **M-D-R-C-C** (Like Multi-Drug Resistant cases need special care, children need ICDS).
 
 1.  **M**ortality reduction: To reduce the incidence of mortality, morbidity, malnutrition and school dropout.
 2.  **D**evelopment: To lay the foundation for proper psychological, physical and social development of the child.
@@ -30,7 +30,7 @@ The scheme targets the most vulnerable groups:
 1.  **Children:** 0 to 6 years.
 2.  **Mothers:** Pregnant women and Lactating mothers.
 3.  **Women:** 15–45 years (For Nutrition and Health Education).
-4.  **Adolescent Girls:** 11–18 years (Under schemes like [[Kishori Shakti Yojana]] or SAG).
+4.  **Adolescent Girls:** 11–18 years (Under schemes like [[ICDS Scheme\|Kishori Shakti Yojana]] or SAG).
 
 ---
 
@@ -39,11 +39,11 @@ The concept is based on the synergy of services; one service supports the other.
 
 | **Service** | **Target Group** | **Service Provided By** |
 | :--- | :--- | :--- |
-| **1. Supplementary Nutrition** | Children < 6 yrs, Pregnant & Lactating Mothers (P&LM) | [[Anganwadi Worker (AWW)]] & Helper |
+| **1. Supplementary Nutrition** | Children < 6 yrs, Pregnant & Lactating Mothers (P&LM) | Anganwadi Worker (AWW) & Helper |
 | **2. Immunization** | Children < 6 yrs, Pregnant Women | ANM / MO (Assisted by AWW) |
 | **3. Health Check-up** | Children < 6 yrs, P&LM | ANM / MO / AWW |
 | **4. Referral Services** | Children < 6 yrs, P&LM | AWW / ANM / MO |
-| **5. Pre-School Non-Formal Education** | Children 3–6 years | [[Anganwadi Worker (AWW)]] |
+| **5. Pre-School Non-Formal Education** | Children 3–6 years | Anganwadi Worker (AWW) |
 | **6. Nutrition & Health Education** | Women (15–45 yrs) | AWW / ANM / MO |
 
 > **Note:** The health services (Immunization, Health Check-up, Referral) are delivered by the Health Department (Public Health Infrastructure), while the rest are delivered by the ICDS staff.
@@ -94,7 +94,7 @@ Under the National Food Security Act, the nutritional norms were revised to brid
 
 **1. Growth Monitoring**
 *   Uses **WHO Child Growth Standards (2006)**.
-*   [[Mother and Child Protection Card (MCP Card)]] is used.
+*   Mother and Child Protection Card (MCP Card) is used.
 *   **Interpretation:**
     *   **Green Zone:** Normal
     *   **Yellow Zone:** Moderately Underweight
@@ -117,8 +117,45 @@ Under the National Food Security Act, the nutritional norms were revised to brid
 ---
 
 ### **Clinical Relevance**
-*   **Malnutrition Management:** AWWs identify children in the "Red Zone" (Severe Acute Malnutrition) and refer them to [[Nutrition Rehabilitation Centres (NRC)]] or medical officers.
+*   **Malnutrition Management:** AWWs identify children in the "Red Zone" (Severe Acute Malnutrition) and refer them to Nutrition Rehabilitation Centres (NRC) or medical officers.
 *   **Immunization:** AWC serves as the venue for the Village Health Nutrition and Sanitation Day (VHND), ensuring vaccine coverage.
 
 ---
-**Previous:** [[Ayushman Bharat]]  **Next:** [[Demographic Cycle and Trends in India]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

@@ -1,14 +1,12 @@
 ---
 status: pending
-tags: [forensic_psychiatry, schizophrenia, McNaughten_rule, delusions, hallucinations, legal_insanity, paranoid_schizophrenia, SFRS]
+tags: []
 subject: Forensic Medicine
 topic: Forensic Psychiatry
 up: 178
 ---
 
-# [[Forensic Psychiatry]] > Schizophrenia
-
-### Schizophrenia
+# Schizophrenia
 
 **Schizophrenia** is a severe functional psychosis characterized by a disintegration of the process of thinking, contact with reality, and emotional responsiveness. It is primarily a disorder of **cognition** (thinking). The term was coined by **Eugen Bleuler** (1911), meaning "Split Mind" (*Schizo* = Split; *Phren* = Mind).
 
@@ -17,10 +15,10 @@ up: 178
 The clinical presentation is complex and is often categorized into fundamental symptoms (Bleuler's) and diagnostic symptoms (Schneider's).
 
 #### 1. Bleuler's Fundamental Symptoms (The 4 A's)
-*   **[[Associational Disturbance]] (Loosening of Associations):** Loss of logical connection between thoughts.
-*   **[[Affective Disturbance]]:** Inappropriate, blunted, or flattened affect.
-*   **[[Ambivalence]]:** Coexistence of contradictory feelings or attitudes towards the same object/person.
-*   **[[Autism]]:** Withdrawal from reality into an inner world of fantasy.
+*   **Associational Disturbance (Loosening of Associations):** Loss of logical connection between thoughts.
+*   **Affective Disturbance:** Inappropriate, blunted, or flattened affect.
+*   **Ambivalence:** Coexistence of contradictory feelings or attitudes towards the same object/person.
+*   **Autism:** Withdrawal from reality into an inner world of fantasy.
 
 #### 2. Schneider's First Rank Symptoms (SFRS)
 These are considered pathognomonic for diagnosis.
@@ -42,9 +40,9 @@ These are considered pathognomonic for diagnosis.
 *   **D**elusional perception
 
 #### 3. Other Symptoms
-*   **[[Delusions]]:** Fixed false beliefs (Persecution, Grandeur, Reference, Control).
+*   **Delusions:** Fixed false beliefs (Persecution, Grandeur, Reference, Control).
 *   **Disorders of Speech:**
-    *   **[[Neologism]]:** Coining new words with private meaning.
+    *   **Neologism:** Coining new words with private meaning.
     *   **Echolalia:** Repetition of words spoken by others.
     *   **Verbigeration:** Meaningless repetition of words/phrases.
 *   **Negative Symptoms:** Apathy, avolition (lack of drive), anhedonia, alogia (poverty of speech).
@@ -66,7 +64,7 @@ Schizophrenia is the most important mental disorder in forensic psychiatry due t
 #### 1. Criminal Responsibility (Sections 84 IPC / McNaughten's Rule)
 *   **Legal Insanity:** Mere presence of schizophrenia does not exempt a person from punishment. It must be proved that at the time of the crime, the defect of reason was such that the accused did not know the **nature and quality of the act** or that it was **wrong/contrary to law**.
 *   **Cognitive vs. Volitional:** The law recognizes impairment of cognitive faculties (understanding), not just emotional/volitional impairment.
-*   **[[Paranoid Schizophrenia]]:** This type is most frequently associated with violent crimes, including homicide.
+*   **Paranoid Schizophrenia:** This type is most frequently associated with violent crimes, including homicide.
 
 **Characteristics of Homicide by a Schizophrenic:**
 *   **No Motive:** Crime is often motiveless or based on a delusion.
@@ -76,7 +74,7 @@ Schizophrenia is the most important mental disorder in forensic psychiatry due t
 *   **Victim:** Often a stranger or a close family member (e.g., attacking a "persecutor").
 
 #### 2. Civil Responsibilities
-*   **[[Testamentary Capacity]] (Making a Will):** A schizophrenic can make a valid will during a **[[Lucid Interval]]**, provided they understand the nature of the property, the beneficiaries, and are free from delusions affecting the disposal of property.
+*   **[[Testamentary Capacity]] (Making a Will):** A schizophrenic can make a valid will during a **Lucid Interval**, provided they understand the nature of the property, the beneficiaries, and are free from delusions affecting the disposal of property.
 *   **Marriage:** Can be a ground for nullity or divorce if the illness was present at the time of marriage (and concealed) or is incurable/continuous.
 *   **Witness:** Can stand as a witness if the court is satisfied they understand the questions and the obligation to speak the truth (during lucid intervals).
 
@@ -85,4 +83,41 @@ Schizophrenia is the most important mental disorder in forensic psychiatry due t
 *   **Treatment:** Antipsychotic medication (e.g., Chlorpromazine, Haloperidol, Olanzapine). ECT is prohibited without anesthesia and muscle relaxants.
 
 ---
-**Previous:** [[hallucination]]  **Next:** [[bipolar Disorders]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

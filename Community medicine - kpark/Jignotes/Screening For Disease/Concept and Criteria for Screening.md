@@ -1,16 +1,14 @@
 ---
 status: pending
-tags: [Screening, Epidemiology, PreventiveMedicine, IcebergPhenomenon, WilsonAndJungnerCriteria, SensitivityAndSpecificity, PublicHealth]
+tags: []
 subject: Community medicine - kpark
 topic: Screening For Disease
 up: 33
 ---
-
-# [[Screening For Disease]] > Concept and Criteria for Screening
+# Concept and Criteria for Screening
 
 ### Concept of Screening
-
-[[Screening]] is defined as the active search for unrecognized disease or defect in apparently healthy individuals by means of rapidly applied tests, examinations, or other procedures.
+Screening is defined as the active search for unrecognized disease or defect in apparently healthy individuals by means of rapidly applied tests, examinations, or other procedures.
 
 It acts as a filter to separate the **apparently healthy** population into two groups:
 1.  Those who likely have the disease.
@@ -27,13 +25,20 @@ It acts as a filter to separate the **apparently healthy** population into two g
 
 #### Concept of Lead Time
 *   **Definition:** The period between the diagnosis of a disease by screening (early detection) and the usual time of diagnosis by clinical symptoms.
-*   **Goal:** To gain [[Lead Time]] so that treatment can be initiated early, leading to a better prognosis.
+*   **Goal:** To gain [[Concept and Criteria for Screening\|Lead Time]] so that treatment can be initiated early, leading to a better prognosis.
+##### Why is Lead Time Important?
+*   **The Core Purpose of Screening:** There is absolutely no value in screening if the disease onset is already obvious. Screening aims to catch the disease specifically *during the lead time*, well before the final critical point is reached. 
+*   **Improved Prognosis:** Early detection during this window ensures early initiation of treatment, which directly leads to improved survival and a much better prognosis. 
+*   **Determining Program Efficacy:** The overall benefit of any screening program is fundamentally viewed in terms of the advantage (time and lives saved) provided by this lead time.
+
+| **Feature** | **Lead Time** | **Screening Time** |
+| :--- | :--- | :--- |
+| **Definition** | The time gained by early diagnosis via screening compared to usual symptomatic diagnosis. | The window of opportunity to detect the disease *before* it becomes untreatable/irreversible. |
+| **Duration** | Gap between **First possible point of detection** and **Usual time of diagnosis**. | Gap between **First possible point of detection** and **Final critical diagnosis**. |
+| **Significance** | Measures the apparent "extra" survival time known to the patient. | Measures the actual biological window available to save the patient's life or prevent severe disability. |
 
 ---
-
 ### Screening vs. Diagnostic Tests
-
-This is a favorite exam comparison question.
 
 | Feature | Screening Test | Diagnostic Test |
 | :--- | :--- | :--- |
@@ -47,18 +52,15 @@ This is a favorite exam comparison question.
 | **Initiative** | Comes from the investigator/agency | Comes from the patient (complaint) |
 
 ---
-
 ### Criteria for Screening (Wilson and Jungner Criteria)
 
 Before initiating a screening program, specific criteria must be met regarding the disease, the test, and the healthcare system.
-
-#### A. Criteria related to the [[Disease]]
+#### A. Criteria related to the Disease
 1.  **Important Health Problem:** The disease should have a high prevalence and pose a significant threat to public health.
-2.  **Recognizable Latent Stage:** There must be a [[Preclinical Phase]] or early asymptomatic stage where detection is possible.
+2.  **Recognizable Latent Stage:** There must be a Preclinical Phase or early asymptomatic stage where detection is possible.
 3.  **Known Natural History:** The progression from latent to declared disease should be adequately understood.
 4.  **Effective Treatment:** There must be an effective treatment available. Screening is unethical if the disease cannot be treated.
-
-#### B. Criteria related to the [[Screening Test]]
+#### B. Criteria related to the Screening Test
 1.  **Valid (Accuracy):** The test must be able to distinguish diseased from non-diseased people.
     *   **Sensitivity:** Ability to correctly identify those *with* the disease (True Positives).
     *   **Specificity:** Ability to correctly identify those *without* the disease (True Negatives).
@@ -66,7 +68,6 @@ Before initiating a screening program, specific criteria must be met regarding t
 3.  **Acceptable:** The test should be safe, painless, and acceptable to the population (e.g., non-invasive).
 4.  **Simple and Rapid:** It should be easy to administer and quick to perform.
 5.  **Economical:** The cost of case-finding must be economically balanced in relation to total medical expenditure.
-
 #### C. Criteria related to the System/Implementation
 1.  **Facilities Available:** Resources for diagnosis and treatment must be available for those who test positive.
 2.  **Agreed Policy:** There must be a clear policy on whom to treat (e.g., borderline cases).
@@ -82,18 +83,53 @@ Before initiating a screening program, specific criteria must be met regarding t
 > *   **A** - **A**greed policy on whom to treat.
 
 ---
-
 ### Types of Screening
-
 1.  **Mass Screening:** Screening the whole population (e.g., General health checkups). Not always useful if the disease prevalence is low.
 2.  **High-Risk / Selective Screening:** Applied to specific groups known to be at high risk (e.g., Screening for Ca Cervix in women of lower SES, or HIV in sex workers). This is the most productive method.
 3.  **Multiphasic Screening:** Application of two or more screening tests in combination to a large number of people at one time (e.g., Checking BP, Height/Weight, Urine sugar, and Vision all in one visit).
 
 ### Clinical Relevance
-*   **Pap Smear:** Used for screening [[Cervical Cancer]]. It detects pre-cancerous lesions (Latent stage) which can be treated before becoming invasive cancer.
+*   **Pap Smear:** Used for screening [[Hysterectomy|Cervical Cancer]]. It detects pre-cancerous lesions (Latent stage) which can be treated before becoming invasive cancer.
 *   **Mammography:** Used for screening [[Breast Cancer]].
 *   **PSA (Prostate Specific Antigen):** Used for screening Prostate Cancer.
 *   **Blood Pressure:** Routine screening for Hypertension to prevent stroke/MI.
 
 ---
-**Previous:** [[Iceberg Phenomenon]]  **Next:** [[Sensitivity and Specificity]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

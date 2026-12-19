@@ -1,17 +1,15 @@
 ---
 status: pending
-tags: [health_planning, prioritisation, demography, risk_approach, cost_effectiveness_analysis, community_medicine]
+tags: []
 subject: Community Medicine
 topic: DEMOGRAPHY AND FAMILY PLANNING
 up: 238
 ---
 
-# [[DEMOGRAPHY AND FAMILY PLANNING]] > Prioritisation in health planning
-
 ### Prioritisation in Health Planning
 
 **Definition**
-Prioritisation is the systematic process of ranking health problems and needs in order of importance or urgency. It involves selecting **outstanding needs** to be met immediately while postponing others until resources are available. It is a critical step (usually Step 4) in the [[Health Planning Cycle]].
+Prioritisation is the systematic process of ranking health problems and needs in order of importance or urgency. It involves selecting **outstanding needs** to be met immediately while postponing others until resources are available. It is a critical step (usually Step 4) in the [[Planning Cycle|Health Planning Cycle]].
 
 **Why is Prioritisation Necessary?**
 *   **Scarcity of Resources:** No nation has unlimited money, manpower, or material. Resources always fall short of the total requirement.
@@ -24,7 +22,7 @@ Prioritisation is the systematic process of ranking health problems and needs in
 When deciding which health problem to tackle first, planners consider the following parameters:
 
 1.  **Magnitude of the Problem:**
-    *   Based on [[Morbidity and Mortality indicators]].
+    *   Based on Morbidity and Mortality indicators.
     *   Diseases affecting a large portion of the population (High Prevalence) are given priority.
 2.  **Severity and Consequences:**
     *   Diseases causing high case fatality or severe disability (e.g., DALYs lost).
@@ -54,8 +52,8 @@ Planners use management techniques to validate their priorities:
 
 | Technique | Description | Key Indicator |
 | :--- | :--- | :--- |
-| **[[Cost-Benefit Analysis]] (CBA)** | Compares the cost of a program to the economic benefits (monetary terms) gained. | Benefit-to-Cost Ratio |
-| **[[Cost-Effectiveness Analysis]] (CEA)** | Compares cost to health outcomes (natural units like lives saved, not money). Better for health sector. | **[[QALY]]** (Quality Adjusted Life Years) |
+| **[[Economics and Health\|Cost-Benefit Analysis]] (CBA)** | Compares the cost of a program to the economic benefits (monetary terms) gained. | Benefit-to-Cost Ratio |
+| **Cost-Effectiveness Analysis (CEA)** | Compares cost to health outcomes (natural units like lives saved, not money). Better for health sector. | **[[Human Development Index and PQLI\|QALY]]** (Quality Adjusted Life Years) |
 | **Risk Approach** | Identifying "High Risk" groups and directing resources to them first. | "Something for all, but more for those in need" |
 
 ---
@@ -70,11 +68,11 @@ In the context of population control and family welfare, prioritisation is appli
 
 **2. Target Group Prioritisation (Risk Approach)**
 *   **Eligible Couples:** Focusing on couples in the reproductive age group (15-49 years).
-*   **High-Risk Pregnancies:** Elderly primi, short statured primi, anaemic mothers, etc., are prioritized for skilled care to reduce [[Maternal Mortality Rate]].
+*   **High-Risk Pregnancies:** Elderly primi, short statured primi, anaemic mothers, etc., are prioritized for skilled care to reduce [[Indicators of Health|Maternal Mortality Rate]].
 *   **Adolescents:** Focus on RKSK (Rashtriya Kishor Swasthya Karyakram) to delay age of marriage and first pregnancy.
 
 **3. Service Prioritisation**
-*   Shift from "Target-based approach" to **[[Community Needs Assessment Approach]] (CNAA)**.
+*   Shift from "Target-based approach" to **[[Family Planning Methods|Community Needs Assessment Approach]] (CNAA)**.
 *   Focus on **Spacing methods** (temporary contraception) for younger couples vs **Terminal methods** (sterilization) for couples with completed families.
 
 > [!warning] Diagram Alert
@@ -87,4 +85,41 @@ In the context of population control and family welfare, prioritisation is appli
 *   **Screening:** Prioritisation dictates that we screen for diseases that are an "Important health problem" with a recognizable latent stage and available treatment (Wilson and Jungner criteria).
 
 ---
-**Previous:** [[Stages of demographic cycle]]  **Next:** [[Family physician]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

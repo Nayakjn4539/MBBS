@@ -1,16 +1,16 @@
 ---
 status: pending
-tags: [ExclusiveBreastfeeding, PreventivePaediatrics, Nutrition, MCH, Colostrum, Immunology]
+tags: []
 subject: Community Medicine
 topic: PREVENTIVE MEDICINE IN OBSTETRICS, PAEDIATRICS AND GERIATRICS
 up: 274
 ---
 
-# [[PREVENTIVE MEDICINE IN OBSTETRICS, PAEDIATRICS AND GERIATRICS]] > Breast milk is ideal & only food for infants till 6 months of age
+# PREVENTIVE MEDICINE IN OBSTETRICS, PAEDIATRICS AND GERIATRICS > Breast milk is ideal & only food for infants till 6 months of age
 
 ## **Breast Milk: The Gold Standard for Infant Feeding**
 
-Breast milk is universally accepted as the perfect food for the newborn. The World Health Organization (WHO) and the Government of India recommend **[[Exclusive Breastfeeding]]** for the **first 6 months** of life. This means the infant receives *only* breast milk—no other liquids or solids, not even water—with the exception of oral rehydration solution, or drops/syrups of vitamins, minerals, or medicines.
+Breast milk is universally accepted as the perfect food for the newborn. The World Health Organization (WHO) and the Government of India recommend **[[Infant Feeding and Breastfeeding|Exclusive Breastfeeding]]** for the **first 6 months** of life. This means the infant receives *only* breast milk—no other liquids or solids, not even water—with the exception of oral rehydration solution, or drops/syrups of vitamins, minerals, or medicines.
 
 ### **1. Biological Specificity and Composition**
 Breast milk is a "living fluid" tailored specifically for the human infant. Its composition changes to meet the growing needs of the baby.
@@ -26,7 +26,7 @@ Breast milk is a "living fluid" tailored specifically for the human infant. Its 
 ### **2. Nutritional Superiority**
 Human milk contains all nutrients in the exact proportions needed for optimal growth and development.
 
-*   **Proteins:** Although the protein content is lower (1.1g/100ml) compared to cow’s milk (3.2g/100ml), it has a **higher biological value**. It is whey-dominant (easily digestible) and rich in [[Taurine]] and [[Cystine]], essential for neurotransmission and brain growth.
+*   **Proteins:** Although the protein content is lower (1.1g/100ml) compared to cow’s milk (3.2g/100ml), it has a **higher biological value**. It is whey-dominant (easily digestible) and rich in Taurine and Cystine, essential for neurotransmission and brain growth.
 *   **Fats:** Rich in **Polyunsaturated Fatty Acids (PUFA)**, specifically Linoleic acid and Alpha-linolenic acid, and DHA, which are crucial for the **myelination** of the nervous system. It contains the enzyme **lipase**, aiding digestion.
 *   **Carbohydrates:** High **Lactose** content (7.4g/100ml). Lactose aids calcium absorption and promotes the growth of *Lactobacillus bifidus* (beneficial gut flora).
 *   **Minerals:** Low sodium content reduces the solute load on neonatal kidneys. Although iron content is low, its **bioavailability** is very high (~70% absorption vs 30% in cow's milk).
@@ -45,12 +45,12 @@ Breast milk provides passive immunity and protects against infections.
 #### **A. For the Baby**
 *   **Nutritional Perfection:** Complete food for the first 6 months.
 *   **Infection Control:** Lowers risk of diarrhea, respiratory infections (ARI), and necrotizing enterocolitis.
-*   **Growth:** Promotes optimal physical growth and higher **[[Intelligence Quotient (IQ)]]** (approx. 8 points higher).
+*   **Growth:** Promotes optimal physical growth and higher **Intelligence Quotient (IQ)** (approx. 8 points higher).
 *   **Long-term Protection:** Reduces risk of obesity, diabetes, hypertension, and coronary heart disease in adulthood.
 *   **Emotional Security:** Promotes "bonding" between mother and child.
 
 #### **B. For the Mother**
-*   **Natural Contraception:** Lactational Amenorrhea Method (**[[LAM]]**) provides protection against pregnancy (98% effective in first 6 months if exclusively breastfeeding).
+*   **Natural Contraception:** Lactational Amenorrhea Method (**[[Family Planning Methods|LAM]]**) provides protection against pregnancy (98% effective in first 6 months if exclusively breastfeeding).
 *   **Postpartum Recovery:** Oxytocin release aids in uterine involution and reduces **Postpartum Hemorrhage (PPH)**.
 *   **Cancer Protection:** Lowers risk of breast and ovarian cancer.
 
@@ -82,7 +82,7 @@ Breastfeeding is rarely contraindicated.
     *   Infant: **[[Galactosemia]]**, Phenylketonuria (partial breastfeeding possible with strict monitoring).
     *   Mother: Taking cytotoxic drugs, radioactive isotopes.
 *   **Relative/Manageable Contraindications:**
-    *   **[[HIV]]**: In India, guidelines recommend breastfeeding with antiretroviral therapy (ART) for mother and prophylaxis for the infant to prevent malnutrition deaths, which outweigh HIV transmission risks.
+    *   **[[HIV  AIDS|HIV]]**: In India, guidelines recommend breastfeeding with antiretroviral therapy (ART) for mother and prophylaxis for the infant to prevent malnutrition deaths, which outweigh HIV transmission risks.
     *   **Active TB:** Mother can breastfeed but should wear a mask; baby needs Isoniazid prophylaxis.
     *   **Hepatitis B:** Allowed; baby receives Hep B immunoglobulin + Vaccine.
 
@@ -101,4 +101,41 @@ Breastfeeding is rarely contraindicated.
 > Flowchart depicting the composition of breast milk (Proteins, Fats, Carbs) and its immunological factors interacting with the infant gut
 
 ---
-**Previous:** [[Home based neonatal care is an essential intervention in preventing neonatal death]]  **Next:** [[FRUS will reduce MMR]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

@@ -1,16 +1,15 @@
 ---
 status: pending
-tags: [DefenseWounds, FabricatedWounds, MechanicalInjuries, ForensicTraumatology, IPC193, SelfInflictedInjuries]
+tags: []
 subject: Forensic Medicine
 topic: Mechanical Injuries
 up: 80
 ---
 
-# [[Mechanical Injuries]] > Defense Wounds and Fabricated Wounds
+# Defense Wounds and Fabricated Wounds
 
-# Defense Wounds
 
-[[Defense wounds]] are injuries sustained by a victim during an immediate and instinctive reaction to protect themselves from an assault. Their presence is of paramount importance in forensic traumatology as they serve as objective evidence of the victim's consciousness and resistance during the attack.
+Defense wounds are injuries sustained by a victim during an immediate and instinctive reaction to protect themselves from an assault. Their presence is of paramount importance in forensic traumatology as they serve as objective evidence of the victim's consciousness and resistance during the attack.
 
 ### Classification of Defense Wounds
 
@@ -29,29 +28,28 @@ Defense injuries are broadly classified based on the mechanism of reaction:
     *   **Upper Limbs:** Posterior (extensor) aspect of the forearm, ulnar border of the forearm, dorsum of the hands and knuckles.
     *   **Lower Limbs:** Anterior aspect of shins/legs (if the victim is lying down and kicking at the assailant).
 *   **Appearance:**
-    *   **Blunt Force:** [[Contusions]], abrasions, and fractures. A classic example is the **"Nightstick Fracture"** (isolated fracture of the ulnar shaft) caused by raising the forearm to block a blow from a stick or rod.
-    *   **Sharp Force:** Incised or [[chop wounds]] on the ulnar border of the forearm or outer aspect of the arms.
+    *   **Blunt Force:** Contusions, abrasions, and fractures. A classic example is the **"Nightstick Fracture"** (isolated fracture of the ulnar shaft) caused by raising the forearm to block a blow from a stick or rod.
+    *   **Sharp Force:** Incised or chop wounds on the ulnar border of the forearm or outer aspect of the arms.
 
 > [!warning] Diagram Alert
 > Illustration showing active defense (hand grasping a knife blade causing palm cuts) and passive defense (forearm raised to block a blunt object causing ulnar fracture)
 
 ### Medicolegal Aspects of Defense Wounds
-1.  **Proof of Homicide:** Their presence strongly indicates [[homicide]]. They are absent in suicide and accidents.
+1.  **Proof of Homicide:** Their presence strongly indicates homicide. They are absent in suicide and accidents.
 2.  **Consciousness:** Indicates the victim was conscious, alert, and capable of reacting to the threat.
 3.  **Resistance:** Proves that a struggle took place between the victim and the assailant.
 4.  **Absence:** Defense wounds may be absent if the victim was:
     *   Taken by surprise (attacked from behind).
-    *   Unconscious, sleeping, or intoxicated ([[Alcohol]]/drugs).
+    *   Unconscious, sleeping, or intoxicated (Alcohol/drugs).
     *   Overpowered quickly or incapacitated by the first blow.
 
 ---
 
-# Fabricated Wounds
 
-[[Fabricated wounds]] (also known as Fictitious, Forged, or Invented wounds) are injuries produced by a person on their own body, or inflicted by another person with their consent (Self-suffered), usually to support a false charge against an enemy.
+Fabricated wounds (also known as Fictitious, Forged, or Invented wounds) are injuries produced by a person on their own body, or inflicted by another person with their consent (Self-suffered), usually to support a false charge against an enemy.
 
 ### Motives for Fabrication
-*   To charge an enemy with assault (simple or [[grievous hurt]]).
+*   To charge an enemy with assault (simple or grievous hurt).
 *   To convert a simple injury into a grievous one to aggravate the charge.
 *   To create a defense of "self-defense" after committing a crime.
 *   To avert suspicion from oneself.
@@ -83,7 +81,7 @@ The diagnosis of a fabricated wound is based on inconsistency with the alleged h
 *   **Incompatibility:** The injuries often do not match the story (e.g., a "violent struggle" alleged, but only superficial parallel cuts found).
 *   **Absence of Defense Wounds:** A person claiming a violent attack usually lacks genuine defense wounds.
 *   **Stains:** Blood stains on the clothes may not correspond to the position of the wound (since clothes were lifted).
-*   **Legal Consequence:** Fabricating injuries to file a false case is punishable under **Section 192, 193 [[IPC]]** (Fabricating false evidence) and **Section 211 IPC** (False charge of offense made with intent to injure).
+*   **Legal Consequence:** Fabricating injuries to file a false case is punishable under **Section 192, 193 IPC** (Fabricating false evidence) and **Section 211 IPC** (False charge of offense made with intent to injure).
 
 ---
 
@@ -108,4 +106,41 @@ The diagnosis of a fabricated wound is based on inconsistency with the alleged h
 | **Medical Type** | Homicidal | Self-inflicted (Legal) | Self-inflicted (Fatal) |
 
 ---
-**Previous:** [[Stab Wounds and Penetrating Injuries]]  **Next:** [[Difference between Antemortem and Postmortem Wounds]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

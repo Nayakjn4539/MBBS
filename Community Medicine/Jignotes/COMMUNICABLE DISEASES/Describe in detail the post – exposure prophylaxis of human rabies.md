@@ -1,18 +1,18 @@
 ---
 status: pending
-tags: [Rabies, PEP, PostExposureProphylaxis, CommunicableDiseases, Vaccination, CommunityMedicine]
+tags: []
 subject: Community Medicine
 topic: COMMUNICABLE DISEASES
 up: 75
 ---
 
-# [[COMMUNICABLE DISEASES]] > Describe in detail the post – exposure prophylaxis of human rabies
+# Describe in detail the post – exposure prophylaxis of human rabies
 
 ### Post-Exposure Prophylaxis (PEP) of Human Rabies
 
 **Aim:** To neutralize the inoculated virus before it can enter the nervous system and to prevent the onset of symptoms, as [[Rabies]] is virtually 100% fatal once symptoms appear.
 
-[[Post-exposure prophylaxis]] consists of three main pillars:
+[[Measles containing vaccine#Post-Exposure Prophylaxis|Post-exposure prophylaxis]] consists of three main pillars:
 1.  **Local Wound Management**
 2.  **Passive Immunization** (Rabies Immunoglobulin - RIG)
 3.  **Active Immunization** (Anti-Rabies Vaccine - ARV)
@@ -26,7 +26,7 @@ This is the **most important** step and should be done immediately. It can reduc
 *   **Chemical Treatment:** After washing, apply a virucidal agent such as:
     *   70% Alcohol
     *   Tincture or aqueous solution of **Povidone Iodine**.
-*   **Suturing:** **Avoid** suturing immediately. If necessary (e.g., severe bleeding), it should be done 24–48 hours later. If suturing is unavoidable, infiltrate [[Rabies Immunoglobulin]] (RIG) around the wound before applying minimum loose stitches.
+*   **Suturing:** **Avoid** suturing immediately. If necessary (e.g., severe bleeding), it should be done 24–48 hours later. If suturing is unavoidable, infiltrate Rabies Immunoglobulin (RIG) around the wound before applying minimum loose stitches.
 *   **Antibiotics/Tetanus:** Administer Tetanus Toxoid (TT) and antibiotics if indicated to prevent sepsis.
 
 > **Clinical Relevance:** Never cauterize the wound or apply turmeric/chili powder. Simple washing is far more effective.
@@ -59,7 +59,7 @@ RIG provides immediate antibodies (passive immunity) to neutralize the virus at 
 ---
 
 ### 4. Active Immunization: Anti-Rabies Vaccine (ARV)
-Modern [[Cell Culture Vaccines]] (CCVs) like Purified Chick Embryo Cell (PCEC) or Purified Vero Cell vaccines are used.
+Modern Cell Culture Vaccines (CCVs) like Purified Chick Embryo Cell (PCEC) or Purified Vero Cell vaccines are used.
 
 *   **Site:** Deltoid muscle (Adults) or Anterolateral thigh (Infants/Children).
 *   **Contraindication:** Never give in the **Gluteal region** (lower antibody response).
@@ -104,4 +104,41 @@ For individuals who have documentation of a **complete** course of pre-exposure 
 > Flowchart depicting the triage of animal bite patients based on Category I, II, and III and subsequent treatment pathways
 
 ---
-**Previous:** [[Common zoonotic diseases. Epidemiology and prevention of Rabies]]  **Next:** [[List of arboviral diseases. Explain the epidemiology, clinical features, control of Japanese encepha]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

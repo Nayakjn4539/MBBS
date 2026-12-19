@@ -1,20 +1,20 @@
 ---
-status: pending
-tags: [Poroscopy, Identification, Edmond_Locard, Dactylography, Forensic_Science]
+status: Done
+tags: []
 subject: Forensic Medicine
 topic: Identification
 up: 36
 ---
 
-# [[Identification]] > Poroscopy
+# Poroscopy
 
 ### Poroscopy (Locard's Method)
 
 **Definition**
-[[Poroscopy]] is the specialized study of the number, size, shape, and relative position of the **pores of sweat glands** located on the friction ridges of the palmar surface of the hands and the plantar surface of the feet.
+Poroscopy is the specialized study of the number, size, shape, and relative position of the **pores of sweat glands** located on the friction ridges of the palmar surface of the hands and the plantar surface of the feet.
 
 **History and Origin**
-*   It was established and developed by the French criminologist **[[Edmond Locard]]** in 1912.
+*   It was established and developed by the French criminologist **Edmond Locard** in 1912.
 *   He demonstrated that like ridge patterns, the pores are also unique to an individual.
 
 **Basic Principles**
@@ -54,4 +54,41 @@ When examining pores for identification, the following characteristics are compa
 > magnified view of a fingerprint ridge showing distinct white dots (sweat pores) along the black ridge lines
 
 ---
-**Previous:** [[Dactylography]]  **Next:** [[DNA Profiling and Fingerprinting]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

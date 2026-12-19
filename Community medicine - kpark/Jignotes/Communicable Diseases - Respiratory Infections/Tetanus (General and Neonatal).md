@@ -1,12 +1,11 @@
 ---
 status: pending
-tags: [Tetanus, Neonatal_Tetanus, Clostridium_tetani, 5_Cleans, Immunization, Communicable_Diseases, Preventive_Medicine]
+tags: []
 subject: Community medicine - kpark
 topic: Communicable Diseases - Respiratory Infections
 up: 46
 ---
-
-# [[Communicable Diseases - Respiratory Infections]] > Tetanus (General and Neonatal)
+# Tetanus (General and Neonatal)
 
 ### **Tetanus (Lockjaw)**
 
@@ -20,7 +19,7 @@ up: 46
 *   **Agent**: *[[Clostridium tetani]]*.
     *   **Characteristics**: Gram-positive, anaerobic, spore-bearing bacillus.
     *   **Appearance**: Terminal spores give it a **"Drum-stick"** appearance.
-*   **Toxin**: Produces a potent exotoxin called **[[Tetanospasmin]]**.
+*   **Toxin**: Produces a potent exotoxin called **[[Tetanus (General and Neonatal)|Tetanospasmin]]**.
     *   It is the **second most lethal toxin** known to man (after Botulinum toxin).
     *   **Mechanism**: Blocks inhibition of spinal reflexes at motor endplates, spinal cord, brain, and sympathetic system.
 *   **Resistance**: Spores are highly resistant to boiling, phenol, and drying. They survive in soil for years. Killed by **autoclaving at 120°C for 20 minutes**.
@@ -32,7 +31,7 @@ up: 46
     *   **Newborns**: Risk of **Neonatal Tetanus** due to unhygienic delivery practices.
 *   **Sex**: Higher incidence in males, but females are at risk during delivery (Puerperal Tetanus).
 *   **Immunity**:
-    *   **[[Herd Immunity]] does NOT protect the individual** in tetanus.
+    *   **Herd Immunity does NOT protect the individual** in tetanus.
     *   Immunity is acquired *only* through active immunization. Recovery from clinical tetanus does *not* confer natural immunity (toxin dose is too low to stimulate antibody production).
 
 #### **C. Environmental Factors**
@@ -77,7 +76,7 @@ up: 46
 ### **5. Prevention and Control**
 
 #### **A. Active Immunization**
-*   **Vaccine**: **[[Tetanus Toxoid]] (TT)** or Td (Tetanus-diphtheria).
+*   **Vaccine**: **Tetanus Toxoid (TT)** or Td (Tetanus-diphtheria).
 *   **Schedule (Universal Immunization Programme - India)**:
     *   **Infants**: **Pentavalent Vaccine** (DPT + HepB + Hib) at 6, 10, 14 weeks.
     *   **Booster**: DPT at 16-24 months and 5-6 years.
@@ -120,4 +119,41 @@ Achieved through the **"5 Cleans"** (formerly 3 cleans) during delivery:
 *   **Status**: India was declared free of Maternal and Neonatal Tetanus in **August 2015**.
 
 ---
-**Previous:** [[Pertussis]]  **Next:** [[Meningococcal Meningitis]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

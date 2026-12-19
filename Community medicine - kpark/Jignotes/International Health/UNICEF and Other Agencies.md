@@ -1,19 +1,19 @@
 ---
-status: pending
-tags: [UNICEF, FAO, ILO, Red_Cross, International_Health, GOBI_FFF, Public_Health_Agencies, Community_Medicine]
+status: Exam2
+tags: []
 subject: Community medicine - kpark
 topic: International Health
 up: 188
 ---
 
-# [[International Health]] > UNICEF and Other Agencies
+# UNICEF and Other Agencies
 
 ### **UNICEF (United Nations Children’s Fund)**
 
 **Background & Structure**
 *   **Established:** 1946 (originally United Nations International Children’s Emergency Fund).
-*   **Headquarters:** [[New York]], USA.
-*   **Regional Office (South Central Asia):** [[Kathmandu]], Nepal.
+*   **Headquarters:** New York, USA.
+*   **Regional Office (South Central Asia):** Kathmandu, Nepal.
 *   **Nobel Peace Prize:** Awarded in 1965.
 *   **Core Philosophy:** The **"Whole Child"** concept—focusing not just on immediate health but long-term development.
 
@@ -28,8 +28,8 @@ UNICEF promotes a "Child Health Revolution" through a low-cost, high-impact stra
 
 | Acronym | Component | Clinical/Public Health Relevance |
 | :--- | :--- | :--- |
-| **G** | **G**rowth Monitoring | Use of [[Growth Charts]] to detect malnutrition early. |
-| **O** | **O**ral Rehydration | Management of dehydration due to diarrhea ([[ORS]]). |
+| **G** | **G**rowth Monitoring | Use of [[Assesment of Physical Growth\|Growth Charts]] to detect malnutrition early. |
+| **O** | **O**ral Rehydration | Management of dehydration due to diarrhea ([[Acute Diarrhoeal Diseases\|ORS]]). |
 | **B** | **B**reastfeeding | Promotion of exclusive breastfeeding. |
 | **I** | **I**mmunization | Protection against 6 killer diseases (Universal Immunization Programme). |
 | **F** | **F**emale Education | Literacy correlates directly with lower IMR/MMR. |
@@ -39,7 +39,7 @@ UNICEF promotes a "Child Health Revolution" through a low-cost, high-impact stra
 *Mnemonic for GOBI-FFF:* **GO BI**g **F**or **F**amily **F**uture.
 
 **UNICEF in India**
-*   Supports [[ICDS]] (Integrated Child Development Services).
+*   Supports [[ICDS Scheme|ICDS]] (Integrated Child Development Services).
 *   Assisted in establishing **Penicillin plant** (Pune) and **DDT plant** (Delhi).
 *   Supported the **Amul Dairy Plant** (Anand) for milk conservation.
 *   Salt Iodization program for [[Goiter]] control.
@@ -49,7 +49,7 @@ UNICEF promotes a "Child Health Revolution" through a low-cost, high-impact stra
 ### **FAO (Food and Agriculture Organization)**
 
 *   **Established:** 1945.
-*   **Headquarters:** [[Rome]], Italy.
+*   **Headquarters:** Rome, Italy.
 *   **Motto:** *Fiat Panis* (Let there be bread).
 
 **Major Functions**
@@ -59,7 +59,7 @@ UNICEF promotes a "Child Health Revolution" through a low-cost, high-impact stra
 4.  **Campaign:** Launched the **Freedom from Hunger Campaign (FFHC)** in 1960.
 
 **Clinical/Public Health Linkage**
-*   **Food Standards:** Collaborates with WHO to create the [[Codex Alimentarius]] (International food standards to protect consumer health).
+*   **Food Standards:** Collaborates with WHO to create the [[UNICEF and Other Agencies|Codex Alimentarius]] (International food standards to protect consumer health).
 *   **Zoonoses Control:** Works on controlling diseases transmitted from animals to humans (e.g., Brucellosis).
 
 *Mnemonic:* **F**ood **A**nd **O**regano $\rightarrow$ Pasta $\rightarrow$ **Rome** (HQ Location).
@@ -69,7 +69,7 @@ UNICEF promotes a "Child Health Revolution" through a low-cost, high-impact stra
 ### **ILO (International Labour Organization)**
 
 *   **Established:** 1919 (affiliated with the League of Nations; later UN).
-*   **Headquarters:** [[Geneva]], Switzerland.
+*   **Headquarters:** Geneva, Switzerland.
 *   **Goal:** To promote social justice and improve labor conditions.
 
 **Key Contributions**
@@ -82,7 +82,7 @@ UNICEF promotes a "Child Health Revolution" through a low-cost, high-impact stra
 ### **The Red Cross**
 
 **History & Origin**
-*   **Founder:** [[Henry Dunant]] (Swiss businessman).
+*   **Founder:** [[UNICEF and Other Agencies\|Henry Dunant]] (Swiss businessman).
 *   **Inception:** Inspired by the suffering at the **Battle of Solferino (1859)**.
 *   **Established:** 1864 (First Geneva Convention).
 *   **Indian Red Cross Society:** Established in **1920**.
@@ -96,7 +96,7 @@ Humanity, Impartiality, Neutrality, Independence, Voluntary Service, Unity, Univ
 3.  **First Aid & Nursing:** Training programs (St. John Ambulance Association).
 4.  **Maternal & Child Welfare:** Runs bureaus for maternity and child welfare.
 5.  **Service to Armed Forces:** Caring for sick/wounded soldiers.
-6.  **Rehabilitation:** Runs the **Red Cross Home** in [[Bangalore]] for disabled ex-servicemen.
+6.  **Rehabilitation:** Runs the **Red Cross Home** in Bangalore for disabled ex-servicemen.
 
 **Junior Red Cross**
 Active student wing focusing on:
@@ -120,4 +120,41 @@ Active student wing focusing on:
 > Flowchart of GOBI-FFF strategy showing the 7 components linked to Child Survival
 
 ---
-**Previous:** [[World Health Organization]]  
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

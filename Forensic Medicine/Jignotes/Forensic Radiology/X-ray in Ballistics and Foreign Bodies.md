@@ -1,12 +1,12 @@
 ---
 status: pending
-tags: [forensic_radiology, ballistics, gunshot_residue, body_packer, foreign_bodies, autopsy_procedures]
+tags: []
 subject: Forensic Medicine
 topic: Forensic Radiology
 up: 246
 ---
 
-# [[Forensic Radiology]] > X-ray in Ballistics and Foreign Bodies
+# X-ray in Ballistics and Foreign Bodies
 
 ### Forensic Radiology: X-ray in Ballistics and Foreign Bodies
 
@@ -16,7 +16,7 @@ Radiological examination is a mandatory prerequisite before conducting an autops
 
 ### 1. X-ray in Forensic Ballistics (Gunshot Injuries)
 
-Routine [[Roentgenography]] (X-ray) of the whole body should be performed **before** removing clothes or cleaning the body to prevent loss of trace evidence.
+Routine Roentgenography (X-ray) of the whole body should be performed **before** removing clothes or cleaning the body to prevent loss of trace evidence.
 
 #### A. Objectives of X-ray in Ballistics
 1.  **Location of the Missile:** To locate the bullet, pellets, or slugs to facilitate easy retrieval during autopsy. This avoids unnecessary mutilation of the body during a "wild goose chase" for the projectile.
@@ -24,7 +24,7 @@ Routine [[Roentgenography]] (X-ray) of the whole body should be performed **befo
 3.  **Counting Projectiles:** To count the number of bullets or pellets present, which helps in determining the number of shots fired.
 4.  **Identifying Ammunition:** To identify the nature of the ammunition (e.g., jacketed vs. non-jacketed, shotgun pellets vs. rifled slugs).
 5.  **Differentiation of Wounds:** Helpful in distinguishing entrance from exit wounds based on the pattern of bone beveling (internal beveling for entry, external beveling for exit).
-6.  **Old vs. New:** To distinguish between a recent bullet and an old retained bullet ([[Souvenir bullet]]) from a previous injury (encapsulated by fibrous tissue).
+6.  **Old vs. New:** To distinguish between a recent bullet and an old retained bullet (Souvenir bullet) from a previous injury (encapsulated by fibrous tissue).
 
 #### B. Specific Radiological Findings
 *   **Lead Snowstorm Appearance:** Seen in high-velocity missile injuries or semi-jacketed bullets. It appears as a spray of minute, dust-like radio-opaque particles along the wound track due to fragmentation of the lead core.
@@ -39,7 +39,7 @@ Routine [[Roentgenography]] (X-ray) of the whole body should be performed **befo
 
 ### 2. X-ray in Body Packers and Stuffers (Intracorporeal Bodies)
 
-**[[Body Packers]]** (mules) swallow drugs wrapped in condoms, balloons, or plastic to smuggle them across borders. **Body Stuffers** swallow drugs hastily to avoid arrest.
+**Body Packers** (mules) swallow drugs wrapped in condoms, balloons, or plastic to smuggle them across borders. **Body Stuffers** swallow drugs hastily to avoid arrest.
 
 #### Radiological Signs of Drug Packets
 Plain abdominal X-rays (supine and upright) are the first line of investigation.
@@ -66,7 +66,7 @@ X-rays are crucial for detecting radio-opaque foreign bodies involved in civil o
 
 *   **Sharp Force Trauma:** Detection of broken tips of knives (blade fragments) embedded in bone or deep tissue. This is vital to match the broken tip with the weapon recovered from the accused.
 *   **Explosions/Blast Injuries:** Localization of shrapnel, metallic fragments, wire, or components of the bomb device (detonator parts).
-*   **Iatrogenic Foreign Bodies:** Detection of [[Textiloma]] (retained surgical sponges/gossypiboma) or surgical instruments (forceps, scissors) left inside the body cavity during surgery. Surgical sponges usually have a radio-opaque marker thread.
+*   **Iatrogenic Foreign Bodies:** Detection of Textiloma (retained surgical sponges/gossypiboma) or surgical instruments (forceps, scissors) left inside the body cavity during surgery. Surgical sponges usually have a radio-opaque marker thread.
 *   **Torture:** Detection of needles or pins inserted into the body (e.g., under fingernails or in private parts).
 
 ---
@@ -82,8 +82,45 @@ X-rays are crucial for detecting radio-opaque foreign bodies involved in civil o
 
 ### Autopsy Findings Correlation
 
-*   **Artifacts:** X-rays help distinguish [[Artefacts]] from true pathology. For example, distinguishing between a true fracture and a suture line, or identifying *Bone Pearls* (wax drippings) caused by high-voltage electrical burns which appear as round densities in bone.
+*   **Artifacts:** X-rays help distinguish Artefacts from true pathology. For example, distinguishing between a true fracture and a suture line, or identifying *Bone Pearls* (wax drippings) caused by high-voltage electrical burns which appear as round densities in bone.
 *   **Identification:** Comparison of antemortem and postmortem X-rays (of frontal sinuses, old fractures, or implants) is a definitive method of identification.
 
 ---
-**Previous:** [[X-ray in Identification and Age]]  **Next:** [[Narcoanalysis and Brain Mapping]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

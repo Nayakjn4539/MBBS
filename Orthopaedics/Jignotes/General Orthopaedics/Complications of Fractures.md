@@ -1,12 +1,10 @@
 ---
 status: pending
-tags: [fracture_complications, compartment_syndrome, fat_embolism, non_union, malunion, avascular_necrosis, myositis_ossificans, Sudecks_osteodystrophy, osteomyelitis, Volkmanns_ischemia]
+tags: []
 subject: Orthopaedics
 topic: General Orthopaedics
 up: 9
 ---
-
-# [[General Orthopaedics]] > Complications of Fractures
 
 # Complications of Fractures
 
@@ -16,9 +14,9 @@ Fracture complications can be devastating, sometimes more so than the injury its
 
 | Time of Onset | Systemic (General) | Local |
 | :--- | :--- | :--- |
-| **Immediate** (At time of injury) | • [[Hypovolaemic shock]] (Hemorrhage)<br>• Neurogenic shock | • [[Vascular injury]]<br>• [[Nerve injury]]<br>• Skin loss/Soft tissue injury<br>• Visceral injury (e.g., bladder, lung) |
-| **Early** (First few days/weeks) | • [[Fat embolism syndrome]] (FES)<br>• [[Deep vein thrombosis]] (DVT)<br>• [[Pulmonary embolism]] (PE)<br>• [[Crush syndrome]]<br>• [[Adult respiratory distress syndrome]] (ARDS)<br>• Tetanus / Gas gangrene | • [[Compartment syndrome]]<br>• [[Volkmann's Ischemia]]<br>• Infection ([[Osteomyelitis]])<br>• Implant failure |
-| **Late** (Weeks to years) | | • [[Delayed union]]<br>• [[Non-union]]<br>• [[Malunion]]<br>• [[Avascular necrosis]] (AVN)<br>• [[Myositis ossificans]]<br>• [[Sudeck's osteodystrophy]] (CRPS)<br>• Joint stiffness / [[Osteoarthritis]]<br>• Growth disturbance (in children) |
+| **Immediate** (At time of injury) | • Hypovolaemic shock (Hemorrhage)<br>• Neurogenic shock | • Vascular injury<br>• Nerve injury<br>• Skin loss/Soft tissue injury<br>• Visceral injury (e.g., bladder, lung) |
+| **Early** (First few days/weeks) | • [[Fat embolism syndrome]] (FES)<br>• [[Deep vein thrombosis]] (DVT)<br>• [[Pulmonary Embolism   (Concept chapter Lung)\|Pulmonary embolism]] (PE)<br>• [[Crush syndrome]]<br>• [[Acute Respiratory Distress Syndrome\|Adult respiratory distress syndrome]] (ARDS)<br>• Tetanus / Gas gangrene | • [[Compartment syndrome]]<br>• Volkmann's Ischemia<br>• Infection ([[Infections Of Bone\|Osteomyelitis]])<br>• Implant failure |
+| **Late** (Weeks to years) | | • Delayed union<br>• Non-union<br>• Malunion<br>• [[Avascular necrosis]] (AVN)<br>• [[Myositis ossificans]]<br>• [[Sudeck's osteodystrophy]] (CRPS)<br>• Joint stiffness / [[Osteoarthritis]]<br>• Growth disturbance (in children) |
 
 ---
 
@@ -67,17 +65,17 @@ Fracture complications can be devastating, sometimes more so than the injury its
 ## II. Local Complications - Immediate & Early
 
 ### 1. Neurovascular Injury
-*   **Vascular:** Common in supracondylar humerus fractures ([[Brachial artery]]) and knee dislocations ([[Popliteal artery]]).
+*   **Vascular:** Common in supracondylar humerus fractures (Brachial artery) and knee dislocations (Popliteal artery).
     *   **Management:** Prompt reduction; if pulse doesn't return, explore/repair.
 *   **Nerve:**
     *   **Neuropraxia:** Physiological block, recovery expected.
     *   **Axonotmesis:** Axon interruption, sheath intact.
     *   **Neurotmesis:** Complete division.
     *   *Common Associations:*
-        *   Shoulder dislocation → [[Axillary nerve]]
-        *   Humerus shaft fracture → [[Radial nerve]]
-        *   Medial epicondyle fracture → [[Ulnar nerve]]
-        *   Fibula neck fracture → [[Common peroneal nerve]].
+        *   Shoulder dislocation → Axillary nerve
+        *   Humerus shaft fracture → Radial nerve
+        *   Medial epicondyle fracture → Ulnar nerve
+        *   Fibula neck fracture → Common peroneal nerve.
 
 ### 2. Compartment Syndrome
 *   **Definition:** Increased pressure within a closed osteofascial compartment that compromises circulation and function of tissues within that space.
@@ -88,14 +86,14 @@ Fracture complications can be devastating, sometimes more so than the injury its
     3.  **P**aresthesia.
     4.  **P**aralysis (Late sign).
     5.  **P**ulselessness (Very late sign; presence of pulse does *not* rule it out).
-*   **Sequelae:** If untreated, leads to muscle necrosis and fibrosis, resulting in [[Volkmann’s Ischemic Contracture]].
+*   **Sequelae:** If untreated, leads to muscle necrosis and fibrosis, resulting in Volkmann’s Ischemic Contracture.
 *   **Treatment:** Immediate decompression via **Fasciotomy**.
 
 > [!warning] Diagram Alert
 > Cross section of leg showing 4 compartments and fasciotomy incisions
 
 ### 3. Infection
-*   **Types:** [[Osteomyelitis]] or [[Gas gangrene]].
+*   **Types:** Osteomyelitis or [[Clostridium Perfringens#Gas Gangrene|Gas gangrene]].
 *   **Risk:** Highest in open fractures.
 *   **Pathology:** Biofilm formation on implants/dead bone leads to chronic infection.
 *   **Management:** Debridement, Antibiotics, remove hardware if necessary.
@@ -147,7 +145,7 @@ Fracture complications can be devastating, sometimes more so than the injury its
 
 ### 2. Myositis Ossificans
 *   **Definition:** Heterotopic ossification (bone formation) within muscle following trauma/hematoma.
-*   **Common Sites:** [[Brachialis]] (after elbow trauma/dislocation), Quadriceps (thigh trauma).
+*   **Common Sites:** Brachialis (after elbow trauma/dislocation), Quadriceps (thigh trauma).
 *   **Risk Factor:** **Massage** or forceful passive mobilization of an injured elbow.
 *   **Treatment:** Rest, NSAIDs (Indomethacin). Surgical excision *only* after the mass matures (active phase surgery leads to recurrence).
 
@@ -162,8 +160,45 @@ Fracture complications can be devastating, sometimes more so than the injury its
 *   **Post-traumatic Osteoarthritis:** Occurs if intra-articular fractures heal with a "step" or incongruity, wearing down the cartilage.
 
 ### 5. Growth Disturbance
-*   **Context:** Pediatric fractures involving the [[Physis]] (Growth plate).
+*   **Context:** Pediatric fractures involving the Physis (Growth plate).
 *   **Result:** Premature fusion leading to shortening or angular deformity (e.g., Valgus/Varus).
 
 ---
-**Previous:** [[Open Fractures]]  **Next:** [[Compartment Syndrome]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

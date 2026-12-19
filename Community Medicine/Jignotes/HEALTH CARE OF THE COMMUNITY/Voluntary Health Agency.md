@@ -1,15 +1,16 @@
 ---
 status: pending
-tags: [VoluntaryHealthAgencies, CommunityMedicine, IndianRedCross, PublicHealth, NGOs]
+tags:
+  - shifttomain
 subject: Community Medicine
 topic: HEALTH CARE OF THE COMMUNITY
 up: 445
 ---
 
-# [[HEALTH CARE OF THE COMMUNITY]] > Voluntary Health Agency
+# Voluntary Health Agency
 
 ### Definition
-A [[Voluntary Health Agency]] is defined as an organization that is administered by an autonomous board which holds meetings, collects funds for its support chiefly from private sources, and expends money, whether with or without paid workers, in conducting a program directed primarily to furthering public health by providing health services, health education, research, or legislation.
+A Voluntary Health Agency is defined as an organization that is administered by an autonomous board which holds meetings, collects funds for its support chiefly from private sources, and expends money, whether with or without paid workers, in conducting a program directed primarily to furthering public health by providing health services, health education, research, or legislation.
 
 ### Key Characteristics
 *   **Autonomy:** Administered by an autonomous board.
@@ -37,13 +38,13 @@ The functions can be remembered using the Mnemonic **SPEED LG**.
 | Agency | Year Est. | Key Activities/Focus Areas |
 | :--- | :--- | :--- |
 | **[[Indian Red Cross Society]]** | 1920 | • **Relief Work:** Disaster management (floods, earthquakes).<br>• **Milk/Medical Supplies:** For hospitals/orphanages.<br>• **Blood Banks:** Promotion of voluntary blood donation.<br>• **MCH Services:** Maternity and child welfare centers.<br>• **Junior Red Cross:** For youth involvement. |
-| **[[Hind Kusht Nivaran Sangh]]** | 1950 | • **Leprosy Control:** Financial assistance to leprosy homes.<br>• **Education:** Publication of "Leprosy in India".<br>• Formerly British Empire Leprosy Relief Association. |
-| **[[Tuberculosis Association of India]]** | 1939 | • **TB Seal Campaign:** Fundraising.<br>• Training of doctors and health visitors.<br>• Manages institutions like New Delhi TB Centre. |
-| **[[Family Planning Association of India]]** | 1949 | • **Pioneering work** in propagating family planning.<br>• Running FP clinics. |
-| **[[Indian Council for Child Welfare]]** (ICCW) | 1952 | • Promotes physical, mental, and social development of children.<br>• Affiliated with the International Union for Child Welfare. |
-| **[[Bharat Sevak Samaj]]** | 1952 | • Improvement of sanitation in villages.<br>• Helps people achieve health by their own efforts. |
+| **[[Voluntary Health Agency\|Hind Kusht Nivaran Sangh]]** | 1950 | • **Leprosy Control:** Financial assistance to leprosy homes.<br>• **Education:** Publication of "Leprosy in India".<br>• Formerly British Empire Leprosy Relief Association. |
+| **Tuberculosis Association of India** | 1939 | • **TB Seal Campaign:** Fundraising.<br>• Training of doctors and health visitors.<br>• Manages institutions like New Delhi TB Centre. |
+| **Family Planning Association of India** | 1949 | • **Pioneering work** in propagating family planning.<br>• Running FP clinics. |
+| **Indian Council for Child Welfare** (ICCW) | 1952 | • Promotes physical, mental, and social development of children.<br>• Affiliated with the International Union for Child Welfare. |
+| **Bharat Sevak Samaj** | 1952 | • Improvement of sanitation in villages.<br>• Helps people achieve health by their own efforts. |
 | **Central Social Welfare Board** | 1953 | • Surveying needs of voluntary organizations.<br>• Promoting family and child welfare services in rural areas. |
-| **[[Kasturba Memorial Fund]]** | 1944 | • Improving the lot of women, especially in villages (Gram Sevikas). |
+| **Kasturba Memorial Fund** | 1944 | • Improving the lot of women, especially in villages (Gram Sevikas). |
 | **All India Blind Relief Society** | 1946 | • Organizing eye relief camps. |
 | **Professional Bodies** | Various | • **IMA** (Indian Medical Association), **TNAI** (Trained Nurses Association of India).<br>• Set standards for professional education and conduct. |
 
@@ -53,10 +54,10 @@ The functions can be remembered using the Mnemonic **SPEED LG**.
 
 | Agency | Focus/Contribution |
 | :--- | :--- |
-| **[[Rockefeller Foundation]]** | • **Public Health & Medical Education.**<br>• Helped establish **All India Institute of Hygiene and Public Health**, Kolkata.<br>• Control of Hookworm disease.<br>• Training and Fellowships. |
-| **[[Ford Foundation]]** | • **Rural Health Services** & Family Planning.<br>• Helped set up **NIHAE** (National Institute of Health Administration and Education).<br>• Research-cum-action projects (Sanitation/Latrines). |
-| **[[CARE]]** (Cooperative for Assistance and Relief Everywhere) | • **Nutrition:** Mid-day meal support, ICDS support.<br>• Emergency aid. |
-| **[[International Red Cross]]** | • Humanitarian service for victims of war.<br>• Disaster relief. |
+| **Rockefeller Foundation** | • **Public Health & Medical Education.**<br>• Helped establish **All India Institute of Hygiene and Public Health**, Kolkata.<br>• Control of Hookworm disease.<br>• Training and Fellowships. |
+| **Ford Foundation** | • **Rural Health Services** & Family Planning.<br>• Helped set up **NIHAE** (National Institute of Health Administration and Education).<br>• Research-cum-action projects (Sanitation/Latrines). |
+| **CARE** (Cooperative for Assistance and Relief Everywhere) | • **Nutrition:** Mid-day meal support, ICDS support.<br>• Emergency aid. |
+| **[[UNICEF and Other Agencies\|International Red Cross]]** | • Humanitarian service for victims of war.<br>• Disaster relief. |
 
 ### Clinical Relevance
 *   **Referral:** Doctors must know these agencies to refer patients for social support (e.g., referring a poor TB patient to TB Association or a disabled patient to Red Cross for aids).
@@ -67,4 +68,41 @@ The functions can be remembered using the Mnemonic **SPEED LG**.
 > Flowchart showing the relationship between Government Health Sector (Public) and Voluntary Health Agencies (Private/NGO) working together towards Community Health
 
 ---
-**Previous:** [[Health insurance scheme]]  **Next:** [[Equitable distribution of health services is an important principle of primary health care]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

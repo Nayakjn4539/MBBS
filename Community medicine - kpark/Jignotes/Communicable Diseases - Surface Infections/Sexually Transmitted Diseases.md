@@ -1,12 +1,12 @@
 ---
 status: pending
-tags: [Syphilis, Gonorrhea, STD, CommunicableDiseases, TreponemaPallidum, NeisseriaGonorrhoeae, SyndromicManagement, SurakshaClinic, ContactTracing, NACP]
+tags: []
 subject: Community medicine - kpark
 topic: Communicable Diseases - Surface Infections
 up: 85
 ---
 
-# [[Communicable Diseases - Surface Infections]] > Sexually Transmitted Diseases
+# Sexually Transmitted Diseases
 
 # 1. Syphilis (ICD-A53.9)
 
@@ -42,7 +42,7 @@ The disease manifests in three distinct stages:
 
 4.  **Tertiary Syphilis:**
     *   Occurs years later (non-infectious).
-    *   **Lesions:** **[[Gumma]]** (destructive granulomatous lesions in skin/bones).
+    *   **Lesions:** **Gumma** (destructive granulomatous lesions in skin/bones).
     *   **Cardiovascular:** Aortitis, aneurysm.
     *   **Neurosyphilis:** Tabes dorsalis, General Paresis of Insane (GPI).
 
@@ -58,7 +58,7 @@ Transmitted from mother to child.
     2.  **Treponemal Tests (Confirmatory):** **TPHA**, **FTA-ABS**. Highly specific. Remain positive for life even after cure.
 
 ### **Treatment**
-*   **Drug of Choice:** **[[Benzathine Penicillin G]]**.
+*   **Drug of Choice:** **Benzathine Penicillin G**.
     *   **Early Syphilis (Primary/Secondary/Early Latent):** 2.4 Million Units IM (single dose).
     *   **Late Syphilis (>2 years duration):** 2.4 Million Units IM weekly for 3 weeks (Total 7.2 Million Units).
     *   **Penicillin Allergy:** Doxycycline or Erythromycin (for 14–30 days depending on stage). Tetracyclines are contraindicated in pregnancy.
@@ -86,7 +86,7 @@ An acute bacterial infection of the mucous membrane of the genitourinary tract, 
     *   **Complications:** Epididymitis, Urethral stricture (late).
 *   **In Females:**
     *   **Cervicitis:** Often mild or asymptomatic. Mucopurulent discharge.
-    *   **Complications:** **[[Pelvic Inflammatory Disease (PID)]]** leading to infertility and ectopic pregnancy. Bartholinitis.
+    *   **Complications:** **[[Pelvic Inflammatory Disease|Pelvic Inflammatory Disease (PID)]]** leading to infertility and ectopic pregnancy. Bartholinitis.
 *   **Disseminated Gonococcal Infection:** Arthritis, dermatitis, endocarditis.
 *   **In Newborns:** **[[Ophthalmia Neonatorum]]** (purulent conjunctivitis within 1-5 days of birth). Can cause blindness.
 
@@ -104,7 +104,7 @@ An acute bacterial infection of the mucous membrane of the genitourinary tract, 
 
 # Control of STDs: The Syndromic Approach
 
-Since etiological diagnosis (lab tests) is expensive and time-consuming, the **[[National AIDS Control Programme (NACP)]]** promotes Syndromic Management. Treatment is given based on clinical syndromes (groups of symptoms) using color-coded kits provided at **Suraksha Clinics**.
+Since etiological diagnosis (lab tests) is expensive and time-consuming, the **[[HIV  AIDS|National AIDS Control Programme (NACP)]]** promotes Syndromic Management. Treatment is given based on clinical syndromes (groups of symptoms) using color-coded kits provided at **Suraksha Clinics**.
 
 | Kit Color | Syndrome Covered | Treatment Drugs |
 | :--- | :--- | :--- |
@@ -119,7 +119,7 @@ Since etiological diagnosis (lab tests) is expensive and time-consuming, the **[
 ### **Prevention Strategy**
 1.  **Contact Tracing:** Identify and treat sexual partners.
 2.  **Cluster Testing:** Screening persons in the same socio-sexual environment.
-3.  **Barrier Methods:** Promotion of **[[Condoms]]**.
+3.  **Barrier Methods:** Promotion of **[[Family Planning Methods|Condoms]]**.
 4.  **Health Education:** ABC Strategy (**A**bstinence, **B**e Faithful, **C**ondom use).
 
 ---
@@ -131,4 +131,41 @@ Since etiological diagnosis (lab tests) is expensive and time-consuming, the **[
 The risk of HIV transmission increases 8-10 times in the presence of ulcerative STDs like Syphilis. Therefore, STD control is a major strategy for HIV control.
 
 ---
-**Previous:** [[National Leprosy Eradication Program]]  **Next:** [[Syndromic Management of STDs]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

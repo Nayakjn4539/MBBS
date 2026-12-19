@@ -1,16 +1,16 @@
 ---
 status: pending
-tags: [epidemic_investigation, measles, immunization, left_out_drop_out, epidemiology, vitamin_A, outbreak_control]
+tags: []
 subject: Community Medicine
 topic: PRINCIPLES OF EPIDEMIOLOGY
 up: 21
 ---
 
-# [[PRINCIPLES OF EPIDEMIOLOGY]] > ASHAs of a sub-centre in 'X' district reported an outbreak of fever with rash cases of under five children. What do you mean by an outbreak? What stands for 'left out' and 'drop out' cases? As an administrative officer, how will you investigate this outbreak?
+# ASHAs of a sub-centre in 'X' district reported an outbreak of fever with rash cases of under five children. What do you mean by an outbreak? What stands for 'left out' and 'drop out' cases? As an administrative officer, how will you investigate this outbreak?
 
 ### **1. Definition of Outbreak**
 
-An **[[Outbreak]]** (or Epidemic) is defined as the occurrence of cases of an illness, specific health-related behavior, or other health-related events in a community or region that is **clearly in excess of normal expectancy**.
+An **Outbreak** (or Epidemic) is defined as the occurrence of cases of an illness, specific health-related behavior, or other health-related events in a community or region that is **clearly in excess of normal expectancy**.
 
 *   **Normal Expectancy:** This is based on the average number of cases of the disease in the previous 3 to 5 years in that specific geographical area.
 *   **The "Single Case" Rule:** For diseases that have been eliminated (e.g., Polio) or are not usually present (e.g., Smallpox), even **one single case** constitutes an outbreak and requires immediate reporting and investigation.
@@ -20,11 +20,11 @@ An **[[Outbreak]]** (or Epidemic) is defined as the occurrence of cases of an il
 
 ### **2. 'Left Out' and 'Drop Out' Cases**
 
-In the context of the [[Universal Immunization Programme]], these terms describe beneficiaries who have missed vaccinations:
+In the context of the [[Universal Immunization Program and NIS|Universal Immunization Programme]], these terms describe beneficiaries who have missed vaccinations:
 
-*   **[[Left Out]] Cases:** These are children or beneficiaries who have **never been reached** by the health system. They have not received *any* dose of any vaccine and are completely unimmunized.
+*   **Left Out Cases:** These are children or beneficiaries who have **never been reached** by the health system. They have not received *any* dose of any vaccine and are completely unimmunized.
     *   *Reason:* Often due to lack of access, migration, or lack of awareness.
-*   **[[Drop Out]] Cases:** These are children who **started** the immunization schedule (e.g., received BCG or DPT-1) but **did not complete** the subsequent required doses (e.g., did not return for DPT-2 or Measles).
+*   **Drop Out Cases:** These are children who **started** the immunization schedule (e.g., received BCG or DPT-1) but **did not complete** the subsequent required doses (e.g., did not return for DPT-2 or Measles).
     *   *Calculation:* Drop-out rates are often calculated between specific vaccines (e.g., BCG to Measles drop-out rate) to assess program efficiency.
 
 ---
@@ -55,7 +55,7 @@ As an administrative officer, the investigation of this "Fever with Rash" outbre
 
 #### **Step 5: Data Analysis**
 Analyze data by **Time, Place, and Person**:
-*   **Time:** Construct an **[[Epidemic Curve]]**. If it shows a sharp rise and fall, it is a point source (common vehicle). If it rises gradually, it is propagated (person-to-person).
+*   **Time:** Construct an **[[Investigation of an Epidemic|Epidemic Curve]]**. If it shows a sharp rise and fall, it is a point source (common vehicle). If it rises gradually, it is propagated (person-to-person).
     *   > [!warning] Diagram Alert
 > Epidemic Curve showing number of cases on Y-axis vs Time on X-axis
 *   **Place:** Prepare a **Spot Map** to identify clustering of cases (e.g., around a specific school or slum).
@@ -85,7 +85,43 @@ Based on the analysis, formulate a hypothesis regarding:
     3.  **Ring Vaccination:** Vaccinate all susceptible children (contacts) within 2-3 days of exposure if possible.
     4.  **Catch-up Campaign:** Organize special camps to vaccinate all 'left out' and 'drop out' children.
 
----
 
 ---
-**Previous:** [[WHO definition of 'Health' has defect]]  **Next:** [[How epidemiological studies are classified Briefly describe the steps of case control study to find]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---

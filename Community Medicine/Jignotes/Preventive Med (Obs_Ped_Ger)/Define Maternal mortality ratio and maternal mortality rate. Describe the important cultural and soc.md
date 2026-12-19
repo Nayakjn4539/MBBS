@@ -1,17 +1,17 @@
 ---
 status: pending
-tags: [Maternal_Mortality_Ratio, Maternal_Mortality_Rate, Infant_Mortality_Rate, Social_Obstetrics, Preventive_Paediatrics, Child_Survival]
+tags: []
 subject: Community Medicine
 topic: PREVENTIVE MEDICINE IN OBSTETRICS, PAEDIATRICS AND GERIATRICS
 up: 262
 ---
 
-# [[PREVENTIVE MEDICINE IN OBSTETRICS, PAEDIATRICS AND GERIATRICS]] > Define Maternal mortality ratio and maternal mortality rate. Describe the important cultural and social factor affecting infant mortality.
+# PREVENTIVE MEDICINE IN OBSTETRICS, PAEDIATRICS AND GERIATRICS > Define Maternal mortality ratio and maternal mortality rate. Describe the important cultural and social factor affecting infant mortality.
 
 ### Definitions of Maternal Mortality
 
 **1. Maternal Mortality Ratio (MMR)**
-*   **Definition:** MMR is the number of [[maternal deaths]] during a given time period per **100,000 live births** during the same time period.
+*   **Definition:** MMR is the number of maternal deaths during a given time period per **100,000 live births** during the same time period.
 *   **Significance:** It quantifies the risk of maternal death relative to the number of live births. It essentially captures the risk of mortality associated with a single pregnancy or a single birth.
 *   **Nature:** Technically, it is a **Ratio** because the numerator (maternal deaths) is not a part of the denominator (live births).
 *   **Formula:**
@@ -28,7 +28,7 @@ up: 262
 
 ### Cultural and Social Factors Affecting Infant Mortality
 
-Infant Mortality Rate ([[IMR]]) is a sensitive indicator of the socioeconomic development and health status of a community. Cultural and social factors play a dominant role, particularly in the post-neonatal period (1–12 months).
+Infant Mortality Rate ([[Indicators of Health|IMR]]) is a sensitive indicator of the socioeconomic development and health status of a community. Cultural and social factors play a dominant role, particularly in the post-neonatal period (1–12 months).
 
 #### 1. Cultural and Religious Factors
 *   **Breast-feeding Practices:**
@@ -58,7 +58,7 @@ Infant Mortality Rate ([[IMR]]) is a sensitive indicator of the socioeconomic de
 *   **Bad Environmental Sanitation:**
     *   Lack of safe water, poor drainage, overcrowding, and insect breeding (often linked to low social status) expose infants to fatal infections like diarrhea and pneumonia.
 *   **Quality of Health Care (Indigenous Dais):**
-    *   A high percentage of deliveries in rural areas are conducted by untrained traditional birth attendants ([[Dais]]) who may use unhygienic methods, leading to infections like sepsis and tetanus.
+    *   A high percentage of deliveries in rural areas are conducted by untrained traditional birth attendants (Dais) who may use unhygienic methods, leading to infections like sepsis and tetanus.
 
 ### Mnemonics for Factors Affecting IMR
 
@@ -76,13 +76,49 @@ Infant Mortality Rate ([[IMR]]) is a sensitive indicator of the socioeconomic de
 ---
 
 ### Clinical Relevance
-*   **Preventive Strategy:** Understanding these social factors allows for targeted interventions such as **Female Literacy** programs and training of **Traditional Birth Attendants** ([[TBA]]) which are more effective than purely medical interventions in reducing post-neonatal mortality.
+*   **Preventive Strategy:** Understanding these social factors allows for targeted interventions such as **Female Literacy** programs and training of **Traditional Birth Attendants** (TBA) which are more effective than purely medical interventions in reducing post-neonatal mortality.
 *   **Risk Approach:** Identifying "At Risk" families (e.g., teenage mothers, lower socioeconomic status) helps health workers prioritize home visits and care.
 
 > [!warning] Diagram Alert
 > Flowchart showing the vicious cycle of poverty, ignorance, early marriage, and high infant mortality
 
----
 
 ---
-**Previous:** [[Define Low Birth Weight . What is its prevalence in India and the target to achieve What measures wo]]  **Next:** [[Prepare an action plan to conduct an IEC campaign in your block to reduce anaemia among pregnant wom]]
+
+```dataviewjs
+const current = dv.current();
+
+if (current.file.folder.toLowerCase().includes("template")) {
+    dv.paragraph("❄️ *Template View: Navigation disabled.*");
+} else {
+    const upValue = parseFloat(current.up);
+    if (!isNaN(upValue)) {
+        const subjectFolder = current.file.folder.split("/")[0];
+        const series = dv.pages(`"${subjectFolder}"`)
+            .where(p => p.up !== undefined && !isNaN(parseFloat(p.up)))
+            .sort(p => parseFloat(p.up), 'asc');
+
+        const currentIndex = series.findIndex(p => p.file.path === current.file.path);
+        const prevPage = currentIndex > 0 ? series[currentIndex - 1] : null;
+        const nextPage = currentIndex < series.length - 1 ? series[currentIndex + 1] : null;
+
+        let nav = "---\n**";
+        if (prevPage) {
+            nav += `← [[${prevPage.file.path}|${prevPage.up}. ${prevPage.file.name}]]`;
+        } else {
+            nav += `⏺ Start of Subject`;
+        }
+        nav += "** &emsp; | &emsp; **";
+        if (nextPage) {
+            nav += `[[${nextPage.file.path}|${nextPage.up}. ${nextPage.file.name}]] →`;
+        } else {
+            nav += `End of Subject ⏺`;
+        }
+        nav += "**";
+        dv.paragraph(nav);
+    } else {
+        dv.paragraph("ℹ️ *Enter a decimal or integer in the 'up' property to enable navigation.*");
+    }
+}
+```
+---
